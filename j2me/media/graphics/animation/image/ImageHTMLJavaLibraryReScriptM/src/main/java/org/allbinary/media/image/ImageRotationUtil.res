@@ -1,0 +1,144 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.media.image
+// jclass ImageRotationUtil extends Object
+let c_ImageRotationUtil__sinit = ref(0.0)
+let c_ImageRotationUtil__sv_instance = ref(0.0)
+and c_ImageRotationUtil__sget_instance = () => {
+    ignore(c_ImageRotationUtil__clinit())
+    c_ImageRotationUtil__sv_instance.contents
+}
+and c_ImageRotationUtil__sset_instance = (jp_v) => {
+  let v = ref(jp_v)
+    ignore(c_ImageRotationUtil__clinit())
+    c_ImageRotationUtil__sv_instance := v.contents
+    v.contents
+}
+and c_ImageRotationUtil__clinit = () => {
+    if (c_ImageRotationUtil__sinit.contents != 0.0) {
+      0.0
+    } else {
+      c_ImageRotationUtil__sinit := 1.0
+      ignore(c_Object__clinit())
+      c_ImageRotationUtil__sv_instance := c_ImageRotationUtil__new_0()
+      0.0
+    }
+}
+and c_ImageRotationUtil__initFields = (jp_this) => {
+  let this = ref(jp_this)
+    0.0
+}
+and c_ImageRotationUtil__s_getInstance_0 = () => {
+    ignore(c_ImageRotationUtil__clinit())
+    c_ImageRotationUtil__sget_instance()
+}
+and c_ImageRotationUtil__init_0 = (jp_this) => {
+  let this = ref(jp_this)
+  try {
+    ignore(c_Object__init_0(this.contents))
+    if (jexc.contents != 0.0) {
+      throw(JReturn(0.0))
+    }
+    ignore(c_ImageRotationUtil__initFields(this.contents))
+    0.0
+  } catch {
+  | JReturn(jrv) => jrv
+  }
+}
+and c_ImageRotationUtil__new_0 = () => {
+  let this = ref(0.0)
+  try {
+    ignore(c_ImageRotationUtil__clinit())
+    this := jnew(jcid_ImageRotationUtil, jsize_ImageRotationUtil)
+    ignore(c_ImageRotationUtil__init_0(this.contents))
+    if (jexc.contents != 0.0) {
+      throw(JReturn(0.0))
+    }
+    this.contents
+  } catch {
+  | JReturn(jrv) => jrv
+  }
+}
+and c_ImageRotationUtil__m_createRotatedImage_2__pOI = (jp_this, jp_p_originalImage, jp_p_rotationInDegrees) => {
+  let this = ref(jp_this)
+  let p_originalImage = ref(jp_p_originalImage)
+  let p_rotationInDegrees = ref(jp_p_rotationInDegrees)
+  let l_originalImage = ref(0.0)
+  let l_rotationInDegrees = ref(0.0)
+  let l_image = ref(0.0)
+  let l_originalPlayNImage = ref(0.0)
+  let l_originalHTMLImage = ref(0.0)
+  let l_htmlImage = ref(0.0)
+  let l_canvasImage = ref(0.0)
+  let l_canvasSurface = ref(0.0)
+  try {
+    l_originalImage := p_originalImage.contents
+    l_rotationInDegrees := p_rotationInDegrees.contents
+    l_image := jm_getInstance_2__hII(c_ImageCreationUtil__s_getInstance_0(), jm_getWidth_0(l_originalImage.contents), jm_getHeight_0(l_originalImage.contents))
+    if (jexc.contents != 0.0) {
+      throw(JReturn(0.0))
+    }
+    if (jm_isMutable_0(l_image.contents) != 0.0) {
+      l_originalPlayNImage := 0.0
+      if (jm_isMutable_0(l_originalImage.contents) != 0.0) {
+        l_originalHTMLImage := l_originalImage.contents
+        l_originalPlayNImage := jm_getImage_0(l_originalHTMLImage.contents)
+        if (jexc.contents != 0.0) {
+          throw(JReturn(0.0))
+        }
+      } else {
+        l_originalHTMLImage := l_originalImage.contents
+        l_originalPlayNImage := jm_getImage_0(l_originalHTMLImage.contents)
+        if (jexc.contents != 0.0) {
+          throw(JReturn(0.0))
+        }
+      }
+      l_htmlImage := l_image.contents
+      l_canvasImage := jm_getImage_0(l_htmlImage.contents)
+      if (jexc.contents != 0.0) {
+        throw(JReturn(0.0))
+      }
+      l_canvasSurface := jm_getCanvasSurface_1__hO(l_htmlImage.contents, l_canvasImage.contents)
+      if (jexc.contents != 0.0) {
+        throw(JReturn(0.0))
+      }
+      ignore(jm_translate_2__hUU(l_canvasSurface.contents, jidiv(jm_width_0(l_originalPlayNImage.contents), 2.0), jidiv(jm_height_0(l_originalPlayNImage.contents), 2.0)))
+      if (jexc.contents != 0.0) {
+        throw(JReturn(0.0))
+      }
+      ignore(jm_rotate_1__hD(l_canvasSurface.contents, jr_f32(c_Math__s_toRadians_1(l_rotationInDegrees.contents))))
+      if (jexc.contents != 0.0) {
+        throw(JReturn(0.0))
+      }
+      ignore(jm_drawImage_3__hOUU(l_canvasSurface.contents, l_originalPlayNImage.contents, jidiv(ji((0.0 -. jm_width_0(l_originalPlayNImage.contents))), 2.0), jidiv(ji((0.0 -. jm_height_0(l_originalPlayNImage.contents))), 2.0)))
+      if (jexc.contents != 0.0) {
+        throw(JReturn(0.0))
+      }
+      l_image.contents
+    } else {
+      ignore(jthrow(c_Exception__new_1(jr_str(jr_lit("jls_dea9fd9f3fc99b3a")))))
+      if (jexc.contents != 0.0) {
+        throw(JReturn(0.0))
+      }
+      0.0
+    }
+  } catch {
+  | JReturn(jrv) => jrv
+  }
+}
+// The String literals (UTF-16 code units) of this file
+jr_deflit("jls_dea9fd9f3fc99b3a", [78, 111, 116, 32, 77, 117, 116, 97, 98, 108, 101])
+

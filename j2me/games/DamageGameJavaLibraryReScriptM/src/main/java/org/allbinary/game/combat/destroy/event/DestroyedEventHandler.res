@@ -1,0 +1,212 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.combat.destroy.event
+// jclass DestroyedEventHandler extends BasicEventHandler
+// jfield DestroyedEventHandler list
+let c_DestroyedEventHandler__sinit = ref(0.0)
+let c_DestroyedEventHandler__sv_instance = ref(0.0)
+and c_DestroyedEventHandler__sget_instance = () => {
+    ignore(c_DestroyedEventHandler__clinit())
+    c_DestroyedEventHandler__sv_instance.contents
+}
+and c_DestroyedEventHandler__sset_instance = (jp_v) => {
+  let v = ref(jp_v)
+    ignore(c_DestroyedEventHandler__clinit())
+    c_DestroyedEventHandler__sv_instance := v.contents
+    v.contents
+}
+and c_DestroyedEventHandler__clinit = () => {
+    if (c_DestroyedEventHandler__sinit.contents != 0.0) {
+      0.0
+    } else {
+      c_DestroyedEventHandler__sinit := 1.0
+      ignore(c_BasicEventHandler__clinit())
+      c_DestroyedEventHandler__sv_instance := c_DestroyedEventHandler__new_0()
+      0.0
+    }
+}
+and c_DestroyedEventHandler__initFields = (jp_this) => {
+  let this = ref(jp_this)
+  try {
+    ignore(c_DestroyedEventHandler__uset_list(this.contents, c_BasicArrayListD__new_0()))
+    if (jexc.contents != 0.0) {
+      throw(JReturn(0.0))
+    }
+    0.0
+  } catch {
+  | JReturn(jrv) => jrv
+  }
+}
+and c_DestroyedEventHandler__s_getInstance_0 = () => {
+    ignore(c_DestroyedEventHandler__clinit())
+    c_DestroyedEventHandler__sget_instance()
+}
+and c_DestroyedEventHandler__init_0 = (jp_this) => {
+  let this = ref(jp_this)
+  try {
+    ignore(c_BasicEventHandler__init_0(this.contents))
+    if (jexc.contents != 0.0) {
+      throw(JReturn(0.0))
+    }
+    ignore(c_DestroyedEventHandler__initFields(this.contents))
+    0.0
+  } catch {
+  | JReturn(jrv) => jrv
+  }
+}
+and c_DestroyedEventHandler__new_0 = () => {
+  let this = ref(0.0)
+  try {
+    ignore(c_DestroyedEventHandler__clinit())
+    this := jnew(jcid_DestroyedEventHandler, jsize_DestroyedEventHandler)
+    ignore(c_DestroyedEventHandler__init_0(this.contents))
+    if (jexc.contents != 0.0) {
+      throw(JReturn(0.0))
+    }
+    this.contents
+  } catch {
+  | JReturn(jrv) => jrv
+  }
+}
+and c_DestroyedEventHandler__m_addListener_1__pO = (jp_this, jp_p_collidableDestroyableDamageableLayer) => {
+  let this = ref(jp_this)
+  let p_collidableDestroyableDamageableLayer = ref(jp_p_collidableDestroyableDamageableLayer)
+  let l_collidableDestroyableDamageableLayer = ref(0.0)
+  try {
+    l_collidableDestroyableDamageableLayer := p_collidableDestroyableDamageableLayer.contents
+    if (jnot(jm_contains_1__hO(c_DestroyedEventHandler__uget_list(this.contents), l_collidableDestroyableDamageableLayer.contents)) != 0.0) {
+      ignore(jm_add_1__hO(c_DestroyedEventHandler__uget_list(this.contents), l_collidableDestroyableDamageableLayer.contents))
+      if (jexc.contents != 0.0) {
+        throw(JReturn(0.0))
+      }
+    }
+    0.0
+  } catch {
+  | JReturn(jrv) => jrv
+  }
+}
+and c_DestroyedEventHandler__m_removeAllListeners_0 = (jp_this) => {
+  let this = ref(jp_this)
+  try {
+    ignore(jm_clear_0(c_DestroyedEventHandler__uget_list(this.contents)))
+    if (jexc.contents != 0.0) {
+      throw(JReturn(0.0))
+    }
+    ignore(c_BasicEventHandler__m_removeAllListeners_0(this.contents))
+    if (jexc.contents != 0.0) {
+      throw(JReturn(0.0))
+    }
+    0.0
+  } catch {
+  | JReturn(jrv) => jrv
+  }
+}
+and c_DestroyedEventHandler__m_removeListener_1__pO = (jp_this, jp_p_eventListenerInterface) => {
+  let this = ref(jp_this)
+  let p_eventListenerInterface = ref(jp_p_eventListenerInterface)
+  let l_eventListenerInterface = ref(0.0)
+  try {
+    l_eventListenerInterface := p_eventListenerInterface.contents
+    ignore(jm_remove_1__hO(c_DestroyedEventHandler__uget_list(this.contents), l_eventListenerInterface.contents))
+    if (jexc.contents != 0.0) {
+      throw(JReturn(0.0))
+    }
+    ignore(c_BasicEventHandler__m_removeListener_1__hO(this.contents, l_eventListenerInterface.contents))
+    if (jexc.contents != 0.0) {
+      throw(JReturn(0.0))
+    }
+    0.0
+  } catch {
+  | JReturn(jrv) => jrv
+  }
+}
+and c_DestroyedEventHandler__m_fireEvent_1__pO = (jp_this, jp_p_eventObject) => {
+  let this = ref(jp_this)
+  let p_eventObject = ref(jp_p_eventObject)
+  let l_eventObject = ref(0.0)
+  let l_index = ref(0.0)
+  let jfirst_N74330 = ref(0.0)
+  let l_collidableDestroyableDamageableLayer = ref(0.0)
+  let l_e = ref(0.0)
+  try {
+    l_eventObject := p_eventObject.contents
+    l_index := jm_size_0(c_DestroyedEventHandler__uget_list(this.contents))
+    jfirst_N74330 := 1.0
+    jfirst_N74330 := 0.0
+    try {
+      while !(!((jr_predec(l_index) >= 0.0))) {
+          l_collidableDestroyableDamageableLayer := jr_aget(jgetf_objectArray(c_DestroyedEventHandler__uget_list(this.contents)), l_index.contents)
+          try {
+            while !((jexc.contents != 0.0)) {
+                ignore(jm_onDestroyed_1__hO(l_collidableDestroyableDamageableLayer.contents, l_eventObject.contents))
+                if (jexc.contents != 0.0) {
+                  throw(JBreak)
+                }
+                throw(JBreak)
+              l_collidableDestroyableDamageableLayer := jr_aget(jgetf_objectArray(c_DestroyedEventHandler__uget_list(this.contents)), l_index.contents)
+            }
+          } catch {
+          | JBreak => ()
+          }
+          if ((jexc.contents != 0.0) && ((jr_catch(jcid_Exception)) != 0.0)) {
+            l_e := jexc.contents
+            jexc := 0.0
+            ignore(jm_put_4__hSOSU(c_DestroyedEventHandler__uget_logUtil(this.contents), jgetf_EXCEPTION(c_DestroyedEventHandler__uget_commonStrings(this.contents)), this.contents, jgetf_FIRE_EVENT(c_EventStrings__s_getInstance_0()), l_e.contents))
+            if (jexc.contents != 0.0) {
+              throw(JBreak)
+            }
+          }
+          if (jexc.contents != 0.0) {
+            throw(JBreak)
+          }
+        jfirst_N74330 := 0.0
+      }
+    } catch {
+    | JBreak => ()
+    }
+    if (jexc.contents != 0.0) {
+      throw(JReturn(0.0))
+    }
+    ignore(c_BasicEventHandler__m_fireEvent_1__hO(this.contents, l_eventObject.contents))
+    if (jexc.contents != 0.0) {
+      throw(JReturn(0.0))
+    }
+    0.0
+  } catch {
+  | JReturn(jrv) => jrv
+  }
+}
+and c_DestroyedEventHandler__m_process_2__pOO = (jp_this, jp_p_eventObject, jp_p_eventListenerInterface) => {
+  let this = ref(jp_this)
+  let p_eventObject = ref(jp_p_eventObject)
+  let p_eventListenerInterface = ref(jp_p_eventListenerInterface)
+  let l_eventObject = ref(0.0)
+  let l_eventListenerInterface = ref(0.0)
+  let l_destroyedEventListenerInterface = ref(0.0)
+  try {
+    l_eventObject := p_eventObject.contents
+    l_eventListenerInterface := p_eventListenerInterface.contents
+    l_destroyedEventListenerInterface := l_eventListenerInterface.contents
+    ignore(jm_onDestroyed_1__hO(l_destroyedEventListenerInterface.contents, l_eventObject.contents))
+    if (jexc.contents != 0.0) {
+      throw(JReturn(0.0))
+    }
+    0.0
+  } catch {
+  | JReturn(jrv) => jrv
+  }
+}
+

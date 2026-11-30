@@ -1,0 +1,65 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.input
+// jclass ScrollMapGameInputProcessor extends GameInputProcessor
+// jfield ScrollMapGameInputProcessor scrollMapPlayerGameInput
+let c_ScrollMapGameInputProcessor__sinit = ref(0.0)
+and c_ScrollMapGameInputProcessor__clinit = () => {
+    if (c_ScrollMapGameInputProcessor__sinit.contents != 0.0) {
+      0.0
+    } else {
+      c_ScrollMapGameInputProcessor__sinit := 1.0
+      ignore(c_GameInputProcessor__clinit())
+      0.0
+    }
+}
+and c_ScrollMapGameInputProcessor__initFields = (jp_this) => {
+  let this = ref(jp_this)
+    0.0
+}
+and c_ScrollMapGameInputProcessor__init_1 = (jp_this, jp_p_scrollMapPlayerGameInput) => {
+  let this = ref(jp_this)
+  let p_scrollMapPlayerGameInput = ref(jp_p_scrollMapPlayerGameInput)
+  let l_scrollMapPlayerGameInput = ref(0.0)
+  try {
+    l_scrollMapPlayerGameInput := p_scrollMapPlayerGameInput.contents
+    ignore(c_GameInputProcessor__init_0(this.contents))
+    if (jexc.contents != 0.0) {
+      throw(JReturn(0.0))
+    }
+    ignore(c_ScrollMapGameInputProcessor__initFields(this.contents))
+    ignore(c_ScrollMapGameInputProcessor__uset_scrollMapPlayerGameInput(this.contents, l_scrollMapPlayerGameInput.contents))
+    0.0
+  } catch {
+  | JReturn(jrv) => jrv
+  }
+}
+and c_ScrollMapGameInputProcessor__new_1 = (jp_p_scrollMapPlayerGameInput) => {
+  let p_scrollMapPlayerGameInput = ref(jp_p_scrollMapPlayerGameInput)
+  let this = ref(0.0)
+  try {
+    ignore(c_ScrollMapGameInputProcessor__clinit())
+    this := jnew(jcid_ScrollMapGameInputProcessor, jsize_ScrollMapGameInputProcessor)
+    ignore(c_ScrollMapGameInputProcessor__init_1(this.contents, p_scrollMapPlayerGameInput.contents))
+    if (jexc.contents != 0.0) {
+      throw(JReturn(0.0))
+    }
+    this.contents
+  } catch {
+  | JReturn(jrv) => jrv
+  }
+}
+

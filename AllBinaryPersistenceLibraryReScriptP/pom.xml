@@ -1,0 +1,59 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryPersistenceLibraryPReScript</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryPersistenceLibraryPReScript</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        
+        <!--
+        -->
+        <module>../allbinary_src/cache/AllBinaryCacheLibraryReScriptM</module>
+        <module>../allbinary_src/PermutationsJavaLibraryReScriptM</module>
+        <module>../allbinary_src/logic/BasePreloaderFileJavaLibraryReScriptM</module>
+        <module>../allbinary_src/logic/data/file/FileJavaLibraryReScriptM</module>
+        <module>../allbinary_src/logic/data/file/FileJ2SEJavaLibraryReScriptM</module>
+        <!--<module>../allbinary_src/data/DataJavaLibraryReScriptM</module>-->
+        <!--<module>../allbinary_src/logic/data/file/FileUnamedJavaLibraryReScriptM</module>-->
+        <!--<module>../allbinary_src/logic/data/file/FileAdvancedJavaLibraryReScriptM</module>-->
+        <!--<module>../allbinary_src/PreLoaderJavaLibraryReScriptM</module>-->
+        <!--<module>../allbinary_src/FileInitInfoJavaLibraryReScriptM</module>-->
+        <!--<module>../allbinary_src/PreLoaderFileJavaLibraryReScriptM</module>-->
+        <!--<module>../allbinary_src/PreLoaderLicenseJavaLibraryReScriptM</module>-->
+        <module>../j2me/PCResourceLibraryReScriptM</module>
+        <module>../j2me/ProgressJ2MEJavaLibraryReScriptM</module>
+        <module>../allbinary_src/licensing/ClientInfoBaseJavaLibraryReScriptM</module>
+        <!--<module>../allbinary_src/licensing/RemoteXmlRpcJavaLibraryReScriptM</module>-->
+        <!--<module>../allbinary_src/licensing/LicenseClientJavaLibraryReScriptM</module>-->
+
+        <!--
+        <module>../allbinary_src/PreLoaderLicenseJavaLibraryReScriptM</module>
+        -->
+    </modules>
+
+</project>
+

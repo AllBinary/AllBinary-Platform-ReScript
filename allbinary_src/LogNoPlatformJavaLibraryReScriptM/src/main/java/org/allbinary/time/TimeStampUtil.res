@@ -1,0 +1,87 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.time
+// jclass TimeStampUtil extends Object
+let c_TimeStampUtil__sinit = ref(0.0)
+let c_TimeStampUtil__sv_instance = ref(0.0)
+and c_TimeStampUtil__sget_instance = () => {
+    ignore(c_TimeStampUtil__clinit())
+    c_TimeStampUtil__sv_instance.contents
+}
+and c_TimeStampUtil__sset_instance = (jp_v) => {
+  let v = ref(jp_v)
+    ignore(c_TimeStampUtil__clinit())
+    c_TimeStampUtil__sv_instance := v.contents
+    v.contents
+}
+and c_TimeStampUtil__clinit = () => {
+    if (c_TimeStampUtil__sinit.contents != 0.0) {
+      0.0
+    } else {
+      c_TimeStampUtil__sinit := 1.0
+      ignore(c_Object__clinit())
+      c_TimeStampUtil__sv_instance := c_TimeStampUtil__new_0()
+      0.0
+    }
+}
+and c_TimeStampUtil__initFields = (jp_this) => {
+  let this = ref(jp_this)
+    0.0
+}
+and c_TimeStampUtil__s_getInstance_0 = () => {
+    ignore(c_TimeStampUtil__clinit())
+    c_TimeStampUtil__sget_instance()
+}
+and c_TimeStampUtil__init_0 = (jp_this) => {
+  let this = ref(jp_this)
+  try {
+    ignore(c_Object__init_0(this.contents))
+    if (jexc.contents != 0.0) {
+      throw(JReturn(0.0))
+    }
+    ignore(c_TimeStampUtil__initFields(this.contents))
+    0.0
+  } catch {
+  | JReturn(jrv) => jrv
+  }
+}
+and c_TimeStampUtil__new_0 = () => {
+  let this = ref(0.0)
+  try {
+    ignore(c_TimeStampUtil__clinit())
+    this := jnew(jcid_TimeStampUtil, jsize_TimeStampUtil)
+    ignore(c_TimeStampUtil__init_0(this.contents))
+    if (jexc.contents != 0.0) {
+      throw(JReturn(0.0))
+    }
+    this.contents
+  } catch {
+  | JReturn(jrv) => jrv
+  }
+}
+and c_TimeStampUtil__m_getAsString_0 = (jp_this) => {
+  let this = ref(jp_this)
+  try {
+    ignore(jthrow(c_RuntimeException__new_0()))
+    if (jexc.contents != 0.0) {
+      throw(JReturn(0.0))
+    }
+    0.0
+  } catch {
+  | JReturn(jrv) => jrv
+  }
+}
+

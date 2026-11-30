@@ -1,0 +1,71 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.visual.transform
+// jclass ContextTransformer extends BasicTransformer
+let c_ContextTransformer__sinit = ref(0.0)
+and c_ContextTransformer__clinit = () => {
+    if (c_ContextTransformer__sinit.contents != 0.0) {
+      0.0
+    } else {
+      c_ContextTransformer__sinit := 1.0
+      ignore(c_BasicTransformer__clinit())
+      0.0
+    }
+}
+and c_ContextTransformer__initFields = (jp_this) => {
+  let this = ref(jp_this)
+    0.0
+}
+and c_ContextTransformer__init_2 = (jp_this, jp_p_abeClientInformation, jp_p_transformInfoInterface) => {
+  let this = ref(jp_this)
+  let p_abeClientInformation = ref(jp_p_abeClientInformation)
+  let p_transformInfoInterface = ref(jp_p_transformInfoInterface)
+  let l_abeClientInformation = ref(0.0)
+  let l_transformInfoInterface = ref(0.0)
+  try {
+    l_abeClientInformation := p_abeClientInformation.contents
+    l_transformInfoInterface := p_transformInfoInterface.contents
+    ignore(c_BasicTransformer__init_2(this.contents, l_abeClientInformation.contents, l_transformInfoInterface.contents))
+    if (jexc.contents != 0.0) {
+      throw(JReturn(0.0))
+    }
+    ignore(c_ContextTransformer__initFields(this.contents))
+    ignore(jm_setURIResolver_1__hO(this.contents, c_ContextUriResolver__new_1(jm_getURIResolver_0(this.contents))))
+    if (jexc.contents != 0.0) {
+      throw(JReturn(0.0))
+    }
+    0.0
+  } catch {
+  | JReturn(jrv) => jrv
+  }
+}
+and c_ContextTransformer__new_2 = (jp_p_abeClientInformation, jp_p_transformInfoInterface) => {
+  let p_abeClientInformation = ref(jp_p_abeClientInformation)
+  let p_transformInfoInterface = ref(jp_p_transformInfoInterface)
+  let this = ref(0.0)
+  try {
+    ignore(c_ContextTransformer__clinit())
+    this := jnew(jcid_ContextTransformer, jsize_ContextTransformer)
+    ignore(c_ContextTransformer__init_2(this.contents, p_abeClientInformation.contents, p_transformInfoInterface.contents))
+    if (jexc.contents != 0.0) {
+      throw(JReturn(0.0))
+    }
+    this.contents
+  } catch {
+  | JReturn(jrv) => jrv
+  }
+}
+

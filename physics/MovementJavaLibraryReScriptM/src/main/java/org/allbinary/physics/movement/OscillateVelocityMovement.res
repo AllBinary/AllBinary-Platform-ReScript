@@ -1,0 +1,107 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.physics.movement
+// jclass OscillateVelocityMovement extends BasicConstantVelocityMovement
+// jfield OscillateVelocityMovement oscillateMin oscillateMax oscillate oscillatePositive
+let c_OscillateVelocityMovement__sinit = ref(0.0)
+and c_OscillateVelocityMovement__clinit = () => {
+    if (c_OscillateVelocityMovement__sinit.contents != 0.0) {
+      0.0
+    } else {
+      c_OscillateVelocityMovement__sinit := 1.0
+      ignore(c_BasicConstantVelocityMovement__clinit())
+      0.0
+    }
+}
+and c_OscillateVelocityMovement__initFields = (jp_this) => {
+  let this = ref(jp_this)
+    0.0
+}
+and c_OscillateVelocityMovement__init_3 = (jp_this, jp_p_speedBasicDecimal, jp_p_oscillateMin, jp_p_oscillateMax) => {
+  let this = ref(jp_this)
+  let p_speedBasicDecimal = ref(jp_p_speedBasicDecimal)
+  let p_oscillateMin = ref(jp_p_oscillateMin)
+  let p_oscillateMax = ref(jp_p_oscillateMax)
+  let l_speedBasicDecimal = ref(0.0)
+  let l_oscillateMin = ref(0.0)
+  let l_oscillateMax = ref(0.0)
+  try {
+    l_speedBasicDecimal := p_speedBasicDecimal.contents
+    l_oscillateMin := p_oscillateMin.contents
+    l_oscillateMax := p_oscillateMax.contents
+    ignore(c_BasicConstantVelocityMovement__init_2(this.contents, l_speedBasicDecimal.contents, c_VelocityProperties__new_2(ji(jm_getUnscaled_0(l_speedBasicDecimal.contents)), ji(jm_getUnscaled_0(l_speedBasicDecimal.contents)))))
+    if (jexc.contents != 0.0) {
+      throw(JReturn(0.0))
+    }
+    ignore(c_OscillateVelocityMovement__initFields(this.contents))
+    ignore(c_OscillateVelocityMovement__uset_oscillateMin(this.contents, l_oscillateMin.contents))
+    ignore(c_OscillateVelocityMovement__uset_oscillateMax(this.contents, l_oscillateMax.contents))
+    0.0
+  } catch {
+  | JReturn(jrv) => jrv
+  }
+}
+and c_OscillateVelocityMovement__new_3 = (jp_p_speedBasicDecimal, jp_p_oscillateMin, jp_p_oscillateMax) => {
+  let p_speedBasicDecimal = ref(jp_p_speedBasicDecimal)
+  let p_oscillateMin = ref(jp_p_oscillateMin)
+  let p_oscillateMax = ref(jp_p_oscillateMax)
+  let this = ref(0.0)
+  try {
+    ignore(c_OscillateVelocityMovement__clinit())
+    this := jnew(jcid_OscillateVelocityMovement, jsize_OscillateVelocityMovement)
+    ignore(c_OscillateVelocityMovement__init_3(this.contents, p_speedBasicDecimal.contents, p_oscillateMin.contents, p_oscillateMax.contents))
+    if (jexc.contents != 0.0) {
+      throw(JReturn(0.0))
+    }
+    this.contents
+  } catch {
+  | JReturn(jrv) => jrv
+  }
+}
+and c_OscillateVelocityMovement__m_process_1__pO = (jp_this, jp_p_layer) => {
+  let this = ref(jp_this)
+  let p_layer = ref(jp_p_layer)
+  let l_layer = ref(0.0)
+  try {
+    l_layer := p_layer.contents
+    ignore(c_BasicConstantVelocityMovement__m_process_1__hO(this.contents, l_layer.contents))
+    if (jexc.contents != 0.0) {
+      throw(JReturn(0.0))
+    }
+    if (c_OscillateVelocityMovement__uget_oscillate(this.contents) < c_OscillateVelocityMovement__uget_oscillateMin(this.contents)) {
+      ignore(c_OscillateVelocityMovement__uset_oscillatePositive(this.contents, 1.0))
+    } else if (c_OscillateVelocityMovement__uget_oscillate(this.contents) > c_OscillateVelocityMovement__uget_oscillateMax(this.contents)) {
+      ignore(c_OscillateVelocityMovement__uset_oscillatePositive(this.contents, 0.0))
+    }
+    if (c_OscillateVelocityMovement__uget_oscillatePositive(this.contents) != 0.0) {
+      ignore(c_OscillateVelocityMovement__uset_oscillate(this.contents, ji((c_OscillateVelocityMovement__uget_oscillate(this.contents) +. 1.0))))
+      ignore(jm_addint_1__hI(jm_getVelocityXBasicDecimalP_0(jm_getVelocityProperties_0(this.contents)), 2000.0))
+      if (jexc.contents != 0.0) {
+        throw(JReturn(0.0))
+      }
+    } else {
+      ignore(c_OscillateVelocityMovement__uset_oscillate(this.contents, ji((c_OscillateVelocityMovement__uget_oscillate(this.contents) -. 1.0))))
+      ignore(jm_subtractint_1__hI(jm_getVelocityXBasicDecimalP_0(jm_getVelocityProperties_0(this.contents)), 2000.0))
+      if (jexc.contents != 0.0) {
+        throw(JReturn(0.0))
+      }
+    }
+    0.0
+  } catch {
+  | JReturn(jrv) => jrv
+  }
+}
+

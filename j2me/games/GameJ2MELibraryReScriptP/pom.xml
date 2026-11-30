@@ -1,0 +1,192 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>GameJ2MELibraryPOMReScript</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>GameJ2MELibraryPOMReScript</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+
+        <!--
+        NoGyroSensorLibrary
+
+        -->
+        <!--<module>../../android/AndroidUtilJavaLibraryReScriptM</module>-->
+
+        <module>../../../allbinary_src/security/SimpleCryptLibraryReScriptM</module>
+        <!--
+        <module>../../../../working_thirdpartyrescript/security/BouncyCastleDESJavaLibraryReScriptM</module>
+        <module>../../../../working_thirdpartyrescript/communication/XmlRpc/XmlRpcJavaLibraryReScriptM</module>
+        -->
+        <module>../../../allbinary_src/TokenizerJavaLibraryReScriptM</module>
+        <module>../../../allbinary_src/security/BasicSecurityJavaLibraryReScriptM</module>
+        <!--<module>../../../replace_these_stub_projects/security/YourCryptFileJavaLibraryReScriptM</module>-->
+        <module>../../../replace_these_stub_projects/security/YourSecurityJavaLibraryReScriptM</module>
+        <module>../../../replace_these_stub_projects/communication/YourXmlRpcJavaLibraryReScriptM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEOnlyJavaLibraryReScriptM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MECompatibilityJavaLibraryReScriptM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEJsInteropCompatibilityJavaLibraryReScriptM</module>
+
+        <module>../../DebugJavaLibraryReScriptM</module>             
+        <module>../../ResourceLibraryReScriptM</module>
+        <module>../../ResourceJ2MEJavaLibraryReScriptM</module>
+        <!--<module>../../AndroidResourceLibraryReScriptM</module>-->
+        <!--<module>../../../allbinary_src/hardware/AndroidSystemJavaLibraryReScriptM</module>-->
+
+        <module>../../../game/behavior/ArtificialIntelligenceLibraryReScriptM</module>
+
+        <module>../../media/graphics/PlatformNullImageJavaLibraryReScriptM</module>
+        <module>../../media/graphics/ImageCacheBaseJ2MEJavaLibraryReScriptM</module>
+        <module>../../media/graphics/ImageCacheJ2MEJavaLibraryReScriptM</module>
+        <module>../../../graphics/opengl/OpenGLJ2MENoneJavaLibraryReScriptM</module>
+        <module>../../../graphics/opengl/OpenGLNoneJavaLibraryReScriptM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOtherJavaLibraryReScriptM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOther2JavaLibraryReScriptM</module>
+        <module>../../../graphics/opengl/OpenGLESBaseJ2MEJavaLibraryReScriptM</module>
+
+        <module>../../media/graphics/animation/AnimationLibraryReScriptM</module>
+        <module>../../media/graphics/animation/RotationAnimationJavaLibraryReScriptM</module>
+
+        <module>../../games/GameInputLibraryReScriptM</module>
+
+        <module>../../games/GameScoresBaseJavaLibraryReScriptM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryReScriptM</module>
+
+        <module>../../statistics/ApplicationStatisticsHTMLLibraryReScriptM</module>
+        <!--
+        <module>../../games/GameConfigurationHTMLJavaLibraryReScriptM</module>
+        -->
+        <module>../../games/GameConfigurationJ2MEJavaLibraryReScriptM</module>   
+        <module>../../games/GameConfigurationJavaLibraryReScriptM</module>
+
+        <module>../../games/GameIntermissionLibraryReScriptM</module>
+
+        <module>../../GroupLibraryReScriptM</module>
+
+        <module>../../input/NoSensorJavaLibraryReScriptM</module>
+
+        <module>../../input/AllBinarySensorJavaLibraryReScriptM</module>
+
+        <module>../../input/platform/me/GameInputMEJavaLibraryReScriptM</module>
+        <module>../../input/platform/me/GameInputMEKeyOnlyJavaLibraryReScriptM</module>
+        <module>../../input/platform/me/GameInputMEMotionJavaLibraryReScriptM</module>
+        <module>../../input/platform/pc/GameInputPCBaseJavaLibraryReScriptM</module>
+        <module>../../input/platform/pc/GameInputPCJavaLibraryReScriptM</module>
+        <module>../../input/platform/pc/GameInputPCKeyOnlyJavaLibraryReScriptM</module>
+        <module>../../input/platform/pc/GameInputPCMotionJavaLibraryReScriptM</module>
+        <module>../../input/platform/pc/GameInputSwtJavaLibraryReScriptM</module>
+
+        <module>../../input/AllBinaryGyroSensorJavaLibraryReScriptM</module>
+        <module>../../input/MotionGestureJavaLibraryReScriptM</module>
+        
+        <module>../../input/MotionGestureBaseJavaLibraryReScriptM</module>
+
+        <module>../../games/GameInputPersistanceLibraryReScriptM</module>
+        <module>../../games/GameInputNoPersistanceLibraryReScriptM</module>
+        
+        <module>../../lib/VectorThreeDimensionalLibraryReScriptM</module>
+        <module>../../input/AllBinaryAccelerometerSensorJavaLibraryReScriptM</module>
+        <module>../../input/NoGyroSensorJavaLibraryReScriptM</module>
+        <module>../../input/JSEGyroSensorJavaLibraryReScriptM</module>
+        <!--
+        <module>../../input/android/</module>
+        <module>../../input/platform/android/GameInputAndroidBaseJavaLibraryReScriptM</module>
+        -->
+
+        <module>../../media/sound/BasicPlayerJavaLibraryReScriptM</module>
+        <module>../../media/sound/BasicPlayerMIDP2JavaLibraryReScriptM</module>
+        <module>../../media/sound/NoPlayerJavaLibraryReScriptM</module>
+        <module>../../media/sound/SoundJ2MELibraryReScriptM</module>
+
+        <module>../../media/motion/AllBinaryVibrationJavaLibraryReScriptM</module>
+        <module>../../media/motion/NoVibrateJavaLibraryReScriptM</module>
+        <!--<module>../../media/motion/VibrateAndroidJavaLibraryReScriptM</module>-->
+
+        <module>../../media/graphics/NullCustomUIJavaLibraryReScriptM</module>
+        <module>../../media/graphics/NullCustomUIBaseJavaLibraryReScriptM</module>
+
+        <module>../../media/graphics/FormValidationJavaLibraryReScriptM</module>
+        
+        <module>../../media/graphics/FormJavaLibraryReScriptM</module>
+        <module>../../media/graphics/FormBaseJavaLibraryReScriptM</module>
+        <!--
+        <module>../../media/graphics/FormJMEJavaLibraryReScriptM</module>
+        -->
+        <module>../../../j2me/media/graphics/FormJMEJavaLibraryReScriptM</module>
+
+        <module>../../media/graphics/animation/AnimationResourceJavaLibraryReScriptM</module>
+        <module>../../media/graphics/animation/TransitionAnimationJavaLibraryReScriptM</module>
+        <module>../../media/graphics/animation/NoTransitionAnimationJavaLibraryReScriptM</module>
+        <!--
+        AndroidTransitionAnimationJavaLibraryM
+        -->
+        <module>../../media/graphics/animation/GameAnimationJavaLibraryReScriptM</module>
+        <module>../../games/GameResourceJavaLibraryReScriptM</module>
+        <module>../../games/GameSoundsJavaLibraryReScriptM</module>
+
+        <module>../../input/TouchInputLibraryReScriptP</module>
+
+        <module>../../media/MediaDataReScriptM</module>
+        <module>../../media/sound/NotDeviceSpecificNoMediaMIDP1LibraryReScriptM</module>
+
+        <module>../../../allbinary_src/content/ContentNoneJavaLibraryReScriptM</module>
+        <!--<module>../../../allbinary_src/content/ContentAndroidJavaLibraryReScriptM</module>-->
+
+        <module>../../games/GameConfigurationFormJavaLibraryReScriptM</module>
+
+        <module>../../FullScreenNoneJavaLibraryReScriptM</module>
+        <!--
+        <module>../../FullScreenJavaLibraryReScriptM</module>
+        -->
+
+        <module>../../../physics/VelocityLibraryReScriptM</module>
+
+        <module>../../games/weapon/SoundsBasicWeaponsJavaLibraryReScriptM</module>
+
+        <module>../../lib/TrigJ2MELibraryReScriptM</module>
+
+        <module>../../media/graphics/geography/map/LayerPlacementLibraryReScriptM</module>
+        <module>../../media/graphics/layer/AllBinaryLayerJavaLibraryReScriptM</module>
+
+        <module>../../ScreenCaptureNoneJavaLibraryReScriptM</module>
+        
+        <module>../licensing/GameLicensingNullJavaLibraryReScriptM</module>
+        
+        <module>../../business/advertisement/AllBinaryAdvertisementClientJavaLibraryReScriptM</module>
+        <module>../../business/advertisement/AdvertisementClientNoneJavaLibraryReScriptM</module>
+
+        <module>../GameNotificationJavaLibraryReScriptM</module>
+
+        <module>../../../graphics/opengl/NoSWTJavaLibraryReScriptM</module>
+        <module>../../../graphics/opengl/SWTWithoutJOGLJavaLibraryReScriptM</module>
+        <module>../SWTJavaLibraryReScriptM</module>
+        <module>../GameJ2MELibraryReScriptM</module>
+        
+        <!--
+        <module>../GameJ2MEOptionalLibraryPOReScriptM</module>
+        -->
+    
+    </modules>
+
+</project>
+
