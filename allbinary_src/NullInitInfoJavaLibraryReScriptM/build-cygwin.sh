@@ -7,11 +7,15 @@
 # dispatchers and field accessors, and stubs for classes of dependencies Maven does not add, which are reported). The
 # generator reports missing classes and unresolved members; then the ReScript compiler (bsc of npm rescript 12) compiles
 # the module to JavaScript: a syntax error, an unknown value (an undefined function or variable), a call with another
-# argument count or a type error fails it. node then runs the JavaScript: the runtime setup and every static initializer,
-# then "ReScript program initialized" (a JavaScript exception or a timeout fails the module).
+# argument count or a type error fails it.
+# Tier 3 (WAT / Zsh precedent; FreeBASIC, GNU Awk, Cyber and Scopes before them): the program is generated with -clinits
+# and node runs it with run_clinits.mjs (under 4 GB): the runtime setup, the String literals and the static initializer of
+# every class; a Java exception one leaves is reported ("left exception E (reset)") and reset; a JavaScript exception, a
+# System.exit, a timeout or a missing "ReScript static initializers run: N (K left an exception)" line fails the module.
 # This project's sources are written to <output>/src.
 # Arguments: source_dir output_dir object_dir dependency_dir runtime_dir compiler "flags" artifactId fail_on_error
-# compiler: node.exe (bsc is <node folder>/node_modules/rescript/cli/bsc.js); flags: the run's timeout in seconds
+# compiler: node.exe (bsc is <node folder>/node_modules/rescript/cli/bsc.js); flags: the run's timeout in seconds (at
+# least 300, as WAT)
 
 set -uo pipefail
 
@@ -28,7 +32,9 @@ read -r -a compiler_flags <<< "$7"
 artifact="$8"
 fail_on_error="${9:-true}"
 run_seconds="${compiler_flags[0]:-120}"
+[ "$run_seconds" -lt 300 ] 2>/dev/null && run_seconds=300
 node_folder="$(dirname "$compiler")"
+runner="G:/mnt/bc/mydev/work/allbinary_src/JavaAsXmlToLanguageLibraryM/planned_language_build/rescript/run_clinits.mjs"
 bsc="$(cygpath -m "$node_folder/node_modules/rescript/cli/bsc.js")"
 node_path="$(cygpath -m "$node_folder/node_modules/rescript/node_modules")"
 generator="G:/mnt/bc/mydev/work/allbinary_src/JavaAsXmlToLanguageLibraryM/src/main/java/org/allbinary/converter/rescript/ReScriptProgramGenerator.java"
@@ -107,7 +113,7 @@ short_tree="$(mktemp -d /tmp/resXXXXXX)"
 trap 'rm -rf "$short_tree"' EXIT
 cp -R "$tree/." "$short_tree/"
 cd "$short_tree" || exit 1
-generated="$(java "$generator" . jprogram.res)" || { echo "$generated"; exit 1; }
+generated="$(java -Xmx2g "$generator" . jprogram.res -clinits)" || { echo "$generated"; exit 1; }
 echo "$generated" | grep -v '^ReScript program: same name' | head -100
 # The classes the program has, so an optional dependency adder adds only classes no file defines
 grep -h -o -E "^// j(class|interface) [A-Za-z0-9_\$]+" -r --include='*.res' . | sed 's/^.* //' | sort -u > "$object_dir/defined.txt"
@@ -116,7 +122,7 @@ cp jprogram.res "$object_dir/"
 errors=0
 # A class no file of the program defines (an optional dependency of a dependency or a Java library class the runtime
 # does not have) or a member or virtual method no class of the program has: the module fails
-findings="$(echo "$generated" | grep -c -E '^ReScript (missing class|unresolved):')"
+findings="$(echo "$generated" | grep -c -E '^ReScript (missing class|unresolved|duplicate function):')"
 errors=$((errors + findings))
 # The compile: bsc type checks the whole module (warnings off, every error fails)
 bsc_output="$("$compiler" "$bsc" -w -a jprogram.res 2>bsc.err > jprogram.js; echo "bsc exit $?")"
@@ -128,11 +134,17 @@ if [ "$bsc_status" != "0" ] || [ ! -s jprogram.js ]; then
     status="not run"
 else
     cp jprogram.js "$object_dir/"
-    # The run (stdin closed): the runtime setup, the String literals and every static initializer
-    output="$(NODE_PATH="$node_path" timeout "$run_seconds" "$compiler" jprogram.js < /dev/null 2>&1)"
+    # Tier 3: the run (stdin closed, node under 4 GB): the runtime setup, the String literals and every static initializer
+    # (run_clinits.mjs calls jr_runClinits). The output goes to a file first; all of it is shown (the reset lines and the
+    # count line)
+    NODE_PATH="$node_path" timeout "$run_seconds" "$compiler" --max-old-space-size=3000 "$runner" "$(cygpath -m "$short_tree/jprogram.js")" < /dev/null > run_clinits.out 2>&1
     status=$?
-    echo "$output" | head -60
-    if [ "$status" != "0" ] || ! echo "$output" | grep -q "^ReScript program initialized"; then
+    cat run_clinits.out
+    if [ "$status" != "0" ]; then
+        echo "ReScript static initializer run failed: exit $status"
+        errors=$((errors + 1))
+    elif ! grep -q -E '^ReScript static initializers run: [0-9]+ \([0-9]+ left an exception\)' run_clinits.out; then
+        echo "ReScript static initializer run failed: no count line"
         errors=$((errors + 1))
     fi
 fi
