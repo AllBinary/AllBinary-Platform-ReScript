@@ -92,6 +92,229 @@
             <optional>true</optional>
         </dependency>
         
+        <!-- C3: ABCustomGaugeItem of NullCustomUIPreJavaLibraryReScript is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NullCustomUIPreJavaLibraryReScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to NullCustomUIPreJavaLibraryReScript) of GameConfigurationJavaLibraryReScript is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameConfigurationJavaLibraryReScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to NullCustomUIPreJavaLibraryReScript) of ApplicationStatisticsJ2MELibraryReScript is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>ApplicationStatisticsJ2MELibraryReScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to NullCustomUIPreJavaLibraryReScript) of NoHardwareJavaLibraryReScript is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NoHardwareJavaLibraryReScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to NullCustomUIPreJavaLibraryReScript) of TempJavaLibraryReScript is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>TempJavaLibraryReScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to NullCustomUIPreJavaLibraryReScript) of OpenGLESBaseJavaLibraryReScript is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>OpenGLESBaseJavaLibraryReScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to NullCustomUIPreJavaLibraryReScript) of NoSystemJavaLibraryReScript is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NoSystemJavaLibraryReScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to NullCustomUIPreJavaLibraryReScript) of J2MEForJ2MEJavaLibraryReScript is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>J2MEForJ2MEJavaLibraryReScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to NullCustomUIPreJavaLibraryReScript) of ThreadJ2MELibraryReScript is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>ThreadJ2MELibraryReScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to NullCustomUIPreJavaLibraryReScript) of TouchJ2MENoneJavaLibraryReScript is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>TouchJ2MENoneJavaLibraryReScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to NullCustomUIPreJavaLibraryReScript) of GameConfigurationJ2MEJavaLibraryReScript is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameConfigurationJ2MEJavaLibraryReScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to NullCustomUIPreJavaLibraryReScript) of J2MEOnlyJavaLibraryReScript is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>J2MEOnlyJavaLibraryReScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to NullCustomUIPreJavaLibraryReScript) of OpenGLNoneJavaLibraryReScript is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>OpenGLNoneJavaLibraryReScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to GameConfigurationJavaLibraryReScript) of TempBaseJavaLibraryReScript is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>TempBaseJavaLibraryReScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to ApplicationStatisticsJ2MELibraryReScript) of LogJ2MEJavaLibraryReScript is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>LogJ2MEJavaLibraryReScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to ApplicationStatisticsJ2MELibraryReScript) of BaseMathLibraryReScript is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>BaseMathLibraryReScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: AccelerometerSensorFactory of NoGyroSensorJavaLibraryReScript is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NoGyroSensorJavaLibraryReScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to NoGyroSensorJavaLibraryReScript) of OpenGLNoneOtherJavaLibraryReScript is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>OpenGLNoneOtherJavaLibraryReScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to NoGyroSensorJavaLibraryReScript) of ImageCacheJ2MEJavaLibraryReScript is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>ImageCacheJ2MEJavaLibraryReScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to NoGyroSensorJavaLibraryReScript) of GameResourceNoneJavaLibraryReScript is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary.game</groupId>
+            <artifactId>GameResourceNoneJavaLibraryReScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to NoGyroSensorJavaLibraryReScript) of PCResourceLibraryReScript is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>PCResourceLibraryReScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: (added to PCResourceLibraryReScript) of J2MEUtilJavaLibraryReScript is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>J2MEUtilJavaLibraryReScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: ItemColorFactory of J2MEWindowingJavaLibraryReScript is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>J2MEWindowingJavaLibraryReScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- C3: OpenGLESGraphicsCompositeFactory of J2SEForJ2MEJavaLibraryReScript is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>J2SEForJ2MEJavaLibraryReScript</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- ReScript integration s1 (from the F* integration pom) (from the Icon integration pom) (from the Mach integration pom) (from the Lobster integration pom) (from the C3 integration pom, C3 s2) (from the Teal With pom, Teal s4): Player of microemu-midp-for-polyglotReScript 2.0.4 is used by a dependency (an optional dependency of a dependency is not transitive, and the C3 module of a project compiles every file of its dependencies; not the multiplayer AllBinaryGameClientBase Player) -->
+        <dependency>
+            <groupId>org.microemu</groupId>
+            <artifactId>microemu-midp-for-polyglotReScript</artifactId>
+            <version>2.0.4</version>
+            <optional>true</optional>
+        </dependency>
     </dependencies>
 
     <!-- Planned language build: PlannedLanguagePomBuildUpdater -->

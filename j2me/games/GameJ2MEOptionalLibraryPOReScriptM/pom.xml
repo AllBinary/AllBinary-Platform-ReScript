@@ -63,7 +63,7 @@
         <module>../../../../workrescript/j2me/media/graphics/FormJSEJavaLibraryReScriptM</module>
         -->
 
-        <!--<module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryReScriptM</module>-->
+        <module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryReScriptM</module>
 <!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibraryReScriptM</module>-->
         <!--<module>../../media/sound/MediaMIDP2ForHTMLJavaLibraryReScriptM</module>-->
 
