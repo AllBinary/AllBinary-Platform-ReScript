@@ -64,7 +64,7 @@ and c_UniformTextureOpenGLProcessor__new_2 = (jp_p_shaderComposite, jp_p_handleI
   | JReturn(jrv) => jrv
   }
 }
-and c_UniformTextureOpenGLProcessor__m_process_3__pOOI = (jp_this, jp_p_gl, jp_p_unused, jp_p_index) => {
+and c_UniformTextureOpenGLProcessor__m_process_3__pOOI__xGL10_Any_int = (jp_this, jp_p_gl, jp_p_unused, jp_p_index) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let p_unused = ref(jp_p_unused)

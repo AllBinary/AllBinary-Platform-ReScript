@@ -84,7 +84,7 @@ and c_HighScores__new_3 = (jp_p_name, jp_p_heading, jp_p_columnTwoHeading) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_HighScores__m_setList_1__pO = (jp_this, jp_p_orderedHighScoresList) => {
+and c_HighScores__m_setList_1__pO__xBasicArrayList = (jp_this, jp_p_orderedHighScoresList) => {
   let this = ref(jp_this)
   let p_orderedHighScoresList = ref(jp_p_orderedHighScoresList)
   let l_orderedHighScoresList = ref(0.0)
@@ -104,13 +104,13 @@ and c_HighScores__m_getTotal_0 = (jp_this) => {
   let this = ref(jp_this)
     jm_size_0(jm_getList_0(this.contents))
 }
-and c_HighScores__m_addHighScore_1__pO = (jp_this, jp_p_newHighScore) => {
+and c_HighScores__m_addHighScore_1__pO__xHighScore = (jp_this, jp_p_newHighScore) => {
   let this = ref(jp_this)
   let p_newHighScore = ref(jp_p_newHighScore)
   let l_newHighScore = ref(0.0)
   try {
     l_newHighScore := p_newHighScore.contents
-    ignore(jm_add_1__hO(c_HighScores__uget_orderedHighScoresList(this.contents), l_newHighScore.contents))
+    ignore(jm_add_1__hO__xHighScore(c_HighScores__uget_orderedHighScoresList(this.contents), l_newHighScore.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -131,7 +131,7 @@ and c_HighScores__m_getColumnTwoHeading_0 = (jp_this) => {
   let this = ref(jp_this)
     c_HighScores__uget_columnTwoHeading(this.contents)
 }
-and c_HighScores__m_isBestScore_1__pO = (jp_this, jp_p_newHighScore) => {
+and c_HighScores__m_isBestScore_1__pO__xHighScore = (jp_this, jp_p_newHighScore) => {
   let this = ref(jp_this)
   let p_newHighScore = ref(jp_p_newHighScore)
   let l_newHighScore = ref(0.0)

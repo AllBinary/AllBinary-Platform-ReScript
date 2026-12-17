@@ -80,7 +80,7 @@ and c_CamelCaseUtil__s_getInstance_0 = () => {
     ignore(c_CamelCaseUtil__clinit())
     c_CamelCaseUtil__sget_instance()
 }
-and c_CamelCaseUtil__m_getAsCamelCase_2__pSO = (jp_this, jp_p_string, jp_p_stringBuilder) => {
+and c_CamelCaseUtil__m_getAsCamelCase_2__pSO__xString_StringMaker = (jp_this, jp_p_string, jp_p_stringBuilder) => {
   let this = ref(jp_this)
   let p_string = ref(jp_p_string)
   let p_stringBuilder = ref(jp_p_stringBuilder)
@@ -92,7 +92,7 @@ and c_CamelCaseUtil__m_getAsCamelCase_2__pSO = (jp_this, jp_p_string, jp_p_strin
   let l_size = ref(0.0)
   let l_word = ref(0.0)
   let l_i = ref(0.0)
-  let jfirst_N68086 = ref(0.0)
+  let jfirst_N69269 = ref(0.0)
   try {
     l_string := p_string.contents
     l_stringBuilder := p_stringBuilder.contents
@@ -112,7 +112,7 @@ and c_CamelCaseUtil__m_getAsCamelCase_2__pSO = (jp_this, jp_p_string, jp_p_strin
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_getTokensFromString_2__hSO(l_tokenizer.contents, l_string.contents, l_list.contents))
+    ignore(jm_getTokensFromString_2__hSO__xString_BasicArrayList(l_tokenizer.contents, l_string.contents, l_list.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -122,11 +122,11 @@ and c_CamelCaseUtil__m_getAsCamelCase_2__pSO = (jp_this, jp_p_string, jp_p_strin
     }
     l_word := 0.0
     l_i := 0.0
-    jfirst_N68086 := 1.0
-    if !((jfirst_N68086.contents != 0.0)) {
+    jfirst_N69269 := 1.0
+    if !((jfirst_N69269.contents != 0.0)) {
       l_i := ji((l_i.contents +. 1.0))
     }
-    jfirst_N68086 := 0.0
+    jfirst_N69269 := 0.0
     try {
       while !(!((l_i.contents < l_size.contents))) {
           l_word := jm_get_1__hI(l_list.contents, l_i.contents)
@@ -141,10 +141,10 @@ and c_CamelCaseUtil__m_getAsCamelCase_2__pSO = (jp_this, jp_p_string, jp_p_strin
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N68086.contents != 0.0)) {
+        if !((jfirst_N69269.contents != 0.0)) {
           l_i := ji((l_i.contents +. 1.0))
         }
-        jfirst_N68086 := 0.0
+        jfirst_N69269 := 0.0
       }
     } catch {
     | JBreak => ()

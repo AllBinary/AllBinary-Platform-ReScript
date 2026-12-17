@@ -531,7 +531,7 @@ and c_GameMidlet__m_startApp_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GameMidlet__m_commandAction_2__pOO = (jp_this, jp_p_command, jp_p_displayable) => {
+and c_GameMidlet__m_commandAction_2__pOO__xCommand_Displayable = (jp_this, jp_p_command, jp_p_displayable) => {
   let this = ref(jp_this)
   let p_command = ref(jp_p_command)
   let p_displayable = ref(jp_p_displayable)
@@ -594,7 +594,7 @@ and c_GameMidlet__m_commandAction_2__pOO = (jp_this, jp_p_command, jp_p_displaya
           l_gameCanvasRunnableInterface := l_allbinaryGameCanvasRunnableInterface.contents
           if (l_command.contents == jgetf_SHOW_GAME_CANVAS(l_gameCommandsFactory.contents)) {
             if ((jm_getCurrent_0(jm_getDisplay_0(this.contents)) != l_gameCanvasRunnableInterface.contents) && (jm_getType_0(l_allbinaryGameCanvasRunnableInterface.contents) != jm_getType_0(c_NullGameCanvasRunnable__sget_NULL_GAME_CANVAS_RUNNABLE()))) {
-              ignore(jm_setDisplay_1__hO(this.contents, l_gameCanvasRunnableInterface.contents))
+              ignore(jm_setDisplay_1__hO__xDisplayable(this.contents, l_gameCanvasRunnableInterface.contents))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
@@ -609,7 +609,7 @@ and c_GameMidlet__m_commandAction_2__pOO = (jp_this, jp_p_command, jp_p_displaya
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_setDisplay_1__hO(this.contents, l_gameCanvasRunnableInterface.contents))
+            ignore(jm_setDisplay_1__hO__xDisplayable(this.contents, l_gameCanvasRunnableInterface.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -624,7 +624,7 @@ and c_GameMidlet__m_commandAction_2__pOO = (jp_this, jp_p_command, jp_p_displaya
                 throw(JBreak)
               }
             }
-            ignore(jm_fireEvent_1__hO(c_GameMidletEventHandler__s_getInstance_0(), c_DemoGameMidletEvent__new_2(this.contents, jgetf_NONE(c_DemoGameMidletStateFactory__s_getInstance_0()))))
+            ignore(jm_fireEvent_1__hO__xDemoGameMidletEvent(c_GameMidletEventHandler__s_getInstance_0(), c_DemoGameMidletEvent__new_2(this.contents, jgetf_NONE(c_DemoGameMidletStateFactory__s_getInstance_0()))))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -677,8 +677,8 @@ and c_GameMidlet__m_commandAction_2__pOO = (jp_this, jp_p_command, jp_p_displaya
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            if ((jm_size_0(l_list.contents) > 0.0) && (jnot(jm_isPurchased_1__hO(l_inApplicationPurchaseFactory.contents, l_lockableFeature.contents)) != 0.0)) {
-              ignore(jm_purchase_1__hO(l_inApplicationPurchaseFactory.contents, l_lockableFeature.contents))
+            if ((jm_size_0(l_list.contents) > 0.0) && (jnot(jm_isPurchased_1__hO__xLockableFeature(l_inApplicationPurchaseFactory.contents, l_lockableFeature.contents)) != 0.0)) {
+              ignore(jm_purchase_1__hO__xLockableFeature(l_inApplicationPurchaseFactory.contents, l_lockableFeature.contents))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
@@ -725,7 +725,7 @@ and c_GameMidlet__m_commandAction_2__pOO = (jp_this, jp_p_command, jp_p_displaya
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_setDisplay_1__hO(this.contents, l_displayable.contents))
+            ignore(jm_setDisplay_1__hO__xDisplayable(this.contents, l_displayable.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -739,7 +739,7 @@ and c_GameMidlet__m_commandAction_2__pOO = (jp_this, jp_p_command, jp_p_displaya
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_setDisplay_1__hO(this.contents, l_displayable.contents))
+            ignore(jm_setDisplay_1__hO__xDisplayable(this.contents, l_displayable.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -782,7 +782,7 @@ and c_GameMidlet__m_commandAction_2__pOO = (jp_this, jp_p_command, jp_p_displaya
           } else if (l_command.contents == jgetf_DEFAULT_OPTIONS(l_gameCommandsFactory.contents)) {
             l_tempDisplayable := l_displayable.contents
             if (jisa(jclass(l_tempDisplayable.contents), jcid_GameOptionsForm) != 0.0) {
-              ignore(jm_setDefault_1__hO(c_GameFeatureFormUtil__s_getInstance_0(), l_tempDisplayable.contents))
+              ignore(jm_setDefault_1__hO__xCommandForm(c_GameFeatureFormUtil__s_getInstance_0(), l_tempDisplayable.contents))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
@@ -800,11 +800,11 @@ and c_GameMidlet__m_commandAction_2__pOO = (jp_this, jp_p_command, jp_p_displaya
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-          } else if (jm_isHighScoreCommand_1__hO(c_HighScoreCommandsFactory__s_getInstance_0(), l_command.contents) != 0.0) {
+          } else if (jm_isHighScoreCommand_1__hO__xCommand(c_HighScoreCommandsFactory__s_getInstance_0(), l_command.contents) != 0.0) {
             l_tempDisplayable := l_displayable.contents
             if (jisa(jclass(l_tempDisplayable.contents), jcid_HighScoresCanvas) != 0.0) {
               l_highScoresCanvas := l_tempDisplayable.contents
-              ignore(jm_updateCommand_1__hO(l_highScoresCanvas.contents, l_command.contents))
+              ignore(jm_updateCommand_1__hO__xCommand(l_highScoresCanvas.contents, l_command.contents))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
@@ -873,7 +873,7 @@ and c_GameMidlet__m_commandAction_2__pOO = (jp_this, jp_p_command, jp_p_displaya
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_setItemStateListener_1__hO(l_inGameOptionsForm.contents, l_allbinaryGameCanvasRunnableInterface.contents))
+            ignore(jm_setItemStateListener_1__hO__xGameCanvasRunnableInterface(l_inGameOptionsForm.contents, l_allbinaryGameCanvasRunnableInterface.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -886,7 +886,7 @@ and c_GameMidlet__m_commandAction_2__pOO = (jp_this, jp_p_command, jp_p_displaya
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_setDefault_1__hO(c_GameFeatureFormUtil__s_getInstance_0(), l_inGameOptionsForm.contents))
+            ignore(jm_setDefault_1__hO__xInGameOptionsForm(c_GameFeatureFormUtil__s_getInstance_0(), l_inGameOptionsForm.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -988,7 +988,7 @@ and c_GameMidlet__m_commandAction_2__pOO = (jp_this, jp_p_command, jp_p_displaya
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
-              ignore(jm_setLoadGameForm_1__hO(this.contents, c_LoadGameForm__new_4(this.contents, jr_str(jr_lit("jls_9581069e571f2eb1")), jm_getBackgroundBasicColor_0(l_layerManager.contents), jm_getForegroundBasicColor_0(l_layerManager.contents))))
+              ignore(jm_setLoadGameForm_1__hO__xLoadGameForm(this.contents, c_LoadGameForm__new_4(this.contents, jr_str(jr_lit("jls_9581069e571f2eb1")), jm_getBackgroundBasicColor_0(l_layerManager.contents), jm_getForegroundBasicColor_0(l_layerManager.contents))))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
@@ -1208,7 +1208,7 @@ and c_GameMidlet__m_updateFullScreen_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GameMidlet__m_onEvent_1__pO = (jp_this, jp_p_eventObject) => {
+and c_GameMidlet__m_onEvent_1__pO__xAllBinaryEventObject = (jp_this, jp_p_eventObject) => {
   let this = ref(jp_this)
   let p_eventObject = ref(jp_p_eventObject)
   let l_eventObject = ref(0.0)
@@ -1357,7 +1357,7 @@ and c_GameMidlet__m_getGameCanvasRunnableInterface_0 = (jp_this) => {
   let this = ref(jp_this)
     c_GameMidlet__uget_allbinaryGameCanvasRunnableInterface(this.contents)
 }
-and c_GameMidlet__m_setGameCanvasRunnableInterface_1__pO = (jp_this, jp_p_gameCanvasRunnableInterface) => {
+and c_GameMidlet__m_setGameCanvasRunnableInterface_1__pO__xGameCanvasRunnableInterface = (jp_this, jp_p_gameCanvasRunnableInterface) => {
   let this = ref(jp_this)
   let p_gameCanvasRunnableInterface = ref(jp_p_gameCanvasRunnableInterface)
   let l_gameCanvasRunnableInterface = ref(0.0)
@@ -1438,12 +1438,12 @@ and c_GameMidlet__m_getCurrentStateHashtable_0 = (jp_this) => {
       }
       l_key := 0.0
       try {
-        while (jm_hasMoreElements_1__hO(c_GameMidlet__uget_enumerationUtil(this.contents), l_enumeration.contents) != 0.0) {
-            l_key := jm_nextElement_1__hO(c_GameMidlet__uget_enumerationUtil(this.contents), l_enumeration.contents)
+        while (jm_hasMoreElements_1__hO__xEnumeration(c_GameMidlet__uget_enumerationUtil(this.contents), l_enumeration.contents) != 0.0) {
+            l_key := jm_nextElement_1__hO__xEnumeration(c_GameMidlet__uget_enumerationUtil(this.contents), l_enumeration.contents)
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_put_2__hOU(l_hashtable.contents, l_key.contents, jm_get_1__hO(l_currentHashtable.contents, l_key.contents)))
+            ignore(jm_put_2__hOU(l_hashtable.contents, l_key.contents, jm_get_1__hO__xAny(l_currentHashtable.contents, l_key.contents)))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -1460,7 +1460,7 @@ and c_GameMidlet__m_getCurrentStateHashtable_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GameMidlet__m_setLoadGameForm_1__pO = (jp_this, jp_p_loadGameForm) => {
+and c_GameMidlet__m_setLoadGameForm_1__pO__xLoadGameForm = (jp_this, jp_p_loadGameForm) => {
   let this = ref(jp_this)
   let p_loadGameForm = ref(jp_p_loadGameForm)
   let l_loadGameForm = ref(0.0)

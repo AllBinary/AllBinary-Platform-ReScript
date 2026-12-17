@@ -85,7 +85,7 @@ and c_MirrorImageUtil__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MirrorImageUtil__m_getImage_3__pOZZ = (jp_this, jp_p_bufferedImage, jp_p_verticle, jp_p_horizontal) => {
+and c_MirrorImageUtil__m_getImage_3__pOZZ__xBufferedImage_boolean_boolean = (jp_this, jp_p_bufferedImage, jp_p_verticle, jp_p_horizontal) => {
   let this = ref(jp_this)
   let p_bufferedImage = ref(jp_p_bufferedImage)
   let p_verticle = ref(jp_p_verticle)
@@ -162,7 +162,7 @@ and c_MirrorImageUtil__m_getImage_3__pOZZ = (jp_this, jp_p_bufferedImage, jp_p_v
   | JReturn(jrv) => jrv
   }
 }
-and c_MirrorImageUtil__m_getImages_3__pOZZ = (jp_this, jp_p_bufferedImage, jp_p_verticle, jp_p_horizontal) => {
+and c_MirrorImageUtil__m_getImages_3__pOZZ__xBufferedImage_boolean_boolean = (jp_this, jp_p_bufferedImage, jp_p_verticle, jp_p_horizontal) => {
   let this = ref(jp_this)
   let p_bufferedImage = ref(jp_p_bufferedImage)
   let p_verticle = ref(jp_p_verticle)

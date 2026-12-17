@@ -64,7 +64,7 @@ and c_PlayerTopViewCharacterBehavior__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_PlayerTopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO = (jp_this, jp_p_layer, jp_p_direction, jp_p_x, jp_p_y, jp_p_geographicMapInterfaceArray, jp_p_geographicMapCellPosition) => {
+and c_PlayerTopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO__xAllBinaryLayer_Direction_int_int_BasicGeographicMapA_GeographicMapCellPosition = (jp_this, jp_p_layer, jp_p_direction, jp_p_x, jp_p_y, jp_p_geographicMapInterfaceArray, jp_p_geographicMapCellPosition) => {
   let this = ref(jp_this)
   let p_layer = ref(jp_p_layer)
   let p_direction = ref(jp_p_direction)
@@ -85,7 +85,7 @@ and c_PlayerTopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO = (jp_this, jp_p
     l_y := p_y.contents
     l_geographicMapInterfaceArray := p_geographicMapInterfaceArray.contents
     l_geographicMapCellPosition := p_geographicMapCellPosition.contents
-    ignore(jm_fireEvent_1__hU(c_TrackingEventHandler__s_getInstance_0(), jm_getNextInstance_1__hO(c_TrackingEventCircularStaticPool__s_getInstance_0(), l_layer.contents)))
+    ignore(jm_fireEvent_1__hU(c_TrackingEventHandler__s_getInstance_0(), jm_getNextInstance_1__hO__xAllBinaryLayer(c_TrackingEventCircularStaticPool__s_getInstance_0(), l_layer.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -94,7 +94,7 @@ and c_PlayerTopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO = (jp_this, jp_p
   | JReturn(jrv) => jrv
   }
 }
-and c_PlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII = (jp_this, jp_p_layer, jp_p_geographicMapInterfaceArray, jp_p_x, jp_p_y) => {
+and c_PlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII__xAllBinaryLayer_BasicGeographicMapA_int_int = (jp_this, jp_p_layer, jp_p_geographicMapInterfaceArray, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_layer = ref(jp_p_layer)
   let p_geographicMapInterfaceArray = ref(jp_p_geographicMapInterfaceArray)
@@ -114,7 +114,7 @@ and c_PlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII = (jp_this, jp_p_la
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setPosition_3__hAII(l_basicGeographicMapUtil.contents, l_geographicMapInterfaceArray.contents, l_x.contents, l_y.contents))
+    ignore(jm_setPosition_3__hAII__xBasicGeographicMapA_int_int(l_basicGeographicMapUtil.contents, l_geographicMapInterfaceArray.contents, l_x.contents, l_y.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -123,7 +123,7 @@ and c_PlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII = (jp_this, jp_p_la
   | JReturn(jrv) => jrv
   }
 }
-and c_PlayerTopViewCharacterBehavior__m_moveIfOnScreen_3__pOII = (jp_this, jp_p_layer, jp_p_ax, jp_p_ay) => {
+and c_PlayerTopViewCharacterBehavior__m_moveIfOnScreen_3__pOII__xAllBinaryLayer_int_int = (jp_this, jp_p_layer, jp_p_ax, jp_p_ay) => {
   let this = ref(jp_this)
   let p_layer = ref(jp_p_layer)
   let p_ax = ref(jp_p_ax)
@@ -136,7 +136,7 @@ and c_PlayerTopViewCharacterBehavior__m_moveIfOnScreen_3__pOII = (jp_this, jp_p_
     l_ay := p_ay.contents
     0.0
 }
-and c_PlayerTopViewCharacterBehavior__m_isTiledLayerMoveable_3__pOII = (jp_this, jp_p_terrainTiledLayer, jp_p_x, jp_p_y) => {
+and c_PlayerTopViewCharacterBehavior__m_isTiledLayerMoveable_3__pOII__xAllBinaryTiledLayer_int_int = (jp_this, jp_p_terrainTiledLayer, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_terrainTiledLayer = ref(jp_p_terrainTiledLayer)
   let p_x = ref(jp_p_x)

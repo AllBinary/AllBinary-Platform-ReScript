@@ -41,7 +41,7 @@ and c_TimeLastModifiedView__init_1 = (jp_this, jp_p_timeLastModified) => {
       throw(JReturn(0.0))
     }
     ignore(c_TimeLastModifiedView__initFields(this.contents))
-    ignore(jm_setTimeLastModified_1__hO(this.contents, l_timeLastModified.contents))
+    ignore(jm_setTimeLastModified_1__hO__xTimeLastModified(this.contents, l_timeLastModified.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -76,7 +76,7 @@ and c_TimeLastModifiedView__init_b_1 = (jp_this, jp_p_node) => {
       throw(JReturn(0.0))
     }
     ignore(c_TimeLastModifiedView__initFields(this.contents))
-    ignore(jm_setTimeLastModified_1__hO(this.contents, c_TimeLastModified__new_1(c_DomNodeHelper__s_getTextNodeValue_1__hO(l_node.contents))))
+    ignore(jm_setTimeLastModified_1__hO__xTimeLastModified(this.contents, c_TimeLastModified__new_1(c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_node.contents))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -100,18 +100,18 @@ and c_TimeLastModifiedView__new_b_1 = (jp_p_node) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_TimeLastModifiedView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_TimeLastModifiedView__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
     l_document := p_document.contents
-    c_ModDomHelper__s_createTextNode_3__hOSS(l_document.contents, jgetf_TIMECREATED(c_EntryData__s_getInstance_0()), jm_toString_0(jm_getTimeLastModified_0(this.contents)))
+    c_ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String(l_document.contents, jgetf_TIMECREATED(c_EntryData__s_getInstance_0()), jm_toString_0(jm_getTimeLastModified_0(this.contents)))
 }
 and c_TimeLastModifiedView__m_getTimeLastModified_0 = (jp_this) => {
   let this = ref(jp_this)
     c_TimeLastModifiedView__uget_timeLastModified(this.contents)
 }
-and c_TimeLastModifiedView__m_setTimeLastModified_1__pO = (jp_this, jp_p_timeLastModified) => {
+and c_TimeLastModifiedView__m_setTimeLastModified_1__pO__xTimeLastModified = (jp_this, jp_p_timeLastModified) => {
   let this = ref(jp_this)
   let p_timeLastModified = ref(jp_p_timeLastModified)
   let l_timeLastModified = ref(0.0)

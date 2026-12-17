@@ -199,7 +199,7 @@ and c_ClientInformation__m_toHashtable_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_hardwareInterface := jm_getInstance_1__hO(c_SystemHardwareFactory__s_getInstance_0(), l_genericOperatingSystem.contents)
+    l_hardwareInterface := jm_getInstance_1__hO__xGenericOperatingSystem(c_SystemHardwareFactory__s_getInstance_0(), l_genericOperatingSystem.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -227,17 +227,17 @@ and c_ClientInformation__m_isSameId_1__pS = (jp_this, jp_p_alicenseId) => {
       0.0
     }
 }
-and c_ClientInformation__m_isLargerOrDifferentServerList_1__pO = (jp_this, jp_p_list) => {
+and c_ClientInformation__m_isLargerOrDifferentServerList_1__pO__xBasicArrayList = (jp_this, jp_p_list) => {
   let this = ref(jp_this)
   let p_list = ref(jp_p_list)
   let l_list = ref(0.0)
   let l_size = ref(0.0)
   let l_currentSize = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N89900 = ref(0.0)
+  let jfirst_N89949 = ref(0.0)
   let l_newServerName = ref(0.0)
   let l_index2 = ref(0.0)
-  let jfirst_N89982 = ref(0.0)
+  let jfirst_N90031 = ref(0.0)
   let l_nextOldServerName = ref(0.0)
   try {
     l_list := p_list.contents
@@ -253,11 +253,11 @@ and c_ClientInformation__m_isLargerOrDifferentServerList_1__pO = (jp_this, jp_p_
       1.0
     } else {
       l_index := l_size.contents
-      jfirst_N89900 := 1.0
-      if !((jfirst_N89900.contents != 0.0)) {
+      jfirst_N89949 := 1.0
+      if !((jfirst_N89949.contents != 0.0)) {
         l_index := ji((l_index.contents -. 1.0))
       }
-      jfirst_N89900 := 0.0
+      jfirst_N89949 := 0.0
       try {
         while !(!((l_index.contents >= 0.0))) {
             l_newServerName := jr_aget(jgetf_objectArray(l_list.contents), l_index.contents)
@@ -265,11 +265,11 @@ and c_ClientInformation__m_isLargerOrDifferentServerList_1__pO = (jp_this, jp_p_
               throw(JBreak)
             }
             l_index2 := l_currentSize.contents
-            jfirst_N89982 := 1.0
-            if !((jfirst_N89982.contents != 0.0)) {
+            jfirst_N90031 := 1.0
+            if !((jfirst_N90031.contents != 0.0)) {
               l_index2 := ji((l_index2.contents -. 1.0))
             }
-            jfirst_N89982 := 0.0
+            jfirst_N90031 := 0.0
             try {
               while !(!((l_index2.contents >= 0.0))) {
                   l_nextOldServerName := jr_aget(jgetf_objectArray(c_ClientInformation__uget_licenseServers(this.contents)), l_index.contents)
@@ -279,10 +279,10 @@ and c_ClientInformation__m_isLargerOrDifferentServerList_1__pO = (jp_this, jp_p_
                   if (jm_compareTo_2__hSS(c_ClientInformation__uget_tsUtil(this.contents), l_newServerName.contents, l_nextOldServerName.contents) != 0.0) {
                     throw(JReturn(1.0))
                   }
-                if !((jfirst_N89982.contents != 0.0)) {
+                if !((jfirst_N90031.contents != 0.0)) {
                   l_index2 := ji((l_index2.contents -. 1.0))
                 }
-                jfirst_N89982 := 0.0
+                jfirst_N90031 := 0.0
               }
             } catch {
             | JBreak => ()
@@ -290,10 +290,10 @@ and c_ClientInformation__m_isLargerOrDifferentServerList_1__pO = (jp_this, jp_p_
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-          if !((jfirst_N89900.contents != 0.0)) {
+          if !((jfirst_N89949.contents != 0.0)) {
             l_index := ji((l_index.contents -. 1.0))
           }
-          jfirst_N89900 := 0.0
+          jfirst_N89949 := 0.0
         }
       } catch {
       | JBreak => ()
@@ -319,7 +319,7 @@ and c_ClientInformation__m_isHardSale_0 = (jp_this) => {
   let this = ref(jp_this)
     c_ClientInformation__uget_hardSale(this.contents)
 }
-and c_ClientInformation__m_setOperatingSystemInterface_1__pO = (jp_this, jp_p_operatingSystemInterface) => {
+and c_ClientInformation__m_setOperatingSystemInterface_1__pO__xGenericOperatingSystem = (jp_this, jp_p_operatingSystemInterface) => {
   let this = ref(jp_this)
   let p_operatingSystemInterface = ref(jp_p_operatingSystemInterface)
   let l_operatingSystemInterface = ref(0.0)
@@ -335,7 +335,7 @@ and c_ClientInformation__m_setLicenseId_1__pS = (jp_this, jp_p_licenseId) => {
     ignore(c_ClientInformation__uset_licenseId(this.contents, l_licenseId.contents))
     0.0
 }
-and c_ClientInformation__m_setLicenseServers_1__pO = (jp_this, jp_p_licenseServers) => {
+and c_ClientInformation__m_setLicenseServers_1__pO__xBasicArrayList = (jp_this, jp_p_licenseServers) => {
   let this = ref(jp_this)
   let p_licenseServers = ref(jp_p_licenseServers)
   let l_licenseServers = ref(0.0)

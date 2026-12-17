@@ -81,7 +81,7 @@ and c_TransformInfoPropertiesFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_TransformInfoPropertiesFactory__m_getInstance_1__pO = (jp_this, jp_p_node) => {
+and c_TransformInfoPropertiesFactory__m_getInstance_1__pO__xNode = (jp_this, jp_p_node) => {
   let this = ref(jp_this)
   let p_node = ref(jp_p_node)
   let l_node = ref(0.0)
@@ -129,46 +129,46 @@ and c_TransformInfoPropertiesFactory__m_getInstance_1__pO = (jp_this, jp_p_node)
         throw(JReturn(0.0))
       }
     }
-    l_labelNode := c_DomSearchHelper__s_getNodeNoThrow_2__hSO(jgetf_LABEL(l_transformInfoData.contents), l_transformInfoChildNodeList.contents)
+    l_labelNode := c_DomSearchHelper__s_getNodeNoThrow_2__hSO__xString_NodeList(jgetf_LABEL(l_transformInfoData.contents), l_transformInfoChildNodeList.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_label := c_DomNodeHelper__s_getTextNodesValue_1__hO(l_labelNode.contents)
+    l_label := c_DomNodeHelper__s_getTextNodesValue_1__hO__xNode(l_labelNode.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
     if (l_label.contents == 0.0) {
       l_label := l_name.contents
     }
-    l_descriptionNode := c_DomSearchHelper__s_getNode_2__hSO(jgetf_DESCRIPTION(l_transformInfoData.contents), l_transformInfoChildNodeList.contents)
+    l_descriptionNode := c_DomSearchHelper__s_getNode_2__hSO__xString_NodeList(jgetf_DESCRIPTION(l_transformInfoData.contents), l_transformInfoChildNodeList.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_description := c_DomNodeHelper__s_getTextNodesValue_1__hO(l_descriptionNode.contents)
+    l_description := c_DomNodeHelper__s_getTextNodesValue_1__hO__xNode(l_descriptionNode.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_objectFileNode := c_DomSearchHelper__s_getNode_2__hSO(jgetf_OBJECTFILENAME(l_transformInfoData.contents), l_transformInfoChildNodeList.contents)
+    l_objectFileNode := c_DomSearchHelper__s_getNode_2__hSO__xString_NodeList(jgetf_OBJECTFILENAME(l_transformInfoData.contents), l_transformInfoChildNodeList.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_objectFileName := c_DomNodeHelper__s_getTextNodeValue_1__hO(l_objectFileNode.contents)
+    l_objectFileName := c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_objectFileNode.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_objectConfigFileNode := c_DomSearchHelper__s_getNode_2__hSO(jgetf_OBJECTCONFIGFILENAME(l_transformInfoData.contents), l_transformInfoChildNodeList.contents)
+    l_objectConfigFileNode := c_DomSearchHelper__s_getNode_2__hSO__xString_NodeList(jgetf_OBJECTCONFIGFILENAME(l_transformInfoData.contents), l_transformInfoChildNodeList.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_objectConfigFileName := c_DomNodeHelper__s_getTextNodeValue_1__hO(l_objectConfigFileNode.contents)
+    l_objectConfigFileName := c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_objectConfigFileNode.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_templateFileNode := c_DomSearchHelper__s_getNode_2__hSO(jgetf_TEMPLATEFILENAME(l_transformInfoData.contents), l_transformInfoChildNodeList.contents)
+    l_templateFileNode := c_DomSearchHelper__s_getNode_2__hSO__xString_NodeList(jgetf_TEMPLATEFILENAME(l_transformInfoData.contents), l_transformInfoChildNodeList.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_templateFileName := c_DomNodeHelper__s_getTextNodeValue_1__hO(l_templateFileNode.contents)
+    l_templateFileName := c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_templateFileNode.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

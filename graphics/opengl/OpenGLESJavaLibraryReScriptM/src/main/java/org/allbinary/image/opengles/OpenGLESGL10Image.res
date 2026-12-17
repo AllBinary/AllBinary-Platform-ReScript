@@ -133,7 +133,7 @@ and c_OpenGLESGL10Image__m_initVertices_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_OpenGLESGL10Image__m_set_1__pO = (jp_this, jp_p_gl) => {
+and c_OpenGLESGL10Image__m_set_1__pO__xGL = (jp_this, jp_p_gl) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let l_gl = ref(0.0)
@@ -141,7 +141,7 @@ and c_OpenGLESGL10Image__m_set_1__pO = (jp_this, jp_p_gl) => {
   try {
     l_gl := p_gl.contents
     l_gl10 := l_gl.contents
-    if (c_OpenGLESImage__m_initTexture_1__hO(this.contents, l_gl10.contents) != 0.0) {
+    if (c_OpenGLESImage__m_initTexture_1__hO__xGL10(this.contents, l_gl10.contents) != 0.0) {
       ignore(jm_load_6__hOIIOIZ(c_OpenGLESGL10Image__uget_textureFactory(this.contents), l_gl10.contents, c_GL10__sget_GL_TEXTURE_2D(), 0.0, this.contents, 0.0, 1.0))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
@@ -161,7 +161,7 @@ and c_OpenGLESGL10Image__m_set_1__pO = (jp_this, jp_p_gl) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_OpenGLESGL10Image__m_drawRegion_9__pOIDDDDIII = (jp_this, jp_p_gl, jp_p_viewHeight, jp_p_x_src, jp_p_y_src, jp_p_width, jp_p_height, jp_p_x, jp_p_y, jp_p_z) => {
+and c_OpenGLESGL10Image__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int = (jp_this, jp_p_gl, jp_p_viewHeight, jp_p_x_src, jp_p_y_src, jp_p_width, jp_p_height, jp_p_x, jp_p_y, jp_p_z) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let p_viewHeight = ref(jp_p_viewHeight)
@@ -191,7 +191,7 @@ and c_OpenGLESGL10Image__m_drawRegion_9__pOIDDDDIII = (jp_this, jp_p_gl, jp_p_vi
     l_x := p_x.contents
     l_y := p_y.contents
     l_z := p_z.contents
-    ignore(jm_drawRegion_9__hOIDDDDIII(c_OpenGLESGL10Image__uget_openGLESImageDraw(this.contents), l_gl.contents, l_viewHeight.contents, l_x_src.contents, l_y_src.contents, l_width.contents, l_height.contents, l_x.contents, l_y.contents, l_z.contents))
+    ignore(jm_drawRegion_9__hOIDDDDIII__xGL10_int_float_float_float_float_int_int_int(c_OpenGLESGL10Image__uget_openGLESImageDraw(this.contents), l_gl.contents, l_viewHeight.contents, l_x_src.contents, l_y_src.contents, l_width.contents, l_height.contents, l_x.contents, l_y.contents, l_z.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -200,7 +200,7 @@ and c_OpenGLESGL10Image__m_drawRegion_9__pOIDDDDIII = (jp_this, jp_p_gl, jp_p_vi
   | JReturn(jrv) => jrv
   }
 }
-and c_OpenGLESGL10Image__m_draw_4__pOIII = (jp_this, jp_p_gl, jp_p_x, jp_p_y, jp_p_z) => {
+and c_OpenGLESGL10Image__m_draw_4__pOIII__xGL10_int_int_int = (jp_this, jp_p_gl, jp_p_x, jp_p_y, jp_p_z) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let p_x = ref(jp_p_x)
@@ -215,7 +215,7 @@ and c_OpenGLESGL10Image__m_draw_4__pOIII = (jp_this, jp_p_gl, jp_p_x, jp_p_y, jp
     l_x := p_x.contents
     l_y := p_y.contents
     l_z := p_z.contents
-    ignore(jm_draw_4__hOIII(c_OpenGLESGL10Image__uget_openGLESImageDraw(this.contents), l_gl.contents, l_x.contents, l_y.contents, l_z.contents))
+    ignore(jm_draw_4__hOIII__xGL10_int_int_int(c_OpenGLESGL10Image__uget_openGLESImageDraw(this.contents), l_gl.contents, l_x.contents, l_y.contents, l_z.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -289,7 +289,7 @@ and c_OpenGLESGL10Image_1__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII = (jp_this, jp_p_gl, jp_p_viewHeight, jp_p_x_src, jp_p_y_src, jp_p_width, jp_p_height, jp_p_x, jp_p_y, jp_p_z) => {
+and c_OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int = (jp_this, jp_p_gl, jp_p_viewHeight, jp_p_x_src, jp_p_y_src, jp_p_width, jp_p_height, jp_p_x, jp_p_y, jp_p_z) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let p_viewHeight = ref(jp_p_viewHeight)
@@ -409,11 +409,11 @@ and c_OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII = (jp_this, jp_p_gl, jp_p_
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_scale_3__hUDD(l_imageProcessor.contents, l_gl.contents, jgetf_scaleX(c_OpenGLESGL10Image_1__uget_openGLESImageProperties(this.contents)), jgetf_scaleY(c_OpenGLESGL10Image_1__uget_openGLESImageProperties(this.contents))))
+    ignore(jm_scale_3__hUDD__xGL10_float_float(l_imageProcessor.contents, l_gl.contents, jgetf_scaleX(c_OpenGLESGL10Image_1__uget_openGLESImageProperties(this.contents)), jgetf_scaleY(c_OpenGLESGL10Image_1__uget_openGLESImageProperties(this.contents))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_colorMask_5__hUDDDD(l_imageProcessor.contents, l_gl.contents, jgetf_redf(c_OpenGLESGL10Image_1__uget_openGLESImageProperties(this.contents)), jgetf_greenf(c_OpenGLESGL10Image_1__uget_openGLESImageProperties(this.contents)), jgetf_bluef(c_OpenGLESGL10Image_1__uget_openGLESImageProperties(this.contents)), jgetf_alphaf(c_OpenGLESGL10Image_1__uget_openGLESImageProperties(this.contents))))
+    ignore(jm_colorMask_5__hUDDDD__xGL10_float_float_float_float(l_imageProcessor.contents, l_gl.contents, jgetf_redf(c_OpenGLESGL10Image_1__uget_openGLESImageProperties(this.contents)), jgetf_greenf(c_OpenGLESGL10Image_1__uget_openGLESImageProperties(this.contents)), jgetf_bluef(c_OpenGLESGL10Image_1__uget_openGLESImageProperties(this.contents)), jgetf_alphaf(c_OpenGLESGL10Image_1__uget_openGLESImageProperties(this.contents))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -486,7 +486,7 @@ and c_OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII = (jp_this, jp_p_gl, jp_p_
   | JReturn(jrv) => jrv
   }
 }
-and c_OpenGLESGL10Image_1__m_draw_4__pOIII = (jp_this, jp_p_gl, jp_p_x, jp_p_y, jp_p_z) => {
+and c_OpenGLESGL10Image_1__m_draw_4__pOIII__xGL10_int_int_int = (jp_this, jp_p_gl, jp_p_x, jp_p_y, jp_p_z) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let p_x = ref(jp_p_x)
@@ -577,11 +577,11 @@ and c_OpenGLESGL10Image_1__m_draw_4__pOIII = (jp_this, jp_p_gl, jp_p_x, jp_p_y, 
       throw(JReturn(0.0))
     }
     l_imageProcessor := c_OpenGLESGL10Image_1__uget_imageProcessor(this.contents)
-    ignore(jm_scale_3__hUDD(l_imageProcessor.contents, l_gl.contents, jgetf_scaleX(c_OpenGLESGL10Image_1__uget_openGLESImageProperties(this.contents)), jgetf_scaleY(c_OpenGLESGL10Image_1__uget_openGLESImageProperties(this.contents))))
+    ignore(jm_scale_3__hUDD__xGL10_float_float(l_imageProcessor.contents, l_gl.contents, jgetf_scaleX(c_OpenGLESGL10Image_1__uget_openGLESImageProperties(this.contents)), jgetf_scaleY(c_OpenGLESGL10Image_1__uget_openGLESImageProperties(this.contents))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_colorMask_5__hUDDDD(l_imageProcessor.contents, l_gl.contents, jgetf_redf(c_OpenGLESGL10Image_1__uget_openGLESImageProperties(this.contents)), jgetf_greenf(c_OpenGLESGL10Image_1__uget_openGLESImageProperties(this.contents)), jgetf_bluef(c_OpenGLESGL10Image_1__uget_openGLESImageProperties(this.contents)), jgetf_alphaf(c_OpenGLESGL10Image_1__uget_openGLESImageProperties(this.contents))))
+    ignore(jm_colorMask_5__hUDDDD__xGL10_float_float_float_float(l_imageProcessor.contents, l_gl.contents, jgetf_redf(c_OpenGLESGL10Image_1__uget_openGLESImageProperties(this.contents)), jgetf_greenf(c_OpenGLESGL10Image_1__uget_openGLESImageProperties(this.contents)), jgetf_bluef(c_OpenGLESGL10Image_1__uget_openGLESImageProperties(this.contents)), jgetf_alphaf(c_OpenGLESGL10Image_1__uget_openGLESImageProperties(this.contents))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

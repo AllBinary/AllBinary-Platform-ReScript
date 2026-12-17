@@ -111,7 +111,7 @@ and c_StoreCategoryFactory__m_getRootInstance_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_StoreCategoryFactory__m_getRootInstance_1__pO = (jp_this, jp_p_categoryPath) => {
+and c_StoreCategoryFactory__m_getRootInstance_1__pO__xAbPath = (jp_this, jp_p_categoryPath) => {
   let this = ref(jp_this)
   let p_categoryPath = ref(jp_p_categoryPath)
   let l_categoryPath = ref(0.0)
@@ -120,7 +120,7 @@ and c_StoreCategoryFactory__m_getRootInstance_1__pO = (jp_this, jp_p_categoryPat
   let l_e = ref(0.0)
   try {
     l_categoryPath := p_categoryPath.contents
-    l_level := c_CategoryUtil__s_getPathLevel_1__hO(l_categoryPath.contents)
+    l_level := c_CategoryUtil__s_getPathLevel_1__hO__xAbPath(l_categoryPath.contents)
     try {
       while !((jexc.contents != 0.0)) {
           l_categoryPropertiesFactoryInterface := c_RootStoreCategoryPropertiesFactory__new_2(c_StoreCategoryFactory__uget_transformInfoInterface(this.contents), l_categoryPath.contents)
@@ -129,7 +129,7 @@ and c_StoreCategoryFactory__m_getRootInstance_1__pO = (jp_this, jp_p_categoryPat
           }
           throw(JReturn(c_Category__new_2(l_categoryPropertiesFactoryInterface.contents, l_level.contents)))
           throw(JBreak)
-        l_level := c_CategoryUtil__s_getPathLevel_1__hO(l_categoryPath.contents)
+        l_level := c_CategoryUtil__s_getPathLevel_1__hO__xAbPath(l_categoryPath.contents)
       }
     } catch {
     | JBreak => ()
@@ -154,7 +154,7 @@ and c_StoreCategoryFactory__m_getRootInstance_1__pO = (jp_this, jp_p_categoryPat
   | JReturn(jrv) => jrv
   }
 }
-and c_StoreCategoryFactory__m_getRootInstanceFromNode_1__pO = (jp_this, jp_p_node) => {
+and c_StoreCategoryFactory__m_getRootInstanceFromNode_1__pO__xNode = (jp_this, jp_p_node) => {
   let this = ref(jp_this)
   let p_node = ref(jp_p_node)
   let l_node = ref(0.0)
@@ -167,11 +167,11 @@ and c_StoreCategoryFactory__m_getRootInstanceFromNode_1__pO = (jp_this, jp_p_nod
     l_categoryPropertiesFactoryInterface := c_RootStoreCategoryPropertiesFactory__new_2(c_StoreCategoryFactory__uget_transformInfoInterface(this.contents), l_node.contents)
     try {
       while !((jexc.contents != 0.0)) {
-          l_categoryPath := c_AbPath__new_2(c_CategoryUtil__s_getNameFromNode_1__hO(l_node.contents), jgetf_EMPTY_STRING(c_StringUtil__s_getInstance_0()))
+          l_categoryPath := c_AbPath__new_2(c_CategoryUtil__s_getNameFromNode_1__hO__xNode(l_node.contents), jgetf_EMPTY_STRING(c_StringUtil__s_getInstance_0()))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_level := c_CategoryUtil__s_getPathLevel_1__hO(l_categoryPath.contents)
+          l_level := c_CategoryUtil__s_getPathLevel_1__hO__xAbPath(l_categoryPath.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

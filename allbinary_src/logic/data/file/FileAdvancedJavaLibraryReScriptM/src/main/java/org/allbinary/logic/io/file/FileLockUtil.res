@@ -81,7 +81,7 @@ and c_FileLockUtil__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_FileLockUtil__m_getAll_2__pOZ = (jp_this, jp_p_vector, jp_p_isReturnOnFailure) => {
+and c_FileLockUtil__m_getAll_2__pOZ__xBasicArrayList_boolean = (jp_this, jp_p_vector, jp_p_isReturnOnFailure) => {
   let this = ref(jp_this)
   let p_vector = ref(jp_p_vector)
   let p_isReturnOnFailure = ref(jp_p_isReturnOnFailure)
@@ -116,7 +116,7 @@ and c_FileLockUtil__m_getAll_2__pOZ = (jp_this, jp_p_vector, jp_p_isReturnOnFail
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_fileLock := jm_getLock_1__hO(this.contents, l_file.contents)
+          l_fileLock := jm_getLock_1__hO__xAbFile(this.contents, l_file.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -125,7 +125,7 @@ and c_FileLockUtil__m_getAll_2__pOZ = (jp_this, jp_p_vector, jp_p_isReturnOnFail
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_add_1__hO(l_fileLockVector.contents, l_fileLock.contents))
+            ignore(jm_add_1__hO__xFileLock(l_fileLockVector.contents, l_fileLock.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -156,21 +156,21 @@ and c_FileLockUtil__m_getAll_2__pOZ = (jp_this, jp_p_vector, jp_p_isReturnOnFail
   | JReturn(jrv) => jrv
   }
 }
-and c_FileLockUtil__m_getAllPossible_1__pO = (jp_this, jp_p_vector) => {
+and c_FileLockUtil__m_getAllPossible_1__pO__xBasicArrayList = (jp_this, jp_p_vector) => {
   let this = ref(jp_this)
   let p_vector = ref(jp_p_vector)
   let l_vector = ref(0.0)
     l_vector := p_vector.contents
-    jm_getAll_2__hOZ(this.contents, l_vector.contents, 0.0)
+    jm_getAll_2__hOZ__xBasicArrayList_boolean(this.contents, l_vector.contents, 0.0)
 }
-and c_FileLockUtil__m_getAllOrNone_1__pO = (jp_this, jp_p_vector) => {
+and c_FileLockUtil__m_getAllOrNone_1__pO__xBasicArrayList = (jp_this, jp_p_vector) => {
   let this = ref(jp_this)
   let p_vector = ref(jp_p_vector)
   let l_vector = ref(0.0)
   let l_fileLockVector = ref(0.0)
   try {
     l_vector := p_vector.contents
-    l_fileLockVector := jm_getAll_2__hOZ(this.contents, l_vector.contents, 1.0)
+    l_fileLockVector := jm_getAll_2__hOZ__xBasicArrayList_boolean(this.contents, l_vector.contents, 1.0)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -183,7 +183,7 @@ and c_FileLockUtil__m_getAllOrNone_1__pO = (jp_this, jp_p_vector) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_FileLockUtil__m_getLock_1__pO = (jp_this, jp_p_file) => {
+and c_FileLockUtil__m_getLock_1__pO__xAbFile = (jp_this, jp_p_file) => {
   let this = ref(jp_this)
   let p_file = ref(jp_p_file)
   let l_file = ref(0.0)
@@ -193,7 +193,7 @@ and c_FileLockUtil__m_getLock_1__pO = (jp_this, jp_p_file) => {
     l_file := p_file.contents
     try {
       while true {
-          throw(JReturn(jm_getLock_1__hU(this.contents, c_AbFileOutputStream__s_createFromAbFileAppend_2__hOZ(l_file.contents, 1.0))))
+          throw(JReturn(jm_getLock_1__hU(this.contents, c_AbFileOutputStream__s_createFromAbFileAppend_2__hOZ__xAbFile_boolean(l_file.contents, 1.0))))
           throw(JBreak)
       }
     } catch {
@@ -222,7 +222,7 @@ and c_FileLockUtil__m_getLock_1__pO = (jp_this, jp_p_file) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_FileLockUtil__m_getLock_1__pO = (jp_this, jp_p_fileOutputStream) => {
+and c_FileLockUtil__m_getLock_1__pO__xAbFileOutputStream = (jp_this, jp_p_fileOutputStream) => {
   let this = ref(jp_this)
   let p_fileOutputStream = ref(jp_p_fileOutputStream)
   let l_fileOutputStream = ref(0.0)
@@ -256,7 +256,7 @@ and c_FileLockUtil__m_getLock_1__pO = (jp_this, jp_p_fileOutputStream) => {
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_close_1__hO(c_StreamUtil__s_getInstance_0(), l_fileOutputStream.contents))
+      ignore(jm_close_1__hO__xAbFileOutputStream(c_StreamUtil__s_getInstance_0(), l_fileOutputStream.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -272,7 +272,7 @@ and c_FileLockUtil__m_getLock_1__pO = (jp_this, jp_p_fileOutputStream) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_FileLockUtil__m_getLock_1__pO = (jp_this, jp_p_fileChannel) => {
+and c_FileLockUtil__m_getLock_1__pO__xFileChannel = (jp_this, jp_p_fileChannel) => {
   let this = ref(jp_this)
   let p_fileChannel = ref(jp_p_fileChannel)
   let l_fileChannel = ref(0.0)

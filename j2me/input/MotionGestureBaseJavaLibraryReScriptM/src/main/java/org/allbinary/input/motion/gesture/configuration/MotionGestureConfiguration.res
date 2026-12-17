@@ -93,7 +93,7 @@ and c_MotionGestureConfiguration__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MotionGestureConfiguration__m_addMotionGestureAction_2__pOO = (jp_this, jp_p_list, jp_p_commandAction) => {
+and c_MotionGestureConfiguration__m_addMotionGestureAction_2__pOO__xBasicArrayList_CompleteMotionGestureInputEvent = (jp_this, jp_p_list, jp_p_commandAction) => {
   let this = ref(jp_this)
   let p_list = ref(jp_p_list)
   let p_commandAction = ref(jp_p_commandAction)
@@ -102,7 +102,7 @@ and c_MotionGestureConfiguration__m_addMotionGestureAction_2__pOO = (jp_this, jp
   try {
     l_list := p_list.contents
     l_commandAction := p_commandAction.contents
-    ignore(jm_add_1__hO(c_MotionGestureConfiguration__uget_activeCommands(this.contents), c_MotionGestureToMotionGestureActionAssociation__new_2(l_list.contents, l_commandAction.contents)))
+    ignore(jm_add_1__hO__xMotionGestureToMotionGestureActionAssociation(c_MotionGestureConfiguration__uget_activeCommands(this.contents), c_MotionGestureToMotionGestureActionAssociation__new_2(l_list.contents, l_commandAction.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -191,7 +191,7 @@ and c_MotionGestureConfiguration__m_getColor_0 = (jp_this) => {
   let this = ref(jp_this)
     c_MotionGestureConfiguration__uget_color(this.contents)
 }
-and c_MotionGestureConfiguration__m_setColor_1__pO = (jp_this, jp_p_color) => {
+and c_MotionGestureConfiguration__m_setColor_1__pO__xBasicColor = (jp_this, jp_p_color) => {
   let this = ref(jp_this)
   let p_color = ref(jp_p_color)
   let l_color = ref(0.0)

@@ -69,13 +69,13 @@ and c_LogBuffer__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_LogBuffer__m_add_1__pO = (jp_this, jp_p_log) => {
+and c_LogBuffer__m_add_1__pO__xLog = (jp_this, jp_p_log) => {
   let this = ref(jp_this)
   let p_log = ref(jp_p_log)
   let l_log = ref(0.0)
   try {
     l_log := p_log.contents
-    ignore(jm_add_1__hO(c_LogBuffer__uget_logEntryVector(this.contents), l_log.contents))
+    ignore(jm_add_1__hO__xLog(c_LogBuffer__uget_logEntryVector(this.contents), l_log.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -107,7 +107,7 @@ and c_LogBuffer__m_logAll_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_putL_1__hO(c_LogBuffer__uget_logUtil(this.contents), l_log.contents))
+          ignore(jm_putL_1__hO__xLog(c_LogBuffer__uget_logUtil(this.contents), l_log.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

@@ -103,7 +103,7 @@ and c_ShippingMethodsFactory__init_2 = (jp_this, jp_p_abeClientInformation, jp_p
   let l_data = ref(0.0)
   let l_nodeList = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N72554 = ref(0.0)
+  let jfirst_N73852 = ref(0.0)
   let l_node = ref(0.0)
   let l_shippingMethodNodeChildren = ref(0.0)
   let l_shippingMethodNameNode = ref(0.0)
@@ -152,7 +152,7 @@ and c_ShippingMethodsFactory__init_2 = (jp_this, jp_p_abeClientInformation, jp_p
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_data := jm_get_1__hO(c_CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(c_TransformInfoObjectConfigData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(c_TransformInfoObjectConfigData__s_getInstance_0())), l_abPath.contents)
+    l_data := jm_get_1__hO__xAbPath(c_CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(c_TransformInfoObjectConfigData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(c_TransformInfoObjectConfigData__s_getInstance_0())), l_abPath.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -169,11 +169,11 @@ and c_ShippingMethodsFactory__init_2 = (jp_this, jp_p_abeClientInformation, jp_p
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N72554 := 1.0
-    if !((jfirst_N72554.contents != 0.0)) {
+    jfirst_N73852 := 1.0
+    if !((jfirst_N73852.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N72554 := 0.0
+    jfirst_N73852 := 0.0
     try {
       while !(!((l_index.contents < jm_getLength_0(l_nodeList.contents)))) {
           l_node := jm_item_1__hI(l_nodeList.contents, l_index.contents)
@@ -184,7 +184,7 @@ and c_ShippingMethodsFactory__init_2 = (jp_this, jp_p_abeClientInformation, jp_p
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_shippingMethodNameNode := c_DomSearchHelper__s_getNode_2__hSO(c_ShippingMethodData__sget_NAME(), l_shippingMethodNodeChildren.contents)
+          l_shippingMethodNameNode := c_DomSearchHelper__s_getNode_2__hSO__xString_NodeList(c_ShippingMethodData__sget_NAME(), l_shippingMethodNodeChildren.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -192,15 +192,15 @@ and c_ShippingMethodsFactory__init_2 = (jp_this, jp_p_abeClientInformation, jp_p
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_shippingMethodClassName := c_DomNodeHelper__s_getTextNodeValue_1__hO(l_classNameNode.contents)
+          l_shippingMethodClassName := c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_classNameNode.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_shippingMethodInterface := jm_getInstance_2__hOS(c_AbeFactory__s_getInstance_0(), l_abeClientInformation.contents, l_shippingMethodClassName.contents)
+          l_shippingMethodInterface := jm_getInstance_2__hOS__xAbeClientInformationInterface_String(c_AbeFactory__s_getInstance_0(), l_abeClientInformation.contents, l_shippingMethodClassName.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_add_1__hO(c_ShippingMethodsFactory__uget_shippingVector(this.contents), l_shippingMethodInterface.contents))
+          ignore(jm_add_1__hO__xShippingInterface(c_ShippingMethodsFactory__uget_shippingVector(this.contents), l_shippingMethodInterface.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -208,17 +208,17 @@ and c_ShippingMethodsFactory__init_2 = (jp_this, jp_p_abeClientInformation, jp_p
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_defaultShippingMethodNameNodeValue := c_DomNodeHelper__s_getTextNodeValue_1__hO(l_defaultShippingMethodNameNode.contents)
+          l_defaultShippingMethodNameNodeValue := c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_defaultShippingMethodNameNode.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
           if ((l_defaultShippingMethodNameNodeValue.contents != 0.0) && (jm_compareTo_1__hS(l_defaultShippingMethodNameNodeValue.contents, c_ShippingMethodData__sget_DEFAULT()) == 0.0)) {
             ignore(c_ShippingMethodsFactory__uset_defaultShippingMethodInterface(this.contents, l_shippingMethodInterface.contents))
           }
-        if !((jfirst_N72554.contents != 0.0)) {
+        if !((jfirst_N73852.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N72554 := 0.0
+        jfirst_N73852 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -235,7 +235,7 @@ and c_ShippingMethodsFactory__init_2 = (jp_this, jp_p_abeClientInformation, jp_p
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_add_1__hO(c_ShippingMethodsFactory__uget_shippingVector(this.contents), c_NoShippingModuleView__new_0()))
+      ignore(jm_add_1__hO__xNoShippingModuleView(c_ShippingMethodsFactory__uget_shippingVector(this.contents), c_NoShippingModuleView__new_0()))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }

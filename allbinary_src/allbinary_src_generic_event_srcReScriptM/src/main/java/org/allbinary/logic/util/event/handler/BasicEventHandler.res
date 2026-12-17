@@ -114,7 +114,7 @@ and c_BasicEventHandler__m_toString_0 = (jp_this) => {
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                ignore(jm_append_1__hS(l_stringBuffer.contents, jm_toString_1__hO(c_StringUtil__s_getInstance_0(), l_eventListenerInterface.contents)))
+                ignore(jm_append_1__hS(l_stringBuffer.contents, jm_toString_1__hO__xEventListenerInterface(c_StringUtil__s_getInstance_0(), l_eventListenerInterface.contents)))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
@@ -164,14 +164,14 @@ and c_BasicEventHandler__m_removeAllListeners_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicEventHandler__m_addListenerSingleThreaded_1__pO = (jp_this, jp_p_eventListenerInterface) => {
+and c_BasicEventHandler__m_addListenerSingleThreaded_1__pO__xEventListenerInterface = (jp_this, jp_p_eventListenerInterface) => {
   let this = ref(jp_this)
   let p_eventListenerInterface = ref(jp_p_eventListenerInterface)
   let l_eventListenerInterface = ref(0.0)
   try {
     l_eventListenerInterface := p_eventListenerInterface.contents
-    if (jnot(jm_contains_1__hO(c_BasicEventHandler__uget_eventListenerInterfaceList(this.contents), l_eventListenerInterface.contents)) != 0.0) {
-      ignore(jm_add_1__hO(c_BasicEventHandler__uget_eventListenerInterfaceList(this.contents), l_eventListenerInterface.contents))
+    if (jnot(jm_contains_1__hO__xEventListenerInterface(c_BasicEventHandler__uget_eventListenerInterfaceList(this.contents), l_eventListenerInterface.contents)) != 0.0) {
+      ignore(jm_add_1__hO__xEventListenerInterface(c_BasicEventHandler__uget_eventListenerInterfaceList(this.contents), l_eventListenerInterface.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -181,14 +181,14 @@ and c_BasicEventHandler__m_addListenerSingleThreaded_1__pO = (jp_this, jp_p_even
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicEventHandler__m_addListenerInterface_1__pO = (jp_this, jp_p_eventListenerInterface) => {
+and c_BasicEventHandler__m_addListenerInterface_1__pO__xEventListenerInterface = (jp_this, jp_p_eventListenerInterface) => {
   let this = ref(jp_this)
   let p_eventListenerInterface = ref(jp_p_eventListenerInterface)
   let l_eventListenerInterface = ref(0.0)
   try {
     l_eventListenerInterface := p_eventListenerInterface.contents
-    if (jnot(jm_contains_1__hO(c_BasicEventHandler__uget_eventListenerInterfaceList(this.contents), l_eventListenerInterface.contents)) != 0.0) {
-      ignore(jm_add_1__hO(c_BasicEventHandler__uget_eventListenerInterfaceList(this.contents), l_eventListenerInterface.contents))
+    if (jnot(jm_contains_1__hO__xEventListenerInterface(c_BasicEventHandler__uget_eventListenerInterfaceList(this.contents), l_eventListenerInterface.contents)) != 0.0) {
+      ignore(jm_add_1__hO__xEventListenerInterface(c_BasicEventHandler__uget_eventListenerInterfaceList(this.contents), l_eventListenerInterface.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -198,13 +198,13 @@ and c_BasicEventHandler__m_addListenerInterface_1__pO = (jp_this, jp_p_eventList
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicEventHandler__m_removeListenerSingleThreaded_1__pO = (jp_this, jp_p_eventListenerInterface) => {
+and c_BasicEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface = (jp_this, jp_p_eventListenerInterface) => {
   let this = ref(jp_this)
   let p_eventListenerInterface = ref(jp_p_eventListenerInterface)
   let l_eventListenerInterface = ref(0.0)
   try {
     l_eventListenerInterface := p_eventListenerInterface.contents
-    ignore(jm_remove_1__hO(c_BasicEventHandler__uget_eventListenerInterfaceList(this.contents), l_eventListenerInterface.contents))
+    ignore(jm_remove_1__hO__xEventListenerInterface(c_BasicEventHandler__uget_eventListenerInterfaceList(this.contents), l_eventListenerInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -213,13 +213,13 @@ and c_BasicEventHandler__m_removeListenerSingleThreaded_1__pO = (jp_this, jp_p_e
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicEventHandler__m_removeListener_1__pO = (jp_this, jp_p_eventListenerInterface) => {
+and c_BasicEventHandler__m_removeListener_1__pO__xEventListenerInterface = (jp_this, jp_p_eventListenerInterface) => {
   let this = ref(jp_this)
   let p_eventListenerInterface = ref(jp_p_eventListenerInterface)
   let l_eventListenerInterface = ref(0.0)
   try {
     l_eventListenerInterface := p_eventListenerInterface.contents
-    ignore(jm_remove_1__hO(c_BasicEventHandler__uget_eventListenerInterfaceList(this.contents), l_eventListenerInterface.contents))
+    ignore(jm_remove_1__hO__xEventListenerInterface(c_BasicEventHandler__uget_eventListenerInterfaceList(this.contents), l_eventListenerInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -228,7 +228,7 @@ and c_BasicEventHandler__m_removeListener_1__pO = (jp_this, jp_p_eventListenerIn
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicEventHandler__m_fireEvent_1__pO = (jp_this, jp_p_eventObject) => {
+and c_BasicEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject = (jp_this, jp_p_eventObject) => {
   let this = ref(jp_this)
   let p_eventObject = ref(jp_p_eventObject)
   let l_eventObject = ref(0.0)
@@ -245,7 +245,7 @@ and c_BasicEventHandler__m_fireEvent_1__pO = (jp_this, jp_p_eventObject) => {
           l_eventListenerInterface := jr_aget(jgetf_objectArray(c_BasicEventHandler__uget_eventListenerInterfaceList(this.contents)), l_index.contents)
           try {
             while !((jexc.contents != 0.0)) {
-                ignore(jm_process_2__hOO(this.contents, l_eventObject.contents, l_eventListenerInterface.contents))
+                ignore(jm_process_2__hOO__xAllBinaryEventObject_EventListenerInterface(this.contents, l_eventObject.contents, l_eventListenerInterface.contents))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
@@ -283,7 +283,7 @@ and c_BasicEventHandler__m_fireEvent_1__pO = (jp_this, jp_p_eventObject) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicEventHandler__m_process_2__pOO = (jp_this, jp_p_eventObject, jp_p_eventListenerInterface) => {
+and c_BasicEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface = (jp_this, jp_p_eventObject, jp_p_eventListenerInterface) => {
   let this = ref(jp_this)
   let p_eventObject = ref(jp_p_eventObject)
   let p_eventListenerInterface = ref(jp_p_eventListenerInterface)
@@ -292,7 +292,7 @@ and c_BasicEventHandler__m_process_2__pOO = (jp_this, jp_p_eventObject, jp_p_eve
   try {
     l_eventObject := p_eventObject.contents
     l_eventListenerInterface := p_eventListenerInterface.contents
-    ignore(jm_onEvent_1__hO(l_eventListenerInterface.contents, l_eventObject.contents))
+    ignore(jm_onEvent_1__hO__xAllBinaryEventObject(l_eventListenerInterface.contents, l_eventObject.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

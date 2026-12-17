@@ -72,7 +72,7 @@ and c_SelectRTSLayerVisitorFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_SelectRTSLayerVisitorFactory__m_create_1__pO = (jp_this, jp_p_selectedRTSLayersPlayerGameInput) => {
+and c_SelectRTSLayerVisitorFactory__m_create_1__pO__xSelectedRTSLayersPlayerGameInput = (jp_this, jp_p_selectedRTSLayersPlayerGameInput) => {
   let this = ref(jp_this)
   let p_selectedRTSLayersPlayerGameInput = ref(jp_p_selectedRTSLayersPlayerGameInput)
   let l_selectedRTSLayersPlayerGameInput = ref(0.0)

@@ -85,7 +85,7 @@ and c_DamageUtil__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_DamageUtil__m_process_2__pOO = (jp_this, jp_p_damageableInterface, jp_p_damageableInterface2) => {
+and c_DamageUtil__m_process_2__pOO__xDamageableInterface_DamageableInterface = (jp_this, jp_p_damageableInterface, jp_p_damageableInterface2) => {
   let this = ref(jp_this)
   let p_damageableInterface = ref(jp_p_damageableInterface)
   let p_damageableInterface2 = ref(jp_p_damageableInterface2)
@@ -103,7 +103,7 @@ and c_DamageUtil__m_process_2__pOO = (jp_this, jp_p_damageableInterface, jp_p_da
   | JReturn(jrv) => jrv
   }
 }
-and c_DamageUtil__m_debugDamage_2__pOO = (jp_this, jp_p_collidableInterfaceCompositeInterface1, jp_p_collidableInterfaceCompositeInterface) => {
+and c_DamageUtil__m_debugDamage_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer = (jp_this, jp_p_collidableInterfaceCompositeInterface1, jp_p_collidableInterfaceCompositeInterface) => {
   let this = ref(jp_this)
   let p_collidableInterfaceCompositeInterface1 = ref(jp_p_collidableInterfaceCompositeInterface1)
   let p_collidableInterfaceCompositeInterface = ref(jp_p_collidableInterfaceCompositeInterface)
@@ -149,7 +149,7 @@ and c_DamageUtil__m_debugDamage_2__pOO = (jp_this, jp_p_collidableInterfaceCompo
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_putF_3__hSOS(c_DamageUtil__uget_logUtil(this.contents), jm_toString_0(l_stringBuffer.contents), l_collidableInterfaceCompositeInterface1.contents, c_DamageUtil__uget_COLLIDE(this.contents)))
+      ignore(jm_putF_3__hSOS__xString_CollidableCompositeLayer_String(c_DamageUtil__uget_logUtil(this.contents), jm_toString_0(l_stringBuffer.contents), l_collidableInterfaceCompositeInterface1.contents, c_DamageUtil__uget_COLLIDE(this.contents)))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }

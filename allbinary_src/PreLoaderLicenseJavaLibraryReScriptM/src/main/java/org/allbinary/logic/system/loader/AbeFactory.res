@@ -85,7 +85,7 @@ and c_AbeFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AbeFactory__m_getInstance_2__pOS = (jp_this, jp_p_abeClientInformation, jp_p_className) => {
+and c_AbeFactory__m_getInstance_2__pOS__xAbeClientInformationInterface_String = (jp_this, jp_p_abeClientInformation, jp_p_className) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let p_className = ref(jp_p_className)
@@ -97,7 +97,7 @@ and c_AbeFactory__m_getInstance_2__pOS = (jp_this, jp_p_abeClientInformation, jp
     l_className := p_className.contents
     try {
       while true {
-          throw(JReturn(jm_newInstance_0(jm_getClass_2__hOS(this.contents, l_abeClientInformation.contents, l_className.contents))))
+          throw(JReturn(jm_newInstance_0(jm_getClass_2__hOS__xAbeClientInformationInterface_String(this.contents, l_abeClientInformation.contents, l_className.contents))))
           throw(JBreak)
       }
     } catch {
@@ -135,7 +135,7 @@ and c_AbeFactory__m_getInstance_2__pOS = (jp_this, jp_p_abeClientInformation, jp
   | JReturn(jrv) => jrv
   }
 }
-and c_AbeFactory__m_getInstance_4__pOSAA = (jp_this, jp_p_abeClientInformation, jp_p_className, jp_p_classes, jp_p_params) => {
+and c_AbeFactory__m_getInstance_4__pOSAA__xAbeClientInformationInterface_String_ClassA_AnyA = (jp_this, jp_p_abeClientInformation, jp_p_className, jp_p_classes, jp_p_params) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let p_className = ref(jp_p_className)
@@ -161,7 +161,7 @@ and c_AbeFactory__m_getInstance_4__pOSAA = (jp_this, jp_p_abeClientInformation, 
     try {
       while !((jexc.contents != 0.0)) {
           if (c_AbeFactory__uget_useCustomLoader(this.contents) != 0.0) {
-            l_loader := c_AbeClassLoader__new_2(l_parent.contents, jm_getKey_2__hOS(c_AbKeys__s_getInstance_0(), l_abeClientInformation.contents, l_className.contents))
+            l_loader := c_AbeClassLoader__new_2(l_parent.contents, jm_getKey_2__hOS__xAbeClientInformationInterface_String(c_AbKeys__s_getInstance_0(), l_abeClientInformation.contents, l_className.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -169,21 +169,21 @@ and c_AbeFactory__m_getInstance_4__pOSAA = (jp_this, jp_p_abeClientInformation, 
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            l_constructor := jm_getConstructor_1__hA(l_myClass.contents, l_classes.contents)
+            l_constructor := jm_getConstructor_1__hA__xClassA(l_myClass.contents, l_classes.contents)
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            throw(JReturn(jm_newInstance_1__hA(l_constructor.contents, l_params.contents)))
+            throw(JReturn(jm_newInstance_1__hA__xAnyA(l_constructor.contents, l_params.contents)))
           } else {
             l_myClass := jm_loadClass_1__hS(l_parent.contents, l_className.contents)
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            l_constructor := jm_getConstructor_1__hA(l_myClass.contents, l_classes.contents)
+            l_constructor := jm_getConstructor_1__hA__xClassA(l_myClass.contents, l_classes.contents)
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            throw(JReturn(jm_newInstance_1__hA(l_constructor.contents, l_params.contents)))
+            throw(JReturn(jm_newInstance_1__hA__xAnyA(l_constructor.contents, l_params.contents)))
           }
           throw(JBreak)
         l_parent := c_WebappClassLoaderInfo__s_getLoader_0()
@@ -211,7 +211,7 @@ and c_AbeFactory__m_getInstance_4__pOSAA = (jp_this, jp_p_abeClientInformation, 
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
-        ignore(jm_append_1__hS(l_stringBuffer.contents, c_ConstructorUtil__s_view_2__hOS(l_constructor.contents, jgetf_NEW_LINE(c_CommonSeps__s_getInstance_0()))))
+        ignore(jm_append_1__hS(l_stringBuffer.contents, c_ConstructorUtil__s_view_2__hOS__xConstructor_String(l_constructor.contents, jgetf_NEW_LINE(c_CommonSeps__s_getInstance_0()))))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
@@ -244,7 +244,7 @@ and c_AbeFactory__m_getInstance_4__pOSAA = (jp_this, jp_p_abeClientInformation, 
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
-        ignore(jm_append_1__hS(l_stringBuffer.contents, c_ConstructorUtil__s_view_2__hOS(l_constructor.contents, jgetf_NEW_LINE(c_CommonSeps__s_getInstance_0()))))
+        ignore(jm_append_1__hS(l_stringBuffer.contents, c_ConstructorUtil__s_view_2__hOS__xConstructor_String(l_constructor.contents, jgetf_NEW_LINE(c_CommonSeps__s_getInstance_0()))))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
@@ -263,7 +263,7 @@ and c_AbeFactory__m_getInstance_4__pOSAA = (jp_this, jp_p_abeClientInformation, 
   | JReturn(jrv) => jrv
   }
 }
-and c_AbeFactory__m_getClass_2__pOS = (jp_this, jp_p_abeClientInformation, jp_p_className) => {
+and c_AbeFactory__m_getClass_2__pOS__xAbeClientInformationInterface_String = (jp_this, jp_p_abeClientInformation, jp_p_className) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let p_className = ref(jp_p_className)
@@ -280,7 +280,7 @@ and c_AbeFactory__m_getClass_2__pOS = (jp_this, jp_p_abeClientInformation, jp_p_
     try {
       while !((jexc.contents != 0.0)) {
           if (c_AbeFactory__uget_useCustomLoader(this.contents) != 0.0) {
-            l_loader := c_AbeClassLoader__new_2(l_parent.contents, jm_getKey_2__hOS(c_AbKeys__s_getInstance_0(), l_abeClientInformation.contents, l_className.contents))
+            l_loader := c_AbeClassLoader__new_2(l_parent.contents, jm_getKey_2__hOS__xAbeClientInformationInterface_String(c_AbKeys__s_getInstance_0(), l_abeClientInformation.contents, l_className.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }

@@ -77,14 +77,14 @@ and c_InventoryEntity__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_InventoryEntity__m_insert_1__pO = (jp_this, jp_p_values) => {
+and c_InventoryEntity__m_insert_1__pO__xBasicArrayList = (jp_this, jp_p_values) => {
   let this = ref(jp_this)
   let p_values = ref(jp_p_values)
   let l_values = ref(0.0)
   let l_e = ref(0.0)
   try {
     l_values := p_values.contents
-    ignore(c_AbSqlBean__m_insert_1__hO(this.contents, l_values.contents))
+    ignore(c_AbSqlBean__m_insert_1__hO__xBasicArrayList(this.contents, l_values.contents))
     try {
       while !((jexc.contents != 0.0)) {
           if (jm_contains_1__hU(c_LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(c_LogConfigTypeFactory__s_getInstance_0())) != 0.0) {
@@ -94,7 +94,7 @@ and c_InventoryEntity__m_insert_1__pO = (jp_this, jp_p_values) => {
             }
           }
           throw(JBreak)
-        ignore(c_AbSqlBean__m_insert_1__hO(this.contents, l_values.contents))
+        ignore(c_AbSqlBean__m_insert_1__hO__xBasicArrayList(this.contents, l_values.contents))
       }
     } catch {
     | JBreak => ()
@@ -157,7 +157,7 @@ and c_InventoryEntity__m_delete_1__pS = (jp_this, jp_p_value) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_InventoryEntity__m_getItems_1__pO = (jp_this, jp_p_storeFrontInterface) => {
+and c_InventoryEntity__m_getItems_1__pO__xStoreFrontInterface = (jp_this, jp_p_storeFrontInterface) => {
   let this = ref(jp_this)
   let p_storeFrontInterface = ref(jp_p_storeFrontInterface)
   let l_storeFrontInterface = ref(0.0)
@@ -185,7 +185,7 @@ and c_InventoryEntity__m_getItems_1__pO = (jp_this, jp_p_storeFrontInterface) =>
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_itemHashMapVector := c_AbSqlBean__m_getRows_1__hO(this.contents, l_keysAndValues.contents)
+    l_itemHashMapVector := c_AbSqlBean__m_getRows_1__hO__xHashMap(this.contents, l_keysAndValues.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -211,7 +211,7 @@ and c_InventoryEntity__m_getItems_1__pO = (jp_this, jp_p_storeFrontInterface) =>
               throw(JBreak)
             }
             if ((jnot(jm_isEmpty_1__hS(c_StringValidationUtil__s_getInstance_0(), l_category.contents)) != 0.0) && (jm_startsWith_1__hS(l_category.contents, jm_getCategoryPath_0(l_storeFrontInterface.contents)) != 0.0)) {
-              ignore(jm_add_1__hO(l_itemVector.contents, c_BasicItem__new_1(l_itemHashMap.contents)))
+              ignore(jm_add_1__hO__xBasicItem(l_itemVector.contents, c_BasicItem__new_1(l_itemHashMap.contents)))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
@@ -249,7 +249,7 @@ and c_InventoryEntity__m_getItem_1__pS = (jp_this, jp_p_id) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_itemHashMap := c_AbSqlBean__m_getRow_1__hO(this.contents, l_keysAndValues.contents)
+    l_itemHashMap := c_AbSqlBean__m_getRow_1__hO__xHashMap(this.contents, l_keysAndValues.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -542,13 +542,13 @@ and c_InventoryEntity__m_createTable_0 = (jp_this) => {
   let this = ref(jp_this)
     c_AbSqlBean__m_createTable_1__hO(this.contents, jm_createTableStatement_0(this.contents))
 }
-and c_InventoryEntity__m_update_1__pO = (jp_this, jp_p_updatedValues) => {
+and c_InventoryEntity__m_update_1__pO__xHashMap = (jp_this, jp_p_updatedValues) => {
   let this = ref(jp_this)
   let p_updatedValues = ref(jp_p_updatedValues)
   let l_updatedValues = ref(0.0)
   try {
     l_updatedValues := p_updatedValues.contents
-    ignore(c_AbSqlBean__m_updateWhere_3__hSOO(this.contents, jgetf_ID(c_InventoryEntity__uget_basicItemData(this.contents)), jm_get_1__hS(l_updatedValues.contents, jgetf_ID(c_InventoryEntity__uget_basicItemData(this.contents))), l_updatedValues.contents))
+    ignore(c_AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap(this.contents, jgetf_ID(c_InventoryEntity__uget_basicItemData(this.contents)), jm_get_1__hS(l_updatedValues.contents, jgetf_ID(c_InventoryEntity__uget_basicItemData(this.contents))), l_updatedValues.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

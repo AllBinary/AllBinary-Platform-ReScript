@@ -57,7 +57,7 @@ and c_OpenGLUtil__s_getInstance_0 = () => {
     ignore(c_OpenGLUtil__clinit())
     c_OpenGLUtil__sget_instance()
 }
-and c_OpenGLUtil__m_addImage_1__pO = (jp_this, jp_p_image) => {
+and c_OpenGLUtil__m_addImage_1__pO__xImage = (jp_this, jp_p_image) => {
   let this = ref(jp_this)
   let p_image = ref(jp_p_image)
   let l_image = ref(0.0)
@@ -68,7 +68,7 @@ and c_OpenGLUtil__m_clear_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_OpenGLUtil__m_addRunnable_1__pO = (jp_this, jp_p_runnable) => {
+and c_OpenGLUtil__m_addRunnable_1__pO__xRunnable = (jp_this, jp_p_runnable) => {
   let this = ref(jp_this)
   let p_runnable = ref(jp_p_runnable)
   let l_runnable = ref(0.0)

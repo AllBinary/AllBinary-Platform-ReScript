@@ -104,7 +104,7 @@ and c_AuthenticationTag__m_setNewPassword_1__pS = (jp_this, jp_p_value) => {
     ignore(c_AuthenticationTag__uset_newPassword(this.contents, l_value.contents))
     0.0
 }
-and c_AuthenticationTag__m_setRoles_1__pO = (jp_this, jp_p_values) => {
+and c_AuthenticationTag__m_setRoles_1__pO__xBasicArrayList = (jp_this, jp_p_values) => {
   let this = ref(jp_this)
   let p_values = ref(jp_p_values)
   let l_values = ref(0.0)
@@ -357,12 +357,12 @@ and c_AuthenticationTag__m_isRoleValid_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_method := jm_getMethod_2__hSA(l_addressHelperClass.contents, jr_str(jr_lit("jls_8db1ade83e9318db")), l_methodParams.contents)
+          l_method := jm_getMethod_2__hSA__xString_ClassA(l_addressHelperClass.contents, jr_str(jr_lit("jls_8db1ade83e9318db")), l_methodParams.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
           l_methodArgs := jr_arrayOfL([c_AuthenticationTag__uget_userName(this.contents), c_AuthenticationTag__uget_password(this.contents), c_AuthenticationTag__uget_roles(this.contents)])
-          l_resultBoolean := jm_invoke_2__hOA(l_method.contents, l_anyType.contents, l_methodArgs.contents)
+          l_resultBoolean := jm_invoke_2__hOA__xAny_AnyA(l_method.contents, l_anyType.contents, l_methodArgs.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -536,12 +536,12 @@ and c_AuthenticationTag__m_isAuthenticationSessionValid_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_method := jm_getMethod_2__hSA(l_addressHelperClass.contents, jr_str(jr_lit("jls_cd2e22743d8615c5")), l_methodParams.contents)
+          l_method := jm_getMethod_2__hSA__xString_ClassA(l_addressHelperClass.contents, jr_str(jr_lit("jls_cd2e22743d8615c5")), l_methodParams.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
           l_methodArgs := jr_arrayOfL([c_AuthenticationTag__uget_roles(this.contents)])
-          l_resultBoolean := jm_invoke_2__hOA(l_method.contents, l_anyType.contents, l_methodArgs.contents)
+          l_resultBoolean := jm_invoke_2__hOA__xAny_AnyA(l_method.contents, l_anyType.contents, l_methodArgs.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -599,12 +599,12 @@ and c_AuthenticationTag__m_processIfNewLogin_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_method := jm_getMethod_2__hSA(l_helperClass.contents, jr_str(jr_lit("jls_18aa7f789ae4c8b9")), l_methodParams.contents)
+          l_method := jm_getMethod_2__hSA__xString_ClassA(l_helperClass.contents, jr_str(jr_lit("jls_18aa7f789ae4c8b9")), l_methodParams.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
           l_methodArgs := jr_arrayOfL([c_AuthenticationTag__uget_userName(this.contents), c_AuthenticationTag__uget_password(this.contents)])
-          l_resultBoolean := jm_invoke_2__hOA(l_method.contents, l_anyType.contents, l_methodArgs.contents)
+          l_resultBoolean := jm_invoke_2__hOA__xAny_AnyA(l_method.contents, l_anyType.contents, l_methodArgs.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

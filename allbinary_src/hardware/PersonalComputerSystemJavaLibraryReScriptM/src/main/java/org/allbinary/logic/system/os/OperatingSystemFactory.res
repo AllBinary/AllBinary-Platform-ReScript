@@ -175,7 +175,7 @@ and c_OperatingSystemFactory__m_getOperatingSystemInstance_0 = (jp_this) => {
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_putL_1__hO(c_OperatingSystemFactory__uget_logUtil(this.contents), l_log.contents))
+            ignore(jm_putL_1__hO__xLog(c_OperatingSystemFactory__uget_logUtil(this.contents), l_log.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }

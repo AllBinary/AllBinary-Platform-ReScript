@@ -81,18 +81,18 @@ and c_StylesValidationFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_StylesValidationFactory__m_getInstance_1__pO = (jp_this, jp_p_document) => {
+and c_StylesValidationFactory__m_getInstance_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
   let l_commonStrings = ref(0.0)
   let l_nodeList = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N70095 = ref(0.0)
+  let jfirst_N71223 = ref(0.0)
   let l_stylesNode = ref(0.0)
   let l_styleNodeList = ref(0.0)
   let l_styleNodesIndex = ref(0.0)
-  let jfirst_N70379 = ref(0.0)
+  let jfirst_N71507 = ref(0.0)
   let l_styleNode = ref(0.0)
   let l_cssElementStyleNodeList = ref(0.0)
   try {
@@ -106,7 +106,7 @@ and c_StylesValidationFactory__m_getInstance_1__pO = (jp_this, jp_p_document) =>
       throw(JReturn(0.0))
     }
     if (jm_contains_1__hU(c_LogConfigTypes__sget_LOGGING(), jgetf_VIEW(c_LogConfigTypeFactory__s_getInstance_0())) != 0.0) {
-      ignore(jm_putF_3__hSOS(c_StylesValidationFactory__uget_logUtil(this.contents), jr_concat(jr_str(jr_lit("jls_32846b43f577ad99")), c_XmlDocumentHelper__s_toString_1__hO(l_document.contents)), this.contents, jgetf_GET_INSTANCE(l_commonStrings.contents)))
+      ignore(jm_putF_3__hSOS(c_StylesValidationFactory__uget_logUtil(this.contents), jr_concat(jr_str(jr_lit("jls_32846b43f577ad99")), c_XmlDocumentHelper__s_toString_1__hO__xDocument(l_document.contents)), this.contents, jgetf_GET_INSTANCE(l_commonStrings.contents)))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -118,11 +118,11 @@ and c_StylesValidationFactory__m_getInstance_1__pO = (jp_this, jp_p_document) =>
       }
     }
     l_index := 0.0
-    jfirst_N70095 := 1.0
-    if !((jfirst_N70095.contents != 0.0)) {
+    jfirst_N71223 := 1.0
+    if !((jfirst_N71223.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N70095 := 0.0
+    jfirst_N71223 := 0.0
     try {
       while !(!((l_index.contents < jm_getLength_0(l_nodeList.contents)))) {
           l_stylesNode := jm_item_1__hI(l_nodeList.contents, l_index.contents)
@@ -140,11 +140,11 @@ and c_StylesValidationFactory__m_getInstance_1__pO = (jp_this, jp_p_document) =>
             }
           }
           l_styleNodesIndex := 0.0
-          jfirst_N70379 := 1.0
-          if !((jfirst_N70379.contents != 0.0)) {
+          jfirst_N71507 := 1.0
+          if !((jfirst_N71507.contents != 0.0)) {
             l_styleNodesIndex := ji((l_styleNodesIndex.contents +. 1.0))
           }
-          jfirst_N70379 := 0.0
+          jfirst_N71507 := 0.0
           try {
             while !(!((l_styleNodesIndex.contents < jm_size_0(l_styleNodeList.contents)))) {
                 l_styleNode := jm_get_1__hI(l_styleNodeList.contents, l_styleNodesIndex.contents)
@@ -161,11 +161,11 @@ and c_StylesValidationFactory__m_getInstance_1__pO = (jp_this, jp_p_document) =>
                     throw(JBreak)
                   }
                 }
-                throw(JReturn(c_CssElementsValidationFactory__s_getInstance_1__hO(l_cssElementStyleNodeList.contents)))
-              if !((jfirst_N70379.contents != 0.0)) {
+                throw(JReturn(c_CssElementsValidationFactory__s_getInstance_1__hO__xBasicArrayList(l_cssElementStyleNodeList.contents)))
+              if !((jfirst_N71507.contents != 0.0)) {
                 l_styleNodesIndex := ji((l_styleNodesIndex.contents +. 1.0))
               }
-              jfirst_N70379 := 0.0
+              jfirst_N71507 := 0.0
             }
           } catch {
           | JBreak => ()
@@ -173,10 +173,10 @@ and c_StylesValidationFactory__m_getInstance_1__pO = (jp_this, jp_p_document) =>
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N70095.contents != 0.0)) {
+        if !((jfirst_N71223.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N70095 := 0.0
+        jfirst_N71223 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -195,7 +195,7 @@ and c_StylesValidationFactory__m_getInstance_1__pO = (jp_this, jp_p_document) =>
   | JReturn(jrv) => jrv
   }
 }
-and c_StylesValidationFactory__s_getInstance_1__pO = (jp_p_hashMap) => {
+and c_StylesValidationFactory__s_getInstance_1__pO__xHashMap = (jp_p_hashMap) => {
   let p_hashMap = ref(jp_p_hashMap)
   let l_hashMap = ref(0.0)
   let l_stylesDocument = ref(0.0)
@@ -206,7 +206,7 @@ and c_StylesValidationFactory__s_getInstance_1__pO = (jp_p_hashMap) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    jm_getInstance_1__hO(c_StylesValidationFactory__s_getInstance_0(), l_stylesDocument.contents)
+    jm_getInstance_1__hO__xDocument(c_StylesValidationFactory__s_getInstance_0(), l_stylesDocument.contents)
   } catch {
   | JReturn(jrv) => jrv
   }

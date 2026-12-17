@@ -85,7 +85,7 @@ and c_HardwareFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_HardwareFactory__m_getInstance_1__pO = (jp_this, jp_p_os) => {
+and c_HardwareFactory__m_getInstance_1__pO__xGenericOperatingSystem = (jp_this, jp_p_os) => {
   let this = ref(jp_this)
   let p_os = ref(jp_p_os)
   let l_os = ref(0.0)

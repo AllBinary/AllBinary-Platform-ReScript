@@ -65,7 +65,7 @@ and c_MotionRectangleConstraints__m_getMaxDimension_0 = (jp_this) => {
   let this = ref(jp_this)
     c_MotionRectangleConstraints__uget_maxDimension(this.contents)
 }
-and c_MotionRectangleConstraints__m_isTooSmall_1__pO = (jp_this, jp_p_rectangle) => {
+and c_MotionRectangleConstraints__m_isTooSmall_1__pO__xRectangle = (jp_this, jp_p_rectangle) => {
   let this = ref(jp_this)
   let p_rectangle = ref(jp_p_rectangle)
   let l_rectangle = ref(0.0)
@@ -76,7 +76,7 @@ and c_MotionRectangleConstraints__m_isTooSmall_1__pO = (jp_this, jp_p_rectangle)
       0.0
     }
 }
-and c_MotionRectangleConstraints__m_isAreaTooSmall_1__pO = (jp_this, jp_p_rectangle) => {
+and c_MotionRectangleConstraints__m_isAreaTooSmall_1__pO__xRectangle = (jp_this, jp_p_rectangle) => {
   let this = ref(jp_this)
   let p_rectangle = ref(jp_p_rectangle)
   let l_rectangle = ref(0.0)
@@ -87,7 +87,7 @@ and c_MotionRectangleConstraints__m_isAreaTooSmall_1__pO = (jp_this, jp_p_rectan
       0.0
     }
 }
-and c_MotionRectangleConstraints__m_isTooBig_1__pO = (jp_this, jp_p_rectangle) => {
+and c_MotionRectangleConstraints__m_isTooBig_1__pO__xRectangle = (jp_this, jp_p_rectangle) => {
   let this = ref(jp_this)
   let p_rectangle = ref(jp_p_rectangle)
   let l_rectangle = ref(0.0)
@@ -98,7 +98,7 @@ and c_MotionRectangleConstraints__m_isTooBig_1__pO = (jp_this, jp_p_rectangle) =
       0.0
     }
 }
-and c_MotionRectangleConstraints__m_isValid_3__pOOO = (jp_this, jp_p_frame, jp_p_bufferedImage, jp_p_rectangle) => {
+and c_MotionRectangleConstraints__m_isValid_3__pOOO__xLong_BufferedImage_Rectangle = (jp_this, jp_p_frame, jp_p_bufferedImage, jp_p_rectangle) => {
   let this = ref(jp_this)
   let p_frame = ref(jp_p_frame)
   let p_bufferedImage = ref(jp_p_bufferedImage)
@@ -119,7 +119,7 @@ and c_MotionRectangleConstraints__m_isValid_3__pOOO = (jp_this, jp_p_frame, jp_p
   | JReturn(jrv) => jrv
   }
 }
-and c_MotionRectangleConstraints__m_setMinDimension_1__pO = (jp_this, jp_p_minDimension) => {
+and c_MotionRectangleConstraints__m_setMinDimension_1__pO__xDimension = (jp_this, jp_p_minDimension) => {
   let this = ref(jp_this)
   let p_minDimension = ref(jp_p_minDimension)
   let l_minDimension = ref(0.0)
@@ -127,7 +127,7 @@ and c_MotionRectangleConstraints__m_setMinDimension_1__pO = (jp_this, jp_p_minDi
     ignore(c_MotionRectangleConstraints__uset_minDimension(this.contents, l_minDimension.contents))
     0.0
 }
-and c_MotionRectangleConstraints__m_setMaxDimension_1__pO = (jp_this, jp_p_maxDimension) => {
+and c_MotionRectangleConstraints__m_setMaxDimension_1__pO__xDimension = (jp_this, jp_p_maxDimension) => {
   let this = ref(jp_this)
   let p_maxDimension = ref(jp_p_maxDimension)
   let l_maxDimension = ref(0.0)

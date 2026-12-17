@@ -72,7 +72,7 @@ and c_EmulatorCustomRenderer__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO = (jp_this, jp_p_gl, jp_p_eglConfig) => {
+and c_EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO__xGL10_EGLConfig = (jp_this, jp_p_gl, jp_p_eglConfig) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let p_eglConfig = ref(jp_p_eglConfig)

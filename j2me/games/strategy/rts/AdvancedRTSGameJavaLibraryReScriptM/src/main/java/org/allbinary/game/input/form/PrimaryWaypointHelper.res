@@ -85,7 +85,7 @@ and c_PrimaryWaypointHelper__m_getWaypointLayer_0 = (jp_this) => {
   let this = ref(jp_this)
     c_PrimaryWaypointHelper__uget_waypointLayer(this.contents)
 }
-and c_PrimaryWaypointHelper__m_setWaypointLayer_1__pO = (jp_this, jp_p_waypointLayer) => {
+and c_PrimaryWaypointHelper__m_setWaypointLayer_1__pO__xWaypointLayer = (jp_this, jp_p_waypointLayer) => {
   let this = ref(jp_this)
   let p_waypointLayer = ref(jp_p_waypointLayer)
   let l_waypointLayer = ref(0.0)

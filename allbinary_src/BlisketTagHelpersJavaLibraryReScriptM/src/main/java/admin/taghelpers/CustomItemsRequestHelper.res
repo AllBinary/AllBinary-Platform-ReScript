@@ -192,7 +192,7 @@ and c_CustomItemsRequestHelper__m_insert_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_insert_1__hO(jm_getCustomItemsEntityInstance_0(c_CustomItemsEntityFactory__s_getInstance_0()), l_values.contents))
+          ignore(jm_insert_1__hO__xBasicArrayList(jm_getCustomItemsEntityInstance_0(c_CustomItemsEntityFactory__s_getInstance_0()), l_values.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -286,7 +286,7 @@ and c_CustomItemsRequestHelper__m_update_0 = (jp_this) => {
     l_values := jm_getHashMap_0(this.contents)
     try {
       while !((jexc.contents != 0.0)) {
-          ignore(jm_update_1__hO(jm_getCustomItemsEntityInstance_0(c_CustomItemsEntityFactory__s_getInstance_0()), l_values.contents))
+          ignore(jm_update_1__hO__xHashMap(jm_getCustomItemsEntityInstance_0(c_CustomItemsEntityFactory__s_getInstance_0()), l_values.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

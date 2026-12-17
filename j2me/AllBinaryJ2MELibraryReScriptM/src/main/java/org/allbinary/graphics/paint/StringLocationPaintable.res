@@ -62,7 +62,7 @@ and c_StringLocationPaintable__new_1 = (jp_p_value) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_StringLocationPaintable__m_paintXY_3__pOII = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
+and c_StringLocationPaintable__m_paintXY_3__pOII__xGraphics_int_int = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_x = ref(jp_p_x)

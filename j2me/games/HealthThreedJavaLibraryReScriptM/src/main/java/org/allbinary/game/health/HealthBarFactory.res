@@ -55,7 +55,7 @@ and c_HealthBarFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_HealthBarFactory__m_getInstance_4__pOOII = (jp_this, jp_p_layerInterface, jp_p_healthInterface, jp_p_location, jp_p_direction) => {
+and c_HealthBarFactory__m_getInstance_4__pOOII__xAllBinaryLayer_Health_int_int = (jp_this, jp_p_layerInterface, jp_p_healthInterface, jp_p_location, jp_p_direction) => {
   let this = ref(jp_this)
   let p_layerInterface = ref(jp_p_layerInterface)
   let p_healthInterface = ref(jp_p_healthInterface)
@@ -81,7 +81,7 @@ and c_HealthBarFactory__m_getInstance_4__pOOII = (jp_this, jp_p_layerInterface, 
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      c_HealthBar__new_4(l_layerInterface.contents, l_healthInterface.contents, jm_getInstanceByLocation_2__hOI(l_healthBarAnimationInterfaceFactory.contents, l_layerInterface.contents, l_location.contents), l_direction.contents)
+      c_HealthBar__new_4(l_layerInterface.contents, l_healthInterface.contents, jm_getInstanceByLocation_2__hOI__xAllBinaryLayer_int(l_healthBarAnimationInterfaceFactory.contents, l_layerInterface.contents, l_location.contents), l_direction.contents)
     } else {
       c_HealthBar__new_4(l_layerInterface.contents, l_healthInterface.contents, c_HealthBarTwodAnimation__new_2(l_layerInterface.contents, l_location.contents), l_direction.contents)
     }

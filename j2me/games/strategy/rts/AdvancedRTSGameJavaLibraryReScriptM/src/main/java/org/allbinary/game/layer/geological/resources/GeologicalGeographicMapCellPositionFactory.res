@@ -62,7 +62,7 @@ and c_GeologicalGeographicMapCellPositionFactory__new_1 = (jp_p_resourcePerMapCe
   | JReturn(jrv) => jrv
   }
 }
-and c_GeologicalGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII = (jp_this, jp_p_geographicMapInterface, jp_p_i_column, jp_p_i_row, jp_p_columns, jp_p_rows, jp_p_width, jp_p_height) => {
+and c_GeologicalGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII__xBasicGeographicMap_int_int_int_int_int_int = (jp_this, jp_p_geographicMapInterface, jp_p_i_column, jp_p_i_row, jp_p_columns, jp_p_rows, jp_p_width, jp_p_height) => {
   let this = ref(jp_this)
   let p_geographicMapInterface = ref(jp_p_geographicMapInterface)
   let p_i_column = ref(jp_p_i_column)

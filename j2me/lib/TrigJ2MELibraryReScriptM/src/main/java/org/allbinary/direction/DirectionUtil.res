@@ -127,14 +127,14 @@ and c_DirectionUtil__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_DirectionUtil__m_getAngle_1__pO = (jp_this, jp_p_direction) => {
+and c_DirectionUtil__m_getAngle_1__pO__xDirection = (jp_this, jp_p_direction) => {
   let this = ref(jp_this)
   let p_direction = ref(jp_p_direction)
   let l_direction = ref(0.0)
     l_direction := p_direction.contents
     jr_aget(c_DirectionUtil__uget_directionArray2(this.contents), jm_getValue_0(l_direction.contents))
 }
-and c_DirectionUtil__m_getFrameAngle_1__pO = (jp_this, jp_p_direction) => {
+and c_DirectionUtil__m_getFrameAngle_1__pO__xDirection = (jp_this, jp_p_direction) => {
   let this = ref(jp_this)
   let p_direction = ref(jp_p_direction)
   let l_direction = ref(0.0)

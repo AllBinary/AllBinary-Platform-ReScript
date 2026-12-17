@@ -74,7 +74,7 @@ and c_OpenGLLogUtil__s_getInstance_0 = () => {
     ignore(c_OpenGLLogUtil__clinit())
     c_OpenGLLogUtil__sget_instance()
 }
-and c_OpenGLLogUtil__m_logError_1__pO = (jp_this, jp_p_gl) => {
+and c_OpenGLLogUtil__m_logError_1__pO__xGL10 = (jp_this, jp_p_gl) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let l_gl = ref(0.0)
@@ -109,7 +109,7 @@ and c_OpenGLLogUtil__m_logError_1__pO = (jp_this, jp_p_gl) => {
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
-        ignore(jm_glGetIntegerv_3__hIAI(l_gl.contents, c_GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSize.contents, 0.0))
+        ignore(jm_glGetIntegerv_3__hIAI__xint_intA_int(l_gl.contents, c_GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSize.contents, 0.0))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
@@ -135,7 +135,7 @@ and c_OpenGLLogUtil__m_logError_1__pO = (jp_this, jp_p_gl) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_OpenGLLogUtil__m_logError_2__pOO = (jp_this, jp_p_gl, jp_p_image) => {
+and c_OpenGLLogUtil__m_logError_2__pOO__xGL10_Image = (jp_this, jp_p_gl, jp_p_image) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let p_image = ref(jp_p_image)
@@ -173,7 +173,7 @@ and c_OpenGLLogUtil__m_logError_2__pOO = (jp_this, jp_p_gl, jp_p_image) => {
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
-        ignore(jm_glGetIntegerv_3__hIAI(l_gl.contents, c_GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSize.contents, 0.0))
+        ignore(jm_glGetIntegerv_3__hIAI__xint_intA_int(l_gl.contents, c_GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSize.contents, 0.0))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }

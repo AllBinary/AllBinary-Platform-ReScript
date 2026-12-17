@@ -55,7 +55,7 @@ and c_TopViewCharacterBehavior__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_TopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO = (jp_this, jp_p_layer, jp_p_direction, jp_p_x, jp_p_y, jp_p_geographicMapInterfaceArray, jp_p_geographicMapCellPosition) => {
+and c_TopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO__xAllBinaryLayer_Direction_int_int_BasicGeographicMapA_GeographicMapCellPosition = (jp_this, jp_p_layer, jp_p_direction, jp_p_x, jp_p_y, jp_p_geographicMapInterfaceArray, jp_p_geographicMapCellPosition) => {
   let this = ref(jp_this)
   let p_layer = ref(jp_p_layer)
   let p_direction = ref(jp_p_direction)
@@ -77,7 +77,7 @@ and c_TopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO = (jp_this, jp_p_layer
     l_geographicMapCellPosition := p_geographicMapCellPosition.contents
     0.0
 }
-and c_TopViewCharacterBehavior__m_terrainMove_4__pOAII = (jp_this, jp_p_layer, jp_p_geographicMapInterfaceArray, jp_p_x, jp_p_y) => {
+and c_TopViewCharacterBehavior__m_terrainMove_4__pOAII__xAllBinaryLayer_BasicGeographicMapA_int_int = (jp_this, jp_p_layer, jp_p_geographicMapInterfaceArray, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_layer = ref(jp_p_layer)
   let p_geographicMapInterfaceArray = ref(jp_p_geographicMapInterfaceArray)
@@ -93,7 +93,7 @@ and c_TopViewCharacterBehavior__m_terrainMove_4__pOAII = (jp_this, jp_p_layer, j
     l_y := p_y.contents
     0.0
 }
-and c_TopViewCharacterBehavior__m_hasSolidBlock_2__pAA = (jp_this, jp_p_geographicMapInterfaceArray, jp_p_geographicMapCellTypeArray) => {
+and c_TopViewCharacterBehavior__m_hasSolidBlock_2__pAA__xBasicGeographicMapA_GeographicMapCellTypeA = (jp_this, jp_p_geographicMapInterfaceArray, jp_p_geographicMapCellTypeArray) => {
   let this = ref(jp_this)
   let p_geographicMapInterfaceArray = ref(jp_p_geographicMapInterfaceArray)
   let p_geographicMapCellTypeArray = ref(jp_p_geographicMapCellTypeArray)
@@ -102,18 +102,18 @@ and c_TopViewCharacterBehavior__m_hasSolidBlock_2__pAA = (jp_this, jp_p_geograph
   let l_size = ref(0.0)
   let l_basicTopViewGeographicMapCellTypeFactory = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N70375 = ref(0.0)
+  let jfirst_N70390 = ref(0.0)
   try {
     l_geographicMapInterfaceArray := p_geographicMapInterfaceArray.contents
     l_geographicMapCellTypeArray := p_geographicMapCellTypeArray.contents
     l_size := jr_alen(l_geographicMapInterfaceArray.contents)
     l_basicTopViewGeographicMapCellTypeFactory := 0.0
     l_index := 0.0
-    jfirst_N70375 := 1.0
-    if !((jfirst_N70375.contents != 0.0)) {
+    jfirst_N70390 := 1.0
+    if !((jfirst_N70390.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N70375 := 0.0
+    jfirst_N70390 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_basicTopViewGeographicMapCellTypeFactory := jm_getGeographicMapCellTypeFactory_0(jr_aget(l_geographicMapInterfaceArray.contents, l_index.contents))
@@ -123,10 +123,10 @@ and c_TopViewCharacterBehavior__m_hasSolidBlock_2__pAA = (jp_this, jp_p_geograph
           if (jm_isType_1__hO(jgetf_BLOCK_CELL_TYPE(l_basicTopViewGeographicMapCellTypeFactory.contents), jr_aget(l_geographicMapCellTypeArray.contents, l_index.contents)) != 0.0) {
             throw(JReturn(1.0))
           }
-        if !((jfirst_N70375.contents != 0.0)) {
+        if !((jfirst_N70390.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N70375 := 0.0
+        jfirst_N70390 := 0.0
       }
     } catch {
     | JBreak => ()

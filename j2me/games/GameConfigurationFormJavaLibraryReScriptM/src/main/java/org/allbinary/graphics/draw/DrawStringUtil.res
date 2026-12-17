@@ -84,7 +84,7 @@ and c_DrawStringUtil__s_getInstance_0 = () => {
     ignore(c_DrawStringUtil__clinit())
     c_DrawStringUtil__sget_instance()
 }
-and c_DrawStringUtil__m_drawCenterString_6__pOSIIII = (jp_this, jp_p_graphics, jp_p_string, jp_p_offset, jp_p_length, jp_p_x, jp_p_y) => {
+and c_DrawStringUtil__m_drawCenterString_6__pOSIIII__xGraphics_String_int_int_int_int = (jp_this, jp_p_graphics, jp_p_string, jp_p_offset, jp_p_length, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_string = ref(jp_p_string)
@@ -136,7 +136,7 @@ and c_DrawStringUtil__m_drawCenterString_6__pOSIIII = (jp_this, jp_p_graphics, j
   | JReturn(jrv) => jrv
   }
 }
-and c_DrawStringUtil__m_drawCenterStrings_6__pOAIIII = (jp_this, jp_p_graphics, jp_p_stringArray, jp_p_maxWidth, jp_p_charHeight, jp_p_x, jp_p_y) => {
+and c_DrawStringUtil__m_drawCenterStrings_6__pOAIIII__xGraphics_StringA_int_int_int_int = (jp_this, jp_p_graphics, jp_p_stringArray, jp_p_maxWidth, jp_p_charHeight, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_stringArray = ref(jp_p_stringArray)
@@ -215,7 +215,7 @@ and c_DrawStringUtil__m_drawCenterStrings_6__pOAIIII = (jp_this, jp_p_graphics, 
                       l_currentLength := l_linePortion.contents
                     }
                   }
-                  ignore(jm_drawCenterString_6__hOSIIII(this.contents, l_graphics.contents, l_string.contents, l_offset.contents, l_currentLength.contents, l_x.contents, ji((l_y.contents +. (ji(jr_imul((ji((l_index.contents +. jr_postinc(l_extraLines)))), l_charHeight.contents)))))))
+                  ignore(jm_drawCenterString_6__hOSIIII__xGraphics_String_int_int_int_int(this.contents, l_graphics.contents, l_string.contents, l_offset.contents, l_currentLength.contents, l_x.contents, ji((l_y.contents +. (ji(jr_imul((ji((l_index.contents +. jr_postinc(l_extraLines)))), l_charHeight.contents)))))))
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }

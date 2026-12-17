@@ -61,7 +61,7 @@ and c_DemoCanvasProgressUtil__s_showProgress_1__pO = (jp_p_demoCanvas) => {
   try {
     ignore(c_DemoCanvasProgressUtil__clinit())
     l_demoCanvas := p_demoCanvas.contents
-    ignore(c_DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__hOZ(l_demoCanvas.contents, 0.0))
+    ignore(c_DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__hOZ__xDemoCanvas_boolean(l_demoCanvas.contents, 0.0))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -101,7 +101,7 @@ and c_DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__pOZ = (
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setDefaultPaintableInterface_1__hO(l_demoCanvas.contents, c_PaintableComposite__new_1(l_paintableArray.contents)))
+    ignore(jm_setDefaultPaintableInterface_1__hO__xPaintableComposite(l_demoCanvas.contents, c_PaintableComposite__new_1(l_paintableArray.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

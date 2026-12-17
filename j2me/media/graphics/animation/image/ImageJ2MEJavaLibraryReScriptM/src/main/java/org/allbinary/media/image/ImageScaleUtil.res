@@ -72,7 +72,7 @@ and c_ImageScaleUtil__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageScaleUtil__m_createImage2_7__pOODDDDZ = (jp_this, jp_p_imageCache, jp_p_originalImage, jp_p_scaleNominatorX, jp_p_scaleDenominatorX, jp_p_scaleNominatorY, jp_p_scaleDenominatorY, jp_p_cached) => {
+and c_ImageScaleUtil__m_createImage2_7__pOODDDDZ__xImageCache_Image_float_float_float_float_boolean = (jp_this, jp_p_imageCache, jp_p_originalImage, jp_p_scaleNominatorX, jp_p_scaleDenominatorX, jp_p_scaleNominatorY, jp_p_scaleDenominatorY, jp_p_cached) => {
   let this = ref(jp_this)
   let p_imageCache = ref(jp_p_imageCache)
   let p_originalImage = ref(jp_p_originalImage)
@@ -95,9 +95,9 @@ and c_ImageScaleUtil__m_createImage2_7__pOODDDDZ = (jp_this, jp_p_imageCache, jp
     l_scaleNominatorY := p_scaleNominatorY.contents
     l_scaleDenominatorY := p_scaleDenominatorY.contents
     l_cached := p_cached.contents
-    jm_createImage3_8__hOODDDDZZ(this.contents, l_imageCache.contents, l_originalImage.contents, l_scaleNominatorX.contents, l_scaleDenominatorX.contents, l_scaleNominatorY.contents, l_scaleDenominatorY.contents, l_cached.contents, 1.0)
+    jm_createImage3_8__hOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean(this.contents, l_imageCache.contents, l_originalImage.contents, l_scaleNominatorX.contents, l_scaleDenominatorX.contents, l_scaleNominatorY.contents, l_scaleDenominatorY.contents, l_cached.contents, 1.0)
 }
-and c_ImageScaleUtil__m_createImage3_8__pOODDDDZZ = (jp_this, jp_p_imageCache, jp_p_originalImage, jp_p_scaleNominatorX, jp_p_scaleDenominatorX, jp_p_scaleNominatorY, jp_p_scaleDenominatorY, jp_p_cached, jp_p_mutable) => {
+and c_ImageScaleUtil__m_createImage3_8__pOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean = (jp_this, jp_p_imageCache, jp_p_originalImage, jp_p_scaleNominatorX, jp_p_scaleDenominatorX, jp_p_scaleNominatorY, jp_p_scaleDenominatorY, jp_p_cached, jp_p_mutable) => {
   let this = ref(jp_this)
   let p_imageCache = ref(jp_p_imageCache)
   let p_originalImage = ref(jp_p_originalImage)

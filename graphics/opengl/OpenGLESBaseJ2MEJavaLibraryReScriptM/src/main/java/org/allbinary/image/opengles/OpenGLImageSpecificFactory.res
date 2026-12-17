@@ -84,7 +84,7 @@ and c_OpenGLImageSpecificFactory__s_getInstance_0 = () => {
     ignore(c_OpenGLImageSpecificFactory__clinit())
     c_OpenGLImageSpecificFactory__sget_instance()
 }
-and c_OpenGLImageSpecificFactory__m_setImageFactory_1__pO = (jp_this, jp_p_imageFactory) => {
+and c_OpenGLImageSpecificFactory__m_setImageFactory_1__pO__xOpenGLImageFactory = (jp_this, jp_p_imageFactory) => {
   let this = ref(jp_this)
   let p_imageFactory = ref(jp_p_imageFactory)
   let l_imageFactory = ref(0.0)

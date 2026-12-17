@@ -71,7 +71,7 @@ and c_ParentInventoryTagHelper__s_getInstance_0 = () => {
     ignore(c_ParentInventoryTagHelper__clinit())
     c_ParentInventoryTagHelper__sget_instance()
 }
-and c_ParentInventoryTagHelper__m_isValid_2__pOO = (jp_this, jp_p_tagClass, jp_p_parentTag) => {
+and c_ParentInventoryTagHelper__m_isValid_2__pOO__xAny_Tag = (jp_this, jp_p_tagClass, jp_p_parentTag) => {
   let this = ref(jp_this)
   let p_tagClass = ref(jp_p_tagClass)
   let p_parentTag = ref(jp_p_parentTag)

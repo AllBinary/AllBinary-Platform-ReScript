@@ -71,7 +71,7 @@ and c_InventoryItemViewParentTagHelper__s_getInstance_0 = () => {
     ignore(c_InventoryItemViewParentTagHelper__clinit())
     c_InventoryItemViewParentTagHelper__sget_instance()
 }
-and c_InventoryItemViewParentTagHelper__m_getInventoryItemView_1__pO = (jp_this, jp_p_inventoryTag) => {
+and c_InventoryItemViewParentTagHelper__m_getInventoryItemView_1__pO__xHelperTag = (jp_this, jp_p_inventoryTag) => {
   let this = ref(jp_this)
   let p_inventoryTag = ref(jp_p_inventoryTag)
   let l_inventoryTag = ref(0.0)
@@ -127,7 +127,7 @@ and c_InventoryItemViewParentTagHelper__m_getInventoryItemView_1__pO = (jp_this,
   | JReturn(jrv) => jrv
   }
 }
-and c_InventoryItemViewParentTagHelper__m_getDownloadableInventoryItemView_1__pO = (jp_this, jp_p_inventoryTag) => {
+and c_InventoryItemViewParentTagHelper__m_getDownloadableInventoryItemView_1__pO__xHelperTag = (jp_this, jp_p_inventoryTag) => {
   let this = ref(jp_this)
   let p_inventoryTag = ref(jp_p_inventoryTag)
   let l_inventoryTag = ref(0.0)
@@ -183,7 +183,7 @@ and c_InventoryItemViewParentTagHelper__m_getDownloadableInventoryItemView_1__pO
   | JReturn(jrv) => jrv
   }
 }
-and c_InventoryItemViewParentTagHelper__m_getRequestMapInterface_1__pO = (jp_this, jp_p_inventoryTag) => {
+and c_InventoryItemViewParentTagHelper__m_getRequestMapInterface_1__pO__xHelperTag = (jp_this, jp_p_inventoryTag) => {
   let this = ref(jp_this)
   let p_inventoryTag = ref(jp_p_inventoryTag)
   let l_inventoryTag = ref(0.0)
@@ -239,7 +239,7 @@ and c_InventoryItemViewParentTagHelper__m_getRequestMapInterface_1__pO = (jp_thi
   | JReturn(jrv) => jrv
   }
 }
-and c_InventoryItemViewParentTagHelper__m_checkForValidationViewHelper_1__pO = (jp_this, jp_p_helperObject) => {
+and c_InventoryItemViewParentTagHelper__m_checkForValidationViewHelper_1__pO__xAny = (jp_this, jp_p_helperObject) => {
   let this = ref(jp_this)
   let p_helperObject = ref(jp_p_helperObject)
   let l_helperObject = ref(0.0)

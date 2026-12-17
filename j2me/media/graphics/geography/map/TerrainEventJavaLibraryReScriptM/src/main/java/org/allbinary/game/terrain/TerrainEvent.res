@@ -102,7 +102,7 @@ and c_TerrainEvent__m_getBasicTerrainInfo_0 = (jp_this) => {
   let this = ref(jp_this)
     c_TerrainEvent__uget_basicTerrainInfo(this.contents)
 }
-and c_TerrainEvent__m_setBasicTerrainInfo_1__pO = (jp_this, jp_p_basicTerrainInfo) => {
+and c_TerrainEvent__m_setBasicTerrainInfo_1__pO__xBasicTerrainInfo = (jp_this, jp_p_basicTerrainInfo) => {
   let this = ref(jp_this)
   let p_basicTerrainInfo = ref(jp_p_basicTerrainInfo)
   let l_basicTerrainInfo = ref(0.0)
@@ -110,7 +110,7 @@ and c_TerrainEvent__m_setBasicTerrainInfo_1__pO = (jp_this, jp_p_basicTerrainInf
     ignore(c_TerrainEvent__uset_basicTerrainInfo(this.contents, l_basicTerrainInfo.contents))
     0.0
 }
-and c_TerrainEvent__m_setBasicTerrainInfoForCircularStaticPool_1__pO = (jp_this, jp_p_basicTerrainInfo) => {
+and c_TerrainEvent__m_setBasicTerrainInfoForCircularStaticPool_1__pO__xBasicTerrainInfo = (jp_this, jp_p_basicTerrainInfo) => {
   let this = ref(jp_this)
   let p_basicTerrainInfo = ref(jp_p_basicTerrainInfo)
   let l_basicTerrainInfo = ref(0.0)

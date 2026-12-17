@@ -107,7 +107,7 @@ and c_GuiLog__m_showDialog_1__pS = (jp_this, jp_p_msg) => {
     if (l_x.contents > 550.0) {
       l_x := 550.0
     }
-    ignore(jm_setLayout_1__hO(jm_getContentPane_0(l_error.contents), c_GridLayout__new_2(1.0, 1.0)))
+    ignore(jm_setLayout_1__hO__xGridLayout(jm_getContentPane_0(l_error.contents), c_GridLayout__new_2(1.0, 1.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -117,7 +117,7 @@ and c_GuiLog__m_showDialog_1__pS = (jp_this, jp_p_msg) => {
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_add_1__hO(jm_getContentPane_0(l_error.contents), c_JScrollPane__new_1(c_JTextArea__new_1(l_msg.contents))))
+      ignore(jm_add_1__hO__xJScrollPane(jm_getContentPane_0(l_error.contents), c_JScrollPane__new_1(c_JTextArea__new_1(l_msg.contents))))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -127,7 +127,7 @@ and c_GuiLog__m_showDialog_1__pS = (jp_this, jp_p_msg) => {
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_add_1__hO(jm_getContentPane_0(l_error.contents), c_JScrollPane__new_1(c_JLabel__new_1(l_msg.contents))))
+      ignore(jm_add_1__hO__xJScrollPane(jm_getContentPane_0(l_error.contents), c_JScrollPane__new_1(c_JLabel__new_1(l_msg.contents))))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -141,7 +141,7 @@ and c_GuiLog__m_showDialog_1__pS = (jp_this, jp_p_msg) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GuiLog__m_put_3__pSOS = (jp_this, jp_p_specialMessage, jp_p_anyType, jp_p_functionName) => {
+and c_GuiLog__m_put_3__pSOS__xString_Any_String = (jp_this, jp_p_specialMessage, jp_p_anyType, jp_p_functionName) => {
   let this = ref(jp_this)
   let p_specialMessage = ref(jp_p_specialMessage)
   let p_anyType = ref(jp_p_anyType)
@@ -154,7 +154,7 @@ and c_GuiLog__m_put_3__pSOS = (jp_this, jp_p_specialMessage, jp_p_anyType, jp_p_
     l_functionName := p_functionName.contents
     jm_put_4__hSOSN(this.contents, l_specialMessage.contents, l_anyType.contents, l_functionName.contents, 0.0)
 }
-and c_GuiLog__m_put_4__pSOSO = (jp_this, jp_p_specialMessage, jp_p_anyType, jp_p_functionName, jp_p_exception) => {
+and c_GuiLog__m_put_4__pSOSO__xString_Any_String_Exception = (jp_this, jp_p_specialMessage, jp_p_anyType, jp_p_functionName, jp_p_exception) => {
   let this = ref(jp_this)
   let p_specialMessage = ref(jp_p_specialMessage)
   let p_anyType = ref(jp_p_anyType)
@@ -171,7 +171,7 @@ and c_GuiLog__m_put_4__pSOSO = (jp_this, jp_p_specialMessage, jp_p_anyType, jp_p
     l_anyType := p_anyType.contents
     l_functionName := p_functionName.contents
     l_exception := p_exception.contents
-    l_data := jm_get_4__hSSSO(c_GuiLog__uget_logFormatUtil(this.contents), l_specialMessage.contents, jr_classNameOf(l_anyType.contents), l_functionName.contents, l_exception.contents)
+    l_data := jm_get_4__hSSSO__xString_String_String_Exception(c_GuiLog__uget_logFormatUtil(this.contents), l_specialMessage.contents, jr_classNameOf(l_anyType.contents), l_functionName.contents, l_exception.contents)
     try {
       while !((jexc.contents != 0.0)) {
           ignore(jm_showDialog_1__hS(this.contents, l_data.contents))
@@ -184,7 +184,7 @@ and c_GuiLog__m_put_4__pSOSO = (jp_this, jp_p_specialMessage, jp_p_anyType, jp_p
           }
           throw(JReturn(l_data.contents))
           throw(JBreak)
-        l_data := jm_get_4__hSSSO(c_GuiLog__uget_logFormatUtil(this.contents), l_specialMessage.contents, jr_classNameOf(l_anyType.contents), l_functionName.contents, l_exception.contents)
+        l_data := jm_get_4__hSSSO__xString_String_String_Exception(c_GuiLog__uget_logFormatUtil(this.contents), l_specialMessage.contents, jr_classNameOf(l_anyType.contents), l_functionName.contents, l_exception.contents)
       }
     } catch {
     | JBreak => ()
@@ -220,7 +220,7 @@ and c_GuiLog__m_put_3__pSSS = (jp_this, jp_p_specialMessage, jp_p_className, jp_
     l_functionName := p_functionName.contents
     jm_put_4__hSSSN(this.contents, l_specialMessage.contents, l_className.contents, l_functionName.contents, 0.0)
 }
-and c_GuiLog__m_put_4__pSSSO = (jp_this, jp_p_specialMessage, jp_p_className, jp_p_functionName, jp_p_exception) => {
+and c_GuiLog__m_put_4__pSSSO__xString_String_String_Exception = (jp_this, jp_p_specialMessage, jp_p_className, jp_p_functionName, jp_p_exception) => {
   let this = ref(jp_this)
   let p_specialMessage = ref(jp_p_specialMessage)
   let p_className = ref(jp_p_className)
@@ -237,7 +237,7 @@ and c_GuiLog__m_put_4__pSSSO = (jp_this, jp_p_specialMessage, jp_p_className, jp
     l_className := p_className.contents
     l_functionName := p_functionName.contents
     l_exception := p_exception.contents
-    l_data := jm_get_4__hSSSO(c_GuiLog__uget_logFormatUtil(this.contents), l_specialMessage.contents, l_className.contents, l_functionName.contents, l_exception.contents)
+    l_data := jm_get_4__hSSSO__xString_String_String_Exception(c_GuiLog__uget_logFormatUtil(this.contents), l_specialMessage.contents, l_className.contents, l_functionName.contents, l_exception.contents)
     try {
       while !((jexc.contents != 0.0)) {
           ignore(jm_showDialog_1__hS(this.contents, l_data.contents))
@@ -250,7 +250,7 @@ and c_GuiLog__m_put_4__pSSSO = (jp_this, jp_p_specialMessage, jp_p_className, jp
           }
           throw(JReturn(l_data.contents))
           throw(JBreak)
-        l_data := jm_get_4__hSSSO(c_GuiLog__uget_logFormatUtil(this.contents), l_specialMessage.contents, l_className.contents, l_functionName.contents, l_exception.contents)
+        l_data := jm_get_4__hSSSO__xString_String_String_Exception(c_GuiLog__uget_logFormatUtil(this.contents), l_specialMessage.contents, l_className.contents, l_functionName.contents, l_exception.contents)
       }
     } catch {
     | JBreak => ()

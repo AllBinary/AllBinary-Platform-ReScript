@@ -76,7 +76,7 @@ and c_GeographicPathFinderBase__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GeographicPathFinderBase__m_searchTotalPath_3__pOOI = (jp_this, jp_p_startPathFindingNodeList, jp_p_endPathFindingNodeList, jp_p_totalPaths) => {
+and c_GeographicPathFinderBase__m_searchTotalPath_3__pOOI__xBasicArrayList_BasicArrayList_int = (jp_this, jp_p_startPathFindingNodeList, jp_p_endPathFindingNodeList, jp_p_totalPaths) => {
   let this = ref(jp_this)
   let p_startPathFindingNodeList = ref(jp_p_startPathFindingNodeList)
   let p_endPathFindingNodeList = ref(jp_p_endPathFindingNodeList)
@@ -97,7 +97,7 @@ and c_GeographicPathFinderBase__m_searchTotalPath_3__pOOI = (jp_this, jp_p_start
   | JReturn(jrv) => jrv
   }
 }
-and c_GeographicPathFinderBase__m_searchTotalPathN_4__pOOIO = (jp_this, jp_p_startPathFindingNodeList, jp_p_endPathFindingNodeList, jp_p_totalPaths, jp_p_multipassState) => {
+and c_GeographicPathFinderBase__m_searchTotalPathN_4__pOOIO__xBasicArrayList_BasicArrayList_int_MultipassState = (jp_this, jp_p_startPathFindingNodeList, jp_p_endPathFindingNodeList, jp_p_totalPaths, jp_p_multipassState) => {
   let this = ref(jp_this)
   let p_startPathFindingNodeList = ref(jp_p_startPathFindingNodeList)
   let p_endPathFindingNodeList = ref(jp_p_endPathFindingNodeList)

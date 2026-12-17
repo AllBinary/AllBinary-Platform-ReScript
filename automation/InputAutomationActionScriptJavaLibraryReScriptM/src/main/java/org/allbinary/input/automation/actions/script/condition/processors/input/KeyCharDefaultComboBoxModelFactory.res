@@ -90,7 +90,7 @@ and c_KeyCharDefaultComboBoxModelFactory__s_getInstance_0 = () => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_keyChar := c_KeyStrokeMap__s_getChar_1__hO(l_keyStroke.contents)
+          l_keyChar := c_KeyStrokeMap__s_getChar_1__hO__xKeyStroke(l_keyStroke.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

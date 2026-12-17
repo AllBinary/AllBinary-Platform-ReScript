@@ -89,7 +89,7 @@ and c_SystemHardwareFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_SystemHardwareFactory__m_getInstance_1__pO = (jp_this, jp_p_operatingSystemInterface) => {
+and c_SystemHardwareFactory__m_getInstance_1__pO__xGenericOperatingSystem = (jp_this, jp_p_operatingSystemInterface) => {
   let this = ref(jp_this)
   let p_operatingSystemInterface = ref(jp_p_operatingSystemInterface)
   let l_operatingSystemInterface = ref(0.0)
@@ -99,7 +99,7 @@ and c_SystemHardwareFactory__m_getInstance_1__pO = (jp_this, jp_p_operatingSyste
     try {
       while true {
           if (c_SystemHardwareFactory__uget_hardwareInterface(this.contents) == c_NoHardware__s_getInstance_0()) {
-            ignore(c_SystemHardwareFactory__uset_hardwareInterface(this.contents, jm_getInstance_1__hO(c_HardwareFactory__s_getInstance_0(), l_operatingSystemInterface.contents)))
+            ignore(c_SystemHardwareFactory__uset_hardwareInterface(this.contents, jm_getInstance_1__hO__xGenericOperatingSystem(c_HardwareFactory__s_getInstance_0(), l_operatingSystemInterface.contents)))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }

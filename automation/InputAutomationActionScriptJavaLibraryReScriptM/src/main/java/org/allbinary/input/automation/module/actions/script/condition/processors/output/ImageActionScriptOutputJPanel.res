@@ -93,7 +93,7 @@ and c_ImageActionScriptOutputJPanel__m_set_0 = (jp_this) => {
   let l_selectedArray = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N69214 = ref(0.0)
+  let jfirst_N69316 = ref(0.0)
   let l_imageType = ref(0.0)
   try {
     ignore(jm_setImageTypeJlistModel_0(this.contents))
@@ -117,11 +117,11 @@ and c_ImageActionScriptOutputJPanel__m_set_0 = (jp_this) => {
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N69214 := 1.0
-    if !((jfirst_N69214.contents != 0.0)) {
+    jfirst_N69316 := 1.0
+    if !((jfirst_N69316.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N69214 := 0.0
+    jfirst_N69316 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_imageType := jm_get_1__hI(l_vector.contents, l_index.contents)
@@ -132,10 +132,10 @@ and c_ImageActionScriptOutputJPanel__m_set_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N69214.contents != 0.0)) {
+        if !((jfirst_N69316.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N69214 := 0.0
+        jfirst_N69316 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -143,7 +143,7 @@ and c_ImageActionScriptOutputJPanel__m_set_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setSelectedIndices_1__hA(c_ImageActionScriptOutputJPanel__uget_itemTypesJList(this.contents), l_selectedArray.contents))
+    ignore(jm_setSelectedIndices_1__hA__xintA(c_ImageActionScriptOutputJPanel__uget_itemTypesJList(this.contents), l_selectedArray.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -177,11 +177,11 @@ and c_ImageActionScriptOutputJPanel__m_update_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_imageTypes := c_ImageTypes__s_valueOf_1__hA(l_anyType.contents)
+    l_imageTypes := c_ImageTypes__s_valueOf_1__hA__xAnyA(l_anyType.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setImageTypes_1__hO(c_ImageActionScriptOutputJPanel__uget_capturedImageActionScriptOutputInterface(this.contents), l_imageTypes.contents))
+    ignore(jm_setImageTypes_1__hO__xImageTypes(c_ImageActionScriptOutputJPanel__uget_capturedImageActionScriptOutputInterface(this.contents), l_imageTypes.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -222,7 +222,7 @@ and c_ImageActionScriptOutputJPanel__m_setImageTypeJlistModel_0 = (jp_this) => {
   let l_vector = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N70115 = ref(0.0)
+  let jfirst_N70217 = ref(0.0)
   let l_imageType = ref(0.0)
   try {
     l_defaultListModel := c_DefaultListModel__new_0()
@@ -238,11 +238,11 @@ and c_ImageActionScriptOutputJPanel__m_setImageTypeJlistModel_0 = (jp_this) => {
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N70115 := 1.0
-    if !((jfirst_N70115.contents != 0.0)) {
+    jfirst_N70217 := 1.0
+    if !((jfirst_N70217.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N70115 := 0.0
+    jfirst_N70217 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_imageType := jm_get_1__hI(l_vector.contents, l_index.contents)
@@ -253,10 +253,10 @@ and c_ImageActionScriptOutputJPanel__m_setImageTypeJlistModel_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N70115.contents != 0.0)) {
+        if !((jfirst_N70217.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N70115 := 0.0
+        jfirst_N70217 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -264,7 +264,7 @@ and c_ImageActionScriptOutputJPanel__m_setImageTypeJlistModel_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setModel_1__hO(c_ImageActionScriptOutputJPanel__uget_itemTypesJList(this.contents), l_defaultListModel.contents))
+    ignore(jm_setModel_1__hO__xDefaultListModel(c_ImageActionScriptOutputJPanel__uget_itemTypesJList(this.contents), l_defaultListModel.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -277,7 +277,7 @@ and c_ImageActionScriptOutputJPanel__m_getCapturedImageActionJDialog_0 = (jp_thi
   let this = ref(jp_this)
     c_ImageActionScriptOutputJPanel__uget_capturedImageActionJDialog(this.contents)
 }
-and c_ImageActionScriptOutputJPanel__m_setCapturedImageActionJDialog_1__pO = (jp_this, jp_p_capturedImageActionJDialog) => {
+and c_ImageActionScriptOutputJPanel__m_setCapturedImageActionJDialog_1__pO__xJDialog = (jp_this, jp_p_capturedImageActionJDialog) => {
   let this = ref(jp_this)
   let p_capturedImageActionJDialog = ref(jp_p_capturedImageActionJDialog)
   let l_capturedImageActionJDialog = ref(0.0)
@@ -326,7 +326,7 @@ and c_ImageActionScriptOutputJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setMinimumSize_1__hO(c_ImageActionScriptOutputJPanel__uget_capturedImageActionJDialog(this.contents), c_Dimension__new_2(250.0, 250.0)))
+    ignore(jm_setMinimumSize_1__hO__xDimension(c_ImageActionScriptOutputJPanel__uget_capturedImageActionJDialog(this.contents), c_Dimension__new_2(250.0, 250.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -338,7 +338,7 @@ and c_ImageActionScriptOutputJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addActionListener_1__hO(c_ImageActionScriptOutputJPanel__uget_okJButton(this.contents), c_ImageActionScriptOutputJPanel_1__new_1(this.contents)))
+    ignore(jm_addActionListener_1__hO__xActionListener(c_ImageActionScriptOutputJPanel__uget_okJButton(this.contents), c_ImageActionScriptOutputJPanel_1__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -350,7 +350,7 @@ and c_ImageActionScriptOutputJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setMargin_1__hO(c_ImageActionScriptOutputJPanel__uget_saveJCheckBox(this.contents), c_Insets__new_4(0.0, 0.0, 0.0, 0.0)))
+    ignore(jm_setMargin_1__hO__xInsets(c_ImageActionScriptOutputJPanel__uget_saveJCheckBox(this.contents), c_Insets__new_4(0.0, 0.0, 0.0, 0.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -362,15 +362,15 @@ and c_ImageActionScriptOutputJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setMargin_1__hO(c_ImageActionScriptOutputJPanel__uget_displayJCheckBox(this.contents), c_Insets__new_4(0.0, 0.0, 0.0, 0.0)))
+    ignore(jm_setMargin_1__hO__xInsets(c_ImageActionScriptOutputJPanel__uget_displayJCheckBox(this.contents), c_Insets__new_4(0.0, 0.0, 0.0, 0.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addActionListener_1__hO(c_ImageActionScriptOutputJPanel__uget_displayJCheckBox(this.contents), c_ImageActionScriptOutputJPanel_2__new_1(this.contents)))
+    ignore(jm_addActionListener_1__hO__xActionListener(c_ImageActionScriptOutputJPanel__uget_displayJCheckBox(this.contents), c_ImageActionScriptOutputJPanel_2__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setModel_1__hO(c_ImageActionScriptOutputJPanel__uget_itemTypesJList(this.contents), c_ImageActionScriptOutputJPanel_3__new_1(this.contents)))
+    ignore(jm_setModel_1__hO__xAbstractListModel(c_ImageActionScriptOutputJPanel__uget_itemTypesJList(this.contents), c_ImageActionScriptOutputJPanel_3__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -382,19 +382,19 @@ and c_ImageActionScriptOutputJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setLayout_1__hO(jm_getContentPane_0(c_ImageActionScriptOutputJPanel__uget_capturedImageActionJDialog(this.contents)), l_capturedImageActionJDialogLayout.contents))
+    ignore(jm_setLayout_1__hO__xGroupLayout(jm_getContentPane_0(c_ImageActionScriptOutputJPanel__uget_capturedImageActionJDialog(this.contents)), l_capturedImageActionJDialogLayout.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setHorizontalGroup_1__hU(l_capturedImageActionJDialogLayout.contents, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_capturedImageActionJDialogLayout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), jm_addContainerGap_0(jm_addGroup_1__hU(jm_createSequentialGroup_0(l_capturedImageActionJDialogLayout.contents), jm_addGroup_1__hU(jm_addGroup_1__hU(jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_capturedImageActionJDialogLayout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), jm_addComponent_1__hO(jm_addGap_3__hIII(jm_createSequentialGroup_0(l_capturedImageActionJDialogLayout.contents), 61.0, 61.0, 61.0), c_ImageActionScriptOutputJPanel__uget_titleJLabel(this.contents))), jm_addGroup_1__hU(jm_addContainerGap_0(jm_createSequentialGroup_0(l_capturedImageActionJDialogLayout.contents)), jm_addGroup_1__hU(jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_capturedImageActionJDialogLayout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), jm_addComponent_2__hOU(jm_addComponent_1__hO(jm_createParallelGroup_1__hU(l_capturedImageActionJDialogLayout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), c_ImageActionScriptOutputJPanel__uget_displayJCheckBox(this.contents)), c_ImageActionScriptOutputJPanel__uget_saveJCheckBox(this.contents), jgetf_TRAILING(c_GroupLayout__sget_Alignment()))), jm_addComponent_1__hO(jm_addGap_3__hIII(jm_createSequentialGroup_0(l_capturedImageActionJDialogLayout.contents), 84.0, 84.0, 84.0), c_ImageActionScriptOutputJPanel__uget_okJButton(this.contents))))), jm_addComponent_4__hOUII(jm_addContainerGap_0(jm_createSequentialGroup_0(l_capturedImageActionJDialogLayout.contents)), c_ImageActionScriptOutputJPanel__uget_jScrollPane1(this.contents), c_GroupLayout__sget_DEFAULT_SIZE(), 216.0, c_Short__sget_MAX_VALUE())))))))
+    ignore(jm_setHorizontalGroup_1__hU(l_capturedImageActionJDialogLayout.contents, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_capturedImageActionJDialogLayout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), jm_addContainerGap_0(jm_addGroup_1__hU(jm_createSequentialGroup_0(l_capturedImageActionJDialogLayout.contents), jm_addGroup_1__hU(jm_addGroup_1__hU(jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_capturedImageActionJDialogLayout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), jm_addComponent_1__hO__xJLabel(jm_addGap_3__hIII(jm_createSequentialGroup_0(l_capturedImageActionJDialogLayout.contents), 61.0, 61.0, 61.0), c_ImageActionScriptOutputJPanel__uget_titleJLabel(this.contents))), jm_addGroup_1__hU(jm_addContainerGap_0(jm_createSequentialGroup_0(l_capturedImageActionJDialogLayout.contents)), jm_addGroup_1__hU(jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_capturedImageActionJDialogLayout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), jm_addComponent_2__hOU(jm_addComponent_1__hO__xJCheckBox(jm_createParallelGroup_1__hU(l_capturedImageActionJDialogLayout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), c_ImageActionScriptOutputJPanel__uget_displayJCheckBox(this.contents)), c_ImageActionScriptOutputJPanel__uget_saveJCheckBox(this.contents), jgetf_TRAILING(c_GroupLayout__sget_Alignment()))), jm_addComponent_1__hO__xJButton(jm_addGap_3__hIII(jm_createSequentialGroup_0(l_capturedImageActionJDialogLayout.contents), 84.0, 84.0, 84.0), c_ImageActionScriptOutputJPanel__uget_okJButton(this.contents))))), jm_addComponent_4__hOUII(jm_addContainerGap_0(jm_createSequentialGroup_0(l_capturedImageActionJDialogLayout.contents)), c_ImageActionScriptOutputJPanel__uget_jScrollPane1(this.contents), c_GroupLayout__sget_DEFAULT_SIZE(), 216.0, c_Short__sget_MAX_VALUE())))))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setVerticalGroup_1__hU(l_capturedImageActionJDialogLayout.contents, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_capturedImageActionJDialogLayout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), jm_addContainerGap_0(jm_addComponent_1__hO(jm_addGap_3__hIII(jm_addComponent_1__hO(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_addPreferredGap_1__hU(jm_addComponent_4__hOUII(jm_addGap_3__hIII(jm_addComponent_1__hO(jm_createSequentialGroup_0(l_capturedImageActionJDialogLayout.contents), c_ImageActionScriptOutputJPanel__uget_titleJLabel(this.contents)), 5.0, 5.0, 5.0), c_ImageActionScriptOutputJPanel__uget_jScrollPane1(this.contents), c_GroupLayout__sget_DEFAULT_SIZE(), 105.0, c_Short__sget_MAX_VALUE()), jgetf_RELATED(c_LayoutStyle__sget_ComponentPlacement())), c_ImageActionScriptOutputJPanel__uget_saveJCheckBox(this.contents)), jgetf_RELATED(c_LayoutStyle__sget_ComponentPlacement())), c_ImageActionScriptOutputJPanel__uget_displayJCheckBox(this.contents)), 9.0, 9.0, 9.0), c_ImageActionScriptOutputJPanel__uget_okJButton(this.contents))))))
+    ignore(jm_setVerticalGroup_1__hU(l_capturedImageActionJDialogLayout.contents, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_capturedImageActionJDialogLayout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), jm_addContainerGap_0(jm_addComponent_1__hO__xJButton(jm_addGap_3__hIII(jm_addComponent_1__hO__xJCheckBox(jm_addPreferredGap_1__hU(jm_addComponent_1__hO__xJCheckBox(jm_addPreferredGap_1__hU(jm_addComponent_4__hOUII(jm_addGap_3__hIII(jm_addComponent_1__hO__xJLabel(jm_createSequentialGroup_0(l_capturedImageActionJDialogLayout.contents), c_ImageActionScriptOutputJPanel__uget_titleJLabel(this.contents)), 5.0, 5.0, 5.0), c_ImageActionScriptOutputJPanel__uget_jScrollPane1(this.contents), c_GroupLayout__sget_DEFAULT_SIZE(), 105.0, c_Short__sget_MAX_VALUE()), jgetf_RELATED(c_LayoutStyle__sget_ComponentPlacement())), c_ImageActionScriptOutputJPanel__uget_saveJCheckBox(this.contents)), jgetf_RELATED(c_LayoutStyle__sget_ComponentPlacement())), c_ImageActionScriptOutputJPanel__uget_displayJCheckBox(this.contents)), 9.0, 9.0, 9.0), c_ImageActionScriptOutputJPanel__uget_okJButton(this.contents))))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_ImageActionScriptOutputJPanel__u_setMinimumSize_1__hO(this.contents, c_Dimension__new_2(100.0, 0.0)))
+    ignore(c_ImageActionScriptOutputJPanel__u_setMinimumSize_1__hO__xDimension(this.contents, c_Dimension__new_2(100.0, 0.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -402,7 +402,7 @@ and c_ImageActionScriptOutputJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addActionListener_1__hO(c_ImageActionScriptOutputJPanel__uget_capturedImageActionJButton(this.contents), c_ImageActionScriptOutputJPanel_4__new_1(this.contents)))
+    ignore(jm_addActionListener_1__hO__xActionListener(c_ImageActionScriptOutputJPanel__uget_capturedImageActionJButton(this.contents), c_ImageActionScriptOutputJPanel_4__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -414,15 +414,15 @@ and c_ImageActionScriptOutputJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setLayout_1__hO(this.contents, l_layout.contents))
+    ignore(jm_setLayout_1__hO__xGroupLayout(this.contents, l_layout.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setHorizontalGroup_1__hU(l_layout.contents, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), jm_addComponent_1__hO(jm_addPreferredGap_3__hUUI(jm_addComponent_1__hO(jm_createSequentialGroup_0(l_layout.contents), c_ImageActionScriptOutputJPanel__uget_jLabel1(this.contents)), jgetf_RELATED(c_LayoutStyle__sget_ComponentPlacement()), c_GroupLayout__sget_DEFAULT_SIZE(), c_Short__sget_MAX_VALUE()), c_ImageActionScriptOutputJPanel__uget_capturedImageActionJButton(this.contents)))))
+    ignore(jm_setHorizontalGroup_1__hU(l_layout.contents, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), jm_addComponent_1__hO__xJButton(jm_addPreferredGap_3__hUUI(jm_addComponent_1__hO__xJLabel(jm_createSequentialGroup_0(l_layout.contents), c_ImageActionScriptOutputJPanel__uget_jLabel1(this.contents)), jgetf_RELATED(c_LayoutStyle__sget_ComponentPlacement()), c_GroupLayout__sget_DEFAULT_SIZE(), c_Short__sget_MAX_VALUE()), c_ImageActionScriptOutputJPanel__uget_capturedImageActionJButton(this.contents)))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setVerticalGroup_1__hU(l_layout.contents, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), jm_addComponent_1__hO(jm_addComponent_1__hO(jm_createParallelGroup_1__hU(l_layout.contents, jgetf_BASELINE(c_GroupLayout__sget_Alignment())), c_ImageActionScriptOutputJPanel__uget_jLabel1(this.contents)), c_ImageActionScriptOutputJPanel__uget_capturedImageActionJButton(this.contents)))))
+    ignore(jm_setVerticalGroup_1__hU(l_layout.contents, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), jm_addComponent_1__hO__xJButton(jm_addComponent_1__hO__xJLabel(jm_createParallelGroup_1__hU(l_layout.contents, jgetf_BASELINE(c_GroupLayout__sget_Alignment())), c_ImageActionScriptOutputJPanel__uget_jLabel1(this.contents)), c_ImageActionScriptOutputJPanel__uget_capturedImageActionJButton(this.contents)))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -431,14 +431,14 @@ and c_ImageActionScriptOutputJPanel__m_initComponents_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageActionScriptOutputJPanel__m_displayJCheckBoxActionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_ImageActionScriptOutputJPanel__m_displayJCheckBoxActionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
     l_evt := p_evt.contents
     0.0
 }
-and c_ImageActionScriptOutputJPanel__m_okJButtonActionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_ImageActionScriptOutputJPanel__m_okJButtonActionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -457,7 +457,7 @@ and c_ImageActionScriptOutputJPanel__m_okJButtonActionPerformed_1__pO = (jp_this
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageActionScriptOutputJPanel__m_capturedImageActionJButtonActionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_ImageActionScriptOutputJPanel__m_capturedImageActionJButtonActionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -501,13 +501,13 @@ and c_ImageActionScriptOutputJPanel_1__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageActionScriptOutputJPanel_1__m_actionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_ImageActionScriptOutputJPanel_1__m_actionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_ImageActionScriptOutputJPanel_1__u_okJButtonActionPerformed_1__hU(this.contents, l_evt.contents))
+    ignore(c_ImageActionScriptOutputJPanel_1__u_okJButtonActionPerformed_1__hU__xActionEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -545,13 +545,13 @@ and c_ImageActionScriptOutputJPanel_2__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageActionScriptOutputJPanel_2__m_actionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_ImageActionScriptOutputJPanel_2__m_actionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_ImageActionScriptOutputJPanel_2__u_displayJCheckBoxActionPerformed_1__hU(this.contents, l_evt.contents))
+    ignore(c_ImageActionScriptOutputJPanel_2__u_displayJCheckBoxActionPerformed_1__hU__xActionEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -599,14 +599,14 @@ and c_ImageActionScriptOutputJPanel_3__new_1 = (jp_p_jouter) => {
 }
 and c_ImageActionScriptOutputJPanel_3__m_getSize_0 = (jp_this) => {
   let this = ref(jp_this)
-    jr_alen(l_strings.contents)
+    jr_alen(c_ImageActionScriptOutputJPanel_3__uget_strings(this.contents))
 }
 and c_ImageActionScriptOutputJPanel_3__m_getElementAt_1__pI = (jp_this, jp_p_i) => {
   let this = ref(jp_this)
   let p_i = ref(jp_p_i)
   let l_i = ref(0.0)
     l_i := p_i.contents
-    jr_aget(l_strings.contents, l_i.contents)
+    jr_aget(c_ImageActionScriptOutputJPanel_3__uget_strings(this.contents), l_i.contents)
 }
 // jclass ImageActionScriptOutputJPanel_4 extends ActionListener
 // jfield ImageActionScriptOutputJPanel_4 jouter
@@ -637,13 +637,13 @@ and c_ImageActionScriptOutputJPanel_4__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageActionScriptOutputJPanel_4__m_actionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_ImageActionScriptOutputJPanel_4__m_actionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_ImageActionScriptOutputJPanel_4__u_capturedImageActionJButtonActionPerformed_1__hU(this.contents, l_evt.contents))
+    ignore(c_ImageActionScriptOutputJPanel_4__u_capturedImageActionJButtonActionPerformed_1__hU__xActionEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

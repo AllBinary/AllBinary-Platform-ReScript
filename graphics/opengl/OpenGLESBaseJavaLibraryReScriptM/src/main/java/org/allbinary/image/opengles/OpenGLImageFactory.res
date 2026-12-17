@@ -67,7 +67,7 @@ and c_OpenGLImageFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_OpenGLImageFactory__m_getInstance_3__pOOO = (jp_this, jp_p_image, jp_p_bitmapFactory, jp_p_textureFactory) => {
+and c_OpenGLImageFactory__m_getInstance_3__pOOO__xImage_PlatformBitmapBaseFactory_PlatformTextureBaseFactory = (jp_this, jp_p_image, jp_p_bitmapFactory, jp_p_textureFactory) => {
   let this = ref(jp_this)
   let p_image = ref(jp_p_image)
   let p_bitmapFactory = ref(jp_p_bitmapFactory)

@@ -160,7 +160,7 @@ and c_AllBinaryJ2SEImageRotationAnimationFactory__m_getInstance_1__pI = (jp_this
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_scaledImage := jm_createImage_5__hOIIII(c_AllBinaryJ2SEImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil(this.contents), l_canvasImage.contents, jgetf_width(c_AllBinaryJ2SEImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this.contents)), jgetf_height(c_AllBinaryJ2SEImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this.contents)), jgetf_scaleWidth(c_AllBinaryJ2SEImageRotationAnimationFactory__uget_scaleProperties(this.contents)), jgetf_scaleHeight(c_AllBinaryJ2SEImageRotationAnimationFactory__uget_scaleProperties(this.contents)))
+    l_scaledImage := jm_createImage_5__hOIIII__xImage_int_int_int_int(c_AllBinaryJ2SEImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil(this.contents), l_canvasImage.contents, jgetf_width(c_AllBinaryJ2SEImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this.contents)), jgetf_height(c_AllBinaryJ2SEImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this.contents)), jgetf_scaleWidth(c_AllBinaryJ2SEImageRotationAnimationFactory__uget_scaleProperties(this.contents)), jgetf_scaleHeight(c_AllBinaryJ2SEImageRotationAnimationFactory__uget_scaleProperties(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -168,11 +168,11 @@ and c_AllBinaryJ2SEImageRotationAnimationFactory__m_getInstance_1__pI = (jp_this
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_scaledImage := jm_addImage_1__hO(l_openGLUtil.contents, l_scaledImage.contents)
+    l_scaledImage := jm_addImage_1__hO__xImage(l_openGLUtil.contents, l_scaledImage.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_copyOfScaledImage := jm_createImageForRotation_1__hO(l_imageCopyUtil.contents, l_scaledImage.contents)
+    l_copyOfScaledImage := jm_createImageForRotation_1__hO__xImage(l_imageCopyUtil.contents, l_scaledImage.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

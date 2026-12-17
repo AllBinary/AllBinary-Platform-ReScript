@@ -104,7 +104,7 @@ and c_OrderView__m_getFormData_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_OrderView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_OrderView__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -113,24 +113,24 @@ and c_OrderView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
   let l_e = ref(0.0)
   try {
     l_document := p_document.contents
-    l_orderHistoryNode := jm_toXmlNode_1__hO(c_OrderView__uget_orderHistory(this.contents), l_document.contents)
+    l_orderHistoryNode := jm_toXmlNode_1__hO__xDocument(c_OrderView__uget_orderHistory(this.contents), l_document.contents)
     try {
       while !((jexc.contents != 0.0)) {
           l_node := jm_createElement_1__hS(l_document.contents, jm_getPaymentMethod_0(c_OrderView__uget_orderHistory(this.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_appendChild_1__hU(l_orderHistoryNode.contents, jm_toXmlNode_1__hO(c_OrderView__uget_basketReview(this.contents), l_document.contents)))
+          ignore(jm_appendChild_1__hU(l_orderHistoryNode.contents, jm_toXmlNode_1__hO__xDocument(c_OrderView__uget_basketReview(this.contents), l_document.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_appendChild_1__hO(l_node.contents, l_orderHistoryNode.contents))
+          ignore(jm_appendChild_1__hO__xNode(l_node.contents, l_orderHistoryNode.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
           throw(JReturn(l_node.contents))
           throw(JBreak)
-        l_orderHistoryNode := jm_toXmlNode_1__hO(c_OrderView__uget_orderHistory(this.contents), l_document.contents)
+        l_orderHistoryNode := jm_toXmlNode_1__hO__xDocument(c_OrderView__uget_orderHistory(this.contents), l_document.contents)
       }
     } catch {
     | JBreak => ()
@@ -158,7 +158,7 @@ and c_OrderView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
 and c_OrderView__m_addDomNodeInterfaces_0 = (jp_this) => {
   let this = ref(jp_this)
   try {
-    ignore(jm_addDomNodeInterface_1__hO(this.contents, this.contents))
+    ignore(jm_addDomNodeInterface_1__hO__xDomNodeInterface(this.contents, this.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

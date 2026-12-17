@@ -79,7 +79,7 @@ and c_NullRTSLayer__m_getName_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_NullRTSLayer__m_processInput_1__pO = (jp_this, jp_p_layerManager) => {
+and c_NullRTSLayer__m_processInput_1__pO__xAllBinaryLayerManager = (jp_this, jp_p_layerManager) => {
   let this = ref(jp_this)
   let p_layerManager = ref(jp_p_layerManager)
   let l_layerManager = ref(0.0)
@@ -130,7 +130,7 @@ and c_NullRTSLayer__m_getCurrentScrollSelectionForm_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_NullRTSLayer__m_setCurrentScrollSelectionForm_1__pO = (jp_this, jp_p_currentScrollSelectionForm) => {
+and c_NullRTSLayer__m_setCurrentScrollSelectionForm_1__pO__xScrollSelectionForm = (jp_this, jp_p_currentScrollSelectionForm) => {
   let this = ref(jp_this)
   let p_currentScrollSelectionForm = ref(jp_p_currentScrollSelectionForm)
   let l_currentScrollSelectionForm = ref(0.0)
@@ -169,7 +169,7 @@ and c_NullRTSLayer__m_getPlayerGameInput_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_NullRTSLayer__m_onEvent_1__pO = (jp_this, jp_p_eventObject) => {
+and c_NullRTSLayer__m_onEvent_1__pO__xAllBinaryEventObject = (jp_this, jp_p_eventObject) => {
   let this = ref(jp_this)
   let p_eventObject = ref(jp_p_eventObject)
   let l_eventObject = ref(0.0)
@@ -184,7 +184,7 @@ and c_NullRTSLayer__m_onEvent_1__pO = (jp_this, jp_p_eventObject) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_NullRTSLayer__m_onDestroyed_1__pO = (jp_this, jp_p_destroyedEvent) => {
+and c_NullRTSLayer__m_onDestroyed_1__pO__xDestroyedEvent = (jp_this, jp_p_destroyedEvent) => {
   let this = ref(jp_this)
   let p_destroyedEvent = ref(jp_p_destroyedEvent)
   let l_destroyedEvent = ref(0.0)
@@ -199,7 +199,7 @@ and c_NullRTSLayer__m_onDestroyed_1__pO = (jp_this, jp_p_destroyedEvent) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_NullRTSLayer__m_processTick_1__pO = (jp_this, jp_p_allBinaryLayerManager) => {
+and c_NullRTSLayer__m_processTick_1__pO__xAllBinaryLayerManager = (jp_this, jp_p_allBinaryLayerManager) => {
   let this = ref(jp_this)
   let p_allBinaryLayerManager = ref(jp_p_allBinaryLayerManager)
   let l_allBinaryLayerManager = ref(0.0)
@@ -230,7 +230,7 @@ and c_NullRTSLayer__m_getRTSFormInput_0 = (jp_this) => {
   let this = ref(jp_this)
     c_NullRTSFormInputFactory__s_getInstance_0()
 }
-and c_NullRTSLayer__m_add_1__pO = (jp_this, jp_p_sound) => {
+and c_NullRTSLayer__m_add_1__pO__xSound = (jp_this, jp_p_sound) => {
   let this = ref(jp_this)
   let p_sound = ref(jp_p_sound)
   let l_sound = ref(0.0)

@@ -57,7 +57,7 @@ and c_PathFindingNode__init_2 = (jp_this, jp_p_parent, jp_p_geographicMapCellPos
     }
     ignore(c_PathFindingNode__initFields(this.contents))
     ignore(c_PathFindingNode__uset_parent(this.contents, l_parent.contents))
-    ignore(jm_setGeographicMapCellPositionP_1__hO(this.contents, l_geographicMapCellPosition.contents))
+    ignore(jm_setGeographicMapCellPositionP_1__hO__xGeographicMapCellPosition(this.contents, l_geographicMapCellPosition.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -92,7 +92,7 @@ and c_PathFindingNode__m_getParentP_0 = (jp_this) => {
   let this = ref(jp_this)
     c_PathFindingNode__uget_parent(this.contents)
 }
-and c_PathFindingNode__m_setGeographicMapCellPositionP_1__pO = (jp_this, jp_p_geographicMapCellPosition) => {
+and c_PathFindingNode__m_setGeographicMapCellPositionP_1__pO__xGeographicMapCellPosition = (jp_this, jp_p_geographicMapCellPosition) => {
   let this = ref(jp_this)
   let p_geographicMapCellPosition = ref(jp_p_geographicMapCellPosition)
   let l_geographicMapCellPosition = ref(0.0)

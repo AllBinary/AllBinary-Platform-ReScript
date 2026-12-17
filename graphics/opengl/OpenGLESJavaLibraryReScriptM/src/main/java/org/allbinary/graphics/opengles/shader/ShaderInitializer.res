@@ -80,7 +80,7 @@ and c_ShaderInitializer__s_getInstance_0 = () => {
     ignore(c_ShaderInitializer__clinit())
     c_ShaderInitializer__sget_instance()
 }
-and c_ShaderInitializer__m_init_3__pOAA = (jp_this, jp_p_gl, jp_p_shader, jp_p_attributeArray) => {
+and c_ShaderInitializer__m_init_3__pOAA__xGL10_ShaderA_StringA = (jp_this, jp_p_gl, jp_p_shader, jp_p_attributeArray) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let p_shader = ref(jp_p_shader)

@@ -71,7 +71,7 @@ and c_DataOutputStreamFactory__s_getInstance_0 = () => {
     ignore(c_DataOutputStreamFactory__clinit())
     c_DataOutputStreamFactory__sget_instance()
 }
-and c_DataOutputStreamFactory__m_getInstanceForAbFile_1__pO = (jp_this, jp_p_file) => {
+and c_DataOutputStreamFactory__m_getInstanceForAbFile_1__pO__xAbFile = (jp_this, jp_p_file) => {
   let this = ref(jp_this)
   let p_file = ref(jp_p_file)
   let l_file = ref(0.0)
@@ -79,7 +79,7 @@ and c_DataOutputStreamFactory__m_getInstanceForAbFile_1__pO = (jp_this, jp_p_fil
   let l_idOutData = ref(0.0)
   try {
     l_file := p_file.contents
-    l_idFileOutputStream := c_AbFileOutputStream__s_createFromAbFile_1__hO(l_file.contents)
+    l_idFileOutputStream := c_AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile(l_file.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

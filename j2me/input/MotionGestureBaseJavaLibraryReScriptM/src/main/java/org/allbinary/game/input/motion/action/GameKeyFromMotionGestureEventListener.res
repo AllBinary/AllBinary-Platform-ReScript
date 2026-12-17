@@ -68,7 +68,7 @@ and c_GameKeyFromMotionGestureEventListener__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GameKeyFromMotionGestureEventListener__m_onEvent_1__pO = (jp_this, jp_p_eventObject) => {
+and c_GameKeyFromMotionGestureEventListener__m_onEvent_1__pO__xAllBinaryEventObject = (jp_this, jp_p_eventObject) => {
   let this = ref(jp_this)
   let p_eventObject = ref(jp_p_eventObject)
   let l_eventObject = ref(0.0)
@@ -83,7 +83,7 @@ and c_GameKeyFromMotionGestureEventListener__m_onEvent_1__pO = (jp_this, jp_p_ev
   | JReturn(jrv) => jrv
   }
 }
-and c_GameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO = (jp_this, jp_p_completeMotionGestureInputEvent) => {
+and c_GameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent = (jp_this, jp_p_completeMotionGestureInputEvent) => {
   let this = ref(jp_this)
   let p_completeMotionGestureInputEvent = ref(jp_p_completeMotionGestureInputEvent)
   let l_completeMotionGestureInputEvent = ref(0.0)
@@ -106,7 +106,7 @@ and c_GameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent
             }
             ignore(c_GameKeyFromMotionGestureEventListener__uset_previousGameKeyEvent(this.contents, l_gameKeyEvent.contents))
             if ((l_gameKeyEvent.contents != 0.0) && (l_gameKeyEvent.contents != c_GameKeyEvent__sget_NONE())) {
-              ignore(jm_fireEvent_1__hO(c_DownGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent.contents))
+              ignore(jm_fireEvent_1__hO__xGameKeyEvent(c_DownGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent.contents))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }

@@ -136,7 +136,7 @@ and c_AlwaysActionScriptConditionJPanel__m_getAlwaysActionJDialog_0 = (jp_this) 
   let this = ref(jp_this)
     c_AlwaysActionScriptConditionJPanel__uget_alwaysActionJDialog(this.contents)
 }
-and c_AlwaysActionScriptConditionJPanel__m_setAlwaysActionJDialog_1__pO = (jp_this, jp_p_alwaysActionJDialog) => {
+and c_AlwaysActionScriptConditionJPanel__m_setAlwaysActionJDialog_1__pO__xJDialog = (jp_this, jp_p_alwaysActionJDialog) => {
   let this = ref(jp_this)
   let p_alwaysActionJDialog = ref(jp_p_alwaysActionJDialog)
   let l_alwaysActionJDialog = ref(0.0)
@@ -177,7 +177,7 @@ and c_AlwaysActionScriptConditionJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setMinimumSize_1__hO(c_AlwaysActionScriptConditionJPanel__uget_alwaysActionJDialog(this.contents), c_Dimension__new_2(250.0, 150.0)))
+    ignore(jm_setMinimumSize_1__hO__xDimension(c_AlwaysActionScriptConditionJPanel__uget_alwaysActionJDialog(this.contents), c_Dimension__new_2(250.0, 150.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -189,7 +189,7 @@ and c_AlwaysActionScriptConditionJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addActionListener_1__hO(c_AlwaysActionScriptConditionJPanel__uget_okJButton(this.contents), c_AlwaysActionScriptConditionJPanel_1__new_1(this.contents)))
+    ignore(jm_addActionListener_1__hO__xActionListener(c_AlwaysActionScriptConditionJPanel__uget_okJButton(this.contents), c_AlwaysActionScriptConditionJPanel_1__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -197,7 +197,7 @@ and c_AlwaysActionScriptConditionJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setModel_1__hO(c_AlwaysActionScriptConditionJPanel__uget_alwaysJComboBox(this.contents), c_DefaultComboBoxModel__new_1(jr_arrayOfL([jr_str(jr_lit("jls_9ca960a7ebf9165b")), jr_str(jr_lit("jls_b755affa9cf68e2a"))]))))
+    ignore(jm_setModel_1__hO__xDefaultComboBoxModel(c_AlwaysActionScriptConditionJPanel__uget_alwaysJComboBox(this.contents), c_DefaultComboBoxModel__new_1(jr_arrayOfL([jr_str(jr_lit("jls_9ca960a7ebf9165b")), jr_str(jr_lit("jls_b755affa9cf68e2a"))]))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -205,19 +205,19 @@ and c_AlwaysActionScriptConditionJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setLayout_1__hO(jm_getContentPane_0(c_AlwaysActionScriptConditionJPanel__uget_alwaysActionJDialog(this.contents)), l_alwaysActionJDialogLayout.contents))
+    ignore(jm_setLayout_1__hO__xGroupLayout(jm_getContentPane_0(c_AlwaysActionScriptConditionJPanel__uget_alwaysActionJDialog(this.contents)), l_alwaysActionJDialogLayout.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setHorizontalGroup_1__hU(l_alwaysActionJDialogLayout.contents, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_alwaysActionJDialogLayout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), jm_addContainerGap_2__hII(jm_addGroup_1__hU(jm_createSequentialGroup_0(l_alwaysActionJDialogLayout.contents), jm_addGroup_1__hU(jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_alwaysActionJDialogLayout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), jm_addGroup_1__hU(jm_addGap_3__hIII(jm_createSequentialGroup_0(l_alwaysActionJDialogLayout.contents), 47.0, 47.0, 47.0), jm_addComponent_1__hO(jm_addGroup_2__hUU(jm_createParallelGroup_2__hUZ(l_alwaysActionJDialogLayout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment()), 0.0), jgetf_TRAILING(c_GroupLayout__sget_Alignment()), jm_addComponent_4__hOUUU(jm_addPreferredGap_3__hUUI(jm_addComponent_1__hO(jm_createSequentialGroup_0(l_alwaysActionJDialogLayout.contents), c_AlwaysActionScriptConditionJPanel__uget_jLabel2(this.contents)), jgetf_RELATED(c_LayoutStyle__sget_ComponentPlacement()), c_GroupLayout__sget_DEFAULT_SIZE(), c_Short__sget_MAX_VALUE()), c_AlwaysActionScriptConditionJPanel__uget_alwaysJComboBox(this.contents), c_GroupLayout__sget_PREFERRED_SIZE(), c_GroupLayout__sget_DEFAULT_SIZE(), c_GroupLayout__sget_PREFERRED_SIZE())), c_AlwaysActionScriptConditionJPanel__uget_titleJLabel(this.contents)))), jm_addComponent_1__hO(jm_addGap_3__hIII(jm_createSequentialGroup_0(l_alwaysActionJDialogLayout.contents), 79.0, 79.0, 79.0), c_AlwaysActionScriptConditionJPanel__uget_okJButton(this.contents)))), 45.0, c_Short__sget_MAX_VALUE()))))
+    ignore(jm_setHorizontalGroup_1__hU(l_alwaysActionJDialogLayout.contents, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_alwaysActionJDialogLayout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), jm_addContainerGap_2__hII(jm_addGroup_1__hU(jm_createSequentialGroup_0(l_alwaysActionJDialogLayout.contents), jm_addGroup_1__hU(jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_alwaysActionJDialogLayout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), jm_addGroup_1__hU(jm_addGap_3__hIII(jm_createSequentialGroup_0(l_alwaysActionJDialogLayout.contents), 47.0, 47.0, 47.0), jm_addComponent_1__hO__xJLabel(jm_addGroup_2__hUU(jm_createParallelGroup_2__hUZ(l_alwaysActionJDialogLayout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment()), 0.0), jgetf_TRAILING(c_GroupLayout__sget_Alignment()), jm_addComponent_4__hOUUU(jm_addPreferredGap_3__hUUI(jm_addComponent_1__hO__xJLabel(jm_createSequentialGroup_0(l_alwaysActionJDialogLayout.contents), c_AlwaysActionScriptConditionJPanel__uget_jLabel2(this.contents)), jgetf_RELATED(c_LayoutStyle__sget_ComponentPlacement()), c_GroupLayout__sget_DEFAULT_SIZE(), c_Short__sget_MAX_VALUE()), c_AlwaysActionScriptConditionJPanel__uget_alwaysJComboBox(this.contents), c_GroupLayout__sget_PREFERRED_SIZE(), c_GroupLayout__sget_DEFAULT_SIZE(), c_GroupLayout__sget_PREFERRED_SIZE())), c_AlwaysActionScriptConditionJPanel__uget_titleJLabel(this.contents)))), jm_addComponent_1__hO__xJButton(jm_addGap_3__hIII(jm_createSequentialGroup_0(l_alwaysActionJDialogLayout.contents), 79.0, 79.0, 79.0), c_AlwaysActionScriptConditionJPanel__uget_okJButton(this.contents)))), 45.0, c_Short__sget_MAX_VALUE()))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setVerticalGroup_1__hU(l_alwaysActionJDialogLayout.contents, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_alwaysActionJDialogLayout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), jm_addContainerGap_0(jm_addComponent_1__hO(jm_addGap_3__hIII(jm_addGroup_1__hU(jm_addGap_3__hIII(jm_addComponent_1__hO(jm_addContainerGap_0(jm_createSequentialGroup_0(l_alwaysActionJDialogLayout.contents)), c_AlwaysActionScriptConditionJPanel__uget_titleJLabel(this.contents)), 20.0, 20.0, 20.0), jm_addComponent_1__hO(jm_addComponent_4__hOUUU(jm_createParallelGroup_1__hU(l_alwaysActionJDialogLayout.contents, jgetf_BASELINE(c_GroupLayout__sget_Alignment())), c_AlwaysActionScriptConditionJPanel__uget_alwaysJComboBox(this.contents), c_GroupLayout__sget_PREFERRED_SIZE(), c_GroupLayout__sget_DEFAULT_SIZE(), c_GroupLayout__sget_PREFERRED_SIZE()), c_AlwaysActionScriptConditionJPanel__uget_jLabel2(this.contents))), 15.0, 15.0, 15.0), c_AlwaysActionScriptConditionJPanel__uget_okJButton(this.contents))))))
+    ignore(jm_setVerticalGroup_1__hU(l_alwaysActionJDialogLayout.contents, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_alwaysActionJDialogLayout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), jm_addContainerGap_0(jm_addComponent_1__hO__xJButton(jm_addGap_3__hIII(jm_addGroup_1__hU(jm_addGap_3__hIII(jm_addComponent_1__hO__xJLabel(jm_addContainerGap_0(jm_createSequentialGroup_0(l_alwaysActionJDialogLayout.contents)), c_AlwaysActionScriptConditionJPanel__uget_titleJLabel(this.contents)), 20.0, 20.0, 20.0), jm_addComponent_1__hO__xJLabel(jm_addComponent_4__hOUUU(jm_createParallelGroup_1__hU(l_alwaysActionJDialogLayout.contents, jgetf_BASELINE(c_GroupLayout__sget_Alignment())), c_AlwaysActionScriptConditionJPanel__uget_alwaysJComboBox(this.contents), c_GroupLayout__sget_PREFERRED_SIZE(), c_GroupLayout__sget_DEFAULT_SIZE(), c_GroupLayout__sget_PREFERRED_SIZE()), c_AlwaysActionScriptConditionJPanel__uget_jLabel2(this.contents))), 15.0, 15.0, 15.0), c_AlwaysActionScriptConditionJPanel__uget_okJButton(this.contents))))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_AlwaysActionScriptConditionJPanel__u_setMinimumSize_1__hO(this.contents, c_Dimension__new_2(100.0, 0.0)))
+    ignore(c_AlwaysActionScriptConditionJPanel__u_setMinimumSize_1__hO__xDimension(this.contents, c_Dimension__new_2(100.0, 0.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -225,7 +225,7 @@ and c_AlwaysActionScriptConditionJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addActionListener_1__hO(c_AlwaysActionScriptConditionJPanel__uget_alwaysActionJButton(this.contents), c_AlwaysActionScriptConditionJPanel_2__new_1(this.contents)))
+    ignore(jm_addActionListener_1__hO__xActionListener(c_AlwaysActionScriptConditionJPanel__uget_alwaysActionJButton(this.contents), c_AlwaysActionScriptConditionJPanel_2__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -237,15 +237,15 @@ and c_AlwaysActionScriptConditionJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setLayout_1__hO(this.contents, l_layout.contents))
+    ignore(jm_setLayout_1__hO__xGroupLayout(this.contents, l_layout.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setHorizontalGroup_1__hU(l_layout.contents, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), jm_addComponent_1__hO(jm_addPreferredGap_3__hUII(jm_addComponent_1__hO(jm_createSequentialGroup_0(l_layout.contents), c_AlwaysActionScriptConditionJPanel__uget_jLabel1(this.contents)), jgetf_RELATED(c_LayoutStyle__sget_ComponentPlacement()), 33.0, c_Short__sget_MAX_VALUE()), c_AlwaysActionScriptConditionJPanel__uget_alwaysActionJButton(this.contents)))))
+    ignore(jm_setHorizontalGroup_1__hU(l_layout.contents, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), jm_addComponent_1__hO__xJButton(jm_addPreferredGap_3__hUII(jm_addComponent_1__hO__xJLabel(jm_createSequentialGroup_0(l_layout.contents), c_AlwaysActionScriptConditionJPanel__uget_jLabel1(this.contents)), jgetf_RELATED(c_LayoutStyle__sget_ComponentPlacement()), 33.0, c_Short__sget_MAX_VALUE()), c_AlwaysActionScriptConditionJPanel__uget_alwaysActionJButton(this.contents)))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setVerticalGroup_1__hU(l_layout.contents, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), jm_addComponent_1__hO(jm_addComponent_1__hO(jm_createParallelGroup_1__hU(l_layout.contents, jgetf_BASELINE(c_GroupLayout__sget_Alignment())), c_AlwaysActionScriptConditionJPanel__uget_jLabel1(this.contents)), c_AlwaysActionScriptConditionJPanel__uget_alwaysActionJButton(this.contents)))))
+    ignore(jm_setVerticalGroup_1__hU(l_layout.contents, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), jm_addComponent_1__hO__xJButton(jm_addComponent_1__hO__xJLabel(jm_createParallelGroup_1__hU(l_layout.contents, jgetf_BASELINE(c_GroupLayout__sget_Alignment())), c_AlwaysActionScriptConditionJPanel__uget_jLabel1(this.contents)), c_AlwaysActionScriptConditionJPanel__uget_alwaysActionJButton(this.contents)))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -254,7 +254,7 @@ and c_AlwaysActionScriptConditionJPanel__m_initComponents_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AlwaysActionScriptConditionJPanel__m_okJButtonActionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_AlwaysActionScriptConditionJPanel__m_okJButtonActionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -273,7 +273,7 @@ and c_AlwaysActionScriptConditionJPanel__m_okJButtonActionPerformed_1__pO = (jp_
   | JReturn(jrv) => jrv
   }
 }
-and c_AlwaysActionScriptConditionJPanel__m_alwaysActionJButtonActionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_AlwaysActionScriptConditionJPanel__m_alwaysActionJButtonActionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -317,13 +317,13 @@ and c_AlwaysActionScriptConditionJPanel_1__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AlwaysActionScriptConditionJPanel_1__m_actionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_AlwaysActionScriptConditionJPanel_1__m_actionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_AlwaysActionScriptConditionJPanel_1__u_okJButtonActionPerformed_1__hU(this.contents, l_evt.contents))
+    ignore(c_AlwaysActionScriptConditionJPanel_1__u_okJButtonActionPerformed_1__hU__xActionEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -361,13 +361,13 @@ and c_AlwaysActionScriptConditionJPanel_2__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AlwaysActionScriptConditionJPanel_2__m_actionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_AlwaysActionScriptConditionJPanel_2__m_actionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_AlwaysActionScriptConditionJPanel_2__u_alwaysActionJButtonActionPerformed_1__hU(this.contents, l_evt.contents))
+    ignore(c_AlwaysActionScriptConditionJPanel_2__u_alwaysActionJButtonActionPerformed_1__hU__xActionEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

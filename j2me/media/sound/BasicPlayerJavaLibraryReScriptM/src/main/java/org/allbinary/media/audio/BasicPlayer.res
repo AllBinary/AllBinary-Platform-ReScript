@@ -108,14 +108,14 @@ and c_BasicPlayer__m_close_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_BasicPlayer__m_addPlayerListener_1__pO = (jp_this, jp_p_playerListener) => {
+and c_BasicPlayer__m_addPlayerListener_1__pO__xPlayerListener = (jp_this, jp_p_playerListener) => {
   let this = ref(jp_this)
   let p_playerListener = ref(jp_p_playerListener)
   let l_playerListener = ref(0.0)
   try {
     l_playerListener := p_playerListener.contents
-    if (jnot(jm_contains_1__hO(c_BasicPlayer__uget_listenersList(this.contents), l_playerListener.contents)) != 0.0) {
-      ignore(jm_add_1__hO(c_BasicPlayer__uget_listenersList(this.contents), l_playerListener.contents))
+    if (jnot(jm_contains_1__hO__xPlayerListener(c_BasicPlayer__uget_listenersList(this.contents), l_playerListener.contents)) != 0.0) {
+      ignore(jm_add_1__hO__xPlayerListener(c_BasicPlayer__uget_listenersList(this.contents), l_playerListener.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -125,13 +125,13 @@ and c_BasicPlayer__m_addPlayerListener_1__pO = (jp_this, jp_p_playerListener) =>
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicPlayer__m_removePlayerListener_1__pO = (jp_this, jp_p_playerListener) => {
+and c_BasicPlayer__m_removePlayerListener_1__pO__xPlayerListener = (jp_this, jp_p_playerListener) => {
   let this = ref(jp_this)
   let p_playerListener = ref(jp_p_playerListener)
   let l_playerListener = ref(0.0)
   try {
     l_playerListener := p_playerListener.contents
-    ignore(jm_remove_1__hO(c_BasicPlayer__uget_listenersList(this.contents), l_playerListener.contents))
+    ignore(jm_remove_1__hO__xPlayerListener(c_BasicPlayer__uget_listenersList(this.contents), l_playerListener.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

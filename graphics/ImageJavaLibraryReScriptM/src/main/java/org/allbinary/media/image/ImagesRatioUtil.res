@@ -85,7 +85,7 @@ and c_ImagesRatioUtil__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ImagesRatioUtil__m_isEqual_2__pAI = (jp_this, jp_p_bufferedImageArray, jp_p_totalImages) => {
+and c_ImagesRatioUtil__m_isEqual_2__pAI__xBufferedImageA_int = (jp_this, jp_p_bufferedImageArray, jp_p_totalImages) => {
   let this = ref(jp_this)
   let p_bufferedImageArray = ref(jp_p_bufferedImageArray)
   let p_totalImages = ref(jp_p_totalImages)
@@ -129,7 +129,7 @@ and c_ImagesRatioUtil__m_isEqual_2__pAI = (jp_this, jp_p_bufferedImageArray, jp_
   | JReturn(jrv) => jrv
   }
 }
-and c_ImagesRatioUtil__m_getAverage_2__pAI = (jp_this, jp_p_bufferedImageArray, jp_p_totalImages) => {
+and c_ImagesRatioUtil__m_getAverage_2__pAI__xBufferedImageA_int = (jp_this, jp_p_bufferedImageArray, jp_p_totalImages) => {
   let this = ref(jp_this)
   let p_bufferedImageArray = ref(jp_p_bufferedImageArray)
   let p_totalImages = ref(jp_p_totalImages)
@@ -175,7 +175,7 @@ and c_ImagesRatioUtil__m_getAverage_2__pAI = (jp_this, jp_p_bufferedImageArray, 
   | JReturn(jrv) => jrv
   }
 }
-and c_ImagesRatioUtil__m_fudge_2__pOD = (jp_this, jp_p_bufferedImage, jp_p_ratio) => {
+and c_ImagesRatioUtil__m_fudge_2__pOD__xBufferedImage_double = (jp_this, jp_p_bufferedImage, jp_p_ratio) => {
   let this = ref(jp_this)
   let p_bufferedImage = ref(jp_p_bufferedImage)
   let p_ratio = ref(jp_p_ratio)
@@ -340,7 +340,7 @@ and c_ImagesRatioUtil__m_fudge_2__pOD = (jp_this, jp_p_bufferedImage, jp_p_ratio
   | JReturn(jrv) => jrv
   }
 }
-and c_ImagesRatioUtil__m_fudge_3__pAID = (jp_this, jp_p_bufferedImageArray, jp_p_totalImages, jp_p_ratio) => {
+and c_ImagesRatioUtil__m_fudge_3__pAID__xBufferedImageA_int_double = (jp_this, jp_p_bufferedImageArray, jp_p_totalImages, jp_p_ratio) => {
   let this = ref(jp_this)
   let p_bufferedImageArray = ref(jp_p_bufferedImageArray)
   let p_totalImages = ref(jp_p_totalImages)

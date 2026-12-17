@@ -93,7 +93,7 @@ and c_OrderHistoryView__new_1 = (jp_p_transformInfoInterface) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_OrderHistoryView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_OrderHistoryView__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -102,7 +102,7 @@ and c_OrderHistoryView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
   let l_orderReviewVector = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N76422 = ref(0.0)
+  let jfirst_N77550 = ref(0.0)
   let l_orderHistory = ref(0.0)
   let l_orderHistoryNode = ref(0.0)
   let l_orderNode = ref(0.0)
@@ -125,18 +125,18 @@ and c_OrderHistoryView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
             throw(JBreak)
           }
           l_index := 0.0
-          jfirst_N76422 := 1.0
-          if !((jfirst_N76422.contents != 0.0)) {
+          jfirst_N77550 := 1.0
+          if !((jfirst_N77550.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N76422 := 0.0
+          jfirst_N77550 := 0.0
           try {
             while !(!((l_index.contents < l_size.contents))) {
                 l_orderHistory := jm_get_1__hI(l_orderReviewVector.contents, l_index.contents)
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                l_orderHistoryNode := jm_toXmlNode_1__hO(l_orderHistory.contents, l_document.contents)
+                l_orderHistoryNode := jm_toXmlNode_1__hO__xDocument(l_orderHistory.contents, l_document.contents)
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
@@ -144,14 +144,14 @@ and c_OrderHistoryView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                ignore(jm_appendChild_1__hU(l_node.contents, jm_toXmlNode_1__hO(l_orderHistory.contents, l_document.contents)))
+                ignore(jm_appendChild_1__hU(l_node.contents, jm_toXmlNode_1__hO__xDocument(l_orderHistory.contents, l_document.contents)))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-              if !((jfirst_N76422.contents != 0.0)) {
+              if !((jfirst_N77550.contents != 0.0)) {
                 l_index := ji((l_index.contents +. 1.0))
               }
-              jfirst_N76422 := 0.0
+              jfirst_N77550 := 0.0
             }
           } catch {
           | JBreak => ()
@@ -165,23 +165,23 @@ and c_OrderHistoryView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
               throw(JBreak)
             }
           }
-          ignore(jm_appendChild_1__hU(l_node.contents, c_ModDomHelper__s_createNameValueNodes_3__hOSS(l_document.contents, c_OrderHistoryData__sget_PREPROCESSINGNAME(), c_OrderHistoryData__sget_PREPROCESSING())))
+          ignore(jm_appendChild_1__hU(l_node.contents, c_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document.contents, c_OrderHistoryData__sget_PREPROCESSINGNAME(), c_OrderHistoryData__sget_PREPROCESSING())))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_appendChild_1__hU(l_node.contents, c_ModDomHelper__s_createNameValueNodes_3__hOSS(l_document.contents, c_OrderHistoryData__sget_PROCESSINGNAME(), c_OrderHistoryData__sget_PROCESSING())))
+          ignore(jm_appendChild_1__hU(l_node.contents, c_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document.contents, c_OrderHistoryData__sget_PROCESSINGNAME(), c_OrderHistoryData__sget_PROCESSING())))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_appendChild_1__hU(l_node.contents, c_ModDomHelper__s_createNameValueNodes_3__hOSS(l_document.contents, c_OrderHistoryData__sget_CANCELLEDNAME(), c_OrderHistoryData__sget_CANCELLED())))
+          ignore(jm_appendChild_1__hU(l_node.contents, c_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document.contents, c_OrderHistoryData__sget_CANCELLEDNAME(), c_OrderHistoryData__sget_CANCELLED())))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_appendChild_1__hU(l_node.contents, c_ModDomHelper__s_createNameValueNodes_3__hOSS(l_document.contents, c_OrderHistoryData__sget_PARTIALLYSHIPPEDNAME(), c_OrderHistoryData__sget_PARTIALLYSHIPPED())))
+          ignore(jm_appendChild_1__hU(l_node.contents, c_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document.contents, c_OrderHistoryData__sget_PARTIALLYSHIPPEDNAME(), c_OrderHistoryData__sget_PARTIALLYSHIPPED())))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_appendChild_1__hU(l_node.contents, c_ModDomHelper__s_createNameValueNodes_3__hOSS(l_document.contents, c_OrderHistoryData__sget_SHIPPEDNAME(), c_OrderHistoryData__sget_SHIPPED())))
+          ignore(jm_appendChild_1__hU(l_node.contents, c_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document.contents, c_OrderHistoryData__sget_SHIPPEDNAME(), c_OrderHistoryData__sget_SHIPPED())))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -221,7 +221,7 @@ and c_OrderHistoryView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
 and c_OrderHistoryView__m_addDomNodeInterfaces_0 = (jp_this) => {
   let this = ref(jp_this)
   try {
-    ignore(jm_addDomNodeInterface_1__hO(this.contents, this.contents))
+    ignore(jm_addDomNodeInterface_1__hO__xDomNodeInterface(this.contents, this.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

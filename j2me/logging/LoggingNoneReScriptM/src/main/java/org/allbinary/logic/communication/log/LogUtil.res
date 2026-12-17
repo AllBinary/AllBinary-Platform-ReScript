@@ -72,14 +72,14 @@ and c_LogUtil__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_LogUtil__m_putP_1__pO = (jp_this, jp_p_log) => {
+and c_LogUtil__m_putP_1__pO__xLog = (jp_this, jp_p_log) => {
   let this = ref(jp_this)
   let p_log = ref(jp_p_log)
   let l_log = ref(0.0)
     l_log := p_log.contents
     0.0
 }
-and c_LogUtil__m_putF_3__pSOS = (jp_this, jp_p_specialMessage, jp_p_anyType, jp_p_functionName) => {
+and c_LogUtil__m_putF_3__pSOS__xString_Any_String = (jp_this, jp_p_specialMessage, jp_p_anyType, jp_p_functionName) => {
   let this = ref(jp_this)
   let p_specialMessage = ref(jp_p_specialMessage)
   let p_anyType = ref(jp_p_anyType)
@@ -105,7 +105,7 @@ and c_LogUtil__m_putFS_3__pSSS = (jp_this, jp_p_specialMessage, jp_p_className, 
     l_functionName := p_functionName.contents
     0.0
 }
-and c_LogUtil__m_put_4__pSOSO = (jp_this, jp_p_specialMessage, jp_p_anyType, jp_p_functionName, jp_p_exception) => {
+and c_LogUtil__m_put_4__pSOSO__xString_Any_String_Any = (jp_this, jp_p_specialMessage, jp_p_anyType, jp_p_functionName, jp_p_exception) => {
   let this = ref(jp_this)
   let p_specialMessage = ref(jp_p_specialMessage)
   let p_anyType = ref(jp_p_anyType)

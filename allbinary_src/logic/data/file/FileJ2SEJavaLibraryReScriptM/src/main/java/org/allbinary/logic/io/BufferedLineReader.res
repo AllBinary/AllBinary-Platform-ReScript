@@ -41,7 +41,7 @@ and c_BufferedLineReader__init_1 = (jp_this, jp_p_file) => {
       throw(JReturn(0.0))
     }
     ignore(c_BufferedLineReader__initFields(this.contents))
-    ignore(c_BufferedLineReader__uset_tmpIn(this.contents, c_BufferedReader__new_1(c_FileReader__new_1(c_AbFileNativeUtil__s_get_1__hO(l_file.contents)))))
+    ignore(c_BufferedLineReader__uset_tmpIn(this.contents, c_BufferedReader__new_1(c_FileReader__new_1(c_AbFileNativeUtil__s_get_1__hO__xAbFile(l_file.contents)))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

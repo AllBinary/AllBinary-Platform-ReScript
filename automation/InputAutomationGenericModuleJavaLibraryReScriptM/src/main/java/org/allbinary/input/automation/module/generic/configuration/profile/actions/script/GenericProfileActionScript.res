@@ -63,7 +63,7 @@ and c_GenericProfileActionScript__init_2 = (jp_this, jp_p_genericProfileActionJP
   let l_actionScriptNode = ref(0.0)
   let l_nodeList = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N70421 = ref(0.0)
+  let jfirst_N71719 = ref(0.0)
   let l_actionConditionNode = ref(0.0)
   try {
     l_genericProfileActionJPanel := p_genericProfileActionJPanel.contents
@@ -74,7 +74,7 @@ and c_GenericProfileActionScript__init_2 = (jp_this, jp_p_genericProfileActionJP
     }
     ignore(c_GenericProfileActionScript__initFields(this.contents))
     ignore(c_GenericProfileActionScript__uset_genericProfileActionJPanel(this.contents, l_genericProfileActionJPanel.contents))
-    ignore(jm_setProfileActionConditionInterfaceVector_1__hO(this.contents, c_BasicArrayListD__new_0()))
+    ignore(jm_setProfileActionConditionInterfaceVector_1__hO__xBasicArrayListD(this.contents, c_BasicArrayListD__new_0()))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -88,11 +88,11 @@ and c_GenericProfileActionScript__init_2 = (jp_this, jp_p_genericProfileActionJP
         throw(JReturn(0.0))
       }
       l_index := 0.0
-      jfirst_N70421 := 1.0
-      if !((jfirst_N70421.contents != 0.0)) {
+      jfirst_N71719 := 1.0
+      if !((jfirst_N71719.contents != 0.0)) {
         l_index := ji((l_index.contents +. 1.0))
       }
-      jfirst_N70421 := 0.0
+      jfirst_N71719 := 0.0
       try {
         while !(!((l_index.contents < jm_getLength_0(l_nodeList.contents)))) {
             l_actionConditionNode := jm_item_1__hI(l_nodeList.contents, l_index.contents)
@@ -100,15 +100,15 @@ and c_GenericProfileActionScript__init_2 = (jp_this, jp_p_genericProfileActionJP
               throw(JBreak)
             }
             if (jm_getNodeType_0(l_actionConditionNode.contents) == c_Node__sget_ELEMENT_NODE()) {
-              ignore(jm_addCondition_1__hU(this.contents, c_ProfileActionScriptConditionFactory__s_getInstance_1__hO(l_actionConditionNode.contents)))
+              ignore(jm_addCondition_1__hU(this.contents, c_ProfileActionScriptConditionFactory__s_getInstance_1__hO__xNode(l_actionConditionNode.contents)))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
             }
-          if !((jfirst_N70421.contents != 0.0)) {
+          if !((jfirst_N71719.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N70421 := 0.0
+          jfirst_N71719 := 0.0
         }
       } catch {
       | JBreak => ()
@@ -155,7 +155,7 @@ and c_GenericProfileActionScript__init_1 = (jp_this, jp_p_genericProfileActionJP
     }
     ignore(c_GenericProfileActionScript__initFields(this.contents))
     ignore(c_GenericProfileActionScript__uset_genericProfileActionJPanel(this.contents, l_genericProfileActionJPanel.contents))
-    ignore(jm_setProfileActionConditionInterfaceVector_1__hO(this.contents, c_BasicArrayListD__new_0()))
+    ignore(jm_setProfileActionConditionInterfaceVector_1__hO__xBasicArrayListD(this.contents, c_BasicArrayListD__new_0()))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -179,7 +179,7 @@ and c_GenericProfileActionScript__new_1 = (jp_p_genericProfileActionJPanel) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GenericProfileActionScript__m_addCondition_1__pO = (jp_this, jp_p_profileActionScriptNodeInterface) => {
+and c_GenericProfileActionScript__m_addCondition_1__pO__xProfileActionScriptNodeInterface = (jp_this, jp_p_profileActionScriptNodeInterface) => {
   let this = ref(jp_this)
   let p_profileActionScriptNodeInterface = ref(jp_p_profileActionScriptNodeInterface)
   let l_profileActionScriptNodeInterface = ref(0.0)
@@ -189,11 +189,11 @@ and c_GenericProfileActionScript__m_addCondition_1__pO = (jp_this, jp_p_profileA
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_add_1__hO(jm_getProfileActionConditionInterfaceVector_0(this.contents), l_profileActionScriptNodeInterface.contents))
+    ignore(jm_add_1__hO__xProfileActionScriptNodeInterface(jm_getProfileActionConditionInterfaceVector_0(this.contents), l_profileActionScriptNodeInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_add_1__hO(this.contents, l_profileActionScriptNodeInterface.contents))
+    ignore(jm_add_1__hO__xProfileActionScriptNodeInterface(this.contents, l_profileActionScriptNodeInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -202,7 +202,7 @@ and c_GenericProfileActionScript__m_addCondition_1__pO = (jp_this, jp_p_profileA
   | JReturn(jrv) => jrv
   }
 }
-and c_GenericProfileActionScript__m_removeCondition_1__pO = (jp_this, jp_p_profileActionScriptNodeInterface) => {
+and c_GenericProfileActionScript__m_removeCondition_1__pO__xProfileActionScriptNodeInterface = (jp_this, jp_p_profileActionScriptNodeInterface) => {
   let this = ref(jp_this)
   let p_profileActionScriptNodeInterface = ref(jp_p_profileActionScriptNodeInterface)
   let l_profileActionScriptNodeInterface = ref(0.0)
@@ -212,11 +212,11 @@ and c_GenericProfileActionScript__m_removeCondition_1__pO = (jp_this, jp_p_profi
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_remove_1__hO(jm_getProfileActionConditionInterfaceVector_0(this.contents), l_profileActionScriptNodeInterface.contents))
+    ignore(jm_remove_1__hO__xProfileActionScriptNodeInterface(jm_getProfileActionConditionInterfaceVector_0(this.contents), l_profileActionScriptNodeInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_remove_1__hO(this.contents, l_profileActionScriptNodeInterface.contents))
+    ignore(jm_remove_1__hO__xProfileActionScriptNodeInterface(this.contents, l_profileActionScriptNodeInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -246,7 +246,7 @@ and c_GenericProfileActionScript__m_getProfileActionConditionInterfaceVector_0 =
   let this = ref(jp_this)
     c_GenericProfileActionScript__uget_profileActionConditionInterfaceVector(this.contents)
 }
-and c_GenericProfileActionScript__m_setProfileActionConditionInterfaceVector_1__pO = (jp_this, jp_p_profileActionConditionInterfaceVector) => {
+and c_GenericProfileActionScript__m_setProfileActionConditionInterfaceVector_1__pO__xBasicArrayList = (jp_this, jp_p_profileActionConditionInterfaceVector) => {
   let this = ref(jp_this)
   let p_profileActionConditionInterfaceVector = ref(jp_p_profileActionConditionInterfaceVector)
   let l_profileActionConditionInterfaceVector = ref(0.0)
@@ -254,7 +254,7 @@ and c_GenericProfileActionScript__m_setProfileActionConditionInterfaceVector_1__
     ignore(c_GenericProfileActionScript__uset_profileActionConditionInterfaceVector(this.contents, l_profileActionConditionInterfaceVector.contents))
     0.0
 }
-and c_GenericProfileActionScript__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_GenericProfileActionScript__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -262,7 +262,7 @@ and c_GenericProfileActionScript__m_toXmlNode_1__pO = (jp_this, jp_p_document) =
   let l_vector = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N71570 = ref(0.0)
+  let jfirst_N72868 = ref(0.0)
   let l_profileActionConditionInterface = ref(0.0)
   try {
     l_document := p_document.contents
@@ -279,25 +279,25 @@ and c_GenericProfileActionScript__m_toXmlNode_1__pO = (jp_this, jp_p_document) =
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N71570 := 1.0
-    if !((jfirst_N71570.contents != 0.0)) {
+    jfirst_N72868 := 1.0
+    if !((jfirst_N72868.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N71570 := 0.0
+    jfirst_N72868 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_profileActionConditionInterface := jm_get_1__hI(l_vector.contents, l_index.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_appendChild_1__hU(l_node.contents, jm_toXmlNode_1__hO(l_profileActionConditionInterface.contents, l_document.contents)))
+          ignore(jm_appendChild_1__hU(l_node.contents, jm_toXmlNode_1__hO__xDocument(l_profileActionConditionInterface.contents, l_document.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N71570.contents != 0.0)) {
+        if !((jfirst_N72868.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N71570 := 0.0
+        jfirst_N72868 := 0.0
       }
     } catch {
     | JBreak => ()

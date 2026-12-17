@@ -65,13 +65,13 @@ and c_BasicQueue__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicQueue__m_offer_1__pO = (jp_this, jp_p_anyType) => {
+and c_BasicQueue__m_offer_1__pO__xAny = (jp_this, jp_p_anyType) => {
   let this = ref(jp_this)
   let p_anyType = ref(jp_p_anyType)
   let l_anyType = ref(0.0)
   try {
     l_anyType := p_anyType.contents
-    ignore(jm_add_1__hO(c_BasicQueue__uget_queueVector(this.contents), l_anyType.contents))
+    ignore(jm_add_1__hO__xAny(c_BasicQueue__uget_queueVector(this.contents), l_anyType.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -80,13 +80,13 @@ and c_BasicQueue__m_offer_1__pO = (jp_this, jp_p_anyType) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicQueue__m_remove_1__pO = (jp_this, jp_p_anyType) => {
+and c_BasicQueue__m_remove_1__pO__xAny = (jp_this, jp_p_anyType) => {
   let this = ref(jp_this)
   let p_anyType = ref(jp_p_anyType)
   let l_anyType = ref(0.0)
   try {
     l_anyType := p_anyType.contents
-    ignore(jm_remove_1__hO(c_BasicQueue__uget_queueVector(this.contents), l_anyType.contents))
+    ignore(jm_remove_1__hO__xAny(c_BasicQueue__uget_queueVector(this.contents), l_anyType.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -103,7 +103,7 @@ and c_BasicQueue__m_removeLast_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_remove_1__hO(c_BasicQueue__uget_queueVector(this.contents), l_anyType.contents))
+    ignore(jm_remove_1__hO__xAny(c_BasicQueue__uget_queueVector(this.contents), l_anyType.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

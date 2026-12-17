@@ -85,7 +85,7 @@ and c_InputAutomationServiceFactory__s_getInstance_0 = () => {
     ignore(c_InputAutomationServiceFactory__clinit())
     c_InputAutomationServiceFactory__sget_inputAutomationServiceFactory()
 }
-and c_InputAutomationServiceFactory__m_getService_2__pOO = (jp_this, jp_p_bundle, jp_p_registration) => {
+and c_InputAutomationServiceFactory__m_getService_2__pOO__xBundle_ServiceRegistration = (jp_this, jp_p_bundle, jp_p_registration) => {
   let this = ref(jp_this)
   let p_bundle = ref(jp_p_bundle)
   let p_registration = ref(jp_p_registration)
@@ -103,7 +103,7 @@ and c_InputAutomationServiceFactory__m_getService_2__pOO = (jp_this, jp_p_bundle
   | JReturn(jrv) => jrv
   }
 }
-and c_InputAutomationServiceFactory__m_ungetService_3__pOOO = (jp_this, jp_p_bundle, jp_p_registration, jp_p_service) => {
+and c_InputAutomationServiceFactory__m_ungetService_3__pOOO__xBundle_ServiceRegistration_Any = (jp_this, jp_p_bundle, jp_p_registration, jp_p_service) => {
   let this = ref(jp_this)
   let p_bundle = ref(jp_p_bundle)
   let p_registration = ref(jp_p_registration)

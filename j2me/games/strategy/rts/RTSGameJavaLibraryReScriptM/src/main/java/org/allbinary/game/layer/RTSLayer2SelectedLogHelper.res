@@ -88,7 +88,7 @@ and c_RTSLayer2SelectedLogHelper__s_getInstance_0 = () => {
     ignore(c_RTSLayer2SelectedLogHelper__clinit())
     c_RTSLayer2SelectedLogHelper__sget_instanceC()
 }
-and c_RTSLayer2SelectedLogHelper__m_steeringUp_1__pO = (jp_this, jp_p_pathFindingLayerInterface) => {
+and c_RTSLayer2SelectedLogHelper__m_steeringUp_1__pO__xPathFindingLayerInterface = (jp_this, jp_p_pathFindingLayerInterface) => {
   let this = ref(jp_this)
   let p_pathFindingLayerInterface = ref(jp_p_pathFindingLayerInterface)
   let l_pathFindingLayerInterface = ref(0.0)
@@ -103,7 +103,7 @@ and c_RTSLayer2SelectedLogHelper__m_steeringUp_1__pO = (jp_this, jp_p_pathFindin
   | JReturn(jrv) => jrv
   }
 }
-and c_RTSLayer2SelectedLogHelper__m_steeringFireOrStop_1__pO = (jp_this, jp_p_pathFindingLayerInterface) => {
+and c_RTSLayer2SelectedLogHelper__m_steeringFireOrStop_1__pO__xPathFindingLayerInterface = (jp_this, jp_p_pathFindingLayerInterface) => {
   let this = ref(jp_this)
   let p_pathFindingLayerInterface = ref(jp_p_pathFindingLayerInterface)
   let l_pathFindingLayerInterface = ref(0.0)
@@ -118,7 +118,7 @@ and c_RTSLayer2SelectedLogHelper__m_steeringFireOrStop_1__pO = (jp_this, jp_p_pa
   | JReturn(jrv) => jrv
   }
 }
-and c_RTSLayer2SelectedLogHelper__m_buildingAbove_1__pO = (jp_this, jp_p_pathFindingLayerInterface) => {
+and c_RTSLayer2SelectedLogHelper__m_buildingAbove_1__pO__xPathFindingLayerInterface = (jp_this, jp_p_pathFindingLayerInterface) => {
   let this = ref(jp_this)
   let p_pathFindingLayerInterface = ref(jp_p_pathFindingLayerInterface)
   let l_pathFindingLayerInterface = ref(0.0)
@@ -133,7 +133,7 @@ and c_RTSLayer2SelectedLogHelper__m_buildingAbove_1__pO = (jp_this, jp_p_pathFin
   | JReturn(jrv) => jrv
   }
 }
-and c_RTSLayer2SelectedLogHelper__m_buildingChaseLeft_2__pOI = (jp_this, jp_p_pathFindingLayerInterface, jp_p_angle) => {
+and c_RTSLayer2SelectedLogHelper__m_buildingChaseLeft_2__pOI__xPathFindingLayerInterface_int = (jp_this, jp_p_pathFindingLayerInterface, jp_p_angle) => {
   let this = ref(jp_this)
   let p_pathFindingLayerInterface = ref(jp_p_pathFindingLayerInterface)
   let p_angle = ref(jp_p_angle)
@@ -151,7 +151,7 @@ and c_RTSLayer2SelectedLogHelper__m_buildingChaseLeft_2__pOI = (jp_this, jp_p_pa
   | JReturn(jrv) => jrv
   }
 }
-and c_RTSLayer2SelectedLogHelper__m_buildingChaseRight_2__pOI = (jp_this, jp_p_pathFindingLayerInterface, jp_p_angle) => {
+and c_RTSLayer2SelectedLogHelper__m_buildingChaseRight_2__pOI__xPathFindingLayerInterface_int = (jp_this, jp_p_pathFindingLayerInterface, jp_p_angle) => {
   let this = ref(jp_this)
   let p_pathFindingLayerInterface = ref(jp_p_pathFindingLayerInterface)
   let p_angle = ref(jp_p_angle)
@@ -169,7 +169,7 @@ and c_RTSLayer2SelectedLogHelper__m_buildingChaseRight_2__pOI = (jp_this, jp_p_p
   | JReturn(jrv) => jrv
   }
 }
-and c_RTSLayer2SelectedLogHelper__m_buildingDown_1__pO = (jp_this, jp_p_pathFindingLayerInterface) => {
+and c_RTSLayer2SelectedLogHelper__m_buildingDown_1__pO__xPathFindingLayerInterface = (jp_this, jp_p_pathFindingLayerInterface) => {
   let this = ref(jp_this)
   let p_pathFindingLayerInterface = ref(jp_p_pathFindingLayerInterface)
   let l_pathFindingLayerInterface = ref(0.0)
@@ -184,7 +184,7 @@ and c_RTSLayer2SelectedLogHelper__m_buildingDown_1__pO = (jp_this, jp_p_pathFind
   | JReturn(jrv) => jrv
   }
 }
-and c_RTSLayer2SelectedLogHelper__m_buildingChaseDown_2__pOI = (jp_this, jp_p_pathFindingLayerInterface, jp_p_angle) => {
+and c_RTSLayer2SelectedLogHelper__m_buildingChaseDown_2__pOI__xPathFindingLayerInterface_int = (jp_this, jp_p_pathFindingLayerInterface, jp_p_angle) => {
   let this = ref(jp_this)
   let p_pathFindingLayerInterface = ref(jp_p_pathFindingLayerInterface)
   let p_angle = ref(jp_p_angle)
@@ -202,7 +202,7 @@ and c_RTSLayer2SelectedLogHelper__m_buildingChaseDown_2__pOI = (jp_this, jp_p_pa
   | JReturn(jrv) => jrv
   }
 }
-and c_RTSLayer2SelectedLogHelper__m_buildingChaseUp_2__pOI = (jp_this, jp_p_pathFindingLayerInterface, jp_p_angle) => {
+and c_RTSLayer2SelectedLogHelper__m_buildingChaseUp_2__pOI__xPathFindingLayerInterface_int = (jp_this, jp_p_pathFindingLayerInterface, jp_p_angle) => {
   let this = ref(jp_this)
   let p_pathFindingLayerInterface = ref(jp_p_pathFindingLayerInterface)
   let p_angle = ref(jp_p_angle)
@@ -220,7 +220,7 @@ and c_RTSLayer2SelectedLogHelper__m_buildingChaseUp_2__pOI = (jp_this, jp_p_path
   | JReturn(jrv) => jrv
   }
 }
-and c_RTSLayer2SelectedLogHelper__m_buildingLeft_1__pO = (jp_this, jp_p_pathFindingLayerInterface) => {
+and c_RTSLayer2SelectedLogHelper__m_buildingLeft_1__pO__xPathFindingLayerInterface = (jp_this, jp_p_pathFindingLayerInterface) => {
   let this = ref(jp_this)
   let p_pathFindingLayerInterface = ref(jp_p_pathFindingLayerInterface)
   let l_pathFindingLayerInterface = ref(0.0)
@@ -235,7 +235,7 @@ and c_RTSLayer2SelectedLogHelper__m_buildingLeft_1__pO = (jp_this, jp_p_pathFind
   | JReturn(jrv) => jrv
   }
 }
-and c_RTSLayer2SelectedLogHelper__m_buildingRight_1__pO = (jp_this, jp_p_pathFindingLayerInterface) => {
+and c_RTSLayer2SelectedLogHelper__m_buildingRight_1__pO__xPathFindingLayerInterface = (jp_this, jp_p_pathFindingLayerInterface) => {
   let this = ref(jp_this)
   let p_pathFindingLayerInterface = ref(jp_p_pathFindingLayerInterface)
   let l_pathFindingLayerInterface = ref(0.0)

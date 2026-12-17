@@ -116,7 +116,7 @@ and c_GameKeyEventHandler__m_removeAllListeners_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GameKeyEventHandler__m_addListenerForPlayer_2__pOI = (jp_this, jp_p_eventListenerInterface, jp_p_playerInputId) => {
+and c_GameKeyEventHandler__m_addListenerForPlayer_2__pOI__xEventListenerInterface_int = (jp_this, jp_p_eventListenerInterface, jp_p_playerInputId) => {
   let this = ref(jp_this)
   let p_eventListenerInterface = ref(jp_p_eventListenerInterface)
   let p_playerInputId = ref(jp_p_playerInputId)
@@ -129,15 +129,15 @@ and c_GameKeyEventHandler__m_addListenerForPlayer_2__pOI = (jp_this, jp_p_eventL
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addListenerSingleThreaded_1__hO(c_GameKeyEventHandler__uget_pressGameKeyEventHandler(this.contents), l_eventListenerInterface.contents))
+    ignore(jm_addListenerSingleThreaded_1__hO__xEventListenerInterface(c_GameKeyEventHandler__uget_pressGameKeyEventHandler(this.contents), l_eventListenerInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addListenerSingleThreaded_1__hO(jm_getInstanceForPlayer_1__hI(c_GameKeyEventHandler__uget_upGameKeyEventHandler(this.contents), l_playerInputId.contents), l_eventListenerInterface.contents))
+    ignore(jm_addListenerSingleThreaded_1__hO__xEventListenerInterface(jm_getInstanceForPlayer_1__hI(c_GameKeyEventHandler__uget_upGameKeyEventHandler(this.contents), l_playerInputId.contents), l_eventListenerInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addListenerSingleThreaded_1__hO(jm_getInstanceForPlayer_1__hI(c_GameKeyEventHandler__uget_downGameKeyEventHandler(this.contents), l_playerInputId.contents), l_eventListenerInterface.contents))
+    ignore(jm_addListenerSingleThreaded_1__hO__xEventListenerInterface(jm_getInstanceForPlayer_1__hI(c_GameKeyEventHandler__uget_downGameKeyEventHandler(this.contents), l_playerInputId.contents), l_eventListenerInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -146,7 +146,7 @@ and c_GameKeyEventHandler__m_addListenerForPlayer_2__pOI = (jp_this, jp_p_eventL
   | JReturn(jrv) => jrv
   }
 }
-and c_GameKeyEventHandler__m_addListener_1__pO = (jp_this, jp_p_eventListenerInterface) => {
+and c_GameKeyEventHandler__m_addListener_1__pO__xEventListenerInterface = (jp_this, jp_p_eventListenerInterface) => {
   let this = ref(jp_this)
   let p_eventListenerInterface = ref(jp_p_eventListenerInterface)
   let l_eventListenerInterface = ref(0.0)
@@ -156,15 +156,15 @@ and c_GameKeyEventHandler__m_addListener_1__pO = (jp_this, jp_p_eventListenerInt
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addListenerSingleThreaded_1__hO(c_GameKeyEventHandler__uget_pressGameKeyEventHandler(this.contents), l_eventListenerInterface.contents))
+    ignore(jm_addListenerSingleThreaded_1__hO__xEventListenerInterface(c_GameKeyEventHandler__uget_pressGameKeyEventHandler(this.contents), l_eventListenerInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addListenerSingleThreaded_1__hO(c_GameKeyEventHandler__uget_upGameKeyEventHandler(this.contents), l_eventListenerInterface.contents))
+    ignore(jm_addListenerSingleThreaded_1__hO__xEventListenerInterface(c_GameKeyEventHandler__uget_upGameKeyEventHandler(this.contents), l_eventListenerInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addListenerSingleThreaded_1__hO(c_GameKeyEventHandler__uget_downGameKeyEventHandler(this.contents), l_eventListenerInterface.contents))
+    ignore(jm_addListenerSingleThreaded_1__hO__xEventListenerInterface(c_GameKeyEventHandler__uget_downGameKeyEventHandler(this.contents), l_eventListenerInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -173,7 +173,7 @@ and c_GameKeyEventHandler__m_addListener_1__pO = (jp_this, jp_p_eventListenerInt
   | JReturn(jrv) => jrv
   }
 }
-and c_GameKeyEventHandler__m_removeListener_1__pO = (jp_this, jp_p_eventListenerInterface) => {
+and c_GameKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface = (jp_this, jp_p_eventListenerInterface) => {
   let this = ref(jp_this)
   let p_eventListenerInterface = ref(jp_p_eventListenerInterface)
   let l_eventListenerInterface = ref(0.0)
@@ -183,15 +183,15 @@ and c_GameKeyEventHandler__m_removeListener_1__pO = (jp_this, jp_p_eventListener
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_removeListenerSingleThreaded_1__hO(c_GameKeyEventHandler__uget_pressGameKeyEventHandler(this.contents), l_eventListenerInterface.contents))
+    ignore(jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface(c_GameKeyEventHandler__uget_pressGameKeyEventHandler(this.contents), l_eventListenerInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_removeListenerSingleThreaded_1__hO(c_GameKeyEventHandler__uget_upGameKeyEventHandler(this.contents), l_eventListenerInterface.contents))
+    ignore(jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface(c_GameKeyEventHandler__uget_upGameKeyEventHandler(this.contents), l_eventListenerInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_removeListenerSingleThreaded_1__hO(c_GameKeyEventHandler__uget_downGameKeyEventHandler(this.contents), l_eventListenerInterface.contents))
+    ignore(jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface(c_GameKeyEventHandler__uget_downGameKeyEventHandler(this.contents), l_eventListenerInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

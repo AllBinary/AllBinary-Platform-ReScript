@@ -79,7 +79,7 @@ and c_TileLayerPositionIntoViewPositionUtil__s_init_2__pOO = (jp_p_gameCanvasInt
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setTiledLayer_1__hO(l_viewPosition.contents, l_tiledLayer.contents))
+    ignore(jm_setTiledLayer_1__hO__xAllBinaryTiledLayer(l_viewPosition.contents, l_tiledLayer.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

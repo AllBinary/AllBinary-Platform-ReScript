@@ -85,13 +85,13 @@ and c_SaveCapturedImageWorker__m_setRunning_1__pZ = (jp_this, jp_p_running) => {
     ignore(c_SaveCapturedImageWorker__uset_running(this.contents, l_running.contents))
     0.0
 }
-and c_SaveCapturedImageWorker__m_onCaptureEvent_1__pO = (jp_this, jp_p_capturedImageEvent) => {
+and c_SaveCapturedImageWorker__m_onCaptureEvent_1__pO__xCapturedImageWorkerResultsEvent = (jp_this, jp_p_capturedImageEvent) => {
   let this = ref(jp_this)
   let p_capturedImageEvent = ref(jp_p_capturedImageEvent)
   let l_capturedImageEvent = ref(0.0)
   try {
     l_capturedImageEvent := p_capturedImageEvent.contents
-    ignore(jm_add_1__hO(c_SaveCapturedImageWorker__uget_capturedImageWorkerResultsEventVector(this.contents), l_capturedImageEvent.contents))
+    ignore(jm_add_1__hO__xCapturedImageWorkerResultsEvent(c_SaveCapturedImageWorker__uget_capturedImageWorkerResultsEventVector(this.contents), l_capturedImageEvent.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -104,13 +104,13 @@ and c_SaveCapturedImageWorker__m_onCaptureEvent_1__pO = (jp_this, jp_p_capturedI
   | JReturn(jrv) => jrv
   }
 }
-and c_SaveCapturedImageWorker__m_onEvent_1__pO = (jp_this, jp_p_allBinaryEventObject) => {
+and c_SaveCapturedImageWorker__m_onEvent_1__pO__xAllBinaryEventObject = (jp_this, jp_p_allBinaryEventObject) => {
   let this = ref(jp_this)
   let p_allBinaryEventObject = ref(jp_p_allBinaryEventObject)
   let l_allBinaryEventObject = ref(0.0)
   try {
     l_allBinaryEventObject := p_allBinaryEventObject.contents
-    ignore(jm_onCaptureEvent_1__hO(this.contents, l_allBinaryEventObject.contents))
+    ignore(jm_onCaptureEvent_1__hO__xCapturedImageWorkerResultsEvent(this.contents, l_allBinaryEventObject.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -153,7 +153,7 @@ and c_SaveCapturedImageWorker__m_run_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_remove_1__hO(c_SaveCapturedImageWorker__uget_capturedImageWorkerResultsEventVector(this.contents), l_capturedImageWorkerResultsEvent.contents))
+          ignore(jm_remove_1__hO__xCapturedImageWorkerResultsEvent(c_SaveCapturedImageWorker__uget_capturedImageWorkerResultsEventVector(this.contents), l_capturedImageWorkerResultsEvent.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

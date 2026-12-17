@@ -94,7 +94,7 @@ and c_GenericViewTag__m_setFile_1__pS = (jp_this, jp_p_value) => {
   try {
     l_value := p_value.contents
     ignore(c_GenericViewTag__uset_file(this.contents, l_value.contents))
-    ignore(jm_put_2__hUS(jm_getPropertiesHashMap_0(this.contents), jgetf_FILE(c_InputOutputTypeData__s_getInstance_0()), c_GenericViewTag__uget_file(this.contents)))
+    ignore(jm_put_2__hSS(jm_getPropertiesHashMap_0(this.contents), jgetf_FILE(c_InputOutputTypeData__s_getInstance_0()), c_GenericViewTag__uget_file(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

@@ -69,7 +69,7 @@ and c_InterfaceCastProxy__s_newInstance_1__pO = (jp_p_anyType) => {
     l_anyType := p_anyType.contents
     c_Proxy__s_newProxyInstance_3__hUUO(jm_getClassLoader_0(jr_classNameOf(l_anyType.contents)), jm_getInterfaces_0(jr_classNameOf(l_anyType.contents)), c_InterfaceCastProxy__new_1(l_anyType.contents))
 }
-and c_InterfaceCastProxy__m_invoke_3__pOOA = (jp_this, jp_p_proxyObject, jp_p_proxyMethod, jp_p_proxyArgs) => {
+and c_InterfaceCastProxy__m_invoke_3__pOOA__xAny_Method_AnyA = (jp_this, jp_p_proxyObject, jp_p_proxyMethod, jp_p_proxyArgs) => {
   let this = ref(jp_this)
   let p_proxyObject = ref(jp_p_proxyObject)
   let p_proxyMethod = ref(jp_p_proxyMethod)

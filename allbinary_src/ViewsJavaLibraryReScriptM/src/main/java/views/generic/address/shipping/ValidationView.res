@@ -65,7 +65,7 @@ and c_ValidationView__m_isValid_0 = (jp_this) => {
   let l_billingAddressesEntity = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N72273 = ref(0.0)
+  let jfirst_N73401 = ref(0.0)
   let l_streetAddress = ref(0.0)
   try {
     l_billingAddressesEntity := c_ShippingAddressesEntity__new_1(jm_getUserName_0(jm_getWeblisketSession_0(this.contents)))
@@ -84,11 +84,11 @@ and c_ValidationView__m_isValid_0 = (jp_this) => {
         throw(JReturn(0.0))
       }
       l_index := 0.0
-      jfirst_N72273 := 1.0
-      if !((jfirst_N72273.contents != 0.0)) {
+      jfirst_N73401 := 1.0
+      if !((jfirst_N73401.contents != 0.0)) {
         l_index := ji((l_index.contents +. 1.0))
       }
-      jfirst_N72273 := 0.0
+      jfirst_N73401 := 0.0
       try {
         while !(!((l_index.contents < l_size.contents))) {
             l_streetAddress := jm_get_1__hI(c_ValidationView__uget_streetAddressList(this.contents), l_index.contents)
@@ -96,15 +96,15 @@ and c_ValidationView__m_isValid_0 = (jp_this) => {
               throw(JBreak)
             }
             if (jm_isValid_0(l_streetAddress.contents) == 0.0) {
-              ignore(jm_remove_1__hO(c_ValidationView__uget_streetAddressList(this.contents), l_streetAddress.contents))
+              ignore(jm_remove_1__hO__xStreetAddress(c_ValidationView__uget_streetAddressList(this.contents), l_streetAddress.contents))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
             }
-          if !((jfirst_N72273.contents != 0.0)) {
+          if !((jfirst_N73401.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N72273 := 0.0
+          jfirst_N73401 := 0.0
         }
       } catch {
       | JBreak => ()
@@ -130,7 +130,7 @@ and c_ValidationView__m_toValidationInfoDoc_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_ValidationView__m_toValidationInfoNode_1__pO = (jp_this, jp_p_document) => {
+and c_ValidationView__m_toValidationInfoNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)

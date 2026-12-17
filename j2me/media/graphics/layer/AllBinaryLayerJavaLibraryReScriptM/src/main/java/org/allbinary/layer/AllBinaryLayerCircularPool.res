@@ -56,7 +56,7 @@ and c_AllBinaryLayerCircularPool__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI = (jp_this, jp_p_allbinaryLayerFactoryInterface, jp_p_total) => {
+and c_AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI__xAllBinaryLayerFactoryInterface_int = (jp_this, jp_p_allbinaryLayerFactoryInterface, jp_p_total) => {
   let this = ref(jp_this)
   let p_allbinaryLayerFactoryInterface = ref(jp_p_allbinaryLayerFactoryInterface)
   let p_total = ref(jp_p_total)

@@ -72,18 +72,18 @@ and c_VectorRotationAnimation__new_3 = (jp_p_currentPoints, jp_p_basicColor, jp_
   | JReturn(jrv) => jrv
   }
 }
-and c_VectorRotationAnimation__m_setFrameByDirection_1__pO = (jp_this, jp_p_direction) => {
+and c_VectorRotationAnimation__m_setFrameByDirection_1__pO__xDirection = (jp_this, jp_p_direction) => {
   let this = ref(jp_this)
   let p_direction = ref(jp_p_direction)
   let l_direction = ref(0.0)
   let l_angle = ref(0.0)
   try {
     l_direction := p_direction.contents
-    l_angle := jm_getFrameAngle_1__hO(c_VectorRotationAnimation__uget_directionUtil(this.contents), l_direction.contents)
+    l_angle := jm_getFrameAngle_1__hO__xDirection(c_VectorRotationAnimation__uget_directionUtil(this.contents), l_direction.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_adjustFrameToAngle_1__hO(this.contents, l_angle.contents))
+    ignore(jm_adjustFrameToAngle_1__hO__xAngle(this.contents, l_angle.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -92,13 +92,13 @@ and c_VectorRotationAnimation__m_setFrameByDirection_1__pO = (jp_this, jp_p_dire
   | JReturn(jrv) => jrv
   }
 }
-and c_VectorRotationAnimation__m_setFrameToAngle_1__pO = (jp_this, jp_p_angle) => {
+and c_VectorRotationAnimation__m_setFrameToAngle_1__pO__xAngle = (jp_this, jp_p_angle) => {
   let this = ref(jp_this)
   let p_angle = ref(jp_p_angle)
   let l_angle = ref(0.0)
   try {
     l_angle := p_angle.contents
-    ignore(jm_adjustFrameToAngle_1__hO(this.contents, l_angle.contents))
+    ignore(jm_adjustFrameToAngle_1__hO__xAngle(this.contents, l_angle.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -141,7 +141,7 @@ and c_VectorRotationAnimation__m_adjustFrame_1__pI = (jp_this, jp_p_newAngle) =>
   | JReturn(jrv) => jrv
   }
 }
-and c_VectorRotationAnimation__m_adjustFrameToAngle_1__pO = (jp_this, jp_p_newAngle) => {
+and c_VectorRotationAnimation__m_adjustFrameToAngle_1__pO__xAngle = (jp_this, jp_p_newAngle) => {
   let this = ref(jp_this)
   let p_newAngle = ref(jp_p_newAngle)
   let l_newAngle = ref(0.0)

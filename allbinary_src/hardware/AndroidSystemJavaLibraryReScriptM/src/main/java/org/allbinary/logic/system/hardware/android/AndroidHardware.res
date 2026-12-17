@@ -106,7 +106,7 @@ and c_AndroidHardware__m_init_1__pS = (jp_this, jp_p_filePath) => {
   let l_filePath = ref(0.0)
   let l_lineNumberReader = ref(0.0)
   let l_e = ref(0.0)
-  let jsave_N69939 = ref(0.0)
+  let jsave_N69982 = ref(0.0)
   try {
     l_filePath := p_filePath.contents
     l_lineNumberReader := c_NullCloseable__sget_NULL_CLOSEABLE()
@@ -131,7 +131,7 @@ and c_AndroidHardware__m_init_1__pS = (jp_this, jp_p_filePath) => {
         throw(JReturn(0.0))
       }
     }
-    jsave_N69939 := jexc.contents
+    jsave_N69982 := jexc.contents
     jexc := 0.0
     if (l_lineNumberReader.contents != 0.0) {
       ignore(jm_close_0(l_lineNumberReader.contents))
@@ -140,7 +140,7 @@ and c_AndroidHardware__m_init_1__pS = (jp_this, jp_p_filePath) => {
       }
     }
     if (jexc.contents == 0.0) {
-      jexc := jsave_N69939.contents
+      jexc := jsave_N69982.contents
     }
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
@@ -185,7 +185,7 @@ and c_AndroidHardware__m_get_1__pS = (jp_this, jp_p_filePath) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_add_1__hO(c_AndroidHardware__uget_componentInterfaceVector(this.contents), c_UnknownHardware__new_1(l_nextLine.contents)))
+          ignore(jm_add_1__hO__xUnknownHardware(c_AndroidHardware__uget_componentInterfaceVector(this.contents), c_UnknownHardware__new_1(l_nextLine.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -213,7 +213,7 @@ and c_AndroidHardware__m_toString_0 = (jp_this) => {
   let l_stringBuilder = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N70873 = ref(0.0)
+  let jfirst_N70916 = ref(0.0)
   let l_componentInterface = ref(0.0)
   try {
     l_stringBuilder := c_StringMaker__new_0()
@@ -225,11 +225,11 @@ and c_AndroidHardware__m_toString_0 = (jp_this) => {
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N70873 := 1.0
-    if !((jfirst_N70873.contents != 0.0)) {
+    jfirst_N70916 := 1.0
+    if !((jfirst_N70916.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N70873 := 0.0
+    jfirst_N70916 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_componentInterface := jm_get_1__hI(c_AndroidHardware__uget_componentInterfaceVector(this.contents), l_index.contents)
@@ -244,10 +244,10 @@ and c_AndroidHardware__m_toString_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N70873.contents != 0.0)) {
+        if !((jfirst_N70916.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N70873 := 0.0
+        jfirst_N70916 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -260,14 +260,14 @@ and c_AndroidHardware__m_toString_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AndroidHardware__m_compareTo_1__pO = (jp_this, jp_p_hardwareInterface) => {
+and c_AndroidHardware__m_compareTo_1__pO__xHardwareInterface = (jp_this, jp_p_hardwareInterface) => {
   let this = ref(jp_this)
   let p_hardwareInterface = ref(jp_p_hardwareInterface)
   let l_hardwareInterface = ref(0.0)
     l_hardwareInterface := p_hardwareInterface.contents
     1.0
 }
-and c_AndroidHardware__m_difference_1__pO = (jp_this, jp_p_hardwareInterface) => {
+and c_AndroidHardware__m_difference_1__pO__xHardwareInterface = (jp_this, jp_p_hardwareInterface) => {
   let this = ref(jp_this)
   let p_hardwareInterface = ref(jp_p_hardwareInterface)
   let l_hardwareInterface = ref(0.0)

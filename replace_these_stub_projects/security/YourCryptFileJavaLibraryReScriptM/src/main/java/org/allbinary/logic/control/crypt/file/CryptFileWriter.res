@@ -50,7 +50,7 @@ and c_CryptFileWriter__new_2 = (jp_p_decryptedExtension, jp_p_encryptedExtension
   | JReturn(jrv) => jrv
   }
 }
-and c_CryptFileWriter__m_write_2__pOO = (jp_this, jp_p_fileAbPath, jp_p_document) => {
+and c_CryptFileWriter__m_write_2__pOO__xAbPath_Document = (jp_this, jp_p_fileAbPath, jp_p_document) => {
   let this = ref(jp_this)
   let p_fileAbPath = ref(jp_p_fileAbPath)
   let p_document = ref(jp_p_document)

@@ -98,7 +98,7 @@ and c_GeographicMapCellPositionArea__new_1 = (jp_p_layerInterface) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GeographicMapCellPositionArea__m_update_1__pO = (jp_this, jp_p_geographicMapInterface) => {
+and c_GeographicMapCellPositionArea__m_update_1__pO__xBasicGeographicMap = (jp_this, jp_p_geographicMapInterface) => {
   let this = ref(jp_this)
   let p_geographicMapInterface = ref(jp_p_geographicMapInterface)
   let l_geographicMapInterface = ref(0.0)

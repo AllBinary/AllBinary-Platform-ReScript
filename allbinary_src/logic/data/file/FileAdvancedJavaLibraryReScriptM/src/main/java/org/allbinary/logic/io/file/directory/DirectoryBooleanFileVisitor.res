@@ -56,14 +56,14 @@ and c_DirectoryBooleanFileVisitor__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_DirectoryBooleanFileVisitor__m_visit_1__pO = (jp_this, jp_p_anyType) => {
+and c_DirectoryBooleanFileVisitor__m_visit_1__pO__xAny = (jp_this, jp_p_anyType) => {
   let this = ref(jp_this)
   let p_anyType = ref(jp_p_anyType)
   let l_anyType = ref(0.0)
     l_anyType := p_anyType.contents
-    jm_visit_1__hO(this.contents, l_anyType.contents)
+    jm_visit_1__hO__xAbFile(this.contents, l_anyType.contents)
 }
-and c_DirectoryBooleanFileVisitor__m_visit_1__pO = (jp_this, jp_p_file) => {
+and c_DirectoryBooleanFileVisitor__m_visit_1__pO__xAbFile = (jp_this, jp_p_file) => {
   let this = ref(jp_this)
   let p_file = ref(jp_p_file)
   let l_file = ref(0.0)

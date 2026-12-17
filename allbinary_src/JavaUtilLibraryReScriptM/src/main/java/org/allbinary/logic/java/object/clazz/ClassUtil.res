@@ -56,7 +56,7 @@ and c_ClassUtil__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ClassUtil__s_viewAll_2__pOS = (jp_p_anyType, jp_p_lineBreak) => {
+and c_ClassUtil__s_viewAll_2__pOS__xAny_String = (jp_p_anyType, jp_p_lineBreak) => {
   let p_anyType = ref(jp_p_anyType)
   let p_lineBreak = ref(jp_p_lineBreak)
   let l_anyType = ref(0.0)
@@ -70,7 +70,7 @@ and c_ClassUtil__s_viewAll_2__pOS = (jp_p_anyType, jp_p_lineBreak) => {
       jr_str(jr_lit("jls_887a8b0f4666eff7"))
     }
 }
-and c_ClassUtil__s_viewAll_2__pOS = (jp_p_myClass, jp_p_lineBreak) => {
+and c_ClassUtil__s_viewAll_2__pOS__xClass_String = (jp_p_myClass, jp_p_lineBreak) => {
   let p_myClass = ref(jp_p_myClass)
   let p_lineBreak = ref(jp_p_lineBreak)
   let l_myClass = ref(0.0)
@@ -163,7 +163,7 @@ and c_ClassUtil__s_viewAll_2__pOS = (jp_p_myClass, jp_p_lineBreak) => {
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_append_1__hU(l_stringBuffer.contents, c_InterfaceUtil__s_viewAll_2__hOS(l_myClass.contents, l_lineBreak.contents)))
+      ignore(jm_append_1__hU(l_stringBuffer.contents, c_InterfaceUtil__s_viewAll_2__hOS__xClass_String(l_myClass.contents, l_lineBreak.contents)))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -171,7 +171,7 @@ and c_ClassUtil__s_viewAll_2__pOS = (jp_p_myClass, jp_p_lineBreak) => {
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_append_1__hU(l_stringBuffer.contents, c_ConstructorUtil__s_viewAll_2__hOS(l_myClass.contents, l_lineBreak.contents)))
+      ignore(jm_append_1__hU(l_stringBuffer.contents, c_ConstructorUtil__s_viewAll_2__hOS__xClass_String(l_myClass.contents, l_lineBreak.contents)))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -179,7 +179,7 @@ and c_ClassUtil__s_viewAll_2__pOS = (jp_p_myClass, jp_p_lineBreak) => {
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_append_1__hU(l_stringBuffer.contents, c_MethodUtil__s_viewAll_2__hOS(l_myClass.contents, l_lineBreak.contents)))
+      ignore(jm_append_1__hU(l_stringBuffer.contents, c_MethodUtil__s_viewAll_2__hOS__xClass_String(l_myClass.contents, l_lineBreak.contents)))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }

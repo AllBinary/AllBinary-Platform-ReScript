@@ -81,7 +81,7 @@ and c_SubDirectory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_SubDirectory__m_search_2__pOO = (jp_this, jp_p_fileFilter, jp_p_file) => {
+and c_SubDirectory__m_search_2__pOO__xFileFilter_AbFile = (jp_this, jp_p_fileFilter, jp_p_file) => {
   let this = ref(jp_this)
   let p_fileFilter = ref(jp_p_fileFilter)
   let p_file = ref(jp_p_file)
@@ -89,16 +89,16 @@ and c_SubDirectory__m_search_2__pOO = (jp_this, jp_p_fileFilter, jp_p_file) => {
   let l_file = ref(0.0)
     l_fileFilter := p_fileFilter.contents
     l_file := p_file.contents
-    jm_search_3__hOOZ(c_SubDirectory__uget_directory(this.contents), l_fileFilter.contents, l_file.contents, 1.0)
+    jm_search_3__hOOZ__xFileFilter_AbFile_boolean(c_SubDirectory__uget_directory(this.contents), l_fileFilter.contents, l_file.contents, 1.0)
 }
-and c_SubDirectory__m_search_1__pO = (jp_this, jp_p_file) => {
+and c_SubDirectory__m_search_1__pO__xAbFile = (jp_this, jp_p_file) => {
   let this = ref(jp_this)
   let p_file = ref(jp_p_file)
   let l_file = ref(0.0)
     l_file := p_file.contents
-    jm_search_2__hOZ(c_SubDirectory__uget_directory(this.contents), l_file.contents, 1.0)
+    jm_search_2__hOZ__xAbFile_boolean(c_SubDirectory__uget_directory(this.contents), l_file.contents, 1.0)
 }
-and c_SubDirectory__m_search_2__pSO = (jp_this, jp_p_searchValue, jp_p_file) => {
+and c_SubDirectory__m_search_2__pSO__xString_AbFile = (jp_this, jp_p_searchValue, jp_p_file) => {
   let this = ref(jp_this)
   let p_searchValue = ref(jp_p_searchValue)
   let p_file = ref(jp_p_file)
@@ -106,9 +106,9 @@ and c_SubDirectory__m_search_2__pSO = (jp_this, jp_p_searchValue, jp_p_file) => 
   let l_file = ref(0.0)
     l_searchValue := p_searchValue.contents
     l_file := p_file.contents
-    jm_search_3__hSOZ(c_SubDirectory__uget_directory(this.contents), l_searchValue.contents, l_file.contents, 1.0)
+    jm_search_3__hSOZ__xString_AbFile_boolean(c_SubDirectory__uget_directory(this.contents), l_searchValue.contents, l_file.contents, 1.0)
 }
-and c_SubDirectory__m_search_2__pIO = (jp_this, jp_p_level, jp_p_file) => {
+and c_SubDirectory__m_search_2__pIO__xint_AbFile = (jp_this, jp_p_level, jp_p_file) => {
   let this = ref(jp_this)
   let p_level = ref(jp_p_level)
   let p_file = ref(jp_p_file)
@@ -116,7 +116,7 @@ and c_SubDirectory__m_search_2__pIO = (jp_this, jp_p_level, jp_p_file) => {
   let l_file = ref(0.0)
     l_level := p_level.contents
     l_file := p_file.contents
-    jm_search_3__hIOZ(c_SubDirectory__uget_directory(this.contents), l_level.contents, l_file.contents, 1.0)
+    jm_search_3__hIOZ__xint_AbFile_boolean(c_SubDirectory__uget_directory(this.contents), l_level.contents, l_file.contents, 1.0)
 }
 and c_SubDirectory__s_toString_1__pO = (jp_p_files) => {
   let p_files = ref(jp_p_files)

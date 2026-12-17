@@ -61,7 +61,7 @@ and c_AllBinaryFlickerAndroidImageRotationAnimationFactory__init_5 = (jp_this, j
       throw(JReturn(0.0))
     }
     ignore(c_AllBinaryFlickerAndroidImageRotationAnimationFactory__initFields(this.contents))
-    ignore(jm_setImage_1__hO(this.contents, l_image.contents))
+    ignore(jm_setImage_1__hO__xImage(this.contents, l_image.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -111,7 +111,7 @@ and c_AllBinaryFlickerAndroidImageRotationAnimationFactory__m_getAngleIncrement_
   let this = ref(jp_this)
     c_AllBinaryFlickerAndroidImageRotationAnimationFactory__uget_angleIncrement(this.contents)
 }
-and c_AllBinaryFlickerAndroidImageRotationAnimationFactory__m_setImage_1__pO = (jp_this, jp_p_image) => {
+and c_AllBinaryFlickerAndroidImageRotationAnimationFactory__m_setImage_1__pO__xImage = (jp_this, jp_p_image) => {
   let this = ref(jp_this)
   let p_image = ref(jp_p_image)
   let l_image = ref(0.0)
@@ -123,7 +123,7 @@ and c_AllBinaryFlickerAndroidImageRotationAnimationFactory__m_getImage_0 = (jp_t
   let this = ref(jp_this)
     c_AllBinaryFlickerAndroidImageRotationAnimationFactory__uget_image(this.contents)
 }
-and c_AllBinaryFlickerAndroidImageRotationAnimationFactory__m_setInitialScale_1__pO = (jp_this, jp_p_scaleProperties) => {
+and c_AllBinaryFlickerAndroidImageRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties = (jp_this, jp_p_scaleProperties) => {
   let this = ref(jp_this)
   let p_scaleProperties = ref(jp_p_scaleProperties)
   let l_scaleProperties = ref(0.0)

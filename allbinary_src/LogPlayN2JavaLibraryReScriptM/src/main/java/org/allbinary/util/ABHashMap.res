@@ -63,21 +63,21 @@ and c_ABHashMap__m_isEmpty_0 = (jp_this) => {
   let this = ref(jp_this)
     c_HashMap__m_isEmpty_0(this.contents)
 }
-and c_ABHashMap__m_get_1__pO = (jp_this, jp_p_key) => {
+and c_ABHashMap__m_get_1__pO__xAny = (jp_this, jp_p_key) => {
   let this = ref(jp_this)
   let p_key = ref(jp_p_key)
   let l_key = ref(0.0)
     l_key := p_key.contents
-    c_HashMap__m_get_1__hO(this.contents, l_key.contents)
+    c_HashMap__m_get_1__hO__xAny(this.contents, l_key.contents)
 }
-and c_ABHashMap__m_containsKey_1__pO = (jp_this, jp_p_key) => {
+and c_ABHashMap__m_containsKey_1__pO__xAny = (jp_this, jp_p_key) => {
   let this = ref(jp_this)
   let p_key = ref(jp_p_key)
   let l_key = ref(0.0)
     l_key := p_key.contents
-    c_HashMap__m_containsKey_1__hO(this.contents, l_key.contents)
+    c_HashMap__m_containsKey_1__hO__xAny(this.contents, l_key.contents)
 }
-and c_ABHashMap__m_put_2__pOO = (jp_this, jp_p_key, jp_p_value) => {
+and c_ABHashMap__m_put_2__pOO__xK_V = (jp_this, jp_p_key, jp_p_value) => {
   let this = ref(jp_this)
   let p_key = ref(jp_p_key)
   let p_value = ref(jp_p_value)
@@ -85,15 +85,15 @@ and c_ABHashMap__m_put_2__pOO = (jp_this, jp_p_key, jp_p_value) => {
   let l_value = ref(0.0)
     l_key := p_key.contents
     l_value := p_value.contents
-    c_HashMap__m_put_2__hOO(this.contents, l_key.contents, l_value.contents)
+    c_HashMap__m_put_2__hOO__xK_V(this.contents, l_key.contents, l_value.contents)
 }
-and c_ABHashMap__m_putAll_1__pO = (jp_this, jp_p_map) => {
+and c_ABHashMap__m_putAll_1__pO__xMap = (jp_this, jp_p_map) => {
   let this = ref(jp_this)
   let p_map = ref(jp_p_map)
   let l_map = ref(0.0)
   try {
     l_map := p_map.contents
-    ignore(c_HashMap__m_putAll_1__hO(this.contents, l_map.contents))
+    ignore(c_HashMap__m_putAll_1__hO__xMap(this.contents, l_map.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -102,12 +102,12 @@ and c_ABHashMap__m_putAll_1__pO = (jp_this, jp_p_map) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ABHashMap__m_remove_1__pO = (jp_this, jp_p_key) => {
+and c_ABHashMap__m_remove_1__pO__xAny = (jp_this, jp_p_key) => {
   let this = ref(jp_this)
   let p_key = ref(jp_p_key)
   let l_key = ref(0.0)
     l_key := p_key.contents
-    c_HashMap__m_remove_1__hO(this.contents, l_key.contents)
+    c_HashMap__m_remove_1__hO__xAny(this.contents, l_key.contents)
 }
 and c_ABHashMap__m_clear_0 = (jp_this) => {
   let this = ref(jp_this)
@@ -121,12 +121,12 @@ and c_ABHashMap__m_clear_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ABHashMap__m_containsValue_1__pO = (jp_this, jp_p_value) => {
+and c_ABHashMap__m_containsValue_1__pO__xAny = (jp_this, jp_p_value) => {
   let this = ref(jp_this)
   let p_value = ref(jp_p_value)
   let l_value = ref(0.0)
     l_value := p_value.contents
-    c_HashMap__m_containsValue_1__hO(this.contents, l_value.contents)
+    c_HashMap__m_containsValue_1__hO__xAny(this.contents, l_value.contents)
 }
 and c_ABHashMap__m_keySet_0 = (jp_this) => {
   let this = ref(jp_this)
@@ -136,7 +136,7 @@ and c_ABHashMap__m_entrySet_0 = (jp_this) => {
   let this = ref(jp_this)
     c_HashMap__m_entrySet_0(this.contents)
 }
-and c_ABHashMap__m_getOrDefault_2__pOO = (jp_this, jp_p_key, jp_p_defaultValue) => {
+and c_ABHashMap__m_getOrDefault_2__pOO__xAny_V = (jp_this, jp_p_key, jp_p_defaultValue) => {
   let this = ref(jp_this)
   let p_key = ref(jp_p_key)
   let p_defaultValue = ref(jp_p_defaultValue)
@@ -144,9 +144,9 @@ and c_ABHashMap__m_getOrDefault_2__pOO = (jp_this, jp_p_key, jp_p_defaultValue) 
   let l_defaultValue = ref(0.0)
     l_key := p_key.contents
     l_defaultValue := p_defaultValue.contents
-    c_HashMap__m_getOrDefault_2__hOO(this.contents, l_key.contents, l_defaultValue.contents)
+    c_HashMap__m_getOrDefault_2__hOO__xAny_V(this.contents, l_key.contents, l_defaultValue.contents)
 }
-and c_ABHashMap__m_putIfAbsent_2__pOO = (jp_this, jp_p_key, jp_p_value) => {
+and c_ABHashMap__m_putIfAbsent_2__pOO__xK_V = (jp_this, jp_p_key, jp_p_value) => {
   let this = ref(jp_this)
   let p_key = ref(jp_p_key)
   let p_value = ref(jp_p_value)
@@ -154,7 +154,7 @@ and c_ABHashMap__m_putIfAbsent_2__pOO = (jp_this, jp_p_key, jp_p_value) => {
   let l_value = ref(0.0)
     l_key := p_key.contents
     l_value := p_value.contents
-    c_HashMap__m_putIfAbsent_2__hOO(this.contents, l_key.contents, l_value.contents)
+    c_HashMap__m_putIfAbsent_2__hOO__xK_V(this.contents, l_key.contents, l_value.contents)
 }
 and c_ABHashMap__m_clone_0 = (jp_this) => {
   let this = ref(jp_this)

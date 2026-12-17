@@ -67,14 +67,14 @@ and c_BaseSecretComposite__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BaseSecretComposite__m_encrypt_1__pA = (jp_this, jp_p_array) => {
+and c_BaseSecretComposite__m_encrypt_1__pA__xbyteA = (jp_this, jp_p_array) => {
   let this = ref(jp_this)
   let p_array = ref(jp_p_array)
   let l_array = ref(0.0)
     l_array := p_array.contents
     jgetf_NULL_BYTE_ARRAY(c_NullUtil__s_getInstance_0())
 }
-and c_BaseSecretComposite__m_decrypt_1__pA = (jp_this, jp_p_array) => {
+and c_BaseSecretComposite__m_decrypt_1__pA__xbyteA = (jp_this, jp_p_array) => {
   let this = ref(jp_this)
   let p_array = ref(jp_p_array)
   let l_array = ref(0.0)

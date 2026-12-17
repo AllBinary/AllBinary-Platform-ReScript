@@ -115,7 +115,7 @@ and c_StoreThemeCategoryFactory__m_getRootInstance_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_StoreThemeCategoryFactory__m_getRootInstance_1__pO = (jp_this, jp_p_categoryAbPath) => {
+and c_StoreThemeCategoryFactory__m_getRootInstance_1__pO__xAbPath = (jp_this, jp_p_categoryAbPath) => {
   let this = ref(jp_this)
   let p_categoryAbPath = ref(jp_p_categoryAbPath)
   let l_categoryAbPath = ref(0.0)
@@ -124,7 +124,7 @@ and c_StoreThemeCategoryFactory__m_getRootInstance_1__pO = (jp_this, jp_p_catego
   let l_e = ref(0.0)
   try {
     l_categoryAbPath := p_categoryAbPath.contents
-    l_level := c_CategoryUtil__s_getPathLevel_1__hO(l_categoryAbPath.contents)
+    l_level := c_CategoryUtil__s_getPathLevel_1__hO__xAbPath(l_categoryAbPath.contents)
     try {
       while !((jexc.contents != 0.0)) {
           l_categoryPropertiesFactoryInterface := c_RootStoreThemeCategoryPropertiesFactory__new_2(c_StoreThemeCategoryFactory__uget_transformInfoInterface(this.contents), l_categoryAbPath.contents)
@@ -133,7 +133,7 @@ and c_StoreThemeCategoryFactory__m_getRootInstance_1__pO = (jp_this, jp_p_catego
           }
           throw(JReturn(c_StoreThemeCategory__new_3(c_StoreThemeCategoryFactory__uget_transformInfoInterface(this.contents), l_categoryPropertiesFactoryInterface.contents, l_level.contents)))
           throw(JBreak)
-        l_level := c_CategoryUtil__s_getPathLevel_1__hO(l_categoryAbPath.contents)
+        l_level := c_CategoryUtil__s_getPathLevel_1__hO__xAbPath(l_categoryAbPath.contents)
       }
     } catch {
     | JBreak => ()
@@ -158,7 +158,7 @@ and c_StoreThemeCategoryFactory__m_getRootInstance_1__pO = (jp_this, jp_p_catego
   | JReturn(jrv) => jrv
   }
 }
-and c_StoreThemeCategoryFactory__m_getRootInstanceFromNode_1__pO = (jp_this, jp_p_node) => {
+and c_StoreThemeCategoryFactory__m_getRootInstanceFromNode_1__pO__xNode = (jp_this, jp_p_node) => {
   let this = ref(jp_this)
   let p_node = ref(jp_p_node)
   let l_node = ref(0.0)
@@ -171,11 +171,11 @@ and c_StoreThemeCategoryFactory__m_getRootInstanceFromNode_1__pO = (jp_this, jp_
     l_categoryPropertiesFactoryInterface := c_RootStoreThemeCategoryPropertiesFactory__new_2(c_StoreThemeCategoryFactory__uget_transformInfoInterface(this.contents), l_node.contents)
     try {
       while !((jexc.contents != 0.0)) {
-          l_categoryPath := c_AbPath__new_2(c_CategoryUtil__s_getNameFromNode_1__hO(l_node.contents), jgetf_EMPTY_STRING(c_StringUtil__s_getInstance_0()))
+          l_categoryPath := c_AbPath__new_2(c_CategoryUtil__s_getNameFromNode_1__hO__xNode(l_node.contents), jgetf_EMPTY_STRING(c_StringUtil__s_getInstance_0()))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_level := c_CategoryUtil__s_getPathLevel_1__hO(l_categoryPath.contents)
+          l_level := c_CategoryUtil__s_getPathLevel_1__hO__xAbPath(l_categoryPath.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -247,7 +247,7 @@ and c_StoreThemeCategoryFactory__m_getInstance_2__pSI = (jp_this, jp_p_categoryP
   | JReturn(jrv) => jrv
   }
 }
-and c_StoreThemeCategoryFactory__m_getInstance_3__pOOS = (jp_this, jp_p_rootCategoryInterface, jp_p_parentCategoryInterface, jp_p_categoryPath) => {
+and c_StoreThemeCategoryFactory__m_getInstance_3__pOOS__xCategoryInterface_CategoryInterface_String = (jp_this, jp_p_rootCategoryInterface, jp_p_parentCategoryInterface, jp_p_categoryPath) => {
   let this = ref(jp_this)
   let p_rootCategoryInterface = ref(jp_p_rootCategoryInterface)
   let p_parentCategoryInterface = ref(jp_p_parentCategoryInterface)
@@ -291,7 +291,7 @@ and c_StoreThemeCategoryFactory__m_getInstance_3__pOOS = (jp_this, jp_p_rootCate
   | JReturn(jrv) => jrv
   }
 }
-and c_StoreThemeCategoryFactory__m_getInstance_2__pOI = (jp_this, jp_p_node, jp_p_level) => {
+and c_StoreThemeCategoryFactory__m_getInstance_2__pOI__xNode_int = (jp_this, jp_p_node, jp_p_level) => {
   let this = ref(jp_this)
   let p_node = ref(jp_p_node)
   let p_level = ref(jp_p_level)
@@ -332,7 +332,7 @@ and c_StoreThemeCategoryFactory__m_getInstance_2__pOI = (jp_this, jp_p_node, jp_
   | JReturn(jrv) => jrv
   }
 }
-and c_StoreThemeCategoryFactory__m_getInstance_3__pOOO = (jp_this, jp_p_rootCategoryInterface, jp_p_parentCategoryInterface, jp_p_node) => {
+and c_StoreThemeCategoryFactory__m_getInstance_3__pOOO__xCategoryInterface_CategoryInterface_Node = (jp_this, jp_p_rootCategoryInterface, jp_p_parentCategoryInterface, jp_p_node) => {
   let this = ref(jp_this)
   let p_rootCategoryInterface = ref(jp_p_rootCategoryInterface)
   let p_parentCategoryInterface = ref(jp_p_parentCategoryInterface)
@@ -376,7 +376,7 @@ and c_StoreThemeCategoryFactory__m_getInstance_3__pOOO = (jp_this, jp_p_rootCate
   | JReturn(jrv) => jrv
   }
 }
-and c_StoreThemeCategoryFactory__m_getInstance_2__pOI = (jp_this, jp_p_categoryPropertiesHashMap, jp_p_level) => {
+and c_StoreThemeCategoryFactory__m_getInstance_2__pOI__xHashMap_int = (jp_this, jp_p_categoryPropertiesHashMap, jp_p_level) => {
   let this = ref(jp_this)
   let p_categoryPropertiesHashMap = ref(jp_p_categoryPropertiesHashMap)
   let p_level = ref(jp_p_level)
@@ -417,7 +417,7 @@ and c_StoreThemeCategoryFactory__m_getInstance_2__pOI = (jp_this, jp_p_categoryP
   | JReturn(jrv) => jrv
   }
 }
-and c_StoreThemeCategoryFactory__m_getInstance_3__pOOO = (jp_this, jp_p_rootCategoryInterface, jp_p_parentCategoryInterface, jp_p_categoryPropertiesHashMap) => {
+and c_StoreThemeCategoryFactory__m_getInstance_3__pOOO__xCategoryInterface_CategoryInterface_HashMap = (jp_this, jp_p_rootCategoryInterface, jp_p_parentCategoryInterface, jp_p_categoryPropertiesHashMap) => {
   let this = ref(jp_this)
   let p_rootCategoryInterface = ref(jp_p_rootCategoryInterface)
   let p_parentCategoryInterface = ref(jp_p_parentCategoryInterface)

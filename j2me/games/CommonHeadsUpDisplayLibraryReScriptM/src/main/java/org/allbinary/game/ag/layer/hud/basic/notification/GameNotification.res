@@ -84,7 +84,7 @@ and c_GameNotification__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GameNotification__m_add_3__pSOO = (jp_this, jp_p_string, jp_p_seconds, jp_p_basicColor) => {
+and c_GameNotification__m_add_3__pSOO__xString_Integer_BasicColor = (jp_this, jp_p_string, jp_p_seconds, jp_p_basicColor) => {
   let this = ref(jp_this)
   let p_string = ref(jp_p_string)
   let p_seconds = ref(jp_p_seconds)
@@ -101,11 +101,11 @@ and c_GameNotification__m_add_3__pSOO = (jp_this, jp_p_string, jp_p_seconds, jp_
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_add_1__hO(c_GameNotification__uget_timeList(this.contents), l_seconds.contents))
+      ignore(jm_add_1__hO__xInteger(c_GameNotification__uget_timeList(this.contents), l_seconds.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_add_1__hO(c_GameNotification__uget_colorList(this.contents), l_basicColor.contents))
+      ignore(jm_add_1__hO__xBasicColor(c_GameNotification__uget_colorList(this.contents), l_basicColor.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }

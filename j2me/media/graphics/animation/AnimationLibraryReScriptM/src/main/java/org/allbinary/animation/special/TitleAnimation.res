@@ -185,7 +185,7 @@ and c_TitleAnimation__m_isComplete_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_TitleAnimation__m_setSequence_1__pA = (jp_this, jp_p_sequence) => {
+and c_TitleAnimation__m_setSequence_1__pA__xintA = (jp_this, jp_p_sequence) => {
   let this = ref(jp_this)
   let p_sequence = ref(jp_p_sequence)
   let l_sequence = ref(0.0)
@@ -306,7 +306,7 @@ and c_TitleAnimation__m_previousFrame_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_TitleAnimation__m_paintFrameXY_4__pOIII = (jp_this, jp_p_graphics, jp_p_frame, jp_p_x, jp_p_y) => {
+and c_TitleAnimation__m_paintFrameXY_4__pOIII__xGraphics_int_int_int = (jp_this, jp_p_graphics, jp_p_frame, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_frame = ref(jp_p_frame)
@@ -325,7 +325,7 @@ and c_TitleAnimation__m_paintFrameXY_4__pOIII = (jp_this, jp_p_graphics, jp_p_fr
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_paintXY_3__hOII(this.contents, l_graphics.contents, l_x.contents, l_y.contents))
+    ignore(jm_paintXY_3__hOII__xGraphics_int_int(this.contents, l_graphics.contents, l_x.contents, l_y.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -334,7 +334,7 @@ and c_TitleAnimation__m_paintFrameXY_4__pOIII = (jp_this, jp_p_graphics, jp_p_fr
   | JReturn(jrv) => jrv
   }
 }
-and c_TitleAnimation__m_paintXY_3__pOII = (jp_this, jp_p_graphics, jp_p_ax, jp_p_ay) => {
+and c_TitleAnimation__m_paintXY_3__pOII__xGraphics_int_int = (jp_this, jp_p_graphics, jp_p_ax, jp_p_ay) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_ax = ref(jp_p_ax)
@@ -382,7 +382,7 @@ and c_TitleAnimation__m_paintXY_3__pOII = (jp_this, jp_p_graphics, jp_p_ax, jp_p
               throw(JBreak)
             }
           }
-          ignore(jm_paintXY_3__hOII(jr_aget(c_TitleAnimation__uget_animationInterfaceArray(this.contents), l_index.contents), l_graphics.contents, l_deltaX.contents, l_deltaY.contents))
+          ignore(jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(c_TitleAnimation__uget_animationInterfaceArray(this.contents), l_index.contents), l_graphics.contents, l_deltaX.contents, l_deltaY.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

@@ -95,7 +95,7 @@ and c_CanvasDrawLineString__new_2 = (jp_p_x, jp_p_y) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CanvasDrawLineString__m_updateMeasurement_1__pO = (jp_this, jp_p_graphics) => {
+and c_CanvasDrawLineString__m_updateMeasurement_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -119,7 +119,7 @@ and c_CanvasDrawLineString__m_updateMeasurement_1__pO = (jp_this, jp_p_graphics)
   | JReturn(jrv) => jrv
   }
 }
-and c_CanvasDrawLineString__m_paint_3__pOSI = (jp_this, jp_p_graphics, jp_p_string, jp_p_line) => {
+and c_CanvasDrawLineString__m_paint_3__pOSI__xGraphics_String_int = (jp_this, jp_p_graphics, jp_p_string, jp_p_line) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_string = ref(jp_p_string)
@@ -131,11 +131,11 @@ and c_CanvasDrawLineString__m_paint_3__pOSI = (jp_this, jp_p_graphics, jp_p_stri
     l_graphics := p_graphics.contents
     l_string := p_string.contents
     l_line := p_line.contents
-    ignore(jm_process_1__hO(c_CanvasDrawLineString__uget_myFontProcessor(this.contents), l_graphics.contents))
+    ignore(jm_process_1__hO__xGraphics(c_CanvasDrawLineString__uget_myFontProcessor(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_drawCenterString_6__hOSIIII(c_CanvasDrawLineString__uget_drawStringUtil(this.contents), l_graphics.contents, l_string.contents, 0.0, jm_length_0(l_string.contents), c_CanvasDrawLineString__uget_x(this.contents), ji((c_CanvasDrawLineString__uget_y(this.contents) +. (ji(jr_imul(l_line.contents, c_CanvasDrawLineString__uget_fontHeight(this.contents))))))))
+    ignore(jm_drawCenterString_6__hOSIIII__xGraphics_String_int_int_int_int(c_CanvasDrawLineString__uget_drawStringUtil(this.contents), l_graphics.contents, l_string.contents, 0.0, jm_length_0(l_string.contents), c_CanvasDrawLineString__uget_x(this.contents), ji((c_CanvasDrawLineString__uget_y(this.contents) +. (ji(jr_imul(l_line.contents, c_CanvasDrawLineString__uget_fontHeight(this.contents))))))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

@@ -50,7 +50,7 @@ and c_SwtOpenGLESImageBridge__s_addImage_2__pOO = (jp_p_util, jp_p_image) => {
     ignore(c_SwtOpenGLESImageBridge__clinit())
     l_util := p_util.contents
     l_image := p_image.contents
-    jm_addImage_1__hO(l_util.contents, l_image.contents)
+    jm_addImage_1__hO__xImage(l_util.contents, l_image.contents)
 }
 and c_SwtOpenGLESImageBridge__s_isCustomScaling_2__pOO = (jp_p_util, jp_p_image) => {
   let p_util = ref(jp_p_util)
@@ -60,7 +60,7 @@ and c_SwtOpenGLESImageBridge__s_isCustomScaling_2__pOO = (jp_p_util, jp_p_image)
     ignore(c_SwtOpenGLESImageBridge__clinit())
     l_util := p_util.contents
     l_image := p_image.contents
-    jm_isCustomScaling_1__hO(l_util.contents, l_image.contents)
+    jm_isCustomScaling_1__hO__xImage(l_util.contents, l_image.contents)
 }
 and c_SwtOpenGLESImageBridge__s_getOpenGLESImage_1__pO = (jp_p_image) => {
   let p_image = ref(jp_p_image)

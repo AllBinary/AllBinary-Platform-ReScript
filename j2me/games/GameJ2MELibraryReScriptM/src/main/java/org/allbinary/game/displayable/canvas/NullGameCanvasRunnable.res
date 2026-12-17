@@ -115,7 +115,7 @@ and c_NullGameCanvasRunnable__m_isGameOver_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_NullGameCanvasRunnable__m_initCommands_1__pO = (jp_this, jp_p_cmdListener) => {
+and c_NullGameCanvasRunnable__m_initCommands_1__pO__xCommandListener = (jp_this, jp_p_cmdListener) => {
   let this = ref(jp_this)
   let p_cmdListener = ref(jp_p_cmdListener)
   let l_cmdListener = ref(0.0)
@@ -130,7 +130,7 @@ and c_NullGameCanvasRunnable__m_getLoadStateHashtable_0 = (jp_this) => {
   let this = ref(jp_this)
     jgetf_NULL_TABLE(c_StdUtil__s_getInstance_0())
 }
-and c_NullGameCanvasRunnable__m_setLoadStateHashtable_1__pO = (jp_this, jp_p_hashtable) => {
+and c_NullGameCanvasRunnable__m_setLoadStateHashtable_1__pO__xABHashtable = (jp_this, jp_p_hashtable) => {
   let this = ref(jp_this)
   let p_hashtable = ref(jp_p_hashtable)
   let l_hashtable = ref(0.0)
@@ -141,7 +141,7 @@ and c_NullGameCanvasRunnable__m_getType_0 = (jp_this) => {
   let this = ref(jp_this)
     ((0.0 -. 1.0))
 }
-and c_NullGameCanvasRunnable__m_setGameState_1__pO = (jp_this, jp_p_gameState) => {
+and c_NullGameCanvasRunnable__m_setGameState_1__pO__xGameState = (jp_this, jp_p_gameState) => {
   let this = ref(jp_this)
   let p_gameState = ref(jp_p_gameState)
   let l_gameState = ref(0.0)
@@ -152,21 +152,21 @@ and c_NullGameCanvasRunnable__m_getGameState_0 = (jp_this) => {
   let this = ref(jp_this)
     jgetf_NO_GAME_STATE(c_NullGameCanvasRunnable__uget_gameStateFactory(this.contents))
 }
-and c_NullGameCanvasRunnable__m_itemStateChanged_1__pO = (jp_this, jp_p_item) => {
+and c_NullGameCanvasRunnable__m_itemStateChanged_1__pO__xLcduiItem = (jp_this, jp_p_item) => {
   let this = ref(jp_this)
   let p_item = ref(jp_p_item)
   let l_item = ref(0.0)
     l_item := p_item.contents
     0.0
 }
-and c_NullGameCanvasRunnable__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_NullGameCanvasRunnable__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
     l_graphics := p_graphics.contents
     0.0
 }
-and c_NullGameCanvasRunnable__m_paintThreed_1__pO = (jp_this, jp_p_graphics) => {
+and c_NullGameCanvasRunnable__m_paintThreed_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -184,7 +184,7 @@ and c_NullGameCanvasRunnable__m_setRunning_1__pZ = (jp_this, jp_p_isRunning) => 
     l_isRunning := p_isRunning.contents
     0.0
 }
-and c_NullGameCanvasRunnable__m_setThread_1__pO = (jp_this, jp_p_thread) => {
+and c_NullGameCanvasRunnable__m_setThread_1__pO__xThread = (jp_this, jp_p_thread) => {
   let this = ref(jp_this)
   let p_thread = ref(jp_p_thread)
   let l_thread = ref(0.0)

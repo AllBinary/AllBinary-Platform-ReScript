@@ -77,7 +77,7 @@ and c_EndGameInfo__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_EndGameInfo__m_update_2__pOO = (jp_this, jp_p_gameInfo, jp_p_myCanvas) => {
+and c_EndGameInfo__m_update_2__pOO__xGameInfo_MyCanvas = (jp_this, jp_p_gameInfo, jp_p_myCanvas) => {
   let this = ref(jp_this)
   let p_gameInfo = ref(jp_p_gameInfo)
   let p_myCanvas = ref(jp_p_myCanvas)

@@ -71,14 +71,14 @@ and c_HttpFilePermissionsUtil__s_getInstance_0 = () => {
     ignore(c_HttpFilePermissionsUtil__clinit())
     c_HttpFilePermissionsUtil__sget_instance()
 }
-and c_HttpFilePermissionsUtil__m_create_1__pO = (jp_this, jp_p_path) => {
+and c_HttpFilePermissionsUtil__m_create_1__pO__xAbPath = (jp_this, jp_p_path) => {
   let this = ref(jp_this)
   let p_path = ref(jp_p_path)
   let l_path = ref(0.0)
   let l_file = ref(0.0)
   try {
     l_path := p_path.contents
-    l_file := c_AbFile__s_createAbFileFromAbPath_1__hO(l_path.contents)
+    l_file := c_AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_path.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

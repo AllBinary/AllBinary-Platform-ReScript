@@ -80,7 +80,7 @@ and c_OpenGLESGraphicsCompositeFactory__s_getInstance_0 = () => {
     ignore(c_OpenGLESGraphicsCompositeFactory__clinit())
     c_OpenGLESGraphicsCompositeFactory__sget_instance()
 }
-and c_OpenGLESGraphicsCompositeFactory__m_set_1__pO = (jp_this, jp_p_openGLESGraphicsFactory) => {
+and c_OpenGLESGraphicsCompositeFactory__m_set_1__pO__xOpenGLESGraphicsFactory = (jp_this, jp_p_openGLESGraphicsFactory) => {
   let this = ref(jp_this)
   let p_openGLESGraphicsFactory = ref(jp_p_openGLESGraphicsFactory)
   let l_openGLESGraphicsFactory = ref(0.0)

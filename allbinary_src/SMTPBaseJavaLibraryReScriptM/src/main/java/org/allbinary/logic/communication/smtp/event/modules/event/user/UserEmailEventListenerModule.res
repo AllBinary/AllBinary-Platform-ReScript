@@ -70,7 +70,7 @@ and c_UserEmailEventListenerModule__new_1 = (jp_p_userInterface) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_UserEmailEventListenerModule__m_onEmailSendFailure_1__pO = (jp_this, jp_p_emailEvent) => {
+and c_UserEmailEventListenerModule__m_onEmailSendFailure_1__pO__xEmailEvent = (jp_this, jp_p_emailEvent) => {
   let this = ref(jp_this)
   let p_emailEvent = ref(jp_p_emailEvent)
   let l_emailEvent = ref(0.0)
@@ -86,7 +86,7 @@ and c_UserEmailEventListenerModule__m_onEmailSendFailure_1__pO = (jp_this, jp_p_
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_offer_1__hO(c_EmailQueueFactory__s_getInstance_0(), jm_getEmail_0(l_email.contents)))
+    ignore(jm_offer_1__hO__xEmailInterface(c_EmailQueueFactory__s_getInstance_0(), jm_getEmail_0(l_email.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -95,7 +95,7 @@ and c_UserEmailEventListenerModule__m_onEmailSendFailure_1__pO = (jp_this, jp_p_
   | JReturn(jrv) => jrv
   }
 }
-and c_UserEmailEventListenerModule__m_onEmailSendRequest_1__pO = (jp_this, jp_p_emailEvent) => {
+and c_UserEmailEventListenerModule__m_onEmailSendRequest_1__pO__xEmailEvent = (jp_this, jp_p_emailEvent) => {
   let this = ref(jp_this)
   let p_emailEvent = ref(jp_p_emailEvent)
   let l_emailEvent = ref(0.0)
@@ -117,7 +117,7 @@ and c_UserEmailEventListenerModule__m_onEmailSendRequest_1__pO = (jp_this, jp_p_
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_offer_1__hO(c_EmailQueueFactory__s_getInstance_0(), jm_getEmail_0(l_email.contents)))
+    ignore(jm_offer_1__hO__xEmailInterface(c_EmailQueueFactory__s_getInstance_0(), jm_getEmail_0(l_email.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

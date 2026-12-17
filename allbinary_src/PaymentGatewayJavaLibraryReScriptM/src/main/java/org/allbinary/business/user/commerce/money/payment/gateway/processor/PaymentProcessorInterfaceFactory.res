@@ -81,7 +81,7 @@ and c_PaymentProcessorInterfaceFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_PaymentProcessorInterfaceFactory__m_getInstance_1__pO = (jp_this, jp_p_transformInfoInterface) => {
+and c_PaymentProcessorInterfaceFactory__m_getInstance_1__pO__xTransformInfoInterface = (jp_this, jp_p_transformInfoInterface) => {
   let this = ref(jp_this)
   let p_transformInfoInterface = ref(jp_p_transformInfoInterface)
   let l_transformInfoInterface = ref(0.0)
@@ -93,7 +93,7 @@ and c_PaymentProcessorInterfaceFactory__m_getInstance_1__pO = (jp_this, jp_p_tra
   let l_commonStrings = ref(0.0)
   try {
     l_transformInfoInterface := p_transformInfoInterface.contents
-    l_paymentTransactionInterface := jm_getInstance_1__hO(c_PaymentTransactionInterfaceRequestFactory__s_getInstance_0(), l_transformInfoInterface.contents)
+    l_paymentTransactionInterface := jm_getInstance_1__hO__xTransformInfoInterface(c_PaymentTransactionInterfaceRequestFactory__s_getInstance_0(), l_transformInfoInterface.contents)
     try {
       while !((jexc.contents != 0.0)) {
           l_gatewayName := jm_getPaymentMethod_0(jm_getOrderHistory_0(l_paymentTransactionInterface.contents))
@@ -109,14 +109,14 @@ and c_PaymentProcessorInterfaceFactory__m_getInstance_1__pO = (jp_this, jp_p_tra
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            throw(JReturn(jm_getInstance_2__hOO(l_paymentProcessorInterfaceFactoryInterface.contents, l_transformInfoInterface.contents, l_paymentTransactionInterface.contents)))
+            throw(JReturn(jm_getInstance_2__hOO__xTransformInfoInterface_PaymentTransactionInterface(l_paymentProcessorInterfaceFactoryInterface.contents, l_transformInfoInterface.contents, l_paymentTransactionInterface.contents)))
           }
           ignore(jthrow(c_Exception__new_1(jr_str(jr_lit("jls_dd075ff39573b8bb")))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
           throw(JBreak)
-        l_paymentTransactionInterface := jm_getInstance_1__hO(c_PaymentTransactionInterfaceRequestFactory__s_getInstance_0(), l_transformInfoInterface.contents)
+        l_paymentTransactionInterface := jm_getInstance_1__hO__xTransformInfoInterface(c_PaymentTransactionInterfaceRequestFactory__s_getInstance_0(), l_transformInfoInterface.contents)
       }
     } catch {
     | JBreak => ()

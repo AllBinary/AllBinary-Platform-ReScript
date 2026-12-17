@@ -80,18 +80,18 @@ and c_InitInfo2__s_getInstance_0 = () => {
     ignore(c_InitInfo2__clinit())
     c_InitInfo2__sget_instance()
 }
-and c_InitInfo2__m_isTestHtmlPathValid_1__pO = (jp_this, jp_p_value) => {
+and c_InitInfo2__m_isTestHtmlPathValid_1__pO__xAbPath = (jp_this, jp_p_value) => {
   let this = ref(jp_this)
   let p_value = ref(jp_p_value)
   let l_value = ref(0.0)
     l_value := p_value.contents
-    jm_create_1__hO(c_InitInfo2__uget_directory(this.contents), l_value.contents)
+    jm_create_1__hO__xAbPath(c_InitInfo2__uget_directory(this.contents), l_value.contents)
 }
-and c_InitInfo2__m_isMainPathValid_1__pO = (jp_this, jp_p_value) => {
+and c_InitInfo2__m_isMainPathValid_1__pO__xAbPath = (jp_this, jp_p_value) => {
   let this = ref(jp_this)
   let p_value = ref(jp_p_value)
   let l_value = ref(0.0)
     l_value := p_value.contents
-    jm_create_1__hO(c_InitInfo2__uget_directory(this.contents), l_value.contents)
+    jm_create_1__hO__xAbPath(c_InitInfo2__uget_directory(this.contents), l_value.contents)
 }
 

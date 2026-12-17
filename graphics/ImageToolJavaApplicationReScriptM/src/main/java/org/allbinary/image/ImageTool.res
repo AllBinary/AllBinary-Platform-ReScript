@@ -71,7 +71,7 @@ and c_ImageTool__s_main_1__pA = (jp_p_args) => {
   try {
     ignore(c_ImageTool__clinit())
     l_args := p_args.contents
-    ignore(c_EventQueue__s_invokeLater_1__hO(c_ImageTool_1__new_1(0.0)))
+    ignore(c_EventQueue__s_invokeLater_1__hO__xARunnable(c_ImageTool_1__new_1(0.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

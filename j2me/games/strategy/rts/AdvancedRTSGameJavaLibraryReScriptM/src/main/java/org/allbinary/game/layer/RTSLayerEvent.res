@@ -97,7 +97,7 @@ and c_RTSLayerEvent__m_getRtsLayer_0 = (jp_this) => {
   let this = ref(jp_this)
     c_RTSLayerEvent__uget_rtsLayer(this.contents)
 }
-and c_RTSLayerEvent__m_setRtsLayer_1__pO = (jp_this, jp_p_rtsLayer) => {
+and c_RTSLayerEvent__m_setRtsLayer_1__pO__xPathFindingLayerInterface = (jp_this, jp_p_rtsLayer) => {
   let this = ref(jp_this)
   let p_rtsLayer = ref(jp_p_rtsLayer)
   let l_rtsLayer = ref(0.0)

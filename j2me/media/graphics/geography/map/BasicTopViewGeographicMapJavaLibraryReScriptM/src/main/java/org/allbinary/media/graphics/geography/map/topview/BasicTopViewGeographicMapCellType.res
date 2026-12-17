@@ -161,7 +161,7 @@ and c_BasicTopViewGeographicMapCellType__new_3 = (jp_p_name, jp_p_types, jp_p_co
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicTopViewGeographicMapCellType__m_isType_1__pO = (jp_this, jp_p_type) => {
+and c_BasicTopViewGeographicMapCellType__m_isType_1__pO__xGeographicMapCellType = (jp_this, jp_p_type) => {
   let this = ref(jp_this)
   let p_type = ref(jp_p_type)
   let l_type = ref(0.0)

@@ -71,7 +71,7 @@ and c_AndroidImageUtil__s_getInstance_0 = () => {
     ignore(c_AndroidImageUtil__clinit())
     c_AndroidImageUtil__sget_instance()
 }
-and c_AndroidImageUtil__m_paintBitmap_3__pOOO = (jp_this, jp_p_bitmap, jp_p_originalBitmap, jp_p_paint) => {
+and c_AndroidImageUtil__m_paintBitmap_3__pOOO__xBitmap_Bitmap_Paint = (jp_this, jp_p_bitmap, jp_p_originalBitmap, jp_p_paint) => {
   let this = ref(jp_this)
   let p_bitmap = ref(jp_p_bitmap)
   let p_originalBitmap = ref(jp_p_originalBitmap)
@@ -92,11 +92,11 @@ and c_AndroidImageUtil__m_paintBitmap_3__pOOO = (jp_this, jp_p_bitmap, jp_p_orig
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setBitmap_1__hO(l_canvas.contents, l_bitmap.contents))
+    ignore(jm_setBitmap_1__hO__xBitmap(l_canvas.contents, l_bitmap.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_drawBitmap_4__hODDO(l_canvas.contents, l_originalBitmap.contents, 0.0, 0.0, l_paint.contents))
+    ignore(jm_drawBitmap_4__hODDO__xBitmap_float_float_Paint(l_canvas.contents, l_originalBitmap.contents, 0.0, 0.0, l_paint.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -105,7 +105,7 @@ and c_AndroidImageUtil__m_paintBitmap_3__pOOO = (jp_this, jp_p_bitmap, jp_p_orig
   | JReturn(jrv) => jrv
   }
 }
-and c_AndroidImageUtil__m_paint_3__pOOO = (jp_this, jp_p_image, jp_p_originalImage, jp_p_paint) => {
+and c_AndroidImageUtil__m_paint_3__pOOO__xImage_Image_Paint = (jp_this, jp_p_image, jp_p_originalImage, jp_p_paint) => {
   let this = ref(jp_this)
   let p_image = ref(jp_p_image)
   let p_originalImage = ref(jp_p_originalImage)
@@ -139,7 +139,7 @@ and c_AndroidImageUtil__m_paint_3__pOOO = (jp_this, jp_p_image, jp_p_originalIma
   | JReturn(jrv) => jrv
   }
 }
-and c_AndroidImageUtil__m_rotate_4__pOOOO = (jp_this, jp_p_image, jp_p_originalImage, jp_p_matrix, jp_p_paint) => {
+and c_AndroidImageUtil__m_rotate_4__pOOOO__xImage_Image_Matrix_Paint = (jp_this, jp_p_image, jp_p_originalImage, jp_p_matrix, jp_p_paint) => {
   let this = ref(jp_this)
   let p_image = ref(jp_p_image)
   let p_originalImage = ref(jp_p_originalImage)
@@ -166,7 +166,7 @@ and c_AndroidImageUtil__m_rotate_4__pOOOO = (jp_this, jp_p_image, jp_p_originalI
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_concat_1__hO(l_canvas.contents, l_matrix.contents))
+    ignore(jm_concat_1__hO__xMatrix(l_canvas.contents, l_matrix.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

@@ -100,7 +100,7 @@ and c_LicenseInitInfoUtil__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_LicenseInitInfoUtil__m_write_1__pO = (jp_this, jp_p_initData) => {
+and c_LicenseInitInfoUtil__m_write_1__pO__xLicenseInitInfo = (jp_this, jp_p_initData) => {
   let this = ref(jp_this)
   let p_initData = ref(jp_p_initData)
   let l_initData = ref(0.0)

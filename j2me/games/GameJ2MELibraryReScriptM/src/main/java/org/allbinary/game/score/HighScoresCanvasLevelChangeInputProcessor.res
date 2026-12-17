@@ -85,7 +85,7 @@ and c_HighScoresCanvasLevelChangeInputProcessor__new_1 = (jp_p_highScoresCanvas)
   | JReturn(jrv) => jrv
   }
 }
-and c_HighScoresCanvasLevelChangeInputProcessor__m_updateMeasurement_1__pO = (jp_this, jp_p_graphics) => {
+and c_HighScoresCanvasLevelChangeInputProcessor__m_updateMeasurement_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -138,7 +138,7 @@ and c_HighScoresCanvasLevelChangeInputProcessor__m_update_0 = (jp_this) => {
   let l_list = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N79925 = ref(0.0)
+  let jfirst_N80030 = ref(0.0)
   let l_anyType = ref(0.0)
   let l_key = ref(0.0)
   try {
@@ -151,18 +151,18 @@ and c_HighScoresCanvasLevelChangeInputProcessor__m_update_0 = (jp_this) => {
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N79925 := 1.0
-    if !((jfirst_N79925.contents != 0.0)) {
+    jfirst_N80030 := 1.0
+    if !((jfirst_N80030.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N79925 := 0.0
+    jfirst_N80030 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_anyType := jr_aget(jgetf_objectArray(l_list.contents), l_index.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_key := c_GameKeyEventUtil__s_getKey_1__hO(l_anyType.contents)
+          l_key := c_GameKeyEventUtil__s_getKey_1__hO__xAny(l_anyType.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -181,10 +181,10 @@ and c_HighScoresCanvasLevelChangeInputProcessor__m_update_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N79925.contents != 0.0)) {
+        if !((jfirst_N80030.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N79925 := 0.0
+        jfirst_N80030 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -201,7 +201,7 @@ and c_HighScoresCanvasLevelChangeInputProcessor__m_update_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_HighScoresCanvasLevelChangeInputProcessor__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_HighScoresCanvasLevelChangeInputProcessor__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -209,7 +209,7 @@ and c_HighScoresCanvasLevelChangeInputProcessor__m_paint_1__pO = (jp_this, jp_p_
   let l_topScoresWidth = ref(0.0)
   try {
     l_graphics := p_graphics.contents
-    ignore(jm_process_1__hO(c_HighScoresCanvasLevelChangeInputProcessor__uget_myFontProcessor(this.contents), l_graphics.contents))
+    ignore(jm_process_1__hO__xGraphics(c_HighScoresCanvasLevelChangeInputProcessor__uget_myFontProcessor(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

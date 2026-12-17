@@ -64,7 +64,7 @@ and c_BasicArrayListResetablePool__m_clear_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_BasicArrayListResetablePool__m_remove_1__pO = (jp_this, jp_p_key) => {
+and c_BasicArrayListResetablePool__m_remove_1__pO__xAny = (jp_this, jp_p_key) => {
   let this = ref(jp_this)
   let p_key = ref(jp_p_key)
   let l_key = ref(0.0)
@@ -78,7 +78,7 @@ and c_BasicArrayListResetablePool__m_remove_1__pO = (jp_this, jp_p_key) => {
     if (l_size.contents > 0.0) {
       jm_removeAt_1__hI(c_BasicArrayListResetablePool__uget_buffers(this.contents), ji((l_size.contents -. 1.0)))
     } else {
-      jm_getInstance_1__hO(c_BasicArrayListResetablePool__uget_cacheableInterfaceFactoryInterface(this.contents), l_key.contents)
+      jm_getInstance_1__hO__xAny(c_BasicArrayListResetablePool__uget_cacheableInterfaceFactoryInterface(this.contents), l_key.contents)
     }
   } catch {
   | JReturn(jrv) => jrv

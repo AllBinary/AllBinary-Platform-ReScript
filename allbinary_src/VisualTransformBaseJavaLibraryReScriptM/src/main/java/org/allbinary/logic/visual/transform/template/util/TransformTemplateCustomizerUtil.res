@@ -131,43 +131,43 @@ and c_TransformTemplateCustomizerUtil__m_getPageNameHack_2__pSS = (jp_this, jp_p
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_put_2__hAA(l_hashMap.contents, jr_arrayOfL([jr_concat(l_viewName.contents, l_SPACE.contents)]), l_ONE_EMPTY_STRING_ARRAY.contents))
+    ignore(jm_put_2__hAA__xStringA_StringA(l_hashMap.contents, jr_arrayOfL([jr_concat(l_viewName.contents, l_SPACE.contents)]), l_ONE_EMPTY_STRING_ARRAY.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_put_2__hAA(l_hashMap.contents, jr_arrayOfL([jr_concat(l_storeName.contents, l_SPACE.contents)]), l_ONE_EMPTY_STRING_ARRAY.contents))
+    ignore(jm_put_2__hAA__xStringA_StringA(l_hashMap.contents, jr_arrayOfL([jr_concat(l_storeName.contents, l_SPACE.contents)]), l_ONE_EMPTY_STRING_ARRAY.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_put_2__hAA(l_hashMap.contents, jr_arrayOfL([c_TransformTemplateCustomizerUtil__uget_CUSTOMIZER_NAME(this.contents)]), l_ONE_EMPTY_STRING_ARRAY.contents))
+    ignore(jm_put_2__hAA__xStringA_StringA(l_hashMap.contents, jr_arrayOfL([c_TransformTemplateCustomizerUtil__uget_CUSTOMIZER_NAME(this.contents)]), l_ONE_EMPTY_STRING_ARRAY.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_put_2__hAA(l_hashMap.contents, jr_arrayOfL([c_TransformTemplateCustomizerUtil__uget_BODY_VIEWNAMEKEY(this.contents)]), l_ONE_EMPTY_STRING_ARRAY.contents))
+    ignore(jm_put_2__hAA__xStringA_StringA(l_hashMap.contents, jr_arrayOfL([c_TransformTemplateCustomizerUtil__uget_BODY_VIEWNAMEKEY(this.contents)]), l_ONE_EMPTY_STRING_ARRAY.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_put_2__hAA(l_hashMap.contents, jr_arrayOfL([c_TransformTemplateCustomizerUtil__uget_TITLE_VIEWNAMEKEY(this.contents)]), l_ONE_EMPTY_STRING_ARRAY.contents))
+    ignore(jm_put_2__hAA__xStringA_StringA(l_hashMap.contents, jr_arrayOfL([c_TransformTemplateCustomizerUtil__uget_TITLE_VIEWNAMEKEY(this.contents)]), l_ONE_EMPTY_STRING_ARRAY.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_put_2__hAA(l_hashMap.contents, jr_arrayOfL([c_TransformTemplateCustomizerUtil__uget_GLOBALS_NEW(this.contents)]), l_ONE_EMPTY_STRING_ARRAY.contents))
+    ignore(jm_put_2__hAA__xStringA_StringA(l_hashMap.contents, jr_arrayOfL([c_TransformTemplateCustomizerUtil__uget_GLOBALS_NEW(this.contents)]), l_ONE_EMPTY_STRING_ARRAY.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_put_2__hAA(l_hashMap.contents, jr_arrayOfL([c_TransformTemplateCustomizerUtil__uget_GLOBALS_INSERT(this.contents)]), l_ONE_EMPTY_STRING_ARRAY.contents))
+    ignore(jm_put_2__hAA__xStringA_StringA(l_hashMap.contents, jr_arrayOfL([c_TransformTemplateCustomizerUtil__uget_GLOBALS_INSERT(this.contents)]), l_ONE_EMPTY_STRING_ARRAY.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_put_2__hAA(l_hashMap.contents, jr_arrayOfL([c_TransformTemplateCustomizerUtil__uget_GLOBALS_DELETE(this.contents)]), l_ONE_EMPTY_STRING_ARRAY.contents))
+    ignore(jm_put_2__hAA__xStringA_StringA(l_hashMap.contents, jr_arrayOfL([c_TransformTemplateCustomizerUtil__uget_GLOBALS_DELETE(this.contents)]), l_ONE_EMPTY_STRING_ARRAY.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_put_2__hAA(l_hashMap.contents, jr_arrayOfL([c_TransformTemplateCustomizerUtil__uget_GLOBALS_EDIT(this.contents)]), l_ONE_EMPTY_STRING_ARRAY.contents))
+    ignore(jm_put_2__hAA__xStringA_StringA(l_hashMap.contents, jr_arrayOfL([c_TransformTemplateCustomizerUtil__uget_GLOBALS_EDIT(this.contents)]), l_ONE_EMPTY_STRING_ARRAY.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_put_2__hAA(l_hashMap.contents, jr_arrayOfL([c_TransformTemplateCustomizerUtil__uget_GLOBALS_UPDATE(this.contents)]), l_ONE_EMPTY_STRING_ARRAY.contents))
+    ignore(jm_put_2__hAA__xStringA_StringA(l_hashMap.contents, jr_arrayOfL([c_TransformTemplateCustomizerUtil__uget_GLOBALS_UPDATE(this.contents)]), l_ONE_EMPTY_STRING_ARRAY.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

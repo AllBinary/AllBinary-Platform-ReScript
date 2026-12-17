@@ -71,7 +71,7 @@ and c_CompoundIndexedAnimationInterfaceFactory__m_createArray_1__pI = (jp_this, 
     l_size := p_size.contents
     jr_newArray(l_size.contents)
 }
-and c_CompoundIndexedAnimationInterfaceFactory__m_createAnimation_1__pA = (jp_this, jp_p_animationArray) => {
+and c_CompoundIndexedAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA = (jp_this, jp_p_animationArray) => {
   let this = ref(jp_this)
   let p_animationArray = ref(jp_p_animationArray)
   let l_animationArray = ref(0.0)

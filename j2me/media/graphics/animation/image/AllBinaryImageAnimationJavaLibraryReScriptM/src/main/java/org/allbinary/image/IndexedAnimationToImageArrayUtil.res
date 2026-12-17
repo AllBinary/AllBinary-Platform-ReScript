@@ -65,7 +65,7 @@ and c_IndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO = (jp_p_width, jp_
   let l_size = ref(0.0)
   let l_imageArray = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N71234 = ref(0.0)
+  let jfirst_N71261 = ref(0.0)
   try {
     ignore(c_IndexedAnimationToImageArrayUtil__clinit())
     l_width := p_width.contents
@@ -80,25 +80,25 @@ and c_IndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO = (jp_p_width, jp_
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N71234 := 1.0
-    if !((jfirst_N71234.contents != 0.0)) {
+    jfirst_N71261 := 1.0
+    if !((jfirst_N71261.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N71234 := 0.0
+    jfirst_N71261 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           ignore(jm_setFrame_1__hI(l_sequentialAnimationInterface.contents, l_index.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jr_aset(l_imageArray.contents, l_index.contents, jm_getInstanceWH_3__hIIO(c_AnimationFrameToImageUtil__s_getInstance_0(), l_width.contents, l_height.contents, l_sequentialAnimationInterface.contents)))
+          ignore(jr_aset(l_imageArray.contents, l_index.contents, jm_getInstanceWH_3__hIIO__xint_int_IndexedAnimation(c_AnimationFrameToImageUtil__s_getInstance_0(), l_width.contents, l_height.contents, l_sequentialAnimationInterface.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N71234.contents != 0.0)) {
+        if !((jfirst_N71261.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N71234 := 0.0
+        jfirst_N71261 := 0.0
       }
     } catch {
     | JBreak => ()

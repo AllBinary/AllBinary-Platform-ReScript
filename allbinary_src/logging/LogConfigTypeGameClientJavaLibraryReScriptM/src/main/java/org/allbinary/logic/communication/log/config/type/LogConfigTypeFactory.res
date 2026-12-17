@@ -70,7 +70,7 @@ and c_LogConfigTypeFactory__init_0 = (jp_this) => {
       throw(JReturn(0.0))
     }
     ignore(c_LogConfigTypeFactory__initFields(this.contents))
-    ignore(jm_add_1__hO(c_LogConfigTypes__sget_LOGGING(), c_LogConfigTypeFactory__uget_OS(this.contents)))
+    ignore(jm_add_1__hO__xLogConfigType(c_LogConfigTypes__sget_LOGGING(), c_LogConfigTypeFactory__uget_OS(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

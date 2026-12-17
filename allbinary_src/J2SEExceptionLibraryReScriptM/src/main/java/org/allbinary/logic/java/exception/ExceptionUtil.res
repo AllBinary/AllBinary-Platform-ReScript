@@ -93,7 +93,7 @@ and c_ExceptionUtil__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ExceptionUtil__m_getStackTrace_1__pO = (jp_this, jp_p_e) => {
+and c_ExceptionUtil__m_getStackTrace_1__pO__xThrowable = (jp_this, jp_p_e) => {
   let this = ref(jp_this)
   let p_e = ref(jp_p_e)
   let l_e = ref(0.0)
@@ -111,7 +111,7 @@ and c_ExceptionUtil__m_getStackTrace_1__pO = (jp_this, jp_p_e) => {
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_printStackTrace_1__hO(l_e.contents, l_printStream.contents))
+      ignore(jm_printStackTrace_1__hO__xPrintStream(l_e.contents, l_printStream.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }

@@ -74,7 +74,7 @@ and c_DownloadableItemView__new_1 = (jp_p_downloadableItem) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_DownloadableItemView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_DownloadableItemView__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -99,7 +99,7 @@ and c_DownloadableItemView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
   let l_nameArray = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N72093 = ref(0.0)
+  let jfirst_N73221 = ref(0.0)
   let l_name = ref(0.0)
   let l_value = ref(0.0)
   try {
@@ -216,11 +216,11 @@ and c_DownloadableItemView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
     }
     l_size := jr_alen(l_nameArray.contents)
     l_index := 0.0
-    jfirst_N72093 := 1.0
-    if !((jfirst_N72093.contents != 0.0)) {
+    jfirst_N73221 := 1.0
+    if !((jfirst_N73221.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N72093 := 0.0
+    jfirst_N73221 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_name := jr_aget(l_nameArray.contents, l_index.contents)
@@ -235,14 +235,14 @@ and c_DownloadableItemView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_appendChild_1__hU(l_node.contents, c_ModDomHelper__s_createNameValueNodes_3__hOSS(l_document.contents, l_name.contents, l_value.contents)))
+          ignore(jm_appendChild_1__hU(l_node.contents, c_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document.contents, l_name.contents, l_value.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N72093.contents != 0.0)) {
+        if !((jfirst_N73221.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N72093 := 0.0
+        jfirst_N73221 := 0.0
       }
     } catch {
     | JBreak => ()

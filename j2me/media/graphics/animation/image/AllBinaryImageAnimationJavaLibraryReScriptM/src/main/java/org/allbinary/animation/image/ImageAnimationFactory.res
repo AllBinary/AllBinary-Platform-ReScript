@@ -103,7 +103,7 @@ and c_ImageAnimationFactory__m_getInstance_1__pI = (jp_this, jp_p_instanceId) =>
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_scaledImage := jm_addImage_1__hO(l_openGLUtil.contents, l_scaledImage.contents)
+    l_scaledImage := jm_addImage_1__hO__xImage(l_openGLUtil.contents, l_scaledImage.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

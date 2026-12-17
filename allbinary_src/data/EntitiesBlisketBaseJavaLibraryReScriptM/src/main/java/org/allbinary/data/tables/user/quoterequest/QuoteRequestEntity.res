@@ -73,14 +73,14 @@ and c_QuoteRequestEntity__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_QuoteRequestEntity__m_insert_1__pO = (jp_this, jp_p_values) => {
+and c_QuoteRequestEntity__m_insert_1__pO__xBasicArrayList = (jp_this, jp_p_values) => {
   let this = ref(jp_this)
   let p_values = ref(jp_p_values)
   let l_values = ref(0.0)
   let l_e = ref(0.0)
   try {
     l_values := p_values.contents
-    ignore(c_AbSqlBean__m_insert_1__hO(this.contents, l_values.contents))
+    ignore(c_AbSqlBean__m_insert_1__hO__xBasicArrayList(this.contents, l_values.contents))
     try {
       while !((jexc.contents != 0.0)) {
           if (jm_contains_1__hU(c_LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(c_LogConfigTypeFactory__s_getInstance_0())) != 0.0) {
@@ -90,7 +90,7 @@ and c_QuoteRequestEntity__m_insert_1__pO = (jp_this, jp_p_values) => {
             }
           }
           throw(JBreak)
-        ignore(c_AbSqlBean__m_insert_1__hO(this.contents, l_values.contents))
+        ignore(c_AbSqlBean__m_insert_1__hO__xBasicArrayList(this.contents, l_values.contents))
       }
     } catch {
     | JBreak => ()
@@ -136,7 +136,7 @@ and c_QuoteRequestEntity__m_get_2__pSI = (jp_this, jp_p_userName, jp_p_id) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_quoteRequestHashMap := c_AbSqlBean__m_getRow_1__hO(this.contents, l_row.contents)
+    l_quoteRequestHashMap := c_AbSqlBean__m_getRow_1__hO__xHashMap(this.contents, l_row.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -318,7 +318,7 @@ and c_QuoteRequestEntity__m_dropTable_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_QuoteRequestEntity__m_update_2__pSO = (jp_this, jp_p_userName, jp_p_updatedValues) => {
+and c_QuoteRequestEntity__m_update_2__pSO__xString_HashMap = (jp_this, jp_p_userName, jp_p_updatedValues) => {
   let this = ref(jp_this)
   let p_userName = ref(jp_p_userName)
   let p_updatedValues = ref(jp_p_updatedValues)
@@ -327,7 +327,7 @@ and c_QuoteRequestEntity__m_update_2__pSO = (jp_this, jp_p_userName, jp_p_update
   try {
     l_userName := p_userName.contents
     l_updatedValues := p_updatedValues.contents
-    ignore(c_AbSqlBean__m_updateWhere_3__hSSO(this.contents, c_UserData__sget_USERNAME(), l_userName.contents, l_updatedValues.contents))
+    ignore(c_AbSqlBean__m_updateWhere_3__hSSO__xString_String_HashMap(this.contents, c_UserData__sget_USERNAME(), l_userName.contents, l_updatedValues.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

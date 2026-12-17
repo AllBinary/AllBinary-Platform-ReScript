@@ -102,7 +102,7 @@ and c_NumberStringHud__new_6 = (jp_p_prependString, jp_p_max, jp_p_location, jp_
   | JReturn(jrv) => jrv
   }
 }
-and c_NumberStringHud__m_updateMeasurement_1__pO = (jp_this, jp_p_graphics) => {
+and c_NumberStringHud__m_updateMeasurement_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -113,11 +113,11 @@ and c_NumberStringHud__m_updateMeasurement_1__pO = (jp_this, jp_p_graphics) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_NumberStringHud__uset_offset(this.contents, ji((jm_stringWidth_1__hS(l_font.contents, c_NumberStringHud__uget_prependString(this.contents)) +. c_MyFontProcessor__s_defaultCharWidth_1__hO(l_font.contents)))))
+    ignore(c_NumberStringHud__uset_offset(this.contents, ji((jm_stringWidth_1__hS(l_font.contents, c_NumberStringHud__uget_prependString(this.contents)) +. c_MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font.contents)))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_BasicHud__m_updateMeasurement_1__hO(this.contents, l_graphics.contents))
+    ignore(c_BasicHud__m_updateMeasurement_1__hO__xGraphics(this.contents, l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -183,7 +183,7 @@ and c_NumberStringHud__m_reduce_1__pI = (jp_this, jp_p_value) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_NumberStringHud__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_NumberStringHud__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -198,7 +198,7 @@ and c_NumberStringHud__m_paint_1__pO = (jp_this, jp_p_graphics) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_NumberStringHud__m_paintXY_3__pOII = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
+and c_NumberStringHud__m_paintXY_3__pOII__xGraphics_int_int = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_x = ref(jp_p_x)
@@ -214,7 +214,7 @@ and c_NumberStringHud__m_paintXY_3__pOII = (jp_this, jp_p_graphics, jp_p_x, jp_p
     l_graphics := p_graphics.contents
     l_x := p_x.contents
     l_y := p_y.contents
-    ignore(jm_process_1__hO(c_NumberStringHud__uget_myFontProcessor(this.contents), l_graphics.contents))
+    ignore(jm_process_1__hO__xGraphics(c_NumberStringHud__uget_myFontProcessor(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -226,11 +226,11 @@ and c_NumberStringHud__m_paintXY_3__pOII = (jp_this, jp_p_graphics, jp_p_x, jp_p
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_drawChars_6__hAIIIII(l_graphics.contents, l_charArray.contents, 0.0, l_len.contents, l_x.contents, l_y.contents, 0.0))
+    ignore(jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics.contents, l_charArray.contents, 0.0, l_len.contents, l_x.contents, l_y.contents, 0.0))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_drawChars_6__hAIIIII(l_graphics.contents, l_charArray2.contents, 0.0, l_len2.contents, ji((l_x.contents -. c_NumberStringHud__uget_offset(this.contents))), l_y.contents, 0.0))
+    ignore(jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics.contents, l_charArray2.contents, 0.0, l_len2.contents, ji((l_x.contents -. c_NumberStringHud__uget_offset(this.contents))), l_y.contents, 0.0))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -239,7 +239,7 @@ and c_NumberStringHud__m_paintXY_3__pOII = (jp_this, jp_p_graphics, jp_p_x, jp_p
   | JReturn(jrv) => jrv
   }
 }
-and c_NumberStringHud__m_paintThreed_1__pO = (jp_this, jp_p_graphics) => {
+and c_NumberStringHud__m_paintThreed_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)

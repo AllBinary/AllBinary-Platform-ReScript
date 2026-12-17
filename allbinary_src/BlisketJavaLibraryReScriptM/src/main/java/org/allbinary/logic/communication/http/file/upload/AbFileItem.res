@@ -155,7 +155,7 @@ and c_AbFileItem__m_getString_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AbFileItem__m_write_1__pO = (jp_this, jp_p_file) => {
+and c_AbFileItem__m_write_1__pO__xFile = (jp_this, jp_p_file) => {
   let this = ref(jp_this)
   let p_file = ref(jp_p_file)
   let l_file = ref(0.0)
@@ -170,7 +170,7 @@ and c_AbFileItem__m_write_1__pO = (jp_this, jp_p_file) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AbFileItem__m_write_1__pO = (jp_this, jp_p_file) => {
+and c_AbFileItem__m_write_1__pO__xAbFile = (jp_this, jp_p_file) => {
   let this = ref(jp_this)
   let p_file = ref(jp_p_file)
   let l_file = ref(0.0)
@@ -248,7 +248,7 @@ and c_AbFileItem__m_getHeaders_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AbFileItem__m_setHeaders_1__pO = (jp_this, jp_p_fih) => {
+and c_AbFileItem__m_setHeaders_1__pO__xFileItemHeaders = (jp_this, jp_p_fih) => {
   let this = ref(jp_this)
   let p_fih = ref(jp_p_fih)
   let l_fih = ref(0.0)

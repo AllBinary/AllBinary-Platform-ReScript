@@ -81,7 +81,7 @@ and c_DbWorkFlowFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_DbWorkFlowFactory__m_getInstance_2__pOO = (jp_this, jp_p_abeClientInformation, jp_p_hashMap) => {
+and c_DbWorkFlowFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_HashMap = (jp_this, jp_p_abeClientInformation, jp_p_hashMap) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let p_hashMap = ref(jp_p_hashMap)
@@ -115,7 +115,7 @@ and c_DbWorkFlowFactory__m_getInstance_2__pOO = (jp_this, jp_p_abeClientInformat
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_anyType := jm_getInstance_4__hOSAA(c_AbeFactory__s_getInstance_0(), l_abeClientInformation.contents, l_className.contents, l_classes.contents, l_params.contents)
+          l_anyType := jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA(c_AbeFactory__s_getInstance_0(), l_abeClientInformation.contents, l_className.contents, l_classes.contents, l_params.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

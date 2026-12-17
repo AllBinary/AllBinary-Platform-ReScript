@@ -160,7 +160,7 @@ and c_GameConfigurationCentral__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GameConfigurationCentral__m_load_1__pO = (jp_this, jp_p_abeClientInformation) => {
+and c_GameConfigurationCentral__m_load_1__pO__xAbeClientInformationInterface = (jp_this, jp_p_abeClientInformation) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let l_abeClientInformation = ref(0.0)
@@ -189,7 +189,7 @@ and c_GameConfigurationCentral__m_load_1__pO = (jp_this, jp_p_abeClientInformati
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_loadAll_1__hO(l_keyValuePersistance.contents, l_abeClientInformation.contents))
+          ignore(jm_loadAll_1__hO__xAbeClientInformationInterface(l_keyValuePersistance.contents, l_abeClientInformation.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -206,7 +206,7 @@ and c_GameConfigurationCentral__m_load_1__pO = (jp_this, jp_p_abeClientInformati
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            l_value := jm_get_1__hO(l_hashtable.contents, l_anyType.contents)
+            l_value := jm_get_1__hO__xAny(l_hashtable.contents, l_anyType.contents)
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }

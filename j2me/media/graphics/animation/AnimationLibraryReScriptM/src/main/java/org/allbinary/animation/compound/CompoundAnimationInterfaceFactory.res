@@ -105,7 +105,7 @@ and c_CompoundAnimationInterfaceFactory__m_getInstance_1__pI = (jp_this, jp_p_in
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    jm_createAnimation_1__hA(this.contents, l_animationInterfaceArray.contents)
+    jm_createAnimation_1__hA__xAnimationA(this.contents, l_animationInterfaceArray.contents)
   } catch {
   | JReturn(jrv) => jrv
   }
@@ -117,7 +117,7 @@ and c_CompoundAnimationInterfaceFactory__m_createArray_1__pI = (jp_this, jp_p_si
     l_size := p_size.contents
     jgetf_EMPTY_ARRAY(c_NullAnimationFactory__s_getFactoryInstance_0())
 }
-and c_CompoundAnimationInterfaceFactory__m_createAnimation_1__pA = (jp_this, jp_p_animationInterfaceArray) => {
+and c_CompoundAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA = (jp_this, jp_p_animationInterfaceArray) => {
   let this = ref(jp_this)
   let p_animationInterfaceArray = ref(jp_p_animationInterfaceArray)
   let l_animationInterfaceArray = ref(0.0)
@@ -128,7 +128,7 @@ and c_CompoundAnimationInterfaceFactory__m_getBasicAnimationInterfaceFactoryInte
   let this = ref(jp_this)
     c_CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this.contents)
 }
-and c_CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO = (jp_this, jp_p_scaleProperties) => {
+and c_CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties = (jp_this, jp_p_scaleProperties) => {
   let this = ref(jp_this)
   let p_scaleProperties = ref(jp_p_scaleProperties)
   let l_scaleProperties = ref(0.0)
@@ -146,7 +146,7 @@ and c_CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO = (jp_this, jp_
     jfirst_N67688 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
-          ignore(jm_setInitialScale_1__hO(jr_aget(c_CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this.contents), l_index.contents), l_scaleProperties.contents))
+          ignore(jm_setInitialScale_1__hO__xScaleProperties(jr_aget(c_CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this.contents), l_index.contents), l_scaleProperties.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

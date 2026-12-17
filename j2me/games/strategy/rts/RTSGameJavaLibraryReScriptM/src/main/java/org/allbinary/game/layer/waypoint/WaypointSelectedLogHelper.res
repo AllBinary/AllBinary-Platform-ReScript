@@ -88,7 +88,7 @@ and c_WaypointSelectedLogHelper__s_getInstance_0 = () => {
     ignore(c_WaypointSelectedLogHelper__clinit())
     c_WaypointSelectedLogHelper__sget_instanceC()
 }
-and c_WaypointSelectedLogHelper__m_onWaypointEvent_2__pOO = (jp_this, jp_p_associatedAdvancedRTSGameLayer, jp_p_advancedRTSGameLayer) => {
+and c_WaypointSelectedLogHelper__m_onWaypointEvent_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface = (jp_this, jp_p_associatedAdvancedRTSGameLayer, jp_p_advancedRTSGameLayer) => {
   let this = ref(jp_this)
   let p_associatedAdvancedRTSGameLayer = ref(jp_p_associatedAdvancedRTSGameLayer)
   let p_advancedRTSGameLayer = ref(jp_p_advancedRTSGameLayer)
@@ -133,7 +133,7 @@ and c_WaypointSelectedLogHelper__m_onWaypointEvent_2__pOO = (jp_this, jp_p_assoc
   | JReturn(jrv) => jrv
   }
 }
-and c_WaypointSelectedLogHelper__m_addWaypointFromBuilding_2__pOO = (jp_this, jp_p_associatedAdvancedRTSGameLayer, jp_p_advancedRTSGameLayer) => {
+and c_WaypointSelectedLogHelper__m_addWaypointFromBuilding_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface = (jp_this, jp_p_associatedAdvancedRTSGameLayer, jp_p_advancedRTSGameLayer) => {
   let this = ref(jp_this)
   let p_associatedAdvancedRTSGameLayer = ref(jp_p_associatedAdvancedRTSGameLayer)
   let p_advancedRTSGameLayer = ref(jp_p_advancedRTSGameLayer)
@@ -178,7 +178,7 @@ and c_WaypointSelectedLogHelper__m_addWaypointFromBuilding_2__pOO = (jp_this, jp
   | JReturn(jrv) => jrv
   }
 }
-and c_WaypointSelectedLogHelper__m_addWaypointFromBuildingList_3__pOOO = (jp_this, jp_p_associatedAdvancedRTSGameLayer, jp_p_advancedRTSGameLayer, jp_p_list) => {
+and c_WaypointSelectedLogHelper__m_addWaypointFromBuildingList_3__pOOO__xPathFindingLayerInterface_PathFindingLayerInterface_BasicArrayList = (jp_this, jp_p_associatedAdvancedRTSGameLayer, jp_p_advancedRTSGameLayer, jp_p_list) => {
   let this = ref(jp_this)
   let p_associatedAdvancedRTSGameLayer = ref(jp_p_associatedAdvancedRTSGameLayer)
   let p_advancedRTSGameLayer = ref(jp_p_advancedRTSGameLayer)
@@ -203,7 +203,7 @@ and c_WaypointSelectedLogHelper__m_addWaypointFromBuildingList_3__pOOO = (jp_thi
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_append_1__hS(l_stringBuffer.contents, jm_toString_1__hO(c_WaypointSelectedLogHelper__uget_stringUtil(this.contents), l_list.contents)))
+    ignore(jm_append_1__hS(l_stringBuffer.contents, jm_toString_1__hO__xBasicArrayList(c_WaypointSelectedLogHelper__uget_stringUtil(this.contents), l_list.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -216,7 +216,7 @@ and c_WaypointSelectedLogHelper__m_addWaypointFromBuildingList_3__pOOO = (jp_thi
   | JReturn(jrv) => jrv
   }
 }
-and c_WaypointSelectedLogHelper__m_insertWaypoint_4__pOIOS = (jp_this, jp_p_associatedAdvancedRTSGameLayer, jp_p_index, jp_p_rtsLayer, jp_p_waypointName) => {
+and c_WaypointSelectedLogHelper__m_insertWaypoint_4__pOIOS__xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String = (jp_this, jp_p_associatedAdvancedRTSGameLayer, jp_p_index, jp_p_rtsLayer, jp_p_waypointName) => {
   let this = ref(jp_this)
   let p_associatedAdvancedRTSGameLayer = ref(jp_p_associatedAdvancedRTSGameLayer)
   let p_index = ref(jp_p_index)
@@ -269,7 +269,7 @@ and c_WaypointSelectedLogHelper__m_insertWaypoint_4__pOIOS = (jp_this, jp_p_asso
   | JReturn(jrv) => jrv
   }
 }
-and c_WaypointSelectedLogHelper__m_insertWaypointList_5__pOIOSO = (jp_this, jp_p_associatedAdvancedRTSGameLayer, jp_p_index, jp_p_rtsLayer, jp_p_waypointName, jp_p_list) => {
+and c_WaypointSelectedLogHelper__m_insertWaypointList_5__pOIOSO__xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String_BasicArrayList = (jp_this, jp_p_associatedAdvancedRTSGameLayer, jp_p_index, jp_p_rtsLayer, jp_p_waypointName, jp_p_list) => {
   let this = ref(jp_this)
   let p_associatedAdvancedRTSGameLayer = ref(jp_p_associatedAdvancedRTSGameLayer)
   let p_index = ref(jp_p_index)
@@ -316,7 +316,7 @@ and c_WaypointSelectedLogHelper__m_insertWaypointList_5__pOIOSO = (jp_this, jp_p
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_append_1__hS(l_stringBuffer.contents, jm_toString_1__hO(c_WaypointSelectedLogHelper__uget_stringUtil(this.contents), l_list.contents)))
+    ignore(jm_append_1__hS(l_stringBuffer.contents, jm_toString_1__hO__xBasicArrayList(c_WaypointSelectedLogHelper__uget_stringUtil(this.contents), l_list.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -329,7 +329,7 @@ and c_WaypointSelectedLogHelper__m_insertWaypointList_5__pOIOSO = (jp_this, jp_p
   | JReturn(jrv) => jrv
   }
 }
-and c_WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO = (jp_this, jp_p_associatedAdvancedRTSGameLayer, jp_p_pathsList) => {
+and c_WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO__xPathFindingLayerInterface_BasicArrayList = (jp_this, jp_p_associatedAdvancedRTSGameLayer, jp_p_pathsList) => {
   let this = ref(jp_this)
   let p_associatedAdvancedRTSGameLayer = ref(jp_p_associatedAdvancedRTSGameLayer)
   let p_pathsList = ref(jp_p_pathsList)
@@ -368,7 +368,7 @@ and c_WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO 
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_append_1__hS(l_stringBuffer.contents, jm_toString_1__hO(c_WaypointSelectedLogHelper__uget_stringUtil(this.contents), l_pathsList.contents)))
+    ignore(jm_append_1__hS(l_stringBuffer.contents, jm_toString_1__hO__xBasicArrayList(c_WaypointSelectedLogHelper__uget_stringUtil(this.contents), l_pathsList.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -381,7 +381,7 @@ and c_WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO 
   | JReturn(jrv) => jrv
   }
 }
-and c_WaypointSelectedLogHelper__m_moveAwayFromBuilding_1__pO = (jp_this, jp_p_associatedAdvancedRTSGameLayer) => {
+and c_WaypointSelectedLogHelper__m_moveAwayFromBuilding_1__pO__xPathFindingLayerInterface = (jp_this, jp_p_associatedAdvancedRTSGameLayer) => {
   let this = ref(jp_this)
   let p_associatedAdvancedRTSGameLayer = ref(jp_p_associatedAdvancedRTSGameLayer)
   let l_associatedAdvancedRTSGameLayer = ref(0.0)
@@ -396,7 +396,7 @@ and c_WaypointSelectedLogHelper__m_moveAwayFromBuilding_1__pO = (jp_this, jp_p_a
   | JReturn(jrv) => jrv
   }
 }
-and c_WaypointSelectedLogHelper__m_needToMove_2__pOO = (jp_this, jp_p_associatedAdvancedRTSGameLayer, jp_p_unitWaypointBehavior) => {
+and c_WaypointSelectedLogHelper__m_needToMove_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase = (jp_this, jp_p_associatedAdvancedRTSGameLayer, jp_p_unitWaypointBehavior) => {
   let this = ref(jp_this)
   let p_associatedAdvancedRTSGameLayer = ref(jp_p_associatedAdvancedRTSGameLayer)
   let p_unitWaypointBehavior = ref(jp_p_unitWaypointBehavior)
@@ -414,7 +414,7 @@ and c_WaypointSelectedLogHelper__m_needToMove_2__pOO = (jp_this, jp_p_associated
   | JReturn(jrv) => jrv
   }
 }
-and c_WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistory_1__pO = (jp_this, jp_p_associatedAdvancedRTSGameLayer) => {
+and c_WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistory_1__pO__xPathFindingLayerInterface = (jp_this, jp_p_associatedAdvancedRTSGameLayer) => {
   let this = ref(jp_this)
   let p_associatedAdvancedRTSGameLayer = ref(jp_p_associatedAdvancedRTSGameLayer)
   let l_associatedAdvancedRTSGameLayer = ref(0.0)
@@ -429,7 +429,7 @@ and c_WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistory_1__pO = (jp
   | JReturn(jrv) => jrv
   }
 }
-and c_WaypointSelectedLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO = (jp_this, jp_p_associatedAdvancedRTSGameLayer, jp_p_existingCurrentPathGeographicMapCellPosition, jp_p_currentPathGeographicMapCellPosition) => {
+and c_WaypointSelectedLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO__xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition = (jp_this, jp_p_associatedAdvancedRTSGameLayer, jp_p_existingCurrentPathGeographicMapCellPosition, jp_p_currentPathGeographicMapCellPosition) => {
   let this = ref(jp_this)
   let p_associatedAdvancedRTSGameLayer = ref(jp_p_associatedAdvancedRTSGameLayer)
   let p_existingCurrentPathGeographicMapCellPosition = ref(jp_p_existingCurrentPathGeographicMapCellPosition)
@@ -442,7 +442,7 @@ and c_WaypointSelectedLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pO
     l_existingCurrentPathGeographicMapCellPosition := p_existingCurrentPathGeographicMapCellPosition.contents
     l_currentPathGeographicMapCellPosition := p_currentPathGeographicMapCellPosition.contents
     if (l_existingCurrentPathGeographicMapCellPosition.contents == 0.0) {
-      ignore(jm_putF_3__hSOS(c_WaypointSelectedLogHelper__uget_logUtil(this.contents), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer.contents)), jr_str(jr_lit("jls_a61697f7b41498b8"))), jm_toString_1__hO(c_WaypointSelectedLogHelper__uget_stringUtil(this.contents), l_currentPathGeographicMapCellPosition.contents))), this.contents, jr_str(jr_lit("jls_0f86d03219a12bd5"))))
+      ignore(jm_putF_3__hSOS(c_WaypointSelectedLogHelper__uget_logUtil(this.contents), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer.contents)), jr_str(jr_lit("jls_a61697f7b41498b8"))), jm_toString_1__hO__xGeographicMapCellPosition(c_WaypointSelectedLogHelper__uget_stringUtil(this.contents), l_currentPathGeographicMapCellPosition.contents))), this.contents, jr_str(jr_lit("jls_0f86d03219a12bd5"))))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -452,7 +452,7 @@ and c_WaypointSelectedLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pO
   | JReturn(jrv) => jrv
   }
 }
-and c_WaypointSelectedLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3__pOOO = (jp_this, jp_p_associatedAdvancedRTSGameLayer, jp_p_existingNextUnvisitedPathGeographicMapCellPosition, jp_p_nextUnvisitedPathGeographicMapCellPosition) => {
+and c_WaypointSelectedLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3__pOOO__xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition = (jp_this, jp_p_associatedAdvancedRTSGameLayer, jp_p_existingNextUnvisitedPathGeographicMapCellPosition, jp_p_nextUnvisitedPathGeographicMapCellPosition) => {
   let this = ref(jp_this)
   let p_associatedAdvancedRTSGameLayer = ref(jp_p_associatedAdvancedRTSGameLayer)
   let p_existingNextUnvisitedPathGeographicMapCellPosition = ref(jp_p_existingNextUnvisitedPathGeographicMapCellPosition)
@@ -465,7 +465,7 @@ and c_WaypointSelectedLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition
     l_existingNextUnvisitedPathGeographicMapCellPosition := p_existingNextUnvisitedPathGeographicMapCellPosition.contents
     l_nextUnvisitedPathGeographicMapCellPosition := p_nextUnvisitedPathGeographicMapCellPosition.contents
     if (l_existingNextUnvisitedPathGeographicMapCellPosition.contents != l_nextUnvisitedPathGeographicMapCellPosition.contents) {
-      ignore(jm_putF_3__hSOS(c_WaypointSelectedLogHelper__uget_logUtil(this.contents), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer.contents)), jr_str(jr_lit("jls_ca8e8b4d2f6f9a44"))), jm_toString_1__hO(c_WaypointSelectedLogHelper__uget_stringUtil(this.contents), l_nextUnvisitedPathGeographicMapCellPosition.contents))), this.contents, jr_str(jr_lit("jls_a666d1a104af84a9"))))
+      ignore(jm_putF_3__hSOS(c_WaypointSelectedLogHelper__uget_logUtil(this.contents), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer.contents)), jr_str(jr_lit("jls_ca8e8b4d2f6f9a44"))), jm_toString_1__hO__xGeographicMapCellPosition(c_WaypointSelectedLogHelper__uget_stringUtil(this.contents), l_nextUnvisitedPathGeographicMapCellPosition.contents))), this.contents, jr_str(jr_lit("jls_a666d1a104af84a9"))))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }

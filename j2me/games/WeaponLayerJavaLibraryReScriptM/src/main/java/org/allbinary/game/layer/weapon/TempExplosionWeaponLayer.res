@@ -80,7 +80,7 @@ and c_TempExplosionWeaponLayer__new_6 = (jp_p_name, jp_p_movement, jp_p_animatio
   | JReturn(jrv) => jrv
   }
 }
-and c_TempExplosionWeaponLayer__m_processTick_1__pO = (jp_this, jp_p_allBinaryLayerManager) => {
+and c_TempExplosionWeaponLayer__m_processTick_1__pO__xAllBinaryLayerManager = (jp_this, jp_p_allBinaryLayerManager) => {
   let this = ref(jp_this)
   let p_allBinaryLayerManager = ref(jp_p_allBinaryLayerManager)
   let l_allBinaryLayerManager = ref(0.0)
@@ -96,7 +96,7 @@ and c_TempExplosionWeaponLayer__m_processTick_1__pO = (jp_this, jp_p_allBinaryLa
         throw(JReturn(0.0))
       }
     }
-    ignore(c_SimpleWeaponLayer__m_processTick_1__hO(this.contents, l_allBinaryLayerManager.contents))
+    ignore(c_SimpleWeaponLayer__m_processTick_1__hO__xAllBinaryLayerManager(this.contents, l_allBinaryLayerManager.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

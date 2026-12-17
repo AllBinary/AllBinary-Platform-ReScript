@@ -112,7 +112,7 @@ and c_SimpleFileUtil__s_nullReader_0 = () => {
     ignore(c_SimpleFileUtil__clinit())
     c_NullReader__sget_NULL_READER()
 }
-and c_SimpleFileUtil__m_loadFileAsList_3__pOIA = (jp_this, jp_p_inputStream, jp_p_max, jp_p_byteArray1) => {
+and c_SimpleFileUtil__m_loadFileAsList_3__pOIA__xInputStream_int_byteA = (jp_this, jp_p_inputStream, jp_p_max, jp_p_byteArray1) => {
   let this = ref(jp_this)
   let p_inputStream = ref(jp_p_inputStream)
   let p_max = ref(jp_p_max)
@@ -123,9 +123,9 @@ and c_SimpleFileUtil__m_loadFileAsList_3__pOIA = (jp_this, jp_p_inputStream, jp_
     l_inputStream := p_inputStream.contents
     l_max := p_max.contents
     l_byteArray1 := p_byteArray1.contents
-    jm_loadFileAsListReturnLine_4__hOIAI(this.contents, l_inputStream.contents, l_max.contents, l_byteArray1.contents, 0.0)
+    jm_loadFileAsListReturnLine_4__hOIAI__xInputStream_int_byteA_int(this.contents, l_inputStream.contents, l_max.contents, l_byteArray1.contents, 0.0)
 }
-and c_SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI = (jp_this, jp_p_inputStream, jp_p_max, jp_p_byteArray1, jp_p_includeReturnLine) => {
+and c_SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI__xInputStream_int_byteA_int = (jp_this, jp_p_inputStream, jp_p_max, jp_p_byteArray1, jp_p_includeReturnLine) => {
   let this = ref(jp_this)
   let p_inputStream = ref(jp_p_inputStream)
   let p_max = ref(jp_p_max)
@@ -160,11 +160,11 @@ and c_SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI = (jp_this, jp_p_input
       l_outputStream2 := c_ByteArrayOutputStream__new_1(l_max.contents)
       try {
         while !((jexc.contents != 0.0)) {
-            l_byteArray := jm_getByteArray_3__hOOA(c_SimpleFileUtil__uget_streamUtil(this.contents), l_inputStream.contents, l_outputStream2.contents, l_byteArray1.contents)
+            l_byteArray := jm_getByteArray_3__hOOA__xInputStream_ByteArrayOutputStream_byteA(c_SimpleFileUtil__uget_streamUtil(this.contents), l_inputStream.contents, l_outputStream2.contents, l_byteArray1.contents)
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_close_1__hO(c_SimpleFileUtil__uget_streamUtil(this.contents), l_inputStream.contents))
+            ignore(jm_close_1__hO__xInputStream(c_SimpleFileUtil__uget_streamUtil(this.contents), l_inputStream.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -177,7 +177,7 @@ and c_SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI = (jp_this, jp_p_input
       if ((jexc.contents != 0.0) && ((jr_catch(jcid_Exception)) != 0.0)) {
         l_e := jexc.contents
         jexc := 0.0
-        ignore(jm_close_1__hO(c_SimpleFileUtil__uget_streamUtil(this.contents), l_inputStream.contents))
+        ignore(jm_close_1__hO__xInputStream(c_SimpleFileUtil__uget_streamUtil(this.contents), l_inputStream.contents))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
@@ -235,14 +235,14 @@ and c_SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI = (jp_this, jp_p_input
   | JReturn(jrv) => jrv
   }
 }
-and c_SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA = (jp_this, jp_p_stringArray) => {
+and c_SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA__xStringA = (jp_this, jp_p_stringArray) => {
   let this = ref(jp_this)
   let p_stringArray = ref(jp_p_stringArray)
   let l_stringArray = ref(0.0)
   let l_stringMaker = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N71858 = ref(0.0)
+  let jfirst_N73413 = ref(0.0)
   try {
     l_stringArray := p_stringArray.contents
     l_stringMaker := c_StringMaker__new_0()
@@ -251,21 +251,21 @@ and c_SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA = (jp_this, jp_p_st
     }
     l_size := jr_alen(l_stringArray.contents)
     l_index := 0.0
-    jfirst_N71858 := 1.0
-    if !((jfirst_N71858.contents != 0.0)) {
+    jfirst_N73413 := 1.0
+    if !((jfirst_N73413.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N71858 := 0.0
+    jfirst_N73413 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           ignore(jm_append_1__hS(l_stringMaker.contents, jr_aget(l_stringArray.contents, l_index.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N71858.contents != 0.0)) {
+        if !((jfirst_N73413.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N71858 := 0.0
+        jfirst_N73413 := 0.0
       }
     } catch {
     | JBreak => ()

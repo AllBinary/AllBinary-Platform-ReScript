@@ -44,11 +44,11 @@ and c_PixelDelta__init_2 = (jp_this, jp_p_point, jp_p_colorDelta) => {
       throw(JReturn(0.0))
     }
     ignore(c_PixelDelta__initFields(this.contents))
-    ignore(jm_setPoint_1__hO(this.contents, l_point.contents))
+    ignore(jm_setPoint_1__hO__xGPoint(this.contents, l_point.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setColorDelta_1__hO(this.contents, l_colorDelta.contents))
+    ignore(jm_setColorDelta_1__hO__xColorDelta(this.contents, l_colorDelta.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -89,13 +89,13 @@ and c_PixelDelta__s_getKey_2__pOO = (jp_p_point, jp_p_colorDelta) => {
     ignore(c_PixelDelta__clinit())
     l_point := p_point.contents
     l_colorDelta := p_colorDelta.contents
-    jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(c_StringMaker__new_0(), jm_hashCode_1__hO(c_TsUtil__s_getInstance_0(), l_point.contents)), jgetf_UNDERSCORE(c_CommonSeps__s_getInstance_0())), jm_toString_0(jm_getKey_0(l_colorDelta.contents))))
+    jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(c_StringMaker__new_0(), jm_hashCode_1__hO__xGPoint(c_TsUtil__s_getInstance_0(), l_point.contents)), jgetf_UNDERSCORE(c_CommonSeps__s_getInstance_0())), jm_toString_0(jm_getKey_0(l_colorDelta.contents))))
 }
 and c_PixelDelta__m_getPoint_0 = (jp_this) => {
   let this = ref(jp_this)
     c_PixelDelta__uget_point(this.contents)
 }
-and c_PixelDelta__m_setPoint_1__pO = (jp_this, jp_p_point) => {
+and c_PixelDelta__m_setPoint_1__pO__xGPoint = (jp_this, jp_p_point) => {
   let this = ref(jp_this)
   let p_point = ref(jp_p_point)
   let l_point = ref(0.0)
@@ -107,7 +107,7 @@ and c_PixelDelta__m_getColorDelta_0 = (jp_this) => {
   let this = ref(jp_this)
     c_PixelDelta__uget_colorDelta(this.contents)
 }
-and c_PixelDelta__m_setColorDelta_1__pO = (jp_this, jp_p_colorDelta) => {
+and c_PixelDelta__m_setColorDelta_1__pO__xColorDelta = (jp_this, jp_p_colorDelta) => {
   let this = ref(jp_this)
   let p_colorDelta = ref(jp_p_colorDelta)
   let l_colorDelta = ref(0.0)

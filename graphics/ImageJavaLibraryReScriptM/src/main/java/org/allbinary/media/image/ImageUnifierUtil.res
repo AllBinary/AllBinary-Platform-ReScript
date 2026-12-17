@@ -103,7 +103,7 @@ and c_ImageUnifierUtil__m_getDefaultConfiguration_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageUnifierUtil__m_getImage_2__pAO = (jp_this, jp_p_bufferedImageArray, jp_p_imageUnifierProperties) => {
+and c_ImageUnifierUtil__m_getImage_2__pAO__xBufferedImageA_ImageUnifierProperties = (jp_this, jp_p_bufferedImageArray, jp_p_imageUnifierProperties) => {
   let this = ref(jp_this)
   let p_bufferedImageArray = ref(jp_p_bufferedImageArray)
   let p_imageUnifierProperties = ref(jp_p_imageUnifierProperties)

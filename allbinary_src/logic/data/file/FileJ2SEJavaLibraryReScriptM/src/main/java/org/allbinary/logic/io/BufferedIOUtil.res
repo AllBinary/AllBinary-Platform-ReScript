@@ -71,11 +71,11 @@ and c_BufferedIOUtil__s_copy_2__pOO = (jp_p_backupFile, jp_p_backupFileBak) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_tmpOut := c_BufferedWriter__new_1(c_FileWriter__new_1(c_AbFileNativeUtil__s_get_1__hO(l_backupFileBak.contents)))
+    l_tmpOut := c_BufferedWriter__new_1(c_FileWriter__new_1(c_AbFileNativeUtil__s_get_1__hO__xAbFile(l_backupFileBak.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_tmpIn := c_BufferedReader__new_1(c_FileReader__new_1(c_AbFileNativeUtil__s_get_1__hO(l_backupFile.contents)))
+    l_tmpIn := c_BufferedReader__new_1(c_FileReader__new_1(c_AbFileNativeUtil__s_get_1__hO__xAbFile(l_backupFile.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

@@ -108,7 +108,7 @@ and c_LicenseInitInfoUtil__m_setFilePath_1__pS = (jp_this, jp_p_filePath) => {
     ignore(c_LicenseInitInfoUtil__uset_filePath(this.contents, l_filePath.contents))
     0.0
 }
-and c_LicenseInitInfoUtil__m_write_1__pO = (jp_this, jp_p_initData) => {
+and c_LicenseInitInfoUtil__m_write_1__pO__xLicenseInitInfo = (jp_this, jp_p_initData) => {
   let this = ref(jp_this)
   let p_initData = ref(jp_p_initData)
   let l_initData = ref(0.0)
@@ -118,7 +118,7 @@ and c_LicenseInitInfoUtil__m_write_1__pO = (jp_this, jp_p_initData) => {
   let l_numberOfLicenseServers = ref(0.0)
   let l_licenseServerCrypted = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N71528 = ref(0.0)
+  let jfirst_N71648 = ref(0.0)
   let l_e = ref(0.0)
   try {
     l_initData := p_initData.contents
@@ -139,7 +139,7 @@ and c_LicenseInitInfoUtil__m_write_1__pO = (jp_this, jp_p_initData) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_writeUTF_1__hS(l_dataOutputStream.contents, c_DatabaseEncoder__s_encode_1__hA(l_licenseIdCrypted.contents)))
+          ignore(jm_writeUTF_1__hS(l_dataOutputStream.contents, c_DatabaseEncoder__s_encode_1__hA__xbyteA(l_licenseIdCrypted.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -153,25 +153,25 @@ and c_LicenseInitInfoUtil__m_write_1__pO = (jp_this, jp_p_initData) => {
           }
           l_licenseServerCrypted := 0.0
           l_index := 0.0
-          jfirst_N71528 := 1.0
-          if !((jfirst_N71528.contents != 0.0)) {
+          jfirst_N71648 := 1.0
+          if !((jfirst_N71648.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N71528 := 0.0
+          jfirst_N71648 := 0.0
           try {
             while !(!((l_index.contents < l_numberOfLicenseServers.contents))) {
                 l_licenseServerCrypted := jm_getByteArray_1__hU(l_tsUtil.contents, jm_encrypt_1__hS(c_WeakCrypt__new_1(3.0), jm_getServer_1__hI(l_initData.contents, l_index.contents)))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                ignore(jm_writeUTF_1__hS(l_dataOutputStream.contents, c_DatabaseEncoder__s_encode_1__hA(l_licenseServerCrypted.contents)))
+                ignore(jm_writeUTF_1__hS(l_dataOutputStream.contents, c_DatabaseEncoder__s_encode_1__hA__xbyteA(l_licenseServerCrypted.contents)))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-              if !((jfirst_N71528.contents != 0.0)) {
+              if !((jfirst_N71648.contents != 0.0)) {
                 l_index := ji((l_index.contents +. 1.0))
               }
-              jfirst_N71528 := 0.0
+              jfirst_N71648 := 0.0
             }
           } catch {
           | JBreak => ()
@@ -228,7 +228,7 @@ and c_LicenseInitInfoUtil__m_readAgain_1__pI = (jp_this, jp_p_initializeCounter)
   let l_NEXT_FILE = ref(0.0)
   let l_licenseServerDecoded = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N72911 = ref(0.0)
+  let jfirst_N73031 = ref(0.0)
   let l_e = ref(0.0)
   let l_e2 = ref(0.0)
   try {
@@ -282,11 +282,11 @@ and c_LicenseInitInfoUtil__m_readAgain_1__pI = (jp_this, jp_p_initializeCounter)
             }
             l_licenseServerDecoded := 0.0
             l_index := 0.0
-            jfirst_N72911 := 1.0
-            if !((jfirst_N72911.contents != 0.0)) {
+            jfirst_N73031 := 1.0
+            if !((jfirst_N73031.contents != 0.0)) {
               l_index := ji((l_index.contents +. 1.0))
             }
-            jfirst_N72911 := 0.0
+            jfirst_N73031 := 0.0
             try {
               while !(!((l_index.contents < l_numberOfLicenseServers.contents))) {
                   l_decodedByteArray := c_DatabaseEncoder__s_decode_1__hS(jm_readUTF_0(l_iData.contents))
@@ -305,10 +305,10 @@ and c_LicenseInitInfoUtil__m_readAgain_1__pI = (jp_this, jp_p_initializeCounter)
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
-                if !((jfirst_N72911.contents != 0.0)) {
+                if !((jfirst_N73031.contents != 0.0)) {
                   l_index := ji((l_index.contents +. 1.0))
                 }
-                jfirst_N72911 := 0.0
+                jfirst_N73031 := 0.0
               }
             } catch {
             | JBreak => ()

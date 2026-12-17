@@ -43,7 +43,7 @@ and c_StoreTransformer__init_2 = (jp_this, jp_p_abeClientInformation, jp_p_trans
       throw(JReturn(0.0))
     }
     ignore(c_StoreTransformer__initFields(this.contents))
-    ignore(jm_setURIResolver_1__hO(this.contents, c_StoreUriResolver__new_2(jm_getTransformInfoInterface_0(this.contents), jm_getURIResolver_0(this.contents))))
+    ignore(jm_setURIResolver_1__hO__xURIResolver(this.contents, c_StoreUriResolver__new_2(jm_getTransformInfoInterface_0(this.contents), jm_getURIResolver_0(this.contents))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

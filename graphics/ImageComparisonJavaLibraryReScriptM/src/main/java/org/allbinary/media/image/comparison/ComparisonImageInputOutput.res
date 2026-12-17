@@ -77,7 +77,7 @@ and c_ComparisonImageInputOutput__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ComparisonImageInputOutput__m_save_1__pO = (jp_this, jp_p_frame) => {
+and c_ComparisonImageInputOutput__m_save_1__pO__xLong = (jp_this, jp_p_frame) => {
   let this = ref(jp_this)
   let p_frame = ref(jp_p_frame)
   let l_frame = ref(0.0)
@@ -91,7 +91,7 @@ and c_ComparisonImageInputOutput__m_save_1__pO = (jp_this, jp_p_frame) => {
       throw(JReturn(0.0))
     }
     if (l_frame.contents > 0.0) {
-      l_imageComparisonResultFrameCacheable := jm_get_1__hO((c_ImageComparisonResultCacheSingleton__s_getInstance_0()), l_frame.contents)
+      l_imageComparisonResultFrameCacheable := jm_get_1__hO__xLong((c_ImageComparisonResultCacheSingleton__s_getInstance_0()), l_frame.contents)
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -121,7 +121,7 @@ and c_ComparisonImageInputOutput__m_save_1__pO = (jp_this, jp_p_frame) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ComparisonImageInputOutput__m_save_2__pOO = (jp_this, jp_p_imageComparisonResult, jp_p_frame) => {
+and c_ComparisonImageInputOutput__m_save_2__pOO__xImageComparisonResult_Long = (jp_this, jp_p_imageComparisonResult, jp_p_frame) => {
   let this = ref(jp_this)
   let p_imageComparisonResult = ref(jp_p_imageComparisonResult)
   let p_frame = ref(jp_p_frame)
@@ -199,7 +199,7 @@ and c_ComparisonImageInputOutput__m_save_2__pOO = (jp_this, jp_p_imageComparison
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_bufferedImageCacheables := c_ChangedPixelsUtil__s_generateBufferedImageChacheables_1__hO(l_imageComparisonResult.contents)
+    l_bufferedImageCacheables := c_ChangedPixelsUtil__s_generateBufferedImageChacheables_1__hO__xImageComparisonResult(l_imageComparisonResult.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

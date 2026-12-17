@@ -55,7 +55,7 @@ and c_MultiGeographicMapBehavior__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MultiGeographicMapBehavior__m_getCellTypeAt_3__pAAO = (jp_this, jp_p_geographicMapInterfaceArray, jp_p_geographicMapCellTypeArray, jp_p_geographicMapCellPosition) => {
+and c_MultiGeographicMapBehavior__m_getCellTypeAt_3__pAAO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition = (jp_this, jp_p_geographicMapInterfaceArray, jp_p_geographicMapCellTypeArray, jp_p_geographicMapCellPosition) => {
   let this = ref(jp_this)
   let p_geographicMapInterfaceArray = ref(jp_p_geographicMapInterfaceArray)
   let p_geographicMapCellTypeArray = ref(jp_p_geographicMapCellTypeArray)
@@ -78,7 +78,7 @@ and c_MultiGeographicMapBehavior__m_getCellTypeAt_3__pAAO = (jp_this, jp_p_geogr
     jfirst_N68073 := 0.0
     try {
       while !(!((jr_predec(l_index) >= 0.0))) {
-          l_cellType := jm_getCellTypeAt_1__hO(jr_aget(l_geographicMapInterfaceArray.contents, l_index.contents), l_geographicMapCellPosition.contents)
+          l_cellType := jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(jr_aget(l_geographicMapInterfaceArray.contents, l_index.contents), l_geographicMapCellPosition.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

@@ -69,7 +69,7 @@ and c_SimpleGravityVelocityMovement__new_1 = (jp_p_speedBasicDecimal) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_SimpleGravityVelocityMovement__m_process_1__pO = (jp_this, jp_p_layer) => {
+and c_SimpleGravityVelocityMovement__m_process_1__pO__xAllBinaryGameLayer = (jp_this, jp_p_layer) => {
   let this = ref(jp_this)
   let p_layer = ref(jp_p_layer)
   let l_layer = ref(0.0)
@@ -79,7 +79,7 @@ and c_SimpleGravityVelocityMovement__m_process_1__pO = (jp_this, jp_p_layer) => 
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_BasicConstantVelocityMovement__m_process_1__hO(this.contents, l_layer.contents))
+    ignore(c_BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(this.contents, l_layer.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

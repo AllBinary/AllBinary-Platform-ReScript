@@ -77,15 +77,15 @@ and c_BlankModuleConfigurationJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setLayout_1__hO(this.contents, l_layout.contents))
+    ignore(jm_setLayout_1__hO__xGroupLayout(this.contents, l_layout.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setHorizontalGroup_1__hU(l_layout.contents, jm_addGroup_2__hUU(jm_createParallelGroup_1__hU(l_layout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), jgetf_TRAILING(c_GroupLayout__sget_Alignment()), jm_addGap_3__hIII(jm_addComponent_1__hO(jm_addContainerGap_2__hII(jm_createSequentialGroup_0(l_layout.contents), 231.0, c_Short__sget_MAX_VALUE()), c_BlankModuleConfigurationJPanel__uget_jLabel1(this.contents)), 225.0, 225.0, 225.0))))
+    ignore(jm_setHorizontalGroup_1__hU(l_layout.contents, jm_addGroup_2__hUU(jm_createParallelGroup_1__hU(l_layout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), jgetf_TRAILING(c_GroupLayout__sget_Alignment()), jm_addGap_3__hIII(jm_addComponent_1__hO__xJLabel(jm_addContainerGap_2__hII(jm_createSequentialGroup_0(l_layout.contents), 231.0, c_Short__sget_MAX_VALUE()), c_BlankModuleConfigurationJPanel__uget_jLabel1(this.contents)), 225.0, 225.0, 225.0))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setVerticalGroup_1__hU(l_layout.contents, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), jm_addContainerGap_2__hII(jm_addComponent_1__hO(jm_addContainerGap_0(jm_createSequentialGroup_0(l_layout.contents)), c_BlankModuleConfigurationJPanel__uget_jLabel1(this.contents)), 362.0, c_Short__sget_MAX_VALUE()))))
+    ignore(jm_setVerticalGroup_1__hU(l_layout.contents, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), jm_addContainerGap_2__hII(jm_addComponent_1__hO__xJLabel(jm_addContainerGap_0(jm_createSequentialGroup_0(l_layout.contents)), c_BlankModuleConfigurationJPanel__uget_jLabel1(this.contents)), 362.0, c_Short__sget_MAX_VALUE()))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

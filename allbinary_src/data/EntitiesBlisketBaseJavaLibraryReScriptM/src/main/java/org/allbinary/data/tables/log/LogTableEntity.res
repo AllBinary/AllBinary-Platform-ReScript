@@ -113,13 +113,13 @@ and c_LogTableEntity__m_deleteWhere_2__pSS = (jp_this, jp_p_key, jp_p_value) => 
   | JReturn(jrv) => jrv
   }
 }
-and c_LogTableEntity__m_insert_1__pO = (jp_this, jp_p_values) => {
+and c_LogTableEntity__m_insert_1__pO__xBasicArrayList = (jp_this, jp_p_values) => {
   let this = ref(jp_this)
   let p_values = ref(jp_p_values)
   let l_values = ref(0.0)
   try {
     l_values := p_values.contents
-    ignore(c_AbSqlBean__m_insert_1__hO(this.contents, l_values.contents))
+    ignore(c_AbSqlBean__m_insert_1__hO__xBasicArrayList(this.contents, l_values.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

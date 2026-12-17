@@ -71,7 +71,7 @@ and c_SWTRunnableProcessor__s_getInstance_0 = () => {
     ignore(c_SWTRunnableProcessor__clinit())
     c_SWTRunnableProcessor__sget_instanceR()
 }
-and c_SWTRunnableProcessor__m_process_1__pO = (jp_this, jp_p_display) => {
+and c_SWTRunnableProcessor__m_process_1__pO__xEclipseDisplay = (jp_this, jp_p_display) => {
   let this = ref(jp_this)
   let p_display = ref(jp_p_display)
   let l_display = ref(0.0)

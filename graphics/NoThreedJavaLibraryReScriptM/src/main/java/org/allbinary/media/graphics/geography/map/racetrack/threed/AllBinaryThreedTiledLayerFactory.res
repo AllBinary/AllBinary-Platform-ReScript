@@ -71,7 +71,7 @@ and c_AllBinaryThreedTiledLayerFactory__s_getInstance_0 = () => {
     ignore(c_AllBinaryThreedTiledLayerFactory__clinit())
     c_AllBinaryThreedTiledLayerFactory__sget_instance()
 }
-and c_AllBinaryThreedTiledLayerFactory__m_getInstance_2__pOO = (jp_this, jp_p_raceTrackInfo, jp_p_raceTrackData) => {
+and c_AllBinaryThreedTiledLayerFactory__m_getInstance_2__pOO__xRaceTrackInfo_RaceTrackData = (jp_this, jp_p_raceTrackInfo, jp_p_raceTrackData) => {
   let this = ref(jp_this)
   let p_raceTrackInfo = ref(jp_p_raceTrackInfo)
   let p_raceTrackData = ref(jp_p_raceTrackData)

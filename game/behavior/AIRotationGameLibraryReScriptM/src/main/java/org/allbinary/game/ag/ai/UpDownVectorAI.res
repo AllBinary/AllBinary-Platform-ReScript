@@ -86,7 +86,7 @@ and c_UpDownVectorAI__new_2 = (jp_p_ownerLayerInterface, jp_p_gameInput) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_UpDownVectorAI__m_processAI_1__pO = (jp_this, jp_p_allBinaryLayerManager) => {
+and c_UpDownVectorAI__m_processAI_1__pO__xAllBinaryLayerManager = (jp_this, jp_p_allBinaryLayerManager) => {
   let this = ref(jp_this)
   let p_allBinaryLayerManager = ref(jp_p_allBinaryLayerManager)
   let l_allBinaryLayerManager = ref(0.0)
@@ -128,7 +128,7 @@ and c_UpDownVectorAI__m_processAI_1__pO = (jp_this, jp_p_allBinaryLayerManager) 
       ignore(c_UpDownVectorAI__uset_index(this.contents, ji((c_UpDownVectorAI__uget_index(this.contents) +. 1.0))))
     } else {
       ignore(c_UpDownVectorAI__uset_index(this.contents, 0.0))
-      ignore(jm_processAI_1__hO(this.contents, l_allBinaryLayerManager.contents))
+      ignore(jm_processAI_1__hO__xAllBinaryLayerManager(this.contents, l_allBinaryLayerManager.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }

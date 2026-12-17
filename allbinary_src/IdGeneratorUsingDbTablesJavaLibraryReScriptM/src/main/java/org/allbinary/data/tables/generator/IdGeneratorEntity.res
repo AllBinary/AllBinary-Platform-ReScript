@@ -102,7 +102,7 @@ and c_IdGeneratorEntity__m_get_1__pS = (jp_this, jp_p_name) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_hashMap := c_AbSqlBean__m_getRow_1__hO(this.contents, l_keysAndValues.contents)
+    l_hashMap := c_AbSqlBean__m_getRow_1__hO__xHashMap(this.contents, l_keysAndValues.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -121,14 +121,14 @@ and c_IdGeneratorEntity__m_get_1__pS = (jp_this, jp_p_name) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_IdGeneratorEntity__m_insert_1__pO = (jp_this, jp_p_values) => {
+and c_IdGeneratorEntity__m_insert_1__pO__xBasicArrayList = (jp_this, jp_p_values) => {
   let this = ref(jp_this)
   let p_values = ref(jp_p_values)
   let l_values = ref(0.0)
   let l_e = ref(0.0)
   try {
     l_values := p_values.contents
-    ignore(c_AbSqlBean__m_insert_1__hO(this.contents, l_values.contents))
+    ignore(c_AbSqlBean__m_insert_1__hO__xBasicArrayList(this.contents, l_values.contents))
     try {
       while !((jexc.contents != 0.0)) {
           ignore(jm_putF_3__hSOU(c_IdGeneratorEntity__uget_logUtil(this.contents), jgetf_SUCCESS(c_IdGeneratorEntity__uget_commonStrings(this.contents)), this.contents, c_IdGeneratorEntity__uget_INSERT(this.contents)))
@@ -136,7 +136,7 @@ and c_IdGeneratorEntity__m_insert_1__pO = (jp_this, jp_p_values) => {
             throw(JBreak)
           }
           throw(JBreak)
-        ignore(c_AbSqlBean__m_insert_1__hO(this.contents, l_values.contents))
+        ignore(c_AbSqlBean__m_insert_1__hO__xBasicArrayList(this.contents, l_values.contents))
       }
     } catch {
     | JBreak => ()
@@ -193,7 +193,7 @@ and c_IdGeneratorEntity__m_delete_1__pS = (jp_this, jp_p_value) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_IdGeneratorEntity__m_update_2__pSO = (jp_this, jp_p_name, jp_p_value) => {
+and c_IdGeneratorEntity__m_update_2__pSO__xString_Long = (jp_this, jp_p_name, jp_p_value) => {
   let this = ref(jp_this)
   let p_name = ref(jp_p_name)
   let p_value = ref(jp_p_value)
@@ -215,7 +215,7 @@ and c_IdGeneratorEntity__m_update_2__pSO = (jp_this, jp_p_name, jp_p_value) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_update_1__hO(this.contents, l_map.contents))
+    ignore(jm_update_1__hO__xHashMap(this.contents, l_map.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -224,13 +224,13 @@ and c_IdGeneratorEntity__m_update_2__pSO = (jp_this, jp_p_name, jp_p_value) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_IdGeneratorEntity__m_update_1__pO = (jp_this, jp_p_hashMap) => {
+and c_IdGeneratorEntity__m_update_1__pO__xHashMap = (jp_this, jp_p_hashMap) => {
   let this = ref(jp_this)
   let p_hashMap = ref(jp_p_hashMap)
   let l_hashMap = ref(0.0)
   try {
     l_hashMap := p_hashMap.contents
-    ignore(c_AbSqlBean__m_updateWhere_3__hSOO(this.contents, c_IdGeneratorEntity__uget_NAME(this.contents), jm_get_1__hS(l_hashMap.contents, c_IdGeneratorEntity__uget_NAME(this.contents)), l_hashMap.contents))
+    ignore(c_AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap(this.contents, c_IdGeneratorEntity__uget_NAME(this.contents), jm_get_1__hS(l_hashMap.contents, c_IdGeneratorEntity__uget_NAME(this.contents)), l_hashMap.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

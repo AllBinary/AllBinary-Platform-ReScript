@@ -82,26 +82,26 @@ and c_ABVector__m_isEmpty_0 = (jp_this) => {
   let this = ref(jp_this)
     c_Vector__m_isEmpty_0(this.contents)
 }
-and c_ABVector__m_contains_1__pO = (jp_this, jp_p_obj) => {
+and c_ABVector__m_contains_1__pO__xAny = (jp_this, jp_p_obj) => {
   let this = ref(jp_this)
   let p_obj = ref(jp_p_obj)
   let l_obj = ref(0.0)
     l_obj := p_obj.contents
-    c_Vector__m_contains_1__hO(this.contents, l_obj.contents)
+    c_Vector__m_contains_1__hO__xAny(this.contents, l_obj.contents)
 }
-and c_ABVector__m_indexOf_1__pO = (jp_this, jp_p_obj) => {
+and c_ABVector__m_indexOf_1__pO__xAny = (jp_this, jp_p_obj) => {
   let this = ref(jp_this)
   let p_obj = ref(jp_p_obj)
   let l_obj = ref(0.0)
     l_obj := p_obj.contents
-    c_Vector__m_indexOf_1__hO(this.contents, l_obj.contents)
+    c_Vector__m_indexOf_1__hO__xAny(this.contents, l_obj.contents)
 }
-and c_ABVector__m_lastIndexOf_1__pO = (jp_this, jp_p_obj) => {
+and c_ABVector__m_lastIndexOf_1__pO__xAny = (jp_this, jp_p_obj) => {
   let this = ref(jp_this)
   let p_obj = ref(jp_p_obj)
   let l_obj = ref(0.0)
     l_obj := p_obj.contents
-    c_Vector__m_lastIndexOf_1__hO(this.contents, l_obj.contents)
+    c_Vector__m_lastIndexOf_1__hO__xAny(this.contents, l_obj.contents)
 }
 and c_ABVector__m_elementAt_1__pI = (jp_this, jp_p_index) => {
   let this = ref(jp_this)
@@ -118,7 +118,7 @@ and c_ABVector__m_lastElement_0 = (jp_this) => {
   let this = ref(jp_this)
     c_Vector__m_lastElement_0(this.contents)
 }
-and c_ABVector__m_setElementAt_2__pOI = (jp_this, jp_p_obj, jp_p_index) => {
+and c_ABVector__m_setElementAt_2__pOI__xE_int = (jp_this, jp_p_obj, jp_p_index) => {
   let this = ref(jp_this)
   let p_obj = ref(jp_p_obj)
   let p_index = ref(jp_p_index)
@@ -127,7 +127,7 @@ and c_ABVector__m_setElementAt_2__pOI = (jp_this, jp_p_obj, jp_p_index) => {
   try {
     l_obj := p_obj.contents
     l_index := p_index.contents
-    ignore(c_Vector__m_setElementAt_2__hOI(this.contents, l_obj.contents, l_index.contents))
+    ignore(c_Vector__m_setElementAt_2__hOI__xE_int(this.contents, l_obj.contents, l_index.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -151,13 +151,13 @@ and c_ABVector__m_removeElementAt_1__pI = (jp_this, jp_p_index) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ABVector__m_addElement_1__pO = (jp_this, jp_p_obj) => {
+and c_ABVector__m_addElement_1__pO__xE = (jp_this, jp_p_obj) => {
   let this = ref(jp_this)
   let p_obj = ref(jp_p_obj)
   let l_obj = ref(0.0)
   try {
     l_obj := p_obj.contents
-    ignore(c_Vector__m_addElement_1__hO(this.contents, l_obj.contents))
+    ignore(c_Vector__m_addElement_1__hO__xE(this.contents, l_obj.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -166,7 +166,7 @@ and c_ABVector__m_addElement_1__pO = (jp_this, jp_p_obj) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ABVector__m_insertElementAt_2__pOI = (jp_this, jp_p_obj, jp_p_index) => {
+and c_ABVector__m_insertElementAt_2__pOI__xE_int = (jp_this, jp_p_obj, jp_p_index) => {
   let this = ref(jp_this)
   let p_obj = ref(jp_p_obj)
   let p_index = ref(jp_p_index)
@@ -175,7 +175,7 @@ and c_ABVector__m_insertElementAt_2__pOI = (jp_this, jp_p_obj, jp_p_index) => {
   try {
     l_obj := p_obj.contents
     l_index := p_index.contents
-    ignore(c_Vector__m_insertElementAt_2__hOI(this.contents, l_obj.contents, l_index.contents))
+    ignore(c_Vector__m_insertElementAt_2__hOI__xE_int(this.contents, l_obj.contents, l_index.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -184,12 +184,12 @@ and c_ABVector__m_insertElementAt_2__pOI = (jp_this, jp_p_obj, jp_p_index) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ABVector__m_removeElement_1__pO = (jp_this, jp_p_obj) => {
+and c_ABVector__m_removeElement_1__pO__xAny = (jp_this, jp_p_obj) => {
   let this = ref(jp_this)
   let p_obj = ref(jp_p_obj)
   let l_obj = ref(0.0)
     l_obj := p_obj.contents
-    c_Vector__m_removeElement_1__hO(this.contents, l_obj.contents)
+    c_Vector__m_removeElement_1__hO__xAny(this.contents, l_obj.contents)
 }
 and c_ABVector__m_removeAllElements_0 = (jp_this) => {
   let this = ref(jp_this)
@@ -211,7 +211,7 @@ and c_ABVector__m_toArray_0 = (jp_this) => {
   let this = ref(jp_this)
     c_Vector__m_toArray_0(this.contents)
 }
-and c_ABVector__m_set_2__pIO = (jp_this, jp_p_index, jp_p_element) => {
+and c_ABVector__m_set_2__pIO__xint_E = (jp_this, jp_p_index, jp_p_element) => {
   let this = ref(jp_this)
   let p_index = ref(jp_p_index)
   let p_element = ref(jp_p_element)
@@ -219,23 +219,23 @@ and c_ABVector__m_set_2__pIO = (jp_this, jp_p_index, jp_p_element) => {
   let l_element = ref(0.0)
     l_index := p_index.contents
     l_element := p_element.contents
-    c_Vector__m_set_2__hIO(this.contents, l_index.contents, l_element.contents)
+    c_Vector__m_set_2__hIO__xint_E(this.contents, l_index.contents, l_element.contents)
 }
-and c_ABVector__m_add_1__pO = (jp_this, jp_p_element) => {
+and c_ABVector__m_add_1__pO__xE = (jp_this, jp_p_element) => {
   let this = ref(jp_this)
   let p_element = ref(jp_p_element)
   let l_element = ref(0.0)
     l_element := p_element.contents
-    c_Vector__m_add_1__hO(this.contents, l_element.contents)
+    c_Vector__m_add_1__hO__xE(this.contents, l_element.contents)
 }
-and c_ABVector__m_remove_1__pO = (jp_this, jp_p_obj) => {
+and c_ABVector__m_remove_1__pO__xAny = (jp_this, jp_p_obj) => {
   let this = ref(jp_this)
   let p_obj = ref(jp_p_obj)
   let l_obj = ref(0.0)
     l_obj := p_obj.contents
-    c_Vector__m_remove_1__hO(this.contents, l_obj.contents)
+    c_Vector__m_remove_1__hO__xAny(this.contents, l_obj.contents)
 }
-and c_ABVector__m_add_2__pIO = (jp_this, jp_p_index, jp_p_element) => {
+and c_ABVector__m_add_2__pIO__xint_E = (jp_this, jp_p_index, jp_p_element) => {
   let this = ref(jp_this)
   let p_index = ref(jp_p_index)
   let p_element = ref(jp_p_element)
@@ -244,7 +244,7 @@ and c_ABVector__m_add_2__pIO = (jp_this, jp_p_index, jp_p_element) => {
   try {
     l_index := p_index.contents
     l_element := p_element.contents
-    ignore(c_Vector__m_add_2__hIO(this.contents, l_index.contents, l_element.contents))
+    ignore(c_Vector__m_add_2__hIO__xint_E(this.contents, l_index.contents, l_element.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -272,12 +272,12 @@ and c_ABVector__m_clear_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ABVector__m_equals_1__pO = (jp_this, jp_p_obj) => {
+and c_ABVector__m_equals_1__pO__xAny = (jp_this, jp_p_obj) => {
   let this = ref(jp_this)
   let p_obj = ref(jp_p_obj)
   let l_obj = ref(0.0)
     l_obj := p_obj.contents
-    c_Vector__m_equals_1__hO(this.contents, l_obj.contents)
+    c_Vector__m_equals_1__hO__xAny(this.contents, l_obj.contents)
 }
 and c_ABVector__m_hashCode_0 = (jp_this) => {
   let this = ref(jp_this)

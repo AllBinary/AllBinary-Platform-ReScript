@@ -89,7 +89,7 @@ and c_BasicStoreFrontsEntity__m_getStoreFrontInterface_1__pS = (jp_this, jp_p_na
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_storeHashMap := c_InitSql__m_getRow_1__hO(this.contents, l_keysAndValues.contents)
+    l_storeHashMap := c_InitSql__m_getRow_1__hO__xHashMap(this.contents, l_keysAndValues.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

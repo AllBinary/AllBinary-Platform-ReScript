@@ -91,7 +91,7 @@ and c_PathAnimation__new_2 = (jp_p_pathFindingLayer, jp_p_linePathAnimation) => 
   | JReturn(jrv) => jrv
   }
 }
-and c_PathAnimation__m_setAllBinaryGameLayerManager_1__pO = (jp_this, jp_p_allBinaryGameLayerManager) => {
+and c_PathAnimation__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager = (jp_this, jp_p_allBinaryGameLayerManager) => {
   let this = ref(jp_this)
   let p_allBinaryGameLayerManager = ref(jp_p_allBinaryGameLayerManager)
   let l_allBinaryGameLayerManager = ref(0.0)
@@ -103,7 +103,7 @@ and c_PathAnimation__m_nextFrame_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_PathAnimation__m_paintXY_3__pOII = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
+and c_PathAnimation__m_paintXY_3__pOII__xGraphics_int_int = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_x = ref(jp_p_x)
@@ -123,7 +123,7 @@ and c_PathAnimation__m_paintXY_3__pOII = (jp_this, jp_p_graphics, jp_p_x, jp_p_y
   let l_point = ref(0.0)
   let l_start = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N76923 = ref(0.0)
+  let jfirst_N76938 = ref(0.0)
   let l_e = ref(0.0)
   try {
     l_graphics := p_graphics.contents
@@ -160,11 +160,11 @@ and c_PathAnimation__m_paintXY_3__pOII = (jp_this, jp_p_graphics, jp_p_x, jp_p_y
               l_point := 0.0
               l_start := ji((l_size.contents -. 2.0))
               l_index := 0.0
-              jfirst_N76923 := 1.0
-              if !((jfirst_N76923.contents != 0.0)) {
+              jfirst_N76938 := 1.0
+              if !((jfirst_N76938.contents != 0.0)) {
                 l_index := ji((l_index.contents +. 1.0))
               }
-              jfirst_N76923 := 0.0
+              jfirst_N76938 := 0.0
               try {
                 while !(!((l_index.contents < ji((l_size.contents -. 1.0))))) {
                     if (l_index.contents == l_start.contents) {
@@ -176,7 +176,7 @@ and c_PathAnimation__m_paintXY_3__pOII = (jp_this, jp_p_graphics, jp_p_x, jp_p_y
                       if (jexc.contents != 0.0) {
                         throw(JBreak)
                       }
-                    } else if (jm_isVisited_1__hO(l_geographicMapCellHistory.contents, l_geographicMapCellPosition.contents) != 0.0) {
+                    } else if (jm_isVisited_1__hO__xGeographicMapCellPosition(l_geographicMapCellHistory.contents, l_geographicMapCellPosition.contents) != 0.0) {
                       ignore(jm_setBasicColorP_1__hO(this.contents, c_PathAnimation__uget_endColor(this.contents)))
                       if (jexc.contents != 0.0) {
                         throw(JBreak)
@@ -211,14 +211,14 @@ and c_PathAnimation__m_paintXY_3__pOII = (jp_this, jp_p_graphics, jp_p_x, jp_p_y
                     if (jexc.contents != 0.0) {
                       throw(JBreak)
                     }
-                    ignore(jm_paint_4__hOOOO(c_PathAnimation__uget_linePathAnimation(this.contents), l_graphics.contents, l_point.contents, l_nextPoint.contents, l_tiledLayer.contents))
+                    ignore(jm_paint_4__hOOOO__xGraphics_GPoint_GPoint_AllBinaryTiledLayer(c_PathAnimation__uget_linePathAnimation(this.contents), l_graphics.contents, l_point.contents, l_nextPoint.contents, l_tiledLayer.contents))
                     if (jexc.contents != 0.0) {
                       throw(JBreak)
                     }
-                  if !((jfirst_N76923.contents != 0.0)) {
+                  if !((jfirst_N76938.contents != 0.0)) {
                     l_index := ji((l_index.contents +. 1.0))
                   }
-                  jfirst_N76923 := 0.0
+                  jfirst_N76938 := 0.0
                 }
               } catch {
               | JBreak => ()

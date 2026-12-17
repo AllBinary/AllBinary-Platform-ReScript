@@ -74,7 +74,7 @@ and c_AdvertisementAreaConstraints__new_1 = (jp_p_document) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AdvertisementAreaConstraints__m_setDisplayInBrowserContraints_1__pO = (jp_this, jp_p_displayInBrowserContraintsInterface) => {
+and c_AdvertisementAreaConstraints__m_setDisplayInBrowserContraints_1__pO__xDisplayInBrowserContraintsInterface = (jp_this, jp_p_displayInBrowserContraintsInterface) => {
   let this = ref(jp_this)
   let p_displayInBrowserContraintsInterface = ref(jp_p_displayInBrowserContraintsInterface)
   let l_displayInBrowserContraintsInterface = ref(0.0)
@@ -82,7 +82,7 @@ and c_AdvertisementAreaConstraints__m_setDisplayInBrowserContraints_1__pO = (jp_
     ignore(c_AdvertisementAreaConstraints__uset_displayInBrowserContraintsInterface(this.contents, l_displayInBrowserContraintsInterface.contents))
     0.0
 }
-and c_AdvertisementAreaConstraints__m_getTwoDimensionContraints_1__pO = (jp_this, jp_p_twoDimensionConstraintsInterface) => {
+and c_AdvertisementAreaConstraints__m_getTwoDimensionContraints_1__pO__xTwoDimensionalConstraintInterface = (jp_this, jp_p_twoDimensionConstraintsInterface) => {
   let this = ref(jp_this)
   let p_twoDimensionConstraintsInterface = ref(jp_p_twoDimensionConstraintsInterface)
   let l_twoDimensionConstraintsInterface = ref(0.0)

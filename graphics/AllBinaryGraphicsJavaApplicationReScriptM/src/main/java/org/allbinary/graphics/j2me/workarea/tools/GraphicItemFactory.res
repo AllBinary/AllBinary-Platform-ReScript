@@ -66,7 +66,7 @@ and c_GraphicItemFactory__init_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_put_2__hSO(c_GraphicItemFactory__uget_graphicItems(this.contents), c_LinesGraphicItem__s_getStaticName_0(), c_LinesGraphicItemFactory__new_0()))
+    ignore(jm_put_2__hSO__xString_LinesGraphicItemFactory(c_GraphicItemFactory__uget_graphicItems(this.contents), c_LinesGraphicItem__s_getStaticName_0(), c_LinesGraphicItemFactory__new_0()))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -108,14 +108,14 @@ and c_GraphicItemFactory__m_getInstance_1__pS = (jp_this, jp_p_itemName) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GraphicItemFactory__m_getInstance_1__pO = (jp_this, jp_p_graphicItemNodeList) => {
+and c_GraphicItemFactory__m_getInstance_1__pO__xBasicArrayList = (jp_this, jp_p_graphicItemNodeList) => {
   let this = ref(jp_this)
   let p_graphicItemNodeList = ref(jp_p_graphicItemNodeList)
   let l_graphicItemNodeList = ref(0.0)
   let l_numberOfItems = ref(0.0)
   let l_graphicItemHashMap = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N69971 = ref(0.0)
+  let jfirst_N71269 = ref(0.0)
   let l_graphicItem = ref(0.0)
   try {
     l_graphicItemNodeList := p_graphicItemNodeList.contents
@@ -131,14 +131,14 @@ and c_GraphicItemFactory__m_getInstance_1__pO = (jp_this, jp_p_graphicItemNodeLi
       ()
     }
     l_index := 0.0
-    jfirst_N69971 := 1.0
-    if !((jfirst_N69971.contents != 0.0)) {
+    jfirst_N71269 := 1.0
+    if !((jfirst_N71269.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N69971 := 0.0
+    jfirst_N71269 := 0.0
     try {
       while !(!((l_index.contents < l_numberOfItems.contents))) {
-          l_graphicItem := c_GraphicItemBuilder__s_getInstance_1__hO(jm_get_1__hI(l_graphicItemNodeList.contents, l_index.contents))
+          l_graphicItem := c_GraphicItemBuilder__s_getInstance_1__hO__xNode(jm_get_1__hI(l_graphicItemNodeList.contents, l_index.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -146,10 +146,10 @@ and c_GraphicItemFactory__m_getInstance_1__pO = (jp_this, jp_p_graphicItemNodeLi
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N69971.contents != 0.0)) {
+        if !((jfirst_N71269.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N69971 := 0.0
+        jfirst_N71269 := 0.0
       }
     } catch {
     | JBreak => ()

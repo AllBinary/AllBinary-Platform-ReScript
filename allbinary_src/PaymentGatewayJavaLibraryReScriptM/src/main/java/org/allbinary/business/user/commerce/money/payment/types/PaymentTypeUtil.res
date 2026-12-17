@@ -163,13 +163,13 @@ and c_PaymentTypeUtil__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_PaymentTypeUtil__m_add_1__pO = (jp_this, jp_p_paymentType) => {
+and c_PaymentTypeUtil__m_add_1__pO__xPaymentType = (jp_this, jp_p_paymentType) => {
   let this = ref(jp_this)
   let p_paymentType = ref(jp_p_paymentType)
   let l_paymentType = ref(0.0)
   try {
     l_paymentType := p_paymentType.contents
-    ignore(jm_add_1__hO(c_PaymentTypeUtil__uget_paymentTypeVector(this.contents), l_paymentType.contents))
+    ignore(jm_add_1__hO__xPaymentType(c_PaymentTypeUtil__uget_paymentTypeVector(this.contents), l_paymentType.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -184,7 +184,7 @@ and c_PaymentTypeUtil__m_get_1__pS = (jp_this, jp_p_paymentTypeString) => {
   let l_paymentTypeString = ref(0.0)
   let l_size = ref(0.0)
   let l_i = ref(0.0)
-  let jfirst_N72947 = ref(0.0)
+  let jfirst_N74245 = ref(0.0)
   let l_paymentType = ref(0.0)
   try {
     l_paymentTypeString := p_paymentTypeString.contents
@@ -193,11 +193,11 @@ and c_PaymentTypeUtil__m_get_1__pS = (jp_this, jp_p_paymentTypeString) => {
       throw(JReturn(0.0))
     }
     l_i := 0.0
-    jfirst_N72947 := 1.0
-    if !((jfirst_N72947.contents != 0.0)) {
+    jfirst_N74245 := 1.0
+    if !((jfirst_N74245.contents != 0.0)) {
       l_i := ji((l_i.contents +. 1.0))
     }
-    jfirst_N72947 := 0.0
+    jfirst_N74245 := 0.0
     try {
       while !(!((l_i.contents < l_size.contents))) {
           l_paymentType := jm_get_1__hI(c_PaymentTypeUtil__uget_paymentTypeVector(this.contents), l_i.contents)
@@ -207,10 +207,10 @@ and c_PaymentTypeUtil__m_get_1__pS = (jp_this, jp_p_paymentTypeString) => {
           if (jm_compareTo_1__hS(jm_getName_0(jm_getBasicPaymentType_0(l_paymentType.contents)), l_paymentTypeString.contents) == 0.0) {
             throw(JReturn(l_paymentType.contents))
           }
-        if !((jfirst_N72947.contents != 0.0)) {
+        if !((jfirst_N74245.contents != 0.0)) {
           l_i := ji((l_i.contents +. 1.0))
         }
-        jfirst_N72947 := 0.0
+        jfirst_N74245 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -237,7 +237,7 @@ and c_PaymentTypeUtil__m_initDefault_1__pS = (jp_this, jp_p_storeName) => {
   let l_document = ref(0.0)
   let l_nodeList = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N73966 = ref(0.0)
+  let jfirst_N75264 = ref(0.0)
   let l_node = ref(0.0)
   let l_defaultPaymentGatewayNode = ref(0.0)
   let l_defaultPaymentGatewayNodeValue = ref(0.0)
@@ -278,7 +278,7 @@ and c_PaymentTypeUtil__m_initDefault_1__pS = (jp_this, jp_p_storeName) => {
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      l_data := jm_get_1__hO(c_CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(c_TransformInfoObjectConfigData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(c_TransformInfoObjectConfigData__s_getInstance_0())), l_abPath.contents)
+      l_data := jm_get_1__hO__xAbPath(c_CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(c_TransformInfoObjectConfigData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(c_TransformInfoObjectConfigData__s_getInstance_0())), l_abPath.contents)
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -291,11 +291,11 @@ and c_PaymentTypeUtil__m_initDefault_1__pS = (jp_this, jp_p_storeName) => {
         throw(JReturn(0.0))
       }
       l_index := 0.0
-      jfirst_N73966 := 1.0
-      if !((jfirst_N73966.contents != 0.0)) {
+      jfirst_N75264 := 1.0
+      if !((jfirst_N75264.contents != 0.0)) {
         l_index := ji((l_index.contents +. 1.0))
       }
-      jfirst_N73966 := 0.0
+      jfirst_N75264 := 0.0
       try {
         while !(!((l_index.contents < jm_getLength_0(l_nodeList.contents)))) {
             l_node := jm_item_1__hI(l_nodeList.contents, l_index.contents)
@@ -306,7 +306,7 @@ and c_PaymentTypeUtil__m_initDefault_1__pS = (jp_this, jp_p_storeName) => {
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            l_defaultPaymentGatewayNodeValue := c_DomNodeHelper__s_getTextNodeValue_1__hO(l_defaultPaymentGatewayNode.contents)
+            l_defaultPaymentGatewayNodeValue := c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_defaultPaymentGatewayNode.contents)
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -319,10 +319,10 @@ and c_PaymentTypeUtil__m_initDefault_1__pS = (jp_this, jp_p_storeName) => {
             if (jnot(jm_isEmpty_1__hS(c_StringValidationUtil__s_getInstance_0(), l_defaultPaymentGatewayNodeValue.contents)) != 0.0) {
               ignore(c_PaymentTypeUtil__uset_defaultName(this.contents, l_defaultPaymentGatewayNodeValue.contents))
             }
-          if !((jfirst_N73966.contents != 0.0)) {
+          if !((jfirst_N75264.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N73966 := 0.0
+          jfirst_N75264 := 0.0
         }
       } catch {
       | JBreak => ()
@@ -365,21 +365,21 @@ and c_PaymentTypeUtil__m_getDefault_1__pS = (jp_this, jp_p_storeName) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_PaymentTypeUtil__m_isContain_1__pO = (jp_this, jp_p_paymentType) => {
+and c_PaymentTypeUtil__m_isContain_1__pO__xPaymentType = (jp_this, jp_p_paymentType) => {
   let this = ref(jp_this)
   let p_paymentType = ref(jp_p_paymentType)
   let l_paymentType = ref(0.0)
     l_paymentType := p_paymentType.contents
-    jm_contains_1__hO(c_PaymentTypeUtil__uget_paymentTypeVector(this.contents), l_paymentType.contents)
+    jm_contains_1__hO__xPaymentType(c_PaymentTypeUtil__uget_paymentTypeVector(this.contents), l_paymentType.contents)
 }
-and c_PaymentTypeUtil__m_difference_1__pO = (jp_this, jp_p_a_PaymentTypeVector) => {
+and c_PaymentTypeUtil__m_difference_1__pO__xBasicArrayList = (jp_this, jp_p_a_PaymentTypeVector) => {
   let this = ref(jp_this)
   let p_a_PaymentTypeVector = ref(jp_p_a_PaymentTypeVector)
   let l_a_PaymentTypeVector = ref(0.0)
   let l_diff = ref(0.0)
   let l_size = ref(0.0)
   let l_i = ref(0.0)
-  let jfirst_N74984 = ref(0.0)
+  let jfirst_N76282 = ref(0.0)
   let l_paymentType = ref(0.0)
   try {
     l_a_PaymentTypeVector := p_a_PaymentTypeVector.contents
@@ -392,27 +392,27 @@ and c_PaymentTypeUtil__m_difference_1__pO = (jp_this, jp_p_a_PaymentTypeVector) 
       throw(JReturn(0.0))
     }
     l_i := 0.0
-    jfirst_N74984 := 1.0
-    if !((jfirst_N74984.contents != 0.0)) {
+    jfirst_N76282 := 1.0
+    if !((jfirst_N76282.contents != 0.0)) {
       l_i := ji((l_i.contents +. 1.0))
     }
-    jfirst_N74984 := 0.0
+    jfirst_N76282 := 0.0
     try {
       while !(!((l_i.contents < l_size.contents))) {
           l_paymentType := jm_get_1__hI(c_PaymentTypeUtil__uget_paymentTypeVector(this.contents), l_i.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          if (jnot(jm_contains_1__hO(l_a_PaymentTypeVector.contents, l_paymentType.contents)) != 0.0) {
-            ignore(jm_add_1__hO(l_diff.contents, l_paymentType.contents))
+          if (jnot(jm_contains_1__hO__xPaymentType(l_a_PaymentTypeVector.contents, l_paymentType.contents)) != 0.0) {
+            ignore(jm_add_1__hO__xPaymentType(l_diff.contents, l_paymentType.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
           }
-        if !((jfirst_N74984.contents != 0.0)) {
+        if !((jfirst_N76282.contents != 0.0)) {
           l_i := ji((l_i.contents +. 1.0))
         }
-        jfirst_N74984 := 0.0
+        jfirst_N76282 := 0.0
       }
     } catch {
     | JBreak => ()

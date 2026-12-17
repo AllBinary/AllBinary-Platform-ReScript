@@ -55,7 +55,7 @@ and c_AnalogLocationInputProcessor__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AnalogLocationInputProcessor__m_process_2__pOO = (jp_this, jp_p_allbinaryLayerManager, jp_p_analogLocationInput) => {
+and c_AnalogLocationInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInput = (jp_this, jp_p_allbinaryLayerManager, jp_p_analogLocationInput) => {
   let this = ref(jp_this)
   let p_allbinaryLayerManager = ref(jp_p_allbinaryLayerManager)
   let p_analogLocationInput = ref(jp_p_analogLocationInput)

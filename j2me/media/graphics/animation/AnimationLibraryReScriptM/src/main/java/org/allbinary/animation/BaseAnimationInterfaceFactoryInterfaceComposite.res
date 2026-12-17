@@ -73,7 +73,7 @@ and c_BaseAnimationInterfaceFactoryInterfaceComposite__m_getBasicAnimationInterf
   let this = ref(jp_this)
     c_BaseAnimationInterfaceFactoryInterfaceComposite__uget_basicAnimationInterfaceFactoryInterfaceArray(this.contents)
 }
-and c_BaseAnimationInterfaceFactoryInterfaceComposite__m_setBasicAnimationInterfaceFactoryInterfaceArray_1__pA = (jp_this, jp_p_basicAnimationInterfaceFactoryInterfaceArray) => {
+and c_BaseAnimationInterfaceFactoryInterfaceComposite__m_setBasicAnimationInterfaceFactoryInterfaceArray_1__pA__xBasicAnimationInterfaceFactoryInterfaceA = (jp_this, jp_p_basicAnimationInterfaceFactoryInterfaceArray) => {
   let this = ref(jp_this)
   let p_basicAnimationInterfaceFactoryInterfaceArray = ref(jp_p_basicAnimationInterfaceFactoryInterfaceArray)
   let l_basicAnimationInterfaceFactoryInterfaceArray = ref(0.0)
@@ -81,7 +81,7 @@ and c_BaseAnimationInterfaceFactoryInterfaceComposite__m_setBasicAnimationInterf
     ignore(c_BaseAnimationInterfaceFactoryInterfaceComposite__uset_basicAnimationInterfaceFactoryInterfaceArray(this.contents, l_basicAnimationInterfaceFactoryInterfaceArray.contents))
     0.0
 }
-and c_BaseAnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO = (jp_this, jp_p_scaleProperties) => {
+and c_BaseAnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO__xScaleProperties = (jp_this, jp_p_scaleProperties) => {
   let this = ref(jp_this)
   let p_scaleProperties = ref(jp_p_scaleProperties)
   let l_scaleProperties = ref(0.0)

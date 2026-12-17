@@ -76,7 +76,7 @@ and c_PreGameScrollSelectionForm__new_5 = (jp_p_title, jp_p_items, jp_p_formPain
   | JReturn(jrv) => jrv
   }
 }
-and c_PreGameScrollSelectionForm__m_init_1__pO = (jp_this, jp_p_rectangle) => {
+and c_PreGameScrollSelectionForm__m_init_1__pO__xRectangle = (jp_this, jp_p_rectangle) => {
   let this = ref(jp_this)
   let p_rectangle = ref(jp_p_rectangle)
   let l_rectangle = ref(0.0)

@@ -74,7 +74,7 @@ and c_NumberOnOwnGroupSequenceAI__new_4 = (jp_p_numberOnSameTeam, jp_p_artificia
   | JReturn(jrv) => jrv
   }
 }
-and c_NumberOnOwnGroupSequenceAI__m_processAI_1__pO = (jp_this, jp_p_allBinaryLayerManager) => {
+and c_NumberOnOwnGroupSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager = (jp_this, jp_p_allBinaryLayerManager) => {
   let this = ref(jp_this)
   let p_allBinaryLayerManager = ref(jp_p_allBinaryLayerManager)
   let l_allBinaryLayerManager = ref(0.0)
@@ -92,7 +92,7 @@ and c_NumberOnOwnGroupSequenceAI__m_processAI_1__pO = (jp_this, jp_p_allBinaryLa
       throw(JReturn(0.0))
     }
     if (jr_alen(c_NumberOnOwnGroupSequenceAI__uget_numberOnSameTeam(this.contents)) > l_index.contents) {
-      l_size := jm_getGroupSizeFromInterface_1__hO(c_GroupLayerManagerListener__s_getInstance_0(), l_layerInterface.contents)
+      l_size := jm_getGroupSizeFromInterface_1__hO__xAllBinaryLayer(c_GroupLayerManagerListener__s_getInstance_0(), l_layerInterface.contents)
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -103,7 +103,7 @@ and c_NumberOnOwnGroupSequenceAI__m_processAI_1__pO = (jp_this, jp_p_allBinaryLa
         }
       }
     }
-    ignore(c_SequenceAI__m_processAI_1__hO(this.contents, l_allBinaryLayerManager.contents))
+    ignore(c_SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager(this.contents, l_allBinaryLayerManager.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

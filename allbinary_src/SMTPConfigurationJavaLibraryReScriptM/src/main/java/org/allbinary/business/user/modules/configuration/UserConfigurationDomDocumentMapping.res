@@ -71,11 +71,11 @@ and c_UserConfigurationDomDocumentMapping__m_toXmlDoc_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_node := jm_toXmlNode_1__hO(c_UserConfigurationView__new_1(c_UserConfigurationDomDocumentMapping__uget_userConfigurationInterface(this.contents)), l_document.contents)
+    l_node := jm_toXmlNode_1__hO__xDocument(c_UserConfigurationView__new_1(c_UserConfigurationDomDocumentMapping__uget_userConfigurationInterface(this.contents)), l_document.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hO(l_document.contents, l_node.contents))
+    ignore(jm_appendChild_1__hO__xNode(l_document.contents, l_node.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

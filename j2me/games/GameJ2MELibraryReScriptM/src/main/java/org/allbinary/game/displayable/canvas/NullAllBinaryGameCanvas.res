@@ -79,7 +79,7 @@ and c_NullAllBinaryGameCanvas__m_getLayerManager_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_NullAllBinaryGameCanvas__m_addCommand_1__pO = (jp_this, jp_p_cmd) => {
+and c_NullAllBinaryGameCanvas__m_addCommand_1__pO__xCommand = (jp_this, jp_p_cmd) => {
   let this = ref(jp_this)
   let p_cmd = ref(jp_p_cmd)
   let l_cmd = ref(0.0)
@@ -118,7 +118,7 @@ and c_NullAllBinaryGameCanvas__m_getWidth_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_NullAllBinaryGameCanvas__m_removeCommand_1__pO = (jp_this, jp_p_cmd) => {
+and c_NullAllBinaryGameCanvas__m_removeCommand_1__pO__xCommand = (jp_this, jp_p_cmd) => {
   let this = ref(jp_this)
   let p_cmd = ref(jp_p_cmd)
   let l_cmd = ref(0.0)
@@ -133,7 +133,7 @@ and c_NullAllBinaryGameCanvas__m_removeCommand_1__pO = (jp_this, jp_p_cmd) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_NullAllBinaryGameCanvas__m_setCommandListener_1__pO = (jp_this, jp_p_l) => {
+and c_NullAllBinaryGameCanvas__m_setCommandListener_1__pO__xCommandListener = (jp_this, jp_p_l) => {
   let this = ref(jp_this)
   let p_l = ref(jp_p_l)
   let l_l = ref(0.0)

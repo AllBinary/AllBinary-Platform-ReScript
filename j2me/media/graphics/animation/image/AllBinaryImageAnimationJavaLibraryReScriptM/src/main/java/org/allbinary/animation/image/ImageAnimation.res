@@ -101,7 +101,7 @@ and c_ImageAnimation__m_getSize_0 = (jp_this) => {
   let this = ref(jp_this)
     1.0
 }
-and c_ImageAnimation__m_setSequence_1__pA = (jp_this, jp_p_sequence) => {
+and c_ImageAnimation__m_setSequence_1__pA__xintA = (jp_this, jp_p_sequence) => {
   let this = ref(jp_this)
   let p_sequence = ref(jp_p_sequence)
   let l_sequence = ref(0.0)
@@ -112,7 +112,7 @@ and c_ImageAnimation__m_getSequence_0 = (jp_this) => {
   let this = ref(jp_this)
     c_PrimitiveIntUtil__s_getArrayInstance_0()
 }
-and c_ImageAnimation__m_paintXY_3__pOII = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
+and c_ImageAnimation__m_paintXY_3__pOII__xGraphics_int_int = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_x = ref(jp_p_x)

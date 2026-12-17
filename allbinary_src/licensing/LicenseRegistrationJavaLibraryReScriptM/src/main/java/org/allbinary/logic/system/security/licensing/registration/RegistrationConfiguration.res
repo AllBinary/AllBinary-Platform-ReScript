@@ -164,7 +164,7 @@ and c_RegistrationConfiguration__m_write_0 = (jp_this) => {
   let l_dataOutputStream = ref(0.0)
   let l_fileInputStreamFactory = ref(0.0)
   let l_fileOutputStream = ref(0.0)
-  let jsave_N71475 = ref(0.0)
+  let jsave_N71595 = ref(0.0)
   try {
     l_dataOutputStream := 0.0
     ignore(jm_putF_3__hSOS(c_RegistrationConfiguration__uget_logUtil(this.contents), jm_toString_0(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jr_str(jr_lit("jls_6bcb755cd2c2cbdb"))), jm_toString_0(this.contents))), this.contents, jr_str(jr_lit("jls_80d0afcb851477df"))))
@@ -196,14 +196,14 @@ and c_RegistrationConfiguration__m_write_0 = (jp_this) => {
     } catch {
     | JBreak => ()
     }
-    jsave_N71475 := jexc.contents
+    jsave_N71595 := jexc.contents
     jexc := 0.0
-    ignore(jm_close_1__hO(c_StreamUtil__s_getInstance_0(), l_dataOutputStream.contents))
+    ignore(jm_close_1__hO__xAbDataOutputStream(c_StreamUtil__s_getInstance_0(), l_dataOutputStream.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
     if (jexc.contents == 0.0) {
-      jexc := jsave_N71475.contents
+      jexc := jsave_N71595.contents
     }
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))

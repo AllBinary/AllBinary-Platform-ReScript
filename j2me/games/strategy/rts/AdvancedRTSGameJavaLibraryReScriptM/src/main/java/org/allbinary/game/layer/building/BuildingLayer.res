@@ -115,11 +115,11 @@ and c_BuildingLayer__init_17 = (jp_this, jp_p_remoteInfo, jp_p_buildingPropertie
       throw(JReturn(0.0))
     }
     ignore(c_BuildingLayer__initFields(this.contents))
-    ignore(jm_setCollidableInferface_1__hO(this.contents, c_CollidableRTSBehavior__new_1(1.0)))
+    ignore(jm_setCollidableInferface_1__hO__xCollidableRTSBehavior(this.contents, c_CollidableRTSBehavior__new_1(1.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setWaypoint_1__hO(jm_getWaypointBehavior_0(this.contents), c_Waypoint__new_2(this.contents, c_SelectSound__s_getInstance_0())))
+    ignore(jm_setWaypoint_1__hO__xWaypoint(jm_getWaypointBehavior_0(this.contents), c_Waypoint__new_2(this.contents, c_SelectSound__s_getInstance_0())))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -197,7 +197,7 @@ and c_BuildingLayer__new_17 = (jp_p_remoteInfo, jp_p_buildingPropertiesFactory, 
   | JReturn(jrv) => jrv
   }
 }
-and c_BuildingLayer__m_initVisibility_1__pO = (jp_this, jp_p_rtsPlayerLayerInterface) => {
+and c_BuildingLayer__m_initVisibility_1__pO__xRTSPlayerLayerInterface = (jp_this, jp_p_rtsPlayerLayerInterface) => {
   let this = ref(jp_this)
   let p_rtsPlayerLayerInterface = ref(jp_p_rtsPlayerLayerInterface)
   let l_rtsPlayerLayerInterface = ref(0.0)
@@ -214,7 +214,7 @@ and c_BuildingLayer__m_initVisibility_1__pO = (jp_this, jp_p_rtsPlayerLayerInter
     } else {
       ignore(c_BuildingLayer__uset_local(this.contents, 0.0))
     }
-    ignore(c_AdvancedRTSGameLayer__m_initVisibility_1__hO(this.contents, l_rtsPlayerLayerInterface.contents))
+    ignore(c_AdvancedRTSGameLayer__m_initVisibility_1__hO__xRTSPlayerLayerInterface(this.contents, l_rtsPlayerLayerInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -223,13 +223,13 @@ and c_BuildingLayer__m_initVisibility_1__pO = (jp_this, jp_p_rtsPlayerLayerInter
   | JReturn(jrv) => jrv
   }
 }
-and c_BuildingLayer__m_construct_1__pO = (jp_this, jp_p_rtsPlayerLayerInterface) => {
+and c_BuildingLayer__m_construct_1__pO__xRTSPlayerLayerInterface = (jp_this, jp_p_rtsPlayerLayerInterface) => {
   let this = ref(jp_this)
   let p_rtsPlayerLayerInterface = ref(jp_p_rtsPlayerLayerInterface)
   let l_rtsPlayerLayerInterface = ref(0.0)
   try {
     l_rtsPlayerLayerInterface := p_rtsPlayerLayerInterface.contents
-    ignore(c_AdvancedRTSGameLayer__m_construct_1__hO(this.contents, l_rtsPlayerLayerInterface.contents))
+    ignore(c_AdvancedRTSGameLayer__m_construct_1__hO__xRTSPlayerLayerInterface(this.contents, l_rtsPlayerLayerInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -242,7 +242,7 @@ and c_BuildingLayer__m_construct_1__pO = (jp_this, jp_p_rtsPlayerLayerInterface)
   | JReturn(jrv) => jrv
   }
 }
-and c_BuildingLayer__m_onMovement_1__pO = (jp_this, jp_p_trackingEvent) => {
+and c_BuildingLayer__m_onMovement_1__pO__xTrackingEvent = (jp_this, jp_p_trackingEvent) => {
   let this = ref(jp_this)
   let p_trackingEvent = ref(jp_p_trackingEvent)
   let l_trackingEvent = ref(0.0)
@@ -281,7 +281,7 @@ and c_BuildingLayer__m_onMovement_1__pO = (jp_this, jp_p_trackingEvent) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BuildingLayer__m_processBuiltTick_1__pO = (jp_this, jp_p_allBinaryLayerManager) => {
+and c_BuildingLayer__m_processBuiltTick_1__pO__xAllBinaryLayerManager = (jp_this, jp_p_allBinaryLayerManager) => {
   let this = ref(jp_this)
   let p_allBinaryLayerManager = ref(jp_p_allBinaryLayerManager)
   let l_allBinaryLayerManager = ref(0.0)
@@ -345,7 +345,7 @@ and c_BuildingLayer__m_processBuiltTick_1__pO = (jp_this, jp_p_allBinaryLayerMan
         }
       }
     } else {
-      ignore(c_AdvancedRTSGameLayer__m_processBuiltTick_1__hO(this.contents, l_allBinaryLayerManager.contents))
+      ignore(c_AdvancedRTSGameLayer__m_processBuiltTick_1__hO__xAllBinaryLayerManager(this.contents, l_allBinaryLayerManager.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -501,9 +501,9 @@ and c_BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0 = (jp_this) => {
   let l_surroundGeographicMapCellPosition = ref(0.0)
   let l_list = ref(0.0)
   let l_index2 = ref(0.0)
-  let jfirst_N90315 = ref(0.0)
+  let jfirst_N91561 = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N90408 = ref(0.0)
+  let jfirst_N91654 = ref(0.0)
   try {
     l_occupyList := jm_getOccupyingGeographicMapCellPositionList_0(c_BuildingLayer__uget_geographicMapCellPositionAreaBase(this.contents))
     if (jexc.contents != 0.0) {
@@ -526,11 +526,11 @@ and c_BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0 = (jp_this) => {
     l_surroundGeographicMapCellPosition := 0.0
     l_list := 0.0
     l_index2 := ji((jm_size_0(l_occupyList.contents) -. 1.0))
-    jfirst_N90315 := 1.0
-    if !((jfirst_N90315.contents != 0.0)) {
+    jfirst_N91561 := 1.0
+    if !((jfirst_N91561.contents != 0.0)) {
       l_index2 := ji((l_index2.contents -. 1.0))
     }
-    jfirst_N90315 := 0.0
+    jfirst_N91561 := 0.0
     try {
       while !(!((l_index2.contents >= 0.0))) {
           l_pathsList := c_BasicArrayListD__new_0()
@@ -542,35 +542,35 @@ and c_BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0 = (jp_this) => {
             throw(JBreak)
           }
           l_index := ji((jm_size_0(l_surroundList.contents) -. 1.0))
-          jfirst_N90408 := 1.0
-          if !((jfirst_N90408.contents != 0.0)) {
+          jfirst_N91654 := 1.0
+          if !((jfirst_N91654.contents != 0.0)) {
             l_index := ji((l_index.contents -. 1.0))
           }
-          jfirst_N90408 := 0.0
+          jfirst_N91654 := 0.0
           try {
             while !(!((l_index.contents >= 0.0))) {
                 l_surroundGeographicMapCellPosition := jm_get_1__hI(l_surroundList.contents, l_index.contents)
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                if (jm_getEightDirectionFromCellPositionToAdjacentCellPosition_2__hOO(l_geographicMapDirectionUtil.contents, l_surroundGeographicMapCellPosition.contents, l_occupyGeographicMapCellPosition.contents) != l_NO_DIRECTION.contents) {
+                if (jm_getEightDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(l_geographicMapDirectionUtil.contents, l_surroundGeographicMapCellPosition.contents, l_occupyGeographicMapCellPosition.contents) != l_NO_DIRECTION.contents) {
                   l_list := c_BasicArrayListS__new_1(1.0)
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
-                  ignore(jm_add_1__hO(l_list.contents, l_surroundGeographicMapCellPosition.contents))
+                  ignore(jm_add_1__hO__xGeographicMapCellPosition(l_list.contents, l_surroundGeographicMapCellPosition.contents))
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
-                  ignore(jm_add_1__hO(l_pathsList.contents, l_list.contents))
+                  ignore(jm_add_1__hO__xBasicArrayList(l_pathsList.contents, l_list.contents))
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
                 }
-              if !((jfirst_N90408.contents != 0.0)) {
+              if !((jfirst_N91654.contents != 0.0)) {
                 l_index := ji((l_index.contents -. 1.0))
               }
-              jfirst_N90408 := 0.0
+              jfirst_N91654 := 0.0
             }
           } catch {
           | JBreak => ()
@@ -578,14 +578,14 @@ and c_BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_put_2__hOO(c_BuildingLayer__uget_pathsHashtable(this.contents), l_occupyGeographicMapCellPosition.contents, l_pathsList.contents))
+          ignore(jm_put_2__hOO__xGeographicMapCellPosition_BasicArrayList(c_BuildingLayer__uget_pathsHashtable(this.contents), l_occupyGeographicMapCellPosition.contents, l_pathsList.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N90315.contents != 0.0)) {
+        if !((jfirst_N91561.contents != 0.0)) {
           l_index2 := ji((l_index2.contents -. 1.0))
         }
-        jfirst_N90315 := 0.0
+        jfirst_N91561 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -598,14 +598,14 @@ and c_BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BuildingLayer__m_getMoveOutOfBuildAreaPath_1__pO = (jp_this, jp_p_geographicMapCellPosition) => {
+and c_BuildingLayer__m_getMoveOutOfBuildAreaPath_1__pO__xGeographicMapCellPosition = (jp_this, jp_p_geographicMapCellPosition) => {
   let this = ref(jp_this)
   let p_geographicMapCellPosition = ref(jp_p_geographicMapCellPosition)
   let l_geographicMapCellPosition = ref(0.0)
   let l_pathsList = ref(0.0)
   try {
     l_geographicMapCellPosition := p_geographicMapCellPosition.contents
-    l_pathsList := jm_get_1__hO(c_BuildingLayer__uget_pathsHashtable(this.contents), l_geographicMapCellPosition.contents)
+    l_pathsList := jm_get_1__hO__xGeographicMapCellPosition(c_BuildingLayer__uget_pathsHashtable(this.contents), l_geographicMapCellPosition.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -622,22 +622,22 @@ and c_BuildingLayer__m_shouldHandleStartSameAsEnd_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_BuildingLayer__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_BuildingLayer__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
   try {
     l_graphics := p_graphics.contents
     if (jm_isVisible_0(this.contents) != 0.0) {
-      ignore(c_AdvancedRTSGameLayer__m_paint_1__hO(this.contents, l_graphics.contents))
+      ignore(c_AdvancedRTSGameLayer__m_paint_1__hO__xGraphics(this.contents, l_graphics.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_paint_1__hO(c_BuildingLayer__uget_damageFloatersPaintableInterface(this.contents), l_graphics.contents))
+      ignore(jm_paint_1__hO__xGraphics(c_BuildingLayer__uget_damageFloatersPaintableInterface(this.contents), l_graphics.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_paint_1__hO(c_BuildingLayer__uget_healthBar(this.contents), l_graphics.contents))
+      ignore(jm_paint_1__hO__xGraphics(c_BuildingLayer__uget_healthBar(this.contents), l_graphics.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -693,7 +693,7 @@ and c_BuildingLayer__m_addVisibility_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addStationaryCellPositions_1__hO(c_VisibleCellPositionsSingleton__s_getInstance_0(), l_occupyList.contents))
+    ignore(jm_addStationaryCellPositions_1__hO__xBasicArrayList(c_VisibleCellPositionsSingleton__s_getInstance_0(), l_occupyList.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -701,7 +701,7 @@ and c_BuildingLayer__m_addVisibility_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addStationaryCellPositions_1__hO(c_VisibleCellPositionsSingleton__s_getInstance_0(), l_surroundList.contents))
+    ignore(jm_addStationaryCellPositions_1__hO__xBasicArrayList(c_VisibleCellPositionsSingleton__s_getInstance_0(), l_surroundList.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -719,7 +719,7 @@ and c_BuildingLayer__m_removeVisibility_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_removeStationaryCellPositions_1__hO(c_VisibleCellPositionsSingleton__s_getInstance_0(), l_occupyList.contents))
+    ignore(jm_removeStationaryCellPositions_1__hO__xBasicArrayList(c_VisibleCellPositionsSingleton__s_getInstance_0(), l_occupyList.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -727,7 +727,7 @@ and c_BuildingLayer__m_removeVisibility_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_removeStationaryCellPositions_1__hO(c_VisibleCellPositionsSingleton__s_getInstance_0(), l_surroundList.contents))
+    ignore(jm_removeStationaryCellPositions_1__hO__xBasicArrayList(c_VisibleCellPositionsSingleton__s_getInstance_0(), l_surroundList.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

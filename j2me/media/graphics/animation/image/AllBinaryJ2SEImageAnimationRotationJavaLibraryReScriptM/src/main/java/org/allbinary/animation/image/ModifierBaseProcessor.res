@@ -71,7 +71,7 @@ and c_ModifierBaseProcessor__s_getInstance_0 = () => {
     ignore(c_ModifierBaseProcessor__clinit())
     c_ModifierBaseProcessor__sget_instance()
 }
-and c_ModifierBaseProcessor__m_updateColor_5__pOOOIO = (jp_this, jp_p_imageModifierUtil, jp_p_originalImage, jp_p_imageToShow, jp_p_index, jp_p_basicColor) => {
+and c_ModifierBaseProcessor__m_updateColor_5__pOOOIO__xImageModifierUtil_Image_Image_int_BasicColor = (jp_this, jp_p_imageModifierUtil, jp_p_originalImage, jp_p_imageToShow, jp_p_index, jp_p_basicColor) => {
   let this = ref(jp_this)
   let p_imageModifierUtil = ref(jp_p_imageModifierUtil)
   let p_originalImage = ref(jp_p_originalImage)
@@ -90,7 +90,7 @@ and c_ModifierBaseProcessor__m_updateColor_5__pOOOIO = (jp_this, jp_p_imageModif
     l_basicColor := p_basicColor.contents
     0.0
 }
-and c_ModifierBaseProcessor__m_updateAlpha_5__pOOOII = (jp_this, jp_p_imageModifierUtil, jp_p_originalImage, jp_p_imageToShow, jp_p_index, jp_p_alpha) => {
+and c_ModifierBaseProcessor__m_updateAlpha_5__pOOOII__xImageModifierUtil_Image_Image_int_int = (jp_this, jp_p_imageModifierUtil, jp_p_originalImage, jp_p_imageToShow, jp_p_index, jp_p_alpha) => {
   let this = ref(jp_this)
   let p_imageModifierUtil = ref(jp_p_imageModifierUtil)
   let p_originalImage = ref(jp_p_originalImage)

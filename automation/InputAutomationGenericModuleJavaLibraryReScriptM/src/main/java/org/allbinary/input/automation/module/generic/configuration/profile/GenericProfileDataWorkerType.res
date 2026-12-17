@@ -141,14 +141,14 @@ and c_GenericProfileDataWorkerType__m_setName_1__pS = (jp_this, jp_p_name) => {
     ignore(c_GenericProfileDataWorkerType__uset_name(this.contents, l_name.contents))
     0.0
 }
-and c_GenericProfileDataWorkerType__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_GenericProfileDataWorkerType__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
   let l_node = ref(0.0)
   try {
     l_document := p_document.contents
-    l_node := c_ModDomHelper__s_createTextNode_3__hOSS(l_document.contents, c_GenericProfileDataWorkerData__sget_NAME(), c_GenericProfileDataWorkerType__uget_name(this.contents))
+    l_node := c_ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String(l_document.contents, c_GenericProfileDataWorkerData__sget_NAME(), c_GenericProfileDataWorkerType__uget_name(this.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -168,7 +168,7 @@ and c_GenericProfileDataWorkerType__s_getInstance_1__pO = (jp_p_node) => {
   try {
     ignore(c_GenericProfileDataWorkerType__clinit())
     l_node := p_node.contents
-    l_name := c_DomNodeHelper__s_getTextNodeValue_1__hO(l_node.contents)
+    l_name := c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_node.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

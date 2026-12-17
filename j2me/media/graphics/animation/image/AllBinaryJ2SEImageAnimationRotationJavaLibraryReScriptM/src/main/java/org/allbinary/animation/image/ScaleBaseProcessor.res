@@ -71,7 +71,7 @@ and c_ScaleBaseProcessor__s_getInstance_0 = () => {
     ignore(c_ScaleBaseProcessor__clinit())
     c_ScaleBaseProcessor__sget_instance()
 }
-and c_ScaleBaseProcessor__m_update_8__pOAAIDDDD = (jp_this, jp_p_originalImage, jp_p_originalImageArray, jp_p_imageToShowArray, jp_p_index, jp_p_scaleX, jp_p_scaleY, jp_p_maxScaleX, jp_p_maxScaleY) => {
+and c_ScaleBaseProcessor__m_update_8__pOAAIDDDD__xImage_ImageA_ImageA_int_float_float_float_float = (jp_this, jp_p_originalImage, jp_p_originalImageArray, jp_p_imageToShowArray, jp_p_index, jp_p_scaleX, jp_p_scaleY, jp_p_maxScaleX, jp_p_maxScaleY) => {
   let this = ref(jp_this)
   let p_originalImage = ref(jp_p_originalImage)
   let p_originalImageArray = ref(jp_p_originalImageArray)

@@ -101,7 +101,7 @@ and c_QuoteHelper__new_2 = (jp_p_hashMap, jp_p_pageContext) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_QuoteHelper__m_emailUser_1__pO = (jp_this, jp_p_quoteRequest) => {
+and c_QuoteHelper__m_emailUser_1__pO__xQuoteRequest = (jp_this, jp_p_quoteRequest) => {
   let this = ref(jp_this)
   let p_quoteRequest = ref(jp_p_quoteRequest)
   let l_quoteRequest = ref(0.0)
@@ -160,7 +160,7 @@ and c_QuoteHelper__m_emailUser_1__pO = (jp_this, jp_p_quoteRequest) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_QuoteHelper__m_emailAdmins_1__pO = (jp_this, jp_p_quoteRequest) => {
+and c_QuoteHelper__m_emailAdmins_1__pO__xQuoteRequest = (jp_this, jp_p_quoteRequest) => {
   let this = ref(jp_this)
   let p_quoteRequest = ref(jp_p_quoteRequest)
   let l_quoteRequest = ref(0.0)
@@ -267,7 +267,7 @@ and c_QuoteHelper__m_email_0 = (jp_this) => {
   let l_id = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N79497 = ref(0.0)
+  let jfirst_N79599 = ref(0.0)
   let l_nextId = ref(0.0)
   let l_quoteRequest = ref(0.0)
   let l_e = ref(0.0)
@@ -289,11 +289,11 @@ and c_QuoteHelper__m_email_0 = (jp_this) => {
             throw(JBreak)
           }
           l_index := 0.0
-          jfirst_N79497 := 1.0
-          if !((jfirst_N79497.contents != 0.0)) {
+          jfirst_N79599 := 1.0
+          if !((jfirst_N79599.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N79497 := 0.0
+          jfirst_N79599 := 0.0
           try {
             while !(!((l_index.contents < l_size.contents))) {
                 l_nextId := jm_intValue_0((jm_get_1__hI(l_vector.contents, l_index.contents)))
@@ -303,10 +303,10 @@ and c_QuoteHelper__m_email_0 = (jp_this) => {
                 if (l_id.contents < l_nextId.contents) {
                   l_id := l_nextId.contents
                 }
-              if !((jfirst_N79497.contents != 0.0)) {
+              if !((jfirst_N79599.contents != 0.0)) {
                 l_index := ji((l_index.contents +. 1.0))
               }
-              jfirst_N79497 := 0.0
+              jfirst_N79599 := 0.0
             }
           } catch {
           | JBreak => ()
@@ -319,11 +319,11 @@ and c_QuoteHelper__m_email_0 = (jp_this) => {
             throw(JBreak)
           }
           if (l_quoteRequest.contents != 0.0) {
-            ignore(jm_emailUser_1__hO(this.contents, l_quoteRequest.contents))
+            ignore(jm_emailUser_1__hO__xQuoteRequest(this.contents, l_quoteRequest.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_emailAdmins_1__hO(this.contents, l_quoteRequest.contents))
+            ignore(jm_emailAdmins_1__hO__xQuoteRequest(this.contents, l_quoteRequest.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }

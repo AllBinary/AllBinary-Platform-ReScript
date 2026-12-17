@@ -56,7 +56,7 @@ and c_CollidableAlwaysPickupNeverCollideBehavior__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CollidableAlwaysPickupNeverCollideBehavior__m_getCollisionTypeWith_1__pO = (jp_this, jp_p_layerInterface) => {
+and c_CollidableAlwaysPickupNeverCollideBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer = (jp_this, jp_p_layerInterface) => {
   let this = ref(jp_this)
   let p_layerInterface = ref(jp_p_layerInterface)
   let l_layerInterface = ref(0.0)

@@ -142,7 +142,7 @@ and c_AllBinaryHTMLImageRotationAnimationFactory__m_getInstance_1__pI = (jp_this
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_copyOfScaledImage := jm_createImage_1__hO(c_ImageCopyUtil__s_getInstance_0(), l_scaledImage.contents)
+    l_copyOfScaledImage := jm_createImage_1__hO__xImage(c_ImageCopyUtil__s_getInstance_0(), l_scaledImage.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

@@ -62,13 +62,13 @@ and c_GameCanvasNonBotPaintable__new_1 = (jp_p_gameCanvas) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GameCanvasNonBotPaintable__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_GameCanvasNonBotPaintable__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
   try {
     l_graphics := p_graphics.contents
-    ignore(jm_nonBotPaint_1__hO(c_GameCanvasNonBotPaintable__uget_gameCanvas(this.contents), l_graphics.contents))
+    ignore(jm_nonBotPaint_1__hO__xGraphics(c_GameCanvasNonBotPaintable__uget_gameCanvas(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

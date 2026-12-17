@@ -66,13 +66,13 @@ and c_DemoGameMidletEvent__new_2 = (jp_p_anyType, jp_p_demoGameMidletState) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_DemoGameMidletEvent__m_init_1__pO = (jp_this, jp_p_anyType) => {
+and c_DemoGameMidletEvent__m_init_1__pO__xAny = (jp_this, jp_p_anyType) => {
   let this = ref(jp_this)
   let p_anyType = ref(jp_p_anyType)
   let l_anyType = ref(0.0)
   try {
     l_anyType := p_anyType.contents
-    ignore(jm_setSource_1__hO(this.contents, l_anyType.contents))
+    ignore(jm_setSource_1__hO__xAny(this.contents, l_anyType.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -81,7 +81,7 @@ and c_DemoGameMidletEvent__m_init_1__pO = (jp_this, jp_p_anyType) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_DemoGameMidletEvent__m_setDemoGameMidletState_1__pO = (jp_this, jp_p_demoGameMidletState) => {
+and c_DemoGameMidletEvent__m_setDemoGameMidletState_1__pO__xDemoGameMidletState = (jp_this, jp_p_demoGameMidletState) => {
   let this = ref(jp_this)
   let p_demoGameMidletState = ref(jp_p_demoGameMidletState)
   let l_demoGameMidletState = ref(0.0)

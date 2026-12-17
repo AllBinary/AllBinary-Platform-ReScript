@@ -78,7 +78,7 @@ and c_AbTransformer__m_getTransformInfoInterface_0 = (jp_this) => {
   let this = ref(jp_this)
     c_AbTransformer__uget_transformInfoInterface(this.contents)
 }
-and c_AbTransformer__m_setInputStream_1__pO = (jp_this, jp_p_inputStream) => {
+and c_AbTransformer__m_setInputStream_1__pO__xInputStream = (jp_this, jp_p_inputStream) => {
   let this = ref(jp_this)
   let p_inputStream = ref(jp_p_inputStream)
   let l_inputStream = ref(0.0)
@@ -86,7 +86,7 @@ and c_AbTransformer__m_setInputStream_1__pO = (jp_this, jp_p_inputStream) => {
     ignore(c_AbTransformer__uset_inputStream(this.contents, l_inputStream.contents))
     0.0
 }
-and c_AbTransformer__m_setURIResolver_1__pO = (jp_this, jp_p_uriResolver) => {
+and c_AbTransformer__m_setURIResolver_1__pO__xURIResolver = (jp_this, jp_p_uriResolver) => {
   let this = ref(jp_this)
   let p_uriResolver = ref(jp_p_uriResolver)
   let l_uriResolver = ref(0.0)

@@ -110,7 +110,7 @@ and c_RaceTrackAdjacentDropCellPositionGenerator__m_getFirstNonRoadAdjacentCellP
   let l_geographicMapCellPosition = ref(0.0)
   let l_raceTrackGeographicMapCellType = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N75470 = ref(0.0)
+  let jfirst_N75528 = ref(0.0)
   try {
     l_column := p_column.contents
     l_row := p_row.contents
@@ -143,23 +143,23 @@ and c_RaceTrackAdjacentDropCellPositionGenerator__m_getFirstNonRoadAdjacentCellP
     l_geographicMapCellPosition := 0.0
     l_raceTrackGeographicMapCellType := 0.0
     l_index := jr_alen(c_RaceTrackAdjacentDropCellPositionGenerator__uget_surroundingCellPositions(this.contents))
-    jfirst_N75470 := 1.0
-    jfirst_N75470 := 0.0
+    jfirst_N75528 := 1.0
+    jfirst_N75528 := 0.0
     try {
       while !(!((jr_predec(l_index) >= 0.0))) {
           l_geographicMapCellPosition := jr_aget(c_RaceTrackAdjacentDropCellPositionGenerator__uget_surroundingCellPositions(this.contents), l_index.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_raceTrackGeographicMapCellType := jm_getCellTypeAt_1__hO(c_RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMap(this.contents), l_geographicMapCellPosition.contents)
+          l_raceTrackGeographicMapCellType := jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(c_RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMap(this.contents), l_geographicMapCellPosition.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          if (jnot(jm_isPath_1__hO(l_raceTrackGeographicMapCellTypeFactory.contents, l_raceTrackGeographicMapCellType.contents)) != 0.0) {
+          if (jnot(jm_isPath_1__hO__xRaceTrackGeographicMapCellType(l_raceTrackGeographicMapCellTypeFactory.contents, l_raceTrackGeographicMapCellType.contents)) != 0.0) {
             l_nonRoadGeographicMapCellPosition := l_geographicMapCellPosition.contents
             throw(JBreak)
           }
-        jfirst_N75470 := 0.0
+        jfirst_N75528 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -172,7 +172,7 @@ and c_RaceTrackAdjacentDropCellPositionGenerator__m_getFirstNonRoadAdjacentCellP
   | JReturn(jrv) => jrv
   }
 }
-and c_RaceTrackAdjacentDropCellPositionGenerator__m_update_2__pOO = (jp_this, jp_p_allBinaryGameLayerManager, jp_p_geographicMapInterface) => {
+and c_RaceTrackAdjacentDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap = (jp_this, jp_p_allBinaryGameLayerManager, jp_p_geographicMapInterface) => {
   let this = ref(jp_this)
   let p_allBinaryGameLayerManager = ref(jp_p_allBinaryGameLayerManager)
   let p_geographicMapInterface = ref(jp_p_geographicMapInterface)
@@ -185,7 +185,7 @@ and c_RaceTrackAdjacentDropCellPositionGenerator__m_update_2__pOO = (jp_this, jp
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_RaceTrackDropCellPositionGenerator__m_update_2__hOO(this.contents, l_allBinaryGameLayerManager.contents, l_geographicMapInterface.contents))
+    ignore(c_RaceTrackDropCellPositionGenerator__m_update_2__hOO__xAllBinaryGameLayerManager_BasicGeographicMap(this.contents, l_allBinaryGameLayerManager.contents, l_geographicMapInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -194,7 +194,7 @@ and c_RaceTrackAdjacentDropCellPositionGenerator__m_update_2__pOO = (jp_this, jp
   | JReturn(jrv) => jrv
   }
 }
-and c_RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI = (jp_this, jp_p_allBinaryLayerManager, jp_p_index) => {
+and c_RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_int = (jp_this, jp_p_allBinaryLayerManager, jp_p_index) => {
   let this = ref(jp_this)
   let p_allBinaryLayerManager = ref(jp_p_allBinaryLayerManager)
   let p_index = ref(jp_p_index)
@@ -214,7 +214,7 @@ and c_RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI = (jp_this, jp_p
   let l_list = ref(0.0)
   let l_geographicMapCellType = ref(0.0)
   let l_index2 = ref(0.0)
-  let jfirst_N77226 = ref(0.0)
+  let jfirst_N77284 = ref(0.0)
   try {
     l_allBinaryLayerManager := p_allBinaryLayerManager.contents
     l_index := p_index.contents
@@ -233,8 +233,8 @@ and c_RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI = (jp_this, jp_p
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      if (jnot(jm_isCellPositionWithDrop_1__hO(l_dropCellPositionHistory.contents, l_geographicMapCellPosition.contents)) != 0.0) {
-        l_direction := jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO(c_RaceTrackAdjacentDropCellPositionGenerator__uget_geographicMapDirectionUtil(this.contents), l_randomGeographicMapCellPosition.contents, l_geographicMapCellPosition.contents)
+      if (jnot(jm_isCellPositionWithDrop_1__hO__xGeographicMapCellPosition(l_dropCellPositionHistory.contents, l_geographicMapCellPosition.contents)) != 0.0) {
+        l_direction := jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(c_RaceTrackAdjacentDropCellPositionGenerator__uget_geographicMapDirectionUtil(this.contents), l_randomGeographicMapCellPosition.contents, l_geographicMapCellPosition.contents)
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
@@ -250,7 +250,7 @@ and c_RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI = (jp_this, jp_p
             throw(JReturn(0.0))
           }
         }
-        ignore(jm_put_2__hSO(c_RaceTrackAdjacentDropCellPositionGenerator__uget_hashtable(this.contents), jgetf_NAME(c_DirectionFactory__s_getInstance_0()), l_direction.contents))
+        ignore(jm_put_2__hSO__xString_Direction(c_RaceTrackAdjacentDropCellPositionGenerator__uget_hashtable(this.contents), jgetf_NAME(c_DirectionFactory__s_getInstance_0()), l_direction.contents))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
@@ -270,32 +270,32 @@ and c_RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI = (jp_this, jp_p
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
-        l_layerInterface := jm_getNextInstance_4__hOIII(jm_getRandomInstance_0(c_RaceTrackAdjacentDropLayerFactory__s_getInstance_0()), c_RaceTrackAdjacentDropCellPositionGenerator__uget_hashtable(this.contents), l_x.contents, l_y.contents, l_z.contents)
+        l_layerInterface := jm_getNextInstance_4__hOIII__xABHashtable_int_int_int(jm_getRandomInstance_0(c_RaceTrackAdjacentDropLayerFactory__s_getInstance_0()), c_RaceTrackAdjacentDropCellPositionGenerator__uget_hashtable(this.contents), l_x.contents, l_y.contents, l_z.contents)
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
         l_baseRaceTrackGeographicMap := c_RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMap(this.contents)
-        l_list := jm_getAll_4__hOOOO(c_RaceTrackAdjacentDropCellPositionGenerator__uget_layerCoveringCellPositionsUtil(this.contents), l_baseRaceTrackGeographicMap.contents, l_randomGeographicMapCellPosition.contents, l_layerInterface.contents, c_BasicArrayListD__new_0())
+        l_list := jm_getAll_4__hOOOO__xBaseRaceTrackGeographicMap_GeographicMapCellPosition_AllBinaryLayer_BasicArrayListD(c_RaceTrackAdjacentDropCellPositionGenerator__uget_layerCoveringCellPositionsUtil(this.contents), l_baseRaceTrackGeographicMap.contents, l_randomGeographicMapCellPosition.contents, l_layerInterface.contents, c_BasicArrayListD__new_0())
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
-        if (jm_anyCellPositionWithDrop_1__hO(l_dropCellPositionHistory.contents, l_list.contents) != 0.0) {
+        if (jm_anyCellPositionWithDrop_1__hO__xBasicArrayList(l_dropCellPositionHistory.contents, l_list.contents) != 0.0) {
           throw(JReturn(0.0))
         }
         l_geographicMapCellType := 0.0
         l_index2 := jm_size_0(l_list.contents)
-        jfirst_N77226 := 1.0
-        jfirst_N77226 := 0.0
+        jfirst_N77284 := 1.0
+        jfirst_N77284 := 0.0
         try {
           while !(!((jr_predec(l_index2) >= 0.0))) {
-              l_geographicMapCellType := jm_getCellTypeAt_1__hO(c_RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMap(this.contents), jm_get_1__hI(l_list.contents, l_index2.contents))
+              l_geographicMapCellType := jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(c_RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMap(this.contents), jm_get_1__hI(l_list.contents, l_index2.contents))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
-              if (jm_isPath_1__hO(c_RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMapCellTypeFactory(this.contents), l_geographicMapCellType.contents) != 0.0) {
+              if (jm_isPath_1__hO__xGeographicMapCellType(c_RaceTrackAdjacentDropCellPositionGenerator__uget_raceTrackGeographicMapCellTypeFactory(this.contents), l_geographicMapCellType.contents) != 0.0) {
                 throw(JReturn(0.0))
               }
-            jfirst_N77226 := 0.0
+            jfirst_N77284 := 0.0
           }
         } catch {
         | JBreak => ()
@@ -303,7 +303,7 @@ and c_RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI = (jp_this, jp_p
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
-        ignore(jm_addAll_2__hOO(l_dropCellPositionHistory.contents, l_list.contents, l_layerInterface.contents))
+        ignore(jm_addAll_2__hOO__xBasicArrayList_AllBinaryLayer(l_dropCellPositionHistory.contents, l_list.contents, l_layerInterface.contents))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }

@@ -77,7 +77,7 @@ and c_CustomizersView__new_1 = (jp_p_transformInfoInterface) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CustomizersView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_CustomizersView__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -85,10 +85,10 @@ and c_CustomizersView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
   let l_unsortedCustomizerViewVector = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N73153 = ref(0.0)
+  let jfirst_N74451 = ref(0.0)
   let l_viewName = ref(0.0)
   let l_objectArray = ref(0.0)
-  let jfirst_N73675 = ref(0.0)
+  let jfirst_N74973 = ref(0.0)
   let l_viewNameNode = ref(0.0)
   let l_e = ref(0.0)
   try {
@@ -105,11 +105,11 @@ and c_CustomizersView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
             throw(JBreak)
           }
           l_index := 0.0
-          jfirst_N73153 := 1.0
-          if !((jfirst_N73153.contents != 0.0)) {
+          jfirst_N74451 := 1.0
+          if !((jfirst_N74451.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N73153 := 0.0
+          jfirst_N74451 := 0.0
           try {
             while !(!((l_index.contents < l_size.contents))) {
                 l_viewName := jm_get_1__hI(c_CustomizersView__uget_customizersVector(this.contents), l_index.contents)
@@ -122,10 +122,10 @@ and c_CustomizersView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
                     throw(JBreak)
                   }
                 }
-              if !((jfirst_N73153.contents != 0.0)) {
+              if !((jfirst_N74451.contents != 0.0)) {
                 l_index := ji((l_index.contents +. 1.0))
               }
-              jfirst_N73153 := 0.0
+              jfirst_N74451 := 0.0
             }
           } catch {
           | JBreak => ()
@@ -137,34 +137,34 @@ and c_CustomizersView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(c_Arrays__s_sort_2__hAO(l_objectArray.contents, c_StringComparator__new_0()))
+          ignore(c_Arrays__s_sort_2__hAO__xAnyA_StringComparator(l_objectArray.contents, c_StringComparator__new_0()))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
           l_index := 0.0
-          jfirst_N73675 := 1.0
-          if !((jfirst_N73675.contents != 0.0)) {
+          jfirst_N74973 := 1.0
+          if !((jfirst_N74973.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N73675 := 0.0
+          jfirst_N74973 := 0.0
           try {
             while !(!((l_index.contents < jr_alen(l_objectArray.contents)))) {
                 l_viewName := jr_aget(l_objectArray.contents, l_index.contents)
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                l_viewNameNode := c_ModDomHelper__s_createNameValueNodes_4__hOSSS(l_document.contents, c_TransformTemplateCustomizerData__sget_NAME(), l_viewName.contents, jm_getPageNameHack_2__hSS(c_TransformTemplateCustomizerUtil__s_getInstance_0(), l_viewName.contents, jm_getStoreName_0(jm_getWeblisketSession_0(this.contents))))
+                l_viewNameNode := c_ModDomHelper__s_createNameValueNodes_4__hOSSS__xDocument_String_String_String(l_document.contents, c_TransformTemplateCustomizerData__sget_NAME(), l_viewName.contents, jm_getPageNameHack_2__hSS(c_TransformTemplateCustomizerUtil__s_getInstance_0(), l_viewName.contents, jm_getStoreName_0(jm_getWeblisketSession_0(this.contents))))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                ignore(jm_appendChild_1__hO(l_node.contents, l_viewNameNode.contents))
+                ignore(jm_appendChild_1__hO__xNode(l_node.contents, l_viewNameNode.contents))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-              if !((jfirst_N73675.contents != 0.0)) {
+              if !((jfirst_N74973.contents != 0.0)) {
                 l_index := ji((l_index.contents +. 1.0))
               }
-              jfirst_N73675 := 0.0
+              jfirst_N74973 := 0.0
             }
           } catch {
           | JBreak => ()
@@ -202,7 +202,7 @@ and c_CustomizersView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
 and c_CustomizersView__m_addDomNodeInterfaces_0 = (jp_this) => {
   let this = ref(jp_this)
   try {
-    ignore(jm_addDomNodeInterface_1__hO(this.contents, this.contents))
+    ignore(jm_addDomNodeInterface_1__hO__xDomNodeInterface(this.contents, this.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

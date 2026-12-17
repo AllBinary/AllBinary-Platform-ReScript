@@ -84,32 +84,17 @@ and c_MusicThreadPool__new_3 = (jp_p_poolName, jp_p_numThreads, jp_p_priority) =
   | JReturn(jrv) => jrv
   }
 }
-and c_MusicThreadPool__m_runTask_1__pO = (jp_this, jp_p_task) => {
+and c_MusicThreadPool__m_runTask_1__pO__xRunnable = (jp_this, jp_p_task) => {
   let this = ref(jp_this)
   let p_task = ref(jp_p_task)
   let l_task = ref(0.0)
   try {
     l_task := p_task.contents
-    ignore(jm_putF_3__hSOS(c_MusicThreadPool__uget_logUtil(this.contents), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(c_StringMaker__new_0(), jm_toString_1__hO(c_StringUtil__s_getInstance_0(), l_task.contents)), c_System__s_currentTimeMillis_0())), this.contents, jgetf_ADD_TASK(c_MusicThreadPool__uget_threadPoolStrings(this.contents))))
+    ignore(jm_putF_3__hSOS(c_MusicThreadPool__uget_logUtil(this.contents), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(c_StringMaker__new_0(), jm_toString_1__hO__xRunnable(c_StringUtil__s_getInstance_0(), l_task.contents)), c_System__s_currentTimeMillis_0())), this.contents, jgetf_ADD_TASK(c_MusicThreadPool__uget_threadPoolStrings(this.contents))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_ThreadPool__m_runTask_1__hO(this.contents, l_task.contents))
-    if (jexc.contents != 0.0) {
-      throw(JReturn(0.0))
-    }
-    0.0
-  } catch {
-  | JReturn(jrv) => jrv
-  }
-}
-and c_MusicThreadPool__m_startTask_1__pO = (jp_this, jp_p_task) => {
-  let this = ref(jp_this)
-  let p_task = ref(jp_p_task)
-  let l_task = ref(0.0)
-  try {
-    l_task := p_task.contents
-    ignore(jm_putF_3__hSOS(c_MusicThreadPool__uget_logUtil(this.contents), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jgetf_START_TASK(c_MusicThreadPool__uget_threadPoolStrings(this.contents))), jm_toString_1__hO(c_StringUtil__s_getInstance_0(), l_task.contents)), c_System__s_currentTimeMillis_0())), this.contents, jgetf_RUN(c_MusicThreadPool__uget_commonStrings(this.contents))))
+    ignore(c_ThreadPool__m_runTask_1__hO__xRunnable(this.contents, l_task.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -118,13 +103,28 @@ and c_MusicThreadPool__m_startTask_1__pO = (jp_this, jp_p_task) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MusicThreadPool__m_completedTask_1__pO = (jp_this, jp_p_task) => {
+and c_MusicThreadPool__m_startTask_1__pO__xRunnable = (jp_this, jp_p_task) => {
   let this = ref(jp_this)
   let p_task = ref(jp_p_task)
   let l_task = ref(0.0)
   try {
     l_task := p_task.contents
-    ignore(jm_putF_3__hSOS(c_MusicThreadPool__uget_logUtil(this.contents), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jgetf_COMPLETE_TASK(c_MusicThreadPool__uget_threadPoolStrings(this.contents))), jm_toString_1__hO(c_StringUtil__s_getInstance_0(), l_task.contents)), c_System__s_currentTimeMillis_0())), this.contents, jgetf_RUN(c_MusicThreadPool__uget_commonStrings(this.contents))))
+    ignore(jm_putF_3__hSOS(c_MusicThreadPool__uget_logUtil(this.contents), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jgetf_START_TASK(c_MusicThreadPool__uget_threadPoolStrings(this.contents))), jm_toString_1__hO__xRunnable(c_StringUtil__s_getInstance_0(), l_task.contents)), c_System__s_currentTimeMillis_0())), this.contents, jgetf_RUN(c_MusicThreadPool__uget_commonStrings(this.contents))))
+    if (jexc.contents != 0.0) {
+      throw(JReturn(0.0))
+    }
+    0.0
+  } catch {
+  | JReturn(jrv) => jrv
+  }
+}
+and c_MusicThreadPool__m_completedTask_1__pO__xRunnable = (jp_this, jp_p_task) => {
+  let this = ref(jp_this)
+  let p_task = ref(jp_p_task)
+  let l_task = ref(0.0)
+  try {
+    l_task := p_task.contents
+    ignore(jm_putF_3__hSOS(c_MusicThreadPool__uget_logUtil(this.contents), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jgetf_COMPLETE_TASK(c_MusicThreadPool__uget_threadPoolStrings(this.contents))), jm_toString_1__hO__xRunnable(c_StringUtil__s_getInstance_0(), l_task.contents)), c_System__s_currentTimeMillis_0())), this.contents, jgetf_RUN(c_MusicThreadPool__uget_commonStrings(this.contents))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

@@ -93,7 +93,7 @@ and c_AddValidationStoreFrontView__m_isValid_0 = (jp_this) => {
           if (c_StoreFrontFactory__s_getInstance_1__hS(jm_getName_0(c_AddValidationStoreFrontView__uget_newStoreFrontInterface(this.contents))) != 0.0) {
             l_valid := 0.0
           }
-          if (jm_isFile_0(c_AbFile__s_createAbFileFromAbPath_1__hO(c_AbPath__new_2(jm_getStoreViewsPath_0(this.contents), jgetf_EMPTY_STRING(c_StringUtil__s_getInstance_0())))) != 0.0) {
+          if (jm_isFile_0(c_AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(c_AbPath__new_2(jm_getStoreViewsPath_0(this.contents), jgetf_EMPTY_STRING(c_StringUtil__s_getInstance_0())))) != 0.0) {
             l_valid := 0.0
           }
           throw(JReturn(l_valid.contents))
@@ -167,7 +167,7 @@ and c_AddValidationStoreFrontView__m_validationInfo_0 = (jp_this) => {
               throw(JBreak)
             }
           }
-          if (jm_isFile_0(c_AbFile__s_createAbFileFromAbPath_1__hO(c_AbPath__new_2(jm_getStoreViewsPath_0(this.contents), jgetf_EMPTY_STRING(c_StringUtil__s_getInstance_0())))) != 0.0) {
+          if (jm_isFile_0(c_AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(c_AbPath__new_2(jm_getStoreViewsPath_0(this.contents), jgetf_EMPTY_STRING(c_StringUtil__s_getInstance_0())))) != 0.0) {
             ignore(jm_append_1__hS(l_stringBuffer.contents, jr_str(jr_lit("jls_ca4629d6ce1d9591"))))
             if (jexc.contents != 0.0) {
               throw(JBreak)
@@ -204,7 +204,7 @@ and c_AddValidationStoreFrontView__m_toValidationInfoDoc_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_AddValidationStoreFrontView__m_toValidationInfoNode_1__pO = (jp_this, jp_p_document) => {
+and c_AddValidationStoreFrontView__m_toValidationInfoNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)

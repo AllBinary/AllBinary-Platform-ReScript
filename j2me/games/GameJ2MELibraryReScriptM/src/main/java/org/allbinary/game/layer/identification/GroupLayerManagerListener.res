@@ -94,7 +94,7 @@ and c_GroupLayerManagerListener__m_clear_0 = (jp_this) => {
   let l_groupList = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N71357 = ref(0.0)
+  let jfirst_N72567 = ref(0.0)
   try {
     l_groupList := 0.0
     l_size := jm_size_0(c_GroupLayerManagerListener__uget_list(this.contents))
@@ -102,11 +102,11 @@ and c_GroupLayerManagerListener__m_clear_0 = (jp_this) => {
       throw(JReturn(0.0))
     }
     l_index := ji((l_size.contents -. 1.0))
-    jfirst_N71357 := 1.0
-    if !((jfirst_N71357.contents != 0.0)) {
+    jfirst_N72567 := 1.0
+    if !((jfirst_N72567.contents != 0.0)) {
       l_index := ji((l_index.contents -. 1.0))
     }
-    jfirst_N71357 := 0.0
+    jfirst_N72567 := 0.0
     try {
       while !(!((l_index.contents >= 0.0))) {
           l_groupList := jr_aget(jgetf_objectArray(c_GroupLayerManagerListener__uget_list(this.contents)), l_index.contents)
@@ -117,10 +117,10 @@ and c_GroupLayerManagerListener__m_clear_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N71357.contents != 0.0)) {
+        if !((jfirst_N72567.contents != 0.0)) {
           l_index := ji((l_index.contents -. 1.0))
         }
-        jfirst_N71357 := 0.0
+        jfirst_N72567 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -133,7 +133,7 @@ and c_GroupLayerManagerListener__m_clear_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GroupLayerManagerListener__m_getGroupSizeFromInterface_1__pO = (jp_this, jp_p_groupInterfaceCompositeInterface) => {
+and c_GroupLayerManagerListener__m_getGroupSizeFromInterface_1__pO__xGroupInterfaceCompositeInterface = (jp_this, jp_p_groupInterfaceCompositeInterface) => {
   let this = ref(jp_this)
   let p_groupInterfaceCompositeInterface = ref(jp_p_groupInterfaceCompositeInterface)
   let l_groupInterfaceCompositeInterface = ref(0.0)
@@ -149,7 +149,7 @@ and c_GroupLayerManagerListener__m_getGroupSizeFromInterface_1__pO = (jp_this, j
   | JReturn(jrv) => jrv
   }
 }
-and c_GroupLayerManagerListener__m_getGroupSize_1__pO = (jp_this, jp_p_groupInterface) => {
+and c_GroupLayerManagerListener__m_getGroupSize_1__pO__xGroup = (jp_this, jp_p_groupInterface) => {
   let this = ref(jp_this)
   let p_groupInterface = ref(jp_p_groupInterface)
   let l_groupInterface = ref(0.0)
@@ -165,7 +165,7 @@ and c_GroupLayerManagerListener__m_getGroupSize_1__pO = (jp_this, jp_p_groupInte
   | JReturn(jrv) => jrv
   }
 }
-and c_GroupLayerManagerListener__m_getList_1__pO = (jp_this, jp_p_groupInterface) => {
+and c_GroupLayerManagerListener__m_getList_1__pO__xGroup = (jp_this, jp_p_groupInterface) => {
   let this = ref(jp_this)
   let p_groupInterface = ref(jp_p_groupInterface)
   let l_groupInterface = ref(0.0)
@@ -218,14 +218,14 @@ and c_GroupLayerManagerListener__m_getGroupSizeById_1__pI = (jp_this, jp_p_group
   | JReturn(jrv) => jrv
   }
 }
-and c_GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO = (jp_this, jp_p_groupInterface) => {
+and c_GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO__xGroup = (jp_this, jp_p_groupInterface) => {
   let this = ref(jp_this)
   let p_groupInterface = ref(jp_p_groupInterface)
   let l_groupInterface = ref(0.0)
   let l_id = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N72390 = ref(0.0)
+  let jfirst_N73600 = ref(0.0)
   let l_groupSize = ref(0.0)
   try {
     l_groupInterface := p_groupInterface.contents
@@ -238,11 +238,11 @@ and c_GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO = (jp_this, jp_p
       throw(JReturn(0.0))
     }
     l_index := ji((l_size.contents -. 1.0))
-    jfirst_N72390 := 1.0
-    if !((jfirst_N72390.contents != 0.0)) {
+    jfirst_N73600 := 1.0
+    if !((jfirst_N73600.contents != 0.0)) {
       l_index := ji((l_index.contents -. 1.0))
     }
-    jfirst_N72390 := 0.0
+    jfirst_N73600 := 0.0
     try {
       while !(!((l_index.contents >= 0.0))) {
           if (l_id.contents != l_index.contents) {
@@ -258,10 +258,10 @@ and c_GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO = (jp_this, jp_p
               throw(JReturn(0.0))
             }
           }
-        if !((jfirst_N72390.contents != 0.0)) {
+        if !((jfirst_N73600.contents != 0.0)) {
           l_index := ji((l_index.contents -. 1.0))
         }
-        jfirst_N72390 := 0.0
+        jfirst_N73600 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -274,7 +274,7 @@ and c_GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO = (jp_this, jp_p
   | JReturn(jrv) => jrv
   }
 }
-and c_GroupLayerManagerListener__m_isIdInList_2__pIO = (jp_this, jp_p_id, jp_p_excludeGroupList) => {
+and c_GroupLayerManagerListener__m_isIdInList_2__pIO__xint_BasicArrayList = (jp_this, jp_p_id, jp_p_excludeGroupList) => {
   let this = ref(jp_this)
   let p_id = ref(jp_p_id)
   let p_excludeGroupList = ref(jp_p_excludeGroupList)
@@ -285,10 +285,10 @@ and c_GroupLayerManagerListener__m_isIdInList_2__pIO = (jp_this, jp_p_id, jp_p_e
   let l_groupInterface = ref(0.0)
   let l_groupId = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N72862 = ref(0.0)
+  let jfirst_N74072 = ref(0.0)
   let l_size2 = ref(0.0)
   let l_index2 = ref(0.0)
-  let jfirst_N72978 = ref(0.0)
+  let jfirst_N74188 = ref(0.0)
   try {
     l_id := p_id.contents
     l_excludeGroupList := p_excludeGroupList.contents
@@ -300,11 +300,11 @@ and c_GroupLayerManagerListener__m_isIdInList_2__pIO = (jp_this, jp_p_id, jp_p_e
     l_groupInterface := 0.0
     l_groupId := 0.0
     l_index := ji((l_size.contents -. 1.0))
-    jfirst_N72862 := 1.0
-    if !((jfirst_N72862.contents != 0.0)) {
+    jfirst_N74072 := 1.0
+    if !((jfirst_N74072.contents != 0.0)) {
       l_index := ji((l_index.contents -. 1.0))
     }
-    jfirst_N72862 := 0.0
+    jfirst_N74072 := 0.0
     try {
       while !(!((l_index.contents >= 0.0))) {
           l_groupInterfaceArray := jr_aget(jgetf_objectArray(l_excludeGroupList.contents), l_index.contents)
@@ -313,11 +313,11 @@ and c_GroupLayerManagerListener__m_isIdInList_2__pIO = (jp_this, jp_p_id, jp_p_e
           }
           l_size2 := jr_alen(l_groupInterfaceArray.contents)
           l_index2 := 0.0
-          jfirst_N72978 := 1.0
-          if !((jfirst_N72978.contents != 0.0)) {
+          jfirst_N74188 := 1.0
+          if !((jfirst_N74188.contents != 0.0)) {
             l_index2 := ji((l_index2.contents +. 1.0))
           }
-          jfirst_N72978 := 0.0
+          jfirst_N74188 := 0.0
           try {
             while !(!((l_index2.contents < l_size2.contents))) {
                 l_groupInterface := jr_aget(l_groupInterfaceArray.contents, l_index2.contents)
@@ -331,10 +331,10 @@ and c_GroupLayerManagerListener__m_isIdInList_2__pIO = (jp_this, jp_p_id, jp_p_e
                 if (l_groupId.contents == l_id.contents) {
                   throw(JReturn(1.0))
                 }
-              if !((jfirst_N72978.contents != 0.0)) {
+              if !((jfirst_N74188.contents != 0.0)) {
                 l_index2 := ji((l_index2.contents +. 1.0))
               }
-              jfirst_N72978 := 0.0
+              jfirst_N74188 := 0.0
             }
           } catch {
           | JBreak => ()
@@ -342,10 +342,10 @@ and c_GroupLayerManagerListener__m_isIdInList_2__pIO = (jp_this, jp_p_id, jp_p_e
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N72862.contents != 0.0)) {
+        if !((jfirst_N74072.contents != 0.0)) {
           l_index := ji((l_index.contents -. 1.0))
         }
-        jfirst_N72862 := 0.0
+        jfirst_N74072 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -358,7 +358,7 @@ and c_GroupLayerManagerListener__m_isIdInList_2__pIO = (jp_this, jp_p_id, jp_p_e
   | JReturn(jrv) => jrv
   }
 }
-and c_GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI = (jp_this, jp_p_excludeGroupList, jp_p_maxSize) => {
+and c_GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI__xBasicArrayList_int = (jp_this, jp_p_excludeGroupList, jp_p_maxSize) => {
   let this = ref(jp_this)
   let p_excludeGroupList = ref(jp_p_excludeGroupList)
   let p_maxSize = ref(jp_p_maxSize)
@@ -366,7 +366,7 @@ and c_GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI = (jp_this, 
   let l_maxSize = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N73379 = ref(0.0)
+  let jfirst_N74589 = ref(0.0)
   let l_groupSize = ref(0.0)
   try {
     l_excludeGroupList := p_excludeGroupList.contents
@@ -376,14 +376,14 @@ and c_GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI = (jp_this, 
       throw(JReturn(0.0))
     }
     l_index := ji((l_size.contents -. 1.0))
-    jfirst_N73379 := 1.0
-    if !((jfirst_N73379.contents != 0.0)) {
+    jfirst_N74589 := 1.0
+    if !((jfirst_N74589.contents != 0.0)) {
       l_index := ji((l_index.contents -. 1.0))
     }
-    jfirst_N73379 := 0.0
+    jfirst_N74589 := 0.0
     try {
       while !(!((l_index.contents >= 0.0))) {
-          if (jnot(jm_isIdInList_2__hIO(this.contents, l_index.contents, l_excludeGroupList.contents)) != 0.0) {
+          if (jnot(jm_isIdInList_2__hIO__xint_BasicArrayList(this.contents, l_index.contents, l_excludeGroupList.contents)) != 0.0) {
             l_groupSize := jm_getGroupSizeById_1__hI(this.contents, l_index.contents)
             if (jexc.contents != 0.0) {
               throw(JBreak)
@@ -392,10 +392,10 @@ and c_GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI = (jp_this, 
               throw(JReturn(0.0))
             }
           }
-        if !((jfirst_N73379.contents != 0.0)) {
+        if !((jfirst_N74589.contents != 0.0)) {
           l_index := ji((l_index.contents -. 1.0))
         }
-        jfirst_N73379 := 0.0
+        jfirst_N74589 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -416,7 +416,7 @@ and c_GroupLayerManagerListener__m_init_1__pI = (jp_this, jp_p_total) => {
     l_total := p_total.contents
     try {
       while (jm_size_0(c_GroupLayerManagerListener__uget_list(this.contents)) <= ji((l_total.contents +. 1.0))) {
-          ignore(jm_add_1__hO(c_GroupLayerManagerListener__uget_list(this.contents), c_BasicArrayListD__new_0()))
+          ignore(jm_add_1__hO__xBasicArrayListD(c_GroupLayerManagerListener__uget_list(this.contents), c_BasicArrayListD__new_0()))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -432,7 +432,7 @@ and c_GroupLayerManagerListener__m_init_1__pI = (jp_this, jp_p_total) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GroupLayerManagerListener__m_onEvent_1__pO = (jp_this, jp_p_eventObject) => {
+and c_GroupLayerManagerListener__m_onEvent_1__pO__xAllBinaryEventObject = (jp_this, jp_p_eventObject) => {
   let this = ref(jp_this)
   let p_eventObject = ref(jp_p_eventObject)
   let l_eventObject = ref(0.0)
@@ -447,7 +447,7 @@ and c_GroupLayerManagerListener__m_onEvent_1__pO = (jp_this, jp_p_eventObject) =
   | JReturn(jrv) => jrv
   }
 }
-and c_GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO = (jp_this, jp_p_layerManagerEvent) => {
+and c_GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO__xLayerManagerEvent = (jp_this, jp_p_layerManagerEvent) => {
   let this = ref(jp_this)
   let p_layerManagerEvent = ref(jp_p_layerManagerEvent)
   let l_layerManagerEvent = ref(0.0)
@@ -457,7 +457,7 @@ and c_GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO = (jp_this, j
   let l_id = ref(0.0)
   let l_groupList = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N74131 = ref(0.0)
+  let jfirst_N75341 = ref(0.0)
   try {
     l_layerManagerEvent := p_layerManagerEvent.contents
     l_layerInterface := jm_getLayerInterface_0(l_layerManagerEvent.contents)
@@ -472,11 +472,11 @@ and c_GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO = (jp_this, j
     l_id := 0.0
     l_groupList := 0.0
     l_index := 0.0
-    jfirst_N74131 := 1.0
-    if !((jfirst_N74131.contents != 0.0)) {
+    jfirst_N75341 := 1.0
+    if !((jfirst_N75341.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N74131 := 0.0
+    jfirst_N75341 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_id := jm_getGroupId_0(jr_aget(l_groupInterfaceArray.contents, l_index.contents))
@@ -493,18 +493,18 @@ and c_GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO = (jp_this, j
               throw(JBreak)
             }
           }
-          if (jnot(jm_contains_1__hO(l_groupList.contents, l_layerInterface.contents)) != 0.0) {
-            ignore(jm_add_1__hO(l_groupList.contents, l_layerInterface.contents))
+          if (jnot(jm_contains_1__hO__xAllBinaryLayer(l_groupList.contents, l_layerInterface.contents)) != 0.0) {
+            ignore(jm_add_1__hO__xAllBinaryLayer(l_groupList.contents, l_layerInterface.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
           } else {
             ()
           }
-        if !((jfirst_N74131.contents != 0.0)) {
+        if !((jfirst_N75341.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N74131 := 0.0
+        jfirst_N75341 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -517,7 +517,7 @@ and c_GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO = (jp_this, j
   | JReturn(jrv) => jrv
   }
 }
-and c_GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO = (jp_this, jp_p_layerManagerEvent) => {
+and c_GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO__xLayerManagerEvent = (jp_this, jp_p_layerManagerEvent) => {
   let this = ref(jp_this)
   let p_layerManagerEvent = ref(jp_p_layerManagerEvent)
   let l_layerManagerEvent = ref(0.0)
@@ -527,7 +527,7 @@ and c_GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO = (jp_this, j
   let l_id = ref(0.0)
   let l_groupList = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N74796 = ref(0.0)
+  let jfirst_N76006 = ref(0.0)
   try {
     l_layerManagerEvent := p_layerManagerEvent.contents
     l_layerInterface := jm_getLayerInterface_0(l_layerManagerEvent.contents)
@@ -542,11 +542,11 @@ and c_GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO = (jp_this, j
     l_id := 0.0
     l_groupList := 0.0
     l_index := 0.0
-    jfirst_N74796 := 1.0
-    if !((jfirst_N74796.contents != 0.0)) {
+    jfirst_N76006 := 1.0
+    if !((jfirst_N76006.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N74796 := 0.0
+    jfirst_N76006 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_id := jm_getGroupId_0(jr_aget(l_groupInterfaceArray.contents, l_index.contents))
@@ -557,14 +557,14 @@ and c_GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO = (jp_this, j
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_remove_1__hO(l_groupList.contents, l_layerInterface.contents))
+          ignore(jm_remove_1__hO__xAllBinaryLayer(l_groupList.contents, l_layerInterface.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N74796.contents != 0.0)) {
+        if !((jfirst_N76006.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N74796 := 0.0
+        jfirst_N76006 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -585,7 +585,7 @@ and c_GroupLayerManagerListener__m_log_0 = (jp_this) => {
   let l_TOTAL_LABEL = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N75334 = ref(0.0)
+  let jfirst_N76544 = ref(0.0)
   let l_groupList = ref(0.0)
   try {
     l_stringBuffer := c_StringMaker__new_0()
@@ -606,11 +606,11 @@ and c_GroupLayerManagerListener__m_log_0 = (jp_this) => {
       throw(JReturn(0.0))
     }
     l_index := ji((l_size.contents -. 1.0))
-    jfirst_N75334 := 1.0
-    if !((jfirst_N75334.contents != 0.0)) {
+    jfirst_N76544 := 1.0
+    if !((jfirst_N76544.contents != 0.0)) {
       l_index := ji((l_index.contents -. 1.0))
     }
-    jfirst_N75334 := 0.0
+    jfirst_N76544 := 0.0
     try {
       while !(!((l_index.contents >= 0.0))) {
           l_groupList := jr_aget(jgetf_objectArray(c_GroupLayerManagerListener__uget_list(this.contents)), l_index.contents)
@@ -641,10 +641,10 @@ and c_GroupLayerManagerListener__m_log_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N75334.contents != 0.0)) {
+        if !((jfirst_N76544.contents != 0.0)) {
           l_index := ji((l_index.contents -. 1.0))
         }
-        jfirst_N75334 := 0.0
+        jfirst_N76544 := 0.0
       }
     } catch {
     | JBreak => ()

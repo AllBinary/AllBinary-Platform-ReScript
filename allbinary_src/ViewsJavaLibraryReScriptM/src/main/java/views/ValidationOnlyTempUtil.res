@@ -81,7 +81,7 @@ and c_ValidationOnlyTempUtil__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ValidationOnlyTempUtil__m_view_1__pO = (jp_this, jp_p_validationComponentInterface) => {
+and c_ValidationOnlyTempUtil__m_view_1__pO__xValidationComponentInterface = (jp_this, jp_p_validationComponentInterface) => {
   let this = ref(jp_this)
   let p_validationComponentInterface = ref(jp_p_validationComponentInterface)
   let l_validationComponentInterface = ref(0.0)

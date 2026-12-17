@@ -77,14 +77,14 @@ and c_CssPropertyValues__init_1 = (jp_this, jp_p_node) => {
   let l_cssPropertyNodeVector = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N70629 = ref(0.0)
+  let jfirst_N71927 = ref(0.0)
   let l_cssPropertyValueNode = ref(0.0)
   let l_valueNode = ref(0.0)
   let l_propertyValue = ref(0.0)
   let l_indexNode = ref(0.0)
   let l_indexValue = ref(0.0)
   let l_size2 = ref(0.0)
-  let jfirst_N71238 = ref(0.0)
+  let jfirst_N72536 = ref(0.0)
   let l_indexInt = ref(0.0)
   try {
     l_node := p_node.contents
@@ -116,11 +116,11 @@ and c_CssPropertyValues__init_1 = (jp_this, jp_p_node) => {
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N70629 := 1.0
-    if !((jfirst_N70629.contents != 0.0)) {
+    jfirst_N71927 := 1.0
+    if !((jfirst_N71927.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N70629 := 0.0
+    jfirst_N71927 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_cssPropertyValueNode := jm_get_1__hI(l_cssPropertyNodeVector.contents, l_index.contents)
@@ -131,7 +131,7 @@ and c_CssPropertyValues__init_1 = (jp_this, jp_p_node) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_propertyValue := c_DomNodeHelper__s_getTextNodeValue_1__hO(l_valueNode.contents)
+          l_propertyValue := c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_valueNode.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -145,7 +145,7 @@ and c_CssPropertyValues__init_1 = (jp_this, jp_p_node) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_indexValue := c_DomNodeHelper__s_getTextNodeValue_1__hO(l_indexNode.contents)
+          l_indexValue := c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_indexNode.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -153,10 +153,10 @@ and c_CssPropertyValues__init_1 = (jp_this, jp_p_node) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N70629.contents != 0.0)) {
+        if !((jfirst_N71927.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N70629 := 0.0
+        jfirst_N71927 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -169,11 +169,11 @@ and c_CssPropertyValues__init_1 = (jp_this, jp_p_node) => {
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N71238 := 1.0
-    if !((jfirst_N71238.contents != 0.0)) {
+    jfirst_N72536 := 1.0
+    if !((jfirst_N72536.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N71238 := 0.0
+    jfirst_N72536 := 0.0
     try {
       while !(!((l_index.contents < l_size2.contents))) {
           l_indexInt := c_Integer__new_1(l_index.contents)
@@ -188,10 +188,10 @@ and c_CssPropertyValues__init_1 = (jp_this, jp_p_node) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N71238.contents != 0.0)) {
+        if !((jfirst_N72536.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N71238 := 0.0
+        jfirst_N72536 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -227,7 +227,7 @@ and c_CssPropertyValues__m_toHashMap_0 = (jp_this) => {
   let l_stringBuffer = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N71776 = ref(0.0)
+  let jfirst_N73074 = ref(0.0)
   let l_value = ref(0.0)
   try {
     l_commonSeps := c_CommonSeps__s_getInstance_0()
@@ -251,11 +251,11 @@ and c_CssPropertyValues__m_toHashMap_0 = (jp_this) => {
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N71776 := 1.0
-    if !((jfirst_N71776.contents != 0.0)) {
+    jfirst_N73074 := 1.0
+    if !((jfirst_N73074.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N71776 := 0.0
+    jfirst_N73074 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_value := jm_get_1__hI(c_CssPropertyValues__uget_propertyValueVector(this.contents), l_index.contents)
@@ -287,10 +287,10 @@ and c_CssPropertyValues__m_toHashMap_0 = (jp_this) => {
             throw(JBreak)
           }
           l_index := ji((l_index.contents +. 1.0))
-        if !((jfirst_N71776.contents != 0.0)) {
+        if !((jfirst_N73074.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N71776 := 0.0
+        jfirst_N73074 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -303,7 +303,7 @@ and c_CssPropertyValues__m_toHashMap_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CssPropertyValues__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_CssPropertyValues__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -320,7 +320,7 @@ and c_CssPropertyValues__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
         throw(JReturn(0.0))
       }
     }
-    c_ModDomHelper__s_createNameValueIndexNodes_4__hOUSO(l_document.contents, jgetf_VALUES(c_CssPropertyData__s_getInstance_0()), jgetf_NAME(c_CssPropertyValueData__s_getInstance_0()), c_CssPropertyValues__uget_propertyValueVector(this.contents))
+    c_ModDomHelper__s_createNameValueIndexNodes_4__hOSSO(l_document.contents, jgetf_VALUES(c_CssPropertyData__s_getInstance_0()), jgetf_NAME(c_CssPropertyValueData__s_getInstance_0()), c_CssPropertyValues__uget_propertyValueVector(this.contents))
   } catch {
   | JReturn(jrv) => jrv
   }

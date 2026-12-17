@@ -43,7 +43,7 @@ and c_PointsLayerCircularStaticPool__init_2 = (jp_this, jp_p_allbinaryLayerFacto
       throw(JReturn(0.0))
     }
     ignore(c_PointsLayerCircularStaticPool__initFields(this.contents))
-    ignore(c_AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI(this.contents, l_allbinaryLayerFactoryInterface.contents, l_total.contents))
+    ignore(c_AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI__xAllBinaryLayerFactoryInterface_int(this.contents, l_allbinaryLayerFactoryInterface.contents, l_total.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -68,7 +68,7 @@ and c_PointsLayerCircularStaticPool__new_2 = (jp_p_allbinaryLayerFactoryInterfac
   | JReturn(jrv) => jrv
   }
 }
-and c_PointsLayerCircularStaticPool__m_visit_1__pO = (jp_this, jp_p_sourceLayerInterface) => {
+and c_PointsLayerCircularStaticPool__m_visit_1__pO__xAllBinaryLayer = (jp_this, jp_p_sourceLayerInterface) => {
   let this = ref(jp_this)
   let p_sourceLayerInterface = ref(jp_p_sourceLayerInterface)
   let l_sourceLayerInterface = ref(0.0)
@@ -81,7 +81,7 @@ and c_PointsLayerCircularStaticPool__m_visit_1__pO = (jp_this, jp_p_sourceLayerI
       throw(JReturn(0.0))
     }
     l_scoreableInterface := l_sourceLayerInterface.contents
-    ignore(jm_visit_1__hO(l_pointsLayer.contents, l_scoreableInterface.contents))
+    ignore(jm_visit_1__hO__xScoreableInterface(l_pointsLayer.contents, l_scoreableInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

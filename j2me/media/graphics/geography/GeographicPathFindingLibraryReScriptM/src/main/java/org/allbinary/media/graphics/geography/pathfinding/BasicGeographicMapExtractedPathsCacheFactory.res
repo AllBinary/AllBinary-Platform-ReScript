@@ -79,7 +79,7 @@ and c_BasicGeographicMapExtractedPathsCacheFactory__m_init_2__pII = (jp_this, jp
       jfirst_N66640 := 0.0
       try {
         while !(!((l_index.contents >= c_BasicGeographicMapExtractedPathsCacheFactory__uget_maxConcurrentPaths(this.contents)))) {
-            ignore(jm_add_1__hO(c_BasicGeographicMapExtractedPathsCacheFactory__uget_list(this.contents), c_BasicArrayListS__new_1(l_maxPaths.contents)))
+            ignore(jm_add_1__hO__xBasicArrayListS(c_BasicGeographicMapExtractedPathsCacheFactory__uget_list(this.contents), c_BasicArrayListS__new_1(l_maxPaths.contents)))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -110,7 +110,7 @@ and c_BasicGeographicMapExtractedPathsCacheFactory__m_getPaths_0 = (jp_this) => 
       c_BasicArrayListS__new_1(c_BasicGeographicMapExtractedPathsCacheFactory__uget_maxPaths(this.contents))
     }
 }
-and c_BasicGeographicMapExtractedPathsCacheFactory__m_release_1__pO = (jp_this, jp_p_list) => {
+and c_BasicGeographicMapExtractedPathsCacheFactory__m_release_1__pO__xBasicArrayList = (jp_this, jp_p_list) => {
   let this = ref(jp_this)
   let p_list = ref(jp_p_list)
   let l_list = ref(0.0)
@@ -126,7 +126,7 @@ and c_BasicGeographicMapExtractedPathsCacheFactory__m_release_1__pO = (jp_this, 
     jfirst_N67035 := 0.0
     try {
       while !(!((l_index.contents >= 0.0))) {
-          ignore(jm_release_1__hO(c_BasicGeographicMapExtractedPathCacheFactory__s_getInstance_0(), jm_get_1__hI(l_list.contents, l_index.contents)))
+          ignore(jm_release_1__hO__xBasicArrayList(c_BasicGeographicMapExtractedPathCacheFactory__s_getInstance_0(), jm_get_1__hI(l_list.contents, l_index.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -145,7 +145,7 @@ and c_BasicGeographicMapExtractedPathsCacheFactory__m_release_1__pO = (jp_this, 
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_add_1__hO(c_BasicGeographicMapExtractedPathsCacheFactory__uget_list(this.contents), l_list.contents))
+    ignore(jm_add_1__hO__xBasicArrayList(c_BasicGeographicMapExtractedPathsCacheFactory__uget_list(this.contents), l_list.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

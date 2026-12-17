@@ -89,7 +89,7 @@ and c_FileUtil2__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_FileUtil2__m_loadFileAsList_3__pOIA = (jp_this, jp_p_file, jp_p_max, jp_p_byteArray1) => {
+and c_FileUtil2__m_loadFileAsList_3__pOIA__xAbFile_int_byteA = (jp_this, jp_p_file, jp_p_max, jp_p_byteArray1) => {
   let this = ref(jp_this)
   let p_file = ref(jp_p_file)
   let p_max = ref(jp_p_max)
@@ -104,11 +104,11 @@ and c_FileUtil2__m_loadFileAsList_3__pOIA = (jp_this, jp_p_file, jp_p_max, jp_p_
     l_max := p_max.contents
     l_byteArray1 := p_byteArray1.contents
     l_inputStream := 0.0
-    l_inputStream := c_AbFileInputStream__s_createFromAbFile_1__hO(l_file.contents)
+    l_inputStream := c_AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_file.contents)
     try {
       while !((jexc.contents != 0.0)) {
           throw(JBreak)
-        l_inputStream := c_AbFileInputStream__s_createFromAbFile_1__hO(l_file.contents)
+        l_inputStream := c_AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_file.contents)
       }
     } catch {
     | JBreak => ()
@@ -124,7 +124,7 @@ and c_FileUtil2__m_loadFileAsList_3__pOIA = (jp_this, jp_p_file, jp_p_max, jp_p_
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    jm_loadFileAsList_3__hOIA(c_SimpleFileUtil__s_getInstance_0(), l_inputStream.contents, l_max.contents, l_byteArray1.contents)
+    jm_loadFileAsList_3__hOIA__xAbFileInputStream_int_byteA(c_SimpleFileUtil__s_getInstance_0(), l_inputStream.contents, l_max.contents, l_byteArray1.contents)
   } catch {
   | JReturn(jrv) => jrv
   }

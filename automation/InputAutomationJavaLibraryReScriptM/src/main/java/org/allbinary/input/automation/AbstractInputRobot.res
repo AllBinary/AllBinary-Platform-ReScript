@@ -49,7 +49,7 @@ and c_AbstractInputRobot__init_1 = (jp_this, jp_p_helpSet) => {
       throw(JReturn(0.0))
     }
     ignore(c_AbstractInputRobot__initFields(this.contents))
-    ignore(jm_setHelpSet_1__hO(this.contents, l_helpSet.contents))
+    ignore(jm_setHelpSet_1__hO__xHelpSet(this.contents, l_helpSet.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -77,7 +77,7 @@ and c_AbstractInputRobot__m_getHelpSet_0 = (jp_this) => {
   let this = ref(jp_this)
     c_AbstractInputRobot__uget_helpSet(this.contents)
 }
-and c_AbstractInputRobot__m_mouseMove_1__pO = (jp_this, jp_p_point) => {
+and c_AbstractInputRobot__m_mouseMove_1__pO__xPoint = (jp_this, jp_p_point) => {
   let this = ref(jp_this)
   let p_point = ref(jp_p_point)
   let l_point = ref(0.0)
@@ -96,7 +96,7 @@ and c_AbstractInputRobot__m_mouseMove_1__pO = (jp_this, jp_p_point) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AbstractInputRobot__m_mouseMoveToTarget_3__pOOO = (jp_this, jp_p_rectangle, jp_p_x, jp_p_y) => {
+and c_AbstractInputRobot__m_mouseMoveToTarget_3__pOOO__xRectangle_Integer_Integer = (jp_this, jp_p_rectangle, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_rectangle = ref(jp_p_rectangle)
   let p_x = ref(jp_p_x)
@@ -109,7 +109,7 @@ and c_AbstractInputRobot__m_mouseMoveToTarget_3__pOOO = (jp_this, jp_p_rectangle
     l_rectangle := p_rectangle.contents
     l_x := p_x.contents
     l_y := p_y.contents
-    l_point := c_PointHelper__s_getCenterPoint_1__hO(l_rectangle.contents)
+    l_point := c_PointHelper__s_getCenterPoint_1__hO__xRectangle(l_rectangle.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -126,13 +126,13 @@ and c_AbstractInputRobot__m_mouseMoveToTarget_3__pOOO = (jp_this, jp_p_rectangle
   | JReturn(jrv) => jrv
   }
 }
-and c_AbstractInputRobot__m_mouseMoveToTarget_1__pO = (jp_this, jp_p_rectangle) => {
+and c_AbstractInputRobot__m_mouseMoveToTarget_1__pO__xRectangle = (jp_this, jp_p_rectangle) => {
   let this = ref(jp_this)
   let p_rectangle = ref(jp_p_rectangle)
   let l_rectangle = ref(0.0)
   try {
     l_rectangle := p_rectangle.contents
-    ignore(jm_mouseMoveToTarget_3__hOII(this.contents, l_rectangle.contents, 0.0, 0.0))
+    ignore(jm_mouseMoveToTarget_3__hOII__xRectangle_int_int(this.contents, l_rectangle.contents, 0.0, 0.0))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -141,7 +141,7 @@ and c_AbstractInputRobot__m_mouseMoveToTarget_1__pO = (jp_this, jp_p_rectangle) 
   | JReturn(jrv) => jrv
   }
 }
-and c_AbstractInputRobot__m_mouseMove_2__pOO = (jp_this, jp_p_x, jp_p_y) => {
+and c_AbstractInputRobot__m_mouseMove_2__pOO__xInteger_Integer = (jp_this, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_x = ref(jp_p_x)
   let p_y = ref(jp_p_y)
@@ -159,7 +159,7 @@ and c_AbstractInputRobot__m_mouseMove_2__pOO = (jp_this, jp_p_x, jp_p_y) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AbstractInputRobot__m_setHelpSet_1__pO = (jp_this, jp_p_helpSet) => {
+and c_AbstractInputRobot__m_setHelpSet_1__pO__xHelpSet = (jp_this, jp_p_helpSet) => {
   let this = ref(jp_this)
   let p_helpSet = ref(jp_p_helpSet)
   let l_helpSet = ref(0.0)

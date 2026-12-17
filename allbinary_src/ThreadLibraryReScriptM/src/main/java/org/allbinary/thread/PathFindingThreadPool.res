@@ -84,13 +84,13 @@ and c_PathFindingThreadPool__new_3 = (jp_p_poolName, jp_p_numThreads, jp_p_prior
   | JReturn(jrv) => jrv
   }
 }
-and c_PathFindingThreadPool__m_runTaskWithPriority_1__pO = (jp_this, jp_p_task) => {
+and c_PathFindingThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable = (jp_this, jp_p_task) => {
   let this = ref(jp_this)
   let p_task = ref(jp_p_task)
   let l_task = ref(0.0)
   try {
     l_task := p_task.contents
-    ignore(c_ThreadPool__m_runTaskWithPriority_1__hO(this.contents, l_task.contents))
+    ignore(c_ThreadPool__m_runTaskWithPriority_1__hO__xPriorityRunnable(this.contents, l_task.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -99,13 +99,13 @@ and c_PathFindingThreadPool__m_runTaskWithPriority_1__pO = (jp_this, jp_p_task) 
   | JReturn(jrv) => jrv
   }
 }
-and c_PathFindingThreadPool__m_runTask_1__pO = (jp_this, jp_p_task) => {
+and c_PathFindingThreadPool__m_runTask_1__pO__xRunnable = (jp_this, jp_p_task) => {
   let this = ref(jp_this)
   let p_task = ref(jp_p_task)
   let l_task = ref(0.0)
   try {
     l_task := p_task.contents
-    ignore(c_ThreadPool__m_runTask_1__hO(this.contents, l_task.contents))
+    ignore(c_ThreadPool__m_runTask_1__hO__xRunnable(this.contents, l_task.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -114,14 +114,14 @@ and c_PathFindingThreadPool__m_runTask_1__pO = (jp_this, jp_p_task) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_PathFindingThreadPool__m_startTask_1__pO = (jp_this, jp_p_task) => {
+and c_PathFindingThreadPool__m_startTask_1__pO__xRunnable = (jp_this, jp_p_task) => {
   let this = ref(jp_this)
   let p_task = ref(jp_p_task)
   let l_task = ref(0.0)
     l_task := p_task.contents
     0.0
 }
-and c_PathFindingThreadPool__m_completedTask_1__pO = (jp_this, jp_p_task) => {
+and c_PathFindingThreadPool__m_completedTask_1__pO__xRunnable = (jp_this, jp_p_task) => {
   let this = ref(jp_this)
   let p_task = ref(jp_p_task)
   let l_task = ref(0.0)

@@ -81,7 +81,7 @@ and c_CryptService__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CryptService__m_getDecryptedInputStream_3__pOSO = (jp_this, jp_p_abeClientInformation, jp_p_name, jp_p_inputStream) => {
+and c_CryptService__m_getDecryptedInputStream_3__pOSO__xAbeClientInformationInterface_String_InputStream = (jp_this, jp_p_abeClientInformation, jp_p_name, jp_p_inputStream) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let p_name = ref(jp_p_name)
@@ -96,16 +96,16 @@ and c_CryptService__m_getDecryptedInputStream_3__pOSO = (jp_this, jp_p_abeClient
     l_abeClientInformation := p_abeClientInformation.contents
     l_name := p_name.contents
     l_inputStream := p_inputStream.contents
-    l_key := jm_getKey_2__hOS(c_AbKeys__s_getInstance_0(), l_abeClientInformation.contents, l_name.contents)
+    l_key := jm_getKey_2__hOS__xAbeClientInformationInterface_String(c_AbKeys__s_getInstance_0(), l_abeClientInformation.contents, l_name.contents)
     try {
       while !((jexc.contents != 0.0)) {
-          l_decrypted := jm_decrypt_2__hOS(c_CryptService__uget_abCryptUtil(this.contents), l_inputStream.contents, l_key.contents)
+          l_decrypted := jm_decrypt_2__hOS__xInputStream_String(c_CryptService__uget_abCryptUtil(this.contents), l_inputStream.contents, l_key.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
           throw(JReturn(c_ByteArrayInputStream__new_1(l_decrypted.contents)))
           throw(JBreak)
-        l_key := jm_getKey_2__hOS(c_AbKeys__s_getInstance_0(), l_abeClientInformation.contents, l_name.contents)
+        l_key := jm_getKey_2__hOS__xAbeClientInformationInterface_String(c_AbKeys__s_getInstance_0(), l_abeClientInformation.contents, l_name.contents)
       }
     } catch {
     | JBreak => ()
@@ -113,14 +113,14 @@ and c_CryptService__m_getDecryptedInputStream_3__pOSO = (jp_this, jp_p_abeClient
     if ((jexc.contents != 0.0) && ((jr_catch(jcid_LicensingException)) != 0.0)) {
       l_e := jexc.contents
       jexc := 0.0
-      ignore(jm_showLicenseDialog_2__hOU(this.contents, l_abeClientInformation.contents, l_e.contents))
+      ignore(jm_showLicenseDialog_2__hOU__xAbeClientInformationInterface_Exception(this.contents, l_abeClientInformation.contents, l_e.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
     } else if ((jexc.contents != 0.0) && ((jr_catch(jcid_Exception)) != 0.0)) {
       l_e := jexc.contents
       jexc := 0.0
-      ignore(jm_showLicenseDialog_2__hOU(this.contents, l_abeClientInformation.contents, l_e.contents))
+      ignore(jm_showLicenseDialog_2__hOU__xAbeClientInformationInterface_Exception(this.contents, l_abeClientInformation.contents, l_e.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -133,7 +133,7 @@ and c_CryptService__m_getDecryptedInputStream_3__pOSO = (jp_this, jp_p_abeClient
   | JReturn(jrv) => jrv
   }
 }
-and c_CryptService__m_showLicenseDialog_2__pOO = (jp_this, jp_p_abeClientInformation, jp_p_e) => {
+and c_CryptService__m_showLicenseDialog_2__pOO__xAbeClientInformationInterface_Exception = (jp_this, jp_p_abeClientInformation, jp_p_e) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let p_e = ref(jp_p_e)
@@ -153,7 +153,7 @@ and c_CryptService__m_showLicenseDialog_2__pOO = (jp_this, jp_p_abeClientInforma
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_abeLicenseInterface := jm_getLicenseInstance_1__hO(c_AbeLicenseInterfaceFactory__s_getInstance_0(), l_abeClientInformation.contents)
+          l_abeLicenseInterface := jm_getLicenseInstance_1__hO__xAbeClientInformationInterface(c_AbeLicenseInterfaceFactory__s_getInstance_0(), l_abeClientInformation.contents)
           try {
             while !((jexc.contents != 0.0)) {
                 if (l_abeLicenseInterface.contents != c_AbeNoLicense__s_getInstance_0()) {
@@ -165,7 +165,7 @@ and c_CryptService__m_showLicenseDialog_2__pOO = (jp_this, jp_p_abeClientInforma
                   }
                 }
                 throw(JBreak)
-              l_abeLicenseInterface := jm_getLicenseInstance_1__hO(c_AbeLicenseInterfaceFactory__s_getInstance_0(), l_abeClientInformation.contents)
+              l_abeLicenseInterface := jm_getLicenseInstance_1__hO__xAbeClientInformationInterface(c_AbeLicenseInterfaceFactory__s_getInstance_0(), l_abeClientInformation.contents)
             }
           } catch {
           | JBreak => ()
@@ -181,7 +181,7 @@ and c_CryptService__m_showLicenseDialog_2__pOO = (jp_this, jp_p_abeClientInforma
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_addCloseListener_1__hO(l_basicTextJDialog.contents, c_ExitCloseListener__new_0()))
+          ignore(jm_addCloseListener_1__hO__xExitCloseListener(l_basicTextJDialog.contents, c_ExitCloseListener__new_0()))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

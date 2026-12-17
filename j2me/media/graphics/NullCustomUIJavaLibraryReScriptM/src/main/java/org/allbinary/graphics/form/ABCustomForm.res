@@ -101,14 +101,14 @@ and c_ABCustomForm__m_delete_1__pI = (jp_this, jp_p_itemNum) => {
     l_itemNum := p_itemNum.contents
     0.0
 }
-and c_ABCustomForm__m_append_1__pO = (jp_this, jp_p_item) => {
+and c_ABCustomForm__m_append_1__pO__xABCustomItem = (jp_this, jp_p_item) => {
   let this = ref(jp_this)
   let p_item = ref(jp_p_item)
   let l_item = ref(0.0)
     l_item := p_item.contents
     ((0.0 -. 1.0))
 }
-and c_ABCustomForm__m_insert_2__pIO = (jp_this, jp_p_itemNum, jp_p_item) => {
+and c_ABCustomForm__m_insert_2__pIO__xint_ABCustomItem = (jp_this, jp_p_itemNum, jp_p_item) => {
   let this = ref(jp_this)
   let p_itemNum = ref(jp_p_itemNum)
   let p_item = ref(jp_p_item)
@@ -118,7 +118,7 @@ and c_ABCustomForm__m_insert_2__pIO = (jp_this, jp_p_itemNum, jp_p_item) => {
     l_item := p_item.contents
     0.0
 }
-and c_ABCustomForm__m_set_2__pIO = (jp_this, jp_p_itemNum, jp_p_item) => {
+and c_ABCustomForm__m_set_2__pIO__xint_ABCustomItem = (jp_this, jp_p_itemNum, jp_p_item) => {
   let this = ref(jp_this)
   let p_itemNum = ref(jp_p_itemNum)
   let p_item = ref(jp_p_item)
@@ -147,7 +147,7 @@ and c_ABCustomForm__m_getWidth_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ABCustomForm__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_ABCustomForm__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)

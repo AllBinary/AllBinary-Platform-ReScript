@@ -221,11 +221,11 @@ and c_SqlConnectionPool__m_get_1__pS = (jp_this, jp_p_url) => {
                   throw(JBreak)
                 }
                 if (jnot(jm_isClosed_0(l_sqlConnection.contents)) != 0.0) {
-                  ignore(jm_remove_1__hO(l_connectionVector.contents, l_sqlConnection.contents))
+                  ignore(jm_remove_1__hO__xConnection(l_connectionVector.contents, l_sqlConnection.contents))
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
-                  ignore(jm_put_2__hSO(c_SqlConnectionPool__uget_connectionHashMap(this.contents), l_url.contents, l_connectionVector.contents))
+                  ignore(jm_put_2__hSO__xString_BasicArrayList(c_SqlConnectionPool__uget_connectionHashMap(this.contents), l_url.contents, l_connectionVector.contents))
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
@@ -302,7 +302,7 @@ and c_SqlConnectionPool__m_get_1__pS = (jp_this, jp_p_url) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_SqlConnectionPool__m_add_2__pSO = (jp_this, jp_p_url, jp_p_sqlConnection) => {
+and c_SqlConnectionPool__m_add_2__pSO__xString_Connection = (jp_this, jp_p_url, jp_p_sqlConnection) => {
   let this = ref(jp_this)
   let p_url = ref(jp_p_url)
   let p_sqlConnection = ref(jp_p_sqlConnection)
@@ -324,7 +324,7 @@ and c_SqlConnectionPool__m_add_2__pSO = (jp_this, jp_p_url, jp_p_sqlConnection) 
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
-        ignore(jm_add_1__hO(l_connectionVector.contents, l_sqlConnection.contents))
+        ignore(jm_add_1__hO__xConnection(l_connectionVector.contents, l_sqlConnection.contents))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
@@ -339,11 +339,11 @@ and c_SqlConnectionPool__m_add_2__pSO = (jp_this, jp_p_url, jp_p_sqlConnection) 
             throw(JReturn(0.0))
           }
         }
-        ignore(jm_add_1__hO(l_connectionVector.contents, l_sqlConnection.contents))
+        ignore(jm_add_1__hO__xConnection(l_connectionVector.contents, l_sqlConnection.contents))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
-        ignore(jm_put_2__hSO(c_SqlConnectionPool__uget_connectionHashMap(this.contents), l_url.contents, l_connectionVector.contents))
+        ignore(jm_put_2__hSO__xString_BasicArrayList(c_SqlConnectionPool__uget_connectionHashMap(this.contents), l_url.contents, l_connectionVector.contents))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }

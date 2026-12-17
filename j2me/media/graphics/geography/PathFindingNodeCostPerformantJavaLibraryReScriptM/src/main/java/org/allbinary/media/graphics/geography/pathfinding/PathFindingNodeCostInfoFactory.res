@@ -60,7 +60,7 @@ and c_PathFindingNodeCostInfoFactory__new_1 = (jp_p_max) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_PathFindingNodeCostInfoFactory__m_create_5__pOOOLL = (jp_this, jp_p_geographicMapInterface, jp_p_goingToGeographicMapCellPosition, jp_p_geographicMapCellPosition, jp_p_costFromStart, jp_p_costToEnd) => {
+and c_PathFindingNodeCostInfoFactory__m_create_5__pOOOLL__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition_long_long = (jp_this, jp_p_geographicMapInterface, jp_p_goingToGeographicMapCellPosition, jp_p_geographicMapCellPosition, jp_p_costFromStart, jp_p_costToEnd) => {
   let this = ref(jp_this)
   let p_geographicMapInterface = ref(jp_p_geographicMapInterface)
   let p_goingToGeographicMapCellPosition = ref(jp_p_goingToGeographicMapCellPosition)
@@ -79,7 +79,7 @@ and c_PathFindingNodeCostInfoFactory__m_create_5__pOOOLL = (jp_this, jp_p_geogra
     l_costToEnd := p_costToEnd.contents
     0.0
 }
-and c_PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO = (jp_this, jp_p_geographicMapInterface, jp_p_comingFromGeographicMapCellPosition, jp_p_geographicMapCellPosition) => {
+and c_PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition = (jp_this, jp_p_geographicMapInterface, jp_p_comingFromGeographicMapCellPosition, jp_p_geographicMapCellPosition) => {
   let this = ref(jp_this)
   let p_geographicMapInterface = ref(jp_p_geographicMapInterface)
   let p_comingFromGeographicMapCellPosition = ref(jp_p_comingFromGeographicMapCellPosition)
@@ -95,11 +95,11 @@ and c_PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO = (jp_this, jp_p_ge
     l_geographicMapInterface := p_geographicMapInterface.contents
     l_comingFromGeographicMapCellPosition := p_comingFromGeographicMapCellPosition.contents
     l_geographicMapCellPosition := p_geographicMapCellPosition.contents
-    l_geographicMapCellType := jm_getCellTypeAt_1__hO(l_geographicMapInterface.contents, l_comingFromGeographicMapCellPosition.contents)
+    l_geographicMapCellType := jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(l_geographicMapInterface.contents, l_comingFromGeographicMapCellPosition.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_geographicMapCellType2 := jm_getCellTypeAt_1__hO(l_geographicMapInterface.contents, l_geographicMapCellPosition.contents)
+    l_geographicMapCellType2 := jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(l_geographicMapInterface.contents, l_geographicMapCellPosition.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

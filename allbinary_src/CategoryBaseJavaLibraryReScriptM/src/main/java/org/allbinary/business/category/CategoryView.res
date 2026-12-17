@@ -74,7 +74,7 @@ and c_CategoryView__m_getCategoryInterface_0 = (jp_this) => {
   let this = ref(jp_this)
     c_CategoryView__uget_categoryInterface(this.contents)
 }
-and c_CategoryView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_CategoryView__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -82,7 +82,7 @@ and c_CategoryView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
   let l_childCategoryVector = ref(0.0)
   let l_size = ref(0.0)
   let l_i = ref(0.0)
-  let jfirst_N69977 = ref(0.0)
+  let jfirst_N71105 = ref(0.0)
   let l_anyType = ref(0.0)
   let l_categoryPropertiesInterface = ref(0.0)
   let l_categoryInterface = ref(0.0)
@@ -109,11 +109,11 @@ and c_CategoryView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
       throw(JReturn(0.0))
     }
     l_i := 0.0
-    jfirst_N69977 := 1.0
-    if !((jfirst_N69977.contents != 0.0)) {
+    jfirst_N71105 := 1.0
+    if !((jfirst_N71105.contents != 0.0)) {
       l_i := ji((l_i.contents +. 1.0))
     }
-    jfirst_N69977 := 0.0
+    jfirst_N71105 := 0.0
     try {
       while !(!((l_i.contents < l_size.contents))) {
           l_anyType := jm_get_1__hI(l_childCategoryVector.contents, l_i.contents)
@@ -121,9 +121,9 @@ and c_CategoryView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
             throw(JBreak)
           }
           l_categoryPropertiesInterface := 0.0
-          if (c_InterfaceUtil__s_isImplemented_2__hSO(jr_str(jr_lit("jls_c630fd44f434214f")), l_anyType.contents) != 0.0) {
+          if (c_InterfaceUtil__s_isImplemented_2__hSO__xString_Any(jr_str(jr_lit("jls_c630fd44f434214f")), l_anyType.contents) != 0.0) {
             l_categoryPropertiesInterface := l_anyType.contents
-          } else if (c_InterfaceUtil__s_isImplemented_2__hSO(jr_str(jr_lit("jls_a34438917ad78ab2")), l_anyType.contents) != 0.0) {
+          } else if (c_InterfaceUtil__s_isImplemented_2__hSO__xString_Any(jr_str(jr_lit("jls_a34438917ad78ab2")), l_anyType.contents) != 0.0) {
             l_categoryInterface := l_anyType.contents
             l_categoryPropertiesInterface := jm_getProperties_0(l_categoryInterface.contents)
             if (jexc.contents != 0.0) {
@@ -139,18 +139,18 @@ and c_CategoryView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
               throw(JBreak)
             }
           }
-          l_childCategoryNode := jm_toXmlNode_1__hO(c_CategoryPropertiesView__new_1(l_categoryPropertiesInterface.contents), l_document.contents)
+          l_childCategoryNode := jm_toXmlNode_1__hO__xDocument(c_CategoryPropertiesView__new_1(l_categoryPropertiesInterface.contents), l_document.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_appendChild_1__hO(l_node.contents, l_childCategoryNode.contents))
+          ignore(jm_appendChild_1__hO__xNode(l_node.contents, l_childCategoryNode.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N69977.contents != 0.0)) {
+        if !((jfirst_N71105.contents != 0.0)) {
           l_i := ji((l_i.contents +. 1.0))
         }
-        jfirst_N69977 := 0.0
+        jfirst_N71105 := 0.0
       }
     } catch {
     | JBreak => ()

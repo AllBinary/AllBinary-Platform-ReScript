@@ -93,7 +93,7 @@ and c_SmallBasicColorCacheFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_SmallBasicColorCacheFactory__m_add_1__pO = (jp_this, jp_p_basicDefaultColor) => {
+and c_SmallBasicColorCacheFactory__m_add_1__pO__xBasicColor = (jp_this, jp_p_basicDefaultColor) => {
   let this = ref(jp_this)
   let p_basicDefaultColor = ref(jp_p_basicDefaultColor)
   let l_basicDefaultColor = ref(0.0)
@@ -147,7 +147,7 @@ and c_SmallBasicColorCacheFactory__m_getAndOrCreate_1__pI = (jp_this, jp_p_color
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_add_1__hO(this.contents, l_basicColor.contents))
+    ignore(jm_add_1__hO__xBasicColor(this.contents, l_basicColor.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

@@ -397,7 +397,7 @@ and c_TimeTypeTest__m_getInstance_returns_same_singleton_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_Assertions__s_assertSame_2__hOO(l_a.contents, l_b.contents))
+    ignore(c_Assertions__s_assertSame_2__hOO__xTimeTypeUtil_TimeTypeUtil(l_a.contents, l_b.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -406,7 +406,7 @@ and c_TimeTypeTest__m_getInstance_returns_same_singleton_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-// jclass TestableTimeTypeUtil extends Object
+// jclass TestableTimeTypeUtil extends TimeTypeUtil
 // jfield TestableTimeTypeUtil hour
 // jouter TestableTimeTypeUtil TimeTypeTest
 let c_TestableTimeTypeUtil__sinit = ref(0.0)
@@ -415,7 +415,7 @@ and c_TestableTimeTypeUtil__clinit = () => {
       0.0
     } else {
       c_TestableTimeTypeUtil__sinit := 1.0
-      ignore(c_Object__clinit())
+      ignore(c_TimeTypeUtil__clinit())
       0.0
     }
 }
@@ -423,30 +423,30 @@ and c_TestableTimeTypeUtil__initFields = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_TimeTypeTest__init_1 = (jp_this, jp_p_hour) => {
+and c_TestableTimeTypeUtil__init_1 = (jp_this, jp_p_hour) => {
   let this = ref(jp_this)
   let p_hour = ref(jp_p_hour)
   let l_hour = ref(0.0)
   try {
     l_hour := p_hour.contents
-    ignore(c_Object__init_0(this.contents))
+    ignore(c_TimeTypeUtil__init_0(this.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_TimeTypeTest__initFields(this.contents))
-    ignore(c_TimeTypeTest__uset_hour(this.contents, l_hour.contents))
+    ignore(c_TestableTimeTypeUtil__initFields(this.contents))
+    ignore(c_TestableTimeTypeUtil__uset_hour(this.contents, l_hour.contents))
     0.0
   } catch {
   | JReturn(jrv) => jrv
   }
 }
-and c_TimeTypeTest__new_1 = (jp_p_hour) => {
+and c_TestableTimeTypeUtil__new_1 = (jp_p_hour) => {
   let p_hour = ref(jp_p_hour)
   let this = ref(0.0)
   try {
-    ignore(c_TimeTypeTest__clinit())
-    this := jnew(jcid_TimeTypeTest, jsize_TimeTypeTest)
-    ignore(c_TimeTypeTest__init_1(this.contents, p_hour.contents))
+    ignore(c_TestableTimeTypeUtil__clinit())
+    this := jnew(jcid_TestableTimeTypeUtil, jsize_TestableTimeTypeUtil)
+    ignore(c_TestableTimeTypeUtil__init_1(this.contents, p_hour.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -455,9 +455,9 @@ and c_TimeTypeTest__new_1 = (jp_p_hour) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_TimeTypeTest__m_getHourOfDay_0 = (jp_this) => {
+and c_TestableTimeTypeUtil__m_getHourOfDay_0 = (jp_this) => {
   let this = ref(jp_this)
-    c_TimeTypeTest__uget_hour(this.contents)
+    c_TestableTimeTypeUtil__uget_hour(this.contents)
 }
 // The String literals (UTF-16 code units) of this file
 jr_deflit("jls_705d356cdd9597ac", [69, 120, 112, 101, 99, 116, 101, 100, 32, 110, 105, 103, 104, 116, 32, 102, 111, 114, 32, 104, 111, 117, 114, 61])

@@ -120,7 +120,7 @@ and c_PageValidation__init_b_1 = (jp_this, jp_p_hashMap) => {
       throw(JReturn(0.0))
     }
     ignore(c_PageValidation__initFields(this.contents))
-    ignore(jm_getFormData_1__hO(this.contents, l_hashMap.contents))
+    ignore(jm_getFormData_1__hO__xHashMap(this.contents, l_hashMap.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -144,7 +144,7 @@ and c_PageValidation__new_b_1 = (jp_p_hashMap) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_PageValidation__m_getFormData_1__pO = (jp_this, jp_p_hashMap) => {
+and c_PageValidation__m_getFormData_1__pO__xHashMap = (jp_this, jp_p_hashMap) => {
   let this = ref(jp_this)
   let p_hashMap = ref(jp_p_hashMap)
   let l_hashMap = ref(0.0)
@@ -253,14 +253,14 @@ and c_PageValidation__m_toValidationInfoDoc_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_PageValidation__m_toValidationInfoNode_1__pO = (jp_this, jp_p_document) => {
+and c_PageValidation__m_toValidationInfoNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
     l_document := p_document.contents
     0.0
 }
-and c_PageValidation__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_PageValidation__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -271,7 +271,7 @@ and c_PageValidation__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hU(l_node.contents, jm_toXmlNode_1__hO(c_PageValidation__uget_title(this.contents), l_document.contents)))
+    ignore(jm_appendChild_1__hU(l_node.contents, jm_toXmlNode_1__hO__xDocument(c_PageValidation__uget_title(this.contents), l_document.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

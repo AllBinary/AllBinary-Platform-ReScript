@@ -48,7 +48,7 @@ and c_MotionRectanglesResultsEvent__init_3 = (jp_this, jp_p_anyType, jp_p_frame,
     }
     ignore(c_MotionRectanglesResultsEvent__initFields(this.contents))
     ignore(c_MotionRectanglesResultsEvent__uset_frame(this.contents, l_frame.contents))
-    ignore(jm_setMotionRectangles_1__hO(this.contents, l_motionRectangles.contents))
+    ignore(jm_setMotionRectangles_1__hO__xMotionRectangles(this.contents, l_motionRectangles.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -78,7 +78,7 @@ and c_MotionRectanglesResultsEvent__m_getMotionRectangles_0 = (jp_this) => {
   let this = ref(jp_this)
     c_MotionRectanglesResultsEvent__uget_motionRectangles(this.contents)
 }
-and c_MotionRectanglesResultsEvent__m_setMotionRectangles_1__pO = (jp_this, jp_p_motionRectangles) => {
+and c_MotionRectanglesResultsEvent__m_setMotionRectangles_1__pO__xMotionRectangles = (jp_this, jp_p_motionRectangles) => {
   let this = ref(jp_this)
   let p_motionRectangles = ref(jp_p_motionRectangles)
   let l_motionRectangles = ref(0.0)

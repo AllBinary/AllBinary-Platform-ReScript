@@ -62,7 +62,7 @@ and c_FillAnimation__new_4 = (jp_p_pixelBuffer, jp_p_width, jp_p_height, jp_p_an
   | JReturn(jrv) => jrv
   }
 }
-and c_FillAnimation__m_setBasicColorP_1__pO = (jp_this, jp_p_basicColor) => {
+and c_FillAnimation__m_setBasicColorP_1__pO__xBasicColor = (jp_this, jp_p_basicColor) => {
   let this = ref(jp_this)
   let p_basicColor = ref(jp_p_basicColor)
   let l_basicColor = ref(0.0)
@@ -73,7 +73,7 @@ and c_FillAnimation__m_setBasicColorP_1__pO = (jp_this, jp_p_basicColor) => {
     if ((jm_getBasicColorP_0(this.contents) == 0.0) || (jm_intValue_0(jm_getBasicColorP_0(this.contents)) != jm_intValue_0(l_basicColor.contents))) {
       l_changed := 1.0
     }
-    ignore(c_IndexedAnimation__m_setBasicColorP_1__hO(this.contents, l_basicColor.contents))
+    ignore(c_IndexedAnimation__m_setBasicColorP_1__hO__xBasicColor(this.contents, l_basicColor.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -88,7 +88,7 @@ and c_FillAnimation__m_setBasicColorP_1__pO = (jp_this, jp_p_basicColor) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_FillAnimation__m_changeBasicColor_1__pO = (jp_this, jp_p_basicColor) => {
+and c_FillAnimation__m_changeBasicColor_1__pO__xBasicColor = (jp_this, jp_p_basicColor) => {
   let this = ref(jp_this)
   let p_basicColor = ref(jp_p_basicColor)
   let l_basicColor = ref(0.0)
@@ -99,7 +99,7 @@ and c_FillAnimation__m_changeBasicColor_1__pO = (jp_this, jp_p_basicColor) => {
     if ((jm_getChangeBasicColor_0(this.contents) == 0.0) || (jm_intValue_0(jm_getChangeBasicColor_0(this.contents)) != jm_intValue_0(l_basicColor.contents))) {
       l_changed := 1.0
     }
-    ignore(c_IndexedAnimation__m_changeBasicColor_1__hO(this.contents, l_basicColor.contents))
+    ignore(c_IndexedAnimation__m_changeBasicColor_1__hO__xBasicColor(this.contents, l_basicColor.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -164,13 +164,13 @@ and c_FillAnimation__m_updateModifiers_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_FillAnimation__m_paint_1__pO = (jp_this, jp_p_g) => {
+and c_FillAnimation__m_paint_1__pO__xGraphics = (jp_this, jp_p_g) => {
   let this = ref(jp_this)
   let p_g = ref(jp_p_g)
   let l_g = ref(0.0)
   try {
     l_g := p_g.contents
-    ignore(jm_drawRGB_8__hAIIIIIIZ(l_g.contents, c_FillAnimation__uget_pixelBuffer(this.contents), 0.0, c_FillAnimation__uget_width(this.contents), 0.0, 0.0, c_FillAnimation__uget_width(this.contents), c_FillAnimation__uget_height(this.contents), 1.0))
+    ignore(jm_drawRGB_8__hAIIIIIIZ__xintA_int_int_int_int_int_int_boolean(l_g.contents, c_FillAnimation__uget_pixelBuffer(this.contents), 0.0, c_FillAnimation__uget_width(this.contents), 0.0, 0.0, c_FillAnimation__uget_width(this.contents), c_FillAnimation__uget_height(this.contents), 1.0))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

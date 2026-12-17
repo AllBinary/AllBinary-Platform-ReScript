@@ -60,11 +60,11 @@ and c_AbFileUpload__new_1 = (jp_p_fileItemFactory) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AbFileUpload__m_getItemIterator_1__pO = (jp_this, jp_p_request) => {
+and c_AbFileUpload__m_getItemIterator_1__pO__xHttpServletRequest = (jp_this, jp_p_request) => {
   let this = ref(jp_this)
   let p_request = ref(jp_p_request)
   let l_request = ref(0.0)
     l_request := p_request.contents
-    c_FileUpload__m_getItemIterator_1__hO(this.contents, c_ServletRequestContext__new_1(l_request.contents))
+    c_FileUpload__m_getItemIterator_1__hO__xServletRequestContext(this.contents, c_ServletRequestContext__new_1(l_request.contents))
 }
 

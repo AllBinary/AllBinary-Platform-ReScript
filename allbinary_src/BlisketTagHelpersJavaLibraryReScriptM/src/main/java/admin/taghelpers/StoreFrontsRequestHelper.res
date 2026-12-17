@@ -121,7 +121,7 @@ and c_StoreFrontsRequestHelper__m_update_0 = (jp_this) => {
     l_hashMapData := jm_toHashMap_0(c_StoreFrontsRequestHelper__uget_modifyingStoreFrontInterface(this.contents))
     try {
       while !((jexc.contents != 0.0)) {
-          ignore(jm_update_1__hO(jm_getStoreFrontsEntityInstance_0(c_StoreFrontsEntityFactory__s_getInstance_0()), l_hashMapData.contents))
+          ignore(jm_update_1__hO__xHashMap(jm_getStoreFrontsEntityInstance_0(c_StoreFrontsEntityFactory__s_getInstance_0()), l_hashMapData.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -357,7 +357,7 @@ and c_StoreFrontsRequestHelper__m_insert_0 = (jp_this) => {
     l_values := jm_toVector_0(c_StoreFrontsRequestHelper__uget_modifyingStoreFrontInterface(this.contents))
     try {
       while !((jexc.contents != 0.0)) {
-          ignore(jm_insert_1__hO(jm_getStoreFrontsEntityInstance_0(c_StoreFrontsEntityFactory__s_getInstance_0()), l_values.contents))
+          ignore(jm_insert_1__hO__xBasicArrayList(jm_getStoreFrontsEntityInstance_0(c_StoreFrontsEntityFactory__s_getInstance_0()), l_values.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

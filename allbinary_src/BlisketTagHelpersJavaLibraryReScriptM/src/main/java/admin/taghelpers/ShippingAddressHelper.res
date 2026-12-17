@@ -209,7 +209,7 @@ and c_ShippingAddressHelper__m_restore_0 = (jp_this) => {
   let l_error = ref(0.0)
   try {
     l_success := jr_str(jr_lit("jls_ed952f0208971c4d"))
-    l_result := jm_restoreTable_2__hOO(c_AbSqlTableUtil__s_getInstance_0(), c_ShippingAddressesEntity__new_1(jgetf_EMPTY_STRING(c_StringUtil__s_getInstance_0())), c_ShippingAddressHelper__uget_portion(this.contents))
+    l_result := jm_restoreTable_2__hOO__xShippingAddressesEntity_Portion(c_AbSqlTableUtil__s_getInstance_0(), c_ShippingAddressesEntity__new_1(jgetf_EMPTY_STRING(c_StringUtil__s_getInstance_0())), c_ShippingAddressHelper__uget_portion(this.contents))
     try {
       while !((jexc.contents != 0.0)) {
           if (jm_contains_1__hU(c_LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(c_LogConfigTypeFactory__s_getInstance_0())) != 0.0) {
@@ -221,7 +221,7 @@ and c_ShippingAddressHelper__m_restore_0 = (jp_this) => {
           throw(JReturn(l_result.contents))
           throw(JBreak)
         l_success := jr_str(jr_lit("jls_ed952f0208971c4d"))
-        l_result := jm_restoreTable_2__hOO(c_AbSqlTableUtil__s_getInstance_0(), c_ShippingAddressesEntity__new_1(jgetf_EMPTY_STRING(c_StringUtil__s_getInstance_0())), c_ShippingAddressHelper__uget_portion(this.contents))
+        l_result := jm_restoreTable_2__hOO__xShippingAddressesEntity_Portion(c_AbSqlTableUtil__s_getInstance_0(), c_ShippingAddressesEntity__new_1(jgetf_EMPTY_STRING(c_StringUtil__s_getInstance_0())), c_ShippingAddressHelper__uget_portion(this.contents))
       }
     } catch {
     | JBreak => ()
@@ -255,7 +255,7 @@ and c_ShippingAddressHelper__m_backup_0 = (jp_this) => {
   let l_error = ref(0.0)
   try {
     l_success := jr_str(jr_lit("jls_343cbc7789356141"))
-    l_result := jm_backupTable_1__hO(c_AbSqlTableUtil__s_getInstance_0(), c_ShippingAddressesEntity__new_1(jgetf_EMPTY_STRING(c_StringUtil__s_getInstance_0())))
+    l_result := jm_backupTable_1__hO__xShippingAddressesEntity(c_AbSqlTableUtil__s_getInstance_0(), c_ShippingAddressesEntity__new_1(jgetf_EMPTY_STRING(c_StringUtil__s_getInstance_0())))
     try {
       while !((jexc.contents != 0.0)) {
           if (jm_contains_1__hU(c_LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(c_LogConfigTypeFactory__s_getInstance_0())) != 0.0) {
@@ -267,7 +267,7 @@ and c_ShippingAddressHelper__m_backup_0 = (jp_this) => {
           throw(JReturn(l_result.contents))
           throw(JBreak)
         l_success := jr_str(jr_lit("jls_343cbc7789356141"))
-        l_result := jm_backupTable_1__hO(c_AbSqlTableUtil__s_getInstance_0(), c_ShippingAddressesEntity__new_1(jgetf_EMPTY_STRING(c_StringUtil__s_getInstance_0())))
+        l_result := jm_backupTable_1__hO__xShippingAddressesEntity(c_AbSqlTableUtil__s_getInstance_0(), c_ShippingAddressesEntity__new_1(jgetf_EMPTY_STRING(c_StringUtil__s_getInstance_0())))
       }
     } catch {
     | JBreak => ()
@@ -393,7 +393,7 @@ and c_ShippingAddressHelper__m_setToBillingAddress_0 = (jp_this) => {
     try {
       while !((jexc.contents != 0.0)) {
           if (l_streetAddress.contents != 0.0) {
-            ignore(jm_add_1__hO(jm_getInstance_1__hS(c_ShippingAddressesEntityFactory__s_getInstance_0(), jm_getUserName_0(c_ShippingAddressHelper__uget_weblisketSession(this.contents))), l_streetAddress.contents))
+            ignore(jm_add_1__hO__xStreetAddress(jm_getInstance_1__hS(c_ShippingAddressesEntityFactory__s_getInstance_0(), jm_getUserName_0(c_ShippingAddressHelper__uget_weblisketSession(this.contents))), l_streetAddress.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -435,7 +435,7 @@ and c_ShippingAddressHelper__m_delete_0 = (jp_this) => {
   let l_error = ref(0.0)
   try {
     l_success := jr_str(jr_lit("jls_0852c07e4222b1b6"))
-    ignore(jm_remove_1__hO(jm_getInstance_1__hS(c_ShippingAddressesEntityFactory__s_getInstance_0(), jm_getUserName_0(c_ShippingAddressHelper__uget_weblisketSession(this.contents))), c_Integer__new_1(jm_getId_0(c_ShippingAddressHelper__uget_streetAddress(this.contents)))))
+    ignore(jm_remove_1__hO__xInteger(jm_getInstance_1__hS(c_ShippingAddressesEntityFactory__s_getInstance_0(), jm_getUserName_0(c_ShippingAddressHelper__uget_weblisketSession(this.contents))), c_Integer__new_1(jm_getId_0(c_ShippingAddressHelper__uget_streetAddress(this.contents)))))
     try {
       while !((jexc.contents != 0.0)) {
           if (jm_contains_1__hU(c_LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(c_LogConfigTypeFactory__s_getInstance_0())) != 0.0) {
@@ -447,7 +447,7 @@ and c_ShippingAddressHelper__m_delete_0 = (jp_this) => {
           throw(JReturn(l_success.contents))
           throw(JBreak)
         l_success := jr_str(jr_lit("jls_0852c07e4222b1b6"))
-        ignore(jm_remove_1__hO(jm_getInstance_1__hS(c_ShippingAddressesEntityFactory__s_getInstance_0(), jm_getUserName_0(c_ShippingAddressHelper__uget_weblisketSession(this.contents))), c_Integer__new_1(jm_getId_0(c_ShippingAddressHelper__uget_streetAddress(this.contents)))))
+        ignore(jm_remove_1__hO__xInteger(jm_getInstance_1__hS(c_ShippingAddressesEntityFactory__s_getInstance_0(), jm_getUserName_0(c_ShippingAddressHelper__uget_weblisketSession(this.contents))), c_Integer__new_1(jm_getId_0(c_ShippingAddressHelper__uget_streetAddress(this.contents)))))
       }
     } catch {
     | JBreak => ()

@@ -156,7 +156,7 @@ and c_BasicTouchInputFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicTouchInputFactory__m_init_1__pO = (jp_this, jp_p_inputToGameKeyMapping) => {
+and c_BasicTouchInputFactory__m_init_1__pO__xInputToGameKeyMapping = (jp_this, jp_p_inputToGameKeyMapping) => {
   let this = ref(jp_this)
   let p_inputToGameKeyMapping = ref(jp_p_inputToGameKeyMapping)
   let l_inputToGameKeyMapping = ref(0.0)
@@ -226,7 +226,7 @@ and c_BasicTouchInputFactory__m_init_1__pO = (jp_this, jp_p_inputToGameKeyMappin
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicTouchInputFactory__m_updateAll_1__pO = (jp_this, jp_p_inputToGameKeyMapping) => {
+and c_BasicTouchInputFactory__m_updateAll_1__pO__xInputToGameKeyMapping = (jp_this, jp_p_inputToGameKeyMapping) => {
   let this = ref(jp_this)
   let p_inputToGameKeyMapping = ref(jp_p_inputToGameKeyMapping)
   let l_inputToGameKeyMapping = ref(0.0)
@@ -241,7 +241,7 @@ and c_BasicTouchInputFactory__m_updateAll_1__pO = (jp_this, jp_p_inputToGameKeyM
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicTouchInputFactory__m_updateAllFromList_2__pOO = (jp_this, jp_p_list, jp_p_inputToGameKeyMapping) => {
+and c_BasicTouchInputFactory__m_updateAllFromList_2__pOO__xBasicArrayList_InputToGameKeyMapping = (jp_this, jp_p_list, jp_p_inputToGameKeyMapping) => {
   let this = ref(jp_this)
   let p_list = ref(jp_p_list)
   let p_inputToGameKeyMapping = ref(jp_p_inputToGameKeyMapping)
@@ -270,7 +270,7 @@ and c_BasicTouchInputFactory__m_updateAllFromList_2__pOO = (jp_this, jp_p_list, 
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_update_1__hO(l_touchButtonInput.contents, l_inputToGameKeyMapping.contents))
+          ignore(jm_update_1__hO__xInputToGameKeyMapping(l_touchButtonInput.contents, l_inputToGameKeyMapping.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

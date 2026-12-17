@@ -353,7 +353,7 @@ and c_CanvasDom__init_1 = (jp_this, jp_p_canvasNode) => {
         throw(JReturn(0.0))
       }
       if (l_graphicItemNodeList.contents != 0.0) {
-        ignore(c_CanvasDom__uset_graphicItemHashMap(this.contents, jm_getInstance_1__hO(c_GraphicItemFactory__s_getInstance_0(), l_graphicItemNodeList.contents)))
+        ignore(c_CanvasDom__uset_graphicItemHashMap(this.contents, jm_getInstance_1__hO__xBasicArrayList(c_GraphicItemFactory__s_getInstance_0(), l_graphicItemNodeList.contents)))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
@@ -460,7 +460,7 @@ and c_CanvasDom__m_setWorkArea_2__pII = (jp_this, jp_p_x, jp_p_y) => {
   try {
     l_x := p_x.contents
     l_y := p_y.contents
-    ignore(jm_setDimension_1__hO(this.contents, c_IntegerDimension__new_2(l_x.contents, l_y.contents)))
+    ignore(jm_setDimension_1__hO__xIntegerDimension(this.contents, c_IntegerDimension__new_2(l_x.contents, l_y.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -487,7 +487,7 @@ and c_CanvasDom__m_setGrid_2__pII = (jp_this, jp_p_gridX, jp_p_gridY) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CanvasDom__m_getPointNode_2__pOS = (jp_this, jp_p_point, jp_p_pointName) => {
+and c_CanvasDom__m_getPointNode_2__pOS__xGPoint_String = (jp_this, jp_p_point, jp_p_pointName) => {
   let this = ref(jp_this)
   let p_point = ref(jp_p_point)
   let p_pointName = ref(jp_p_pointName)
@@ -518,7 +518,7 @@ and c_CanvasDom__m_getPointNode_2__pOS = (jp_this, jp_p_point, jp_p_pointName) =
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hO(l_xNode.contents, l_xTextNode.contents))
+    ignore(jm_appendChild_1__hO__xNode(l_xNode.contents, l_xTextNode.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -530,15 +530,15 @@ and c_CanvasDom__m_getPointNode_2__pOS = (jp_this, jp_p_point, jp_p_pointName) =
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hO(l_yNode.contents, l_yTextNode.contents))
+    ignore(jm_appendChild_1__hO__xNode(l_yNode.contents, l_yTextNode.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hO(l_pointNode.contents, l_xNode.contents))
+    ignore(jm_appendChild_1__hO__xNode(l_pointNode.contents, l_xNode.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hO(l_pointNode.contents, l_yNode.contents))
+    ignore(jm_appendChild_1__hO__xNode(l_pointNode.contents, l_yNode.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -572,7 +572,7 @@ and c_CanvasDom__m_toDom_0 = (jp_this) => {
   let l_graphicItemArray = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N78430 = ref(0.0)
+  let jfirst_N79764 = ref(0.0)
   let l_item = ref(0.0)
   try {
     l_document := c_WorkAreaJPanel__s_getDocument_0()
@@ -591,7 +591,7 @@ and c_CanvasDom__m_toDom_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hO(l_angleNode.contents, l_angleTextNode.contents))
+    ignore(jm_appendChild_1__hO__xNode(l_angleNode.contents, l_angleTextNode.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -607,7 +607,7 @@ and c_CanvasDom__m_toDom_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hO(l_zoomNode.contents, l_zoomTextNode.contents))
+    ignore(jm_appendChild_1__hO__xNode(l_zoomNode.contents, l_zoomTextNode.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -619,7 +619,7 @@ and c_CanvasDom__m_toDom_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hO(l_gridNode.contents, l_gridSizeNode.contents))
+    ignore(jm_appendChild_1__hO__xNode(l_gridNode.contents, l_gridSizeNode.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -631,11 +631,11 @@ and c_CanvasDom__m_toDom_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hO(l_enableNode.contents, l_enableTextNode.contents))
+    ignore(jm_appendChild_1__hO__xNode(l_enableNode.contents, l_enableTextNode.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hO(l_gridNode.contents, l_enableNode.contents))
+    ignore(jm_appendChild_1__hO__xNode(l_gridNode.contents, l_enableNode.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -647,11 +647,11 @@ and c_CanvasDom__m_toDom_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hO(l_possibleNode.contents, l_possibleTextNode.contents))
+    ignore(jm_appendChild_1__hO__xNode(l_possibleNode.contents, l_possibleTextNode.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hO(l_gridNode.contents, l_possibleNode.contents))
+    ignore(jm_appendChild_1__hO__xNode(l_gridNode.contents, l_possibleNode.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -675,11 +675,11 @@ and c_CanvasDom__m_toDom_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hO(l_widthNode.contents, l_widthTextNode.contents))
+    ignore(jm_appendChild_1__hO__xNode(l_widthNode.contents, l_widthTextNode.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hO(l_realSizeNode.contents, l_widthNode.contents))
+    ignore(jm_appendChild_1__hO__xNode(l_realSizeNode.contents, l_widthNode.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -691,31 +691,31 @@ and c_CanvasDom__m_toDom_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hO(l_heightNode.contents, l_heightTextNode.contents))
+    ignore(jm_appendChild_1__hO__xNode(l_heightNode.contents, l_heightTextNode.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hO(l_realSizeNode.contents, l_heightNode.contents))
+    ignore(jm_appendChild_1__hO__xNode(l_realSizeNode.contents, l_heightNode.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hO(l_frameNode.contents, l_angleNode.contents))
+    ignore(jm_appendChild_1__hO__xNode(l_frameNode.contents, l_angleNode.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hO(l_frameNode.contents, l_sizeNode.contents))
+    ignore(jm_appendChild_1__hO__xNode(l_frameNode.contents, l_sizeNode.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hO(l_frameNode.contents, l_zoomNode.contents))
+    ignore(jm_appendChild_1__hO__xNode(l_frameNode.contents, l_zoomNode.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hO(l_frameNode.contents, l_gridNode.contents))
+    ignore(jm_appendChild_1__hO__xNode(l_frameNode.contents, l_gridNode.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hO(l_frameNode.contents, l_realSizeNode.contents))
+    ignore(jm_appendChild_1__hO__xNode(l_frameNode.contents, l_realSizeNode.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -729,11 +729,11 @@ and c_CanvasDom__m_toDom_0 = (jp_this) => {
     }
     l_size := jr_alen(l_graphicItemArray.contents)
     l_index := 0.0
-    jfirst_N78430 := 1.0
-    if !((jfirst_N78430.contents != 0.0)) {
+    jfirst_N79764 := 1.0
+    if !((jfirst_N79764.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N78430 := 0.0
+    jfirst_N79764 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_item := jm_get_1__hO(c_CanvasDom__uget_graphicItemHashMap(this.contents), jr_aget(l_graphicItemArray.contents, l_index.contents))
@@ -748,10 +748,10 @@ and c_CanvasDom__m_toDom_0 = (jp_this) => {
               }
             }
           }
-        if !((jfirst_N78430.contents != 0.0)) {
+        if !((jfirst_N79764.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N78430 := 0.0
+        jfirst_N79764 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -759,7 +759,7 @@ and c_CanvasDom__m_toDom_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hO(l_frameNode.contents, l_graphicItemNode.contents))
+    ignore(jm_appendChild_1__hO__xNode(l_frameNode.contents, l_graphicItemNode.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -772,7 +772,7 @@ and c_CanvasDom__m_getDimension_0 = (jp_this) => {
   let this = ref(jp_this)
     c_CanvasDom__uget_dimension(this.contents)
 }
-and c_CanvasDom__m_setDimension_1__pO = (jp_this, jp_p_dimension) => {
+and c_CanvasDom__m_setDimension_1__pO__xIntegerDimension = (jp_this, jp_p_dimension) => {
   let this = ref(jp_this)
   let p_dimension = ref(jp_p_dimension)
   let l_dimension = ref(0.0)

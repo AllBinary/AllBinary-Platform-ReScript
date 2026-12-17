@@ -72,7 +72,7 @@ and c_ImageRotationUtil__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageRotationUtil__m_rotateImage_3__pOOI = (jp_this, jp_p_originalImage, jp_p_image, jp_p_totalAngle) => {
+and c_ImageRotationUtil__m_rotateImage_3__pOOI__xImage_Image_int = (jp_this, jp_p_originalImage, jp_p_image, jp_p_totalAngle) => {
   let this = ref(jp_this)
   let p_originalImage = ref(jp_p_originalImage)
   let p_image = ref(jp_p_image)
@@ -94,7 +94,7 @@ and c_ImageRotationUtil__m_rotateImage_3__pOOI = (jp_this, jp_p_originalImage, j
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      l_canvasSurface := jm_getCanvasSurface_1__hO(l_htmlImage.contents, l_canvasImage.contents)
+      l_canvasSurface := jm_getCanvasSurface_1__hO__xCanvasImage(l_htmlImage.contents, l_canvasImage.contents)
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -102,11 +102,11 @@ and c_ImageRotationUtil__m_rotateImage_3__pOOI = (jp_this, jp_p_originalImage, j
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      l_image2 := jm_rotateImageCanvasSurface_4__hOOOI(this.contents, l_originalImage.contents, l_image.contents, l_canvasSurface.contents, l_totalAngle.contents)
+      l_image2 := jm_rotateImageCanvasSurface_4__hOOOI__xImage_Image_CanvasSurface_int(this.contents, l_originalImage.contents, l_image.contents, l_canvasSurface.contents, l_totalAngle.contents)
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_drawImage_3__hOOO(this.contents, l_originalImage.contents, l_image.contents, l_canvasSurface.contents))
+      ignore(jm_drawImage_3__hOOO__xImage_Image_CanvasSurface(this.contents, l_originalImage.contents, l_image.contents, l_canvasSurface.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -118,7 +118,7 @@ and c_ImageRotationUtil__m_rotateImage_3__pOOI = (jp_this, jp_p_originalImage, j
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageRotationUtil__m_rotateImageCanvasSurfaceClear_4__pOOOI = (jp_this, jp_p_originalImage, jp_p_image, jp_p_canvasSurface, jp_p_totalAngle) => {
+and c_ImageRotationUtil__m_rotateImageCanvasSurfaceClear_4__pOOOI__xImage_Image_CanvasSurface_int = (jp_this, jp_p_originalImage, jp_p_image, jp_p_canvasSurface, jp_p_totalAngle) => {
   let this = ref(jp_this)
   let p_originalImage = ref(jp_p_originalImage)
   let p_image = ref(jp_p_image)
@@ -146,7 +146,7 @@ and c_ImageRotationUtil__m_rotateImageCanvasSurfaceClear_4__pOOOI = (jp_this, jp
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      jm_rotateImageCanvasSurface_4__hOOOI(this.contents, l_originalImage.contents, l_image.contents, l_canvasSurface.contents, l_totalAngle.contents)
+      jm_rotateImageCanvasSurface_4__hOOOI__xImage_Image_CanvasSurface_int(this.contents, l_originalImage.contents, l_image.contents, l_canvasSurface.contents, l_totalAngle.contents)
     } else {
       0.0
     }
@@ -154,7 +154,7 @@ and c_ImageRotationUtil__m_rotateImageCanvasSurfaceClear_4__pOOOI = (jp_this, jp
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageRotationUtil__m_rotateImageCanvasSurface_4__pOOOI = (jp_this, jp_p_originalImage, jp_p_image, jp_p_canvasSurface, jp_p_totalAngle) => {
+and c_ImageRotationUtil__m_rotateImageCanvasSurface_4__pOOOI__xImage_Image_CanvasSurface_int = (jp_this, jp_p_originalImage, jp_p_image, jp_p_canvasSurface, jp_p_totalAngle) => {
   let this = ref(jp_this)
   let p_originalImage = ref(jp_p_originalImage)
   let p_image = ref(jp_p_image)
@@ -182,7 +182,7 @@ and c_ImageRotationUtil__m_rotateImageCanvasSurface_4__pOOOI = (jp_this, jp_p_or
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageRotationUtil__m_drawImage_3__pOOO = (jp_this, jp_p_originalImage, jp_p_image, jp_p_canvasSurface) => {
+and c_ImageRotationUtil__m_drawImage_3__pOOO__xImage_Image_CanvasSurface = (jp_this, jp_p_originalImage, jp_p_image, jp_p_canvasSurface) => {
   let this = ref(jp_this)
   let p_originalImage = ref(jp_p_originalImage)
   let p_image = ref(jp_p_image)
@@ -210,7 +210,7 @@ and c_ImageRotationUtil__m_drawImage_3__pOOO = (jp_this, jp_p_originalImage, jp_
         throw(JReturn(0.0))
       }
     }
-    ignore(jm_drawImage_3__hOII(l_canvasSurface.contents, l_originalPlayNImage.contents, jidiv(ji((0.0 -. jm_getWidth_0(l_originalImage.contents))), 2.0), jidiv(ji((0.0 -. jm_getHeight_0(l_originalImage.contents))), 2.0)))
+    ignore(jm_drawImage_3__hOII__xImage_int_int(l_canvasSurface.contents, l_originalPlayNImage.contents, jidiv(ji((0.0 -. jm_getWidth_0(l_originalImage.contents))), 2.0), jidiv(ji((0.0 -. jm_getHeight_0(l_originalImage.contents))), 2.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -219,7 +219,7 @@ and c_ImageRotationUtil__m_drawImage_3__pOOO = (jp_this, jp_p_originalImage, jp_
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageRotationUtil__m_createRotatedImage_2__pOI = (jp_this, jp_p_originalImage, jp_p_rotationInDegrees) => {
+and c_ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int = (jp_this, jp_p_originalImage, jp_p_rotationInDegrees) => {
   let this = ref(jp_this)
   let p_originalImage = ref(jp_p_originalImage)
   let p_rotationInDegrees = ref(jp_p_rotationInDegrees)
@@ -234,7 +234,7 @@ and c_ImageRotationUtil__m_createRotatedImage_2__pOI = (jp_this, jp_p_originalIm
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_rotatedImage := jm_rotateImage_3__hOOI(this.contents, l_originalImage.contents, l_image.contents, l_rotationInDegrees.contents)
+    l_rotatedImage := jm_rotateImage_3__hOOI__xImage_Image_int(this.contents, l_originalImage.contents, l_image.contents, l_rotationInDegrees.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

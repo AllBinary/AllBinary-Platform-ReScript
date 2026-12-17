@@ -89,7 +89,7 @@ and c_HtmlLengthInput__new_5 = (jp_p_before, jp_p_type, jp_p_name, jp_p_value, j
   | JReturn(jrv) => jrv
   }
 }
-and c_HtmlLengthInput__m_setMaxLength_1__pO = (jp_this, jp_p_length) => {
+and c_HtmlLengthInput__m_setMaxLength_1__pO__xInteger = (jp_this, jp_p_length) => {
   let this = ref(jp_this)
   let p_length = ref(jp_p_length)
   let l_length = ref(0.0)
@@ -99,7 +99,7 @@ and c_HtmlLengthInput__m_setMaxLength_1__pO = (jp_this, jp_p_length) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_HtmlLengthInput__u_addAttribute_2__hSI(this.contents, c_HtmlLengthInput__uget_MAXLENGTH(this.contents), jr_alen(this.contents)))
+    ignore(c_HtmlLengthInput__u_addAttribute_2__hSI(this.contents, c_HtmlLengthInput__uget_MAXLENGTH(this.contents), c_HtmlLengthInput__uget_length(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -108,7 +108,7 @@ and c_HtmlLengthInput__m_setMaxLength_1__pO = (jp_this, jp_p_length) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_HtmlLengthInput__m_setSize_1__pO = (jp_this, jp_p_size) => {
+and c_HtmlLengthInput__m_setSize_1__pO__xInteger = (jp_this, jp_p_size) => {
   let this = ref(jp_this)
   let p_size = ref(jp_p_size)
   let l_size = ref(0.0)

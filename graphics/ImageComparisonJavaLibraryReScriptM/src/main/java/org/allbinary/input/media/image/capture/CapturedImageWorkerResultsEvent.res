@@ -48,7 +48,7 @@ and c_CapturedImageWorkerResultsEvent__init_3 = (jp_this, jp_p_anyType, jp_p_fra
     }
     ignore(c_CapturedImageWorkerResultsEvent__initFields(this.contents))
     ignore(c_CapturedImageWorkerResultsEvent__uset_frame(this.contents, l_frame.contents))
-    ignore(jm_setBufferedImage_1__hO(this.contents, l_bufferedImage.contents))
+    ignore(jm_setBufferedImage_1__hO__xBufferedImage(this.contents, l_bufferedImage.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -78,7 +78,7 @@ and c_CapturedImageWorkerResultsEvent__m_getBufferedImage_0 = (jp_this) => {
   let this = ref(jp_this)
     c_CapturedImageWorkerResultsEvent__uget_bufferedImage(this.contents)
 }
-and c_CapturedImageWorkerResultsEvent__m_setBufferedImage_1__pO = (jp_this, jp_p_bufferedImage) => {
+and c_CapturedImageWorkerResultsEvent__m_setBufferedImage_1__pO__xBufferedImage = (jp_this, jp_p_bufferedImage) => {
   let this = ref(jp_this)
   let p_bufferedImage = ref(jp_p_bufferedImage)
   let l_bufferedImage = ref(0.0)

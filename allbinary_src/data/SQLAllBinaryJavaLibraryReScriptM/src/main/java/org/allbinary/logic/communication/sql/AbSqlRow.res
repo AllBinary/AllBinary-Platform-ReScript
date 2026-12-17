@@ -136,7 +136,7 @@ and c_AbSqlRow__m_getValue_1__pS = (jp_this, jp_p_value) => {
       l_value.contents
     }
 }
-and c_AbSqlRow__m_updateWhere_3__pSSO = (jp_this, jp_p_key, jp_p_value, jp_p_updatedKeyValuePairs) => {
+and c_AbSqlRow__m_updateWhere_3__pSSO__xString_String_HashMap = (jp_this, jp_p_key, jp_p_value, jp_p_updatedKeyValuePairs) => {
   let this = ref(jp_this)
   let p_key = ref(jp_p_key)
   let p_value = ref(jp_p_value)
@@ -296,7 +296,7 @@ and c_AbSqlRow__m_updateWhere_3__pSSO = (jp_this, jp_p_key, jp_p_value, jp_p_upd
   | JReturn(jrv) => jrv
   }
 }
-and c_AbSqlRow__m_updateWhere_2__pOO = (jp_this, jp_p_whereKeyValuePairs, jp_p_updatedKeyValuePairs) => {
+and c_AbSqlRow__m_updateWhere_2__pOO__xHashMap_HashMap = (jp_this, jp_p_whereKeyValuePairs, jp_p_updatedKeyValuePairs) => {
   let this = ref(jp_this)
   let p_whereKeyValuePairs = ref(jp_p_whereKeyValuePairs)
   let p_updatedKeyValuePairs = ref(jp_p_updatedKeyValuePairs)
@@ -596,7 +596,7 @@ and c_AbSqlRow__m_deleteWhere_2__pSS = (jp_this, jp_p_key, jp_p_value) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AbSqlRow__m_deleteWhere_1__pO = (jp_this, jp_p_keysAndValues) => {
+and c_AbSqlRow__m_deleteWhere_1__pO__xHashMap = (jp_this, jp_p_keysAndValues) => {
   let this = ref(jp_this)
   let p_keysAndValues = ref(jp_p_keysAndValues)
   let l_keysAndValues = ref(0.0)
@@ -727,7 +727,7 @@ and c_AbSqlRow__m_deleteWhere_1__pO = (jp_this, jp_p_keysAndValues) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AbSqlRow__m_insert_1__pO = (jp_this, jp_p_values) => {
+and c_AbSqlRow__m_insert_1__pO__xBasicArrayList = (jp_this, jp_p_values) => {
   let this = ref(jp_this)
   let p_values = ref(jp_p_values)
   let l_values = ref(0.0)
@@ -765,7 +765,7 @@ and c_AbSqlRow__m_insert_1__pO = (jp_this, jp_p_values) => {
           jfirst_N78403 := 0.0
           try {
             while !(!((l_i.contents < ji((jm_size_0(l_values.contents) -. 1.0))))) {
-                l_value := jm_getValue_1__hO(this.contents, jm_get_1__hI(l_values.contents, l_i.contents))
+                l_value := jm_getValue_1__hO__xString(this.contents, jm_get_1__hI(l_values.contents, l_i.contents))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
@@ -792,7 +792,7 @@ and c_AbSqlRow__m_insert_1__pO = (jp_this, jp_p_values) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_value := jm_getValue_1__hO(this.contents, jm_get_1__hI(l_values.contents, ji((jm_size_0(l_values.contents) -. 1.0))))
+          l_value := jm_getValue_1__hO__xString(this.contents, jm_get_1__hI(l_values.contents, ji((jm_size_0(l_values.contents) -. 1.0))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -845,7 +845,7 @@ and c_AbSqlRow__m_insert_1__pO = (jp_this, jp_p_values) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AbSqlRow__m_getRow_1__pO = (jp_this, jp_p_keysAndValues) => {
+and c_AbSqlRow__m_getRow_1__pO__xHashMap = (jp_this, jp_p_keysAndValues) => {
   let this = ref(jp_this)
   let p_keysAndValues = ref(jp_p_keysAndValues)
   let l_keysAndValues = ref(0.0)
@@ -1049,14 +1049,14 @@ and c_AbSqlRow__m_getRow_1__pO = (jp_this, jp_p_keysAndValues) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AbSqlRow__m_getRows_1__pO = (jp_this, jp_p_keysAndValues) => {
+and c_AbSqlRow__m_getRows_1__pO__xHashMap = (jp_this, jp_p_keysAndValues) => {
   let this = ref(jp_this)
   let p_keysAndValues = ref(jp_p_keysAndValues)
   let l_keysAndValues = ref(0.0)
     l_keysAndValues := p_keysAndValues.contents
-    jm_getRows_2__hOS(this.contents, l_keysAndValues.contents, jgetf_EMPTY_STRING(c_StringUtil__s_getInstance_0()))
+    jm_getRows_2__hOS__xHashMap_String(this.contents, l_keysAndValues.contents, jgetf_EMPTY_STRING(c_StringUtil__s_getInstance_0()))
 }
-and c_AbSqlRow__m_getRows_2__pOS = (jp_this, jp_p_keysAndValues, jp_p_more) => {
+and c_AbSqlRow__m_getRows_2__pOS__xHashMap_String = (jp_this, jp_p_keysAndValues, jp_p_more) => {
   let this = ref(jp_this)
   let p_keysAndValues = ref(jp_p_keysAndValues)
   let p_more = ref(jp_p_more)
@@ -1234,7 +1234,7 @@ and c_AbSqlRow__m_getRows_2__pOS = (jp_this, jp_p_keysAndValues, jp_p_more) => {
                     throw(JBreak)
                   }
                 }
-                ignore(jm_add_1__hO(l_rows.contents, l_result.contents))
+                ignore(jm_add_1__hO__xHashMap(l_rows.contents, l_result.contents))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
@@ -1370,7 +1370,7 @@ and c_AbSqlRow__m_getAllRows_0 = (jp_this) => {
                     throw(JBreak)
                   }
                 }
-                ignore(jm_add_1__hO(l_rows.contents, l_result.contents))
+                ignore(jm_add_1__hO__xHashMap(l_rows.contents, l_result.contents))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
@@ -1407,7 +1407,7 @@ and c_AbSqlRow__m_getAllRows_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AbSqlRow__m_getRowsWhereBetween_4__pOSSS = (jp_this, jp_p_whereKeyValuePairs, jp_p_betweenColumn, jp_p_smallest, jp_p_largest) => {
+and c_AbSqlRow__m_getRowsWhereBetween_4__pOSSS__xHashMap_String_String_String = (jp_this, jp_p_whereKeyValuePairs, jp_p_betweenColumn, jp_p_smallest, jp_p_largest) => {
   let this = ref(jp_this)
   let p_whereKeyValuePairs = ref(jp_p_whereKeyValuePairs)
   let p_betweenColumn = ref(jp_p_betweenColumn)
@@ -1628,7 +1628,7 @@ and c_AbSqlRow__m_getRowsWhereBetween_4__pOSSS = (jp_this, jp_p_whereKeyValuePai
                     throw(JBreak)
                   }
                 }
-                ignore(jm_add_1__hO(l_rows.contents, l_result.contents))
+                ignore(jm_add_1__hO__xHashMap(l_rows.contents, l_result.contents))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
@@ -1820,7 +1820,7 @@ and c_AbSqlRow__m_getRowsWhereBetween_3__pSSS = (jp_this, jp_p_betweenColumn, jp
                     throw(JBreak)
                   }
                 }
-                ignore(jm_add_1__hO(l_rows.contents, l_result.contents))
+                ignore(jm_add_1__hO__xHashMap(l_rows.contents, l_result.contents))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }

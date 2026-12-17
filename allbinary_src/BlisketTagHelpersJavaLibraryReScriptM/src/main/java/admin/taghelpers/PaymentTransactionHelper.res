@@ -171,7 +171,7 @@ and c_PaymentTransactionHelper__m_restore_0 = (jp_this) => {
   let l_error = ref(0.0)
   try {
     l_success := jr_str(jr_lit("jls_ed952f0208971c4d"))
-    l_result := jm_restoreTable_2__hOO(c_AbSqlTableUtil__s_getInstance_0(), c_TransactionEntity__new_0(), c_PaymentTransactionHelper__uget_portion(this.contents))
+    l_result := jm_restoreTable_2__hOO__xTransactionEntity_Portion(c_AbSqlTableUtil__s_getInstance_0(), c_TransactionEntity__new_0(), c_PaymentTransactionHelper__uget_portion(this.contents))
     try {
       while !((jexc.contents != 0.0)) {
           if (jm_contains_1__hU(c_LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(c_LogConfigTypeFactory__s_getInstance_0())) != 0.0) {
@@ -183,7 +183,7 @@ and c_PaymentTransactionHelper__m_restore_0 = (jp_this) => {
           throw(JReturn(l_result.contents))
           throw(JBreak)
         l_success := jr_str(jr_lit("jls_ed952f0208971c4d"))
-        l_result := jm_restoreTable_2__hOO(c_AbSqlTableUtil__s_getInstance_0(), c_TransactionEntity__new_0(), c_PaymentTransactionHelper__uget_portion(this.contents))
+        l_result := jm_restoreTable_2__hOO__xTransactionEntity_Portion(c_AbSqlTableUtil__s_getInstance_0(), c_TransactionEntity__new_0(), c_PaymentTransactionHelper__uget_portion(this.contents))
       }
     } catch {
     | JBreak => ()
@@ -217,7 +217,7 @@ and c_PaymentTransactionHelper__m_backup_0 = (jp_this) => {
   let l_error = ref(0.0)
   try {
     l_success := jr_str(jr_lit("jls_ed952f0208971c4d"))
-    l_result := jm_backupTable_1__hO(c_AbSqlTableUtil__s_getInstance_0(), c_TransactionEntity__new_0())
+    l_result := jm_backupTable_1__hO__xTransactionEntity(c_AbSqlTableUtil__s_getInstance_0(), c_TransactionEntity__new_0())
     try {
       while !((jexc.contents != 0.0)) {
           if (jm_contains_1__hU(c_LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(c_LogConfigTypeFactory__s_getInstance_0())) != 0.0) {
@@ -229,7 +229,7 @@ and c_PaymentTransactionHelper__m_backup_0 = (jp_this) => {
           throw(JReturn(l_result.contents))
           throw(JBreak)
         l_success := jr_str(jr_lit("jls_ed952f0208971c4d"))
-        l_result := jm_backupTable_1__hO(c_AbSqlTableUtil__s_getInstance_0(), c_TransactionEntity__new_0())
+        l_result := jm_backupTable_1__hO__xTransactionEntity(c_AbSqlTableUtil__s_getInstance_0(), c_TransactionEntity__new_0())
       }
     } catch {
     | JBreak => ()

@@ -90,7 +90,7 @@ and c_StreetAddress__init_1 = (jp_this, jp_p_node) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_StreetAddress__uset_name(this.contents, c_DomNodeHelper__s_getTextNodeValue_1__hO(l_nameNode.contents)))
+    ignore(c_StreetAddress__uset_name(this.contents, c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_nameNode.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -98,7 +98,7 @@ and c_StreetAddress__init_1 = (jp_this, jp_p_node) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_StreetAddress__uset_street(this.contents, c_DomNodeHelper__s_getTextNodeValue_1__hO(l_streetNode.contents)))
+    ignore(c_StreetAddress__uset_street(this.contents, c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_streetNode.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -106,7 +106,7 @@ and c_StreetAddress__init_1 = (jp_this, jp_p_node) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_StreetAddress__uset_city(this.contents, c_DomNodeHelper__s_getTextNodeValue_1__hO(l_cityNode.contents)))
+    ignore(c_StreetAddress__uset_city(this.contents, c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_cityNode.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -114,7 +114,7 @@ and c_StreetAddress__init_1 = (jp_this, jp_p_node) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_StreetAddress__uset_state(this.contents, c_DomNodeHelper__s_getTextNodeValue_1__hO(l_stateNode.contents)))
+    ignore(c_StreetAddress__uset_state(this.contents, c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_stateNode.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -122,7 +122,7 @@ and c_StreetAddress__init_1 = (jp_this, jp_p_node) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_StreetAddress__uset_code(this.contents, c_DomNodeHelper__s_getTextNodeValue_1__hO(l_codeNode.contents)))
+    ignore(c_StreetAddress__uset_code(this.contents, c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_codeNode.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -130,7 +130,7 @@ and c_StreetAddress__init_1 = (jp_this, jp_p_node) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_StreetAddress__uset_country(this.contents, c_DomNodeHelper__s_getTextNodeValue_1__hO(l_countryNode.contents)))
+    ignore(c_StreetAddress__uset_country(this.contents, c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_countryNode.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -644,7 +644,7 @@ and c_StreetAddress__m_toValidationInfoDoc_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_StreetAddress__m_toValidationInfoNode_1__pO = (jp_this, jp_p_document) => {
+and c_StreetAddress__m_toValidationInfoNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -656,7 +656,7 @@ and c_StreetAddress__m_toValidationInfoNode_1__pO = (jp_this, jp_p_document) => 
     l_node := jm_createElement_1__hS(l_document.contents, c_StreetAddressData__sget_FORM())
     try {
       while !((jexc.contents != 0.0)) {
-          ignore(jm_appendChild_1__hO(l_node.contents, jm_toXmlNode_1__hO(this.contents, l_document.contents)))
+          ignore(jm_appendChild_1__hO(l_node.contents, jm_toXmlNode_1__hO__xDocument(this.contents, l_document.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -732,7 +732,7 @@ and c_StreetAddress__m_toHashMap_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_StreetAddress__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_StreetAddress__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -743,7 +743,7 @@ and c_StreetAddress__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
   let l_size = ref(0.0)
   let l_node = ref(0.0)
   let l_i = ref(0.0)
-  let jfirst_N77957 = ref(0.0)
+  let jfirst_N79255 = ref(0.0)
   let l_name = ref(0.0)
   let l_value = ref(0.0)
   try {
@@ -770,29 +770,29 @@ and c_StreetAddress__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
       throw(JReturn(0.0))
     }
     l_i := 0.0
-    jfirst_N77957 := 1.0
-    if !((jfirst_N77957.contents != 0.0)) {
+    jfirst_N79255 := 1.0
+    if !((jfirst_N79255.contents != 0.0)) {
       l_i := ji((l_i.contents +. 1.0))
     }
-    jfirst_N77957 := 0.0
+    jfirst_N79255 := 0.0
     try {
       while !(!((l_i.contents < l_size.contents))) {
           l_name := jr_aget(l_keyArray.contents, l_i.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_value := jm_getNonNull_1__hO(l_stringUtil.contents, jm_get_1__hS(l_hashMap.contents, l_name.contents))
+          l_value := jm_getNonNull_1__hO__xString(l_stringUtil.contents, jm_get_1__hS(l_hashMap.contents, l_name.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_appendChild_1__hU(l_node.contents, c_ModDomHelper__s_createNameValueNodes_3__hOSS(l_document.contents, l_name.contents, l_value.contents)))
+          ignore(jm_appendChild_1__hU(l_node.contents, c_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document.contents, l_name.contents, l_value.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N77957.contents != 0.0)) {
+        if !((jfirst_N79255.contents != 0.0)) {
           l_i := ji((l_i.contents +. 1.0))
         }
-        jfirst_N77957 := 0.0
+        jfirst_N79255 := 0.0
       }
     } catch {
     | JBreak => ()

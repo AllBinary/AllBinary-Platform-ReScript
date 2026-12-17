@@ -268,7 +268,7 @@ and c_WindowsHardware__m_toString_0 = (jp_this) => {
   let l_hardwareBuffer = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N72061 = ref(0.0)
+  let jfirst_N72104 = ref(0.0)
   let l_componentInterface = ref(0.0)
   try {
     l_hardwareBuffer := c_StringMaker__new_0()
@@ -280,11 +280,11 @@ and c_WindowsHardware__m_toString_0 = (jp_this) => {
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N72061 := 1.0
-    if !((jfirst_N72061.contents != 0.0)) {
+    jfirst_N72104 := 1.0
+    if !((jfirst_N72104.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N72061 := 0.0
+    jfirst_N72104 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_componentInterface := jm_get_1__hI(c_WindowsHardware__uget_componentInterfaceVector(this.contents), l_index.contents)
@@ -299,10 +299,10 @@ and c_WindowsHardware__m_toString_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N72061.contents != 0.0)) {
+        if !((jfirst_N72104.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N72061 := 0.0
+        jfirst_N72104 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -315,14 +315,14 @@ and c_WindowsHardware__m_toString_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_WindowsHardware__m_compareTo_1__pO = (jp_this, jp_p_hardwareInterface) => {
+and c_WindowsHardware__m_compareTo_1__pO__xHardwareInterface = (jp_this, jp_p_hardwareInterface) => {
   let this = ref(jp_this)
   let p_hardwareInterface = ref(jp_p_hardwareInterface)
   let l_hardwareInterface = ref(0.0)
     l_hardwareInterface := p_hardwareInterface.contents
     1.0
 }
-and c_WindowsHardware__m_difference_1__pO = (jp_this, jp_p_hardwareInterface) => {
+and c_WindowsHardware__m_difference_1__pO__xHardwareInterface = (jp_this, jp_p_hardwareInterface) => {
   let this = ref(jp_this)
   let p_hardwareInterface = ref(jp_p_hardwareInterface)
   let l_hardwareInterface = ref(0.0)

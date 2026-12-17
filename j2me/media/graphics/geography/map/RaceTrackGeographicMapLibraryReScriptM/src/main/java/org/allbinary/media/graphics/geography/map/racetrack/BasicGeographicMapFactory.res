@@ -55,7 +55,7 @@ and c_BasicGeographicMapFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicGeographicMapFactory__m_getInstance_5__pOOOOO = (jp_this, jp_p_raceTrackInfo, jp_p_raceTrackData, jp_p_tiledLayerFactoryInterface, jp_p_geographicMapCellPositionFactoryInterface, jp_p_geographicMapCellTypeFactory) => {
+and c_BasicGeographicMapFactory__m_getInstance_5__pOOOOO__xRaceTrackInfo_RaceTrackData_AllBinaryTiledLayerFactoryInterface_GeographicMapCellPositionFactoryInterface_GeographicMapCellTypeFactory = (jp_this, jp_p_raceTrackInfo, jp_p_raceTrackData, jp_p_tiledLayerFactoryInterface, jp_p_geographicMapCellPositionFactoryInterface, jp_p_geographicMapCellTypeFactory) => {
   let this = ref(jp_this)
   let p_raceTrackInfo = ref(jp_p_raceTrackInfo)
   let p_raceTrackData = ref(jp_p_raceTrackData)
@@ -72,6 +72,6 @@ and c_BasicGeographicMapFactory__m_getInstance_5__pOOOOO = (jp_this, jp_p_raceTr
     l_tiledLayerFactoryInterface := p_tiledLayerFactoryInterface.contents
     l_geographicMapCellPositionFactoryInterface := p_geographicMapCellPositionFactoryInterface.contents
     l_geographicMapCellTypeFactory := p_geographicMapCellTypeFactory.contents
-    c_BasicGeographicMap__new_9(jm_getAt_1__hI(c_SmallIntegerSingletonFactory__s_getInstance_0(), ji((ji((jm_intValue_0(jm_getId_0(l_raceTrackInfo.contents)) +. 100.0)) +. 1.0))), jm_getName_0(l_raceTrackInfo.contents), jm_getCellTypeIdToGeographicMapCellTypeArray_0(l_raceTrackData.contents), jm_getMiniInstance_1__hO(l_tiledLayerFactoryInterface.contents, l_raceTrackData.contents), jgetf_CLEAR_COLOR(c_BasicColorFactory__s_getInstance_0()), jgetf_CLEAR_COLOR(c_BasicColorFactory__s_getInstance_0()), l_geographicMapCellPositionFactoryInterface.contents, c_GeographicMapCellPositionBaseFactory__new_0(), l_geographicMapCellTypeFactory.contents)
+    c_BasicGeographicMap__new_9(jm_getAt_1__hI(c_SmallIntegerSingletonFactory__s_getInstance_0(), ji((ji((jm_intValue_0(jm_getId_0(l_raceTrackInfo.contents)) +. 100.0)) +. 1.0))), jm_getName_0(l_raceTrackInfo.contents), jm_getCellTypeIdToGeographicMapCellTypeArray_0(l_raceTrackData.contents), jm_getMiniInstance_1__hO__xRaceTrackData(l_tiledLayerFactoryInterface.contents, l_raceTrackData.contents), jgetf_CLEAR_COLOR(c_BasicColorFactory__s_getInstance_0()), jgetf_CLEAR_COLOR(c_BasicColorFactory__s_getInstance_0()), l_geographicMapCellPositionFactoryInterface.contents, c_GeographicMapCellPositionBaseFactory__new_0(), l_geographicMapCellTypeFactory.contents)
 }
 

@@ -116,7 +116,7 @@ and c_PreLogUtil__s_putOE_4__pSOSO = (jp_p_specialMessage, jp_p_anyType, jp_p_fu
         throw(JReturn(0.0))
       }
     }
-    l_message := jm_get_4__hSSSO(c_LogFormatUtil__s_getInstance_0(), l_className.contents, l_functionName.contents, l_specialMessage.contents, l_exception.contents)
+    l_message := jm_get_4__hSSSO__xString_String_String_Any(c_LogFormatUtil__s_getInstance_0(), l_className.contents, l_functionName.contents, l_specialMessage.contents, l_exception.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -170,7 +170,7 @@ and c_PreLogUtil__s_putSE_4__pSSSO = (jp_p_specialMessage, jp_p_className, jp_p_
     l_className := p_className.contents
     l_functionName := p_functionName.contents
     l_exception := p_exception.contents
-    l_message := jm_get_4__hSSSO(c_LogFormatUtil__s_getInstance_0(), l_className.contents, l_functionName.contents, l_specialMessage.contents, l_exception.contents)
+    l_message := jm_get_4__hSSSO__xString_String_String_Any(c_LogFormatUtil__s_getInstance_0(), l_className.contents, l_functionName.contents, l_specialMessage.contents, l_exception.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

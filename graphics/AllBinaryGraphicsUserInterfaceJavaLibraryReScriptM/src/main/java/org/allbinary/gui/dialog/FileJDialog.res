@@ -116,7 +116,7 @@ and c_FileJDialog__new_2 = (jp_p_parent, jp_p_modal) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_FileJDialog__m_addFinishedListener_1__pO = (jp_this, jp_p_finishedListenerInterface) => {
+and c_FileJDialog__m_addFinishedListener_1__pO__xFileJDialogListenerInterface = (jp_this, jp_p_finishedListenerInterface) => {
   let this = ref(jp_this)
   let p_finishedListenerInterface = ref(jp_p_finishedListenerInterface)
   let l_finishedListenerInterface = ref(0.0)
@@ -136,7 +136,7 @@ and c_FileJDialog__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addActionListener_1__hO(c_FileJDialog__uget_jFileChooser1(this.contents), c_FileJDialog_1__new_1(this.contents)))
+    ignore(jm_addActionListener_1__hO__xActionListener(c_FileJDialog__uget_jFileChooser1(this.contents), c_FileJDialog_1__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -144,7 +144,7 @@ and c_FileJDialog__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setLayout_1__hO(c_FileJDialog__u_getContentPane_0(this.contents), l_layout.contents))
+    ignore(jm_setLayout_1__hO__xGroupLayout(c_FileJDialog__u_getContentPane_0(this.contents), l_layout.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -165,7 +165,7 @@ and c_FileJDialog__m_initComponents_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_FileJDialog__m_jFileChooser1ActionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_FileJDialog__m_jFileChooser1ActionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -188,7 +188,7 @@ and c_FileJDialog__m_jFileChooser1ActionPerformed_1__pO = (jp_this, jp_p_evt) =>
     }
     if (jm_getActionCommand_0(l_evt.contents) == jgetf_APPROVE_SELECTION(jm_getJFileChooser1_0(this.contents))) {
       if ((l_files.contents != 0.0) && (jr_alen(l_files.contents) > 0.0)) {
-        ignore(jm_onFiles_1__hA(c_FileJDialog__uget_finishedListenerInterface(this.contents), l_files.contents))
+        ignore(jm_onFiles_1__hA__xFileA(c_FileJDialog__uget_finishedListenerInterface(this.contents), l_files.contents))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
@@ -205,7 +205,7 @@ and c_FileJDialog__s_main_1__pA = (jp_p_args) => {
   try {
     ignore(c_FileJDialog__clinit())
     l_args := p_args.contents
-    ignore(c_EventQueue__s_invokeLater_1__hO(c_FileJDialog_2__new_1(0.0)))
+    ignore(c_EventQueue__s_invokeLater_1__hO__xARunnable(c_FileJDialog_2__new_1(0.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -218,7 +218,7 @@ and c_FileJDialog__m_getJFileChooser1_0 = (jp_this) => {
   let this = ref(jp_this)
     c_FileJDialog__uget_jFileChooser1(this.contents)
 }
-and c_FileJDialog__m_setJFileChooser1_1__pO = (jp_this, jp_p_jFileChooser1) => {
+and c_FileJDialog__m_setJFileChooser1_1__pO__xJFileChooser = (jp_this, jp_p_jFileChooser1) => {
   let this = ref(jp_this)
   let p_jFileChooser1 = ref(jp_p_jFileChooser1)
   let l_jFileChooser1 = ref(0.0)
@@ -255,13 +255,13 @@ and c_FileJDialog_1__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_FileJDialog_1__m_actionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_FileJDialog_1__m_actionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_FileJDialog_1__u_jFileChooser1ActionPerformed_1__hU(this.contents, l_evt.contents))
+    ignore(c_FileJDialog_1__u_jFileChooser1ActionPerformed_1__hU__xActionEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

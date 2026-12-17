@@ -56,14 +56,14 @@ and c_LifeLayer__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_LifeLayer__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_LifeLayer__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
     l_graphics := p_graphics.contents
     0.0
 }
-and c_LifeLayer__m_visit_1__pO = (jp_this, jp_p_lifeInterface) => {
+and c_LifeLayer__m_visit_1__pO__xLife = (jp_this, jp_p_lifeInterface) => {
   let this = ref(jp_this)
   let p_lifeInterface = ref(jp_p_lifeInterface)
   let l_lifeInterface = ref(0.0)

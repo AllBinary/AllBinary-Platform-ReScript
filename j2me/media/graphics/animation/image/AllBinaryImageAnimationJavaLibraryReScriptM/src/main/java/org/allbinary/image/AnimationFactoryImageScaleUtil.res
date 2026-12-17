@@ -80,7 +80,7 @@ and c_AnimationFactoryImageScaleUtil__s_getInstance_0 = () => {
     ignore(c_AnimationFactoryImageScaleUtil__clinit())
     c_AnimationFactoryImageScaleUtil__sget_instance()
 }
-and c_AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII = (jp_this, jp_p_image, jp_p_width, jp_p_height, jp_p_scaleWidth, jp_p_scaleHeight) => {
+and c_AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII__xImage_int_int_int_int = (jp_this, jp_p_image, jp_p_width, jp_p_height, jp_p_scaleWidth, jp_p_scaleHeight) => {
   let this = ref(jp_this)
   let p_image = ref(jp_p_image)
   let p_width = ref(jp_p_width)
@@ -112,7 +112,7 @@ and c_AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII = (jp_this, jp_p_i
       } else {
         l_scaledWidth := jr_d2i((jr_f32((l_scaleX.contents *. jr_f32(l_width.contents)))))
         l_scaledHeight := jr_d2i((jr_f32((l_scaleY.contents *. jr_f32(l_height.contents)))))
-        l_scaledImage := jm_scale_3__hOII(c_AnimationFactoryImageScaleUtil__uget_imageScaleUtil(this.contents), l_image.contents, l_scaledWidth.contents, l_scaledHeight.contents)
+        l_scaledImage := jm_scale_3__hOII__xImage_int_int(c_AnimationFactoryImageScaleUtil__uget_imageScaleUtil(this.contents), l_image.contents, l_scaledWidth.contents, l_scaledHeight.contents)
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
@@ -125,7 +125,7 @@ and c_AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII = (jp_this, jp_p_i
   | JReturn(jrv) => jrv
   }
 }
-and c_AnimationFactoryImageScaleUtil__m_processAdjust_1__pO = (jp_this, jp_p_baseImageAnimationFactory) => {
+and c_AnimationFactoryImageScaleUtil__m_processAdjust_1__pO__xBaseImageAnimationFactory = (jp_this, jp_p_baseImageAnimationFactory) => {
   let this = ref(jp_this)
   let p_baseImageAnimationFactory = ref(jp_p_baseImageAnimationFactory)
   let l_baseImageAnimationFactory = ref(0.0)

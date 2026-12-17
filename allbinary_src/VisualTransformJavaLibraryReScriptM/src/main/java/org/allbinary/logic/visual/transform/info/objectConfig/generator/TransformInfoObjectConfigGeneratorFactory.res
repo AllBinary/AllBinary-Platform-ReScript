@@ -81,7 +81,7 @@ and c_TransformInfoObjectConfigGeneratorFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_TransformInfoObjectConfigGeneratorFactory__m_getInstance_1__pO = (jp_this, jp_p_transformInfoInterface) => {
+and c_TransformInfoObjectConfigGeneratorFactory__m_getInstance_1__pO__xTransformInfoInterface = (jp_this, jp_p_transformInfoInterface) => {
   let this = ref(jp_this)
   let p_transformInfoInterface = ref(jp_p_transformInfoInterface)
   let l_transformInfoInterface = ref(0.0)
@@ -106,7 +106,7 @@ and c_TransformInfoObjectConfigGeneratorFactory__m_getInstance_1__pO = (jp_this,
     if (((l_type.contents == 0.0) || (jm_compareTo_1__hS(l_type.contents, jgetf_RESPONSE(c_InputOutputTypeData__s_getInstance_0())) == 0.0)) || (jm_isChild_0(l_transformInfoInterface.contents) != 0.0)) {
       c_BasicGenerator__new_0()
     } else {
-      if (jm_compareTo_1__hU(l_type.contents, jgetf_FILE(c_InputOutputTypeData__s_getInstance_0())) == 0.0) {
+      if (jm_compareTo_1__hS(l_type.contents, jgetf_FILE(c_InputOutputTypeData__s_getInstance_0())) == 0.0) {
         c_StoreFileGenerator__new_1(l_transformInfoInterface.contents)
       } else {
         ignore(jthrow(c_Exception__new_1(jr_str(jr_lit("jls_55d2310d9dda6c6d")))))

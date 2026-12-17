@@ -114,7 +114,7 @@ and c_ScrollCurrentSelectionForm__new_8 = (jp_p_title, jp_p_items, jp_p_formPain
   | JReturn(jrv) => jrv
   }
 }
-and c_ScrollCurrentSelectionForm__m_init_2__pOO = (jp_this, jp_p_rectangle, jp_p_formType) => {
+and c_ScrollCurrentSelectionForm__m_init_2__pOO__xRectangle_FormType = (jp_this, jp_p_rectangle, jp_p_formType) => {
   let this = ref(jp_this)
   let p_rectangle = ref(jp_p_rectangle)
   let p_formType = ref(jp_p_formType)
@@ -124,7 +124,7 @@ and c_ScrollCurrentSelectionForm__m_init_2__pOO = (jp_this, jp_p_rectangle, jp_p
   try {
     l_rectangle := p_rectangle.contents
     l_formType := p_formType.contents
-    ignore(c_ScrollSelectionForm__m_init_2__hOO(this.contents, l_rectangle.contents, l_formType.contents))
+    ignore(c_ScrollSelectionForm__m_init_2__hOO__xRectangle_FormType(this.contents, l_rectangle.contents, l_formType.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -173,7 +173,7 @@ and c_ScrollCurrentSelectionForm__m_init_2__pOO = (jp_this, jp_p_rectangle, jp_p
   | JReturn(jrv) => jrv
   }
 }
-and c_ScrollCurrentSelectionForm__m_updateMeasurement_1__pO = (jp_this, jp_p_graphics) => {
+and c_ScrollCurrentSelectionForm__m_updateMeasurement_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -207,7 +207,7 @@ and c_ScrollCurrentSelectionForm__m_processHorizontalForm_0 = (jp_this) => {
   let l_totalWidth = ref(0.0)
   let l_item = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N75084 = ref(0.0)
+  let jfirst_N75104 = ref(0.0)
   let l_maxTitleHeight = ref(0.0)
   try {
     l_size := jm_size_0(this.contents)
@@ -217,11 +217,11 @@ and c_ScrollCurrentSelectionForm__m_processHorizontalForm_0 = (jp_this) => {
     l_totalWidth := 0.0
     l_item := 0.0
     l_index := 0.0
-    jfirst_N75084 := 1.0
-    if !((jfirst_N75084.contents != 0.0)) {
+    jfirst_N75104 := 1.0
+    if !((jfirst_N75104.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N75084 := 0.0
+    jfirst_N75104 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_item := jm_get_1__hI(this.contents, l_index.contents)
@@ -232,10 +232,10 @@ and c_ScrollCurrentSelectionForm__m_processHorizontalForm_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N75084.contents != 0.0)) {
+        if !((jfirst_N75104.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N75084 := 0.0
+        jfirst_N75104 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -268,7 +268,7 @@ and c_ScrollCurrentSelectionForm__m_processVerticalForm_0 = (jp_this) => {
   let l_size = ref(0.0)
   let l_item2 = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N75641 = ref(0.0)
+  let jfirst_N75661 = ref(0.0)
   let l_maxTitleHeight = ref(0.0)
   try {
     l_totalHeight := 0.0
@@ -278,11 +278,11 @@ and c_ScrollCurrentSelectionForm__m_processVerticalForm_0 = (jp_this) => {
     }
     l_item2 := 0.0
     l_index := 0.0
-    jfirst_N75641 := 1.0
-    if !((jfirst_N75641.contents != 0.0)) {
+    jfirst_N75661 := 1.0
+    if !((jfirst_N75661.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N75641 := 0.0
+    jfirst_N75661 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_item2 := jm_get_1__hI(this.contents, l_index.contents)
@@ -299,10 +299,10 @@ and c_ScrollCurrentSelectionForm__m_processVerticalForm_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N75641.contents != 0.0)) {
+        if !((jfirst_N75661.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N75641 := 0.0
+        jfirst_N75661 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -333,7 +333,7 @@ and c_ScrollCurrentSelectionForm__m_processVerticalForm_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ScrollCurrentSelectionForm__m_getXTempHorizontalForm_4__pIOII = (jp_this, jp_p_index, jp_p_item, jp_p_dx, jp_p_dy) => {
+and c_ScrollCurrentSelectionForm__m_getXTempHorizontalForm_4__pIOII__xint_ABCustomItem_int_int = (jp_this, jp_p_index, jp_p_item, jp_p_dx, jp_p_dy) => {
   let this = ref(jp_this)
   let p_index = ref(jp_p_index)
   let p_item = ref(jp_p_item)
@@ -347,9 +347,9 @@ and c_ScrollCurrentSelectionForm__m_getXTempHorizontalForm_4__pIOII = (jp_this, 
     l_item := p_item.contents
     l_dx := p_dx.contents
     l_dy := p_dy.contents
-    jm_getDiffX_1__hO(this.contents, l_item.contents)
+    jm_getDiffX_1__hO__xABCustomItem(this.contents, l_item.contents)
 }
-and c_ScrollCurrentSelectionForm__m_getXHorizontalForm_4__pIOII = (jp_this, jp_p_index, jp_p_item, jp_p_dx, jp_p_dy) => {
+and c_ScrollCurrentSelectionForm__m_getXHorizontalForm_4__pIOII__xint_ABCustomItem_int_int = (jp_this, jp_p_index, jp_p_item, jp_p_dx, jp_p_dy) => {
   let this = ref(jp_this)
   let p_index = ref(jp_p_index)
   let p_item = ref(jp_p_item)
@@ -365,7 +365,7 @@ and c_ScrollCurrentSelectionForm__m_getXHorizontalForm_4__pIOII = (jp_this, jp_p
     l_dy := p_dy.contents
     0.0
 }
-and c_ScrollCurrentSelectionForm__m_getXVerticalForm_4__pIOII = (jp_this, jp_p_index, jp_p_item, jp_p_dx, jp_p_dy) => {
+and c_ScrollCurrentSelectionForm__m_getXVerticalForm_4__pIOII__xint_ABCustomItem_int_int = (jp_this, jp_p_index, jp_p_item, jp_p_dx, jp_p_dy) => {
   let this = ref(jp_this)
   let p_index = ref(jp_p_index)
   let p_item = ref(jp_p_item)
@@ -379,9 +379,9 @@ and c_ScrollCurrentSelectionForm__m_getXVerticalForm_4__pIOII = (jp_this, jp_p_i
     l_item := p_item.contents
     l_dx := p_dx.contents
     l_dy := p_dy.contents
-    ji((jm_getDiffX_1__hO(this.contents, l_item.contents) +. c_ScrollCurrentSelectionForm__uget_halfBorder(this.contents)))
+    ji((jm_getDiffX_1__hO__xABCustomItem(this.contents, l_item.contents) +. c_ScrollCurrentSelectionForm__uget_halfBorder(this.contents)))
 }
-and c_ScrollCurrentSelectionForm__m_getDiffX_1__pO = (jp_this, jp_p_item) => {
+and c_ScrollCurrentSelectionForm__m_getDiffX_1__pO__xABCustomItem = (jp_this, jp_p_item) => {
   let this = ref(jp_this)
   let p_item = ref(jp_p_item)
   let l_item = ref(0.0)
@@ -396,7 +396,7 @@ and c_ScrollCurrentSelectionForm__m_getDy_0 = (jp_this) => {
   let this = ref(jp_this)
     c_ScrollCurrentSelectionForm__uget_dy(this.contents)
 }
-and c_ScrollCurrentSelectionForm__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_ScrollCurrentSelectionForm__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -407,7 +407,7 @@ and c_ScrollCurrentSelectionForm__m_paint_1__pO = (jp_this, jp_p_graphics) => {
   let l_formTypeFactory = ref(0.0)
   let l_item = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N77097 = ref(0.0)
+  let jfirst_N77117 = ref(0.0)
   let l_diffX = ref(0.0)
   let l_e = ref(0.0)
   try {
@@ -434,36 +434,36 @@ and c_ScrollCurrentSelectionForm__m_paint_1__pO = (jp_this, jp_p_graphics) => {
           }
           l_item := 0.0
           l_index := 0.0
-          jfirst_N77097 := 1.0
-          if !((jfirst_N77097.contents != 0.0)) {
+          jfirst_N77117 := 1.0
+          if !((jfirst_N77117.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N77097 := 0.0
+          jfirst_N77117 := 0.0
           try {
             while !(!((l_index.contents < l_size.contents))) {
                 l_item := jm_get_1__hI(this.contents, l_index.contents)
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                l_diffX := jm_getDx_4__hIOII(c_ScrollCurrentSelectionForm__uget_preItemIndexDx(this.contents), l_index.contents, l_item.contents, c_ScrollCurrentSelectionForm__uget_dx(this.contents), c_ScrollCurrentSelectionForm__uget_dy(this.contents))
+                l_diffX := jm_getDx_4__hIOII__xint_ABCustomItem_int_int(c_ScrollCurrentSelectionForm__uget_preItemIndexDx(this.contents), l_index.contents, l_item.contents, c_ScrollCurrentSelectionForm__uget_dx(this.contents), c_ScrollCurrentSelectionForm__uget_dy(this.contents))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
                 if (l_index.contents == jm_getSelectedIndex_0(this.contents)) {
-                  l_delta := jm_paintItem_5__hOIOII(this.contents, l_graphics.contents, l_index.contents, l_item.contents, ji((l_deltaX.contents +. l_diffX.contents)), l_deltaY.contents)
+                  l_delta := jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this.contents, l_graphics.contents, l_index.contents, l_item.contents, ji((l_deltaX.contents +. l_diffX.contents)), l_deltaY.contents)
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
-                  ignore(jm_paint_4__hOIII(c_ScrollCurrentSelectionForm__uget_paintable(this.contents), l_graphics.contents, l_index.contents, ji((l_deltaX.contents +. l_diffX.contents)), l_deltaY.contents))
+                  ignore(jm_paint_4__hOIII__xGraphics_int_int_int(c_ScrollCurrentSelectionForm__uget_paintable(this.contents), l_graphics.contents, l_index.contents, ji((l_deltaX.contents +. l_diffX.contents)), l_deltaY.contents))
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
                 } else {
-                  l_delta := jm_paintUnselectedItem_5__hOIOII(this.contents, l_graphics.contents, l_index.contents, l_item.contents, ji((l_deltaX.contents +. l_diffX.contents)), l_deltaY.contents)
+                  l_delta := jm_paintUnselectedItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this.contents, l_graphics.contents, l_index.contents, l_item.contents, ji((l_deltaX.contents +. l_diffX.contents)), l_deltaY.contents)
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
-                  ignore(jm_paint_4__hOIII(c_ScrollCurrentSelectionForm__uget_paintable(this.contents), l_graphics.contents, l_index.contents, ji((l_deltaX.contents +. l_diffX.contents)), l_deltaY.contents))
+                  ignore(jm_paint_4__hOIII__xGraphics_int_int_int(c_ScrollCurrentSelectionForm__uget_paintable(this.contents), l_graphics.contents, l_index.contents, ji((l_deltaX.contents +. l_diffX.contents)), l_deltaY.contents))
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
@@ -480,10 +480,10 @@ and c_ScrollCurrentSelectionForm__m_paint_1__pO = (jp_this, jp_p_graphics) => {
                     throw(JBreak)
                   }
                 }
-              if !((jfirst_N77097.contents != 0.0)) {
+              if !((jfirst_N77117.contents != 0.0)) {
                 l_index := ji((l_index.contents +. 1.0))
               }
-              jfirst_N77097 := 0.0
+              jfirst_N77117 := 0.0
             }
           } catch {
           | JBreak => ()

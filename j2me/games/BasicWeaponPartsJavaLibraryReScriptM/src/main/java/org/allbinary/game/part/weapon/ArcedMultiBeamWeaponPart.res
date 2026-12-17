@@ -95,7 +95,7 @@ and c_ArcedMultiBeamWeaponPart__new_7 = (jp_p_animationInterface, jp_p_sourceLay
   | JReturn(jrv) => jrv
   }
 }
-and c_ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO = (jp_this, jp_p_allbinaryLayerManager, jp_p_angle, jp_p_otherAngle, jp_p_weaponProperties, jp_p_scoreableInterface) => {
+and c_ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface = (jp_this, jp_p_allbinaryLayerManager, jp_p_angle, jp_p_otherAngle, jp_p_weaponProperties, jp_p_scoreableInterface) => {
   let this = ref(jp_this)
   let p_allbinaryLayerManager = ref(jp_p_allbinaryLayerManager)
   let p_angle = ref(jp_p_angle)
@@ -112,7 +112,7 @@ and c_ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO = (jp_this, jp_p_allbin
   let l_next = ref(0.0)
   let l_weaponLayer = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N73847 = ref(0.0)
+  let jfirst_N73862 = ref(0.0)
   try {
     l_allbinaryLayerManager := p_allbinaryLayerManager.contents
     l_angle := p_angle.contents
@@ -124,11 +124,11 @@ and c_ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO = (jp_this, jp_p_allbin
     l_next := 0.0
     l_weaponLayer := 0.0
     l_index := 0.0
-    jfirst_N73847 := 1.0
-    if !((jfirst_N73847.contents != 0.0)) {
+    jfirst_N73862 := 1.0
+    if !((jfirst_N73862.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N73847 := 0.0
+    jfirst_N73862 := 0.0
     try {
       while !(!((l_index.contents < c_ArcedMultiBeamWeaponPart__uget_total(this.contents)))) {
           l_weaponLayer := jm_getInstanceWeaponLayer_8__hUIIIIIOO(c_ArcedMultiBeamWeaponPart__uget_weaponLayerCircularStaticPool(this.contents), jm_getOwnerLayerInterface_0(this.contents), jm_getX_0(c_ArcedMultiBeamWeaponPart__uget_relativeRelationship(this.contents)), jm_getY_0(c_ArcedMultiBeamWeaponPart__uget_relativeRelationship(this.contents)), 0.0, (ji((l_minAngle.contents +. l_increment.contents))), l_otherAngle.contents, l_weaponProperties.contents, l_scoreableInterface.contents)
@@ -140,10 +140,10 @@ and c_ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO = (jp_this, jp_p_allbin
             throw(JBreak)
           }
           l_next := ji((l_next.contents +. l_increment.contents))
-        if !((jfirst_N73847.contents != 0.0)) {
+        if !((jfirst_N73862.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N73847 := 0.0
+        jfirst_N73862 := 0.0
       }
     } catch {
     | JBreak => ()

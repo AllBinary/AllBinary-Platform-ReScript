@@ -69,7 +69,7 @@ and c_CollidableDestroyableDamageableBehavior__new_1 = (jp_p_collidable) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CollidableDestroyableDamageableBehavior__m_isCollision_2__pOO = (jp_this, jp_p_ownerLayer, jp_p_collisionLayer) => {
+and c_CollidableDestroyableDamageableBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer = (jp_this, jp_p_ownerLayer, jp_p_collisionLayer) => {
   let this = ref(jp_this)
   let p_ownerLayer = ref(jp_p_ownerLayer)
   let p_collisionLayer = ref(jp_p_collisionLayer)
@@ -78,12 +78,12 @@ and c_CollidableDestroyableDamageableBehavior__m_isCollision_2__pOO = (jp_this, 
     l_ownerLayer := p_ownerLayer.contents
     l_collisionLayer := p_collisionLayer.contents
     if (jr_aget(jm_getGroupInterface_0(l_ownerLayer.contents), 0.0) != jr_aget(jm_getGroupInterface_0(l_collisionLayer.contents), 0.0)) {
-      c_CollidableBaseBehavior__m_isCollision_2__hOO(this.contents, l_ownerLayer.contents, l_collisionLayer.contents)
+      c_CollidableBaseBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this.contents, l_ownerLayer.contents, l_collisionLayer.contents)
     } else {
       0.0
     }
 }
-and c_CollidableDestroyableDamageableBehavior__m_collide_2__pOO = (jp_this, jp_p_ownerLayer, jp_p_collidableInterfaceCompositeInterface) => {
+and c_CollidableDestroyableDamageableBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer = (jp_this, jp_p_ownerLayer, jp_p_collidableInterfaceCompositeInterface) => {
   let this = ref(jp_this)
   let p_ownerLayer = ref(jp_p_ownerLayer)
   let p_collidableInterfaceCompositeInterface = ref(jp_p_collidableInterfaceCompositeInterface)
@@ -105,7 +105,7 @@ and c_CollidableDestroyableDamageableBehavior__m_collide_2__pOO = (jp_this, jp_p
   | JReturn(jrv) => jrv
   }
 }
-and c_CollidableDestroyableDamageableBehavior__m_isCollisionInterface_2__pOO = (jp_this, jp_p_ownerLayer, jp_p_collidableInterfaceCompositeInterface) => {
+and c_CollidableDestroyableDamageableBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface = (jp_this, jp_p_ownerLayer, jp_p_collidableInterfaceCompositeInterface) => {
   let this = ref(jp_this)
   let p_ownerLayer = ref(jp_p_ownerLayer)
   let p_collidableInterfaceCompositeInterface = ref(jp_p_collidableInterfaceCompositeInterface)
@@ -123,7 +123,7 @@ and c_CollidableDestroyableDamageableBehavior__m_isCollisionInterface_2__pOO = (
   | JReturn(jrv) => jrv
   }
 }
-and c_CollidableDestroyableDamageableBehavior__m_collideInterface_2__pOO = (jp_this, jp_p_ownerLayer, jp_p_collidableInterfaceCompositeInterface) => {
+and c_CollidableDestroyableDamageableBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface = (jp_this, jp_p_ownerLayer, jp_p_collidableInterfaceCompositeInterface) => {
   let this = ref(jp_this)
   let p_ownerLayer = ref(jp_p_ownerLayer)
   let p_collidableInterfaceCompositeInterface = ref(jp_p_collidableInterfaceCompositeInterface)

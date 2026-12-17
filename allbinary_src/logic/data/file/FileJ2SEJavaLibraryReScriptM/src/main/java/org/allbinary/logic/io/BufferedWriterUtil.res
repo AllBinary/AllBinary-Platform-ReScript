@@ -153,7 +153,7 @@ and c_BufferedWriterUtil__m_overwrite_2__pSS = (jp_this, jp_p_path, jp_p_data) =
         }
       }
     }
-    ignore(jm_write_2__hOS(this.contents, l_abFile.contents, l_data.contents))
+    ignore(jm_write_2__hOS__xAbFile_String(this.contents, l_abFile.contents, l_data.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -162,7 +162,7 @@ and c_BufferedWriterUtil__m_overwrite_2__pSS = (jp_this, jp_p_path, jp_p_data) =
   | JReturn(jrv) => jrv
   }
 }
-and c_BufferedWriterUtil__m_overwrite_2__pOS = (jp_this, jp_p_abFile, jp_p_data) => {
+and c_BufferedWriterUtil__m_overwrite_2__pOS__xAbFile_String = (jp_this, jp_p_abFile, jp_p_data) => {
   let this = ref(jp_this)
   let p_abFile = ref(jp_p_abFile)
   let p_data = ref(jp_p_data)
@@ -218,7 +218,7 @@ and c_BufferedWriterUtil__m_overwrite_2__pOS = (jp_this, jp_p_abFile, jp_p_data)
         }
       }
     }
-    ignore(jm_write_2__hOS(this.contents, l_abFile.contents, l_data.contents))
+    ignore(jm_write_2__hOS__xAbFile_String(this.contents, l_abFile.contents, l_data.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -227,7 +227,7 @@ and c_BufferedWriterUtil__m_overwrite_2__pOS = (jp_this, jp_p_abFile, jp_p_data)
   | JReturn(jrv) => jrv
   }
 }
-and c_BufferedWriterUtil__m_write_2__pOS = (jp_this, jp_p_abFile, jp_p_data) => {
+and c_BufferedWriterUtil__m_write_2__pOS__xAbFile_String = (jp_this, jp_p_abFile, jp_p_data) => {
   let this = ref(jp_this)
   let p_abFile = ref(jp_p_abFile)
   let p_data = ref(jp_p_data)
@@ -237,7 +237,7 @@ and c_BufferedWriterUtil__m_write_2__pOS = (jp_this, jp_p_abFile, jp_p_data) => 
   try {
     l_abFile := p_abFile.contents
     l_data := p_data.contents
-    l_fileOut := c_BufferedWriter__new_1(c_FileWriter__new_1(c_AbFileNativeUtil__s_get_1__hO(l_abFile.contents)))
+    l_fileOut := c_BufferedWriter__new_1(c_FileWriter__new_1(c_AbFileNativeUtil__s_get_1__hO__xAbFile(l_abFile.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

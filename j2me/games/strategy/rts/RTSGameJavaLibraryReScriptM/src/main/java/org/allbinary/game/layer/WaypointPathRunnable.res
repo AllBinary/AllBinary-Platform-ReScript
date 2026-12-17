@@ -89,7 +89,7 @@ and c_WaypointPathRunnable__m_run_0 = (jp_this) => {
               throw(JBreak)
             }
           }
-          ignore(jm_setWaypointPathsList_1__hU(l_waypointBehavior.contents, jm_getPathsListRunnable_1__hO(jm_getWaypoint_0(jm_getWaypointBehavior_0(c_WaypointPathRunnable__uget_targetPathFindingLayer(this.contents))), l_geographicMapCellPosition.contents)))
+          ignore(jm_setWaypointPathsList_1__hU(l_waypointBehavior.contents, jm_getPathsListRunnable_1__hO__xGeographicMapCellPosition(jm_getWaypoint_0(jm_getWaypointBehavior_0(c_WaypointPathRunnable__uget_targetPathFindingLayer(this.contents))), l_geographicMapCellPosition.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

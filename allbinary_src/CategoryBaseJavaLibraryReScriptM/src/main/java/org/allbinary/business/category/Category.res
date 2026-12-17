@@ -271,7 +271,7 @@ and c_Category__m_getPath_0 = (jp_this) => {
   let this = ref(jp_this)
     jm_getPath_1__hO(c_Category__uget_categoryPropertiesInterface(this.contents), c_Category__uget_categoryHierarchyInterface(this.contents))
 }
-and c_Category__m_addChildProperty_1__pO = (jp_this, jp_p_categoryPropertiesInterface) => {
+and c_Category__m_addChildProperty_1__pO__xCategoryPropertiesInterface = (jp_this, jp_p_categoryPropertiesInterface) => {
   let this = ref(jp_this)
   let p_categoryPropertiesInterface = ref(jp_p_categoryPropertiesInterface)
   let l_categoryPropertiesInterface = ref(0.0)
@@ -281,19 +281,19 @@ and c_Category__m_addChildProperty_1__pO = (jp_this, jp_p_categoryPropertiesInte
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    jm_add_1__hO(c_Category__uget_childCategoryVector(this.contents), l_categoryPropertiesInterface.contents)
+    jm_add_1__hO__xCategoryPropertiesInterface(c_Category__uget_childCategoryVector(this.contents), l_categoryPropertiesInterface.contents)
   } catch {
   | JReturn(jrv) => jrv
   }
 }
-and c_Category__m_addChild_1__pO = (jp_this, jp_p_categoryInterface) => {
+and c_Category__m_addChild_1__pO__xCategoryInterface = (jp_this, jp_p_categoryInterface) => {
   let this = ref(jp_this)
   let p_categoryInterface = ref(jp_p_categoryInterface)
   let l_categoryInterface = ref(0.0)
   let l_childCategoryHierarchyInterface = ref(0.0)
   try {
     l_categoryInterface := p_categoryInterface.contents
-    ignore(jm_removeDuplicateChild_1__hO(this.contents, l_categoryInterface.contents))
+    ignore(jm_removeDuplicateChild_1__hO__xCategoryInterface(this.contents, l_categoryInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -315,7 +315,7 @@ and c_Category__m_addChild_1__pO = (jp_this, jp_p_categoryInterface) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setHierarchy_1__hO(l_categoryInterface.contents, l_childCategoryHierarchyInterface.contents))
+    ignore(jm_setHierarchy_1__hO__xCategoryHierarchyInterface(l_categoryInterface.contents, l_childCategoryHierarchyInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -323,7 +323,7 @@ and c_Category__m_addChild_1__pO = (jp_this, jp_p_categoryInterface) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    jm_add_1__hO(c_Category__uget_childCategoryVector(this.contents), l_categoryInterface.contents)
+    jm_add_1__hO__xCategoryInterface(c_Category__uget_childCategoryVector(this.contents), l_categoryInterface.contents)
   } catch {
   | JReturn(jrv) => jrv
   }
@@ -332,7 +332,7 @@ and c_Category__m_getChildNodes_0 = (jp_this) => {
   let this = ref(jp_this)
     c_Category__uget_childCategoryVector(this.contents)
 }
-and c_Category__m_removeChild_1__pO = (jp_this, jp_p_categoryInterface) => {
+and c_Category__m_removeChild_1__pO__xCategoryInterface = (jp_this, jp_p_categoryInterface) => {
   let this = ref(jp_this)
   let p_categoryInterface = ref(jp_p_categoryInterface)
   let l_categoryInterface = ref(0.0)
@@ -340,7 +340,7 @@ and c_Category__m_removeChild_1__pO = (jp_this, jp_p_categoryInterface) => {
   let l_bool_return = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N73825 = ref(0.0)
+  let jfirst_N75123 = ref(0.0)
   let l_anyType = ref(0.0)
   let l_currentCategoryInterface = ref(0.0)
   try {
@@ -355,11 +355,11 @@ and c_Category__m_removeChild_1__pO = (jp_this, jp_p_categoryInterface) => {
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N73825 := 1.0
-    if !((jfirst_N73825.contents != 0.0)) {
+    jfirst_N75123 := 1.0
+    if !((jfirst_N75123.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N73825 := 0.0
+    jfirst_N75123 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           if (c_Category__uget_CATEGORY(this.contents) == jm_get_1__hI(c_Category__uget_typeVector(this.contents), l_index.contents)) {
@@ -369,17 +369,17 @@ and c_Category__m_removeChild_1__pO = (jp_this, jp_p_categoryInterface) => {
             }
             l_currentCategoryInterface := l_anyType.contents
             if (jm_compareTo_1__hS(jm_getValue_0(jm_getProperties_0(l_currentCategoryInterface.contents)), jm_getValue_0(jm_getProperties_0(l_categoryInterface.contents))) == 0.0) {
-              ignore(jm_add_1__hO(l_removalVector.contents, l_currentCategoryInterface.contents))
+              ignore(jm_add_1__hO__xCategoryInterface(l_removalVector.contents, l_currentCategoryInterface.contents))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
               l_bool_return := 1.0
             }
           }
-        if !((jfirst_N73825.contents != 0.0)) {
+        if !((jfirst_N75123.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N73825 := 0.0
+        jfirst_N75123 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -387,7 +387,7 @@ and c_Category__m_removeChild_1__pO = (jp_this, jp_p_categoryInterface) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_removal_1__hO(this.contents, l_removalVector.contents))
+    ignore(jm_removal_1__hO__xBasicArrayList(this.contents, l_removalVector.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -396,13 +396,13 @@ and c_Category__m_removeChild_1__pO = (jp_this, jp_p_categoryInterface) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_Category__m_removal_1__pO = (jp_this, jp_p_removalVector) => {
+and c_Category__m_removal_1__pO__xBasicArrayList = (jp_this, jp_p_removalVector) => {
   let this = ref(jp_this)
   let p_removalVector = ref(jp_p_removalVector)
   let l_removalVector = ref(0.0)
   let l_removalSize = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N74329 = ref(0.0)
+  let jfirst_N75627 = ref(0.0)
   let l_anyType = ref(0.0)
   let l_objectIndex = ref(0.0)
   try {
@@ -412,18 +412,18 @@ and c_Category__m_removal_1__pO = (jp_this, jp_p_removalVector) => {
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N74329 := 1.0
-    if !((jfirst_N74329.contents != 0.0)) {
+    jfirst_N75627 := 1.0
+    if !((jfirst_N75627.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N74329 := 0.0
+    jfirst_N75627 := 0.0
     try {
       while !(!((l_index.contents < l_removalSize.contents))) {
           l_anyType := jm_get_1__hI(l_removalVector.contents, l_index.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_objectIndex := jm_indexOf_1__hO(c_Category__uget_childCategoryVector(this.contents), l_anyType.contents)
+          l_objectIndex := jm_indexOf_1__hO__xAny(c_Category__uget_childCategoryVector(this.contents), l_anyType.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -435,10 +435,10 @@ and c_Category__m_removal_1__pO = (jp_this, jp_p_removalVector) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N74329.contents != 0.0)) {
+        if !((jfirst_N75627.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N74329 := 0.0
+        jfirst_N75627 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -451,7 +451,7 @@ and c_Category__m_removal_1__pO = (jp_this, jp_p_removalVector) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_Category__m_removeDuplicateChild_1__pO = (jp_this, jp_p_categoryInterface) => {
+and c_Category__m_removeDuplicateChild_1__pO__xCategoryInterface = (jp_this, jp_p_categoryInterface) => {
   let this = ref(jp_this)
   let p_categoryInterface = ref(jp_p_categoryInterface)
   let l_categoryInterface = ref(0.0)
@@ -459,7 +459,7 @@ and c_Category__m_removeDuplicateChild_1__pO = (jp_this, jp_p_categoryInterface)
   let l_bool_return = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N74749 = ref(0.0)
+  let jfirst_N76047 = ref(0.0)
   let l_anyType = ref(0.0)
   let l_categoryPropertiesInterface = ref(0.0)
   let l_existingCategoryInterface = ref(0.0)
@@ -475,11 +475,11 @@ and c_Category__m_removeDuplicateChild_1__pO = (jp_this, jp_p_categoryInterface)
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N74749 := 1.0
-    if !((jfirst_N74749.contents != 0.0)) {
+    jfirst_N76047 := 1.0
+    if !((jfirst_N76047.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N74749 := 0.0
+    jfirst_N76047 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_anyType := jm_get_1__hI(c_Category__uget_childCategoryVector(this.contents), l_index.contents)
@@ -489,7 +489,7 @@ and c_Category__m_removeDuplicateChild_1__pO = (jp_this, jp_p_categoryInterface)
           if (c_Category__uget_PROPERTIES(this.contents) == jm_get_1__hI(c_Category__uget_typeVector(this.contents), l_index.contents)) {
             l_categoryPropertiesInterface := l_anyType.contents
             if (jm_compareTo_1__hS(jm_getValue_0(jm_getProperties_0(l_categoryInterface.contents)), jm_getValue_0(l_categoryPropertiesInterface.contents)) == 0.0) {
-              ignore(jm_add_1__hO(l_removalVector.contents, l_categoryPropertiesInterface.contents))
+              ignore(jm_add_1__hO__xCategoryPropertiesInterface(l_removalVector.contents, l_categoryPropertiesInterface.contents))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
@@ -503,7 +503,7 @@ and c_Category__m_removeDuplicateChild_1__pO = (jp_this, jp_p_categoryInterface)
               throw(JBreak)
             }
             if (jm_compareTo_1__hS(jm_getValue_0(jm_getProperties_0(l_categoryInterface.contents)), jm_getValue_0(l_categoryPropertiesInterface.contents)) == 0.0) {
-              ignore(jm_add_1__hO(l_removalVector.contents, l_existingCategoryInterface.contents))
+              ignore(jm_add_1__hO__xCategoryInterface(l_removalVector.contents, l_existingCategoryInterface.contents))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
@@ -511,10 +511,10 @@ and c_Category__m_removeDuplicateChild_1__pO = (jp_this, jp_p_categoryInterface)
               throw(JBreak)
             }
           }
-        if !((jfirst_N74749.contents != 0.0)) {
+        if !((jfirst_N76047.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N74749 := 0.0
+        jfirst_N76047 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -522,7 +522,7 @@ and c_Category__m_removeDuplicateChild_1__pO = (jp_this, jp_p_categoryInterface)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_removal_1__hO(this.contents, l_removalVector.contents))
+    ignore(jm_removal_1__hO__xBasicArrayList(this.contents, l_removalVector.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -553,7 +553,7 @@ and c_Category__m_getProperties_0 = (jp_this) => {
   let this = ref(jp_this)
     c_Category__uget_categoryPropertiesInterface(this.contents)
 }
-and c_Category__m_setProperties_1__pO = (jp_this, jp_p_categoryPropertiesInterface) => {
+and c_Category__m_setProperties_1__pO__xCategoryPropertiesInterface = (jp_this, jp_p_categoryPropertiesInterface) => {
   let this = ref(jp_this)
   let p_categoryPropertiesInterface = ref(jp_p_categoryPropertiesInterface)
   let l_categoryPropertiesInterface = ref(0.0)
@@ -565,7 +565,7 @@ and c_Category__m_getHierarchy_0 = (jp_this) => {
   let this = ref(jp_this)
     c_Category__uget_categoryHierarchyInterface(this.contents)
 }
-and c_Category__m_setHierarchy_1__pO = (jp_this, jp_p_categoryHierarchyInterface) => {
+and c_Category__m_setHierarchy_1__pO__xCategoryHierarchyInterface = (jp_this, jp_p_categoryHierarchyInterface) => {
   let this = ref(jp_this)
   let p_categoryHierarchyInterface = ref(jp_p_categoryHierarchyInterface)
   let l_categoryHierarchyInterface = ref(0.0)
@@ -577,7 +577,7 @@ and c_Category__m_isValid_0 = (jp_this) => {
   let this = ref(jp_this)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N75971 = ref(0.0)
+  let jfirst_N77269 = ref(0.0)
   let l_anyType = ref(0.0)
   let l_categoryPropertiesInterface = ref(0.0)
   let l_categoryInterface = ref(0.0)
@@ -590,11 +590,11 @@ and c_Category__m_isValid_0 = (jp_this) => {
         throw(JReturn(0.0))
       }
       l_index := 0.0
-      jfirst_N75971 := 1.0
-      if !((jfirst_N75971.contents != 0.0)) {
+      jfirst_N77269 := 1.0
+      if !((jfirst_N77269.contents != 0.0)) {
         l_index := ji((l_index.contents +. 1.0))
       }
-      jfirst_N75971 := 0.0
+      jfirst_N77269 := 0.0
       try {
         while !(!((l_index.contents < l_size.contents))) {
             l_anyType := jm_get_1__hI(c_Category__uget_childCategoryVector(this.contents), l_index.contents)
@@ -612,10 +612,10 @@ and c_Category__m_isValid_0 = (jp_this) => {
                 throw(JReturn(0.0))
               }
             }
-          if !((jfirst_N75971.contents != 0.0)) {
+          if !((jfirst_N77269.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N75971 := 0.0
+          jfirst_N77269 := 0.0
         }
       } catch {
       | JBreak => ()
@@ -633,7 +633,7 @@ and c_Category__m_toValidationInfoDoc_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_Category__m_toValidationInfoNode_1__pO = (jp_this, jp_p_document) => {
+and c_Category__m_toValidationInfoNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)

@@ -146,7 +146,7 @@ and c_PlayerGameNotificationHud__new_4 = (jp_p_location, jp_p_direction, jp_p_bu
   | JReturn(jrv) => jrv
   }
 }
-and c_PlayerGameNotificationHud__m_updateMeasurement_1__pO = (jp_this, jp_p_graphics) => {
+and c_PlayerGameNotificationHud__m_updateMeasurement_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -156,7 +156,7 @@ and c_PlayerGameNotificationHud__m_updateMeasurement_1__pO = (jp_this, jp_p_grap
   let l_commonStrings = ref(0.0)
   try {
     l_graphics := p_graphics.contents
-    ignore(c_GameNotificationHud__m_updateMeasurement_1__hO(this.contents, l_graphics.contents))
+    ignore(c_GameNotificationHud__m_updateMeasurement_1__hO__xGraphics(this.contents, l_graphics.contents))
     try {
       while !((jexc.contents != 0.0)) {
           l_font := jm_getFont_0(l_graphics.contents)
@@ -176,7 +176,7 @@ and c_PlayerGameNotificationHud__m_updateMeasurement_1__pO = (jp_this, jp_p_grap
             throw(JBreak)
           }
           throw(JBreak)
-        ignore(c_GameNotificationHud__m_updateMeasurement_1__hO(this.contents, l_graphics.contents))
+        ignore(c_GameNotificationHud__m_updateMeasurement_1__hO__xGraphics(this.contents, l_graphics.contents))
       }
     } catch {
     | JBreak => ()
@@ -231,7 +231,7 @@ and c_PlayerGameNotificationHud__m_getPoint_2__pII = (jp_this, jp_p_x, jp_p_y) =
   | JReturn(jrv) => jrv
   }
 }
-and c_PlayerGameNotificationHud__m_add_4__pSOOO = (jp_this, jp_p_string, jp_p_seconds, jp_p_basicColor, jp_p_permanent) => {
+and c_PlayerGameNotificationHud__m_add_4__pSOOO__xString_Integer_BasicColor_Boolean = (jp_this, jp_p_string, jp_p_seconds, jp_p_basicColor, jp_p_permanent) => {
   let this = ref(jp_this)
   let p_string = ref(jp_p_string)
   let p_seconds = ref(jp_p_seconds)
@@ -254,7 +254,7 @@ and c_PlayerGameNotificationHud__m_add_4__pSOOO = (jp_this, jp_p_string, jp_p_se
           throw(JReturn(0.0))
         }
       }
-      ignore(jm_add_3__hSOO(c_PlayerGameNotificationHud__uget_permanentGameNotification(this.contents), l_string.contents, l_seconds.contents, l_basicColor.contents))
+      ignore(jm_add_3__hSOO__xString_Integer_BasicColor(c_PlayerGameNotificationHud__uget_permanentGameNotification(this.contents), l_string.contents, l_seconds.contents, l_basicColor.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -263,7 +263,7 @@ and c_PlayerGameNotificationHud__m_add_4__pSOOO = (jp_this, jp_p_string, jp_p_se
         throw(JReturn(0.0))
       }
     } else {
-      ignore(jm_add_3__hSOO(c_PlayerGameNotificationHud__uget_gameNotification(this.contents), l_string.contents, l_seconds.contents, l_basicColor.contents))
+      ignore(jm_add_3__hSOO__xString_Integer_BasicColor(c_PlayerGameNotificationHud__uget_gameNotification(this.contents), l_string.contents, l_seconds.contents, l_basicColor.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -348,7 +348,7 @@ and c_PlayerGameNotificationHud__m_setAndRemoveProcess_0 = (jp_this) => {
       l_iTime := 500.0
     }
     ignore(jsetf_delay(c_PlayerGameNotificationHud__uget_timeDelayHelper(this.contents), l_iTime.contents))
-    ignore(jm_setBasicColorP_1__hO(this.contents, jm_removeAt_1__hI(jgetf_colorList(c_PlayerGameNotificationHud__uget_gameNotification(this.contents)), 0.0)))
+    ignore(jm_setBasicColorP_1__hO__xBasicColor(this.contents, jm_removeAt_1__hI(jgetf_colorList(c_PlayerGameNotificationHud__uget_gameNotification(this.contents)), 0.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -404,7 +404,7 @@ and c_PlayerGameNotificationHud__m_setNextUnremoveableProcess_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setBasicColorP_1__hO(this.contents, jr_aget(jgetf_objectArray(jgetf_colorList(c_PlayerGameNotificationHud__uget_permanentGameNotification(this.contents))), l_index.contents)))
+    ignore(jm_setBasicColorP_1__hO__xBasicColor(this.contents, jr_aget(jgetf_objectArray(jgetf_colorList(c_PlayerGameNotificationHud__uget_permanentGameNotification(this.contents))), l_index.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -433,17 +433,17 @@ and c_PlayerGameNotificationHud__m_clear_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_PlayerGameNotificationHud__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_PlayerGameNotificationHud__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
   try {
     l_graphics := p_graphics.contents
-    ignore(jm_process_1__hO(c_PlayerGameNotificationHud__uget_myFontProcessor(this.contents), l_graphics.contents))
+    ignore(jm_process_1__hO__xGraphics(c_PlayerGameNotificationHud__uget_myFontProcessor(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_GameNotificationHud__m_paintString_2__hOS(this.contents, l_graphics.contents, c_PlayerGameNotificationHud__uget_string(this.contents)))
+    ignore(c_GameNotificationHud__m_paintString_2__hOS__xGraphics_String(this.contents, l_graphics.contents, c_PlayerGameNotificationHud__uget_string(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

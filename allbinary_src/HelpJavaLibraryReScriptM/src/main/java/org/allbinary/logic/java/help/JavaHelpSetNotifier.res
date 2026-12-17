@@ -124,7 +124,7 @@ and c_JavaHelpSetNotifier__s_isNotified_1__pO = (jp_p_helpSet) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_add_1__hO(c_JavaHelpSetNotifier__sget_vector(), l_url.contents))
+    ignore(jm_add_1__hO__xURL(c_JavaHelpSetNotifier__sget_vector(), l_url.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

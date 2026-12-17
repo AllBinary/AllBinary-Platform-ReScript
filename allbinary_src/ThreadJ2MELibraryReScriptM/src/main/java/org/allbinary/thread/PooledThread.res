@@ -104,7 +104,7 @@ and c_PooledThread__m_run_0 = (jp_this) => {
           try {
             while !((jexc.contents != 0.0)) {
                 ignore(jsetf_runningTask(c_PooledThread__uget_threadPool(this.contents), 1.0))
-                ignore(jm_startTask_1__hO(c_PooledThread__uget_threadPool(this.contents), l_task2.contents))
+                ignore(jm_startTask_1__hO__xRunnable(c_PooledThread__uget_threadPool(this.contents), l_task2.contents))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
@@ -136,7 +136,7 @@ and c_PooledThread__m_run_0 = (jp_this) => {
           ignore(jm_run_0(l_task2.contents))
           try {
             while !((jexc.contents != 0.0)) {
-                ignore(jm_completedTask_1__hO(c_PooledThread__uget_threadPool(this.contents), l_task2.contents))
+                ignore(jm_completedTask_1__hO__xRunnable(c_PooledThread__uget_threadPool(this.contents), l_task2.contents))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
@@ -154,7 +154,7 @@ and c_PooledThread__m_run_0 = (jp_this) => {
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_put_4__hSOSU(l_logUtil.contents, jm_toString_0(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jgetf_EXCEPTION_LABEL(c_PooledThread__uget_commonStrings(this.contents))), jm_toString_1__hO(c_StringUtil__s_getInstance_0(), l_task2.contents))), this.contents, jgetf_RUN(c_PooledThread__uget_commonStrings(this.contents)), l_e.contents))
+            ignore(jm_put_4__hSOSU(l_logUtil.contents, jm_toString_0(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jgetf_EXCEPTION_LABEL(c_PooledThread__uget_commonStrings(this.contents))), jm_toString_1__hO__xRunnable(c_StringUtil__s_getInstance_0(), l_task2.contents))), this.contents, jgetf_RUN(c_PooledThread__uget_commonStrings(this.contents)), l_e.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }

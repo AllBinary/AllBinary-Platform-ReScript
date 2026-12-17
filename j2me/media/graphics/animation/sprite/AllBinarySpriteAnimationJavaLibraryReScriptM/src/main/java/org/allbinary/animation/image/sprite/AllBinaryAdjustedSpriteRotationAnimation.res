@@ -79,7 +79,7 @@ and c_AllBinaryAdjustedSpriteRotationAnimation__new_5 = (jp_p_sprite, jp_p_image
   | JReturn(jrv) => jrv
   }
 }
-and c_AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII = (jp_this, jp_p_g, jp_p_x, jp_p_y) => {
+and c_AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int = (jp_this, jp_p_g, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_g = ref(jp_p_g)
   let p_x = ref(jp_p_x)
@@ -95,7 +95,7 @@ and c_AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII = (jp_this, jp
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_paint_1__hO(this.contents, l_g.contents))
+    ignore(jm_paint_1__hO__xGraphics(this.contents, l_g.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

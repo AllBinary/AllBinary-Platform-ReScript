@@ -101,7 +101,7 @@ and c_BasicCrypt__new_1 = (jp_p_keyAsString) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicCrypt__m_encrypt_1__pA = (jp_this, jp_p_array) => {
+and c_BasicCrypt__m_encrypt_1__pA__xbyteA = (jp_this, jp_p_array) => {
   let this = ref(jp_this)
   let p_array = ref(jp_p_array)
   let l_array = ref(0.0)
@@ -110,7 +110,7 @@ and c_BasicCrypt__m_encrypt_1__pA = (jp_this, jp_p_array) => {
     l_array := p_array.contents
     try {
       while true {
-          throw(JReturn(jm_mutilate_1__hA(this.contents, l_array.contents)))
+          throw(JReturn(jm_mutilate_1__hA__xbyteA(this.contents, l_array.contents)))
           throw(JBreak)
       }
     } catch {
@@ -134,7 +134,7 @@ and c_BasicCrypt__m_encrypt_1__pA = (jp_this, jp_p_array) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicCrypt__m_decrypt_1__pA = (jp_this, jp_p_array) => {
+and c_BasicCrypt__m_decrypt_1__pA__xbyteA = (jp_this, jp_p_array) => {
   let this = ref(jp_this)
   let p_array = ref(jp_p_array)
   let l_array = ref(0.0)
@@ -143,7 +143,7 @@ and c_BasicCrypt__m_decrypt_1__pA = (jp_this, jp_p_array) => {
     l_array := p_array.contents
     try {
       while true {
-          throw(JReturn(jm_mutilate_1__hA(this.contents, l_array.contents)))
+          throw(JReturn(jm_mutilate_1__hA__xbyteA(this.contents, l_array.contents)))
           throw(JBreak)
       }
     } catch {
@@ -167,7 +167,7 @@ and c_BasicCrypt__m_decrypt_1__pA = (jp_this, jp_p_array) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicCrypt__m_mutilate_1__pA = (jp_this, jp_p_array) => {
+and c_BasicCrypt__m_mutilate_1__pA__xbyteA = (jp_this, jp_p_array) => {
   let this = ref(jp_this)
   let p_array = ref(jp_p_array)
   let l_array = ref(0.0)
@@ -189,7 +189,7 @@ and c_BasicCrypt__m_mutilate_1__pA = (jp_this, jp_p_array) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_array := jm_xor_2__hAI(c_BasicCrypt__uget_byteUtil(this.contents), l_array.contents, l_value.contents)
+          l_array := jm_xor_2__hAI__xbyteA_byte(c_BasicCrypt__uget_byteUtil(this.contents), l_array.contents, l_value.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

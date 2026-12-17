@@ -63,7 +63,7 @@ and c_TerrainPatrolAI__init_3 = (jp_this, jp_p_hashtable, jp_p_ownerLayerInterfa
       throw(JReturn(0.0))
     }
     ignore(c_TerrainPatrolAI__initFields(this.contents))
-    ignore(jm_addListener_1__hO(c_TerrainEventHandler__s_getInstance_1__hO(l_ownerLayerInterface.contents), c_TerrainPatrolAI__uget_terrainEventListener(this.contents)))
+    ignore(jm_addListener_1__hO(c_TerrainEventHandler__s_getInstance_1__hO__xAllBinaryLayer(l_ownerLayerInterface.contents), c_TerrainPatrolAI__uget_terrainEventListener(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -114,7 +114,7 @@ and c_TerrainPatrolAI__m_changeDirectionIfCliffReached_0 = (jp_this) => {
   let l_list = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N71593 = ref(0.0)
+  let jfirst_N71651 = ref(0.0)
   let l_terrainEvent = ref(0.0)
   let l_basicTerrainInfo = ref(0.0)
   let l_angle = ref(0.0)
@@ -128,11 +128,11 @@ and c_TerrainPatrolAI__m_changeDirectionIfCliffReached_0 = (jp_this) => {
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N71593 := 1.0
-    if !((jfirst_N71593.contents != 0.0)) {
+    jfirst_N71651 := 1.0
+    if !((jfirst_N71651.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N71593 := 0.0
+    jfirst_N71651 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_terrainEvent := jm_removeAt_1__hI(l_list.contents, l_index.contents)
@@ -160,10 +160,10 @@ and c_TerrainPatrolAI__m_changeDirectionIfCliffReached_0 = (jp_this) => {
               ignore(c_TerrainPatrolAI__uset_isFollowLimitedByTerrain(this.contents, 1.0))
             }
           }
-        if !((jfirst_N71593.contents != 0.0)) {
+        if !((jfirst_N71651.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N71593 := 0.0
+        jfirst_N71651 := 0.0
       }
     } catch {
     | JBreak => ()

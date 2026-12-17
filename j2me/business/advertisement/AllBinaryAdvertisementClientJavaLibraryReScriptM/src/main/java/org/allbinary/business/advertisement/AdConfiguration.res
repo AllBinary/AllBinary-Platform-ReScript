@@ -77,7 +77,7 @@ and c_AdConfiguration__m_getValidAdSpots_0 = (jp_this) => {
   let this = ref(jp_this)
     jr_newArray(0.0)
 }
-and c_AdConfiguration__m_process_1__pO = (jp_this, jp_p_gameState) => {
+and c_AdConfiguration__m_process_1__pO__xGameState = (jp_this, jp_p_gameState) => {
   let this = ref(jp_this)
   let p_gameState = ref(jp_p_gameState)
   let l_gameState = ref(0.0)

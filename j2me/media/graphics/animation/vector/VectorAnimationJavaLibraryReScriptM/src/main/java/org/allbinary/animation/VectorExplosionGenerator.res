@@ -93,7 +93,7 @@ and c_VectorExplosionGenerator__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_VectorExplosionGenerator__m_createList_3__pOIO = (jp_this, jp_p_list, jp_p_howMuch, jp_p_type) => {
+and c_VectorExplosionGenerator__m_createList_3__pOIO__xBasicArrayList_int_VectorExplosionType = (jp_this, jp_p_list, jp_p_howMuch, jp_p_type) => {
   let this = ref(jp_this)
   let p_list = ref(jp_p_list)
   let p_howMuch = ref(jp_p_howMuch)
@@ -150,12 +150,12 @@ and c_VectorExplosionGenerator__m_createList_3__pOIO = (jp_this, jp_p_list, jp_p
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    jm_createListFromPoints_4__hOAIO(this.contents, l_list.contents, l_points.contents, l_howMuch.contents, l_type.contents)
+    jm_createListFromPoints_4__hOAIO__xBasicArrayList_intAA_int_VectorExplosionType(this.contents, l_list.contents, l_points.contents, l_howMuch.contents, l_type.contents)
   } catch {
   | JReturn(jrv) => jrv
   }
 }
-and c_VectorExplosionGenerator__m_getInstance_3__pAIO = (jp_this, jp_p_points, jp_p_howMuch, jp_p_type) => {
+and c_VectorExplosionGenerator__m_getInstance_3__pAIO__xintAA_int_VectorExplosionType = (jp_this, jp_p_points, jp_p_howMuch, jp_p_type) => {
   let this = ref(jp_this)
   let p_points = ref(jp_p_points)
   let p_howMuch = ref(jp_p_howMuch)
@@ -170,7 +170,7 @@ and c_VectorExplosionGenerator__m_getInstance_3__pAIO = (jp_this, jp_p_points, j
     l_points := p_points.contents
     l_howMuch := p_howMuch.contents
     l_type := p_type.contents
-    l_pointsBasicArrayList := jm_getInstanceStartFrame_4__hAIOZ(this.contents, l_points.contents, l_howMuch.contents, l_type.contents, 1.0)
+    l_pointsBasicArrayList := jm_getInstanceStartFrame_4__hAIOZ__xintAA_int_VectorExplosionType_boolean(this.contents, l_points.contents, l_howMuch.contents, l_type.contents, 1.0)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -178,7 +178,7 @@ and c_VectorExplosionGenerator__m_getInstance_3__pAIO = (jp_this, jp_p_points, j
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_newPoints := jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI(c_VectorExplosionGenerator__uget_vectorAnimationUtil(this.contents), l_pointsBasicArrayList.contents, jm_size_0(l_tempBasicArrayList.contents))
+    l_newPoints := jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI__xBasicArrayList_int(c_VectorExplosionGenerator__uget_vectorAnimationUtil(this.contents), l_pointsBasicArrayList.contents, jm_size_0(l_tempBasicArrayList.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -187,7 +187,7 @@ and c_VectorExplosionGenerator__m_getInstance_3__pAIO = (jp_this, jp_p_points, j
   | JReturn(jrv) => jrv
   }
 }
-and c_VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ = (jp_this, jp_p_points, jp_p_howMuch, jp_p_type, jp_p_startFrame) => {
+and c_VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ__xintAA_int_VectorExplosionType_boolean = (jp_this, jp_p_points, jp_p_howMuch, jp_p_type, jp_p_startFrame) => {
   let this = ref(jp_this)
   let p_points = ref(jp_p_points)
   let p_howMuch = ref(jp_p_howMuch)
@@ -210,7 +210,7 @@ and c_VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ = (jp_this, jp_
     l_pointsBasicArrayList := c_BasicArrayListS__new_1(l_howMuch.contents)
     try {
       while !((jexc.contents != 0.0)) {
-          ignore(jm_add_1__hO(l_pointsBasicArrayList.contents, jm_createPointsBasicArrayList_1__hA(this.contents, l_points.contents)))
+          ignore(jm_add_1__hO(l_pointsBasicArrayList.contents, jm_createPointsBasicArrayList_1__hA__xintAA(this.contents, l_points.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -223,11 +223,11 @@ and c_VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ = (jp_this, jp_
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                l_pointBasicArrayList := jm_createListFromPoints_4__hOAIO(this.contents, l_tempBasicArrayList.contents, l_points.contents, l_howMuch.contents, l_type.contents)
+                l_pointBasicArrayList := jm_createListFromPoints_4__hOAIO__xBasicArrayList_intAA_int_VectorExplosionType(this.contents, l_tempBasicArrayList.contents, l_points.contents, l_howMuch.contents, l_type.contents)
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                ignore(jm_add_1__hO(l_pointsBasicArrayList.contents, l_pointBasicArrayList.contents))
+                ignore(jm_add_1__hO__xBasicArrayList(l_pointsBasicArrayList.contents, l_pointBasicArrayList.contents))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
@@ -268,7 +268,7 @@ and c_VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ = (jp_this, jp_
   | JReturn(jrv) => jrv
   }
 }
-and c_VectorExplosionGenerator__m_createListFromPoints_4__pOAIO = (jp_this, jp_p_tempBasicArrayList, jp_p_points, jp_p_howMuch, jp_p_type) => {
+and c_VectorExplosionGenerator__m_createListFromPoints_4__pOAIO__xBasicArrayList_intAA_int_VectorExplosionType = (jp_this, jp_p_tempBasicArrayList, jp_p_points, jp_p_howMuch, jp_p_type) => {
   let this = ref(jp_this)
   let p_tempBasicArrayList = ref(jp_p_tempBasicArrayList)
   let p_points = ref(jp_p_points)
@@ -318,12 +318,12 @@ and c_VectorExplosionGenerator__m_createListFromPoints_4__pOAIO = (jp_this, jp_p
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_sectionBasicArrayList := c_RandomTranslation__s_getInstance_2__hOI(l_sectionBasicArrayList.contents, l_howMuch.contents)
+          l_sectionBasicArrayList := c_RandomTranslation__s_getInstance_2__hOI__xBasicArrayList_int(l_sectionBasicArrayList.contents, l_howMuch.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
           if (l_type.contents == c_VectorExplosionGenerator__uget_ROTATION(this.contents)) {
-            l_sectionBasicArrayList := jm_getInstanceList_2__hOI(c_VectorExplosionGenerator__uget_randomRotationFactory(this.contents), l_sectionBasicArrayList.contents, l_howMuch.contents)
+            l_sectionBasicArrayList := jm_getInstanceList_2__hOI__xBasicArrayList_int(c_VectorExplosionGenerator__uget_randomRotationFactory(this.contents), l_sectionBasicArrayList.contents, l_howMuch.contents)
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -376,7 +376,7 @@ and c_VectorExplosionGenerator__m_createListFromPoints_4__pOAIO = (jp_this, jp_p
   | JReturn(jrv) => jrv
   }
 }
-and c_VectorExplosionGenerator__m_createPointsBasicArrayList_1__pA = (jp_this, jp_p_points) => {
+and c_VectorExplosionGenerator__m_createPointsBasicArrayList_1__pA__xintAA = (jp_this, jp_p_points) => {
   let this = ref(jp_this)
   let p_points = ref(jp_p_points)
   let l_points = ref(0.0)

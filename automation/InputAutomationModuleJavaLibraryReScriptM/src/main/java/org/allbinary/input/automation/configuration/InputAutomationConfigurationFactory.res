@@ -85,7 +85,7 @@ and c_InputAutomationConfigurationFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_InputAutomationConfigurationFactory__m_init_1__pO = (jp_this, jp_p_abeClientInformation) => {
+and c_InputAutomationConfigurationFactory__m_init_1__pO__xAbeClientInformationInterface = (jp_this, jp_p_abeClientInformation) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let l_abeClientInformation = ref(0.0)
@@ -100,7 +100,7 @@ and c_InputAutomationConfigurationFactory__m_init_1__pO = (jp_this, jp_p_abeClie
   let l_size = ref(0.0)
   let l_inputAutomationModuleConfiguration = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N78304 = ref(0.0)
+  let jfirst_N78414 = ref(0.0)
   try {
     l_abeClientInformation := p_abeClientInformation.contents
     l_logUtil := c_LogUtil__s_getInstance_0()
@@ -121,7 +121,7 @@ and c_InputAutomationConfigurationFactory__m_init_1__pO = (jp_this, jp_p_abeClie
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      l_jaxbContext := c_JAXBContext__s_newInstance_1__hU(jr_str(jr_lit("jls_3974a5d0c2d02b73")))
+      l_jaxbContext := c_JAXBContext__s_newInstance_1__hU__xClass(jr_str(jr_lit("jls_3974a5d0c2d02b73")))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -129,7 +129,7 @@ and c_InputAutomationConfigurationFactory__m_init_1__pO = (jp_this, jp_p_abeClie
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      l_root := jm_unmarshal_2__hOU(l_unmarshaller.contents, c_StreamSource__new_1(c_FileInputStream__new_1(l_file.contents)), jr_str(jr_lit("jls_3974a5d0c2d02b73")))
+      l_root := jm_unmarshal_2__hOU__xStreamSource_Class(l_unmarshaller.contents, c_StreamSource__new_1(c_FileInputStream__new_1(l_file.contents)), jr_str(jr_lit("jls_3974a5d0c2d02b73")))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -152,25 +152,25 @@ and c_InputAutomationConfigurationFactory__m_init_1__pO = (jp_this, jp_p_abeClie
         }
         l_inputAutomationModuleConfiguration := 0.0
         l_index := 0.0
-        jfirst_N78304 := 1.0
-        if !((jfirst_N78304.contents != 0.0)) {
+        jfirst_N78414 := 1.0
+        if !((jfirst_N78414.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N78304 := 0.0
+        jfirst_N78414 := 0.0
         try {
           while !(!((l_index.contents < l_size.contents))) {
               l_inputAutomationModuleConfiguration := jm_get_1__hI(l_inputAutomationModuleConfigurationList.contents, l_index.contents)
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
-              ignore(jm_init_1__hO(l_inputAutomationModuleConfiguration.contents, l_abeClientInformation.contents))
+              ignore(jm_init_1__hO__xAbeClientInformationInterface(l_inputAutomationModuleConfiguration.contents, l_abeClientInformation.contents))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
-            if !((jfirst_N78304.contents != 0.0)) {
+            if !((jfirst_N78414.contents != 0.0)) {
               l_index := ji((l_index.contents +. 1.0))
             }
-            jfirst_N78304 := 0.0
+            jfirst_N78414 := 0.0
           }
         } catch {
         | JBreak => ()

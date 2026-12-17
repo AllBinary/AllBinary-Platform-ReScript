@@ -60,7 +60,7 @@ and c_RectangleLayerBounds__new_1 = (jp_p_rectangle) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_RectangleLayerBounds__m_visit_1__pO = (jp_this, jp_p_boundsVisitorInterface) => {
+and c_RectangleLayerBounds__m_visit_1__pO__xBoundsVisitorInterface = (jp_this, jp_p_boundsVisitorInterface) => {
   let this = ref(jp_this)
   let p_boundsVisitorInterface = ref(jp_p_boundsVisitorInterface)
   let l_boundsVisitorInterface = ref(0.0)

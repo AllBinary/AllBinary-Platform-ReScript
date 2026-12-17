@@ -121,7 +121,7 @@ and c_RawKeyEventHandler__m_removeAllListeners_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_RawKeyEventHandler__m_addListeners_1__pO = (jp_this, jp_p_vector) => {
+and c_RawKeyEventHandler__m_addListeners_1__pO__xBasicArrayList = (jp_this, jp_p_vector) => {
   let this = ref(jp_this)
   let p_vector = ref(jp_p_vector)
   let l_vector = ref(0.0)
@@ -148,7 +148,7 @@ and c_RawKeyEventHandler__m_addListeners_1__pO = (jp_this, jp_p_vector) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_addListener_1__hO(this.contents, l_eventListenerInterface.contents))
+          ignore(jm_addListener_1__hO__xRawKeyEventListener(this.contents, l_eventListenerInterface.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -168,14 +168,14 @@ and c_RawKeyEventHandler__m_addListeners_1__pO = (jp_this, jp_p_vector) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_RawKeyEventHandler__m_addListenerSingleThreaded_1__pO = (jp_this, jp_p_eventListenerInterface) => {
+and c_RawKeyEventHandler__m_addListenerSingleThreaded_1__pO__xRawKeyEventListener = (jp_this, jp_p_eventListenerInterface) => {
   let this = ref(jp_this)
   let p_eventListenerInterface = ref(jp_p_eventListenerInterface)
   let l_eventListenerInterface = ref(0.0)
   try {
     l_eventListenerInterface := p_eventListenerInterface.contents
-    if (jnot(jm_contains_1__hO(c_RawKeyEventHandler__uget_eventListenerInterfaceList(this.contents), l_eventListenerInterface.contents)) != 0.0) {
-      ignore(jm_add_1__hO(c_RawKeyEventHandler__uget_eventListenerInterfaceList(this.contents), l_eventListenerInterface.contents))
+    if (jnot(jm_contains_1__hO__xRawKeyEventListener(c_RawKeyEventHandler__uget_eventListenerInterfaceList(this.contents), l_eventListenerInterface.contents)) != 0.0) {
+      ignore(jm_add_1__hO__xRawKeyEventListener(c_RawKeyEventHandler__uget_eventListenerInterfaceList(this.contents), l_eventListenerInterface.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -185,14 +185,14 @@ and c_RawKeyEventHandler__m_addListenerSingleThreaded_1__pO = (jp_this, jp_p_eve
   | JReturn(jrv) => jrv
   }
 }
-and c_RawKeyEventHandler__m_addListener_1__pO = (jp_this, jp_p_eventListenerInterface) => {
+and c_RawKeyEventHandler__m_addListener_1__pO__xRawKeyEventListener = (jp_this, jp_p_eventListenerInterface) => {
   let this = ref(jp_this)
   let p_eventListenerInterface = ref(jp_p_eventListenerInterface)
   let l_eventListenerInterface = ref(0.0)
   try {
     l_eventListenerInterface := p_eventListenerInterface.contents
-    if (jnot(jm_contains_1__hO(c_RawKeyEventHandler__uget_eventListenerInterfaceList(this.contents), l_eventListenerInterface.contents)) != 0.0) {
-      ignore(jm_add_1__hO(c_RawKeyEventHandler__uget_eventListenerInterfaceList(this.contents), l_eventListenerInterface.contents))
+    if (jnot(jm_contains_1__hO__xRawKeyEventListener(c_RawKeyEventHandler__uget_eventListenerInterfaceList(this.contents), l_eventListenerInterface.contents)) != 0.0) {
+      ignore(jm_add_1__hO__xRawKeyEventListener(c_RawKeyEventHandler__uget_eventListenerInterfaceList(this.contents), l_eventListenerInterface.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -202,13 +202,13 @@ and c_RawKeyEventHandler__m_addListener_1__pO = (jp_this, jp_p_eventListenerInte
   | JReturn(jrv) => jrv
   }
 }
-and c_RawKeyEventHandler__m_removeListenerSingleThreaded_1__pO = (jp_this, jp_p_eventListenerInterface) => {
+and c_RawKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xRawKeyEventListener = (jp_this, jp_p_eventListenerInterface) => {
   let this = ref(jp_this)
   let p_eventListenerInterface = ref(jp_p_eventListenerInterface)
   let l_eventListenerInterface = ref(0.0)
   try {
     l_eventListenerInterface := p_eventListenerInterface.contents
-    ignore(jm_remove_1__hO(c_RawKeyEventHandler__uget_eventListenerInterfaceList(this.contents), l_eventListenerInterface.contents))
+    ignore(jm_remove_1__hO__xRawKeyEventListener(c_RawKeyEventHandler__uget_eventListenerInterfaceList(this.contents), l_eventListenerInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -217,13 +217,13 @@ and c_RawKeyEventHandler__m_removeListenerSingleThreaded_1__pO = (jp_this, jp_p_
   | JReturn(jrv) => jrv
   }
 }
-and c_RawKeyEventHandler__m_removeListener_1__pO = (jp_this, jp_p_eventListenerInterface) => {
+and c_RawKeyEventHandler__m_removeListener_1__pO__xRawKeyEventListener = (jp_this, jp_p_eventListenerInterface) => {
   let this = ref(jp_this)
   let p_eventListenerInterface = ref(jp_p_eventListenerInterface)
   let l_eventListenerInterface = ref(0.0)
   try {
     l_eventListenerInterface := p_eventListenerInterface.contents
-    ignore(jm_remove_1__hO(c_RawKeyEventHandler__uget_eventListenerInterfaceList(this.contents), l_eventListenerInterface.contents))
+    ignore(jm_remove_1__hO__xRawKeyEventListener(c_RawKeyEventHandler__uget_eventListenerInterfaceList(this.contents), l_eventListenerInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -255,7 +255,7 @@ and c_RawKeyEventHandler__m_fireEvent_3__pIIZ = (jp_this, jp_p_keyCode, jp_p_dev
           l_eventListenerInterface := jm_get_1__hI(c_RawKeyEventHandler__uget_eventListenerInterfaceList(this.contents), l_index.contents)
           try {
             while !((jexc.contents != 0.0)) {
-                ignore(jm_process_4__hIIZO(this.contents, l_keyCode.contents, l_deviceId.contents, l_repeated.contents, l_eventListenerInterface.contents))
+                ignore(jm_process_4__hIIZO__xint_int_boolean_RawKeyEventListener(this.contents, l_keyCode.contents, l_deviceId.contents, l_repeated.contents, l_eventListenerInterface.contents))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
@@ -293,7 +293,7 @@ and c_RawKeyEventHandler__m_fireEvent_3__pIIZ = (jp_this, jp_p_keyCode, jp_p_dev
   | JReturn(jrv) => jrv
   }
 }
-and c_RawKeyEventHandler__m_process_4__pIIZO = (jp_this, jp_p_keyCode, jp_p_deviceId, jp_p_repeated, jp_p_eventListenerInterface) => {
+and c_RawKeyEventHandler__m_process_4__pIIZO__xint_int_boolean_RawKeyEventListener = (jp_this, jp_p_keyCode, jp_p_deviceId, jp_p_repeated, jp_p_eventListenerInterface) => {
   let this = ref(jp_this)
   let p_keyCode = ref(jp_p_keyCode)
   let p_deviceId = ref(jp_p_deviceId)

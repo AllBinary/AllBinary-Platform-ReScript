@@ -94,7 +94,7 @@ and c_CountedPickedUpLayerInterfaceFactory__new_3 = (jp_p_pickeUpLayerType, jp_p
   | JReturn(jrv) => jrv
   }
 }
-and c_CountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII = (jp_this, jp_p_hashtable, jp_p_x, jp_p_y, jp_p_z) => {
+and c_CountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII__xABHashtable_int_int_int = (jp_this, jp_p_hashtable, jp_p_x, jp_p_y, jp_p_z) => {
   let this = ref(jp_this)
   let p_hashtable = ref(jp_p_hashtable)
   let p_x = ref(jp_p_x)

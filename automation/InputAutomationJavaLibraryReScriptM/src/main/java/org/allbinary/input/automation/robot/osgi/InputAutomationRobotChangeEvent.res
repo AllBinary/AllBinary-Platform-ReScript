@@ -41,7 +41,7 @@ and c_InputAutomationRobotChangeEvent__init_1 = (jp_this, jp_p_inputAutomationRo
       throw(JReturn(0.0))
     }
     ignore(c_InputAutomationRobotChangeEvent__initFields(this.contents))
-    ignore(jm_setInputAutomationRobotInterfaceWrapper_1__hO(this.contents, l_inputAutomationRobotInterfaceWrapper.contents))
+    ignore(jm_setInputAutomationRobotInterfaceWrapper_1__hO__xInputAutomationRobotInterfaceWrapper(this.contents, l_inputAutomationRobotInterfaceWrapper.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -69,7 +69,7 @@ and c_InputAutomationRobotChangeEvent__m_getInputAutomationRobotInterfaceWrapper
   let this = ref(jp_this)
     c_InputAutomationRobotChangeEvent__uget_inputAutomationRobotInterfaceWrapper(this.contents)
 }
-and c_InputAutomationRobotChangeEvent__m_setInputAutomationRobotInterfaceWrapper_1__pO = (jp_this, jp_p_inputAutomationRobotInterfaceWrapper) => {
+and c_InputAutomationRobotChangeEvent__m_setInputAutomationRobotInterfaceWrapper_1__pO__xInputAutomationRobotInterfaceWrapper = (jp_this, jp_p_inputAutomationRobotInterfaceWrapper) => {
   let this = ref(jp_this)
   let p_inputAutomationRobotInterfaceWrapper = ref(jp_p_inputAutomationRobotInterfaceWrapper)
   let l_inputAutomationRobotInterfaceWrapper = ref(0.0)

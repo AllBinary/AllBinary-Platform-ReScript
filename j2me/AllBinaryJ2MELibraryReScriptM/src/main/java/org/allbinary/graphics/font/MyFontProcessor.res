@@ -82,13 +82,13 @@ and c_MyFontProcessor__s_defaultStringWidth_2__pOI = (jp_p_font, jp_p_size) => {
     ignore(c_MyFontProcessor__clinit())
     l_font := p_font.contents
     l_size := p_size.contents
-    ji(jr_imul(c_MyFontProcessor__s_defaultCharWidth_1__hO(l_font.contents), l_size.contents))
+    ji(jr_imul(c_MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font.contents), l_size.contents))
 }
 and c_MyFontProcessor__s_getInstance_0 = () => {
     ignore(c_MyFontProcessor__clinit())
     c_MyFontProcessor__sget_instance()
 }
-and c_MyFontProcessor__m_process_1__pO = (jp_this, jp_p_graphics) => {
+and c_MyFontProcessor__m_process_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)

@@ -115,7 +115,7 @@ and c_InventoryUploadMediaUtil__new_2 = (jp_p_storeFrontInterface, jp_p_itemInte
   | JReturn(jrv) => jrv
   }
 }
-and c_InventoryUploadMediaUtil__m_saveFiles_3__pASO = (jp_this, jp_p_byteArray, jp_p_fileName, jp_p_mediaData) => {
+and c_InventoryUploadMediaUtil__m_saveFiles_3__pASO__xbyteA_String_MediaData = (jp_this, jp_p_byteArray, jp_p_fileName, jp_p_mediaData) => {
   let this = ref(jp_this)
   let p_byteArray = ref(jp_p_byteArray)
   let p_fileName = ref(jp_p_fileName)
@@ -221,7 +221,7 @@ and c_InventoryUploadMediaUtil__m_saveFiles_3__pASO = (jp_this, jp_p_byteArray, 
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_write_2__hOO(l_fileUtil.contents, c_ByteArrayInputStream__new_1(l_byteArray.contents), l_originalImageFile.contents))
+    ignore(jm_write_2__hOO__xByteArrayInputStream_AbFile(l_fileUtil.contents, c_ByteArrayInputStream__new_1(l_byteArray.contents), l_originalImageFile.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -313,20 +313,20 @@ and c_InventoryUploadMediaUtil__m_saveFiles_3__pASO = (jp_this, jp_p_byteArray, 
             throw(JReturn(0.0))
           }
         }
-        ignore(jm_saveImageFile_6__hOSSOII(c_InventoryUploadMediaUtil__uget_mediaUtil(this.contents), l_originalImageFile.contents, jm_getSmallImage_0(c_InventoryUploadMediaUtil__uget_itemInterface(this.contents)), l_fullPath.contents, l_mediaData.contents, c_InventoryUploadMediaUtil__uget_SMALLWIDTH(this.contents), c_InventoryUploadMediaUtil__uget_SMALLHEIGHT(this.contents)))
+        ignore(jm_saveImageFile_6__hOSSOII__xAbFile_String_String_MediaData_int_int(c_InventoryUploadMediaUtil__uget_mediaUtil(this.contents), l_originalImageFile.contents, jm_getSmallImage_0(c_InventoryUploadMediaUtil__uget_itemInterface(this.contents)), l_fullPath.contents, l_mediaData.contents, c_InventoryUploadMediaUtil__uget_SMALLWIDTH(this.contents), c_InventoryUploadMediaUtil__uget_SMALLHEIGHT(this.contents)))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
-        ignore(jm_saveImageFile_6__hOSSOII(c_InventoryUploadMediaUtil__uget_mediaUtil(this.contents), l_originalImageFile.contents, jm_getMediumImage_0(c_InventoryUploadMediaUtil__uget_itemInterface(this.contents)), l_fullPath.contents, l_mediaData.contents, c_InventoryUploadMediaUtil__uget_MEDIUMWIDTH(this.contents), c_InventoryUploadMediaUtil__uget_MEDIUMHEIGHT(this.contents)))
+        ignore(jm_saveImageFile_6__hOSSOII__xAbFile_String_String_MediaData_int_int(c_InventoryUploadMediaUtil__uget_mediaUtil(this.contents), l_originalImageFile.contents, jm_getMediumImage_0(c_InventoryUploadMediaUtil__uget_itemInterface(this.contents)), l_fullPath.contents, l_mediaData.contents, c_InventoryUploadMediaUtil__uget_MEDIUMWIDTH(this.contents), c_InventoryUploadMediaUtil__uget_MEDIUMHEIGHT(this.contents)))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
-        ignore(jm_saveImageFile_6__hOSSOII(c_InventoryUploadMediaUtil__uget_mediaUtil(this.contents), l_originalImageFile.contents, jm_getLargeImage_0(c_InventoryUploadMediaUtil__uget_itemInterface(this.contents)), l_fullPath.contents, l_mediaData.contents, c_InventoryUploadMediaUtil__uget_LARGEWIDTH(this.contents), c_InventoryUploadMediaUtil__uget_LARGEHEIGHT(this.contents)))
+        ignore(jm_saveImageFile_6__hOSSOII__xAbFile_String_String_MediaData_int_int(c_InventoryUploadMediaUtil__uget_mediaUtil(this.contents), l_originalImageFile.contents, jm_getLargeImage_0(c_InventoryUploadMediaUtil__uget_itemInterface(this.contents)), l_fullPath.contents, l_mediaData.contents, c_InventoryUploadMediaUtil__uget_LARGEWIDTH(this.contents), c_InventoryUploadMediaUtil__uget_LARGEHEIGHT(this.contents)))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
       } else {
-        l_isConvertable := jm_isConvertableTo_1__hO(l_mediaData.contents, l_defaultMediaData.contents)
+        l_isConvertable := jm_isConvertableTo_1__hO__xMediaData(l_mediaData.contents, l_defaultMediaData.contents)
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
@@ -371,15 +371,15 @@ and c_InventoryUploadMediaUtil__m_saveFiles_3__pASO = (jp_this, jp_p_byteArray, 
               throw(JReturn(0.0))
             }
           }
-          ignore(jm_saveImageFile_6__hOSSOII(c_InventoryUploadMediaUtil__uget_mediaUtil(this.contents), l_originalImageFile.contents, jm_getSmallImage_0(c_InventoryUploadMediaUtil__uget_itemInterface(this.contents)), l_fullPath.contents, l_defaultMediaData.contents, c_InventoryUploadMediaUtil__uget_SMALLWIDTH(this.contents), c_InventoryUploadMediaUtil__uget_SMALLHEIGHT(this.contents)))
+          ignore(jm_saveImageFile_6__hOSSOII__xAbFile_String_String_MediaData_int_int(c_InventoryUploadMediaUtil__uget_mediaUtil(this.contents), l_originalImageFile.contents, jm_getSmallImage_0(c_InventoryUploadMediaUtil__uget_itemInterface(this.contents)), l_fullPath.contents, l_defaultMediaData.contents, c_InventoryUploadMediaUtil__uget_SMALLWIDTH(this.contents), c_InventoryUploadMediaUtil__uget_SMALLHEIGHT(this.contents)))
           if (jexc.contents != 0.0) {
             throw(JReturn(0.0))
           }
-          ignore(jm_saveImageFile_6__hOSSOII(c_InventoryUploadMediaUtil__uget_mediaUtil(this.contents), l_originalImageFile.contents, jm_getMediumImage_0(c_InventoryUploadMediaUtil__uget_itemInterface(this.contents)), l_fullPath.contents, l_defaultMediaData.contents, c_InventoryUploadMediaUtil__uget_MEDIUMWIDTH(this.contents), c_InventoryUploadMediaUtil__uget_MEDIUMHEIGHT(this.contents)))
+          ignore(jm_saveImageFile_6__hOSSOII__xAbFile_String_String_MediaData_int_int(c_InventoryUploadMediaUtil__uget_mediaUtil(this.contents), l_originalImageFile.contents, jm_getMediumImage_0(c_InventoryUploadMediaUtil__uget_itemInterface(this.contents)), l_fullPath.contents, l_defaultMediaData.contents, c_InventoryUploadMediaUtil__uget_MEDIUMWIDTH(this.contents), c_InventoryUploadMediaUtil__uget_MEDIUMHEIGHT(this.contents)))
           if (jexc.contents != 0.0) {
             throw(JReturn(0.0))
           }
-          ignore(jm_saveImageFile_6__hOSSOII(c_InventoryUploadMediaUtil__uget_mediaUtil(this.contents), l_originalImageFile.contents, jm_getLargeImage_0(c_InventoryUploadMediaUtil__uget_itemInterface(this.contents)), l_fullPath.contents, l_defaultMediaData.contents, c_InventoryUploadMediaUtil__uget_LARGEWIDTH(this.contents), c_InventoryUploadMediaUtil__uget_LARGEHEIGHT(this.contents)))
+          ignore(jm_saveImageFile_6__hOSSOII__xAbFile_String_String_MediaData_int_int(c_InventoryUploadMediaUtil__uget_mediaUtil(this.contents), l_originalImageFile.contents, jm_getLargeImage_0(c_InventoryUploadMediaUtil__uget_itemInterface(this.contents)), l_fullPath.contents, l_defaultMediaData.contents, c_InventoryUploadMediaUtil__uget_LARGEWIDTH(this.contents), c_InventoryUploadMediaUtil__uget_LARGEHEIGHT(this.contents)))
           if (jexc.contents != 0.0) {
             throw(JReturn(0.0))
           }
@@ -392,7 +392,7 @@ and c_InventoryUploadMediaUtil__m_saveFiles_3__pASO = (jp_this, jp_p_byteArray, 
           if (jexc.contents != 0.0) {
             throw(JReturn(0.0))
           }
-          ignore(jm_write_2__hOO(l_fileUtil.contents, c_ByteArrayInputStream__new_1(l_byteArray.contents), l_smallImageFile.contents))
+          ignore(jm_write_2__hOO__xByteArrayInputStream_AbFile(l_fileUtil.contents, c_ByteArrayInputStream__new_1(l_byteArray.contents), l_smallImageFile.contents))
           if (jexc.contents != 0.0) {
             throw(JReturn(0.0))
           }
@@ -404,7 +404,7 @@ and c_InventoryUploadMediaUtil__m_saveFiles_3__pASO = (jp_this, jp_p_byteArray, 
           if (jexc.contents != 0.0) {
             throw(JReturn(0.0))
           }
-          ignore(jm_write_2__hOO(l_fileUtil.contents, c_ByteArrayInputStream__new_1(l_byteArray.contents), l_mediumImageFile.contents))
+          ignore(jm_write_2__hOO__xByteArrayInputStream_AbFile(l_fileUtil.contents, c_ByteArrayInputStream__new_1(l_byteArray.contents), l_mediumImageFile.contents))
           if (jexc.contents != 0.0) {
             throw(JReturn(0.0))
           }
@@ -416,7 +416,7 @@ and c_InventoryUploadMediaUtil__m_saveFiles_3__pASO = (jp_this, jp_p_byteArray, 
           if (jexc.contents != 0.0) {
             throw(JReturn(0.0))
           }
-          ignore(jm_write_2__hOO(l_fileUtil.contents, c_ByteArrayInputStream__new_1(l_byteArray.contents), l_largeImageFile.contents))
+          ignore(jm_write_2__hOO__xByteArrayInputStream_AbFile(l_fileUtil.contents, c_ByteArrayInputStream__new_1(l_byteArray.contents), l_largeImageFile.contents))
           if (jexc.contents != 0.0) {
             throw(JReturn(0.0))
           }

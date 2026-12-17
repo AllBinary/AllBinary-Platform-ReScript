@@ -400,7 +400,7 @@ and c_NullVehicleLayer__m_getRotationAnimationInterface_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_NullVehicleLayer__m_setRotationAnimationInterface_1__pO = (jp_this, jp_p_animationInterface) => {
+and c_NullVehicleLayer__m_setRotationAnimationInterface_1__pO__xRotationAnimation = (jp_this, jp_p_animationInterface) => {
   let this = ref(jp_this)
   let p_animationInterface = ref(jp_p_animationInterface)
   let l_animationInterface = ref(0.0)
@@ -487,7 +487,7 @@ and c_NullVehicleLayer__m_getGeographicMapCellHistoryArray_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_NullVehicleLayer__m_setGeographicMapCellHistoryArray_1__pA = (jp_this, jp_p_geographicMapCellHistory) => {
+and c_NullVehicleLayer__m_setGeographicMapCellHistoryArray_1__pA__xGeographicMapCellHistoryA = (jp_this, jp_p_geographicMapCellHistory) => {
   let this = ref(jp_this)
   let p_geographicMapCellHistory = ref(jp_p_geographicMapCellHistory)
   let l_geographicMapCellHistory = ref(0.0)
@@ -502,14 +502,14 @@ and c_NullVehicleLayer__m_setGeographicMapCellHistoryArray_1__pA = (jp_this, jp_
   | JReturn(jrv) => jrv
   }
 }
-and c_NullVehicleLayer__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_NullVehicleLayer__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
     l_graphics := p_graphics.contents
     0.0
 }
-and c_NullVehicleLayer__m_paintThreed_1__pO = (jp_this, jp_p_graphics) => {
+and c_NullVehicleLayer__m_paintThreed_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)

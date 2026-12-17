@@ -90,7 +90,7 @@ and c_ScoreHudWidget__new_5 = (jp_p_maxscore, jp_p_location, jp_p_direction, jp_
   | JReturn(jrv) => jrv
   }
 }
-and c_ScoreHudWidget__m_updateMeasurement_1__pO = (jp_this, jp_p_graphics) => {
+and c_ScoreHudWidget__m_updateMeasurement_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -105,7 +105,7 @@ and c_ScoreHudWidget__m_updateMeasurement_1__pO = (jp_this, jp_p_graphics) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_NumberStringHud__m_updateMeasurement_1__hO(this.contents, l_graphics.contents))
+    ignore(c_NumberStringHud__m_updateMeasurement_1__hO__xGraphics(this.contents, l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

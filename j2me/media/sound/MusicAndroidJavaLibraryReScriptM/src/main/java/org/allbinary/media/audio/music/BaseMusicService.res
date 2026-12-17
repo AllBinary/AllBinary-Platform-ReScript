@@ -82,7 +82,7 @@ and c_BaseMusicService__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BaseMusicService__m_onBind_1__pO = (jp_this, jp_p_intent) => {
+and c_BaseMusicService__m_onBind_1__pO__xIntent = (jp_this, jp_p_intent) => {
   let this = ref(jp_this)
   let p_intent = ref(jp_p_intent)
   let l_intent = ref(0.0)
@@ -199,7 +199,7 @@ and c_BaseMusicService__m_start_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BaseMusicService__m_onStart_2__pOI = (jp_this, jp_p_intent, jp_p_startid) => {
+and c_BaseMusicService__m_onStart_2__pOI__xIntent_int = (jp_this, jp_p_intent, jp_p_startid) => {
   let this = ref(jp_this)
   let p_intent = ref(jp_p_intent)
   let p_startid = ref(jp_p_startid)
@@ -208,7 +208,7 @@ and c_BaseMusicService__m_onStart_2__pOI = (jp_this, jp_p_intent, jp_p_startid) 
   try {
     l_intent := p_intent.contents
     l_startid := p_startid.contents
-    ignore(jm_onStartCommandIntent_1__hO(this.contents, l_intent.contents))
+    ignore(jm_onStartCommandIntent_1__hO__xIntent(this.contents, l_intent.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -221,7 +221,7 @@ and c_BaseMusicService__m_onStart_2__pOI = (jp_this, jp_p_intent, jp_p_startid) 
   | JReturn(jrv) => jrv
   }
 }
-and c_BaseMusicService__m_onStartCommand_3__pOII = (jp_this, jp_p_intent, jp_p_flags, jp_p_startId) => {
+and c_BaseMusicService__m_onStartCommand_3__pOII__xIntent_int_int = (jp_this, jp_p_intent, jp_p_flags, jp_p_startId) => {
   let this = ref(jp_this)
   let p_intent = ref(jp_p_intent)
   let p_flags = ref(jp_p_flags)
@@ -233,7 +233,7 @@ and c_BaseMusicService__m_onStartCommand_3__pOII = (jp_this, jp_p_intent, jp_p_f
     l_intent := p_intent.contents
     l_flags := p_flags.contents
     l_startId := p_startId.contents
-    ignore(jm_onStartCommandIntent_1__hO(this.contents, l_intent.contents))
+    ignore(jm_onStartCommandIntent_1__hO__xIntent(this.contents, l_intent.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -242,7 +242,7 @@ and c_BaseMusicService__m_onStartCommand_3__pOII = (jp_this, jp_p_intent, jp_p_f
   | JReturn(jrv) => jrv
   }
 }
-and c_BaseMusicService__m_onStartCommandIntent_1__pO = (jp_this, jp_p_intent) => {
+and c_BaseMusicService__m_onStartCommandIntent_1__pO__xIntent = (jp_this, jp_p_intent) => {
   let this = ref(jp_this)
   let p_intent = ref(jp_p_intent)
   let l_intent = ref(0.0)
@@ -337,7 +337,7 @@ and c_BaseMusicService__m_onStartCommandIntent_1__pO = (jp_this, jp_p_intent) =>
   | JReturn(jrv) => jrv
   }
 }
-// jclass MusicRunnable extends Service
+// jclass MusicRunnable extends ARunnable
 // jfield MusicRunnable baseMusicService player intent
 // jouter MusicRunnable BaseMusicService
 let c_MusicRunnable__sinit = ref(0.0)
@@ -346,7 +346,7 @@ and c_MusicRunnable__clinit = () => {
       0.0
     } else {
       c_MusicRunnable__sinit := 1.0
-      ignore(c_Service__clinit())
+      ignore(c_ARunnable__clinit())
       0.0
     }
 }
@@ -354,7 +354,7 @@ and c_MusicRunnable__initFields = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_BaseMusicService__init_3 = (jp_this, jp_p_baseMusicService, jp_p_player, jp_p_intent) => {
+and c_MusicRunnable__init_3 = (jp_this, jp_p_baseMusicService, jp_p_player, jp_p_intent) => {
   let this = ref(jp_this)
   let p_baseMusicService = ref(jp_p_baseMusicService)
   let p_player = ref(jp_p_player)
@@ -366,28 +366,28 @@ and c_BaseMusicService__init_3 = (jp_this, jp_p_baseMusicService, jp_p_player, j
     l_baseMusicService := p_baseMusicService.contents
     l_player := p_player.contents
     l_intent := p_intent.contents
-    ignore(c_Service__init_0(this.contents))
+    ignore(c_ARunnable__init_0(this.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_BaseMusicService__initFields(this.contents))
-    ignore(c_BaseMusicService__uset_baseMusicService(this.contents, l_baseMusicService.contents))
-    ignore(c_BaseMusicService__uset_player(this.contents, l_player.contents))
-    ignore(c_BaseMusicService__uset_intent(this.contents, l_intent.contents))
+    ignore(c_MusicRunnable__initFields(this.contents))
+    ignore(c_MusicRunnable__uset_baseMusicService(this.contents, l_baseMusicService.contents))
+    ignore(c_MusicRunnable__uset_player(this.contents, l_player.contents))
+    ignore(c_MusicRunnable__uset_intent(this.contents, l_intent.contents))
     0.0
   } catch {
   | JReturn(jrv) => jrv
   }
 }
-and c_BaseMusicService__new_3 = (jp_p_baseMusicService, jp_p_player, jp_p_intent) => {
+and c_MusicRunnable__new_3 = (jp_p_baseMusicService, jp_p_player, jp_p_intent) => {
   let p_baseMusicService = ref(jp_p_baseMusicService)
   let p_player = ref(jp_p_player)
   let p_intent = ref(jp_p_intent)
   let this = ref(0.0)
   try {
-    ignore(c_BaseMusicService__clinit())
-    this := jnew(jcid_BaseMusicService, jsize_BaseMusicService)
-    ignore(c_BaseMusicService__init_3(this.contents, p_baseMusicService.contents, p_player.contents, p_intent.contents))
+    ignore(c_MusicRunnable__clinit())
+    this := jnew(jcid_MusicRunnable, jsize_MusicRunnable)
+    ignore(c_MusicRunnable__init_3(this.contents, p_baseMusicService.contents, p_player.contents, p_intent.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -396,7 +396,7 @@ and c_BaseMusicService__new_3 = (jp_p_baseMusicService, jp_p_player, jp_p_intent
   | JReturn(jrv) => jrv
   }
 }
-and c_BaseMusicService__m_run_0 = (jp_this) => {
+and c_MusicRunnable__m_run_0 = (jp_this) => {
   let this = ref(jp_this)
   let l_logUtil = ref(0.0)
   let l_commonStrings = ref(0.0)
@@ -418,8 +418,8 @@ and c_BaseMusicService__m_run_0 = (jp_this) => {
     try {
       while true {
           try {
-            while (jm_isPlaying_0(c_BaseMusicService__uget_player(this.contents)) != 0.0) {
-                ignore(jm_putF_3__hSOS(l_logUtil.contents, jgetf_WAITING_FOR_MUSIC_TO_END(c_BaseMusicService__uget_baseMusicService(this.contents)), this.contents, jgetf_ON_START_COMMAND(l_commonStateStrings.contents)))
+            while (jm_isPlaying_0(c_MusicRunnable__uget_player(this.contents)) != 0.0) {
+                ignore(jm_putF_3__hSOS(l_logUtil.contents, jgetf_WAITING_FOR_MUSIC_TO_END(c_MusicRunnable__uget_baseMusicService(this.contents)), this.contents, jgetf_ON_START_COMMAND(l_commonStateStrings.contents)))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
@@ -434,7 +434,7 @@ and c_BaseMusicService__m_run_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_onStartCommandIntent_1__hO(c_BaseMusicService__uget_baseMusicService(this.contents), c_BaseMusicService__uget_intent(this.contents)))
+          ignore(jm_onStartCommandIntent_1__hO(c_MusicRunnable__uget_baseMusicService(this.contents), c_MusicRunnable__uget_intent(this.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

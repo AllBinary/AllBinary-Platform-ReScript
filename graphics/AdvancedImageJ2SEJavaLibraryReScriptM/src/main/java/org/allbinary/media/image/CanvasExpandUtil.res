@@ -84,7 +84,7 @@ and c_CanvasExpandUtil__s_getInstance_0 = () => {
     ignore(c_CanvasExpandUtil__clinit())
     c_CanvasExpandUtil__sget_instance()
 }
-and c_CanvasExpandUtil__m_process_4__pOIIO = (jp_this, jp_p_imageProcessorInput, jp_p_increaseX, jp_p_increaseY, jp_p_visitor) => {
+and c_CanvasExpandUtil__m_process_4__pOIIO__xImageProcessorInput_int_int_ImageProcessedVisitor = (jp_this, jp_p_imageProcessorInput, jp_p_increaseX, jp_p_increaseY, jp_p_visitor) => {
   let this = ref(jp_this)
   let p_imageProcessorInput = ref(jp_p_imageProcessorInput)
   let p_increaseX = ref(jp_p_increaseX)
@@ -132,7 +132,7 @@ and c_CanvasExpandUtil__m_process_4__pOIIO = (jp_this, jp_p_imageProcessorInput,
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jr_aset(l_subBufferedImageArray.contents, l_index.contents, jm_createBufferedImage_4__hOIIZ(l_imageUtil.contents, l_bufferedImage.contents, ji((jm_getWidth_0(l_bufferedImage.contents) +. l_increaseX.contents)), ji((jm_getHeight_0(l_bufferedImage.contents) +. l_increaseY.contents)), 0.0)))
+          ignore(jr_aset(l_subBufferedImageArray.contents, l_index.contents, jm_createBufferedImage_4__hOIIZ__xBufferedImage_int_int_boolean(l_imageUtil.contents, l_bufferedImage.contents, ji((jm_getWidth_0(l_bufferedImage.contents) +. l_increaseX.contents)), ji((jm_getHeight_0(l_bufferedImage.contents) +. l_increaseY.contents)), 0.0)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

@@ -483,7 +483,7 @@ and c_DisplayInfoSingleton__m_add_1__pS = (jp_this, jp_p_reason) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_putF_3__hOOS(c_DisplayInfoSingleton__uget_logUtil(this.contents), jm_toStringAppend_1__hO(this.contents, l_stringMaker.contents), this.contents, c_DisplayInfoSingleton__uget_FIRE_METHOD_NAME(this.contents)))
+    ignore(jm_putF_3__hOOS(c_DisplayInfoSingleton__uget_logUtil(this.contents), jm_toStringAppend_1__hO__xStringMaker(this.contents, l_stringMaker.contents), this.contents, c_DisplayInfoSingleton__uget_FIRE_METHOD_NAME(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -579,7 +579,7 @@ and c_DisplayInfoSingleton__m_processForced_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_DisplayInfoSingleton__m_update_2__pOS = (jp_this, jp_p_displayable, jp_p_reason) => {
+and c_DisplayInfoSingleton__m_update_2__pOS__xDisplayable_String = (jp_this, jp_p_displayable, jp_p_reason) => {
   let this = ref(jp_this)
   let p_displayable = ref(jp_p_displayable)
   let p_reason = ref(jp_p_reason)
@@ -762,12 +762,12 @@ and c_DisplayInfoSingleton__m_toString_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    jm_toStringAppend_1__hO(this.contents, l_stringBuffer.contents)
+    jm_toStringAppend_1__hO__xStringMaker(this.contents, l_stringBuffer.contents)
   } catch {
   | JReturn(jrv) => jrv
   }
 }
-and c_DisplayInfoSingleton__m_toStringAppend_1__pO = (jp_this, jp_p_stringBuffer) => {
+and c_DisplayInfoSingleton__m_toStringAppend_1__pO__xStringMaker = (jp_this, jp_p_stringBuffer) => {
   let this = ref(jp_this)
   let p_stringBuffer = ref(jp_p_stringBuffer)
   let l_stringBuffer = ref(0.0)
@@ -952,7 +952,7 @@ and c_DisplayInfoSingleton__m_setCustom_2__pII = (jp_this, jp_p_width, jp_p_heig
   | JReturn(jrv) => jrv
   }
 }
-and c_DisplayInfoSingleton__m_setScalableListener_1__pO = (jp_this, jp_p_scalableListener) => {
+and c_DisplayInfoSingleton__m_setScalableListener_1__pO__xBaseScalable = (jp_this, jp_p_scalableListener) => {
   let this = ref(jp_this)
   let p_scalableListener = ref(jp_p_scalableListener)
   let l_scalableListener = ref(0.0)

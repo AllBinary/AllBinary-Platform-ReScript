@@ -84,7 +84,7 @@ and c_CanvasTrimUtil__s_getInstance_0 = () => {
     ignore(c_CanvasTrimUtil__clinit())
     c_CanvasTrimUtil__sget_instance()
 }
-and c_CanvasTrimUtil__m_process_6__pOIIIIO = (jp_this, jp_p_imageProcessorInput, jp_p_cutCanvasFromLeftReduction, jp_p_cutCanvasFromTopReduction, jp_p_cutCanvasFromRightReduction, jp_p_cutCanvasFromBottomReduction, jp_p_visitor) => {
+and c_CanvasTrimUtil__m_process_6__pOIIIIO__xImageProcessorInput_int_int_int_int_ImageProcessedVisitor = (jp_this, jp_p_imageProcessorInput, jp_p_cutCanvasFromLeftReduction, jp_p_cutCanvasFromTopReduction, jp_p_cutCanvasFromRightReduction, jp_p_cutCanvasFromBottomReduction, jp_p_visitor) => {
   let this = ref(jp_this)
   let p_imageProcessorInput = ref(jp_p_imageProcessorInput)
   let p_cutCanvasFromLeftReduction = ref(jp_p_cutCanvasFromLeftReduction)

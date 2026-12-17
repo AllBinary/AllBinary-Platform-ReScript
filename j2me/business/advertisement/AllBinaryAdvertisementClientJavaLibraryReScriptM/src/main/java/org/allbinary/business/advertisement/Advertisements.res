@@ -72,14 +72,14 @@ and c_Advertisements__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_Advertisements__m_addPage_1__pO = (jp_this, jp_p_advertisementProcessorInterface) => {
+and c_Advertisements__m_addPage_1__pO__xAdvertisementProcessorInterface = (jp_this, jp_p_advertisementProcessorInterface) => {
   let this = ref(jp_this)
   let p_advertisementProcessorInterface = ref(jp_p_advertisementProcessorInterface)
   let l_advertisementProcessorInterface = ref(0.0)
   try {
     l_advertisementProcessorInterface := p_advertisementProcessorInterface.contents
-    if (jnot(jm_contains_1__hO(c_Advertisements__uget_pageList(this.contents), l_advertisementProcessorInterface.contents)) != 0.0) {
-      ignore(jm_add_1__hO(c_Advertisements__uget_pageList(this.contents), l_advertisementProcessorInterface.contents))
+    if (jnot(jm_contains_1__hO__xAdvertisementProcessorInterface(c_Advertisements__uget_pageList(this.contents), l_advertisementProcessorInterface.contents)) != 0.0) {
+      ignore(jm_add_1__hO__xAdvertisementProcessorInterface(c_Advertisements__uget_pageList(this.contents), l_advertisementProcessorInterface.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -181,14 +181,14 @@ and c_Advertisements__m_stopAllPage_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_Advertisements__m_addBanner_1__pO = (jp_this, jp_p_advertisementProcessorInterface) => {
+and c_Advertisements__m_addBanner_1__pO__xAdvertisementProcessorInterface = (jp_this, jp_p_advertisementProcessorInterface) => {
   let this = ref(jp_this)
   let p_advertisementProcessorInterface = ref(jp_p_advertisementProcessorInterface)
   let l_advertisementProcessorInterface = ref(0.0)
   try {
     l_advertisementProcessorInterface := p_advertisementProcessorInterface.contents
-    if (jnot(jm_contains_1__hO(c_Advertisements__uget_bannerList(this.contents), l_advertisementProcessorInterface.contents)) != 0.0) {
-      ignore(jm_add_1__hO(c_Advertisements__uget_bannerList(this.contents), l_advertisementProcessorInterface.contents))
+    if (jnot(jm_contains_1__hO__xAdvertisementProcessorInterface(c_Advertisements__uget_bannerList(this.contents), l_advertisementProcessorInterface.contents)) != 0.0) {
+      ignore(jm_add_1__hO__xAdvertisementProcessorInterface(c_Advertisements__uget_bannerList(this.contents), l_advertisementProcessorInterface.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }

@@ -162,7 +162,7 @@ and c_TitleNotRequiredValidation__m_isValid_0 = (jp_this) => {
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_appendboolean_1__hO(l_stringBuffer.contents, l_valid.contents))
+            ignore(jm_appendboolean_1__hO__xBoolean(l_stringBuffer.contents, l_valid.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -240,7 +240,7 @@ and c_TitleNotRequiredValidation__m_toValidationInfoDoc_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_TitleNotRequiredValidation__m_toValidationInfoNode_1__pO = (jp_this, jp_p_document) => {
+and c_TitleNotRequiredValidation__m_toValidationInfoNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)

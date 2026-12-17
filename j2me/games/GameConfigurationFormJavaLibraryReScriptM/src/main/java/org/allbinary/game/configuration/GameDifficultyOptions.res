@@ -71,7 +71,7 @@ and c_GameDifficultyOptions__init_5 = (jp_this, jp_p_commandListener, jp_p_title
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_initCommands_1__hO(this.contents, l_commandListener.contents))
+    ignore(jm_initCommands_1__hO__xCommandListener(this.contents, l_commandListener.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -152,7 +152,7 @@ and c_GameDifficultyOptions__m_save_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GameDifficultyOptions__m_initCommands_1__pO = (jp_this, jp_p_cmdListener) => {
+and c_GameDifficultyOptions__m_initCommands_1__pO__xCommandListener = (jp_this, jp_p_cmdListener) => {
   let this = ref(jp_this)
   let p_cmdListener = ref(jp_p_cmdListener)
   let l_cmdListener = ref(0.0)
@@ -171,7 +171,7 @@ and c_GameDifficultyOptions__m_initCommands_1__pO = (jp_this, jp_p_cmdListener) 
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setCommandListener_1__hO(this.contents, l_cmdListener.contents))
+    ignore(jm_setCommandListener_1__hO__xCommandListener(this.contents, l_cmdListener.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -200,7 +200,7 @@ and c_GameDifficultyOptions__m_update_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GameDifficultyOptions__m_add_3__pOSI = (jp_this, jp_p_list, jp_p_name, jp_p_option) => {
+and c_GameDifficultyOptions__m_add_3__pOSI__xBasicArrayList_String_int = (jp_this, jp_p_list, jp_p_name, jp_p_option) => {
   let this = ref(jp_this)
   let p_list = ref(jp_p_list)
   let p_name = ref(jp_p_name)
@@ -213,7 +213,7 @@ and c_GameDifficultyOptions__m_add_3__pOSI = (jp_this, jp_p_list, jp_p_name, jp_
     l_list := p_list.contents
     l_name := p_name.contents
     l_option := p_option.contents
-    l_choiceGroup := jm_getChoiceGroup_3__hOSI(this.contents, l_list.contents, l_name.contents, l_option.contents)
+    l_choiceGroup := jm_getChoiceGroup_3__hOSI__xBasicArrayList_String_int(this.contents, l_list.contents, l_name.contents, l_option.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -232,7 +232,7 @@ and c_GameDifficultyOptions__m_add_3__pOSI = (jp_this, jp_p_list, jp_p_name, jp_
   | JReturn(jrv) => jrv
   }
 }
-and c_GameDifficultyOptions__m_getChoiceGroup_3__pOSI = (jp_this, jp_p_list, jp_p_name, jp_p_option) => {
+and c_GameDifficultyOptions__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int = (jp_this, jp_p_list, jp_p_name, jp_p_option) => {
   let this = ref(jp_this)
   let p_list = ref(jp_p_list)
   let p_name = ref(jp_p_name)
@@ -246,7 +246,7 @@ and c_GameDifficultyOptions__m_getChoiceGroup_3__pOSI = (jp_this, jp_p_list, jp_
   let l_size = ref(0.0)
   let l_anyType = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N80069 = ref(0.0)
+  let jfirst_N80178 = ref(0.0)
   try {
     l_list := p_list.contents
     l_name := p_name.contents
@@ -263,11 +263,11 @@ and c_GameDifficultyOptions__m_getChoiceGroup_3__pOSI = (jp_this, jp_p_list, jp_
     }
     l_anyType := 0.0
     l_index := 0.0
-    jfirst_N80069 := 1.0
-    if !((jfirst_N80069.contents != 0.0)) {
+    jfirst_N80178 := 1.0
+    if !((jfirst_N80178.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N80069 := 0.0
+    jfirst_N80178 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_anyType := jr_aget(jgetf_objectArray(l_list.contents), l_index.contents)
@@ -282,10 +282,10 @@ and c_GameDifficultyOptions__m_getChoiceGroup_3__pOSI = (jp_this, jp_p_list, jp_
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N80069.contents != 0.0)) {
+        if !((jfirst_N80178.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N80069 := 0.0
+        jfirst_N80178 := 0.0
       }
     } catch {
     | JBreak => ()

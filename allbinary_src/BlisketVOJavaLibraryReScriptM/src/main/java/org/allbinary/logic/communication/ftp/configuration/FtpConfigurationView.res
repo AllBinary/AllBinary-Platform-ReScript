@@ -46,7 +46,7 @@ and c_FtpConfigurationView__init_1 = (jp_this, jp_p_node) => {
       throw(JReturn(0.0))
     }
     ignore(c_FtpConfigurationView__initFields(this.contents))
-    ignore(jm_setFtpConfigurationInterface_1__hO(this.contents, c_FtpConfiguration__new_0()))
+    ignore(jm_setFtpConfigurationInterface_1__hO__xFtpConfigurationInterface(this.contents, c_FtpConfiguration__new_0()))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -54,7 +54,7 @@ and c_FtpConfigurationView__init_1 = (jp_this, jp_p_node) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_server := c_DomNodeHelper__s_getTextNodeValue_2__hSO(c_FtpConfigurationData__sget_SERVER(), l_chileNodeList.contents)
+    l_server := c_DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList(c_FtpConfigurationData__sget_SERVER(), l_chileNodeList.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -62,7 +62,7 @@ and c_FtpConfigurationView__init_1 = (jp_this, jp_p_node) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_userName := c_DomNodeHelper__s_getTextNodeValue_2__hSO(c_FtpConfigurationData__sget_USERNAME(), l_chileNodeList.contents)
+    l_userName := c_DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList(c_FtpConfigurationData__sget_USERNAME(), l_chileNodeList.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -70,7 +70,7 @@ and c_FtpConfigurationView__init_1 = (jp_this, jp_p_node) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_password := c_DomNodeHelper__s_getTextNodeValue_2__hSO(c_FtpConfigurationData__sget_PASSWORD(), l_chileNodeList.contents)
+    l_password := c_DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList(c_FtpConfigurationData__sget_PASSWORD(), l_chileNodeList.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -78,7 +78,7 @@ and c_FtpConfigurationView__init_1 = (jp_this, jp_p_node) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_path := c_DomNodeHelper__s_getTextNodeValue_2__hSO(c_FtpConfigurationData__sget_PATH(), l_chileNodeList.contents)
+    l_path := c_DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList(c_FtpConfigurationData__sget_PATH(), l_chileNodeList.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -117,7 +117,7 @@ and c_FtpConfigurationView__init_b_1 = (jp_this, jp_p_ftpConfigurationInterface)
       throw(JReturn(0.0))
     }
     ignore(c_FtpConfigurationView__initFields(this.contents))
-    ignore(jm_setFtpConfigurationInterface_1__hO(this.contents, l_ftpConfigurationInterface.contents))
+    ignore(jm_setFtpConfigurationInterface_1__hO__xFtpConfigurationInterface(this.contents, l_ftpConfigurationInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -141,7 +141,7 @@ and c_FtpConfigurationView__new_b_1 = (jp_p_ftpConfigurationInterface) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_FtpConfigurationView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_FtpConfigurationView__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -158,7 +158,7 @@ and c_FtpConfigurationView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_node := c_ModDomHelper__s_createNameValueNodes_3__hOSO(l_document.contents, c_FtpConfigurationData__sget_NAME(), l_hashMap.contents)
+    l_node := c_ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document.contents, c_FtpConfigurationData__sget_NAME(), l_hashMap.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -171,7 +171,7 @@ and c_FtpConfigurationView__m_getFtpConfigurationInterface_0 = (jp_this) => {
   let this = ref(jp_this)
     c_FtpConfigurationView__uget_ftpConfigurationInterface(this.contents)
 }
-and c_FtpConfigurationView__m_setFtpConfigurationInterface_1__pO = (jp_this, jp_p_ftpConfigurationInterface) => {
+and c_FtpConfigurationView__m_setFtpConfigurationInterface_1__pO__xFtpConfigurationInterface = (jp_this, jp_p_ftpConfigurationInterface) => {
   let this = ref(jp_this)
   let p_ftpConfigurationInterface = ref(jp_p_ftpConfigurationInterface)
   let l_ftpConfigurationInterface = ref(0.0)

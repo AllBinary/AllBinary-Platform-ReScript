@@ -76,7 +76,7 @@ and c_ImageActionScriptOutputProcessor__s_process_2__pOO = (jp_p_imageActionScri
   let l_vector = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N68658 = ref(0.0)
+  let jfirst_N68760 = ref(0.0)
   let l_imageType = ref(0.0)
   let l_imageIOInterface = ref(0.0)
   try {
@@ -108,29 +108,29 @@ and c_ImageActionScriptOutputProcessor__s_process_2__pOO = (jp_p_imageActionScri
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N68658 := 1.0
-    if !((jfirst_N68658.contents != 0.0)) {
+    jfirst_N68760 := 1.0
+    if !((jfirst_N68760.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N68658 := 0.0
+    jfirst_N68760 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_imageType := jm_get_1__hI(l_vector.contents, l_index.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_imageIOInterface := c_InputImageIOInterfaceFactory__s_getInstance_1__hO(l_imageType.contents)
+          l_imageIOInterface := c_InputImageIOInterfaceFactory__s_getInstance_1__hO__xInputImageType(l_imageType.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_save_1__hO(l_imageIOInterface.contents, l_frame.contents))
+          ignore(jm_save_1__hO__xLong(l_imageIOInterface.contents, l_frame.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N68658.contents != 0.0)) {
+        if !((jfirst_N68760.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N68658 := 0.0
+        jfirst_N68760 := 0.0
       }
     } catch {
     | JBreak => ()

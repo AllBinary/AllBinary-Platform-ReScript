@@ -175,7 +175,7 @@ and c_GameInputMappingCanvas__m_close_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GameInputMappingCanvas__m_initCommands_1__pO = (jp_this, jp_p_cmdListener) => {
+and c_GameInputMappingCanvas__m_initCommands_1__pO__xCommandListener = (jp_this, jp_p_cmdListener) => {
   let this = ref(jp_this)
   let p_cmdListener = ref(jp_p_cmdListener)
   let l_cmdListener = ref(0.0)
@@ -197,7 +197,7 @@ and c_GameInputMappingCanvas__m_initCommands_1__pO = (jp_this, jp_p_cmdListener)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setCommandListener_1__hO(this.contents, l_cmdListener.contents))
+    ignore(jm_setCommandListener_1__hO__xCommandListener(this.contents, l_cmdListener.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -296,7 +296,7 @@ and c_GameInputMappingCanvas__m_addGameKey_2__pIZ = (jp_this, jp_p_keyCode, jp_p
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_processInputMapping_2__hOO(this.contents, l_gameKey.contents, l_input.contents))
+          ignore(jm_processInputMapping_2__hOO__xGameKey_Input(this.contents, l_gameKey.contents, l_input.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -322,7 +322,7 @@ and c_GameInputMappingCanvas__m_addGameKey_2__pIZ = (jp_this, jp_p_keyCode, jp_p
   | JReturn(jrv) => jrv
   }
 }
-and c_GameInputMappingCanvas__m_processInputMapping_2__pOO = (jp_this, jp_p_gameKey, jp_p_input) => {
+and c_GameInputMappingCanvas__m_processInputMapping_2__pOO__xGameKey_Input = (jp_this, jp_p_gameKey, jp_p_input) => {
   let this = ref(jp_this)
   let p_gameKey = ref(jp_p_gameKey)
   let p_input = ref(jp_p_input)
@@ -340,7 +340,7 @@ and c_GameInputMappingCanvas__m_processInputMapping_2__pOO = (jp_this, jp_p_game
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_append_1__hS(l_stringBuffer.contents, jm_toString_1__hO(c_GameInputMappingCanvas__uget_stringUtil(this.contents), l_gameKey.contents)))
+    ignore(jm_append_1__hS(l_stringBuffer.contents, jm_toString_1__hO__xGameKey(c_GameInputMappingCanvas__uget_stringUtil(this.contents), l_gameKey.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -348,7 +348,7 @@ and c_GameInputMappingCanvas__m_processInputMapping_2__pOO = (jp_this, jp_p_game
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_append_1__hS(l_stringBuffer.contents, jm_toString_1__hO(c_GameInputMappingCanvas__uget_stringUtil(this.contents), l_input.contents)))
+    ignore(jm_append_1__hS(l_stringBuffer.contents, jm_toString_1__hO__xInput(c_GameInputMappingCanvas__uget_stringUtil(this.contents), l_input.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -357,12 +357,12 @@ and c_GameInputMappingCanvas__m_processInputMapping_2__pOO = (jp_this, jp_p_game
       throw(JReturn(0.0))
     }
     if (c_GameInputMappingCanvas__uget_selectedGameKey(this.contents) != c_GameInputMappingCanvas__uget_NONE(this.contents)) {
-      ignore(jm_gameActionCrud_2__hOO(this.contents, l_gameKey.contents, l_input.contents))
+      ignore(jm_gameActionCrud_2__hOO__xGameKey_Input(this.contents, l_gameKey.contents, l_input.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
     } else {
-      ignore(jm_setSelectedAction_1__hO(this.contents, l_gameKey.contents))
+      ignore(jm_setSelectedAction_1__hO__xGameKey(this.contents, l_gameKey.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -372,13 +372,13 @@ and c_GameInputMappingCanvas__m_processInputMapping_2__pOO = (jp_this, jp_p_game
   | JReturn(jrv) => jrv
   }
 }
-and c_GameInputMappingCanvas__m_setSelectedAction_1__pO = (jp_this, jp_p_gameKey) => {
+and c_GameInputMappingCanvas__m_setSelectedAction_1__pO__xGameKey = (jp_this, jp_p_gameKey) => {
   let this = ref(jp_this)
   let p_gameKey = ref(jp_p_gameKey)
   let l_gameKey = ref(0.0)
   try {
     l_gameKey := p_gameKey.contents
-    ignore(jm_putF_3__hSOS(c_GameInputMappingCanvas__uget_logUtil(this.contents), jm_toString_0(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jr_str(jr_lit("jls_a73ca26510fbf00d"))), jm_toString_1__hO(c_GameInputMappingCanvas__uget_stringUtil(this.contents), l_gameKey.contents))), this.contents, jr_str(jr_lit("jls_6cdf79cbe24dc9a3"))))
+    ignore(jm_putF_3__hSOS(c_GameInputMappingCanvas__uget_logUtil(this.contents), jm_toString_0(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jr_str(jr_lit("jls_a73ca26510fbf00d"))), jm_toString_1__hO__xGameKey(c_GameInputMappingCanvas__uget_stringUtil(this.contents), l_gameKey.contents))), this.contents, jr_str(jr_lit("jls_6cdf79cbe24dc9a3"))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -397,7 +397,7 @@ and c_GameInputMappingCanvas__m_setSelectedAction_1__pO = (jp_this, jp_p_gameKey
   | JReturn(jrv) => jrv
   }
 }
-and c_GameInputMappingCanvas__m_gameActionCrud_2__pOO = (jp_this, jp_p_gameKey, jp_p_input) => {
+and c_GameInputMappingCanvas__m_gameActionCrud_2__pOO__xGameKey_Input = (jp_this, jp_p_gameKey, jp_p_input) => {
   let this = ref(jp_this)
   let p_gameKey = ref(jp_p_gameKey)
   let p_input = ref(jp_p_input)
@@ -438,12 +438,12 @@ and c_GameInputMappingCanvas__m_gameActionCrud_2__pOO = (jp_this, jp_p_gameKey, 
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      l_isInputAlreadyMappedToSelectedAction := jm_contains_1__hO(l_list.contents, l_input.contents)
+      l_isInputAlreadyMappedToSelectedAction := jm_contains_1__hO__xInput(l_list.contents, l_input.contents)
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
       if (l_isInputAlreadyMappedToSelectedAction.contents != 0.0) {
-        ignore(jm_putF_3__hSOS(c_GameInputMappingCanvas__uget_logUtil(this.contents), jm_toString_0(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jr_str(jr_lit("jls_7958fcb7433c9bd1"))), jm_toString_1__hO(c_GameInputMappingCanvas__uget_stringUtil(this.contents), l_input.contents))), this.contents, jr_str(jr_lit("jls_6eead135b90d8d35"))))
+        ignore(jm_putF_3__hSOS(c_GameInputMappingCanvas__uget_logUtil(this.contents), jm_toString_0(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jr_str(jr_lit("jls_7958fcb7433c9bd1"))), jm_toString_1__hO__xInput(c_GameInputMappingCanvas__uget_stringUtil(this.contents), l_input.contents))), this.contents, jr_str(jr_lit("jls_6eead135b90d8d35"))))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
@@ -457,18 +457,18 @@ and c_GameInputMappingCanvas__m_gameActionCrud_2__pOO = (jp_this, jp_p_gameKey, 
           throw(JReturn(0.0))
         }
       } else {
-        ignore(jm_addNewMapping_2__hOO(this.contents, l_gameKey.contents, l_input.contents))
+        ignore(jm_addNewMapping_2__hOO__xGameKey_Input(this.contents, l_gameKey.contents, l_input.contents))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
       }
-    } else if (jm_isDelete_1__hO(c_GameInputMappingCanvas__uget_inputMapping(this.contents), l_input.contents) != 0.0) {
+    } else if (jm_isDelete_1__hO__xInput(c_GameInputMappingCanvas__uget_inputMapping(this.contents), l_input.contents) != 0.0) {
       ignore(jm_deleteCurrentMapping_0(this.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
     } else {
-      ignore(jm_setSelectedAction_1__hO(this.contents, l_gameKey.contents))
+      ignore(jm_setSelectedAction_1__hO__xGameKey(this.contents, l_gameKey.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -478,7 +478,7 @@ and c_GameInputMappingCanvas__m_gameActionCrud_2__pOO = (jp_this, jp_p_gameKey, 
   | JReturn(jrv) => jrv
   }
 }
-and c_GameInputMappingCanvas__m_addNewMapping_2__pOO = (jp_this, jp_p_gameKey, jp_p_input) => {
+and c_GameInputMappingCanvas__m_addNewMapping_2__pOO__xGameKey_Input = (jp_this, jp_p_gameKey, jp_p_input) => {
   let this = ref(jp_this)
   let p_gameKey = ref(jp_p_gameKey)
   let p_input = ref(jp_p_input)
@@ -495,11 +495,11 @@ and c_GameInputMappingCanvas__m_addNewMapping_2__pOO = (jp_this, jp_p_gameKey, j
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_isInputAlreadyMapped := jm_isMapped_1__hO(jm_getInputMapping_0(c_GameInputMappingCanvas__uget_inputMapping(this.contents)), l_input.contents)
+    l_isInputAlreadyMapped := jm_isMapped_1__hO__xInput(jm_getInputMapping_0(c_GameInputMappingCanvas__uget_inputMapping(this.contents)), l_input.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    if ((jnot(l_isInputAlreadyMapped.contents) != 0.0) && (jnot(jm_isSystemInput_1__hO(c_GameInputMappingCanvas__uget_inputMapping(this.contents), l_input.contents)) != 0.0)) {
+    if ((jnot(l_isInputAlreadyMapped.contents) != 0.0) && (jnot(jm_isSystemInput_1__hO__xInput(c_GameInputMappingCanvas__uget_inputMapping(this.contents), l_input.contents)) != 0.0)) {
       l_stringBuffer := c_StringMaker__new_0()
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
@@ -538,7 +538,7 @@ and c_GameInputMappingCanvas__m_addNewMapping_2__pOO = (jp_this, jp_p_gameKey, j
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_setSelectedAction_1__hO(this.contents, l_gameKey.contents))
+      ignore(jm_setSelectedAction_1__hO__xGameKey(this.contents, l_gameKey.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -648,25 +648,25 @@ and c_GameInputMappingCanvas__m_update_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GameInputMappingCanvas__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_GameInputMappingCanvas__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
   try {
     l_graphics := p_graphics.contents
-    ignore(jm_paint_1__hO(c_GameInputMappingCanvas__uget_colorFillPaintable(this.contents), l_graphics.contents))
+    ignore(jm_paint_1__hO__xGraphics(c_GameInputMappingCanvas__uget_colorFillPaintable(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_paint_1__hO(c_GameInputMappingCanvas__uget_helpPaintable(this.contents), l_graphics.contents))
+    ignore(jm_paint_1__hO__xGraphics(c_GameInputMappingCanvas__uget_helpPaintable(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_paint_1__hO(c_GameInputMappingCanvas__uget_paintable(this.contents), l_graphics.contents))
+    ignore(jm_paint_1__hO__xGraphics(c_GameInputMappingCanvas__uget_paintable(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_GameCommandCanvas__m_paint_1__hO(this.contents, l_graphics.contents))
+    ignore(c_GameCommandCanvas__m_paint_1__hO__xGraphics(this.contents, l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

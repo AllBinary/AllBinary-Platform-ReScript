@@ -91,7 +91,7 @@ and c_LayerInterfaceFactoryImageItem__m_getLayerInterfaceFactoryInterface_0 = (j
   let this = ref(jp_this)
     c_LayerInterfaceFactoryImageItem__uget_layerInterfaceFactoryInterface(this.contents)
 }
-and c_LayerInterfaceFactoryImageItem__m_paintXY_3__pOII = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
+and c_LayerInterfaceFactoryImageItem__m_paintXY_3__pOII__xGraphics_int_int = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_x = ref(jp_p_x)
@@ -100,25 +100,25 @@ and c_LayerInterfaceFactoryImageItem__m_paintXY_3__pOII = (jp_this, jp_p_graphic
   let l_x = ref(0.0)
   let l_y = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N75991 = ref(0.0)
+  let jfirst_N76026 = ref(0.0)
   try {
     l_graphics := p_graphics.contents
     l_x := p_x.contents
     l_y := p_y.contents
-    ignore(c_ABCustomImageItem__m_paintXY_3__hOII(this.contents, l_graphics.contents, l_x.contents, l_y.contents))
+    ignore(c_ABCustomImageItem__m_paintXY_3__hOII__xGraphics_int_int(this.contents, l_graphics.contents, l_x.contents, l_y.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
     l_index := jr_alen(c_LayerInterfaceFactoryImageItem__uget_animationArray(this.contents))
-    jfirst_N75991 := 1.0
-    jfirst_N75991 := 0.0
+    jfirst_N76026 := 1.0
+    jfirst_N76026 := 0.0
     try {
       while !(!((jr_predec(l_index) >= 0.0))) {
-          ignore(jm_paintXY_3__hOII(jr_aget(c_LayerInterfaceFactoryImageItem__uget_animationArray(this.contents), l_index.contents), l_graphics.contents, l_x.contents, l_y.contents))
+          ignore(jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(c_LayerInterfaceFactoryImageItem__uget_animationArray(this.contents), l_index.contents), l_graphics.contents, l_x.contents, l_y.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        jfirst_N75991 := 0.0
+        jfirst_N76026 := 0.0
       }
     } catch {
     | JBreak => ()

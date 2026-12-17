@@ -72,14 +72,14 @@ and c_Directory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_Directory__m_create_1__pO = (jp_this, jp_p_directoryAbPath) => {
+and c_Directory__m_create_1__pO__xAbPath = (jp_this, jp_p_directoryAbPath) => {
   let this = ref(jp_this)
   let p_directoryAbPath = ref(jp_p_directoryAbPath)
   let l_directoryAbPath = ref(0.0)
     l_directoryAbPath := p_directoryAbPath.contents
     jm_create_1__hS(this.contents, jm_toFileSystemString_0(l_directoryAbPath.contents))
 }
-and c_Directory__m_remove_1__pO = (jp_this, jp_p_existingDirectoryAbPath) => {
+and c_Directory__m_remove_1__pO__xAbPath = (jp_this, jp_p_existingDirectoryAbPath) => {
   let this = ref(jp_this)
   let p_existingDirectoryAbPath = ref(jp_p_existingDirectoryAbPath)
   let l_existingDirectoryAbPath = ref(0.0)
@@ -173,7 +173,7 @@ and c_Directory__m_remove_1__pS = (jp_this, jp_p_existingDirectory) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_Directory__m_search_2__pOO = (jp_this, jp_p_fileFilter, jp_p_file) => {
+and c_Directory__m_search_2__pOO__xFileFilter_AbFile = (jp_this, jp_p_fileFilter, jp_p_file) => {
   let this = ref(jp_this)
   let p_fileFilter = ref(jp_p_fileFilter)
   let p_file = ref(jp_p_file)
@@ -181,9 +181,9 @@ and c_Directory__m_search_2__pOO = (jp_this, jp_p_fileFilter, jp_p_file) => {
   let l_file = ref(0.0)
     l_fileFilter := p_fileFilter.contents
     l_file := p_file.contents
-    jm_search_3__hOOZ(this.contents, l_fileFilter.contents, l_file.contents, 0.0)
+    jm_search_3__hOOZ__xFileFilter_AbFile_boolean(this.contents, l_fileFilter.contents, l_file.contents, 0.0)
 }
-and c_Directory__m_search_3__pOOZ = (jp_this, jp_p_fileFilter, jp_p_file, jp_p_isRecursiveSearch) => {
+and c_Directory__m_search_3__pOOZ__xFileFilter_AbFile_boolean = (jp_this, jp_p_fileFilter, jp_p_file, jp_p_isRecursiveSearch) => {
   let this = ref(jp_this)
   let p_fileFilter = ref(jp_p_fileFilter)
   let p_file = ref(jp_p_file)
@@ -197,7 +197,7 @@ and c_Directory__m_search_3__pOOZ = (jp_this, jp_p_fileFilter, jp_p_file, jp_p_i
   let l_files = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N69872 = ref(0.0)
+  let jfirst_N69992 = ref(0.0)
   try {
     l_fileFilter := p_fileFilter.contents
     l_file := p_file.contents
@@ -208,14 +208,14 @@ and c_Directory__m_search_3__pOOZ = (jp_this, jp_p_fileFilter, jp_p_file, jp_p_i
     }
     l_recursiveFileList := 0.0
     if (jm_isDirectory_0(l_file.contents) != 0.0) {
-      l_fileArray := jm_listFilesFileFilter_1__hO(l_file.contents, l_fileFilter.contents)
+      l_fileArray := jm_listFilesFileFilter_1__hO__xFileFilter(l_file.contents, l_fileFilter.contents)
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
       if (l_fileArray.contents == 0.0) {
         throw(JReturn(l_fileList.contents))
       }
-      l_files := c_FileWrapperUtil__s_wrapFiles_1__hA(l_fileArray.contents)
+      l_files := c_FileWrapperUtil__s_wrapFiles_1__hA__xAnyA(l_fileArray.contents)
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -224,11 +224,11 @@ and c_Directory__m_search_3__pOOZ = (jp_this, jp_p_fileFilter, jp_p_file, jp_p_i
       }
       l_size := jr_alen(l_files.contents)
       l_index := 0.0
-      jfirst_N69872 := 1.0
-      if !((jfirst_N69872.contents != 0.0)) {
+      jfirst_N69992 := 1.0
+      if !((jfirst_N69992.contents != 0.0)) {
         l_index := ji((l_index.contents +. 1.0))
       }
-      jfirst_N69872 := 0.0
+      jfirst_N69992 := 0.0
       try {
         while !(!((l_index.contents < l_size.contents))) {
             ignore(jm_add_1__hO(l_fileList.contents, jr_aget(l_files.contents, l_index.contents)))
@@ -240,15 +240,15 @@ and c_Directory__m_search_3__pOOZ = (jp_this, jp_p_fileFilter, jp_p_file, jp_p_i
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
-              ignore(jm_addAllList_1__hO(l_fileList.contents, l_recursiveFileList.contents))
+              ignore(jm_addAllList_1__hO__xBasicArrayList(l_fileList.contents, l_recursiveFileList.contents))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
             }
-          if !((jfirst_N69872.contents != 0.0)) {
+          if !((jfirst_N69992.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N69872 := 0.0
+          jfirst_N69992 := 0.0
         }
       } catch {
       | JBreak => ()
@@ -262,14 +262,14 @@ and c_Directory__m_search_3__pOOZ = (jp_this, jp_p_fileFilter, jp_p_file, jp_p_i
   | JReturn(jrv) => jrv
   }
 }
-and c_Directory__m_search_1__pO = (jp_this, jp_p_file) => {
+and c_Directory__m_search_1__pO__xAbFile = (jp_this, jp_p_file) => {
   let this = ref(jp_this)
   let p_file = ref(jp_p_file)
   let l_file = ref(0.0)
     l_file := p_file.contents
-    jm_search_2__hOZ(this.contents, l_file.contents, 0.0)
+    jm_search_2__hOZ__xAbFile_boolean(this.contents, l_file.contents, 0.0)
 }
-and c_Directory__m_search_2__pOZ = (jp_this, jp_p_file, jp_p_isRecursiveSearch) => {
+and c_Directory__m_search_2__pOZ__xAbFile_boolean = (jp_this, jp_p_file, jp_p_isRecursiveSearch) => {
   let this = ref(jp_this)
   let p_file = ref(jp_p_file)
   let p_isRecursiveSearch = ref(jp_p_isRecursiveSearch)
@@ -280,7 +280,7 @@ and c_Directory__m_search_2__pOZ = (jp_this, jp_p_file, jp_p_isRecursiveSearch) 
   let l_fileArray = ref(0.0)
   let l_files = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N70609 = ref(0.0)
+  let jfirst_N70729 = ref(0.0)
   try {
     l_file := p_file.contents
     l_isRecursiveSearch := p_isRecursiveSearch.contents
@@ -297,7 +297,7 @@ and c_Directory__m_search_2__pOZ = (jp_this, jp_p_file, jp_p_isRecursiveSearch) 
       if (l_fileArray.contents == 0.0) {
         throw(JReturn(l_fileList.contents))
       }
-      l_files := c_FileWrapperUtil__s_wrapFiles_1__hA(l_fileArray.contents)
+      l_files := c_FileWrapperUtil__s_wrapFiles_1__hA__xAnyA(l_fileArray.contents)
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -305,11 +305,11 @@ and c_Directory__m_search_2__pOZ = (jp_this, jp_p_file, jp_p_isRecursiveSearch) 
         throw(JReturn(l_fileList.contents))
       }
       l_index := 0.0
-      jfirst_N70609 := 1.0
-      if !((jfirst_N70609.contents != 0.0)) {
+      jfirst_N70729 := 1.0
+      if !((jfirst_N70729.contents != 0.0)) {
         l_index := ji((l_index.contents +. 1.0))
       }
-      jfirst_N70609 := 0.0
+      jfirst_N70729 := 0.0
       try {
         while !(!((l_index.contents < jr_alen(l_files.contents)))) {
             ignore(jm_add_1__hO(l_fileList.contents, jr_aget(l_files.contents, l_index.contents)))
@@ -321,15 +321,15 @@ and c_Directory__m_search_2__pOZ = (jp_this, jp_p_file, jp_p_isRecursiveSearch) 
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
-              ignore(jm_addAllList_1__hO(l_fileList.contents, l_recursiveFileList.contents))
+              ignore(jm_addAllList_1__hO__xBasicArrayList(l_fileList.contents, l_recursiveFileList.contents))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
             }
-          if !((jfirst_N70609.contents != 0.0)) {
+          if !((jfirst_N70729.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N70609 := 0.0
+          jfirst_N70729 := 0.0
         }
       } catch {
       | JBreak => ()
@@ -343,7 +343,7 @@ and c_Directory__m_search_2__pOZ = (jp_this, jp_p_file, jp_p_isRecursiveSearch) 
   | JReturn(jrv) => jrv
   }
 }
-and c_Directory__m_search_2__pSO = (jp_this, jp_p_searchValue, jp_p_file) => {
+and c_Directory__m_search_2__pSO__xString_AbFile = (jp_this, jp_p_searchValue, jp_p_file) => {
   let this = ref(jp_this)
   let p_searchValue = ref(jp_p_searchValue)
   let p_file = ref(jp_p_file)
@@ -351,9 +351,9 @@ and c_Directory__m_search_2__pSO = (jp_this, jp_p_searchValue, jp_p_file) => {
   let l_file = ref(0.0)
     l_searchValue := p_searchValue.contents
     l_file := p_file.contents
-    jm_search_3__hSOZ(this.contents, l_searchValue.contents, l_file.contents, 0.0)
+    jm_search_3__hSOZ__xString_AbFile_boolean(this.contents, l_searchValue.contents, l_file.contents, 0.0)
 }
-and c_Directory__m_search_3__pSOZ = (jp_this, jp_p_searchValue, jp_p_file, jp_p_isRecursiveSearch) => {
+and c_Directory__m_search_3__pSOZ__xString_AbFile_boolean = (jp_this, jp_p_searchValue, jp_p_file, jp_p_isRecursiveSearch) => {
   let this = ref(jp_this)
   let p_searchValue = ref(jp_p_searchValue)
   let p_file = ref(jp_p_file)
@@ -366,7 +366,7 @@ and c_Directory__m_search_3__pSOZ = (jp_this, jp_p_searchValue, jp_p_file, jp_p_
   let l_fileArray = ref(0.0)
   let l_files = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N71354 = ref(0.0)
+  let jfirst_N71474 = ref(0.0)
   try {
     l_searchValue := p_searchValue.contents
     l_file := p_file.contents
@@ -384,7 +384,7 @@ and c_Directory__m_search_3__pSOZ = (jp_this, jp_p_searchValue, jp_p_file, jp_p_
       if (l_fileArray.contents == 0.0) {
         throw(JReturn(l_fileList.contents))
       }
-      l_files := c_FileWrapperUtil__s_wrapFiles_1__hA(l_fileArray.contents)
+      l_files := c_FileWrapperUtil__s_wrapFiles_1__hA__xAnyA(l_fileArray.contents)
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -392,11 +392,11 @@ and c_Directory__m_search_3__pSOZ = (jp_this, jp_p_searchValue, jp_p_file, jp_p_
         throw(JReturn(l_fileList.contents))
       }
       l_index := 0.0
-      jfirst_N71354 := 1.0
-      if !((jfirst_N71354.contents != 0.0)) {
+      jfirst_N71474 := 1.0
+      if !((jfirst_N71474.contents != 0.0)) {
         l_index := ji((l_index.contents +. 1.0))
       }
-      jfirst_N71354 := 0.0
+      jfirst_N71474 := 0.0
       try {
         while !(!((l_index.contents < jr_alen(l_files.contents)))) {
             if (jm_indexOf_1__hS(jm_getPath_0(jr_aget(l_files.contents, l_index.contents)), l_searchValue.contents) >= 0.0) {
@@ -410,15 +410,15 @@ and c_Directory__m_search_3__pSOZ = (jp_this, jp_p_searchValue, jp_p_file, jp_p_
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
-              ignore(jm_addAllList_1__hO(l_fileList.contents, l_recursiveFileList.contents))
+              ignore(jm_addAllList_1__hO__xBasicArrayList(l_fileList.contents, l_recursiveFileList.contents))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
             }
-          if !((jfirst_N71354.contents != 0.0)) {
+          if !((jfirst_N71474.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N71354 := 0.0
+          jfirst_N71474 := 0.0
         }
       } catch {
       | JBreak => ()
@@ -432,7 +432,7 @@ and c_Directory__m_search_3__pSOZ = (jp_this, jp_p_searchValue, jp_p_file, jp_p_
   | JReturn(jrv) => jrv
   }
 }
-and c_Directory__m_search_2__pIO = (jp_this, jp_p_level, jp_p_file) => {
+and c_Directory__m_search_2__pIO__xint_AbFile = (jp_this, jp_p_level, jp_p_file) => {
   let this = ref(jp_this)
   let p_level = ref(jp_p_level)
   let p_file = ref(jp_p_file)
@@ -440,9 +440,9 @@ and c_Directory__m_search_2__pIO = (jp_this, jp_p_level, jp_p_file) => {
   let l_file = ref(0.0)
     l_level := p_level.contents
     l_file := p_file.contents
-    jm_search_3__hIOZ(this.contents, l_level.contents, l_file.contents, 0.0)
+    jm_search_3__hIOZ__xint_AbFile_boolean(this.contents, l_level.contents, l_file.contents, 0.0)
 }
-and c_Directory__m_search_3__pIOZ = (jp_this, jp_p_level, jp_p_file, jp_p_isRecursiveSearch) => {
+and c_Directory__m_search_3__pIOZ__xint_AbFile_boolean = (jp_this, jp_p_level, jp_p_file, jp_p_isRecursiveSearch) => {
   let this = ref(jp_this)
   let p_level = ref(jp_p_level)
   let p_file = ref(jp_p_file)
@@ -455,7 +455,7 @@ and c_Directory__m_search_3__pIOZ = (jp_this, jp_p_level, jp_p_file, jp_p_isRecu
   let l_fileArray = ref(0.0)
   let l_files = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N72194 = ref(0.0)
+  let jfirst_N72314 = ref(0.0)
   try {
     l_level := p_level.contents
     l_file := p_file.contents
@@ -473,7 +473,7 @@ and c_Directory__m_search_3__pIOZ = (jp_this, jp_p_level, jp_p_file, jp_p_isRecu
       if (l_fileArray.contents == 0.0) {
         throw(JReturn(l_fileList.contents))
       }
-      l_files := c_FileWrapperUtil__s_wrapFiles_1__hA(l_fileArray.contents)
+      l_files := c_FileWrapperUtil__s_wrapFiles_1__hA__xAnyA(l_fileArray.contents)
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -481,11 +481,11 @@ and c_Directory__m_search_3__pIOZ = (jp_this, jp_p_level, jp_p_file, jp_p_isRecu
         throw(JReturn(l_fileList.contents))
       }
       l_index := 0.0
-      jfirst_N72194 := 1.0
-      if !((jfirst_N72194.contents != 0.0)) {
+      jfirst_N72314 := 1.0
+      if !((jfirst_N72314.contents != 0.0)) {
         l_index := ji((l_index.contents +. 1.0))
       }
-      jfirst_N72194 := 0.0
+      jfirst_N72314 := 0.0
       try {
         while !(!((l_index.contents < jr_alen(l_files.contents)))) {
             ignore(jm_add_1__hO(l_fileList.contents, jr_aget(l_files.contents, l_index.contents)))
@@ -499,14 +499,14 @@ and c_Directory__m_search_3__pIOZ = (jp_this, jp_p_level, jp_p_file, jp_p_isRecu
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_addAllList_1__hO(l_fileList.contents, l_recursiveFileList.contents))
+            ignore(jm_addAllList_1__hO__xBasicArrayList(l_fileList.contents, l_recursiveFileList.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-          if !((jfirst_N72194.contents != 0.0)) {
+          if !((jfirst_N72314.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N72194 := 0.0
+          jfirst_N72314 := 0.0
         }
       } catch {
       | JBreak => ()

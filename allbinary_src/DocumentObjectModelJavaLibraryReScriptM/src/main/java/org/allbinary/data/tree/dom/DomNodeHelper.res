@@ -62,7 +62,7 @@ and c_DomNodeHelper__s_getFirstChildElement_1__pO = (jp_p_parentNode) => {
   let l_node = ref(0.0)
   let l_nodeList = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N67243 = ref(0.0)
+  let jfirst_N68371 = ref(0.0)
   try {
     ignore(c_DomNodeHelper__clinit())
     l_parentNode := p_parentNode.contents
@@ -76,11 +76,11 @@ and c_DomNodeHelper__s_getFirstChildElement_1__pO = (jp_p_parentNode) => {
         throw(JReturn(0.0))
       }
       l_index := 0.0
-      jfirst_N67243 := 1.0
-      if !((jfirst_N67243.contents != 0.0)) {
+      jfirst_N68371 := 1.0
+      if !((jfirst_N68371.contents != 0.0)) {
         l_index := ji((l_index.contents +. 1.0))
       }
-      jfirst_N67243 := 0.0
+      jfirst_N68371 := 0.0
       try {
         while !(!((l_index.contents < jm_getLength_0(l_nodeList.contents)))) {
             l_node := jm_item_1__hI(l_nodeList.contents, l_index.contents)
@@ -90,10 +90,10 @@ and c_DomNodeHelper__s_getFirstChildElement_1__pO = (jp_p_parentNode) => {
             if (jm_getNodeType_0(l_node.contents) == 1.0) {
               throw(JBreak)
             }
-          if !((jfirst_N67243.contents != 0.0)) {
+          if !((jfirst_N68371.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N67243 := 0.0
+          jfirst_N68371 := 0.0
         }
       } catch {
       | JBreak => ()
@@ -137,11 +137,11 @@ and c_DomNodeHelper__s_getTextNodeValue_2__pSO = (jp_p_nodeName, jp_p_nodeList) 
     ignore(c_DomNodeHelper__clinit())
     l_nodeName := p_nodeName.contents
     l_nodeList := p_nodeList.contents
-    l_node := c_DomSearchHelper__s_getNode_2__hSO(l_nodeName.contents, l_nodeList.contents)
+    l_node := c_DomSearchHelper__s_getNode_2__hSO__xString_NodeList(l_nodeName.contents, l_nodeList.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    c_DomNodeHelper__s_getTextNodeValue_1__hO(l_node.contents)
+    c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_node.contents)
   } catch {
   | JReturn(jrv) => jrv
   }
@@ -152,7 +152,7 @@ and c_DomNodeHelper__s_getTextNodesValue_1__pO = (jp_p_node) => {
   let l_stringBuffer = ref(0.0)
   let l_nodeList = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N67917 = ref(0.0)
+  let jfirst_N69045 = ref(0.0)
   let l_nodeTextNode = ref(0.0)
   try {
     ignore(c_DomNodeHelper__clinit())
@@ -166,11 +166,11 @@ and c_DomNodeHelper__s_getTextNodesValue_1__pO = (jp_p_node) => {
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N67917 := 1.0
-    if !((jfirst_N67917.contents != 0.0)) {
+    jfirst_N69045 := 1.0
+    if !((jfirst_N69045.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N67917 := 0.0
+    jfirst_N69045 := 0.0
     try {
       while !(!((l_index.contents < jm_getLength_0(l_nodeList.contents)))) {
           l_nodeTextNode := jm_item_1__hI(l_nodeList.contents, l_index.contents)
@@ -185,10 +185,10 @@ and c_DomNodeHelper__s_getTextNodesValue_1__pO = (jp_p_node) => {
               }
             }
           }
-        if !((jfirst_N67917.contents != 0.0)) {
+        if !((jfirst_N69045.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N67917 := 0.0
+        jfirst_N69045 := 0.0
       }
     } catch {
     | JBreak => ()

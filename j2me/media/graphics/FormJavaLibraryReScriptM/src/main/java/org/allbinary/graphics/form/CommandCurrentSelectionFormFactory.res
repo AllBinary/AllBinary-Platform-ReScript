@@ -88,7 +88,7 @@ and c_CommandCurrentSelectionFormFactory__s_getInstance_8__pSAOOIZOO = (jp_p_tit
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_init_2__hOO(l_scrollSelectionForm.contents, l_rectangle.contents, l_formType.contents))
+      ignore(jm_init_2__hOO__xRectangle_FormType(l_scrollSelectionForm.contents, l_rectangle.contents, l_formType.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }

@@ -65,14 +65,14 @@ and c_GLHolder__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GLHolder__m_runOnSurfaceCreated_1__pO = (jp_this, jp_p_renderer) => {
+and c_GLHolder__m_runOnSurfaceCreated_1__pO__xAny = (jp_this, jp_p_renderer) => {
   let this = ref(jp_this)
   let p_renderer = ref(jp_p_renderer)
   let l_renderer = ref(0.0)
     l_renderer := p_renderer.contents
     0.0
 }
-and c_GLHolder__m_runOnSurfaceChanged_3__pOII = (jp_this, jp_p_renderer, jp_p_width, jp_p_height) => {
+and c_GLHolder__m_runOnSurfaceChanged_3__pOII__xAny_int_int = (jp_this, jp_p_renderer, jp_p_width, jp_p_height) => {
   let this = ref(jp_this)
   let p_renderer = ref(jp_p_renderer)
   let p_width = ref(jp_p_width)
@@ -85,7 +85,7 @@ and c_GLHolder__m_runOnSurfaceChanged_3__pOII = (jp_this, jp_p_renderer, jp_p_wi
     l_height := p_height.contents
     0.0
 }
-and c_GLHolder__m_run_1__pO = (jp_this, jp_p_renderer) => {
+and c_GLHolder__m_run_1__pO__xAny = (jp_this, jp_p_renderer) => {
   let this = ref(jp_this)
   let p_renderer = ref(jp_p_renderer)
   let l_renderer = ref(0.0)

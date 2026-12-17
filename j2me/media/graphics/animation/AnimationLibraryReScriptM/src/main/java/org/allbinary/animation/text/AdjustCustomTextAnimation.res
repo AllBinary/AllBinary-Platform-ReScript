@@ -103,7 +103,7 @@ and c_AdjustCustomTextAnimation__m_setDy_1__pI = (jp_this, jp_p_dy) => {
     ignore(c_AdjustCustomTextAnimation__uset_dy(this.contents, l_dy.contents))
     0.0
 }
-and c_AdjustCustomTextAnimation__m_paintXY_3__pOII = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
+and c_AdjustCustomTextAnimation__m_paintXY_3__pOII__xGraphics_int_int = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_x = ref(jp_p_x)
@@ -115,7 +115,7 @@ and c_AdjustCustomTextAnimation__m_paintXY_3__pOII = (jp_this, jp_p_graphics, jp
     l_graphics := p_graphics.contents
     l_x := p_x.contents
     l_y := p_y.contents
-    ignore(c_CustomTextAnimation__m_paintXY_3__hOII(this.contents, l_graphics.contents, ji((l_x.contents +. c_AdjustCustomTextAnimation__uget_dx(this.contents))), ji((l_y.contents +. c_AdjustCustomTextAnimation__uget_dy(this.contents)))))
+    ignore(c_CustomTextAnimation__m_paintXY_3__hOII__xGraphics_int_int(this.contents, l_graphics.contents, ji((l_x.contents +. c_AdjustCustomTextAnimation__uget_dx(this.contents))), ji((l_y.contents +. c_AdjustCustomTextAnimation__uget_dy(this.contents)))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

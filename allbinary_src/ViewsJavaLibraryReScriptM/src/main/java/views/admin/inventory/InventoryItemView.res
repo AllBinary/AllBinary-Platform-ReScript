@@ -152,7 +152,7 @@ and c_InventoryItemView__m_getFormData_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    if (jm_isValid_1__hO(c_HttpFileUploadUtil__s_getInstance_0(), l_imageFileItemObject.contents) != 0.0) {
+    if (jm_isValid_1__hO__xAny(c_HttpFileUploadUtil__s_getInstance_0(), l_imageFileItemObject.contents) != 0.0) {
       l_fileItem := l_imageFileItemObject.contents
       if ((l_fileItem.contents != 0.0) && (jm_getSize_0(l_fileItem.contents) > 1.0)) {
         ignore(c_InventoryItemView__uset_imageFileName(this.contents, jm_generateFileName_1__hS(c_HttpRequestUtil__s_getInstance_0(), jm_getName_0(l_fileItem.contents))))
@@ -218,7 +218,7 @@ and c_InventoryItemView__m_addDomNodeInterfaces_0 = (jp_this) => {
   let l_downloadableItem = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N76517 = ref(0.0)
+  let jfirst_N76619 = ref(0.0)
   try {
     l_vector := c_BasicArrayListD__new_0()
     if (jexc.contents != 0.0) {
@@ -230,25 +230,25 @@ and c_InventoryItemView__m_addDomNodeInterfaces_0 = (jp_this) => {
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N76517 := 1.0
-    if !((jfirst_N76517.contents != 0.0)) {
+    jfirst_N76619 := 1.0
+    if !((jfirst_N76619.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N76517 := 0.0
+    jfirst_N76619 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_downloadableItem := jm_get_1__hI(c_InventoryItemView__uget_downloadableItemVector(this.contents), l_index.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_add_1__hO(l_vector.contents, c_DownloadableItemView__new_1(l_downloadableItem.contents)))
+          ignore(jm_add_1__hO__xDownloadableItemView(l_vector.contents, c_DownloadableItemView__new_1(l_downloadableItem.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N76517.contents != 0.0)) {
+        if !((jfirst_N76619.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N76517 := 0.0
+        jfirst_N76619 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -256,7 +256,7 @@ and c_InventoryItemView__m_addDomNodeInterfaces_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addDomNodeInterface_1__hO(this.contents, c_BasicItemView__new_2(c_InventoryItemView__uget_itemInterface(this.contents), l_vector.contents)))
+    ignore(jm_addDomNodeInterface_1__hO__xBasicItemView(this.contents, c_BasicItemView__new_2(c_InventoryItemView__uget_itemInterface(this.contents), l_vector.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -311,7 +311,7 @@ and c_InventoryItemView__m_processImageFiles_0 = (jp_this) => {
   let l_fieldNameArray = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N77216 = ref(0.0)
+  let jfirst_N77318 = ref(0.0)
   let l_fieldName = ref(0.0)
   let l_storeFrontInterface = ref(0.0)
   let l_inventoryUploadMediaUtil = ref(0.0)
@@ -327,11 +327,11 @@ and c_InventoryItemView__m_processImageFiles_0 = (jp_this) => {
     }
     l_size := jr_alen(l_fieldNameArray.contents)
     l_index := 0.0
-    jfirst_N77216 := 1.0
-    if !((jfirst_N77216.contents != 0.0)) {
+    jfirst_N77318 := 1.0
+    if !((jfirst_N77318.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N77216 := 0.0
+    jfirst_N77318 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_fieldName := jr_aget(l_fieldNameArray.contents, l_index.contents)
@@ -356,10 +356,10 @@ and c_InventoryItemView__m_processImageFiles_0 = (jp_this) => {
               throw(JBreak)
             }
           }
-        if !((jfirst_N77216.contents != 0.0)) {
+        if !((jfirst_N77318.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N77216 := 0.0
+        jfirst_N77318 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -372,7 +372,7 @@ and c_InventoryItemView__m_processImageFiles_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_InventoryItemView__m_setRequestHashMap_1__pO = (jp_this, jp_p_requestHashMap) => {
+and c_InventoryItemView__m_setRequestHashMap_1__pO__xHashMap = (jp_this, jp_p_requestHashMap) => {
   let this = ref(jp_this)
   let p_requestHashMap = ref(jp_p_requestHashMap)
   let l_requestHashMap = ref(0.0)

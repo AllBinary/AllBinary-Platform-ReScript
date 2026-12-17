@@ -138,7 +138,7 @@ and c_AdvertisementsEntity__m_get_1__pS = (jp_this, jp_p_storeName) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_hashMapVector := c_AbSqlBean__m_getRows_1__hO(this.contents, l_keysAndValues.contents)
+    l_hashMapVector := c_AbSqlBean__m_getRows_1__hO__xHashMap(this.contents, l_keysAndValues.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -201,7 +201,7 @@ and c_AdvertisementsEntity__m_get_2__pSS = (jp_this, jp_p_storeName, jp_p_advert
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_hashMap := c_AbSqlBean__m_getRow_1__hO(this.contents, l_keysAndValues.contents)
+    l_hashMap := c_AbSqlBean__m_getRow_1__hO__xHashMap(this.contents, l_keysAndValues.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -253,13 +253,13 @@ and c_AdvertisementsEntity__m_createTable_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AdvertisementsEntity__m_update_1__pO = (jp_this, jp_p_updatedValues) => {
+and c_AdvertisementsEntity__m_update_1__pO__xHashMap = (jp_this, jp_p_updatedValues) => {
   let this = ref(jp_this)
   let p_updatedValues = ref(jp_p_updatedValues)
   let l_updatedValues = ref(0.0)
   try {
     l_updatedValues := p_updatedValues.contents
-    ignore(c_AbSqlBean__m_updateWhere_3__hSOO(this.contents, jgetf_ID(c_EntryData__s_getInstance_0()), jm_get_1__hS(l_updatedValues.contents, jgetf_ID(c_EntryData__s_getInstance_0())), l_updatedValues.contents))
+    ignore(c_AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap(this.contents, jgetf_ID(c_EntryData__s_getInstance_0()), jm_get_1__hS(l_updatedValues.contents, jgetf_ID(c_EntryData__s_getInstance_0())), l_updatedValues.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -272,13 +272,13 @@ and c_AdvertisementsEntity__m_dropTable_0 = (jp_this) => {
   let this = ref(jp_this)
     c_AbSqlBean__m_dropTable_0(this.contents)
 }
-and c_AdvertisementsEntity__m_insert_1__pO = (jp_this, jp_p_values) => {
+and c_AdvertisementsEntity__m_insert_1__pO__xBasicArrayList = (jp_this, jp_p_values) => {
   let this = ref(jp_this)
   let p_values = ref(jp_p_values)
   let l_values = ref(0.0)
   try {
     l_values := p_values.contents
-    ignore(c_AbSqlBean__m_insert_1__hO(this.contents, l_values.contents))
+    ignore(c_AbSqlBean__m_insert_1__hO__xBasicArrayList(this.contents, l_values.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

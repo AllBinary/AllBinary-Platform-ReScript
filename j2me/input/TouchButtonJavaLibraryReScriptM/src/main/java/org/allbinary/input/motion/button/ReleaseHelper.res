@@ -62,7 +62,7 @@ and c_ReleaseHelper__new_1 = (jp_p_touchButtonRecognizer) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ReleaseHelper__m_release_2__pOI = (jp_this, jp_p_touchButtonInput, jp_p_deviceId) => {
+and c_ReleaseHelper__m_release_2__pOI__xTouchButtonInput_int = (jp_this, jp_p_touchButtonInput, jp_p_deviceId) => {
   let this = ref(jp_this)
   let p_touchButtonInput = ref(jp_p_touchButtonInput)
   let p_deviceId = ref(jp_p_deviceId)
@@ -93,11 +93,11 @@ and c_ReleaseHelper__m_release_2__pOI = (jp_this, jp_p_touchButtonInput, jp_p_de
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_fireEvent_1__hO(jgetf_upGameKeyEventHandler(c_ReleaseHelper__uget_touchButtonRecognizer(this.contents)), l_gameKeyEvent.contents))
+          ignore(jm_fireEvent_1__hO__xGameKeyEvent(jgetf_upGameKeyEventHandler(c_ReleaseHelper__uget_touchButtonRecognizer(this.contents)), l_gameKeyEvent.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(jgetf_upGameKeyEventHandler(c_ReleaseHelper__uget_touchButtonRecognizer(this.contents)), l_deviceId.contents), l_gameKeyEvent.contents))
+          ignore(jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(jgetf_upGameKeyEventHandler(c_ReleaseHelper__uget_touchButtonRecognizer(this.contents)), l_deviceId.contents), l_gameKeyEvent.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

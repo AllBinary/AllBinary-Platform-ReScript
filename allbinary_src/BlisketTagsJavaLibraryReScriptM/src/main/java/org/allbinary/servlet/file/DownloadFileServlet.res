@@ -76,7 +76,7 @@ and c_DownloadFileServlet__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_DownloadFileServlet__m_processRequest_2__pOO = (jp_this, jp_p_request, jp_p_response) => {
+and c_DownloadFileServlet__m_processRequest_2__pOO__xHttpServletRequest_HttpServletResponse = (jp_this, jp_p_request, jp_p_response) => {
   let this = ref(jp_this)
   let p_request = ref(jp_p_request)
   let p_response = ref(jp_p_response)
@@ -97,7 +97,7 @@ and c_DownloadFileServlet__m_processRequest_2__pOO = (jp_this, jp_p_request, jp_
     l_request := p_request.contents
     l_response := p_response.contents
     l_inputStream := 0.0
-    ignore(jm_init_1__hO(c_BlisketServletUtil__s_getInstance_0(), l_request.contents))
+    ignore(jm_init_1__hO__xHttpServletRequest(c_BlisketServletUtil__s_getInstance_0(), l_request.contents))
     try {
       while !((jexc.contents != 0.0)) {
           l_requestPath := jm_getRequestURI_0(l_request.contents)
@@ -145,13 +145,13 @@ and c_DownloadFileServlet__m_processRequest_2__pOO = (jp_this, jp_p_request, jp_
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_authenticationHelper := jm_getInstance_2__hOO(c_AuthenticationHelperFactory__new_0(), l_hashMap.contents, l_request.contents)
+          l_authenticationHelper := jm_getInstance_2__hOO__xHashMap_HttpServletRequest(c_AuthenticationHelperFactory__new_0(), l_hashMap.contents, l_request.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
           if (jm_isAuthenticated_0(l_authenticationHelper.contents) != 0.0) {
-            if (jm_isAuthorized_2__hOS(c_AuthenticationHelperUtil__s_getInstance_0(), l_authenticationHelper.contents, l_filePath.contents) != 0.0) {
-              l_inputStream := jm_getFile_1__hO(c_CloudStreamUtil__s_getInstance_0(), l_file.contents)
+            if (jm_isAuthorized_2__hOS__xAuthenticationHelper_String(c_AuthenticationHelperUtil__s_getInstance_0(), l_authenticationHelper.contents, l_filePath.contents) != 0.0) {
+              l_inputStream := jm_getFile_1__hO__xAbFile(c_CloudStreamUtil__s_getInstance_0(), l_file.contents)
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
@@ -215,7 +215,7 @@ and c_DownloadFileServlet__m_processRequest_2__pOO = (jp_this, jp_p_request, jp_
             }
           }
           throw(JBreak)
-        ignore(jm_init_1__hO(c_BlisketServletUtil__s_getInstance_0(), l_request.contents))
+        ignore(jm_init_1__hO__xHttpServletRequest(c_BlisketServletUtil__s_getInstance_0(), l_request.contents))
       }
     } catch {
     | JBreak => ()
@@ -240,7 +240,7 @@ and c_DownloadFileServlet__m_processRequest_2__pOO = (jp_this, jp_p_request, jp_
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    if (jnot(jm_close_1__hO(c_StreamUtil__s_getInstance_0(), l_inputStream.contents)) != 0.0) {
+    if (jnot(jm_close_1__hO__xInputStream(c_StreamUtil__s_getInstance_0(), l_inputStream.contents)) != 0.0) {
       ()
     }
     if (jexc.contents == 0.0) {
@@ -254,7 +254,7 @@ and c_DownloadFileServlet__m_processRequest_2__pOO = (jp_this, jp_p_request, jp_
   | JReturn(jrv) => jrv
   }
 }
-and c_DownloadFileServlet__m_doGet_2__pOO = (jp_this, jp_p_request, jp_p_response) => {
+and c_DownloadFileServlet__m_doGet_2__pOO__xHttpServletRequest_HttpServletResponse = (jp_this, jp_p_request, jp_p_response) => {
   let this = ref(jp_this)
   let p_request = ref(jp_p_request)
   let p_response = ref(jp_p_response)
@@ -263,7 +263,7 @@ and c_DownloadFileServlet__m_doGet_2__pOO = (jp_this, jp_p_request, jp_p_respons
   try {
     l_request := p_request.contents
     l_response := p_response.contents
-    ignore(jm_processRequest_2__hOO(this.contents, l_request.contents, l_response.contents))
+    ignore(jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse(this.contents, l_request.contents, l_response.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -272,7 +272,7 @@ and c_DownloadFileServlet__m_doGet_2__pOO = (jp_this, jp_p_request, jp_p_respons
   | JReturn(jrv) => jrv
   }
 }
-and c_DownloadFileServlet__m_doPost_2__pOO = (jp_this, jp_p_request, jp_p_response) => {
+and c_DownloadFileServlet__m_doPost_2__pOO__xHttpServletRequest_HttpServletResponse = (jp_this, jp_p_request, jp_p_response) => {
   let this = ref(jp_this)
   let p_request = ref(jp_p_request)
   let p_response = ref(jp_p_response)
@@ -281,7 +281,7 @@ and c_DownloadFileServlet__m_doPost_2__pOO = (jp_this, jp_p_request, jp_p_respon
   try {
     l_request := p_request.contents
     l_response := p_response.contents
-    ignore(jm_processRequest_2__hOO(this.contents, l_request.contents, l_response.contents))
+    ignore(jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse(this.contents, l_request.contents, l_response.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

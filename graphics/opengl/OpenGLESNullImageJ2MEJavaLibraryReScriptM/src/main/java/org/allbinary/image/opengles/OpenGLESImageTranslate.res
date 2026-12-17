@@ -71,7 +71,7 @@ and c_OpenGLESImageTranslate__s_getInstance_0 = () => {
     ignore(c_OpenGLESImageTranslate__clinit())
     c_OpenGLESImageTranslate__sget_instance()
 }
-and c_OpenGLESImageTranslate__m_translate_4__pOODD = (jp_this, jp_p_gl, jp_p_openGLESImage, jp_p_x, jp_p_y) => {
+and c_OpenGLESImageTranslate__m_translate_4__pOODD__xGL10_OpenGLESImage_float_float = (jp_this, jp_p_gl, jp_p_openGLESImage, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let p_openGLESImage = ref(jp_p_openGLESImage)
@@ -87,7 +87,7 @@ and c_OpenGLESImageTranslate__m_translate_4__pOODD = (jp_this, jp_p_gl, jp_p_ope
     l_y := p_y.contents
     0.0
 }
-and c_OpenGLESImageTranslate__m_translate2_2__pOO = (jp_this, jp_p_gl, jp_p_openGLESImage) => {
+and c_OpenGLESImageTranslate__m_translate2_2__pOO__xGL10_OpenGLESImage = (jp_this, jp_p_gl, jp_p_openGLESImage) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let p_openGLESImage = ref(jp_p_openGLESImage)

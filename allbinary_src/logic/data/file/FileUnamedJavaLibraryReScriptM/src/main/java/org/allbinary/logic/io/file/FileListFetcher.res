@@ -118,7 +118,7 @@ and c_FileListFetcher__m_getFiles_1__pS = (jp_this, jp_p_path) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_FileListFetcher__m_getFiles_2__pSA = (jp_this, jp_p_path, jp_p_includeExtensions) => {
+and c_FileListFetcher__m_getFiles_2__pSA__xString_StringA = (jp_this, jp_p_path, jp_p_includeExtensions) => {
   let this = ref(jp_this)
   let p_path = ref(jp_p_path)
   let p_includeExtensions = ref(jp_p_includeExtensions)
@@ -309,7 +309,7 @@ and c_FileListFetcher__m_getFiles_3__pSSS = (jp_this, jp_p_path, jp_p_pathInclud
   | JReturn(jrv) => jrv
   }
 }
-and c_FileListFetcher__m_getTrackedFiles_2__pSA = (jp_this, jp_p_path, jp_p_includeExtensions) => {
+and c_FileListFetcher__m_getTrackedFiles_2__pSA__xString_StringA = (jp_this, jp_p_path, jp_p_includeExtensions) => {
   let this = ref(jp_this)
   let p_path = ref(jp_p_path)
   let p_includeExtensions = ref(jp_p_includeExtensions)

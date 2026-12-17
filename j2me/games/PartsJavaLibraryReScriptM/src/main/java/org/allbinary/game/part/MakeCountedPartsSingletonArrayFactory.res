@@ -84,7 +84,7 @@ and c_MakeCountedPartsSingletonArrayFactory__s_getInstance_0 = () => {
     ignore(c_MakeCountedPartsSingletonArrayFactory__clinit())
     c_MakeCountedPartsSingletonArrayFactory__sget_instance()
 }
-and c_MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA = (jp_this, jp_p_partInterfaceArray) => {
+and c_MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA__xPartInterfaceA = (jp_this, jp_p_partInterfaceArray) => {
   let this = ref(jp_this)
   let p_partInterfaceArray = ref(jp_p_partInterfaceArray)
   let l_partInterfaceArray = ref(0.0)
@@ -149,7 +149,7 @@ and c_MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA = (jp_this, jp_p
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_add_1__hO(c_MakeCountedPartsSingletonArrayFactory__uget_list(this.contents), c_CountedLayerInterfaceFactoryPart__new_2(0.0, l_layerInterfaceFactoryInterface.contents)))
+          ignore(jm_add_1__hO__xCountedLayerInterfaceFactoryPart(c_MakeCountedPartsSingletonArrayFactory__uget_list(this.contents), c_CountedLayerInterfaceFactoryPart__new_2(0.0, l_layerInterfaceFactoryInterface.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

@@ -123,7 +123,7 @@ and c_User__init_b_1 = (jp_this, jp_p_userHashMap) => {
       throw(JReturn(0.0))
     }
     ignore(c_User__initFields(this.contents))
-    ignore(jm_getFormData_1__hO(this.contents, l_userHashMap.contents))
+    ignore(jm_getFormData_1__hO__xHashMap(this.contents, l_userHashMap.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -151,7 +151,7 @@ and c_User__new_b_1 = (jp_p_userHashMap) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_User__m_getFormData_1__pO = (jp_this, jp_p_userHashMap) => {
+and c_User__m_getFormData_1__pO__xHashMap = (jp_this, jp_p_userHashMap) => {
   let this = ref(jp_this)
   let p_userHashMap = ref(jp_p_userHashMap)
   let l_userHashMap = ref(0.0)
@@ -170,7 +170,7 @@ and c_User__m_getFormData_1__pO = (jp_this, jp_p_userHashMap) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_passwordString := jm_getNonNull_1__hO(l_stringUtil.contents, jm_get_1__hS(l_userHashMap.contents, c_UserData__sget_PASSWORD()))
+    l_passwordString := jm_getNonNull_1__hO__xString(l_stringUtil.contents, jm_get_1__hS(l_userHashMap.contents, c_UserData__sget_PASSWORD()))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -179,20 +179,20 @@ and c_User__m_getFormData_1__pO = (jp_this, jp_p_userHashMap) => {
       throw(JReturn(0.0))
     }
     if ((jm_isEmpty_1__hS(l_stringValidationUtil.contents, c_User__uget_userName(this.contents)) != 0.0) && (jm_isEmpty_1__hS(l_stringValidationUtil.contents, l_passwordString.contents) != 0.0)) {
-      ignore(c_User__uset_userName(this.contents, jm_getNonNull_1__hO(l_stringUtil.contents, jm_get_1__hS(l_userHashMap.contents, c_WeblisketSessionData__sget_REMOVABLEUSERNAME()))))
+      ignore(c_User__uset_userName(this.contents, jm_getNonNull_1__hO__xString(l_stringUtil.contents, jm_get_1__hS(l_userHashMap.contents, c_WeblisketSessionData__sget_REMOVABLEUSERNAME()))))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      l_passwordString := jm_getNonNull_1__hO(l_stringUtil.contents, jm_get_1__hS(l_userHashMap.contents, c_WeblisketSessionData__sget_REMOVABLEPASSWORD()))
+      l_passwordString := jm_getNonNull_1__hO__xString(l_stringUtil.contents, jm_get_1__hS(l_userHashMap.contents, c_WeblisketSessionData__sget_REMOVABLEPASSWORD()))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
     }
-    l_encryption := jm_getNonNull_1__hO(l_stringUtil.contents, jm_get_1__hS(l_userHashMap.contents, jgetf_ENCRYPTION(c_EntryData__s_getInstance_0())))
+    l_encryption := jm_getNonNull_1__hO__xString(l_stringUtil.contents, jm_get_1__hS(l_userHashMap.contents, jgetf_ENCRYPTION(c_EntryData__s_getInstance_0())))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_secret := jm_getNonNull_1__hO(l_stringUtil.contents, jm_get_1__hS(l_userHashMap.contents, c_UserData__sget_SECRET()))
+    l_secret := jm_getNonNull_1__hO__xString(l_stringUtil.contents, jm_get_1__hS(l_userHashMap.contents, c_UserData__sget_SECRET()))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -200,83 +200,83 @@ and c_User__m_getFormData_1__pO = (jp_this, jp_p_userHashMap) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_User__uset_prefixName(this.contents, jm_getNonNull_1__hO(l_stringUtil.contents, jm_get_1__hS(l_userHashMap.contents, c_UserData__sget_PREFIXNAME()))))
+    ignore(c_User__uset_prefixName(this.contents, jm_getNonNull_1__hO__xString(l_stringUtil.contents, jm_get_1__hS(l_userHashMap.contents, c_UserData__sget_PREFIXNAME()))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_User__uset_firstName(this.contents, jm_getNonNull_1__hO(l_stringUtil.contents, jm_get_1__hS(l_userHashMap.contents, c_UserData__sget_FIRSTNAME()))))
+    ignore(c_User__uset_firstName(this.contents, jm_getNonNull_1__hO__xString(l_stringUtil.contents, jm_get_1__hS(l_userHashMap.contents, c_UserData__sget_FIRSTNAME()))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_User__uset_lastName(this.contents, jm_getNonNull_1__hO(l_stringUtil.contents, jm_get_1__hS(l_userHashMap.contents, c_UserData__sget_LASTNAME()))))
+    ignore(c_User__uset_lastName(this.contents, jm_getNonNull_1__hO__xString(l_stringUtil.contents, jm_get_1__hS(l_userHashMap.contents, c_UserData__sget_LASTNAME()))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_User__uset_middleName(this.contents, jm_getNonNull_1__hO(l_stringUtil.contents, jm_get_1__hS(l_userHashMap.contents, c_UserData__sget_MIDDLENAME()))))
+    ignore(c_User__uset_middleName(this.contents, jm_getNonNull_1__hO__xString(l_stringUtil.contents, jm_get_1__hS(l_userHashMap.contents, c_UserData__sget_MIDDLENAME()))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_User__uset_suffixName(this.contents, jm_getNonNull_1__hO(l_stringUtil.contents, jm_get_1__hS(l_userHashMap.contents, c_UserData__sget_SUFFIXNAME()))))
+    ignore(c_User__uset_suffixName(this.contents, jm_getNonNull_1__hO__xString(l_stringUtil.contents, jm_get_1__hS(l_userHashMap.contents, c_UserData__sget_SUFFIXNAME()))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_User__uset_company(this.contents, jm_getNonNull_1__hO(l_stringUtil.contents, jm_get_1__hS(l_userHashMap.contents, c_UserData__sget_COMPANY()))))
+    ignore(c_User__uset_company(this.contents, jm_getNonNull_1__hO__xString(l_stringUtil.contents, jm_get_1__hS(l_userHashMap.contents, c_UserData__sget_COMPANY()))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_User__uset_positionAtCompany(this.contents, jm_getNonNull_1__hO(l_stringUtil.contents, jm_get_1__hS(l_userHashMap.contents, c_UserData__sget_POSITIONATCOMPANY()))))
+    ignore(c_User__uset_positionAtCompany(this.contents, jm_getNonNull_1__hO__xString(l_stringUtil.contents, jm_get_1__hS(l_userHashMap.contents, c_UserData__sget_POSITIONATCOMPANY()))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_User__uset_mainEmail(this.contents, jm_getNonNull_1__hO(l_stringUtil.contents, jm_get_1__hS(l_userHashMap.contents, c_UserData__sget_MAINEMAIL()))))
+    ignore(c_User__uset_mainEmail(this.contents, jm_getNonNull_1__hO__xString(l_stringUtil.contents, jm_get_1__hS(l_userHashMap.contents, c_UserData__sget_MAINEMAIL()))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_User__uset_secondaryEmail(this.contents, jm_getNonNull_1__hO(l_stringUtil.contents, jm_get_1__hS(l_userHashMap.contents, c_UserData__sget_SECONDARYEMAIL()))))
+    ignore(c_User__uset_secondaryEmail(this.contents, jm_getNonNull_1__hO__xString(l_stringUtil.contents, jm_get_1__hS(l_userHashMap.contents, c_UserData__sget_SECONDARYEMAIL()))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_User__uset_homePhone(this.contents, jm_getNonNull_1__hO(l_stringUtil.contents, jm_get_1__hS(l_userHashMap.contents, c_UserData__sget_HOMEPHONE()))))
+    ignore(c_User__uset_homePhone(this.contents, jm_getNonNull_1__hO__xString(l_stringUtil.contents, jm_get_1__hS(l_userHashMap.contents, c_UserData__sget_HOMEPHONE()))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_User__uset_cellPhone(this.contents, jm_getNonNull_1__hO(l_stringUtil.contents, jm_get_1__hS(l_userHashMap.contents, c_UserData__sget_CELLPHONE()))))
+    ignore(c_User__uset_cellPhone(this.contents, jm_getNonNull_1__hO__xString(l_stringUtil.contents, jm_get_1__hS(l_userHashMap.contents, c_UserData__sget_CELLPHONE()))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_User__uset_workPhone(this.contents, jm_getNonNull_1__hO(l_stringUtil.contents, jm_get_1__hS(l_userHashMap.contents, c_UserData__sget_WORKPHONE()))))
+    ignore(c_User__uset_workPhone(this.contents, jm_getNonNull_1__hO__xString(l_stringUtil.contents, jm_get_1__hS(l_userHashMap.contents, c_UserData__sget_WORKPHONE()))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_User__uset_otherContact(this.contents, jm_getNonNull_1__hO(l_stringUtil.contents, jm_get_1__hS(l_userHashMap.contents, c_UserData__sget_OTHERCONTACT()))))
+    ignore(c_User__uset_otherContact(this.contents, jm_getNonNull_1__hO__xString(l_stringUtil.contents, jm_get_1__hS(l_userHashMap.contents, c_UserData__sget_OTHERCONTACT()))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_User__uset_electronicDevice(this.contents, jm_getNonNull_1__hO(l_stringUtil.contents, jm_get_1__hS(l_userHashMap.contents, c_UserData__sget_ELECTRONICDEVICE()))))
+    ignore(c_User__uset_electronicDevice(this.contents, jm_getNonNull_1__hO__xString(l_stringUtil.contents, jm_get_1__hS(l_userHashMap.contents, c_UserData__sget_ELECTRONICDEVICE()))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_User__uset_fax(this.contents, jm_getNonNull_1__hO(l_stringUtil.contents, jm_get_1__hS(l_userHashMap.contents, c_UserData__sget_FAX()))))
+    ignore(c_User__uset_fax(this.contents, jm_getNonNull_1__hO__xString(l_stringUtil.contents, jm_get_1__hS(l_userHashMap.contents, c_UserData__sget_FAX()))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_User__uset_role(this.contents, c_UserRoleB__s_getRole_1__hO(jm_get_1__hS(l_userHashMap.contents, jm_toString_0(c_UserRoleData__sget_NAME())))))
+    ignore(c_User__uset_role(this.contents, c_UserRoleB__s_getRole_1__hO__xString(jm_get_1__hS(l_userHashMap.contents, jm_toString_0(c_UserRoleData__sget_NAME())))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_User__uset_permissions(this.contents, jm_getNonNull_1__hO(l_stringUtil.contents, jm_get_1__hS(l_userHashMap.contents, c_UserData__sget_PERMISSIONS()))))
+    ignore(c_User__uset_permissions(this.contents, jm_getNonNull_1__hO__xString(l_stringUtil.contents, jm_get_1__hS(l_userHashMap.contents, c_UserData__sget_PERMISSIONS()))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
     if ((jnot(jm_isEmpty_1__hS(l_stringValidationUtil.contents, c_User__uget_permissions(this.contents))) != 0.0) && (jm_compareTo_1__hS(c_User__uget_permissions(this.contents), jgetf_NAME(c_StoreFrontData__s_getInstance_0())) == 0.0)) {
-      ignore(c_User__uset_permissions(this.contents, jm_getNonNull_1__hO(l_stringUtil.contents, jm_get_1__hS(l_userHashMap.contents, jgetf_NAME(c_StoreFrontData__s_getInstance_0())))))
+      ignore(c_User__uset_permissions(this.contents, jm_getNonNull_1__hO__xString(l_stringUtil.contents, jm_get_1__hS(l_userHashMap.contents, jgetf_NAME(c_StoreFrontData__s_getInstance_0())))))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
     } else if (c_User__uget_permissions(this.contents) == 0.0) {
       ignore(c_User__uset_permissions(this.contents, jr_str(jr_lit("jls_a572a4946dbff944"))))
     }
-    ignore(c_User__uset_enable(this.contents, jm_getNonNull_1__hO(l_stringUtil.contents, jm_get_1__hS(l_userHashMap.contents, jgetf_ENABLE(c_EntryData__s_getInstance_0())))))
+    ignore(c_User__uset_enable(this.contents, jm_getNonNull_1__hO__xString(l_stringUtil.contents, jm_get_1__hS(l_userHashMap.contents, jgetf_ENABLE(c_EntryData__s_getInstance_0())))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -543,7 +543,7 @@ and c_User__m_setFax_1__pS = (jp_this, jp_p_value) => {
     ignore(c_User__uset_fax(this.contents, l_value.contents))
     0.0
 }
-and c_User__m_setRole_1__pO = (jp_this, jp_p_role) => {
+and c_User__m_setRole_1__pO__xUserRole = (jp_this, jp_p_role) => {
   let this = ref(jp_this)
   let p_role = ref(jp_p_role)
   let l_role = ref(0.0)
@@ -948,7 +948,7 @@ and c_User__m_toPasswordHashMap_0 = (jp_this) => {
   let this = ref(jp_this)
     jm_toHashMap_1__hS(c_User__uget_password(this.contents), c_User__uget_secret(this.contents))
 }
-and c_User__m_validateSession_1__pO = (jp_this, jp_p_weblisketSession) => {
+and c_User__m_validateSession_1__pO__xWeblisketSessionInterface = (jp_this, jp_p_weblisketSession) => {
   let this = ref(jp_this)
   let p_weblisketSession = ref(jp_p_weblisketSession)
   let l_weblisketSession = ref(0.0)
@@ -971,7 +971,7 @@ and c_User__m_validateSession_1__pO = (jp_this, jp_p_weblisketSession) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_User__m_updateSession_1__pO = (jp_this, jp_p_weblisketSession) => {
+and c_User__m_updateSession_1__pO__xWeblisketSessionInterface = (jp_this, jp_p_weblisketSession) => {
   let this = ref(jp_this)
   let p_weblisketSession = ref(jp_p_weblisketSession)
   let l_weblisketSession = ref(0.0)
@@ -990,7 +990,7 @@ and c_User__m_toValidationInfoDoc_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_User__m_toValidationInfoNode_1__pO = (jp_this, jp_p_document) => {
+and c_User__m_toValidationInfoNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -1001,7 +1001,7 @@ and c_User__m_getUserConfigurationInterface_0 = (jp_this) => {
   let this = ref(jp_this)
     c_User__uget_userConfigurationInterface(this.contents)
 }
-and c_User__m_setUserConfigurationInterface_1__pO = (jp_this, jp_p_userConfigurationInterface) => {
+and c_User__m_setUserConfigurationInterface_1__pO__xUserConfigurationInterface = (jp_this, jp_p_userConfigurationInterface) => {
   let this = ref(jp_this)
   let p_userConfigurationInterface = ref(jp_p_userConfigurationInterface)
   let l_userConfigurationInterface = ref(0.0)

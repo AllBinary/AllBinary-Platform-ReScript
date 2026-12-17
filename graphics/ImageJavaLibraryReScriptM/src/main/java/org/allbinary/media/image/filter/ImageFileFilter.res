@@ -55,7 +55,7 @@ and c_ImageFileFilter__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageFileFilter__m_accept_1__pO = (jp_this, jp_p_f) => {
+and c_ImageFileFilter__m_accept_1__pO__xFile = (jp_this, jp_p_f) => {
   let this = ref(jp_this)
   let p_f = ref(jp_p_f)
   let l_f = ref(0.0)

@@ -100,7 +100,7 @@ and c_IndependentVectorExplosionRotationAnimationFactory__m_init_0 = (jp_this) =
   | JReturn(jrv) => jrv
   }
 }
-and c_IndependentVectorExplosionRotationAnimationFactory__m_getInstanceAnimation_1__pO = (jp_this, jp_p_animationInterface) => {
+and c_IndependentVectorExplosionRotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation = (jp_this, jp_p_animationInterface) => {
   let this = ref(jp_this)
   let p_animationInterface = ref(jp_p_animationInterface)
   let l_animationInterface = ref(0.0)

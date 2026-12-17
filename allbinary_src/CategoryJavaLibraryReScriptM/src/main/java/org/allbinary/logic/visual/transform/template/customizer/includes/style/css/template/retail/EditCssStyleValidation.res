@@ -130,14 +130,14 @@ and c_EditCssStyleValidation__m_toValidationInfoDoc_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_EditCssStyleValidation__m_toValidationInfoNode_1__pO = (jp_this, jp_p_document) => {
+and c_EditCssStyleValidation__m_toValidationInfoNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
     l_document := p_document.contents
     0.0
 }
-and c_EditCssStyleValidation__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_EditCssStyleValidation__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -145,7 +145,7 @@ and c_EditCssStyleValidation__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
   let l_styleNode = ref(0.0)
   let l_size = ref(0.0)
   let l_i = ref(0.0)
-  let jfirst_N68596 = ref(0.0)
+  let jfirst_N69724 = ref(0.0)
   let l_styleDomNodeInterface = ref(0.0)
   try {
     l_document := p_document.contents
@@ -157,11 +157,11 @@ and c_EditCssStyleValidation__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hO(l_node.contents, l_styleNode.contents))
+    ignore(jm_appendChild_1__hO__xNode(l_node.contents, l_styleNode.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hU(l_styleNode.contents, jm_toXmlNode_1__hO(c_ColorsView__new_0(), l_document.contents)))
+    ignore(jm_appendChild_1__hU(l_styleNode.contents, jm_toXmlNode_1__hO__xDocument(c_ColorsView__new_0(), l_document.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -170,25 +170,25 @@ and c_EditCssStyleValidation__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
       throw(JReturn(0.0))
     }
     l_i := 0.0
-    jfirst_N68596 := 1.0
-    if !((jfirst_N68596.contents != 0.0)) {
+    jfirst_N69724 := 1.0
+    if !((jfirst_N69724.contents != 0.0)) {
       l_i := ji((l_i.contents +. 1.0))
     }
-    jfirst_N68596 := 0.0
+    jfirst_N69724 := 0.0
     try {
       while !(!((l_i.contents < l_size.contents))) {
           l_styleDomNodeInterface := jm_get_1__hI(c_EditCssStyleValidation__uget_cssStyleElementVector(this.contents), l_i.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_appendChild_1__hU(l_styleNode.contents, jm_toXmlNode_1__hO(l_styleDomNodeInterface.contents, l_document.contents)))
+          ignore(jm_appendChild_1__hU(l_styleNode.contents, jm_toXmlNode_1__hO__xDocument(l_styleDomNodeInterface.contents, l_document.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N68596.contents != 0.0)) {
+        if !((jfirst_N69724.contents != 0.0)) {
           l_i := ji((l_i.contents +. 1.0))
         }
-        jfirst_N68596 := 0.0
+        jfirst_N69724 := 0.0
       }
     } catch {
     | JBreak => ()

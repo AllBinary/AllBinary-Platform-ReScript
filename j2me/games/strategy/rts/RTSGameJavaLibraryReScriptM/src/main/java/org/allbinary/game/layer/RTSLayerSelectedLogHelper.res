@@ -92,7 +92,7 @@ and c_RTSLayerSelectedLogHelper__s_getInstance_0 = () => {
     ignore(c_RTSLayerSelectedLogHelper__clinit())
     c_RTSLayerSelectedLogHelper__sget_instanceC()
 }
-and c_RTSLayerSelectedLogHelper__m_setClosestGeographicMapCellHistory_2__pOO = (jp_this, jp_p_associatedAdvancedRTSGameLayer, jp_p_pathsList) => {
+and c_RTSLayerSelectedLogHelper__m_setClosestGeographicMapCellHistory_2__pOO__xPathFindingLayerInterface_BasicArrayList = (jp_this, jp_p_associatedAdvancedRTSGameLayer, jp_p_pathsList) => {
   let this = ref(jp_this)
   let p_associatedAdvancedRTSGameLayer = ref(jp_p_associatedAdvancedRTSGameLayer)
   let p_pathsList = ref(jp_p_pathsList)
@@ -126,7 +126,7 @@ and c_RTSLayerSelectedLogHelper__m_setClosestGeographicMapCellHistory_2__pOO = (
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_append_1__hS(l_stringBuffer.contents, jm_toString_1__hO(c_StringUtil__s_getInstance_0(), l_pathsList.contents)))
+    ignore(jm_append_1__hS(l_stringBuffer.contents, jm_toString_1__hO__xBasicArrayList(c_StringUtil__s_getInstance_0(), l_pathsList.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -139,7 +139,7 @@ and c_RTSLayerSelectedLogHelper__m_setClosestGeographicMapCellHistory_2__pOO = (
   | JReturn(jrv) => jrv
   }
 }
-and c_RTSLayerSelectedLogHelper__m_trackTo_5__pOOIIS = (jp_this, jp_p_associatedAdvancedRTSGameLayer, jp_p_nextUnvisitedPathGeographicMapCellPosition, jp_p_dx, jp_p_dy, jp_p_reason) => {
+and c_RTSLayerSelectedLogHelper__m_trackTo_5__pOOIIS__xPathFindingLayerInterface_GeographicMapCellPosition_int_int_String = (jp_this, jp_p_associatedAdvancedRTSGameLayer, jp_p_nextUnvisitedPathGeographicMapCellPosition, jp_p_dx, jp_p_dy, jp_p_reason) => {
   let this = ref(jp_this)
   let p_associatedAdvancedRTSGameLayer = ref(jp_p_associatedAdvancedRTSGameLayer)
   let p_nextUnvisitedPathGeographicMapCellPosition = ref(jp_p_nextUnvisitedPathGeographicMapCellPosition)
@@ -170,7 +170,7 @@ and c_RTSLayerSelectedLogHelper__m_trackTo_5__pOOIIS = (jp_this, jp_p_associated
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_append_1__hS(l_stringBuffer.contents, jm_toString_1__hO(c_StringUtil__s_getInstance_0(), l_nextUnvisitedPathGeographicMapCellPosition.contents)))
+    ignore(jm_append_1__hS(l_stringBuffer.contents, jm_toString_1__hO__xGeographicMapCellPosition(c_StringUtil__s_getInstance_0(), l_nextUnvisitedPathGeographicMapCellPosition.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -211,7 +211,7 @@ and c_RTSLayerSelectedLogHelper__m_trackTo_5__pOOIIS = (jp_this, jp_p_associated
   | JReturn(jrv) => jrv
   }
 }
-and c_RTSLayerSelectedLogHelper__m_turnTo_8__pOIIOIOZI = (jp_this, jp_p_associatedAdvancedRTSGameLayer, jp_p_dx, jp_p_dy, jp_p_angleInfo, jp_p_angle, jp_p_movementAngle, jp_p_evading, jp_p_targetAngle) => {
+and c_RTSLayerSelectedLogHelper__m_turnTo_8__pOIIOIOZI__xPathFindingLayerInterface_int_int_AngleInfo_int_NamedAngle_boolean_int = (jp_this, jp_p_associatedAdvancedRTSGameLayer, jp_p_dx, jp_p_dy, jp_p_angleInfo, jp_p_angle, jp_p_movementAngle, jp_p_evading, jp_p_targetAngle) => {
   let this = ref(jp_this)
   let p_associatedAdvancedRTSGameLayer = ref(jp_p_associatedAdvancedRTSGameLayer)
   let p_dx = ref(jp_p_dx)
@@ -327,7 +327,7 @@ and c_RTSLayerSelectedLogHelper__m_turnTo_8__pOIIOIOZI = (jp_this, jp_p_associat
   | JReturn(jrv) => jrv
   }
 }
-and c_RTSLayerSelectedLogHelper__m_doneMoving_1__pO = (jp_this, jp_p_associatedAdvancedRTSGameLayer) => {
+and c_RTSLayerSelectedLogHelper__m_doneMoving_1__pO__xPathFindingLayerInterface = (jp_this, jp_p_associatedAdvancedRTSGameLayer) => {
   let this = ref(jp_this)
   let p_associatedAdvancedRTSGameLayer = ref(jp_p_associatedAdvancedRTSGameLayer)
   let l_associatedAdvancedRTSGameLayer = ref(0.0)
@@ -342,7 +342,7 @@ and c_RTSLayerSelectedLogHelper__m_doneMoving_1__pO = (jp_this, jp_p_associatedA
   | JReturn(jrv) => jrv
   }
 }
-and c_RTSLayerSelectedLogHelper__m_closeEnough_1__pO = (jp_this, jp_p_associatedAdvancedRTSGameLayer) => {
+and c_RTSLayerSelectedLogHelper__m_closeEnough_1__pO__xPathFindingLayerInterface = (jp_this, jp_p_associatedAdvancedRTSGameLayer) => {
   let this = ref(jp_this)
   let p_associatedAdvancedRTSGameLayer = ref(jp_p_associatedAdvancedRTSGameLayer)
   let l_associatedAdvancedRTSGameLayer = ref(0.0)
@@ -357,7 +357,7 @@ and c_RTSLayerSelectedLogHelper__m_closeEnough_1__pO = (jp_this, jp_p_associated
   | JReturn(jrv) => jrv
   }
 }
-and c_RTSLayerSelectedLogHelper__m_movingLeft_1__pO = (jp_this, jp_p_associatedAdvancedRTSGameLayer) => {
+and c_RTSLayerSelectedLogHelper__m_movingLeft_1__pO__xPathFindingLayerInterface = (jp_this, jp_p_associatedAdvancedRTSGameLayer) => {
   let this = ref(jp_this)
   let p_associatedAdvancedRTSGameLayer = ref(jp_p_associatedAdvancedRTSGameLayer)
   let l_associatedAdvancedRTSGameLayer = ref(0.0)
@@ -372,7 +372,7 @@ and c_RTSLayerSelectedLogHelper__m_movingLeft_1__pO = (jp_this, jp_p_associatedA
   | JReturn(jrv) => jrv
   }
 }
-and c_RTSLayerSelectedLogHelper__m_movingRight_1__pO = (jp_this, jp_p_associatedAdvancedRTSGameLayer) => {
+and c_RTSLayerSelectedLogHelper__m_movingRight_1__pO__xPathFindingLayerInterface = (jp_this, jp_p_associatedAdvancedRTSGameLayer) => {
   let this = ref(jp_this)
   let p_associatedAdvancedRTSGameLayer = ref(jp_p_associatedAdvancedRTSGameLayer)
   let l_associatedAdvancedRTSGameLayer = ref(0.0)
@@ -387,7 +387,7 @@ and c_RTSLayerSelectedLogHelper__m_movingRight_1__pO = (jp_this, jp_p_associated
   | JReturn(jrv) => jrv
   }
 }
-and c_RTSLayerSelectedLogHelper__m_movingUp_1__pO = (jp_this, jp_p_associatedAdvancedRTSGameLayer) => {
+and c_RTSLayerSelectedLogHelper__m_movingUp_1__pO__xPathFindingLayerInterface = (jp_this, jp_p_associatedAdvancedRTSGameLayer) => {
   let this = ref(jp_this)
   let p_associatedAdvancedRTSGameLayer = ref(jp_p_associatedAdvancedRTSGameLayer)
   let l_associatedAdvancedRTSGameLayer = ref(0.0)
@@ -402,7 +402,7 @@ and c_RTSLayerSelectedLogHelper__m_movingUp_1__pO = (jp_this, jp_p_associatedAdv
   | JReturn(jrv) => jrv
   }
 }
-and c_RTSLayerSelectedLogHelper__m_movingDown_1__pO = (jp_this, jp_p_associatedAdvancedRTSGameLayer) => {
+and c_RTSLayerSelectedLogHelper__m_movingDown_1__pO__xPathFindingLayerInterface = (jp_this, jp_p_associatedAdvancedRTSGameLayer) => {
   let this = ref(jp_this)
   let p_associatedAdvancedRTSGameLayer = ref(jp_p_associatedAdvancedRTSGameLayer)
   let l_associatedAdvancedRTSGameLayer = ref(0.0)
@@ -417,7 +417,7 @@ and c_RTSLayerSelectedLogHelper__m_movingDown_1__pO = (jp_this, jp_p_associatedA
   | JReturn(jrv) => jrv
   }
 }
-and c_RTSLayerSelectedLogHelper__m_currentMoveEnded_1__pO = (jp_this, jp_p_associatedAdvancedRTSGameLayer) => {
+and c_RTSLayerSelectedLogHelper__m_currentMoveEnded_1__pO__xPathFindingLayerInterface = (jp_this, jp_p_associatedAdvancedRTSGameLayer) => {
   let this = ref(jp_this)
   let p_associatedAdvancedRTSGameLayer = ref(jp_p_associatedAdvancedRTSGameLayer)
   let l_associatedAdvancedRTSGameLayer = ref(0.0)
@@ -432,7 +432,7 @@ and c_RTSLayerSelectedLogHelper__m_currentMoveEnded_1__pO = (jp_this, jp_p_assoc
   | JReturn(jrv) => jrv
   }
 }
-and c_RTSLayerSelectedLogHelper__m_evade_1__pO = (jp_this, jp_p_associatedAdvancedRTSGameLayer) => {
+and c_RTSLayerSelectedLogHelper__m_evade_1__pO__xPathFindingLayerInterface = (jp_this, jp_p_associatedAdvancedRTSGameLayer) => {
   let this = ref(jp_this)
   let p_associatedAdvancedRTSGameLayer = ref(jp_p_associatedAdvancedRTSGameLayer)
   let l_associatedAdvancedRTSGameLayer = ref(0.0)
@@ -447,7 +447,7 @@ and c_RTSLayerSelectedLogHelper__m_evade_1__pO = (jp_this, jp_p_associatedAdvanc
   | JReturn(jrv) => jrv
   }
 }
-and c_RTSLayerSelectedLogHelper__m_rotateLeft_1__pO = (jp_this, jp_p_associatedAdvancedRTSGameLayer) => {
+and c_RTSLayerSelectedLogHelper__m_rotateLeft_1__pO__xPathFindingLayerInterface = (jp_this, jp_p_associatedAdvancedRTSGameLayer) => {
   let this = ref(jp_this)
   let p_associatedAdvancedRTSGameLayer = ref(jp_p_associatedAdvancedRTSGameLayer)
   let l_associatedAdvancedRTSGameLayer = ref(0.0)
@@ -462,7 +462,7 @@ and c_RTSLayerSelectedLogHelper__m_rotateLeft_1__pO = (jp_this, jp_p_associatedA
   | JReturn(jrv) => jrv
   }
 }
-and c_RTSLayerSelectedLogHelper__m_rotateRight_1__pO = (jp_this, jp_p_associatedAdvancedRTSGameLayer) => {
+and c_RTSLayerSelectedLogHelper__m_rotateRight_1__pO__xPathFindingLayerInterface = (jp_this, jp_p_associatedAdvancedRTSGameLayer) => {
   let this = ref(jp_this)
   let p_associatedAdvancedRTSGameLayer = ref(jp_p_associatedAdvancedRTSGameLayer)
   let l_associatedAdvancedRTSGameLayer = ref(0.0)
@@ -477,7 +477,7 @@ and c_RTSLayerSelectedLogHelper__m_rotateRight_1__pO = (jp_this, jp_p_associated
   | JReturn(jrv) => jrv
   }
 }
-and c_RTSLayerSelectedLogHelper__m_handle_2__pOO = (jp_this, jp_p_associatedAdvancedRTSGameLayer, jp_p_movementAngle) => {
+and c_RTSLayerSelectedLogHelper__m_handle_2__pOO__xPathFindingLayerInterface_NamedAngle = (jp_this, jp_p_associatedAdvancedRTSGameLayer, jp_p_movementAngle) => {
   let this = ref(jp_this)
   let p_associatedAdvancedRTSGameLayer = ref(jp_p_associatedAdvancedRTSGameLayer)
   let p_movementAngle = ref(jp_p_movementAngle)
@@ -495,7 +495,7 @@ and c_RTSLayerSelectedLogHelper__m_handle_2__pOO = (jp_this, jp_p_associatedAdva
   | JReturn(jrv) => jrv
   }
 }
-and c_RTSLayerSelectedLogHelper__m_noRotation_1__pO = (jp_this, jp_p_associatedAdvancedRTSGameLayer) => {
+and c_RTSLayerSelectedLogHelper__m_noRotation_1__pO__xPathFindingLayerInterface = (jp_this, jp_p_associatedAdvancedRTSGameLayer) => {
   let this = ref(jp_this)
   let p_associatedAdvancedRTSGameLayer = ref(jp_p_associatedAdvancedRTSGameLayer)
   let l_associatedAdvancedRTSGameLayer = ref(0.0)
@@ -510,7 +510,7 @@ and c_RTSLayerSelectedLogHelper__m_noRotation_1__pO = (jp_this, jp_p_associatedA
   | JReturn(jrv) => jrv
   }
 }
-and c_RTSLayerSelectedLogHelper__m_notOnPath_4__pOOOO = (jp_this, jp_p_associatedAdvancedRTSGameLayer, jp_p_geographicMapCellHistory, jp_p_currentGeographicMapCellPosition, jp_p_pathList) => {
+and c_RTSLayerSelectedLogHelper__m_notOnPath_4__pOOOO__xPathFindingLayerInterface_GeographicMapCellHistory_GeographicMapCellPosition_BasicArrayList = (jp_this, jp_p_associatedAdvancedRTSGameLayer, jp_p_geographicMapCellHistory, jp_p_currentGeographicMapCellPosition, jp_p_pathList) => {
   let this = ref(jp_this)
   let p_associatedAdvancedRTSGameLayer = ref(jp_p_associatedAdvancedRTSGameLayer)
   let p_geographicMapCellHistory = ref(jp_p_geographicMapCellHistory)
@@ -530,7 +530,7 @@ and c_RTSLayerSelectedLogHelper__m_notOnPath_4__pOOOO = (jp_this, jp_p_associate
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_putF_3__hSOS(c_RTSLayerSelectedLogHelper__uget_logUtil(this.contents), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer.contents)), jgetf_SPACE(c_CommonSeps__s_getInstance_0())), jm_getTotalVisited_0(l_geographicMapCellHistory.contents)), jgetf_SPACE(c_CommonSeps__s_getInstance_0())), jm_toString_1__hO(l_stringUtil.contents, l_currentGeographicMapCellPosition.contents)), jr_str(jr_lit("jls_52346bfe7b4c3e31"))), jm_toString_1__hO(l_stringUtil.contents, l_pathList.contents))), this.contents, jr_str(jr_lit("jls_735be1e9bbb4eb06"))))
+    ignore(jm_putF_3__hSOS(c_RTSLayerSelectedLogHelper__uget_logUtil(this.contents), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer.contents)), jgetf_SPACE(c_CommonSeps__s_getInstance_0())), jm_getTotalVisited_0(l_geographicMapCellHistory.contents)), jgetf_SPACE(c_CommonSeps__s_getInstance_0())), jm_toString_1__hO__xGeographicMapCellPosition(l_stringUtil.contents, l_currentGeographicMapCellPosition.contents)), jr_str(jr_lit("jls_52346bfe7b4c3e31"))), jm_toString_1__hO__xBasicArrayList(l_stringUtil.contents, l_pathList.contents))), this.contents, jr_str(jr_lit("jls_735be1e9bbb4eb06"))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

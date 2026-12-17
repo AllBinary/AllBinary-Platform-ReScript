@@ -81,7 +81,7 @@ and c_ImageJ2MEScaleUtil__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageJ2MEScaleUtil__m_scaleArray_3__pAII = (jp_this, jp_p_images, jp_p_width, jp_p_height) => {
+and c_ImageJ2MEScaleUtil__m_scaleArray_3__pAII__xImageA_int_int = (jp_this, jp_p_images, jp_p_width, jp_p_height) => {
   let this = ref(jp_this)
   let p_images = ref(jp_p_images)
   let p_width = ref(jp_p_width)
@@ -91,7 +91,7 @@ and c_ImageJ2MEScaleUtil__m_scaleArray_3__pAII = (jp_this, jp_p_images, jp_p_wid
   let l_height = ref(0.0)
   let l_scaledImages = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N77083 = ref(0.0)
+  let jfirst_N77188 = ref(0.0)
   try {
     l_images := p_images.contents
     l_width := p_width.contents
@@ -101,15 +101,15 @@ and c_ImageJ2MEScaleUtil__m_scaleArray_3__pAII = (jp_this, jp_p_images, jp_p_wid
       throw(JReturn(0.0))
     }
     l_index := jr_alen(l_images.contents)
-    jfirst_N77083 := 1.0
-    jfirst_N77083 := 0.0
+    jfirst_N77188 := 1.0
+    jfirst_N77188 := 0.0
     try {
       while !(!((jr_predec(l_index) >= 0.0))) {
           ignore(jr_aset(l_scaledImages.contents, l_index.contents, jm_scale_3__hOII(this.contents, jr_aget(l_images.contents, l_index.contents), l_width.contents, l_height.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        jfirst_N77083 := 0.0
+        jfirst_N77188 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -122,7 +122,7 @@ and c_ImageJ2MEScaleUtil__m_scaleArray_3__pAII = (jp_this, jp_p_images, jp_p_wid
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageJ2MEScaleUtil__m_scale_3__pOII = (jp_this, jp_p_image, jp_p_width, jp_p_height) => {
+and c_ImageJ2MEScaleUtil__m_scale_3__pOII__xImage_int_int = (jp_this, jp_p_image, jp_p_width, jp_p_height) => {
   let this = ref(jp_this)
   let p_image = ref(jp_p_image)
   let p_width = ref(jp_p_width)
@@ -163,11 +163,11 @@ and c_ImageJ2MEScaleUtil__m_scale_3__pOII = (jp_this, jp_p_image, jp_p_width, jp
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_canvas := jm_get_1__hO((jm_graphics_0(c_PlayN__s_getInstance_0())), l_scaledPlayNImage.contents)
+    l_canvas := jm_get_1__hO__xHtmlImage((jm_graphics_0(c_PlayN__s_getInstance_0())), l_scaledPlayNImage.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_drawScale_9__hOIIIIIIII(l_canvas.contents, l_originalPlayNImage.contents, 0.0, 0.0, jm_getWidth_0(l_scaledImage.contents), jm_getHeight_0(l_scaledImage.contents), 0.0, 0.0, jm_getWidth_0(l_image.contents), jm_getHeight_0(l_image.contents)))
+    ignore(jm_drawScale_9__hOIIIIIIII__xCoreImage_int_int_int_int_int_int_int_int(l_canvas.contents, l_originalPlayNImage.contents, 0.0, 0.0, jm_getWidth_0(l_scaledImage.contents), jm_getHeight_0(l_scaledImage.contents), 0.0, 0.0, jm_getWidth_0(l_image.contents), jm_getHeight_0(l_image.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

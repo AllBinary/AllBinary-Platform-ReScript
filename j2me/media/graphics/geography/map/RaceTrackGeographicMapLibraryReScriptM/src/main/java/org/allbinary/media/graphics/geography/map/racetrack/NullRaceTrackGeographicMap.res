@@ -115,7 +115,7 @@ and c_NullRaceTrackGeographicMap__m_getAllBinaryTiledLayer_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_NullRaceTrackGeographicMap__m_getCellPositionsAt_3__pOAA = (jp_this, jp_p_layer, jp_p_currentCellPositionArray, jp_p_cellPositionArray) => {
+and c_NullRaceTrackGeographicMap__m_getCellPositionsAt_3__pOAA__xLayer_GeographicMapCellPositionAA_GeographicMapCellPositionAA = (jp_this, jp_p_layer, jp_p_currentCellPositionArray, jp_p_cellPositionArray) => {
   let this = ref(jp_this)
   let p_layer = ref(jp_p_layer)
   let p_currentCellPositionArray = ref(jp_p_currentCellPositionArray)
@@ -205,7 +205,7 @@ and c_NullRaceTrackGeographicMap__m_getCellTypeAtXY_2__pII = (jp_this, jp_p_x, j
   | JReturn(jrv) => jrv
   }
 }
-and c_NullRaceTrackGeographicMap__m_getCellTypeAt_1__pO = (jp_this, jp_p_geographicMapCellPosition) => {
+and c_NullRaceTrackGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition = (jp_this, jp_p_geographicMapCellPosition) => {
   let this = ref(jp_this)
   let p_geographicMapCellPosition = ref(jp_p_geographicMapCellPosition)
   let l_geographicMapCellPosition = ref(0.0)
@@ -280,7 +280,7 @@ and c_NullRaceTrackGeographicMap__m_getRaceTrackInfo_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_NullRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO = (jp_this, jp_p_aRaceTrackInfo) => {
+and c_NullRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO__xRaceTrackInfo = (jp_this, jp_p_aRaceTrackInfo) => {
   let this = ref(jp_this)
   let p_aRaceTrackInfo = ref(jp_p_aRaceTrackInfo)
   let l_aRaceTrackInfo = ref(0.0)
@@ -307,7 +307,7 @@ and c_NullRaceTrackGeographicMap__m_getRaceTrackData_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_NullRaceTrackGeographicMap__m_setRaceTrackData_1__pO = (jp_this, jp_p_raceTrackData) => {
+and c_NullRaceTrackGeographicMap__m_setRaceTrackData_1__pO__xRaceTrackData = (jp_this, jp_p_raceTrackData) => {
   let this = ref(jp_this)
   let p_raceTrackData = ref(jp_p_raceTrackData)
   let l_raceTrackData = ref(0.0)

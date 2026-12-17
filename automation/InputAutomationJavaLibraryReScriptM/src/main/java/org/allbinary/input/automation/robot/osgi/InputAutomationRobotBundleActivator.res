@@ -85,7 +85,7 @@ and c_InputAutomationRobotBundleActivator__m_init_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_InputAutomationRobotBundleActivator__m_registerAsService_1__pO = (jp_this, jp_p_bundleContext) => {
+and c_InputAutomationRobotBundleActivator__m_registerAsService_1__pO__xBundleContext = (jp_this, jp_p_bundleContext) => {
   let this = ref(jp_this)
   let p_bundleContext = ref(jp_p_bundleContext)
   let l_bundleContext = ref(0.0)
@@ -100,7 +100,7 @@ and c_InputAutomationRobotBundleActivator__m_registerAsService_1__pO = (jp_this,
   | JReturn(jrv) => jrv
   }
 }
-and c_InputAutomationRobotBundleActivator__m_getInputAutomationRobotChangeListener_1__pO = (jp_this, jp_p_context) => {
+and c_InputAutomationRobotBundleActivator__m_getInputAutomationRobotChangeListener_1__pO__xBundleContext = (jp_this, jp_p_context) => {
   let this = ref(jp_this)
   let p_context = ref(jp_p_context)
   let l_context = ref(0.0)
@@ -113,7 +113,7 @@ and c_InputAutomationRobotBundleActivator__m_getInputAutomationRobotChangeListen
       throw(JReturn(0.0))
     }
     if (l_serviceReference.contents != 0.0) {
-      l_inputAutomationRobotChangeListener := jm_getService_1__hO(l_context.contents, l_serviceReference.contents)
+      l_inputAutomationRobotChangeListener := jm_getService_1__hO__xServiceReference(l_context.contents, l_serviceReference.contents)
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -135,7 +135,7 @@ and c_InputAutomationRobotBundleActivator__m_getInputAutomationRobotChangeListen
   | JReturn(jrv) => jrv
   }
 }
-and c_InputAutomationRobotBundleActivator__m_addRobots_1__pO = (jp_this, jp_p_context) => {
+and c_InputAutomationRobotBundleActivator__m_addRobots_1__pO__xBundleContext = (jp_this, jp_p_context) => {
   let this = ref(jp_this)
   let p_context = ref(jp_p_context)
   let l_context = ref(0.0)
@@ -149,7 +149,7 @@ and c_InputAutomationRobotBundleActivator__m_addRobots_1__pO = (jp_this, jp_p_co
     ignore(jm_putF_3__hSOS(c_InputAutomationRobotBundleActivator__uget_logUtil(this.contents), jgetf_START(c_InputAutomationRobotBundleActivator__uget_commonStrings(this.contents)), this.contents, jr_str(jr_lit("jls_88f8a73fff5adfbd"))))
     try {
       while !((jexc.contents != 0.0)) {
-          l_inputAutomationRobotChangeListener := jm_getInputAutomationRobotChangeListener_1__hO(this.contents, l_context.contents)
+          l_inputAutomationRobotChangeListener := jm_getInputAutomationRobotChangeListener_1__hO__xBundleContext(this.contents, l_context.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -166,7 +166,7 @@ and c_InputAutomationRobotBundleActivator__m_addRobots_1__pO = (jp_this, jp_p_co
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
-                  ignore(jm_onAdd_1__hO(l_inputAutomationRobotChangeListener.contents, l_inputAutomationRobotChangeEvent.contents))
+                  ignore(jm_onAdd_1__hO__xInputAutomationRobotChangeEvent(l_inputAutomationRobotChangeListener.contents, l_inputAutomationRobotChangeEvent.contents))
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
@@ -204,7 +204,7 @@ and c_InputAutomationRobotBundleActivator__m_addRobots_1__pO = (jp_this, jp_p_co
   | JReturn(jrv) => jrv
   }
 }
-and c_InputAutomationRobotBundleActivator__m_removeRobots_1__pO = (jp_this, jp_p_context) => {
+and c_InputAutomationRobotBundleActivator__m_removeRobots_1__pO__xBundleContext = (jp_this, jp_p_context) => {
   let this = ref(jp_this)
   let p_context = ref(jp_p_context)
   let l_context = ref(0.0)
@@ -218,7 +218,7 @@ and c_InputAutomationRobotBundleActivator__m_removeRobots_1__pO = (jp_this, jp_p
     ignore(jm_putF_3__hSOS(c_InputAutomationRobotBundleActivator__uget_logUtil(this.contents), jgetf_START(c_InputAutomationRobotBundleActivator__uget_commonStrings(this.contents)), this.contents, jr_str(jr_lit("jls_451716f4e48eafaf"))))
     try {
       while !((jexc.contents != 0.0)) {
-          l_inputAutomationRobotChangeListener := jm_getInputAutomationRobotChangeListener_1__hO(this.contents, l_context.contents)
+          l_inputAutomationRobotChangeListener := jm_getInputAutomationRobotChangeListener_1__hO__xBundleContext(this.contents, l_context.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -235,7 +235,7 @@ and c_InputAutomationRobotBundleActivator__m_removeRobots_1__pO = (jp_this, jp_p
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
-                  ignore(jm_onRemove_1__hO(l_inputAutomationRobotChangeListener.contents, l_inputAutomationRobotChangeEvent.contents))
+                  ignore(jm_onRemove_1__hO__xInputAutomationRobotChangeEvent(l_inputAutomationRobotChangeListener.contents, l_inputAutomationRobotChangeEvent.contents))
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
@@ -273,7 +273,7 @@ and c_InputAutomationRobotBundleActivator__m_removeRobots_1__pO = (jp_this, jp_p
   | JReturn(jrv) => jrv
   }
 }
-and c_InputAutomationRobotBundleActivator__m_start_1__pO = (jp_this, jp_p_context) => {
+and c_InputAutomationRobotBundleActivator__m_start_1__pO__xBundleContext = (jp_this, jp_p_context) => {
   let this = ref(jp_this)
   let p_context = ref(jp_p_context)
   let l_context = ref(0.0)
@@ -283,11 +283,11 @@ and c_InputAutomationRobotBundleActivator__m_start_1__pO = (jp_this, jp_p_contex
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addRobots_1__hO(this.contents, l_context.contents))
+    ignore(jm_addRobots_1__hO__xBundleContext(this.contents, l_context.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_registerAsService_1__hO(this.contents, l_context.contents))
+    ignore(jm_registerAsService_1__hO__xBundleContext(this.contents, l_context.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -296,7 +296,7 @@ and c_InputAutomationRobotBundleActivator__m_start_1__pO = (jp_this, jp_p_contex
   | JReturn(jrv) => jrv
   }
 }
-and c_InputAutomationRobotBundleActivator__m_stop_1__pO = (jp_this, jp_p_context) => {
+and c_InputAutomationRobotBundleActivator__m_stop_1__pO__xBundleContext = (jp_this, jp_p_context) => {
   let this = ref(jp_this)
   let p_context = ref(jp_p_context)
   let l_context = ref(0.0)
@@ -306,7 +306,7 @@ and c_InputAutomationRobotBundleActivator__m_stop_1__pO = (jp_this, jp_p_context
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_removeRobots_1__hO(this.contents, l_context.contents))
+    ignore(jm_removeRobots_1__hO__xBundleContext(this.contents, l_context.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -319,7 +319,7 @@ and c_InputAutomationRobotBundleActivator__m_getServiceFactory_0 = (jp_this) => 
   let this = ref(jp_this)
     c_InputAutomationRobotBundleActivator__uget_serviceFactory(this.contents)
 }
-and c_InputAutomationRobotBundleActivator__m_setServiceFactory_1__pO = (jp_this, jp_p_serviceObject) => {
+and c_InputAutomationRobotBundleActivator__m_setServiceFactory_1__pO__xServiceFactory = (jp_this, jp_p_serviceObject) => {
   let this = ref(jp_this)
   let p_serviceObject = ref(jp_p_serviceObject)
   let l_serviceObject = ref(0.0)
@@ -331,7 +331,7 @@ and c_InputAutomationRobotBundleActivator__m_getInputRobotInterface_0 = (jp_this
   let this = ref(jp_this)
     c_InputAutomationRobotBundleActivator__uget_inputRobotInterface(this.contents)
 }
-and c_InputAutomationRobotBundleActivator__m_setInputRobotInterface_1__pA = (jp_this, jp_p_inputRobotInterface) => {
+and c_InputAutomationRobotBundleActivator__m_setInputRobotInterface_1__pA__xInputRobotInterfaceA = (jp_this, jp_p_inputRobotInterface) => {
   let this = ref(jp_this)
   let p_inputRobotInterface = ref(jp_p_inputRobotInterface)
   let l_inputRobotInterface = ref(0.0)

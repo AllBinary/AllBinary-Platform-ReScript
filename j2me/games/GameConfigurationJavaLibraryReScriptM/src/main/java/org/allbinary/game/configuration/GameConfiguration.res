@@ -94,7 +94,7 @@ and c_GameConfiguration__init_4 = (jp_this, jp_p_name, jp_p_defaultValue, jp_p_m
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setDefaultValue_1__hO(this.contents, l_defaultValue.contents))
+    ignore(jm_setDefaultValue_1__hO__xInteger(this.contents, l_defaultValue.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -102,11 +102,11 @@ and c_GameConfiguration__init_4 = (jp_this, jp_p_name, jp_p_defaultValue, jp_p_m
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setMinValue_1__hO(this.contents, l_minValue.contents))
+    ignore(jm_setMinValue_1__hO__xInteger(this.contents, l_minValue.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setMaxValue_1__hO(this.contents, l_maxValue.contents))
+    ignore(jm_setMaxValue_1__hO__xInteger(this.contents, l_maxValue.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -137,7 +137,7 @@ and c_GameConfiguration__new_4 = (jp_p_name, jp_p_defaultValue, jp_p_minValue, j
   | JReturn(jrv) => jrv
   }
 }
-and c_GameConfiguration__m_setValue_1__pO = (jp_this, jp_p_value) => {
+and c_GameConfiguration__m_setValue_1__pO__xInteger = (jp_this, jp_p_value) => {
   let this = ref(jp_this)
   let p_value = ref(jp_p_value)
   let l_value = ref(0.0)
@@ -147,7 +147,7 @@ and c_GameConfiguration__m_setValue_1__pO = (jp_this, jp_p_value) => {
     if (c_GameConfiguration__uget_value(this.contents) != l_value.contents) {
       l_oldValue := c_GameConfiguration__uget_value(this.contents)
       ignore(c_GameConfiguration__uset_value(this.contents, l_value.contents))
-      ignore(jm_fireEvent_1__hO(c_GameFeatureEventHandler__s_getInstance_0(), c_GameFeatureEvent__new_2(this.contents, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), c_GameConfiguration__uget_name(this.contents)), jr_str(jr_lit("jls_c76950d2e53b2665"))), jm_intValue_0(l_oldValue.contents)), jr_str(jr_lit("jls_f26fca850d38662b"))), jm_intValue_0(c_GameConfiguration__uget_value(this.contents)))))))
+      ignore(jm_fireEvent_1__hO__xGameFeatureEvent(c_GameFeatureEventHandler__s_getInstance_0(), c_GameFeatureEvent__new_2(this.contents, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), c_GameConfiguration__uget_name(this.contents)), jr_str(jr_lit("jls_c76950d2e53b2665"))), jm_intValue_0(l_oldValue.contents)), jr_str(jr_lit("jls_f26fca850d38662b"))), jm_intValue_0(c_GameConfiguration__uget_value(this.contents)))))))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -161,7 +161,7 @@ and c_GameConfiguration__m_getValue_0 = (jp_this) => {
   let this = ref(jp_this)
     c_GameConfiguration__uget_value(this.contents)
 }
-and c_GameConfiguration__m_setMaxValue_1__pO = (jp_this, jp_p_maxValue) => {
+and c_GameConfiguration__m_setMaxValue_1__pO__xInteger = (jp_this, jp_p_maxValue) => {
   let this = ref(jp_this)
   let p_maxValue = ref(jp_p_maxValue)
   let l_maxValue = ref(0.0)
@@ -173,7 +173,7 @@ and c_GameConfiguration__m_getMaxValue_0 = (jp_this) => {
   let this = ref(jp_this)
     c_GameConfiguration__uget_maxValue(this.contents)
 }
-and c_GameConfiguration__m_setMinValue_1__pO = (jp_this, jp_p_minValue) => {
+and c_GameConfiguration__m_setMinValue_1__pO__xInteger = (jp_this, jp_p_minValue) => {
   let this = ref(jp_this)
   let p_minValue = ref(jp_p_minValue)
   let l_minValue = ref(0.0)
@@ -197,7 +197,7 @@ and c_GameConfiguration__m_getName_0 = (jp_this) => {
   let this = ref(jp_this)
     c_GameConfiguration__uget_name(this.contents)
 }
-and c_GameConfiguration__m_setDefaultValue_1__pO = (jp_this, jp_p_defaultValue) => {
+and c_GameConfiguration__m_setDefaultValue_1__pO__xInteger = (jp_this, jp_p_defaultValue) => {
   let this = ref(jp_this)
   let p_defaultValue = ref(jp_p_defaultValue)
   let l_defaultValue = ref(0.0)
@@ -282,7 +282,7 @@ and c_GameConfiguration__m_toString_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GameConfiguration__m_setModifiable_1__pO = (jp_this, jp_p_modifiable) => {
+and c_GameConfiguration__m_setModifiable_1__pO__xBoolean = (jp_this, jp_p_modifiable) => {
   let this = ref(jp_this)
   let p_modifiable = ref(jp_p_modifiable)
   let l_modifiable = ref(0.0)

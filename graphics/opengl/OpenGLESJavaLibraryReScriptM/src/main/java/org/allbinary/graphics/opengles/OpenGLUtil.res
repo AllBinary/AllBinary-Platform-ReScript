@@ -110,7 +110,7 @@ and c_OpenGLUtil__s_getInstance_0 = () => {
     ignore(c_OpenGLUtil__clinit())
     c_OpenGLUtil__sget_instance()
 }
-and c_OpenGLUtil__m_onSurfaceCreated_1__pO = (jp_this, jp_p_gl) => {
+and c_OpenGLUtil__m_onSurfaceCreated_1__pO__xGL10 = (jp_this, jp_p_gl) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let l_gl = ref(0.0)
@@ -147,7 +147,7 @@ and c_OpenGLUtil__m_onSurfaceCreated_1__pO = (jp_this, jp_p_gl) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_OpenGLUtil__m_onSurfaceCreated_2__pOO = (jp_this, jp_p_gl, jp_p_loadTextures) => {
+and c_OpenGLUtil__m_onSurfaceCreated_2__pOO__xGL10_LoadTextures = (jp_this, jp_p_gl, jp_p_loadTextures) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let p_loadTextures = ref(jp_p_loadTextures)
@@ -157,15 +157,15 @@ and c_OpenGLUtil__m_onSurfaceCreated_2__pOO = (jp_this, jp_p_gl, jp_p_loadTextur
   try {
     l_gl := p_gl.contents
     l_loadTextures := p_loadTextures.contents
-    ignore(jm_load_1__hO(l_loadTextures.contents, l_gl.contents))
+    ignore(jm_load_1__hO__xGL10(l_loadTextures.contents, l_gl.contents))
     try {
       while !((jexc.contents != 0.0)) {
-          ignore(jm_logError_1__hO(c_OpenGLLogUtil__s_getInstance_0(), l_gl.contents))
+          ignore(jm_logError_1__hO__xGL10(c_OpenGLLogUtil__s_getInstance_0(), l_gl.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
           throw(JBreak)
-        ignore(jm_load_1__hO(l_loadTextures.contents, l_gl.contents))
+        ignore(jm_load_1__hO__xGL10(l_loadTextures.contents, l_gl.contents))
       }
     } catch {
     | JBreak => ()
@@ -186,7 +186,7 @@ and c_OpenGLUtil__m_onSurfaceCreated_2__pOO = (jp_this, jp_p_gl, jp_p_loadTextur
   | JReturn(jrv) => jrv
   }
 }
-and c_OpenGLUtil__m_onSurfaceChanged_2__pOO = (jp_this, jp_p_gl, jp_p_graphics) => {
+and c_OpenGLUtil__m_onSurfaceChanged_2__pOO__xGL10_OpenGLESGraphics = (jp_this, jp_p_gl, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let p_graphics = ref(jp_p_graphics)
@@ -211,11 +211,11 @@ and c_OpenGLUtil__m_onSurfaceChanged_2__pOO = (jp_this, jp_p_gl, jp_p_graphics) 
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_update_1__hO(l_progressCanvas.contents, l_graphics.contents))
+    ignore(jm_update_1__hO__xOpenGLESGraphics(l_progressCanvas.contents, l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_update_1__hO((c_OpenGLImageCacheFactory__s_getInstance_0()), l_gl.contents))
+    ignore(jm_update_1__hO__xGL10((c_OpenGLImageCacheFactory__s_getInstance_0()), l_gl.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -223,7 +223,7 @@ and c_OpenGLUtil__m_onSurfaceChanged_2__pOO = (jp_this, jp_p_gl, jp_p_graphics) 
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_set_1__hO(this.contents, l_gl.contents))
+    ignore(jm_set_1__hO__xGL10(this.contents, l_gl.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -232,19 +232,19 @@ and c_OpenGLUtil__m_onSurfaceChanged_2__pOO = (jp_this, jp_p_gl, jp_p_graphics) 
   | JReturn(jrv) => jrv
   }
 }
-and c_OpenGLUtil__m_addImage_1__pO = (jp_this, jp_p_image) => {
+and c_OpenGLUtil__m_addImage_1__pO__xImage = (jp_this, jp_p_image) => {
   let this = ref(jp_this)
   let p_image = ref(jp_p_image)
   let l_image = ref(0.0)
   let l_encapsulateImage = ref(0.0)
   try {
     l_image := p_image.contents
-    l_encapsulateImage := jm_encapsulate_1__hO(c_OpenGLUtil__uget_preResourceImageUtil(this.contents), l_image.contents)
+    l_encapsulateImage := jm_encapsulate_1__hO__xImage(c_OpenGLUtil__uget_preResourceImageUtil(this.contents), l_image.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
     if (l_encapsulateImage.contents != l_image.contents) {
-      ignore(jm_add_1__hO(c_OpenGLUtil__uget_list(this.contents), l_encapsulateImage.contents))
+      ignore(jm_add_1__hO__xImage(c_OpenGLUtil__uget_list(this.contents), l_encapsulateImage.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -268,14 +268,14 @@ and c_OpenGLUtil__m_clear_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_OpenGLUtil__m_addRunnable_1__pO = (jp_this, jp_p_runnable) => {
+and c_OpenGLUtil__m_addRunnable_1__pO__xRunnable = (jp_this, jp_p_runnable) => {
   let this = ref(jp_this)
   let p_runnable = ref(jp_p_runnable)
   let l_runnable = ref(0.0)
   try {
     l_runnable := p_runnable.contents
-    if (jnot(jm_contains_1__hO(c_OpenGLUtil__uget_runnableList(this.contents), l_runnable.contents)) != 0.0) {
-      ignore(jm_add_1__hO(c_OpenGLUtil__uget_runnableList(this.contents), l_runnable.contents))
+    if (jnot(jm_contains_1__hO__xRunnable(c_OpenGLUtil__uget_runnableList(this.contents), l_runnable.contents)) != 0.0) {
+      ignore(jm_add_1__hO__xRunnable(c_OpenGLUtil__uget_runnableList(this.contents), l_runnable.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -294,7 +294,7 @@ and c_OpenGLUtil__m_processRunnables_0 = (jp_this) => {
   let l_runnable = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N88818 = ref(0.0)
+  let jfirst_N88931 = ref(0.0)
   try {
     l_runnable := 0.0
     l_size := jm_size_0(c_OpenGLUtil__uget_runnableList(this.contents))
@@ -302,11 +302,11 @@ and c_OpenGLUtil__m_processRunnables_0 = (jp_this) => {
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N88818 := 1.0
-    if !((jfirst_N88818.contents != 0.0)) {
+    jfirst_N88931 := 1.0
+    if !((jfirst_N88931.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N88818 := 0.0
+    jfirst_N88931 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_runnable := jm_get_1__hI(c_OpenGLUtil__uget_runnableList(this.contents), l_index.contents)
@@ -317,10 +317,10 @@ and c_OpenGLUtil__m_processRunnables_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N88818.contents != 0.0)) {
+        if !((jfirst_N88931.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N88818 := 0.0
+        jfirst_N88931 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -337,14 +337,14 @@ and c_OpenGLUtil__m_processRunnables_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_OpenGLUtil__m_set_1__pO = (jp_this, jp_p_gl) => {
+and c_OpenGLUtil__m_set_1__pO__xGL10 = (jp_this, jp_p_gl) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let l_gl = ref(0.0)
   let l_size = ref(0.0)
   let l_image = ref(0.0)
   let l_index2 = ref(0.0)
-  let jfirst_N89117 = ref(0.0)
+  let jfirst_N89230 = ref(0.0)
   try {
     l_gl := p_gl.contents
     l_size := jm_size_0(c_OpenGLUtil__uget_list(this.contents))
@@ -353,25 +353,25 @@ and c_OpenGLUtil__m_set_1__pO = (jp_this, jp_p_gl) => {
     }
     l_image := 0.0
     l_index2 := 0.0
-    jfirst_N89117 := 1.0
-    if !((jfirst_N89117.contents != 0.0)) {
+    jfirst_N89230 := 1.0
+    if !((jfirst_N89230.contents != 0.0)) {
       l_index2 := ji((l_index2.contents +. 1.0))
     }
-    jfirst_N89117 := 0.0
+    jfirst_N89230 := 0.0
     try {
       while !(!((l_index2.contents < l_size.contents))) {
           l_image := jm_get_1__hI(c_OpenGLUtil__uget_list(this.contents), l_index2.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_set_1__hO(l_image.contents, l_gl.contents))
+          ignore(jm_set_1__hO__xGL10(l_image.contents, l_gl.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N89117.contents != 0.0)) {
+        if !((jfirst_N89230.contents != 0.0)) {
           l_index2 := ji((l_index2.contents +. 1.0))
         }
-        jfirst_N89117 := 0.0
+        jfirst_N89230 := 0.0
       }
     } catch {
     | JBreak => ()

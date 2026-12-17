@@ -180,7 +180,7 @@ and c_NullGL10__m_glColorMask_4__pZZZZ = (jp_this, jp_p_red, jp_p_green, jp_p_bl
     l_alpha := p_alpha.contents
     0.0
 }
-and c_NullGL10__m_glColorPointer_4__pIIIO = (jp_this, jp_p_size, jp_p_type, jp_p_stride, jp_p_pointer) => {
+and c_NullGL10__m_glColorPointer_4__pIIIO__xint_int_int_Buffer = (jp_this, jp_p_size, jp_p_type, jp_p_stride, jp_p_pointer) => {
   let this = ref(jp_this)
   let p_size = ref(jp_p_size)
   let p_type = ref(jp_p_type)
@@ -196,7 +196,7 @@ and c_NullGL10__m_glColorPointer_4__pIIIO = (jp_this, jp_p_size, jp_p_type, jp_p
     l_pointer := p_pointer.contents
     0.0
 }
-and c_NullGL10__m_glCompressedTexImage2D_8__pIIIIIIIO = (jp_this, jp_p_target, jp_p_level, jp_p_internalformat, jp_p_width, jp_p_height, jp_p_border, jp_p_imageSize, jp_p_data) => {
+and c_NullGL10__m_glCompressedTexImage2D_8__pIIIIIIIO__xint_int_int_int_int_int_int_Buffer = (jp_this, jp_p_target, jp_p_level, jp_p_internalformat, jp_p_width, jp_p_height, jp_p_border, jp_p_imageSize, jp_p_data) => {
   let this = ref(jp_this)
   let p_target = ref(jp_p_target)
   let p_level = ref(jp_p_level)
@@ -224,7 +224,7 @@ and c_NullGL10__m_glCompressedTexImage2D_8__pIIIIIIIO = (jp_this, jp_p_target, j
     l_data := p_data.contents
     0.0
 }
-and c_NullGL10__m_glCompressedTexSubImage2D_9__pIIIIIIIIO = (jp_this, jp_p_target, jp_p_level, jp_p_xoffset, jp_p_yoffset, jp_p_width, jp_p_height, jp_p_format, jp_p_imageSize, jp_p_data) => {
+and c_NullGL10__m_glCompressedTexSubImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer = (jp_this, jp_p_target, jp_p_level, jp_p_xoffset, jp_p_yoffset, jp_p_width, jp_p_height, jp_p_format, jp_p_imageSize, jp_p_data) => {
   let this = ref(jp_this)
   let p_target = ref(jp_p_target)
   let p_level = ref(jp_p_level)
@@ -318,7 +318,7 @@ and c_NullGL10__m_glCullFace_1__pI = (jp_this, jp_p_mode) => {
     l_mode := p_mode.contents
     0.0
 }
-and c_NullGL10__m_glDeleteTextures_3__pIAI = (jp_this, jp_p_n, jp_p_textures, jp_p_offset) => {
+and c_NullGL10__m_glDeleteTextures_3__pIAI__xint_intA_int = (jp_this, jp_p_n, jp_p_textures, jp_p_offset) => {
   let this = ref(jp_this)
   let p_n = ref(jp_p_n)
   let p_textures = ref(jp_p_textures)
@@ -331,7 +331,7 @@ and c_NullGL10__m_glDeleteTextures_3__pIAI = (jp_this, jp_p_n, jp_p_textures, jp
     l_offset := p_offset.contents
     0.0
 }
-and c_NullGL10__m_glDeleteTextures_2__pIO = (jp_this, jp_p_n, jp_p_textures) => {
+and c_NullGL10__m_glDeleteTextures_2__pIO__xint_IntBuffer = (jp_this, jp_p_n, jp_p_textures) => {
   let this = ref(jp_this)
   let p_n = ref(jp_p_n)
   let p_textures = ref(jp_p_textures)
@@ -392,7 +392,7 @@ and c_NullGL10__m_glDrawArrays_3__pIII = (jp_this, jp_p_mode, jp_p_first, jp_p_c
     l_count := p_count.contents
     0.0
 }
-and c_NullGL10__m_glDrawElements_4__pIIIO = (jp_this, jp_p_mode, jp_p_count, jp_p_type, jp_p_indices) => {
+and c_NullGL10__m_glDrawElements_4__pIIIO__xint_int_int_Buffer = (jp_this, jp_p_mode, jp_p_count, jp_p_type, jp_p_indices) => {
   let this = ref(jp_this)
   let p_mode = ref(jp_p_mode)
   let p_count = ref(jp_p_count)
@@ -440,7 +440,7 @@ and c_NullGL10__m_glFogf_2__pID = (jp_this, jp_p_pname, jp_p_param) => {
     l_param := p_param.contents
     0.0
 }
-and c_NullGL10__m_glFogfv_3__pIAI = (jp_this, jp_p_pname, jp_p_params, jp_p_offset) => {
+and c_NullGL10__m_glFogfv_3__pIAI__xint_floatA_int = (jp_this, jp_p_pname, jp_p_params, jp_p_offset) => {
   let this = ref(jp_this)
   let p_pname = ref(jp_p_pname)
   let p_params = ref(jp_p_params)
@@ -453,7 +453,7 @@ and c_NullGL10__m_glFogfv_3__pIAI = (jp_this, jp_p_pname, jp_p_params, jp_p_offs
     l_offset := p_offset.contents
     0.0
 }
-and c_NullGL10__m_glFogfv_2__pIO = (jp_this, jp_p_pname, jp_p_params) => {
+and c_NullGL10__m_glFogfv_2__pIO__xint_FloatBuffer = (jp_this, jp_p_pname, jp_p_params) => {
   let this = ref(jp_this)
   let p_pname = ref(jp_p_pname)
   let p_params = ref(jp_p_params)
@@ -492,7 +492,7 @@ and c_NullGL10__m_glFrustumf_6__pDDDDDD = (jp_this, jp_p_left, jp_p_right, jp_p_
     l_zFar := p_zFar.contents
     0.0
 }
-and c_NullGL10__m_glGenTextures_3__pIAI = (jp_this, jp_p_n, jp_p_textures, jp_p_offset) => {
+and c_NullGL10__m_glGenTextures_3__pIAI__xint_intA_int = (jp_this, jp_p_n, jp_p_textures, jp_p_offset) => {
   let this = ref(jp_this)
   let p_n = ref(jp_p_n)
   let p_textures = ref(jp_p_textures)
@@ -505,7 +505,7 @@ and c_NullGL10__m_glGenTextures_3__pIAI = (jp_this, jp_p_n, jp_p_textures, jp_p_
     l_offset := p_offset.contents
     0.0
 }
-and c_NullGL10__m_glGenTextures_2__pIO = (jp_this, jp_p_n, jp_p_textures) => {
+and c_NullGL10__m_glGenTextures_2__pIO__xint_IntBuffer = (jp_this, jp_p_n, jp_p_textures) => {
   let this = ref(jp_this)
   let p_n = ref(jp_p_n)
   let p_textures = ref(jp_p_textures)
@@ -519,7 +519,7 @@ and c_NullGL10__m_glGetError_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_NullGL10__m_glGetIntegerv_3__pIAI = (jp_this, jp_p_pname, jp_p_params, jp_p_offset) => {
+and c_NullGL10__m_glGetIntegerv_3__pIAI__xint_intA_int = (jp_this, jp_p_pname, jp_p_params, jp_p_offset) => {
   let this = ref(jp_this)
   let p_pname = ref(jp_p_pname)
   let p_params = ref(jp_p_params)
@@ -532,7 +532,7 @@ and c_NullGL10__m_glGetIntegerv_3__pIAI = (jp_this, jp_p_pname, jp_p_params, jp_
     l_offset := p_offset.contents
     0.0
 }
-and c_NullGL10__m_glGetIntegerv_2__pIO = (jp_this, jp_p_pname, jp_p_params) => {
+and c_NullGL10__m_glGetIntegerv_2__pIO__xint_IntBuffer = (jp_this, jp_p_pname, jp_p_params) => {
   let this = ref(jp_this)
   let p_pname = ref(jp_p_pname)
   let p_params = ref(jp_p_params)
@@ -569,7 +569,7 @@ and c_NullGL10__m_glLightModelf_2__pID = (jp_this, jp_p_pname, jp_p_param) => {
     l_param := p_param.contents
     0.0
 }
-and c_NullGL10__m_glLightModelfv_3__pIAI = (jp_this, jp_p_pname, jp_p_params, jp_p_offset) => {
+and c_NullGL10__m_glLightModelfv_3__pIAI__xint_floatA_int = (jp_this, jp_p_pname, jp_p_params, jp_p_offset) => {
   let this = ref(jp_this)
   let p_pname = ref(jp_p_pname)
   let p_params = ref(jp_p_params)
@@ -582,7 +582,7 @@ and c_NullGL10__m_glLightModelfv_3__pIAI = (jp_this, jp_p_pname, jp_p_params, jp
     l_offset := p_offset.contents
     0.0
 }
-and c_NullGL10__m_glLightModelfv_2__pIO = (jp_this, jp_p_pname, jp_p_params) => {
+and c_NullGL10__m_glLightModelfv_2__pIO__xint_FloatBuffer = (jp_this, jp_p_pname, jp_p_params) => {
   let this = ref(jp_this)
   let p_pname = ref(jp_p_pname)
   let p_params = ref(jp_p_params)
@@ -605,7 +605,7 @@ and c_NullGL10__m_glLightf_3__pIID = (jp_this, jp_p_light, jp_p_pname, jp_p_para
     l_param := p_param.contents
     0.0
 }
-and c_NullGL10__m_glLightfv_4__pIIAI = (jp_this, jp_p_light, jp_p_pname, jp_p_params, jp_p_offset) => {
+and c_NullGL10__m_glLightfv_4__pIIAI__xint_int_floatA_int = (jp_this, jp_p_light, jp_p_pname, jp_p_params, jp_p_offset) => {
   let this = ref(jp_this)
   let p_light = ref(jp_p_light)
   let p_pname = ref(jp_p_pname)
@@ -621,7 +621,7 @@ and c_NullGL10__m_glLightfv_4__pIIAI = (jp_this, jp_p_light, jp_p_pname, jp_p_pa
     l_offset := p_offset.contents
     0.0
 }
-and c_NullGL10__m_glLightfv_3__pIIO = (jp_this, jp_p_light, jp_p_pname, jp_p_params) => {
+and c_NullGL10__m_glLightfv_3__pIIO__xint_int_FloatBuffer = (jp_this, jp_p_light, jp_p_pname, jp_p_params) => {
   let this = ref(jp_this)
   let p_light = ref(jp_p_light)
   let p_pname = ref(jp_p_pname)
@@ -645,7 +645,7 @@ and c_NullGL10__m_glLoadIdentity_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_NullGL10__m_glLoadMatrixf_2__pAI = (jp_this, jp_p_m, jp_p_offset) => {
+and c_NullGL10__m_glLoadMatrixf_2__pAI__xfloatA_int = (jp_this, jp_p_m, jp_p_offset) => {
   let this = ref(jp_this)
   let p_m = ref(jp_p_m)
   let p_offset = ref(jp_p_offset)
@@ -655,7 +655,7 @@ and c_NullGL10__m_glLoadMatrixf_2__pAI = (jp_this, jp_p_m, jp_p_offset) => {
     l_offset := p_offset.contents
     0.0
 }
-and c_NullGL10__m_glLoadMatrixf_1__pO = (jp_this, jp_p_m) => {
+and c_NullGL10__m_glLoadMatrixf_1__pO__xFloatBuffer = (jp_this, jp_p_m) => {
   let this = ref(jp_this)
   let p_m = ref(jp_p_m)
   let l_m = ref(0.0)
@@ -682,7 +682,7 @@ and c_NullGL10__m_glMaterialf_3__pIID = (jp_this, jp_p_face, jp_p_pname, jp_p_pa
     l_param := p_param.contents
     0.0
 }
-and c_NullGL10__m_glMaterialfv_4__pIIAI = (jp_this, jp_p_face, jp_p_pname, jp_p_params, jp_p_offset) => {
+and c_NullGL10__m_glMaterialfv_4__pIIAI__xint_int_floatA_int = (jp_this, jp_p_face, jp_p_pname, jp_p_params, jp_p_offset) => {
   let this = ref(jp_this)
   let p_face = ref(jp_p_face)
   let p_pname = ref(jp_p_pname)
@@ -698,7 +698,7 @@ and c_NullGL10__m_glMaterialfv_4__pIIAI = (jp_this, jp_p_face, jp_p_pname, jp_p_
     l_offset := p_offset.contents
     0.0
 }
-and c_NullGL10__m_glMaterialfv_3__pIIO = (jp_this, jp_p_face, jp_p_pname, jp_p_params) => {
+and c_NullGL10__m_glMaterialfv_3__pIIO__xint_int_FloatBuffer = (jp_this, jp_p_face, jp_p_pname, jp_p_params) => {
   let this = ref(jp_this)
   let p_face = ref(jp_p_face)
   let p_pname = ref(jp_p_pname)
@@ -718,7 +718,7 @@ and c_NullGL10__m_glMatrixMode_1__pI = (jp_this, jp_p_mode) => {
     l_mode := p_mode.contents
     0.0
 }
-and c_NullGL10__m_glMultMatrixf_2__pAI = (jp_this, jp_p_m, jp_p_offset) => {
+and c_NullGL10__m_glMultMatrixf_2__pAI__xfloatA_int = (jp_this, jp_p_m, jp_p_offset) => {
   let this = ref(jp_this)
   let p_m = ref(jp_p_m)
   let p_offset = ref(jp_p_offset)
@@ -728,7 +728,7 @@ and c_NullGL10__m_glMultMatrixf_2__pAI = (jp_this, jp_p_m, jp_p_offset) => {
     l_offset := p_offset.contents
     0.0
 }
-and c_NullGL10__m_glMultMatrixf_1__pO = (jp_this, jp_p_m) => {
+and c_NullGL10__m_glMultMatrixf_1__pO__xFloatBuffer = (jp_this, jp_p_m) => {
   let this = ref(jp_this)
   let p_m = ref(jp_p_m)
   let l_m = ref(0.0)
@@ -767,7 +767,7 @@ and c_NullGL10__m_glNormal3f_3__pDDD = (jp_this, jp_p_nx, jp_p_ny, jp_p_nz) => {
     l_nz := p_nz.contents
     0.0
 }
-and c_NullGL10__m_glNormalPointer_3__pIIO = (jp_this, jp_p_type, jp_p_stride, jp_p_pointer) => {
+and c_NullGL10__m_glNormalPointer_3__pIIO__xint_int_Buffer = (jp_this, jp_p_type, jp_p_stride, jp_p_pointer) => {
   let this = ref(jp_this)
   let p_type = ref(jp_p_type)
   let p_stride = ref(jp_p_stride)
@@ -837,7 +837,7 @@ and c_NullGL10__m_glPushMatrix_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_NullGL10__m_glReadPixels_7__pIIIIIIO = (jp_this, jp_p_x, jp_p_y, jp_p_width, jp_p_height, jp_p_format, jp_p_type, jp_p_pixels) => {
+and c_NullGL10__m_glReadPixels_7__pIIIIIIO__xint_int_int_int_int_int_Buffer = (jp_this, jp_p_x, jp_p_y, jp_p_width, jp_p_height, jp_p_format, jp_p_type, jp_p_pixels) => {
   let this = ref(jp_this)
   let p_x = ref(jp_p_x)
   let p_y = ref(jp_p_y)
@@ -986,7 +986,7 @@ and c_NullGL10__m_glStencilOp_3__pIII = (jp_this, jp_p_fail, jp_p_zfail, jp_p_zp
     l_zpass := p_zpass.contents
     0.0
 }
-and c_NullGL10__m_glTexCoordPointer_4__pIIIO = (jp_this, jp_p_size, jp_p_type, jp_p_stride, jp_p_pointer) => {
+and c_NullGL10__m_glTexCoordPointer_4__pIIIO__xint_int_int_Buffer = (jp_this, jp_p_size, jp_p_type, jp_p_stride, jp_p_pointer) => {
   let this = ref(jp_this)
   let p_size = ref(jp_p_size)
   let p_type = ref(jp_p_type)
@@ -1015,7 +1015,7 @@ and c_NullGL10__m_glTexEnvf_3__pIID = (jp_this, jp_p_target, jp_p_pname, jp_p_pa
     l_param := p_param.contents
     0.0
 }
-and c_NullGL10__m_glTexEnvfv_4__pIIAI = (jp_this, jp_p_target, jp_p_pname, jp_p_params, jp_p_offset) => {
+and c_NullGL10__m_glTexEnvfv_4__pIIAI__xint_int_floatA_int = (jp_this, jp_p_target, jp_p_pname, jp_p_params, jp_p_offset) => {
   let this = ref(jp_this)
   let p_target = ref(jp_p_target)
   let p_pname = ref(jp_p_pname)
@@ -1031,7 +1031,7 @@ and c_NullGL10__m_glTexEnvfv_4__pIIAI = (jp_this, jp_p_target, jp_p_pname, jp_p_
     l_offset := p_offset.contents
     0.0
 }
-and c_NullGL10__m_glTexEnvfv_3__pIIO = (jp_this, jp_p_target, jp_p_pname, jp_p_params) => {
+and c_NullGL10__m_glTexEnvfv_3__pIIO__xint_int_FloatBuffer = (jp_this, jp_p_target, jp_p_pname, jp_p_params) => {
   let this = ref(jp_this)
   let p_target = ref(jp_p_target)
   let p_pname = ref(jp_p_pname)
@@ -1044,7 +1044,7 @@ and c_NullGL10__m_glTexEnvfv_3__pIIO = (jp_this, jp_p_target, jp_p_pname, jp_p_p
     l_params := p_params.contents
     0.0
 }
-and c_NullGL10__m_glTexImage2D_9__pIIIIIIIIO = (jp_this, jp_p_target, jp_p_level, jp_p_internalformat, jp_p_width, jp_p_height, jp_p_border, jp_p_format, jp_p_type, jp_p_pixels) => {
+and c_NullGL10__m_glTexImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer = (jp_this, jp_p_target, jp_p_level, jp_p_internalformat, jp_p_width, jp_p_height, jp_p_border, jp_p_format, jp_p_type, jp_p_pixels) => {
   let this = ref(jp_this)
   let p_target = ref(jp_p_target)
   let p_level = ref(jp_p_level)
@@ -1101,7 +1101,7 @@ and c_NullGL10__m_glTexParameteri_3__pIII = (jp_this, jp_p_target, jp_p_pname, j
     l_param := p_param.contents
     0.0
 }
-and c_NullGL10__m_glTexSubImage2D_9__pIIIIIIIIO = (jp_this, jp_p_target, jp_p_level, jp_p_xoffset, jp_p_yoffset, jp_p_width, jp_p_height, jp_p_format, jp_p_type, jp_p_pixels) => {
+and c_NullGL10__m_glTexSubImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer = (jp_this, jp_p_target, jp_p_level, jp_p_xoffset, jp_p_yoffset, jp_p_width, jp_p_height, jp_p_format, jp_p_type, jp_p_pixels) => {
   let this = ref(jp_this)
   let p_target = ref(jp_p_target)
   let p_level = ref(jp_p_level)
@@ -1145,7 +1145,7 @@ and c_NullGL10__m_glTranslatef_3__pDDD = (jp_this, jp_p_x, jp_p_y, jp_p_z) => {
     l_z := p_z.contents
     0.0
 }
-and c_NullGL10__m_glVertexPointer_4__pIIIO = (jp_this, jp_p_size, jp_p_type, jp_p_stride, jp_p_pointer) => {
+and c_NullGL10__m_glVertexPointer_4__pIIIO__xint_int_int_Buffer = (jp_this, jp_p_size, jp_p_type, jp_p_stride, jp_p_pointer) => {
   let this = ref(jp_this)
   let p_size = ref(jp_p_size)
   let p_type = ref(jp_p_type)

@@ -70,7 +70,7 @@ and c_CommandTextItemArrayFactory__new_1 = (jp_p_visitorInterface) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CommandTextItemArrayFactory__m_getInstance_3__pOOO = (jp_this, jp_p_vector, jp_p_backgroundBasicColor, jp_p_foregroundBasicColor) => {
+and c_CommandTextItemArrayFactory__m_getInstance_3__pOOO__xAny_BasicColor_BasicColor = (jp_this, jp_p_vector, jp_p_backgroundBasicColor, jp_p_foregroundBasicColor) => {
   let this = ref(jp_this)
   let p_vector = ref(jp_p_vector)
   let p_backgroundBasicColor = ref(jp_p_backgroundBasicColor)
@@ -86,11 +86,11 @@ and c_CommandTextItemArrayFactory__m_getInstance_3__pOOO = (jp_this, jp_p_vector
   let l_isLargeEnoughDisplayForBigMenu = ref(0.0)
   let l_command = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N73682 = ref(0.0)
+  let jfirst_N73899 = ref(0.0)
   let l_aBoolean = ref(0.0)
   let l_textItemArray = ref(0.0)
   let l_size2 = ref(0.0)
-  let jfirst_N74217 = ref(0.0)
+  let jfirst_N74434 = ref(0.0)
   try {
     l_vector := p_vector.contents
     l_backgroundBasicColor := p_backgroundBasicColor.contents
@@ -99,7 +99,7 @@ and c_CommandTextItemArrayFactory__m_getInstance_3__pOOO = (jp_this, jp_p_vector
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_size := jm_getSize_1__hO(l_vectorUtil.contents, l_vector.contents)
+    l_size := jm_getSize_1__hO__xAny(l_vectorUtil.contents, l_vector.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -122,19 +122,19 @@ and c_CommandTextItemArrayFactory__m_getInstance_3__pOOO = (jp_this, jp_p_vector
     }
     l_command := 0.0
     l_index := 0.0
-    jfirst_N73682 := 1.0
-    if !((jfirst_N73682.contents != 0.0)) {
+    jfirst_N73899 := 1.0
+    if !((jfirst_N73899.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N73682 := 0.0
+    jfirst_N73899 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
-          l_command := jm_elementAt_2__hOI(l_vectorUtil.contents, l_vector.contents, l_index.contents)
+          l_command := jm_elementAt_2__hOI__xAny_int(l_vectorUtil.contents, l_vector.contents, l_index.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
           if (jm_getPriority_0(l_command.contents) < l_priorityLimit.contents) {
-            l_aBoolean := jm_visit_1__hO(c_CommandTextItemArrayFactory__uget_visitorInterface(this.contents), l_command.contents)
+            l_aBoolean := jm_visit_1__hO__xCommand(c_CommandTextItemArrayFactory__uget_visitorInterface(this.contents), l_command.contents)
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -143,16 +143,16 @@ and c_CommandTextItemArrayFactory__m_getInstance_3__pOOO = (jp_this, jp_p_vector
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
-              ignore(jm_add_1__hO(c_CommandTextItemArrayFactory__uget_list(this.contents), l_textItem.contents))
+              ignore(jm_add_1__hO__xCommandTextItem(c_CommandTextItemArrayFactory__uget_list(this.contents), l_textItem.contents))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
             }
           }
-        if !((jfirst_N73682.contents != 0.0)) {
+        if !((jfirst_N73899.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N73682 := 0.0
+        jfirst_N73899 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -166,21 +166,21 @@ and c_CommandTextItemArrayFactory__m_getInstance_3__pOOO = (jp_this, jp_p_vector
     }
     l_size2 := jr_alen(l_textItemArray.contents)
     l_index := 0.0
-    jfirst_N74217 := 1.0
-    if !((jfirst_N74217.contents != 0.0)) {
+    jfirst_N74434 := 1.0
+    if !((jfirst_N74434.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N74217 := 0.0
+    jfirst_N74434 := 0.0
     try {
       while !(!((l_index.contents < l_size2.contents))) {
           ignore(jr_aset(l_textItemArray.contents, l_index.contents, jr_aget(jgetf_objectArray(c_CommandTextItemArrayFactory__uget_list(this.contents)), l_index.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N74217.contents != 0.0)) {
+        if !((jfirst_N74434.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N74217 := 0.0
+        jfirst_N74434 := 0.0
       }
     } catch {
     | JBreak => ()

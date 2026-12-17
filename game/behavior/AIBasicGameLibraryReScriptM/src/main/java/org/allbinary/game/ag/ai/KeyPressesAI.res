@@ -49,7 +49,7 @@ and c_KeyPressesAI__init_3 = (jp_this, jp_p_hashtable, jp_p_ownerLayerInterface,
   let l_objectArray = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N71134 = ref(0.0)
+  let jfirst_N71192 = ref(0.0)
   try {
     l_hashtable := p_hashtable.contents
     l_ownerLayerInterface := p_ownerLayerInterface.contents
@@ -63,27 +63,27 @@ and c_KeyPressesAI__init_3 = (jp_this, jp_p_hashtable, jp_p_ownerLayerInterface,
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_objectArray := jm_getKeysAsArray_1__hO(c_HashtableUtil__s_getInstance_0(), l_hashtable.contents)
+    l_objectArray := jm_getKeysAsArray_1__hO__xABHashtable(c_HashtableUtil__s_getInstance_0(), l_hashtable.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
     l_size := jr_alen(l_objectArray.contents)
     l_index := 0.0
-    jfirst_N71134 := 1.0
-    if !((jfirst_N71134.contents != 0.0)) {
+    jfirst_N71192 := 1.0
+    if !((jfirst_N71192.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N71134 := 0.0
+    jfirst_N71192 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
-          ignore(jr_aset(c_KeyPressesAI__uget_keys(this.contents), l_index.contents, jm_get_1__hO(l_hashtable.contents, jr_aget(l_objectArray.contents, l_index.contents))))
+          ignore(jr_aset(c_KeyPressesAI__uget_keys(this.contents), l_index.contents, jm_get_1__hO__xAny(l_hashtable.contents, jr_aget(l_objectArray.contents, l_index.contents))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N71134.contents != 0.0)) {
+        if !((jfirst_N71192.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N71134 := 0.0
+        jfirst_N71192 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -113,31 +113,31 @@ and c_KeyPressesAI__new_3 = (jp_p_hashtable, jp_p_ownerLayerInterface, jp_p_game
   | JReturn(jrv) => jrv
   }
 }
-and c_KeyPressesAI__m_processAI_1__pO = (jp_this, jp_p_allBinaryLayerManager) => {
+and c_KeyPressesAI__m_processAI_1__pO__xAllBinaryLayerManager = (jp_this, jp_p_allBinaryLayerManager) => {
   let this = ref(jp_this)
   let p_allBinaryLayerManager = ref(jp_p_allBinaryLayerManager)
   let l_allBinaryLayerManager = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N71417 = ref(0.0)
+  let jfirst_N71475 = ref(0.0)
   try {
     l_allBinaryLayerManager := p_allBinaryLayerManager.contents
     if (c_KeyPressesAI__uget_on(this.contents) != 0.0) {
       l_index := 0.0
-      jfirst_N71417 := 1.0
-      if !((jfirst_N71417.contents != 0.0)) {
+      jfirst_N71475 := 1.0
+      if !((jfirst_N71475.contents != 0.0)) {
         l_index := ji((l_index.contents +. 1.0))
       }
-      jfirst_N71417 := 0.0
+      jfirst_N71475 := 0.0
       try {
         while !(!((l_index.contents < jr_alen(c_KeyPressesAI__uget_keys(this.contents))))) {
             ignore(c_BasicAI__m_processKeyAI_1__hI(this.contents, jm_intValue_0(jr_aget(c_KeyPressesAI__uget_keys(this.contents), l_index.contents))))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-          if !((jfirst_N71417.contents != 0.0)) {
+          if !((jfirst_N71475.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N71417 := 0.0
+          jfirst_N71475 := 0.0
         }
       } catch {
       | JBreak => ()

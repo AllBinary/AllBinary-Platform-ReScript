@@ -41,7 +41,7 @@ and c_InputAutomationConfigurationModuleChangeEvent__init_1 = (jp_this, jp_p_inp
       throw(JReturn(0.0))
     }
     ignore(c_InputAutomationConfigurationModuleChangeEvent__initFields(this.contents))
-    ignore(jm_setInputAutomationModuleConfiguration_1__hO(this.contents, l_inputAutomationModuleConfiguration.contents))
+    ignore(jm_setInputAutomationModuleConfiguration_1__hO__xInputAutomationModuleConfiguration(this.contents, l_inputAutomationModuleConfiguration.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -69,7 +69,7 @@ and c_InputAutomationConfigurationModuleChangeEvent__m_getInputAutomationModuleC
   let this = ref(jp_this)
     c_InputAutomationConfigurationModuleChangeEvent__uget_inputAutomationModuleConfiguration(this.contents)
 }
-and c_InputAutomationConfigurationModuleChangeEvent__m_setInputAutomationModuleConfiguration_1__pO = (jp_this, jp_p_inputAutomationModuleConfiguration) => {
+and c_InputAutomationConfigurationModuleChangeEvent__m_setInputAutomationModuleConfiguration_1__pO__xInputAutomationModuleConfiguration = (jp_this, jp_p_inputAutomationModuleConfiguration) => {
   let this = ref(jp_this)
   let p_inputAutomationModuleConfiguration = ref(jp_p_inputAutomationModuleConfiguration)
   let l_inputAutomationModuleConfiguration = ref(0.0)

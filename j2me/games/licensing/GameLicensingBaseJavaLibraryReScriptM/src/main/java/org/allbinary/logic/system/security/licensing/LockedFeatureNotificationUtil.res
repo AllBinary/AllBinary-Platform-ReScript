@@ -96,7 +96,7 @@ and c_LockedFeatureNotificationUtil__m_fire_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_LockedFeatureNotificationUtil__m_fireWithColor_1__pO = (jp_this, jp_p_basicColor) => {
+and c_LockedFeatureNotificationUtil__m_fireWithColor_1__pO__xBasicColor = (jp_this, jp_p_basicColor) => {
   let this = ref(jp_this)
   let p_basicColor = ref(jp_p_basicColor)
   let l_basicColor = ref(0.0)
@@ -106,7 +106,7 @@ and c_LockedFeatureNotificationUtil__m_fireWithColor_1__pO = (jp_this, jp_p_basi
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setBasicColorP_1__hO(c_LockedFeatureNotificationUtil__uget_gameNotificationEvent(this.contents), l_basicColor.contents))
+    ignore(jm_setBasicColorP_1__hO__xBasicColor(c_LockedFeatureNotificationUtil__uget_gameNotificationEvent(this.contents), l_basicColor.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

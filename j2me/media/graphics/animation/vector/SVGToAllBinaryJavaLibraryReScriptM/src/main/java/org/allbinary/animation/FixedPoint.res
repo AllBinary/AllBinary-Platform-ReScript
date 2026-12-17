@@ -66,14 +66,14 @@ and c_FixedPoint__s_getInstance_0 = () => {
     ignore(c_FixedPoint__clinit())
     c_FixedPoint__sget_instance()
 }
-and c_FixedPoint__m_toFixed_1__pD = (jp_this, jp_p_val) => {
+and c_FixedPoint__m_toFixed_1__pD__xdouble = (jp_this, jp_p_val) => {
   let this = ref(jp_this)
   let p_val = ref(jp_p_val)
   let l_val = ref(0.0)
     l_val := p_val.contents
     jr_d2i(((l_val.contents *. 65536.0)))
 }
-and c_FixedPoint__m_toFixed_1__pD = (jp_this, jp_p_val) => {
+and c_FixedPoint__m_toFixed_1__pD__xfloat = (jp_this, jp_p_val) => {
   let this = ref(jp_this)
   let p_val = ref(jp_p_val)
   let l_val = ref(0.0)

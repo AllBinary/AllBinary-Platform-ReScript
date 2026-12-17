@@ -80,11 +80,11 @@ and c_SimpleGeographicMap__init_6 = (jp_this, jp_p_id, jp_p_name, jp_p_cellTypeI
     ignore(c_SimpleGeographicMap__uset_name(this.contents, l_name.contents))
     ignore(c_SimpleGeographicMap__uset_cellTypeIdToGeographicMapCellType(this.contents, l_cellTypeIdToGeographicMapCellType.contents))
     ignore(c_SimpleGeographicMap__uset_tiledLayer(this.contents, l_tiledLayer.contents))
-    ignore(jm_setBackgroundBasicColor_1__hO(this.contents, l_backgroundBasicColor.contents))
+    ignore(jm_setBackgroundBasicColor_1__hO__xBasicColor(this.contents, l_backgroundBasicColor.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setForegroundBasicColor_1__hO(this.contents, l_foregroundBasicColor.contents))
+    ignore(jm_setForegroundBasicColor_1__hO__xBasicColor(this.contents, l_foregroundBasicColor.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -129,7 +129,7 @@ and c_SimpleGeographicMap__m_getAllBinaryTiledLayer_0 = (jp_this) => {
   let this = ref(jp_this)
     c_SimpleGeographicMap__uget_tiledLayer(this.contents)
 }
-and c_SimpleGeographicMap__m_getCellTypeAt_1__pO = (jp_this, jp_p_cellPosition) => {
+and c_SimpleGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition = (jp_this, jp_p_cellPosition) => {
   let this = ref(jp_this)
   let p_cellPosition = ref(jp_p_cellPosition)
   let l_cellPosition = ref(0.0)
@@ -172,7 +172,7 @@ and c_SimpleGeographicMap__m_getForegroundBasicColor_0 = (jp_this) => {
   let this = ref(jp_this)
     c_SimpleGeographicMap__uget_foregroundBasicColor(this.contents)
 }
-and c_SimpleGeographicMap__m_setForegroundBasicColor_1__pO = (jp_this, jp_p_foregroundBasicColor) => {
+and c_SimpleGeographicMap__m_setForegroundBasicColor_1__pO__xBasicColor = (jp_this, jp_p_foregroundBasicColor) => {
   let this = ref(jp_this)
   let p_foregroundBasicColor = ref(jp_p_foregroundBasicColor)
   let l_foregroundBasicColor = ref(0.0)
@@ -184,7 +184,7 @@ and c_SimpleGeographicMap__m_getBackgroundBasicColor_0 = (jp_this) => {
   let this = ref(jp_this)
     c_SimpleGeographicMap__uget_backgroundBasicColor(this.contents)
 }
-and c_SimpleGeographicMap__m_setBackgroundBasicColor_1__pO = (jp_this, jp_p_backgroundBasicColor) => {
+and c_SimpleGeographicMap__m_setBackgroundBasicColor_1__pO__xBasicColor = (jp_this, jp_p_backgroundBasicColor) => {
   let this = ref(jp_this)
   let p_backgroundBasicColor = ref(jp_p_backgroundBasicColor)
   let l_backgroundBasicColor = ref(0.0)

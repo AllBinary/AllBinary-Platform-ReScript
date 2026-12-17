@@ -71,7 +71,7 @@ and c_FullScreenUtil__s_getInstance_0 = () => {
     ignore(c_FullScreenUtil__clinit())
     c_FullScreenUtil__sget_instance()
 }
-and c_FullScreenUtil__m_initOnRun_2__pOO = (jp_this, jp_p_fullScreenInterface, jp_p_commandListener) => {
+and c_FullScreenUtil__m_initOnRun_2__pOO__xCanvas_CommandListener = (jp_this, jp_p_fullScreenInterface, jp_p_commandListener) => {
   let this = ref(jp_this)
   let p_fullScreenInterface = ref(jp_p_fullScreenInterface)
   let p_commandListener = ref(jp_p_commandListener)
@@ -81,7 +81,7 @@ and c_FullScreenUtil__m_initOnRun_2__pOO = (jp_this, jp_p_fullScreenInterface, j
     l_fullScreenInterface := p_fullScreenInterface.contents
     l_commandListener := p_commandListener.contents
     if (l_commandListener.contents != 0.0) {
-      ignore(jm_init_1__hO(this.contents, l_fullScreenInterface.contents))
+      ignore(jm_init_1__hO__xCanvas(this.contents, l_fullScreenInterface.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -91,7 +91,7 @@ and c_FullScreenUtil__m_initOnRun_2__pOO = (jp_this, jp_p_fullScreenInterface, j
   | JReturn(jrv) => jrv
   }
 }
-and c_FullScreenUtil__m_init_1__pO = (jp_this, jp_p_fullScreenInterface) => {
+and c_FullScreenUtil__m_init_1__pO__xCanvas = (jp_this, jp_p_fullScreenInterface) => {
   let this = ref(jp_this)
   let p_fullScreenInterface = ref(jp_p_fullScreenInterface)
   let l_fullScreenInterface = ref(0.0)
@@ -123,7 +123,7 @@ and c_FullScreenUtil__m_isScreenChange_1__pZ = (jp_this, jp_p_isFullScreen) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_FullScreenUtil__m_isScreenChangeCanvas_1__pO = (jp_this, jp_p_fullScreenInterface) => {
+and c_FullScreenUtil__m_isScreenChangeCanvas_1__pO__xCanvas = (jp_this, jp_p_fullScreenInterface) => {
   let this = ref(jp_this)
   let p_fullScreenInterface = ref(jp_p_fullScreenInterface)
   let l_fullScreenInterface = ref(0.0)

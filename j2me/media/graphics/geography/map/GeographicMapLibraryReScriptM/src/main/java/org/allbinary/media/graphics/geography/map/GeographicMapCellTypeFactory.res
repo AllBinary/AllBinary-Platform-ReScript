@@ -131,7 +131,7 @@ and c_GeographicMapCellTypeFactory__m_getEmptyType_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GeographicMapCellTypeFactory__m_isPath_1__pO = (jp_this, jp_p_cellType) => {
+and c_GeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType = (jp_this, jp_p_cellType) => {
   let this = ref(jp_this)
   let p_cellType = ref(jp_p_cellType)
   let l_cellType = ref(0.0)

@@ -101,11 +101,11 @@ and c_BuildingScrollTouchButtonsBuilder__m_getList_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_add_1__hO(l_list.contents, l_LEFT.contents))
+          ignore(jm_add_1__hO__xTouchButton(l_list.contents, l_LEFT.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_add_1__hO(l_list.contents, l_RIGHT.contents))
+          ignore(jm_add_1__hO__xTouchButton(l_list.contents, l_RIGHT.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

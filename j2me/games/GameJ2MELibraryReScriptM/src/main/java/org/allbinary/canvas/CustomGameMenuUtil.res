@@ -66,7 +66,7 @@ and c_CustomGameMenuUtil__s_add_1__pO = (jp_p_canvas) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    if (c_AppletUtil__s_isAppletLoader_1__hO(l_canvas.contents) != 0.0) {
+    if (c_AppletUtil__s_isAppletLoader_1__hO__xMyCanvas(l_canvas.contents) != 0.0) {
       ()
     } else if (c_J2MEUtil__s_isHTML_0() != 0.0) {
       ()

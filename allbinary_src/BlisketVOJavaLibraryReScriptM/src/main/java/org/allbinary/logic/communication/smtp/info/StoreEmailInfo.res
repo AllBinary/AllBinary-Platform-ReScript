@@ -106,7 +106,7 @@ and c_StoreEmailInfo__m_init_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setEmailServerConfigurationInterface_1__hO(this.contents, l_emailServerConfigurationInterface.contents))
+    ignore(jm_setEmailServerConfigurationInterface_1__hO__xEmailServerConfigurationInterface(this.contents, l_emailServerConfigurationInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

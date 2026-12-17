@@ -80,13 +80,13 @@ and c_SecretComposite__new_3 = (jp_p_secretKey, jp_p_cipher, jp_p_key) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_SecretComposite__m_encrypt_1__pA = (jp_this, jp_p_array) => {
+and c_SecretComposite__m_encrypt_1__pA__xbyteA = (jp_this, jp_p_array) => {
   let this = ref(jp_this)
   let p_array = ref(jp_p_array)
   let l_array = ref(0.0)
   try {
     l_array := p_array.contents
-    l_array := jm_mutilate_1__hA(this.contents, l_array.contents)
+    l_array := jm_mutilate_1__hA__xbyteA(this.contents, l_array.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -94,12 +94,12 @@ and c_SecretComposite__m_encrypt_1__pA = (jp_this, jp_p_array) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    jm_doFinal_1__hA(c_SecretComposite__uget_cipher(this.contents), l_array.contents)
+    jm_doFinal_1__hA__xbyteA(c_SecretComposite__uget_cipher(this.contents), l_array.contents)
   } catch {
   | JReturn(jrv) => jrv
   }
 }
-and c_SecretComposite__m_decrypt_1__pA = (jp_this, jp_p_array) => {
+and c_SecretComposite__m_decrypt_1__pA__xbyteA = (jp_this, jp_p_array) => {
   let this = ref(jp_this)
   let p_array = ref(jp_p_array)
   let l_array = ref(0.0)
@@ -109,12 +109,12 @@ and c_SecretComposite__m_decrypt_1__pA = (jp_this, jp_p_array) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    jm_mutilate_1__hU(this.contents, jm_doFinal_1__hA(c_SecretComposite__uget_cipher(this.contents), l_array.contents))
+    jm_mutilate_1__hU(this.contents, jm_doFinal_1__hA__xbyteA(c_SecretComposite__uget_cipher(this.contents), l_array.contents))
   } catch {
   | JReturn(jrv) => jrv
   }
 }
-and c_SecretComposite__m_mutilate_1__pA = (jp_this, jp_p_array) => {
+and c_SecretComposite__m_mutilate_1__pA__xbyteA = (jp_this, jp_p_array) => {
   let this = ref(jp_this)
   let p_array = ref(jp_p_array)
   let l_array = ref(0.0)
@@ -136,7 +136,7 @@ and c_SecretComposite__m_mutilate_1__pA = (jp_this, jp_p_array) => {
             throw(JBreak)
           }
           if ((l_value.contents < 8.0) && (l_value.contents > 0.0)) {
-            l_array := jm_xorByte_2__hAI(c_SecretComposite__uget_byteUtil(this.contents), l_array.contents, l_value.contents)
+            l_array := jm_xorByte_2__hAI__xbyteA_int(c_SecretComposite__uget_byteUtil(this.contents), l_array.contents, l_value.contents)
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }

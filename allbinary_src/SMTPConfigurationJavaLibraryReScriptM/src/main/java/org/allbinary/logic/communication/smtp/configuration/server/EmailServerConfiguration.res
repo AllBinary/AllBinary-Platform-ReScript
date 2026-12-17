@@ -102,15 +102,15 @@ and c_EmailServerConfiguration__init_1 = (jp_this, jp_p_hashMap) => {
         throw(JReturn(0.0))
       }
     }
-    ignore(jm_setAccountName_1__hO(this.contents, jm_get_1__hS(l_hashMap.contents, c_EmailServerConfigurationData__sget_ACCOUNT())))
+    ignore(jm_setAccountName_1__hO__xString(this.contents, jm_get_1__hS(l_hashMap.contents, c_EmailServerConfigurationData__sget_ACCOUNT())))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setPassword_1__hO(this.contents, jm_get_1__hS(l_hashMap.contents, c_EmailServerConfigurationData__sget_PASSWORD())))
+    ignore(jm_setPassword_1__hO__xString(this.contents, jm_get_1__hS(l_hashMap.contents, c_EmailServerConfigurationData__sget_PASSWORD())))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setSmtpServer_1__hO(this.contents, jm_get_1__hS(l_hashMap.contents, c_EmailServerConfigurationData__sget_SERVER())))
+    ignore(jm_setSmtpServer_1__hO__xString(this.contents, jm_get_1__hS(l_hashMap.contents, c_EmailServerConfigurationData__sget_SERVER())))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

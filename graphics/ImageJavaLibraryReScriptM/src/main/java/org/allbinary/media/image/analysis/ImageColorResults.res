@@ -38,7 +38,7 @@ and c_ImageColorResults__init_0 = (jp_this) => {
       throw(JReturn(0.0))
     }
     ignore(c_ImageColorResults__initFields(this.contents))
-    ignore(jm_setColorRange_1__hO(this.contents, c_ColorRange__new_0()))
+    ignore(jm_setColorRange_1__hO__xColorRange(this.contents, c_ColorRange__new_0()))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -66,7 +66,7 @@ and c_ImageColorResults__init_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setColorAverage_1__hO(this.contents, c_ColorAverage__new_0()))
+    ignore(jm_setColorAverage_1__hO__xColorAverage(this.contents, c_ColorAverage__new_0()))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -93,7 +93,7 @@ and c_ImageColorResults__m_getColorRange_0 = (jp_this) => {
   let this = ref(jp_this)
     c_ImageColorResults__uget_colorRange(this.contents)
 }
-and c_ImageColorResults__m_setColorRange_1__pO = (jp_this, jp_p_colorRange) => {
+and c_ImageColorResults__m_setColorRange_1__pO__xColorRange = (jp_this, jp_p_colorRange) => {
   let this = ref(jp_this)
   let p_colorRange = ref(jp_p_colorRange)
   let l_colorRange = ref(0.0)
@@ -105,7 +105,7 @@ and c_ImageColorResults__m_getColorAverage_0 = (jp_this) => {
   let this = ref(jp_this)
     c_ImageColorResults__uget_colorAverage(this.contents)
 }
-and c_ImageColorResults__m_setColorAverage_1__pO = (jp_this, jp_p_colorAverage) => {
+and c_ImageColorResults__m_setColorAverage_1__pO__xColorAverage = (jp_this, jp_p_colorAverage) => {
   let this = ref(jp_this)
   let p_colorAverage = ref(jp_p_colorAverage)
   let l_colorAverage = ref(0.0)

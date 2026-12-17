@@ -71,12 +71,12 @@ and c_MidletExitProcessorFactory__s_getInstance_0 = () => {
     ignore(c_MidletExitProcessorFactory__clinit())
     c_MidletExitProcessorFactory__sget_instance()
 }
-and c_MidletExitProcessorFactory__m_getExitInstance_1__pO = (jp_this, jp_p_midlet) => {
+and c_MidletExitProcessorFactory__m_getExitInstance_1__pO__xMIDlet = (jp_this, jp_p_midlet) => {
   let this = ref(jp_this)
   let p_midlet = ref(jp_p_midlet)
   let l_midlet = ref(0.0)
     l_midlet := p_midlet.contents
-    if ((c_AppletUtil__s_isAppletLoader_1__hO(l_midlet.contents) != 0.0) || (c_J2MEUtil__s_isJ2ME_0() != 0.0)) {
+    if ((c_AppletUtil__s_isAppletLoader_1__hO__xMIDlet(l_midlet.contents) != 0.0) || (c_J2MEUtil__s_isJ2ME_0() != 0.0)) {
       c_Processor__s_getInstance_0()
     } else {
       c_MidletExitProcessor__new_1(l_midlet.contents)

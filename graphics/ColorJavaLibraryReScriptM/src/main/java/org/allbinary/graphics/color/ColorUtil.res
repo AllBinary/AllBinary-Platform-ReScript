@@ -71,7 +71,7 @@ and c_ColorUtil__s_getInstance_0 = () => {
     ignore(c_ColorUtil__clinit())
     c_ColorUtil__sget_instance()
 }
-and c_ColorUtil__m_isGreyishOrWhiteLike_1__pO = (jp_this, jp_p_color) => {
+and c_ColorUtil__m_isGreyishOrWhiteLike_1__pO__xColor = (jp_this, jp_p_color) => {
   let this = ref(jp_this)
   let p_color = ref(jp_p_color)
   let l_color = ref(0.0)
@@ -82,7 +82,7 @@ and c_ColorUtil__m_isGreyishOrWhiteLike_1__pO = (jp_this, jp_p_color) => {
       1.0
     }
 }
-and c_ColorUtil__m_isDark_1__pO = (jp_this, jp_p_color) => {
+and c_ColorUtil__m_isDark_1__pO__xColor = (jp_this, jp_p_color) => {
   let this = ref(jp_this)
   let p_color = ref(jp_p_color)
   let l_color = ref(0.0)

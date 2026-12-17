@@ -116,7 +116,7 @@ and c_HighScoreNamePersistanceSingleton__m_clear_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO = (jp_this, jp_p_abeClientInformation, jp_p_gameInfo) => {
+and c_HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO__xAbeClientInformationInterface_GameInfo = (jp_this, jp_p_abeClientInformation, jp_p_gameInfo) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let p_gameInfo = ref(jp_p_gameInfo)
@@ -145,7 +145,7 @@ and c_HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO = (jp_this, jp_p_abe
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_delete_3__hOOI(this.contents, l_abeClientInformation.contents, l_gameInfo.contents, jm_intValue_0(l_integer.contents)))
+          ignore(jm_delete_3__hOOI__xAbeClientInformationInterface_GameInfo_int(this.contents, l_abeClientInformation.contents, l_gameInfo.contents, jm_intValue_0(l_integer.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -169,14 +169,14 @@ and c_HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO = (jp_this, jp_p_abe
   | JReturn(jrv) => jrv
   }
 }
-and c_HighScoreNamePersistanceSingleton__m_getRecordId_1__pO = (jp_this, jp_p_abeClientInformation) => {
+and c_HighScoreNamePersistanceSingleton__m_getRecordId_1__pO__xAbeClientInformationInterface = (jp_this, jp_p_abeClientInformation) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let l_abeClientInformation = ref(0.0)
     l_abeClientInformation := p_abeClientInformation.contents
-    jm_getRecordId_2__hOS(c_HighScoreNamePersistanceSingleton__uget_platformRecordIdUtil(this.contents), l_abeClientInformation.contents, c_HighScoreNamePersistanceSingleton__uget_RECORD_ID(this.contents))
+    jm_getRecordId_2__hOS__xAbeClientInformationInterface_String(c_HighScoreNamePersistanceSingleton__uget_platformRecordIdUtil(this.contents), l_abeClientInformation.contents, c_HighScoreNamePersistanceSingleton__uget_RECORD_ID(this.contents))
 }
-and c_HighScoreNamePersistanceSingleton__m_delete_3__pOOI = (jp_this, jp_p_abeClientInformation, jp_p_gameInfo, jp_p_deleteId) => {
+and c_HighScoreNamePersistanceSingleton__m_delete_3__pOOI__xAbeClientInformationInterface_GameInfo_int = (jp_this, jp_p_abeClientInformation, jp_p_gameInfo, jp_p_deleteId) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let p_gameInfo = ref(jp_p_gameInfo)
@@ -195,7 +195,7 @@ and c_HighScoreNamePersistanceSingleton__m_delete_3__pOOI = (jp_this, jp_p_abeCl
     ignore(jm_putF_3__hSOS(c_HighScoreNamePersistanceSingleton__uget_logUtil(this.contents), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(c_StringMaker__new_0(), jr_str(jr_lit("jls_6385df43bc4b0c73"))), l_deleteId.contents)), this.contents, jgetf_delete(c_HighScoreNamePersistanceSingleton__uget_commonStrings(this.contents))))
     try {
       while !((jexc.contents != 0.0)) {
-          l_recordStore := c_RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(this.contents, l_abeClientInformation.contents), 1.0)
+          l_recordStore := c_RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this.contents, l_abeClientInformation.contents), 1.0)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -244,7 +244,7 @@ and c_HighScoreNamePersistanceSingleton__m_getIds_0 = (jp_this) => {
   let this = ref(jp_this)
     c_HighScoreNamePersistanceSingleton__uget_nameBasicArrayList(this.contents)
 }
-and c_HighScoreNamePersistanceSingleton__m_load_2__pOO = (jp_this, jp_p_abeClientInformation, jp_p_gameInfo) => {
+and c_HighScoreNamePersistanceSingleton__m_load_2__pOO__xAbeClientInformationInterface_GameInfo = (jp_this, jp_p_abeClientInformation, jp_p_gameInfo) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let p_gameInfo = ref(jp_p_gameInfo)
@@ -268,7 +268,7 @@ and c_HighScoreNamePersistanceSingleton__m_load_2__pOO = (jp_this, jp_p_abeClien
       while true {
           if (c_HighScoreNamePersistanceSingleton__uget_name(this.contents) == jgetf_EMPTY_STRING(c_StringUtil__s_getInstance_0())) {
             l_LOADING_ID := jr_str(jr_lit("jls_4d41178d8c7b5adc"))
-            l_recordStore := c_RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(this.contents, l_abeClientInformation.contents), 1.0)
+            l_recordStore := c_RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this.contents, l_abeClientInformation.contents), 1.0)
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -293,7 +293,7 @@ and c_HighScoreNamePersistanceSingleton__m_load_2__pOO = (jp_this, jp_p_abeClien
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
-                  l_recordAsBytes := jm_getRecord_2__hOI(c_HighScoreNamePersistanceSingleton__uget_tsUtil(this.contents), l_recordStore.contents, l_id.contents)
+                  l_recordAsBytes := jm_getRecord_2__hOI__xRecordStore_int(c_HighScoreNamePersistanceSingleton__uget_tsUtil(this.contents), l_recordStore.contents, l_id.contents)
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
@@ -338,7 +338,7 @@ and c_HighScoreNamePersistanceSingleton__m_load_2__pOO = (jp_this, jp_p_abeClien
     if ((jexc.contents != 0.0) && ((jr_catch(jcid_Exception)) != 0.0)) {
       l_e := jexc.contents
       jexc := 0.0
-      ignore(jm_save_3__hOOS(this.contents, l_abeClientInformation.contents, l_gameInfo.contents, c_HighScoreNamePersistanceSingleton__uget_name(this.contents)))
+      ignore(jm_save_3__hOOS__xAbeClientInformationInterface_GameInfo_String(this.contents, l_abeClientInformation.contents, l_gameInfo.contents, c_HighScoreNamePersistanceSingleton__uget_name(this.contents)))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -388,7 +388,7 @@ and c_HighScoreNamePersistanceSingleton__m_load_2__pOO = (jp_this, jp_p_abeClien
   | JReturn(jrv) => jrv
   }
 }
-and c_HighScoreNamePersistanceSingleton__m_save_3__pOOS = (jp_this, jp_p_abeClientInformation, jp_p_gameInfo, jp_p_name) => {
+and c_HighScoreNamePersistanceSingleton__m_save_3__pOOS__xAbeClientInformationInterface_GameInfo_String = (jp_this, jp_p_abeClientInformation, jp_p_gameInfo, jp_p_name) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let p_gameInfo = ref(jp_p_gameInfo)
@@ -410,7 +410,7 @@ and c_HighScoreNamePersistanceSingleton__m_save_3__pOOS = (jp_this, jp_p_abeClie
     ignore(jm_putF_3__hSOS(c_HighScoreNamePersistanceSingleton__uget_logUtil(this.contents), jm_toString_0(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jr_str(jr_lit("jls_efc14d861a9870f1"))), l_name.contents)), this.contents, jgetf_SAVE(c_HighScoreNamePersistanceSingleton__uget_commonStrings(this.contents))))
     try {
       while !((jexc.contents != 0.0)) {
-          l_recordStore := c_RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(this.contents, l_abeClientInformation.contents), 1.0)
+          l_recordStore := c_RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this.contents, l_abeClientInformation.contents), 1.0)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -430,7 +430,7 @@ and c_HighScoreNamePersistanceSingleton__m_save_3__pOOS = (jp_this, jp_p_abeClie
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_addRecord_3__hAII(l_recordStore.contents, l_savedGameBytes.contents, 0.0, jr_alen(l_savedGameBytes.contents)))
+          ignore(jm_addRecord_3__hAII__xbyteA_int_int(l_recordStore.contents, l_savedGameBytes.contents, 0.0, jr_alen(l_savedGameBytes.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

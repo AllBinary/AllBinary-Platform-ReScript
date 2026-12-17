@@ -86,7 +86,7 @@ and c_InputAutomationTypeDefaultComboBoxModelFactory__s_getInstance_0 = () => {
     jfirst_N67200 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
-          ignore(jm_addElement_1__hO(l_defaultComboBoxModel.contents, jr_aget(l_nameArray.contents, l_index.contents)))
+          ignore(jm_addElement_1__hO__xString(l_defaultComboBoxModel.contents, jr_aget(l_nameArray.contents, l_index.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

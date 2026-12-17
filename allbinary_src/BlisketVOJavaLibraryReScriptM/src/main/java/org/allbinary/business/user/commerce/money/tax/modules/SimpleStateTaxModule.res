@@ -81,7 +81,7 @@ and c_SimpleStateTaxModule__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_SimpleStateTaxModule__m_getTaxRate_2__pOO = (jp_this, jp_p_streetAddress, jp_p_storeFrontInterface) => {
+and c_SimpleStateTaxModule__m_getTaxRate_2__pOO__xStreetAddress_StoreFrontInterface = (jp_this, jp_p_streetAddress, jp_p_storeFrontInterface) => {
   let this = ref(jp_this)
   let p_streetAddress = ref(jp_p_streetAddress)
   let p_storeFrontInterface = ref(jp_p_storeFrontInterface)
@@ -93,7 +93,7 @@ and c_SimpleStateTaxModule__m_getTaxRate_2__pOO = (jp_this, jp_p_streetAddress, 
   let l_country = ref(0.0)
   let l_nodeList = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N72908 = ref(0.0)
+  let jfirst_N74036 = ref(0.0)
   let l_node = ref(0.0)
   let l_taxNodeChildren = ref(0.0)
   let l_streetAddressNode = ref(0.0)
@@ -111,7 +111,7 @@ and c_SimpleStateTaxModule__m_getTaxRate_2__pOO = (jp_this, jp_p_streetAddress, 
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_data := jm_get_1__hO(c_CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(c_TransformInfoObjectConfigData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(c_TransformInfoObjectConfigData__s_getInstance_0())), l_fileAbPath.contents)
+    l_data := jm_get_1__hO__xAbPath(c_CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(c_TransformInfoObjectConfigData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(c_TransformInfoObjectConfigData__s_getInstance_0())), l_fileAbPath.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -142,11 +142,11 @@ and c_SimpleStateTaxModule__m_getTaxRate_2__pOO = (jp_this, jp_p_streetAddress, 
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N72908 := 1.0
-    if !((jfirst_N72908.contents != 0.0)) {
+    jfirst_N74036 := 1.0
+    if !((jfirst_N74036.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N72908 := 0.0
+    jfirst_N74036 := 0.0
     try {
       while !(!((l_index.contents < jm_getLength_0(l_nodeList.contents)))) {
           l_node := jm_item_1__hI(l_nodeList.contents, l_index.contents)
@@ -157,7 +157,7 @@ and c_SimpleStateTaxModule__m_getTaxRate_2__pOO = (jp_this, jp_p_streetAddress, 
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_streetAddressNode := c_DomSearchHelper__s_getNode_2__hSO(c_StreetAddressData__sget_NAME(), l_taxNodeChildren.contents)
+          l_streetAddressNode := c_DomSearchHelper__s_getNode_2__hSO__xString_NodeList(c_StreetAddressData__sget_NAME(), l_taxNodeChildren.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -171,11 +171,11 @@ and c_SimpleStateTaxModule__m_getTaxRate_2__pOO = (jp_this, jp_p_streetAddress, 
           }
           if (((jnot(jm_isEmpty_1__hS(l_stringValidationUtil.contents, l_country.contents)) != 0.0) && (jnot(jm_isEmpty_1__hS(l_stringValidationUtil.contents, jm_getCountry_0(l_taxableStreetAddress.contents))) != 0.0)) && (jm_compareTo_1__hS(l_country.contents, jm_getCountry_0(l_taxableStreetAddress.contents)) == 0.0)) {
             if (((l_state.contents != 0.0) && (jm_getState_0(l_taxableStreetAddress.contents) != 0.0)) && (jm_compareTo_1__hS(l_state.contents, jm_getState_0(l_taxableStreetAddress.contents)) == 0.0)) {
-              l_rateNode := c_DomSearchHelper__s_getNode_2__hSO(c_TaxData__sget_RATE(), l_taxNodeChildren.contents)
+              l_rateNode := c_DomSearchHelper__s_getNode_2__hSO__xString_NodeList(c_TaxData__sget_RATE(), l_taxNodeChildren.contents)
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
-              l_taxRate := c_DomNodeHelper__s_getTextNodeValue_1__hO(l_rateNode.contents)
+              l_taxRate := c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_rateNode.contents)
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
@@ -186,10 +186,10 @@ and c_SimpleStateTaxModule__m_getTaxRate_2__pOO = (jp_this, jp_p_streetAddress, 
               throw(JReturn(l_taxRateFloat.contents))
             }
           }
-        if !((jfirst_N72908.contents != 0.0)) {
+        if !((jfirst_N74036.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N72908 := 0.0
+        jfirst_N74036 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -202,7 +202,7 @@ and c_SimpleStateTaxModule__m_getTaxRate_2__pOO = (jp_this, jp_p_streetAddress, 
   | JReturn(jrv) => jrv
   }
 }
-and c_SimpleStateTaxModule__m_isValid_2__pOO = (jp_this, jp_p_streetAddress, jp_p_storeFrontInterface) => {
+and c_SimpleStateTaxModule__m_isValid_2__pOO__xStreetAddress_StoreFrontInterface = (jp_this, jp_p_streetAddress, jp_p_storeFrontInterface) => {
   let this = ref(jp_this)
   let p_streetAddress = ref(jp_p_streetAddress)
   let p_storeFrontInterface = ref(jp_p_storeFrontInterface)
@@ -214,7 +214,7 @@ and c_SimpleStateTaxModule__m_isValid_2__pOO = (jp_this, jp_p_streetAddress, jp_
   let l_rootNode = ref(0.0)
   let l_nodeList = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N74525 = ref(0.0)
+  let jfirst_N75653 = ref(0.0)
   let l_node = ref(0.0)
   let l_taxNodeChildren = ref(0.0)
   let l_streetAddressNode = ref(0.0)
@@ -231,7 +231,7 @@ and c_SimpleStateTaxModule__m_isValid_2__pOO = (jp_this, jp_p_streetAddress, jp_
     l_fileAbPath := c_AbPath__new_2(jr_concat(jr_concat(jr_concat(c_URLGLOBALS__s_getMainPath_0(), jgetf_XSLPATH(c_FREEBLISKET_PATH_GLOBALS__s_getInstance_0())), jm_getName_0(c_SimpleStateTaxModule__uget_storeFrontInterface(this.contents))), c_SimpleStateTaxModule__uget_STATETAXPATH(this.contents)), c_SimpleStateTaxModule__uget_STATETAXFILE(this.contents))
     try {
       while !((jexc.contents != 0.0)) {
-          l_data := jm_get_1__hO(c_CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(c_TransformInfoObjectConfigData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(c_TransformInfoObjectConfigData__s_getInstance_0())), l_fileAbPath.contents)
+          l_data := jm_get_1__hO__xAbPath(c_CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(c_TransformInfoObjectConfigData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(c_TransformInfoObjectConfigData__s_getInstance_0())), l_fileAbPath.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -258,11 +258,11 @@ and c_SimpleStateTaxModule__m_isValid_2__pOO = (jp_this, jp_p_streetAddress, jp_
             throw(JBreak)
           }
           l_index := 0.0
-          jfirst_N74525 := 1.0
-          if !((jfirst_N74525.contents != 0.0)) {
+          jfirst_N75653 := 1.0
+          if !((jfirst_N75653.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N74525 := 0.0
+          jfirst_N75653 := 0.0
           try {
             while !(!((l_index.contents < jm_getLength_0(l_nodeList.contents)))) {
                 l_node := jm_item_1__hI(l_nodeList.contents, l_index.contents)
@@ -273,7 +273,7 @@ and c_SimpleStateTaxModule__m_isValid_2__pOO = (jp_this, jp_p_streetAddress, jp_
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                l_streetAddressNode := c_DomSearchHelper__s_getNode_2__hSO(c_StreetAddressData__sget_NAME(), l_taxNodeChildren.contents)
+                l_streetAddressNode := c_DomSearchHelper__s_getNode_2__hSO__xString_NodeList(c_StreetAddressData__sget_NAME(), l_taxNodeChildren.contents)
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
@@ -331,10 +331,10 @@ and c_SimpleStateTaxModule__m_isValid_2__pOO = (jp_this, jp_p_streetAddress, jp_
                     throw(JReturn(1.0))
                   }
                 }
-              if !((jfirst_N74525.contents != 0.0)) {
+              if !((jfirst_N75653.contents != 0.0)) {
                 l_index := ji((l_index.contents +. 1.0))
               }
-              jfirst_N74525 := 0.0
+              jfirst_N75653 := 0.0
             }
           } catch {
           | JBreak => ()

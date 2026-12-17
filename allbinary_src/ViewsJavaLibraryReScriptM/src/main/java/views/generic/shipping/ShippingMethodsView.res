@@ -77,7 +77,7 @@ and c_ShippingMethodsView__new_1 = (jp_p_transformInfoInterface) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ShippingMethodsView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_ShippingMethodsView__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -89,7 +89,7 @@ and c_ShippingMethodsView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
   let l_shippingVector = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N73750 = ref(0.0)
+  let jfirst_N74878 = ref(0.0)
   let l_shippingMethodNode = ref(0.0)
   let l_shipping = ref(0.0)
   let l_shippingView = ref(0.0)
@@ -129,11 +129,11 @@ and c_ShippingMethodsView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
             throw(JBreak)
           }
           l_index := 0.0
-          jfirst_N73750 := 1.0
-          if !((jfirst_N73750.contents != 0.0)) {
+          jfirst_N74878 := 1.0
+          if !((jfirst_N74878.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N73750 := 0.0
+          jfirst_N74878 := 0.0
           try {
             while !(!((l_index.contents < l_size.contents))) {
                 l_shippingMethodNode := jm_createElement_1__hS(l_document.contents, c_ShippingMethodsData__sget_SHIPPINGMETHODORDERSUMMARY())
@@ -145,11 +145,11 @@ and c_ShippingMethodsView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
                   throw(JBreak)
                 }
                 l_shippingView := l_shipping.contents
-                ignore(jm_appendChild_1__hU(l_shippingMethodNode.contents, jm_toXmlNode_1__hO(l_shippingView.contents, l_document.contents)))
+                ignore(jm_appendChild_1__hU(l_shippingMethodNode.contents, jm_toXmlNode_1__hO__xDocument(l_shippingView.contents, l_document.contents)))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                l_shippingCost := jm_getCost_1__hO(l_shipping.contents, l_order.contents)
+                l_shippingCost := jm_getCost_1__hO__xOrderInterface(l_shipping.contents, l_order.contents)
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
@@ -157,7 +157,7 @@ and c_ShippingMethodsView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                l_taxRate := jm_getTaxRate_2__hOO(jm_getInstance_2__hUO(c_TaxFactory__s_getInstance_0(), c_ShippingMethodsView__uget_abeClientInformation(this.contents), c_ShippingMethodsView__uget_storeFrontInterface(this.contents)), l_streetAddress.contents, c_ShippingMethodsView__uget_storeFrontInterface(this.contents))
+                l_taxRate := jm_getTaxRate_2__hOO__xStreetAddress_StoreFrontInterface(jm_getInstance_2__hUO(c_TaxFactory__s_getInstance_0(), c_ShippingMethodsView__uget_abeClientInformation(this.contents), c_ShippingMethodsView__uget_storeFrontInterface(this.contents)), l_streetAddress.contents, c_ShippingMethodsView__uget_storeFrontInterface(this.contents))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
@@ -181,7 +181,7 @@ and c_ShippingMethodsView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                ignore(jm_multiply_1__hO(l_tax.contents, l_taxRate.contents))
+                ignore(jm_multiply_1__hO__xFloat(l_tax.contents, l_taxRate.contents))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
@@ -189,15 +189,15 @@ and c_ShippingMethodsView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                ignore(jm_appendChild_1__hU(l_shippingMethodNode.contents, c_ModDomHelper__s_createNameValueNodes_3__hOSS(l_document.contents, c_ShippingMethodsData__sget_SHIPPINGCOST(), jm_toString_0(l_shippingCost.contents))))
+                ignore(jm_appendChild_1__hU(l_shippingMethodNode.contents, c_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document.contents, c_ShippingMethodsData__sget_SHIPPINGCOST(), jm_toString_0(l_shippingCost.contents))))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                ignore(jm_appendChild_1__hU(l_shippingMethodNode.contents, c_ModDomHelper__s_createNameValueNodes_3__hOSS(l_document.contents, c_ShippingMethodsData__sget_TAXRATE(), jm_toString_0(l_taxRate.contents))))
+                ignore(jm_appendChild_1__hU(l_shippingMethodNode.contents, c_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document.contents, c_ShippingMethodsData__sget_TAXRATE(), jm_toString_0(l_taxRate.contents))))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                ignore(jm_appendChild_1__hU(l_shippingMethodNode.contents, c_ModDomHelper__s_createNameValueNodes_3__hOSS(l_document.contents, c_ShippingMethodsData__sget_SUBTOTAL(), jm_toString_0(l_subTotal.contents))))
+                ignore(jm_appendChild_1__hU(l_shippingMethodNode.contents, c_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document.contents, c_ShippingMethodsData__sget_SUBTOTAL(), jm_toString_0(l_subTotal.contents))))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
@@ -205,22 +205,22 @@ and c_ShippingMethodsView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                ignore(jm_appendChild_1__hU(l_shippingMethodNode.contents, c_ModDomHelper__s_createNameValueNodes_3__hOSS(l_document.contents, c_ShippingMethodsData__sget_TOTAL(), jm_toString_0(l_total.contents))))
+                ignore(jm_appendChild_1__hU(l_shippingMethodNode.contents, c_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document.contents, c_ShippingMethodsData__sget_TOTAL(), jm_toString_0(l_total.contents))))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                ignore(jm_appendChild_1__hU(l_shippingMethodNode.contents, c_ModDomHelper__s_createNameValueNodes_3__hOSS(l_document.contents, jgetf_DEFAULT(c_EntryData__s_getInstance_0()), jm_getName_0(jm_getDefault_0(c_ShippingMethodsView__uget_shippingMethods(this.contents))))))
+                ignore(jm_appendChild_1__hU(l_shippingMethodNode.contents, c_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document.contents, jgetf_DEFAULT(c_EntryData__s_getInstance_0()), jm_getName_0(jm_getDefault_0(c_ShippingMethodsView__uget_shippingMethods(this.contents))))))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                ignore(jm_appendChild_1__hO(l_shippingMethodsNode.contents, l_shippingMethodNode.contents))
+                ignore(jm_appendChild_1__hO__xNode(l_shippingMethodsNode.contents, l_shippingMethodNode.contents))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-              if !((jfirst_N73750.contents != 0.0)) {
+              if !((jfirst_N74878.contents != 0.0)) {
                 l_index := ji((l_index.contents +. 1.0))
               }
-              jfirst_N73750 := 0.0
+              jfirst_N74878 := 0.0
             }
           } catch {
           | JBreak => ()
@@ -260,7 +260,7 @@ and c_ShippingMethodsView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
 and c_ShippingMethodsView__m_addDomNodeInterfaces_0 = (jp_this) => {
   let this = ref(jp_this)
   try {
-    ignore(jm_addDomNodeInterface_1__hO(this.contents, this.contents))
+    ignore(jm_addDomNodeInterface_1__hO__xDomNodeInterface(this.contents, this.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

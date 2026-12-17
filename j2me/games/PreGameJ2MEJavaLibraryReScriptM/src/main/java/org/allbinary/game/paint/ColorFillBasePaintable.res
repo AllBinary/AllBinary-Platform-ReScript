@@ -49,7 +49,7 @@ and c_ColorFillBasePaintable__init_1 = (jp_this, jp_p_basicColor) => {
       throw(JReturn(0.0))
     }
     ignore(c_ColorFillBasePaintable__initFields(this.contents))
-    ignore(jm_setBasicColorP_1__hO(this.contents, l_basicColor.contents))
+    ignore(jm_setBasicColorP_1__hO__xBasicColor(this.contents, l_basicColor.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -73,7 +73,7 @@ and c_ColorFillBasePaintable__new_1 = (jp_p_basicColor) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ColorFillBasePaintable__m_setBasicColorP_1__pO = (jp_this, jp_p_basicColor) => {
+and c_ColorFillBasePaintable__m_setBasicColorP_1__pO__xBasicColor = (jp_this, jp_p_basicColor) => {
   let this = ref(jp_this)
   let p_basicColor = ref(jp_p_basicColor)
   let l_basicColor = ref(0.0)
@@ -105,7 +105,7 @@ and c_ColorFillBasePaintable__m_setColor_1__pI = (jp_this, jp_p_color) => {
     ignore(c_ColorFillBasePaintable__uset_colorP(this.contents, l_color.contents))
     0.0
 }
-and c_ColorFillBasePaintable__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_ColorFillBasePaintable__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)

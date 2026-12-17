@@ -120,11 +120,11 @@ and c_InputAutomationConfiguration__m_save_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_copy_2__hOO(c_FileUtil__s_getInstance_0(), c_AbPath__new_2(jm_getAbsolutePath_0(l_file.contents), jgetf_EMPTY_STRING(c_StringUtil__s_getInstance_0())), c_AbPath__new_2(jr_concat(jm_getAbsolutePath_0(l_file.contents), jr_str(jr_lit("jls_8c68e144684df0b3"))), jgetf_EMPTY_STRING(c_StringUtil__s_getInstance_0()))))
+    ignore(jm_copy_2__hOO__xAbPath_AbPath(c_FileUtil__s_getInstance_0(), c_AbPath__new_2(jm_getAbsolutePath_0(l_file.contents), jgetf_EMPTY_STRING(c_StringUtil__s_getInstance_0())), c_AbPath__new_2(jr_concat(jm_getAbsolutePath_0(l_file.contents), jr_str(jr_lit("jls_8c68e144684df0b3"))), jgetf_EMPTY_STRING(c_StringUtil__s_getInstance_0()))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_jaxbContext := c_JAXBContext__s_newInstance_1__hU(jr_str(jr_lit("jls_3974a5d0c2d02b73")))
+    l_jaxbContext := c_JAXBContext__s_newInstance_1__hU__xClass(jr_str(jr_lit("jls_3974a5d0c2d02b73")))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -140,7 +140,7 @@ and c_InputAutomationConfiguration__m_save_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_DomDocumentFileHelper__s_save_2__hUO(c_FileWrapperUtil__s_wrapFile_1__hO(l_file.contents), l_document.contents))
+    ignore(c_DomDocumentFileHelper__s_save_2__hUO(c_FileWrapperUtil__s_wrapFile_1__hO__xFile(l_file.contents), l_document.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

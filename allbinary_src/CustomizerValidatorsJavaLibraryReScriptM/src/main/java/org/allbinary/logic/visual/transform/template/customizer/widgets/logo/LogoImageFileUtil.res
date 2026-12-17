@@ -75,7 +75,7 @@ and c_LogoImageFileUtil__new_2 = (jp_p_imageAbPath, jp_p_imageFile) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_LogoImageFileUtil__m_saveFiles_1__pO = (jp_this, jp_p_fileItem) => {
+and c_LogoImageFileUtil__m_saveFiles_1__pO__xFileItem = (jp_this, jp_p_fileItem) => {
   let this = ref(jp_this)
   let p_fileItem = ref(jp_p_fileItem)
   let l_fileItem = ref(0.0)
@@ -102,7 +102,7 @@ and c_LogoImageFileUtil__m_saveFiles_1__pO = (jp_this, jp_p_fileItem) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_write_2__hOO(c_FileUtil__s_getInstance_0(), c_ByteArrayInputStream__new_1(jm_get_0(l_fileItem.contents)), l_originalImageFile.contents))
+    ignore(jm_write_2__hOO__xByteArrayInputStream_AbFile(c_FileUtil__s_getInstance_0(), c_ByteArrayInputStream__new_1(jm_get_0(l_fileItem.contents)), l_originalImageFile.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

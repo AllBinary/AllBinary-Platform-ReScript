@@ -66,7 +66,7 @@ and c_NullServiceReference__m_getPropertyKeys_0 = (jp_this) => {
   let this = ref(jp_this)
     jm_getArrayInstance_0(c_StringUtil__s_getInstance_0())
 }
-and c_NullServiceReference__m_compareTo_1__pO = (jp_this, jp_p_o) => {
+and c_NullServiceReference__m_compareTo_1__pO__xAny = (jp_this, jp_p_o) => {
   let this = ref(jp_this)
   let p_o = ref(jp_p_o)
   let l_o = ref(0.0)

@@ -91,7 +91,7 @@ and c_StringMaker__m_appendchar_1__pC = (jp_this, jp_p_c) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_StringMaker__m_appendCharArray_3__pAII = (jp_this, jp_p_charArray, jp_p_start, jp_p_end) => {
+and c_StringMaker__m_appendCharArray_3__pAII__xcharA_int_int = (jp_this, jp_p_charArray, jp_p_start, jp_p_end) => {
   let this = ref(jp_this)
   let p_charArray = ref(jp_p_charArray)
   let p_start = ref(jp_p_start)

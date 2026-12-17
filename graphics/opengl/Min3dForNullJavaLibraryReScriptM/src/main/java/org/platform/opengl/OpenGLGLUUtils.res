@@ -57,7 +57,7 @@ and c_OpenGLGLUUtils__s_getInstance_0 = () => {
     ignore(c_OpenGLGLUUtils__clinit())
     c_OpenGLGLUUtils__sget_instance()
 }
-and c_OpenGLGLUUtils__m_makeByteBuffer_2__pOZ = (jp_this, jp_p_bmp, jp_p_flip) => {
+and c_OpenGLGLUUtils__m_makeByteBuffer_2__pOZ__xOpenGLBitmap_boolean = (jp_this, jp_p_bmp, jp_p_flip) => {
   let this = ref(jp_this)
   let p_bmp = ref(jp_p_bmp)
   let p_flip = ref(jp_p_flip)
@@ -75,7 +75,7 @@ and c_OpenGLGLUUtils__m_makeByteBuffer_2__pOZ = (jp_this, jp_p_bmp, jp_p_flip) =
   | JReturn(jrv) => jrv
   }
 }
-and c_OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ = (jp_this, jp_p_gl, jp_p_glVersion, jp_p_target, jp_p_level, jp_p_generateMipMap, jp_p_openGLESImage, jp_p_border, jp_p_flip) => {
+and c_OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLESImage_int_boolean = (jp_this, jp_p_gl, jp_p_glVersion, jp_p_target, jp_p_level, jp_p_generateMipMap, jp_p_openGLESImage, jp_p_border, jp_p_flip) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let p_glVersion = ref(jp_p_glVersion)
@@ -111,7 +111,7 @@ and c_OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ = (jp_this, jp_p_gl, jp_p_glVers
   | JReturn(jrv) => jrv
   }
 }
-and c_OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ = (jp_this, jp_p_gl, jp_p_glVersion, jp_p_target, jp_p_level, jp_p_generateMipMap, jp_p_bitmap, jp_p_border, jp_p_flip) => {
+and c_OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLBitmap_int_boolean = (jp_this, jp_p_gl, jp_p_glVersion, jp_p_target, jp_p_level, jp_p_generateMipMap, jp_p_bitmap, jp_p_border, jp_p_flip) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let p_glVersion = ref(jp_p_glVersion)

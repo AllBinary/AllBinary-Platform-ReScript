@@ -103,7 +103,7 @@ and c_TitleView__init_1 = (jp_this, jp_p_node) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_TitleView__uset_title(this.contents, c_DomNodeHelper__s_getTextNodeValue_1__hO(l_valueNode.contents)))
+    ignore(c_TitleView__uset_title(this.contents, c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_valueNode.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -153,7 +153,7 @@ and c_TitleView__init_b_1 = (jp_this, jp_p_hashMap) => {
         throw(JReturn(0.0))
       }
     }
-    ignore(jm_getFormData_1__hO(this.contents, l_hashMap.contents))
+    ignore(jm_getFormData_1__hO__xHashMap(this.contents, l_hashMap.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -181,7 +181,7 @@ and c_TitleView__m_getTitle_0 = (jp_this) => {
   let this = ref(jp_this)
     c_TitleView__uget_title(this.contents)
 }
-and c_TitleView__m_getFormData_1__pO = (jp_this, jp_p_hashMap) => {
+and c_TitleView__m_getFormData_1__pO__xHashMap = (jp_this, jp_p_hashMap) => {
   let this = ref(jp_this)
   let p_hashMap = ref(jp_p_hashMap)
   let l_hashMap = ref(0.0)
@@ -216,7 +216,7 @@ and c_TitleView__m_toHashMap_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_TitleView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_TitleView__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -233,7 +233,7 @@ and c_TitleView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
         throw(JReturn(0.0))
       }
     }
-    c_ModDomHelper__s_createNameValueNodes_3__hOSO(l_document.contents, jgetf_NAME(c_TitleData__s_getInstance_0()), l_hashMap.contents)
+    c_ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document.contents, jgetf_NAME(c_TitleData__s_getInstance_0()), l_hashMap.contents)
   } catch {
   | JReturn(jrv) => jrv
   }

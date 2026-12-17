@@ -115,7 +115,7 @@ and c_ResourceUtil__m_getContext_0 = (jp_this) => {
   let this = ref(jp_this)
     c_ResourceUtil__uget_context(this.contents)
 }
-and c_ResourceUtil__m_setContextFromActivity_1__pO = (jp_this, jp_p_activity) => {
+and c_ResourceUtil__m_setContextFromActivity_1__pO__xActivity = (jp_this, jp_p_activity) => {
   let this = ref(jp_this)
   let p_activity = ref(jp_p_activity)
   let l_activity = ref(0.0)
@@ -123,7 +123,7 @@ and c_ResourceUtil__m_setContextFromActivity_1__pO = (jp_this, jp_p_activity) =>
     ignore(c_ResourceUtil__uset_context(this.contents, l_activity.contents))
     0.0
 }
-and c_ResourceUtil__m_setContext_1__pO = (jp_this, jp_p_aContext) => {
+and c_ResourceUtil__m_setContext_1__pO__xContext = (jp_this, jp_p_aContext) => {
   let this = ref(jp_this)
   let p_aContext = ref(jp_p_aContext)
   let l_aContext = ref(0.0)
@@ -153,7 +153,7 @@ and c_ResourceUtil__m_getResourceId_1__pS = (jp_this, jp_p_resource) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ResourceUtil__m_addResource_2__pSO = (jp_this, jp_p_resource, jp_p_value) => {
+and c_ResourceUtil__m_addResource_2__pSO__xString_Integer = (jp_this, jp_p_resource, jp_p_value) => {
   let this = ref(jp_this)
   let p_resource = ref(jp_p_resource)
   let p_value = ref(jp_p_value)
@@ -167,14 +167,14 @@ and c_ResourceUtil__m_addResource_2__pSO = (jp_this, jp_p_resource, jp_p_value) 
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      if (jm_containsDuplicate_2__hSO(this.contents, l_resource.contents, l_value.contents) != 0.0) {
+      if (jm_containsDuplicate_2__hSO__xString_Integer(this.contents, l_resource.contents, l_value.contents) != 0.0) {
         ignore(c_ForcedLogUtil__s_log_2__hSO(jm_toString_0(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jr_str(jr_lit("jls_14abb34095e2678c"))), l_resource.contents)), this.contents))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
       }
     }
-    ignore(jm_put_2__hSO(c_ResourceUtil__uget_hashMap(this.contents), l_resource.contents, l_value.contents))
+    ignore(jm_put_2__hSO__xString_Integer(c_ResourceUtil__uget_hashMap(this.contents), l_resource.contents, l_value.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -183,7 +183,7 @@ and c_ResourceUtil__m_addResource_2__pSO = (jp_this, jp_p_resource, jp_p_value) 
   | JReturn(jrv) => jrv
   }
 }
-and c_ResourceUtil__m_containsDuplicate_2__pSO = (jp_this, jp_p_resource, jp_p_value) => {
+and c_ResourceUtil__m_containsDuplicate_2__pSO__xString_Integer = (jp_this, jp_p_resource, jp_p_value) => {
   let this = ref(jp_this)
   let p_resource = ref(jp_p_resource)
   let p_value = ref(jp_p_value)
@@ -191,7 +191,7 @@ and c_ResourceUtil__m_containsDuplicate_2__pSO = (jp_this, jp_p_resource, jp_p_v
   let l_value = ref(0.0)
   let l_objectArray = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N72382 = ref(0.0)
+  let jfirst_N73928 = ref(0.0)
   let l_integer = ref(0.0)
   try {
     l_resource := p_resource.contents
@@ -201,11 +201,11 @@ and c_ResourceUtil__m_containsDuplicate_2__pSO = (jp_this, jp_p_resource, jp_p_v
       throw(JReturn(0.0))
     }
     l_index := jr_alen(l_objectArray.contents)
-    jfirst_N72382 := 1.0
-    jfirst_N72382 := 0.0
+    jfirst_N73928 := 1.0
+    jfirst_N73928 := 0.0
     try {
       while !(!((jr_predec(l_index) >= 0.0))) {
-          l_integer := jm_get_1__hO(c_ResourceUtil__uget_hashMap(this.contents), jr_aget(l_objectArray.contents, l_index.contents))
+          l_integer := jm_get_1__hO__xAny(c_ResourceUtil__uget_hashMap(this.contents), jr_aget(l_objectArray.contents, l_index.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -216,7 +216,7 @@ and c_ResourceUtil__m_containsDuplicate_2__pSO = (jp_this, jp_p_resource, jp_p_v
               }
             }
           }
-        jfirst_N72382 := 0.0
+        jfirst_N73928 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -229,7 +229,7 @@ and c_ResourceUtil__m_containsDuplicate_2__pSO = (jp_this, jp_p_resource, jp_p_v
   | JReturn(jrv) => jrv
   }
 }
-and c_ResourceUtil__m_setResources_1__pO = (jp_this, jp_p_resources) => {
+and c_ResourceUtil__m_setResources_1__pO__xResources = (jp_this, jp_p_resources) => {
   let this = ref(jp_this)
   let p_resources = ref(jp_p_resources)
   let l_resources = ref(0.0)

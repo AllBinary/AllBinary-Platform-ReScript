@@ -109,7 +109,7 @@ and c_VelocityWidget__new_4 = (jp_p_powerOfTenVelocity, jp_p_location, jp_p_dire
   | JReturn(jrv) => jrv
   }
 }
-and c_VelocityWidget__m_updateMeasurement_1__pO = (jp_this, jp_p_graphics) => {
+and c_VelocityWidget__m_updateMeasurement_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -124,15 +124,15 @@ and c_VelocityWidget__m_updateMeasurement_1__pO = (jp_this, jp_p_graphics) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_BasicHud__m_updateMeasurement_1__hO(this.contents, l_graphics.contents))
+    ignore(c_BasicHud__m_updateMeasurement_1__hO__xGraphics(this.contents, l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_VelocityWidget__uset_offset(this.contents, ji((c_MyFontProcessor__s_defaultStringWidth_2__hOI(l_font.contents, jm_getMaxDigits_0(c_VelocityWidget__uget_primitiveLongUtil(this.contents))) +. c_MyFontProcessor__s_defaultStringWidth_2__hOI(l_font.contents, 2.0)))))
+    ignore(c_VelocityWidget__uset_offset(this.contents, ji((c_MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font.contents, jm_getMaxDigits_0(c_VelocityWidget__uget_primitiveLongUtil(this.contents))) +. c_MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font.contents, 2.0)))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_VelocityWidget__uset_offset2(this.contents, ji((ji((c_VelocityWidget__uget_offset(this.contents) -. c_MyFontProcessor__s_defaultStringWidth_2__hOI(l_font.contents, c_VelocityWidget__uget_totalDigits(this.contents)))) -. c_MyFontProcessor__s_defaultStringWidth_2__hOI(l_font.contents, 2.0)))))
+    ignore(c_VelocityWidget__uset_offset2(this.contents, ji((ji((c_VelocityWidget__uget_offset(this.contents) -. c_MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font.contents, c_VelocityWidget__uget_totalDigits(this.contents)))) -. c_MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font.contents, 2.0)))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -210,7 +210,7 @@ and c_VelocityWidget__m_reduce_1__pI = (jp_this, jp_p_value) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_VelocityWidget__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_VelocityWidget__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)

@@ -64,7 +64,7 @@ and c_CapturedImageInputOutput__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CapturedImageInputOutput__m_save_1__pO = (jp_this, jp_p_frame) => {
+and c_CapturedImageInputOutput__m_save_1__pO__xLong = (jp_this, jp_p_frame) => {
   let this = ref(jp_this)
   let p_frame = ref(jp_p_frame)
   let l_frame = ref(0.0)
@@ -76,7 +76,7 @@ and c_CapturedImageInputOutput__m_save_1__pO = (jp_this, jp_p_frame) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_capturedBufferedImageCacheable := (jm_get_1__hO((c_CapturedBufferedImagesCacheSingleton__s_getInstance_0()), l_frame.contents))
+    l_capturedBufferedImageCacheable := (jm_get_1__hO__xLong((c_CapturedBufferedImagesCacheSingleton__s_getInstance_0()), l_frame.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -93,7 +93,7 @@ and c_CapturedImageInputOutput__m_save_1__pO = (jp_this, jp_p_frame) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CapturedImageInputOutput__m_save_2__pOO = (jp_this, jp_p_bufferedImage, jp_p_frame) => {
+and c_CapturedImageInputOutput__m_save_2__pOO__xBufferedImage_Long = (jp_this, jp_p_bufferedImage, jp_p_frame) => {
   let this = ref(jp_this)
   let p_bufferedImage = ref(jp_p_bufferedImage)
   let p_frame = ref(jp_p_frame)
@@ -135,7 +135,7 @@ and c_CapturedImageInputOutput__m_save_2__pOO = (jp_this, jp_p_bufferedImage, jp
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_putF_3__hSOS(c_CapturedImageInputOutput__uget_logUtil(this.contents), (jr_concat(jr_concat(jr_str(jr_lit("jls_32a81872b34447d5")), l_filePath.contents), jm_toString_1__hO(l_imageUtil.contents, l_bufferedImage.contents))), this.contents, jgetf_SAVE(l_commonStrings.contents)))
+    ignore(jm_putF_3__hSOS(c_CapturedImageInputOutput__uget_logUtil(this.contents), (jr_concat(jr_concat(jr_str(jr_lit("jls_32a81872b34447d5")), l_filePath.contents), jm_toString_1__hO__xBufferedImage(l_imageUtil.contents, l_bufferedImage.contents))), this.contents, jgetf_SAVE(l_commonStrings.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -143,7 +143,7 @@ and c_CapturedImageInputOutput__m_save_2__pOO = (jp_this, jp_p_bufferedImage, jp
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_saveWithImageIO_2__hSO(l_imagePersistanceUtil.contents, l_filePath.contents, l_bufferedImage.contents))
+    ignore(jm_saveWithImageIO_2__hSO__xString_BufferedImage(l_imagePersistanceUtil.contents, l_filePath.contents, l_bufferedImage.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

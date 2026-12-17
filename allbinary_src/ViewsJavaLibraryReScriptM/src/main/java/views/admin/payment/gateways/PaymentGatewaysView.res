@@ -74,7 +74,7 @@ and c_PaymentGatewaysView__new_2 = (jp_p_transformInfoInterface, jp_p_gatewayVec
   | JReturn(jrv) => jrv
   }
 }
-and c_PaymentGatewaysView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_PaymentGatewaysView__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -82,7 +82,7 @@ and c_PaymentGatewaysView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
   let l_paymentGatewaysNode = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N71319 = ref(0.0)
+  let jfirst_N72447 = ref(0.0)
   let l_paymentType = ref(0.0)
   let l_hashMap = ref(0.0)
   let l_paymentGatewayNode = ref(0.0)
@@ -101,11 +101,11 @@ and c_PaymentGatewaysView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
             throw(JBreak)
           }
           l_index := 0.0
-          jfirst_N71319 := 1.0
-          if !((jfirst_N71319.contents != 0.0)) {
+          jfirst_N72447 := 1.0
+          if !((jfirst_N72447.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N71319 := 0.0
+          jfirst_N72447 := 0.0
           try {
             while !(!((l_index.contents < l_size.contents))) {
                 l_paymentType := jm_get_1__hI(c_PaymentGatewaysView__uget_paymentGatewayVector(this.contents), l_index.contents)
@@ -120,18 +120,18 @@ and c_PaymentGatewaysView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                l_paymentGatewayNode := c_ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document.contents, jm_toString_0(c_PaymentGatewayData__sget_NAME()), l_hashMap.contents)
+                l_paymentGatewayNode := c_ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap(l_document.contents, jm_toString_0(c_PaymentGatewayData__sget_NAME()), l_hashMap.contents)
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                ignore(jm_appendChild_1__hO(l_paymentGatewaysNode.contents, l_paymentGatewayNode.contents))
+                ignore(jm_appendChild_1__hO__xNode(l_paymentGatewaysNode.contents, l_paymentGatewayNode.contents))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-              if !((jfirst_N71319.contents != 0.0)) {
+              if !((jfirst_N72447.contents != 0.0)) {
                 l_index := ji((l_index.contents +. 1.0))
               }
-              jfirst_N71319 := 0.0
+              jfirst_N72447 := 0.0
             }
           } catch {
           | JBreak => ()
@@ -171,7 +171,7 @@ and c_PaymentGatewaysView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
 and c_PaymentGatewaysView__m_addDomNodeInterfaces_0 = (jp_this) => {
   let this = ref(jp_this)
   try {
-    ignore(jm_addDomNodeInterface_1__hO(this.contents, this.contents))
+    ignore(jm_addDomNodeInterface_1__hO__xDomNodeInterface(this.contents, this.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

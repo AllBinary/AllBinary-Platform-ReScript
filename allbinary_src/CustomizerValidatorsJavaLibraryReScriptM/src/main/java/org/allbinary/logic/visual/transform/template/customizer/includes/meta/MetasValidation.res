@@ -77,15 +77,15 @@ and c_MetasValidation__init_1 = (jp_this, jp_p_storeName) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_add_1__hO(c_MetasValidation__uget_metaValidationVector(this.contents), l_keywordsMetaValidation.contents))
+    ignore(jm_add_1__hO__xMetaValidation(c_MetasValidation__uget_metaValidationVector(this.contents), l_keywordsMetaValidation.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_add_1__hO(c_MetasValidation__uget_metaValidationVector(this.contents), l_abstractMetaValidation.contents))
+    ignore(jm_add_1__hO__xMetaValidation(c_MetasValidation__uget_metaValidationVector(this.contents), l_abstractMetaValidation.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_add_1__hO(c_MetasValidation__uget_metaValidationVector(this.contents), l_descriptionMetaValidation.contents))
+    ignore(jm_add_1__hO__xMetaValidation(c_MetasValidation__uget_metaValidationVector(this.contents), l_descriptionMetaValidation.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -217,14 +217,14 @@ and c_MetasValidation__m_toValidationInfoDoc_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_MetasValidation__m_toValidationInfoNode_1__pO = (jp_this, jp_p_document) => {
+and c_MetasValidation__m_toValidationInfoNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
     l_document := p_document.contents
     0.0
 }
-and c_MetasValidation__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_MetasValidation__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -232,39 +232,39 @@ and c_MetasValidation__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
   let l_metaArray = ref(0.0)
   let l_size = ref(0.0)
   let l_i = ref(0.0)
-  let jfirst_N73285 = ref(0.0)
+  let jfirst_N74583 = ref(0.0)
   let l_metaValidation = ref(0.0)
   try {
     l_document := p_document.contents
-    l_node := jm_createElement_1__hU(l_document.contents, jgetf_NAME(c_HtmlMetasData__s_getInstance_0()))
+    l_node := jm_createElement_1__hS(l_document.contents, jgetf_NAME(c_HtmlMetasData__s_getInstance_0()))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_metaArray := jm_toArrayType_1__hA(c_MetasValidation__uget_metaValidationVector(this.contents), jr_newArray(jm_size_0(c_MetasValidation__uget_metaValidationVector(this.contents))))
+    l_metaArray := jm_toArrayType_1__hA__xMetaValidationA(c_MetasValidation__uget_metaValidationVector(this.contents), jr_newArray(jm_size_0(c_MetasValidation__uget_metaValidationVector(this.contents))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
     l_size := jr_alen(l_metaArray.contents)
     l_i := 0.0
-    jfirst_N73285 := 1.0
-    if !((jfirst_N73285.contents != 0.0)) {
+    jfirst_N74583 := 1.0
+    if !((jfirst_N74583.contents != 0.0)) {
       l_i := ji((l_i.contents +. 1.0))
     }
-    jfirst_N73285 := 0.0
+    jfirst_N74583 := 0.0
     try {
       while !(!((l_i.contents < l_size.contents))) {
           l_metaValidation := jr_aget(l_metaArray.contents, l_i.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_appendChild_1__hU(l_node.contents, jm_toXmlNode_1__hO(l_metaValidation.contents, l_document.contents)))
+          ignore(jm_appendChild_1__hU(l_node.contents, jm_toXmlNode_1__hO__xDocument(l_metaValidation.contents, l_document.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N73285.contents != 0.0)) {
+        if !((jfirst_N74583.contents != 0.0)) {
           l_i := ji((l_i.contents +. 1.0))
         }
-        jfirst_N73285 := 0.0
+        jfirst_N74583 := 0.0
       }
     } catch {
     | JBreak => ()

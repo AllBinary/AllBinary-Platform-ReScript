@@ -75,14 +75,14 @@ and c_LayerPlacer__new_2 = (jp_p_layerInterfaceVisitor, jp_p_dimension) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_LayerPlacer__m_processList_1__pO = (jp_this, jp_p_list) => {
+and c_LayerPlacer__m_processList_1__pO__xBasicArrayList = (jp_this, jp_p_list) => {
   let this = ref(jp_this)
   let p_list = ref(jp_p_list)
   let l_list = ref(0.0)
   let l_size = ref(0.0)
   let l_layerPlacementInterface = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N70008 = ref(0.0)
+  let jfirst_N70066 = ref(0.0)
   try {
     l_list := p_list.contents
     l_size := jm_size_0(l_list.contents)
@@ -91,25 +91,25 @@ and c_LayerPlacer__m_processList_1__pO = (jp_this, jp_p_list) => {
     }
     l_layerPlacementInterface := 0.0
     l_index := 0.0
-    jfirst_N70008 := 1.0
-    if !((jfirst_N70008.contents != 0.0)) {
+    jfirst_N70066 := 1.0
+    if !((jfirst_N70066.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N70008 := 0.0
+    jfirst_N70066 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_layerPlacementInterface := jr_aget(jgetf_objectArray(l_list.contents), l_index.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_process_1__hO(this.contents, l_layerPlacementInterface.contents))
+          ignore(jm_process_1__hO__xLayerPlacementInterface(this.contents, l_layerPlacementInterface.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N70008.contents != 0.0)) {
+        if !((jfirst_N70066.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N70008 := 0.0
+        jfirst_N70066 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -122,7 +122,7 @@ and c_LayerPlacer__m_processList_1__pO = (jp_this, jp_p_list) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_LayerPlacer__m_process_1__pO = (jp_this, jp_p_layerPlacementInterface) => {
+and c_LayerPlacer__m_process_1__pO__xLayerPlacementInterface = (jp_this, jp_p_layerPlacementInterface) => {
   let this = ref(jp_this)
   let p_layerPlacementInterface = ref(jp_p_layerPlacementInterface)
   let l_layerPlacementInterface = ref(0.0)
@@ -138,7 +138,7 @@ and c_LayerPlacer__m_process_1__pO = (jp_this, jp_p_layerPlacementInterface) => 
   let l_layerInterface = ref(0.0)
   try {
     l_layerPlacementInterface := p_layerPlacementInterface.contents
-    l_relativePoint := jm_getPoint_1__hO(this.contents, l_layerPlacementInterface.contents)
+    l_relativePoint := jm_getPoint_1__hO__xLayerPlacementInterface(this.contents, l_layerPlacementInterface.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -161,12 +161,12 @@ and c_LayerPlacer__m_process_1__pO = (jp_this, jp_p_layerPlacementInterface) => 
     l_z := 0.0
     l_layerInterface := 0.0
     try {
-      while (jm_hasMoreElements_1__hO(c_LayerPlacer__uget_enumerationUtil(this.contents), l_enumeration.contents) != 0.0) {
-          l_point := jm_nextElement_1__hO(c_LayerPlacer__uget_enumerationUtil(this.contents), l_enumeration.contents)
+      while (jm_hasMoreElements_1__hO__xEnumeration(c_LayerPlacer__uget_enumerationUtil(this.contents), l_enumeration.contents) != 0.0) {
+          l_point := jm_nextElement_1__hO__xEnumeration(c_LayerPlacer__uget_enumerationUtil(this.contents), l_enumeration.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_layerHashtable := jm_get_1__hO(l_hashtable.contents, l_point.contents)
+          l_layerHashtable := jm_get_1__hO__xGPoint(l_hashtable.contents, l_point.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -182,11 +182,11 @@ and c_LayerPlacer__m_process_1__pO = (jp_this, jp_p_layerPlacementInterface) => 
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_layerInterface := jm_getNexInstance_4__hOIII(l_layerInterfaceFactory.contents, l_layerHashtable.contents, l_x.contents, l_y.contents, l_z.contents)
+          l_layerInterface := jm_getNexInstance_4__hOIII__xABHashtable_int_int_int(l_layerInterfaceFactory.contents, l_layerHashtable.contents, l_x.contents, l_y.contents, l_z.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_visit_1__hO(c_LayerPlacer__uget_layerInterfaceVisitor(this.contents), l_layerInterface.contents))
+          ignore(jm_visit_1__hO__xAllBinaryLayer(c_LayerPlacer__uget_layerInterfaceVisitor(this.contents), l_layerInterface.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -202,7 +202,7 @@ and c_LayerPlacer__m_process_1__pO = (jp_this, jp_p_layerPlacementInterface) => 
   | JReturn(jrv) => jrv
   }
 }
-and c_LayerPlacer__m_getPoint_1__pO = (jp_this, jp_p_layerPlacementInterface) => {
+and c_LayerPlacer__m_getPoint_1__pO__xLayerPlacementInterface = (jp_this, jp_p_layerPlacementInterface) => {
   let this = ref(jp_this)
   let p_layerPlacementInterface = ref(jp_p_layerPlacementInterface)
   let l_layerPlacementInterface = ref(0.0)

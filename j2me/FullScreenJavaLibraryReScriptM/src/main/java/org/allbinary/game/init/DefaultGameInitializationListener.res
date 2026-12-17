@@ -63,7 +63,7 @@ and c_DefaultGameInitializationListener__init_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addListenerInterface_1__hO(l_gameInitializedEventHandler.contents, this.contents))
+    ignore(jm_addListenerInterface_1__hO__xGameInitializedListenerInterface(l_gameInitializedEventHandler.contents, this.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -86,7 +86,7 @@ and c_DefaultGameInitializationListener__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_DefaultGameInitializationListener__m_onEvent_1__pO = (jp_this, jp_p_eventObject) => {
+and c_DefaultGameInitializationListener__m_onEvent_1__pO__xAllBinaryEventObject = (jp_this, jp_p_eventObject) => {
   let this = ref(jp_this)
   let p_eventObject = ref(jp_p_eventObject)
   let l_eventObject = ref(0.0)
@@ -101,7 +101,7 @@ and c_DefaultGameInitializationListener__m_onEvent_1__pO = (jp_this, jp_p_eventO
   | JReturn(jrv) => jrv
   }
 }
-and c_DefaultGameInitializationListener__m_onGameInitialized_1__pO = (jp_this, jp_p_gameInitializedEvent) => {
+and c_DefaultGameInitializationListener__m_onGameInitialized_1__pO__xGameInitializedEvent = (jp_this, jp_p_gameInitializedEvent) => {
   let this = ref(jp_this)
   let p_gameInitializedEvent = ref(jp_p_gameInitializedEvent)
   let l_gameInitializedEvent = ref(0.0)

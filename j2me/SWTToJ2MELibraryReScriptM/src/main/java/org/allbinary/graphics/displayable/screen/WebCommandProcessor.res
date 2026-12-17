@@ -88,7 +88,7 @@ and c_WebCommandProcessor__s_getInstance_0 = () => {
     ignore(c_WebCommandProcessor__clinit())
     c_WebCommandProcessor__sget_instance()
 }
-and c_WebCommandProcessor__m_process_3__pOOO = (jp_this, jp_p_midletCommandListener, jp_p_command, jp_p_canvas) => {
+and c_WebCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas = (jp_this, jp_p_midletCommandListener, jp_p_command, jp_p_canvas) => {
   let this = ref(jp_this)
   let p_midletCommandListener = ref(jp_p_midletCommandListener)
   let p_command = ref(jp_p_command)
@@ -105,7 +105,7 @@ and c_WebCommandProcessor__m_process_3__pOOO = (jp_this, jp_p_midletCommandListe
     try {
       while true {
           if ((c_Desktop__s_isDesktopSupported_0() != 0.0) && (jm_isSupported_1__hU(c_Desktop__s_getDesktop_0(), jgetf_BROWSE(c_Desktop__sget_Action())) != 0.0)) {
-            ignore(jm_browse_1__hO(c_Desktop__s_getDesktop_0(), c_URI__new_1(jm_removeAt_1__hI(c_WebCommandProcessor__uget_list(this.contents), 0.0))))
+            ignore(jm_browse_1__hO__xURI(c_Desktop__s_getDesktop_0(), c_URI__new_1(jm_removeAt_1__hI(c_WebCommandProcessor__uget_list(this.contents), 0.0))))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }

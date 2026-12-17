@@ -81,7 +81,7 @@ and c_Globals__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_Globals__m_init_2__pOS = (jp_this, jp_p_classLoader, jp_p_pathString) => {
+and c_Globals__m_init_2__pOS__xClassLoader_String = (jp_this, jp_p_classLoader, jp_p_pathString) => {
   let this = ref(jp_this)
   let p_classLoader = ref(jp_p_classLoader)
   let p_pathString = ref(jp_p_pathString)
@@ -106,11 +106,11 @@ and c_Globals__m_init_2__pOS = (jp_this, jp_p_classLoader, jp_p_pathString) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_URLGLOBALS__s_init_1__hO(l_appUrlGlobals.contents))
+    ignore(c_URLGLOBALS__s_init_1__hO__xAppUrlGlobals(l_appUrlGlobals.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_WebappClassLoaderInfo__s_setLoader_1__hO(l_classLoader.contents))
+    ignore(c_WebappClassLoaderInfo__s_setLoader_1__hO__xClassLoader(l_classLoader.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

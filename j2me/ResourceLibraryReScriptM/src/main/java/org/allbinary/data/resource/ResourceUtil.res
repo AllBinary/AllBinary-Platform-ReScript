@@ -111,7 +111,7 @@ and c_ResourceUtil__m_setLoadingPaths_2__pSS = (jp_this, jp_p_path, jp_p_ext) =>
   | JReturn(jrv) => jrv
   }
 }
-and c_ResourceUtil__m_setClassLoader_1__pO = (jp_this, jp_p_classLoader) => {
+and c_ResourceUtil__m_setClassLoader_1__pO__xClassLoader = (jp_this, jp_p_classLoader) => {
   let this = ref(jp_this)
   let p_classLoader = ref(jp_p_classLoader)
   let l_classLoader = ref(0.0)
@@ -211,7 +211,7 @@ and c_ResourceUtil__m_getResourceAsStreamAtStart_2__pSI = (jp_this, jp_p_resourc
   | JReturn(jrv) => jrv
   }
 }
-and c_ResourceUtil__m_addResource_2__pSO = (jp_this, jp_p_resource, jp_p_value) => {
+and c_ResourceUtil__m_addResource_2__pSO__xString_Integer = (jp_this, jp_p_resource, jp_p_value) => {
   let this = ref(jp_this)
   let p_resource = ref(jp_p_resource)
   let p_value = ref(jp_p_value)

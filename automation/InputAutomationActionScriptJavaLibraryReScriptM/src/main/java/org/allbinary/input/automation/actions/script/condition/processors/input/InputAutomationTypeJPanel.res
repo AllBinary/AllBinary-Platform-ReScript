@@ -65,7 +65,7 @@ and c_InputAutomationTypeJPanel__m_getInputAutomationTypeJComboBox_0 = (jp_this)
   let this = ref(jp_this)
     c_InputAutomationTypeJPanel__uget_inputAutomationTypeJComboBox(this.contents)
 }
-and c_InputAutomationTypeJPanel__m_setInputAutomationTypeJComboBox_1__pO = (jp_this, jp_p_inputAutomationTypeJComboBox) => {
+and c_InputAutomationTypeJPanel__m_setInputAutomationTypeJComboBox_1__pO__xJComboBox = (jp_this, jp_p_inputAutomationTypeJComboBox) => {
   let this = ref(jp_this)
   let p_inputAutomationTypeJComboBox = ref(jp_p_inputAutomationTypeJComboBox)
   let l_inputAutomationTypeJComboBox = ref(0.0)
@@ -85,7 +85,7 @@ and c_InputAutomationTypeJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setModel_1__hO(c_InputAutomationTypeJPanel__uget_inputAutomationTypeJComboBox(this.contents), c_DefaultComboBoxModel__new_1(jr_arrayOfL([jr_str(jr_lit("jls_5dacd3db68402318")), jr_str(jr_lit("jls_a404d7356eec8c9b")), jr_str(jr_lit("jls_3d0979f1b942dfa0")), jr_str(jr_lit("jls_ebe210bac08c9ceb"))]))))
+    ignore(jm_setModel_1__hO__xDefaultComboBoxModel(c_InputAutomationTypeJPanel__uget_inputAutomationTypeJComboBox(this.contents), c_DefaultComboBoxModel__new_1(jr_arrayOfL([jr_str(jr_lit("jls_5dacd3db68402318")), jr_str(jr_lit("jls_a404d7356eec8c9b")), jr_str(jr_lit("jls_3d0979f1b942dfa0")), jr_str(jr_lit("jls_ebe210bac08c9ceb"))]))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -97,15 +97,15 @@ and c_InputAutomationTypeJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setLayout_1__hO(this.contents, l_layout.contents))
+    ignore(jm_setLayout_1__hO__xGroupLayout(this.contents, l_layout.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setHorizontalGroup_1__hU(l_layout.contents, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), jm_addComponent_4__hOIII(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_createSequentialGroup_0(l_layout.contents), c_InputAutomationTypeJPanel__uget_jLabel1(this.contents)), jgetf_RELATED(c_LayoutStyle__sget_ComponentPlacement())), c_InputAutomationTypeJPanel__uget_inputAutomationTypeJComboBox(this.contents), 0.0, 98.0, c_Short__sget_MAX_VALUE()))))
+    ignore(jm_setHorizontalGroup_1__hU(l_layout.contents, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), jm_addComponent_4__hOIII__xJComboBox_int_int_short(jm_addPreferredGap_1__hU(jm_addComponent_1__hO__xJLabel(jm_createSequentialGroup_0(l_layout.contents), c_InputAutomationTypeJPanel__uget_jLabel1(this.contents)), jgetf_RELATED(c_LayoutStyle__sget_ComponentPlacement())), c_InputAutomationTypeJPanel__uget_inputAutomationTypeJComboBox(this.contents), 0.0, 98.0, c_Short__sget_MAX_VALUE()))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setVerticalGroup_1__hU(l_layout.contents, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), jm_addComponent_4__hOUUU(jm_addComponent_1__hO(jm_createParallelGroup_1__hU(l_layout.contents, jgetf_BASELINE(c_GroupLayout__sget_Alignment())), c_InputAutomationTypeJPanel__uget_jLabel1(this.contents)), c_InputAutomationTypeJPanel__uget_inputAutomationTypeJComboBox(this.contents), c_GroupLayout__sget_PREFERRED_SIZE(), c_GroupLayout__sget_DEFAULT_SIZE(), c_GroupLayout__sget_PREFERRED_SIZE()))))
+    ignore(jm_setVerticalGroup_1__hU(l_layout.contents, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), jm_addComponent_4__hOUUU(jm_addComponent_1__hO__xJLabel(jm_createParallelGroup_1__hU(l_layout.contents, jgetf_BASELINE(c_GroupLayout__sget_Alignment())), c_InputAutomationTypeJPanel__uget_jLabel1(this.contents)), c_InputAutomationTypeJPanel__uget_inputAutomationTypeJComboBox(this.contents), c_GroupLayout__sget_PREFERRED_SIZE(), c_GroupLayout__sget_DEFAULT_SIZE(), c_GroupLayout__sget_PREFERRED_SIZE()))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

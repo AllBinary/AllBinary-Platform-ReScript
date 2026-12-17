@@ -60,7 +60,7 @@ and c_CollidableNeverCollideBehavior__new_1 = (jp_p_isCollidable) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CollidableNeverCollideBehavior__m_isCollision_2__pOO = (jp_this, jp_p_ownerLayer, jp_p_allbinaryCollidableLayer) => {
+and c_CollidableNeverCollideBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer = (jp_this, jp_p_ownerLayer, jp_p_allbinaryCollidableLayer) => {
   let this = ref(jp_this)
   let p_ownerLayer = ref(jp_p_ownerLayer)
   let p_allbinaryCollidableLayer = ref(jp_p_allbinaryCollidableLayer)
@@ -70,7 +70,7 @@ and c_CollidableNeverCollideBehavior__m_isCollision_2__pOO = (jp_this, jp_p_owne
     l_allbinaryCollidableLayer := p_allbinaryCollidableLayer.contents
     0.0
 }
-and c_CollidableNeverCollideBehavior__m_collide_2__pOO = (jp_this, jp_p_ownerLayer, jp_p_allbinaryCollidableLayer) => {
+and c_CollidableNeverCollideBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer = (jp_this, jp_p_ownerLayer, jp_p_allbinaryCollidableLayer) => {
   let this = ref(jp_this)
   let p_ownerLayer = ref(jp_p_ownerLayer)
   let p_allbinaryCollidableLayer = ref(jp_p_allbinaryCollidableLayer)
@@ -80,7 +80,7 @@ and c_CollidableNeverCollideBehavior__m_collide_2__pOO = (jp_this, jp_p_ownerLay
     l_allbinaryCollidableLayer := p_allbinaryCollidableLayer.contents
     0.0
 }
-and c_CollidableNeverCollideBehavior__m_collideInterface_2__pOO = (jp_this, jp_p_ownerLayer, jp_p_collidableInterfaceCompositeInterface) => {
+and c_CollidableNeverCollideBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface = (jp_this, jp_p_ownerLayer, jp_p_collidableInterfaceCompositeInterface) => {
   let this = ref(jp_this)
   let p_ownerLayer = ref(jp_p_ownerLayer)
   let p_collidableInterfaceCompositeInterface = ref(jp_p_collidableInterfaceCompositeInterface)
@@ -90,7 +90,7 @@ and c_CollidableNeverCollideBehavior__m_collideInterface_2__pOO = (jp_this, jp_p
     l_collidableInterfaceCompositeInterface := p_collidableInterfaceCompositeInterface.contents
     0.0
 }
-and c_CollidableNeverCollideBehavior__m_isCollisionInterface_2__pOO = (jp_this, jp_p_ownerLayer, jp_p_collidableInterfaceCompositeInterface) => {
+and c_CollidableNeverCollideBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface = (jp_this, jp_p_ownerLayer, jp_p_collidableInterfaceCompositeInterface) => {
   let this = ref(jp_this)
   let p_ownerLayer = ref(jp_p_ownerLayer)
   let p_collidableInterfaceCompositeInterface = ref(jp_p_collidableInterfaceCompositeInterface)

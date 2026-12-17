@@ -62,7 +62,7 @@ and c_TenderType__new_1 = (jp_p_name) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_TenderType__m_isEqual_1__pO = (jp_this, jp_p_tenderType) => {
+and c_TenderType__m_isEqual_1__pO__xTenderType = (jp_this, jp_p_tenderType) => {
   let this = ref(jp_this)
   let p_tenderType = ref(jp_p_tenderType)
   let l_tenderType = ref(0.0)

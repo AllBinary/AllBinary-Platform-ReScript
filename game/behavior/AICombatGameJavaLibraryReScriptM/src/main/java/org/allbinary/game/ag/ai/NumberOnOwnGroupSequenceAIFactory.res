@@ -64,7 +64,7 @@ and c_NumberOnOwnGroupSequenceAIFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO = (jp_this, jp_p_hashtable, jp_p_artificialIntelligenceInterface, jp_p_ownerLayerInterface, jp_p_gameInput) => {
+and c_NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO__xABHashtable_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput = (jp_this, jp_p_hashtable, jp_p_artificialIntelligenceInterface, jp_p_ownerLayerInterface, jp_p_gameInput) => {
   let this = ref(jp_this)
   let p_hashtable = ref(jp_p_hashtable)
   let p_artificialIntelligenceInterface = ref(jp_p_artificialIntelligenceInterface)
@@ -77,12 +77,12 @@ and c_NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO = (jp_this, jp_p
   let l_integerArray = ref(0.0)
   let l_list = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N71220 = ref(0.0)
+  let jfirst_N71278 = ref(0.0)
   let l_integerCanBeNull = ref(0.0)
   let l_stringBuffer = ref(0.0)
   let l_commonStrings = ref(0.0)
   let l_numberOnSameTeam = ref(0.0)
-  let jfirst_N71984 = ref(0.0)
+  let jfirst_N72042 = ref(0.0)
   try {
     l_hashtable := p_hashtable.contents
     l_artificialIntelligenceInterface := p_artificialIntelligenceInterface.contents
@@ -97,28 +97,28 @@ and c_NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO = (jp_this, jp_p
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N71220 := 1.0
-    if !((jfirst_N71220.contents != 0.0)) {
+    jfirst_N71278 := 1.0
+    if !((jfirst_N71278.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N71220 := 0.0
+    jfirst_N71278 := 0.0
     try {
       while !(!((l_index.contents < jr_alen(l_integerArray.contents)))) {
-          l_integerCanBeNull := jm_get_1__hO(l_hashtable.contents, jr_aget(l_integerArray.contents, l_index.contents))
+          l_integerCanBeNull := jm_get_1__hO__xAny(l_hashtable.contents, jr_aget(l_integerArray.contents, l_index.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
           if (l_integerCanBeNull.contents == 0.0) {
             throw(JBreak)
           }
-          ignore(jm_add_1__hO(l_list.contents, l_integerCanBeNull.contents))
+          ignore(jm_add_1__hO__xAny(l_list.contents, l_integerCanBeNull.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N71220.contents != 0.0)) {
+        if !((jfirst_N71278.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N71220 := 0.0
+        jfirst_N71278 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -175,21 +175,21 @@ and c_NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO = (jp_this, jp_p
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N71984 := 1.0
-    if !((jfirst_N71984.contents != 0.0)) {
+    jfirst_N72042 := 1.0
+    if !((jfirst_N72042.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N71984 := 0.0
+    jfirst_N72042 := 0.0
     try {
       while !(!((l_index.contents < jr_alen(l_numberOnSameTeam.contents)))) {
           ignore(jr_aset(l_numberOnSameTeam.contents, l_index.contents, jr_aget(jgetf_objectArray(l_list.contents), l_index.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N71984.contents != 0.0)) {
+        if !((jfirst_N72042.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N71984 := 0.0
+        jfirst_N72042 := 0.0
       }
     } catch {
     | JBreak => ()

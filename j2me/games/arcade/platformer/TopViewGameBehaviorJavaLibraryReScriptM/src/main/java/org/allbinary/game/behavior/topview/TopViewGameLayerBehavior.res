@@ -90,7 +90,7 @@ and c_TopViewGameLayerBehavior__m_gravity_0 = (jp_this) => {
     }
     0.0
 }
-and c_TopViewGameLayerBehavior__m_land_1__pO = (jp_this, jp_p_velocityProperties) => {
+and c_TopViewGameLayerBehavior__m_land_1__pO__xVelocityProperties = (jp_this, jp_p_velocityProperties) => {
   let this = ref(jp_this)
   let p_velocityProperties = ref(jp_p_velocityProperties)
   let l_velocityProperties = ref(0.0)
@@ -117,7 +117,7 @@ and c_TopViewGameLayerBehavior__m_landReset_0 = (jp_this) => {
     ignore(c_TopViewGameLayerBehavior__uset_isJumpOver(this.contents, 0.0))
     0.0
 }
-and c_TopViewGameLayerBehavior__m_up_4__pOOOI = (jp_this, jp_p_velocityProperties, jp_p_acceleration, jp_p_jumpBehavior, jp_p_accelerationMultiplier) => {
+and c_TopViewGameLayerBehavior__m_up_4__pOOOI__xVelocityProperties_BasicAccelerationProperties_InitialJumpBehavior_int = (jp_this, jp_p_velocityProperties, jp_p_acceleration, jp_p_jumpBehavior, jp_p_accelerationMultiplier) => {
   let this = ref(jp_this)
   let p_velocityProperties = ref(jp_p_velocityProperties)
   let p_acceleration = ref(jp_p_acceleration)
@@ -166,7 +166,7 @@ and c_TopViewGameLayerBehavior__m_up_4__pOOOI = (jp_this, jp_p_velocityPropertie
   | JReturn(jrv) => jrv
   }
 }
-and c_TopViewGameLayerBehavior__m_inputFrames_1__pO = (jp_this, jp_p_velocityProperties) => {
+and c_TopViewGameLayerBehavior__m_inputFrames_1__pO__xVelocityProperties = (jp_this, jp_p_velocityProperties) => {
   let this = ref(jp_this)
   let p_velocityProperties = ref(jp_p_velocityProperties)
   let l_velocityProperties = ref(0.0)

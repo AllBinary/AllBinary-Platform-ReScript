@@ -142,7 +142,7 @@ and c_BasicTouchInputFactory__s_getInstance_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicTouchInputFactory__m_init_1__pO = (jp_this, jp_p_inputToGameKeyMapping) => {
+and c_BasicTouchInputFactory__m_init_1__pO__xInputToGameKeyMapping = (jp_this, jp_p_inputToGameKeyMapping) => {
   let this = ref(jp_this)
   let p_inputToGameKeyMapping = ref(jp_p_inputToGameKeyMapping)
   let l_inputToGameKeyMapping = ref(0.0)
@@ -166,27 +166,27 @@ and c_BasicTouchInputFactory__m_init_1__pO = (jp_this, jp_p_inputToGameKeyMappin
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_add_1__hO(c_BasicTouchInputFactory__uget_list(this.contents), c_BasicTouchInputFactory__uget_SPECIAL_BUTTON_TWO(this.contents)))
+      ignore(jm_add_1__hO__xTouchButtonInput(c_BasicTouchInputFactory__uget_list(this.contents), c_BasicTouchInputFactory__uget_SPECIAL_BUTTON_TWO(this.contents)))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_add_1__hO(c_BasicTouchInputFactory__uget_list(this.contents), c_BasicTouchInputFactory__uget_SPECIAL_BUTTON_FOUR(this.contents)))
+      ignore(jm_add_1__hO__xTouchButtonInput(c_BasicTouchInputFactory__uget_list(this.contents), c_BasicTouchInputFactory__uget_SPECIAL_BUTTON_FOUR(this.contents)))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_add_1__hO(c_BasicTouchInputFactory__uget_list(this.contents), c_BasicTouchInputFactory__uget_SPECIAL_BUTTON_THREE(this.contents)))
+      ignore(jm_add_1__hO__xTouchButtonInput(c_BasicTouchInputFactory__uget_list(this.contents), c_BasicTouchInputFactory__uget_SPECIAL_BUTTON_THREE(this.contents)))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_add_1__hO(c_BasicTouchInputFactory__uget_list(this.contents), c_BasicTouchInputFactory__uget_SPECIAL_BUTTON_ONE(this.contents)))
+      ignore(jm_add_1__hO__xTouchButtonInput(c_BasicTouchInputFactory__uget_list(this.contents), c_BasicTouchInputFactory__uget_SPECIAL_BUTTON_ONE(this.contents)))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_add_1__hO(c_BasicTouchInputFactory__uget_list(this.contents), c_BasicTouchInputFactory__uget_SPECIAL_BUTTON_FIVE(this.contents)))
+      ignore(jm_add_1__hO__xTouchButtonInput(c_BasicTouchInputFactory__uget_list(this.contents), c_BasicTouchInputFactory__uget_SPECIAL_BUTTON_FIVE(this.contents)))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_add_1__hO(c_BasicTouchInputFactory__uget_list(this.contents), c_BasicTouchInputFactory__uget_SPECIAL_BUTTON_SIX(this.contents)))
+      ignore(jm_add_1__hO__xTouchButtonInput(c_BasicTouchInputFactory__uget_list(this.contents), c_BasicTouchInputFactory__uget_SPECIAL_BUTTON_SIX(this.contents)))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -200,7 +200,7 @@ and c_BasicTouchInputFactory__m_init_1__pO = (jp_this, jp_p_inputToGameKeyMappin
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicTouchInputFactory__m_updateAll_1__pO = (jp_this, jp_p_inputToGameKeyMapping) => {
+and c_BasicTouchInputFactory__m_updateAll_1__pO__xInputToGameKeyMapping = (jp_this, jp_p_inputToGameKeyMapping) => {
   let this = ref(jp_this)
   let p_inputToGameKeyMapping = ref(jp_p_inputToGameKeyMapping)
   let l_inputToGameKeyMapping = ref(0.0)
@@ -215,7 +215,7 @@ and c_BasicTouchInputFactory__m_updateAll_1__pO = (jp_this, jp_p_inputToGameKeyM
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicTouchInputFactory__m_updateAllList_2__pOO = (jp_this, jp_p_list, jp_p_inputToGameKeyMapping) => {
+and c_BasicTouchInputFactory__m_updateAllList_2__pOO__xBasicArrayList_InputToGameKeyMapping = (jp_this, jp_p_list, jp_p_inputToGameKeyMapping) => {
   let this = ref(jp_this)
   let p_list = ref(jp_p_list)
   let p_inputToGameKeyMapping = ref(jp_p_inputToGameKeyMapping)
@@ -243,7 +243,7 @@ and c_BasicTouchInputFactory__m_updateAllList_2__pOO = (jp_this, jp_p_list, jp_p
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_update_1__hO(l_touchButtonInput.contents, l_inputToGameKeyMapping.contents))
+          ignore(jm_update_1__hO__xInputToGameKeyMapping(l_touchButtonInput.contents, l_inputToGameKeyMapping.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

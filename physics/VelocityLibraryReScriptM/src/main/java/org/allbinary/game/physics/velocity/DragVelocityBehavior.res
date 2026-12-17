@@ -67,7 +67,7 @@ and c_DragVelocityBehavior__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_DragVelocityBehavior__m_reduce_3__pOII = (jp_this, jp_p_velocityProperties, jp_p_nominator, jp_p_denominator) => {
+and c_DragVelocityBehavior__m_reduce_3__pOII__xBasicVelocityProperties_int_int = (jp_this, jp_p_velocityProperties, jp_p_nominator, jp_p_denominator) => {
   let this = ref(jp_this)
   let p_velocityProperties = ref(jp_p_velocityProperties)
   let p_nominator = ref(jp_p_nominator)
@@ -113,7 +113,7 @@ and c_DragVelocityBehavior__m_reduce_3__pOII = (jp_this, jp_p_velocityProperties
   | JReturn(jrv) => jrv
   }
 }
-and c_DragVelocityBehavior__m_reduceX_3__pOII = (jp_this, jp_p_velocityProperties, jp_p_nominator, jp_p_denominator) => {
+and c_DragVelocityBehavior__m_reduceX_3__pOII__xBasicVelocityProperties_int_int = (jp_this, jp_p_velocityProperties, jp_p_nominator, jp_p_denominator) => {
   let this = ref(jp_this)
   let p_velocityProperties = ref(jp_p_velocityProperties)
   let p_nominator = ref(jp_p_nominator)
@@ -145,7 +145,7 @@ and c_DragVelocityBehavior__m_reduceX_3__pOII = (jp_this, jp_p_velocityPropertie
   | JReturn(jrv) => jrv
   }
 }
-and c_DragVelocityBehavior__m_reduceY_3__pOII = (jp_this, jp_p_velocityProperties, jp_p_nominator, jp_p_denominator) => {
+and c_DragVelocityBehavior__m_reduceY_3__pOII__xBasicVelocityProperties_int_int = (jp_this, jp_p_velocityProperties, jp_p_nominator, jp_p_denominator) => {
   let this = ref(jp_this)
   let p_velocityProperties = ref(jp_p_velocityProperties)
   let p_nominator = ref(jp_p_nominator)

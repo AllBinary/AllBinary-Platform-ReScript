@@ -85,14 +85,14 @@ and c_TsUtil__m_intBitsToFloat_1__pI = (jp_this, jp_p_bits) => {
     l_bits := p_bits.contents
     c_Float__s_intBitsToFloat_1__hI(l_bits.contents)
 }
-and c_TsUtil__m_hashCode_1__pO = (jp_this, jp_p_anyType) => {
+and c_TsUtil__m_hashCode_1__pO__xAny = (jp_this, jp_p_anyType) => {
   let this = ref(jp_this)
   let p_anyType = ref(jp_p_anyType)
   let l_anyType = ref(0.0)
     l_anyType := p_anyType.contents
     jm_hashCode_0(l_anyType.contents)
 }
-and c_TsUtil__m_waitFor_2__pOL = (jp_this, jp_p_any, jp_p_timeoutMillis) => {
+and c_TsUtil__m_waitFor_2__pOL__xAny_long = (jp_this, jp_p_any, jp_p_timeoutMillis) => {
   let this = ref(jp_this)
   let p_any = ref(jp_p_any)
   let p_timeoutMillis = ref(jp_p_timeoutMillis)

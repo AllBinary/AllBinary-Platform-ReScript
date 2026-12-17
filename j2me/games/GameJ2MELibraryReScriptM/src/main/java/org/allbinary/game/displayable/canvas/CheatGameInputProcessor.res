@@ -92,7 +92,7 @@ and c_CheatGameInputProcessor__m_update_0 = (jp_this) => {
   let l_list = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N83136 = ref(0.0)
+  let jfirst_N83214 = ref(0.0)
   let l_anyType = ref(0.0)
   let l_key = ref(0.0)
   let l_e = ref(0.0)
@@ -109,18 +109,18 @@ and c_CheatGameInputProcessor__m_update_0 = (jp_this) => {
             throw(JBreak)
           }
           l_index := 0.0
-          jfirst_N83136 := 1.0
-          if !((jfirst_N83136.contents != 0.0)) {
+          jfirst_N83214 := 1.0
+          if !((jfirst_N83214.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N83136 := 0.0
+          jfirst_N83214 := 0.0
           try {
             while !(!((l_index.contents < l_size.contents))) {
                 l_anyType := jr_aget(jgetf_objectArray(l_list.contents), l_index.contents)
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                l_key := c_GameKeyEventUtil__s_getKey_1__hO(l_anyType.contents)
+                l_key := c_GameKeyEventUtil__s_getKey_1__hO__xAny(l_anyType.contents)
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
@@ -174,10 +174,10 @@ and c_CheatGameInputProcessor__m_update_0 = (jp_this) => {
                   }
                   throw(JBreak)
                 }
-              if !((jfirst_N83136.contents != 0.0)) {
+              if !((jfirst_N83214.contents != 0.0)) {
                 l_index := ji((l_index.contents +. 1.0))
               }
-              jfirst_N83136 := 0.0
+              jfirst_N83214 := 0.0
             }
           } catch {
           | JBreak => ()

@@ -72,7 +72,7 @@ and c_ImageJ2MEScaleUtil__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageJ2MEScaleUtil__m_scaleArray_3__pAII = (jp_this, jp_p_images, jp_p_width, jp_p_height) => {
+and c_ImageJ2MEScaleUtil__m_scaleArray_3__pAII__xImageA_int_int = (jp_this, jp_p_images, jp_p_width, jp_p_height) => {
   let this = ref(jp_this)
   let p_images = ref(jp_p_images)
   let p_width = ref(jp_p_width)
@@ -82,7 +82,7 @@ and c_ImageJ2MEScaleUtil__m_scaleArray_3__pAII = (jp_this, jp_p_images, jp_p_wid
   let l_height = ref(0.0)
   let l_scaledImages = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N70315 = ref(0.0)
+  let jfirst_N70342 = ref(0.0)
   try {
     l_images := p_images.contents
     l_width := p_width.contents
@@ -92,15 +92,15 @@ and c_ImageJ2MEScaleUtil__m_scaleArray_3__pAII = (jp_this, jp_p_images, jp_p_wid
       throw(JReturn(0.0))
     }
     l_index := jr_alen(l_images.contents)
-    jfirst_N70315 := 1.0
-    jfirst_N70315 := 0.0
+    jfirst_N70342 := 1.0
+    jfirst_N70342 := 0.0
     try {
       while !(!((jr_predec(l_index) >= 0.0))) {
           ignore(jr_aset(l_scaledImages.contents, l_index.contents, jm_scale_3__hOII(this.contents, jr_aget(l_images.contents, l_index.contents), l_width.contents, l_height.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        jfirst_N70315 := 0.0
+        jfirst_N70342 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -113,7 +113,7 @@ and c_ImageJ2MEScaleUtil__m_scaleArray_3__pAII = (jp_this, jp_p_images, jp_p_wid
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageJ2MEScaleUtil__m_scale_3__pOII = (jp_this, jp_p_image, jp_p_width, jp_p_height) => {
+and c_ImageJ2MEScaleUtil__m_scale_3__pOII__xImage_int_int = (jp_this, jp_p_image, jp_p_width, jp_p_height) => {
   let this = ref(jp_this)
   let p_image = ref(jp_p_image)
   let p_width = ref(jp_p_width)
@@ -131,9 +131,9 @@ and c_ImageJ2MEScaleUtil__m_scale_3__pOII = (jp_this, jp_p_image, jp_p_width, jp
   let l_dx = ref(0.0)
   let l_dy = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N71158 = ref(0.0)
+  let jfirst_N71185 = ref(0.0)
   let l_index2 = ref(0.0)
-  let jfirst_N71217 = ref(0.0)
+  let jfirst_N71244 = ref(0.0)
   let l_scaledImage = ref(0.0)
   try {
     l_image := p_image.contents
@@ -151,7 +151,7 @@ and c_ImageJ2MEScaleUtil__m_scale_3__pOII = (jp_this, jp_p_image, jp_p_width, jp
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_getRGB_7__hAIIIIII(l_image.contents, l_originalData.contents, 0.0, jm_getWidth_0(l_image.contents), 0.0, 0.0, jm_getWidth_0(l_image.contents), jm_getHeight_0(l_image.contents)))
+    ignore(jm_getRGB_7__hAIIIIII__xintA_int_int_int_int_int_int(l_image.contents, l_originalData.contents, 0.0, jm_getWidth_0(l_image.contents), 0.0, 0.0, jm_getWidth_0(l_image.contents), jm_getHeight_0(l_image.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -165,14 +165,14 @@ and c_ImageJ2MEScaleUtil__m_scale_3__pOII = (jp_this, jp_p_image, jp_p_width, jp
     l_dx := 0.0
     l_dy := 0.0
     l_index := l_height.contents
-    jfirst_N71158 := 1.0
-    jfirst_N71158 := 0.0
+    jfirst_N71185 := 1.0
+    jfirst_N71185 := 0.0
     try {
       while !(!((jr_predec(l_index) >= 0.0))) {
           l_dy := jishr((ji(jr_imul(l_index.contents, l_heightRatioFactor.contents))), 3.0)
           l_index2 := l_width.contents
-          jfirst_N71217 := 1.0
-          jfirst_N71217 := 0.0
+          jfirst_N71244 := 1.0
+          jfirst_N71244 := 0.0
           try {
             while !(!((jr_predec(l_index2) >= 0.0))) {
                 l_dx := jishr((ji(jr_imul(l_index2.contents, l_widthRatioFactor.contents))), 3.0)
@@ -180,7 +180,7 @@ and c_ImageJ2MEScaleUtil__m_scale_3__pOII = (jp_this, jp_p_image, jp_p_width, jp
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-              jfirst_N71217 := 0.0
+              jfirst_N71244 := 0.0
             }
           } catch {
           | JBreak => ()
@@ -188,7 +188,7 @@ and c_ImageJ2MEScaleUtil__m_scale_3__pOII = (jp_this, jp_p_image, jp_p_width, jp
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        jfirst_N71158 := 0.0
+        jfirst_N71185 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -196,7 +196,7 @@ and c_ImageJ2MEScaleUtil__m_scale_3__pOII = (jp_this, jp_p_image, jp_p_width, jp
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_scaledImage := c_Image__s_createRGBImage_4__hAIIZ(l_scaledData.contents, l_width.contents, l_height.contents, 1.0)
+    l_scaledImage := c_Image__s_createRGBImage_4__hAIIZ__xintA_int_int_boolean(l_scaledData.contents, l_width.contents, l_height.contents, 1.0)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

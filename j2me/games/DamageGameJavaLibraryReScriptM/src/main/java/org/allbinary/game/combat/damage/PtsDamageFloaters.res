@@ -76,7 +76,7 @@ and c_PtsDamageFloaters__init_1 = (jp_this, jp_p_layerInterface) => {
   let l_layerInterface = ref(0.0)
   let l_CHAR_ARRAY = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N70656 = ref(0.0)
+  let jfirst_N70671 = ref(0.0)
   try {
     l_layerInterface := p_layerInterface.contents
     ignore(c_DamageFloaters__init_0(this.contents))
@@ -94,21 +94,21 @@ and c_PtsDamageFloaters__init_1 = (jp_this, jp_p_layerInterface) => {
       throw(JReturn(0.0))
     }
     l_index := ji((jr_alen(c_PtsDamageFloaters__uget_lastDamageString(this.contents)) -. 1.0))
-    jfirst_N70656 := 1.0
-    if !((jfirst_N70656.contents != 0.0)) {
+    jfirst_N70671 := 1.0
+    if !((jfirst_N70671.contents != 0.0)) {
       l_index := ji((l_index.contents -. 1.0))
     }
-    jfirst_N70656 := 0.0
+    jfirst_N70671 := 0.0
     try {
       while !(!((l_index.contents >= 0.0))) {
           ignore(jr_aset(c_PtsDamageFloaters__uget_lastDamageString(this.contents), l_index.contents, l_CHAR_ARRAY.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N70656.contents != 0.0)) {
+        if !((jfirst_N70671.contents != 0.0)) {
           l_index := ji((l_index.contents -. 1.0))
         }
-        jfirst_N70656 := 0.0
+        jfirst_N70671 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -168,7 +168,7 @@ and c_PtsDamageFloaters__m_add_1__pI = (jp_this, jp_p_damage) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_PtsDamageFloaters__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_PtsDamageFloaters__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -176,7 +176,7 @@ and c_PtsDamageFloaters__m_paint_1__pO = (jp_this, jp_p_graphics) => {
   let l_x = ref(0.0)
   let l_y = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N71316 = ref(0.0)
+  let jfirst_N71331 = ref(0.0)
   let l_delta = ref(0.0)
   try {
     l_graphics := p_graphics.contents
@@ -193,11 +193,11 @@ and c_PtsDamageFloaters__m_paint_1__pO = (jp_this, jp_p_graphics) => {
       throw(JReturn(0.0))
     }
     l_index := ji((jr_alen(c_PtsDamageFloaters__uget_lastDamage(this.contents)) -. 1.0))
-    jfirst_N71316 := 1.0
-    if !((jfirst_N71316.contents != 0.0)) {
+    jfirst_N71331 := 1.0
+    if !((jfirst_N71331.contents != 0.0)) {
       l_index := ji((l_index.contents -. 1.0))
     }
-    jfirst_N71316 := 0.0
+    jfirst_N71331 := 0.0
     try {
       while !(!((l_index.contents >= 0.0))) {
           if (jr_aget(c_PtsDamageFloaters__uget_lastDamage(this.contents), l_index.contents) != 0.0) {
@@ -219,10 +219,10 @@ and c_PtsDamageFloaters__m_paint_1__pO = (jp_this, jp_p_graphics) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N71316.contents != 0.0)) {
+        if !((jfirst_N71331.contents != 0.0)) {
           l_index := ji((l_index.contents -. 1.0))
         }
-        jfirst_N71316 := 0.0
+        jfirst_N71331 := 0.0
       }
     } catch {
     | JBreak => ()

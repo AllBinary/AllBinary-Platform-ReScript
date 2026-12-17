@@ -46,11 +46,11 @@ and c_CategoryTag__init_0 = (jp_this) => {
       throw(JReturn(0.0))
     }
     ignore(c_CategoryTag__initFields(this.contents))
-    ignore(jm_setTagHelperFactory_1__hO(this.contents, c_CategoryHelperFactory__new_0()))
+    ignore(jm_setTagHelperFactory_1__hO__xCategoryHelperFactory(this.contents, c_CategoryHelperFactory__new_0()))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setTagRequestHelperFactory_1__hO(this.contents, c_CategoryRequestHelperFactory__new_0()))
+    ignore(jm_setTagRequestHelperFactory_1__hO__xCategoryRequestHelperFactory(this.contents, c_CategoryRequestHelperFactory__new_0()))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -210,7 +210,7 @@ and c_CategoryTag__m_doStartTag_0 = (jp_this) => {
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
-              if (jm_compareTo_1__hU(jm_getCommand_0(this.contents), jgetf_VIEW(c_CategoryData__s_getInstance_0())) == 0.0) {
+              if (jm_compareTo_1__hS(jm_getCommand_0(this.contents), jgetf_VIEW(c_CategoryData__s_getInstance_0())) == 0.0) {
                 l_output := jm_viewCategory_0(this.contents)
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
@@ -221,7 +221,7 @@ and c_CategoryTag__m_doStartTag_0 = (jp_this) => {
                     throw(JBreak)
                   }
                 }
-              } else if (jm_compareTo_1__hU(jm_getCommand_0(this.contents), jgetf_VIEW(c_CategoryData__s_getInstance_0())) == 0.0) {
+              } else if (jm_compareTo_1__hS(jm_getCommand_0(this.contents), jgetf_VIEW(c_CategoryData__s_getInstance_0())) == 0.0) {
                 l_output := jm_viewCategories_0(this.contents)
                 if (jexc.contents != 0.0) {
                   throw(JBreak)

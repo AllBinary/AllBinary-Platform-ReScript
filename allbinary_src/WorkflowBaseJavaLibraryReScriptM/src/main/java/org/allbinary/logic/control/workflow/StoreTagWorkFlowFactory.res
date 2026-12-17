@@ -81,7 +81,7 @@ and c_StoreTagWorkFlowFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_StoreTagWorkFlowFactory__m_getInstance_3__pOOO = (jp_this, jp_p_abeClientInformation, jp_p_propertiesHashMap, jp_p_pageContext) => {
+and c_StoreTagWorkFlowFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_HashMap_PageContext = (jp_this, jp_p_abeClientInformation, jp_p_propertiesHashMap, jp_p_pageContext) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let p_propertiesHashMap = ref(jp_p_propertiesHashMap)
@@ -144,7 +144,7 @@ and c_StoreTagWorkFlowFactory__m_getInstance_3__pOOO = (jp_this, jp_p_abeClientI
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jr_aset(l_classes.contents, 1.0, jm_getClass_2__hOS(c_AbeFactory__s_getInstance_0(), l_abeClientInformation.contents, jr_str(jr_lit("jls_a9d13ba130eb6e27")))))
+          ignore(jr_aset(l_classes.contents, 1.0, jm_getClass_2__hOS__xAbeClientInformationInterface_String(c_AbeFactory__s_getInstance_0(), l_abeClientInformation.contents, jr_str(jr_lit("jls_a9d13ba130eb6e27")))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -156,7 +156,7 @@ and c_StoreTagWorkFlowFactory__m_getInstance_3__pOOO = (jp_this, jp_p_abeClientI
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          throw(JReturn(jm_getInstance_4__hOSAA(c_AbeFactory__s_getInstance_0(), l_abeClientInformation.contents, l_workFlowClassName.contents, l_classes.contents, l_params.contents)))
+          throw(JReturn(jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA(c_AbeFactory__s_getInstance_0(), l_abeClientInformation.contents, l_workFlowClassName.contents, l_classes.contents, l_params.contents)))
           throw(JBreak)
         l_workFlowClassName := jm_get_1__hS(l_propertiesHashMap.contents, c_DynamicObjectData__sget_NAME())
       }

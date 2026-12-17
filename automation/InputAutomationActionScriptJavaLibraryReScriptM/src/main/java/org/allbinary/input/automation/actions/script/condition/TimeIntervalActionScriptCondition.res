@@ -57,7 +57,7 @@ and c_TimeIntervalActionScriptCondition__init_1 = (jp_this, jp_p_node) => {
   let l_actionNode = ref(0.0)
   let l_nodeList = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N70347 = ref(0.0)
+  let jfirst_N71645 = ref(0.0)
   let l_childNode = ref(0.0)
   let l_interval = ref(0.0)
   try {
@@ -77,11 +77,11 @@ and c_TimeIntervalActionScriptCondition__init_1 = (jp_this, jp_p_node) => {
         throw(JReturn(0.0))
       }
       l_index := 0.0
-      jfirst_N70347 := 1.0
-      if !((jfirst_N70347.contents != 0.0)) {
+      jfirst_N71645 := 1.0
+      if !((jfirst_N71645.contents != 0.0)) {
         l_index := ji((l_index.contents +. 1.0))
       }
-      jfirst_N70347 := 0.0
+      jfirst_N71645 := 0.0
       try {
         while !(!((l_index.contents < jm_getLength_0(l_nodeList.contents)))) {
             l_childNode := jm_item_1__hI(l_nodeList.contents, l_index.contents)
@@ -89,11 +89,11 @@ and c_TimeIntervalActionScriptCondition__init_1 = (jp_this, jp_p_node) => {
               throw(JBreak)
             }
             if (jm_compareTo_1__hS(jm_getNodeName_0(l_childNode.contents), c_TimeIntervalActionScriptConditionData__sget_TIME()) == 0.0) {
-              l_interval := c_DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode.contents)
+              l_interval := c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode.contents)
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
-              ignore(jm_setTimeDelayHelper_1__hO(this.contents, c_TimeDelayHelper__new_1(c_Integer__s_valueOfString_1(l_interval.contents))))
+              ignore(jm_setTimeDelayHelper_1__hO__xTimeDelayHelper(this.contents, c_TimeDelayHelper__new_1(c_Integer__s_valueOfString_1(l_interval.contents))))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
@@ -103,10 +103,10 @@ and c_TimeIntervalActionScriptCondition__init_1 = (jp_this, jp_p_node) => {
                 throw(JBreak)
               }
             }
-          if !((jfirst_N70347.contents != 0.0)) {
+          if !((jfirst_N71645.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N70347 := 0.0
+          jfirst_N71645 := 0.0
         }
       } catch {
       | JBreak => ()
@@ -152,7 +152,7 @@ and c_TimeIntervalActionScriptCondition__init_0 = (jp_this) => {
       throw(JReturn(0.0))
     }
     ignore(c_TimeIntervalActionScriptCondition__initFields(this.contents))
-    ignore(jm_setTimeDelayHelper_1__hO(this.contents, c_TimeDelayHelper__new_1(0.0)))
+    ignore(jm_setTimeDelayHelper_1__hO__xTimeDelayHelper(this.contents, c_TimeDelayHelper__new_1(0.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -224,14 +224,14 @@ and c_TimeIntervalActionScriptCondition__m_toHashMap_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_TimeIntervalActionScriptCondition__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_TimeIntervalActionScriptCondition__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
   let l_node = ref(0.0)
   try {
     l_document := p_document.contents
-    l_node := c_BasicProfileActionScriptCondition__m_toXmlNode_1__hO(this.contents, l_document.contents)
+    l_node := c_BasicProfileActionScriptCondition__m_toXmlNode_1__hO__xDocument(this.contents, l_document.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -260,7 +260,7 @@ and c_TimeIntervalActionScriptCondition__m_getTimeDelayHelper_0 = (jp_this) => {
   let this = ref(jp_this)
     c_TimeIntervalActionScriptCondition__uget_timeHelper(this.contents)
 }
-and c_TimeIntervalActionScriptCondition__m_setTimeDelayHelper_1__pO = (jp_this, jp_p_timeHelper) => {
+and c_TimeIntervalActionScriptCondition__m_setTimeDelayHelper_1__pO__xTimeDelayHelper = (jp_this, jp_p_timeHelper) => {
   let this = ref(jp_this)
   let p_timeHelper = ref(jp_p_timeHelper)
   let l_timeHelper = ref(0.0)
@@ -268,7 +268,7 @@ and c_TimeIntervalActionScriptCondition__m_setTimeDelayHelper_1__pO = (jp_this, 
     ignore(c_TimeIntervalActionScriptCondition__uset_timeHelper(this.contents, l_timeHelper.contents))
     0.0
 }
-and c_TimeIntervalActionScriptCondition__m_shouldProcess_1__pO = (jp_this, jp_p_frame) => {
+and c_TimeIntervalActionScriptCondition__m_shouldProcess_1__pO__xLong = (jp_this, jp_p_frame) => {
   let this = ref(jp_this)
   let p_frame = ref(jp_p_frame)
   let l_frame = ref(0.0)
@@ -284,7 +284,7 @@ and c_TimeIntervalActionScriptCondition__m_shouldProcess_1__pO = (jp_this, jp_p_
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      c_BasicProfileActionScriptCondition__m_shouldProcess_1__hO(this.contents, l_frame.contents)
+      c_BasicProfileActionScriptCondition__m_shouldProcess_1__hO__xLong(this.contents, l_frame.contents)
     } else {
       0.0
     }

@@ -86,7 +86,7 @@ and c_RemoveActionScriptItemJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_RemoveActionScriptItemJPanel__u_setLayout_1__hO(this.contents, c_GridLayout__new_0()))
+    ignore(c_RemoveActionScriptItemJPanel__u_setLayout_1__hO__xGridLayout(this.contents, c_GridLayout__new_0()))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -94,7 +94,7 @@ and c_RemoveActionScriptItemJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addActionListener_1__hO(c_RemoveActionScriptItemJPanel__uget_removeJButton(this.contents), c_RemoveActionScriptItemJPanel_1__new_1(this.contents)))
+    ignore(jm_addActionListener_1__hO__xActionListener(c_RemoveActionScriptItemJPanel__uget_removeJButton(this.contents), c_RemoveActionScriptItemJPanel_1__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -107,7 +107,7 @@ and c_RemoveActionScriptItemJPanel__m_initComponents_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_RemoveActionScriptItemJPanel__m_removeJButtonActionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_RemoveActionScriptItemJPanel__m_removeJButtonActionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -168,13 +168,13 @@ and c_RemoveActionScriptItemJPanel_1__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_RemoveActionScriptItemJPanel_1__m_actionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_RemoveActionScriptItemJPanel_1__m_actionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_RemoveActionScriptItemJPanel_1__u_removeJButtonActionPerformed_1__hU(this.contents, l_evt.contents))
+    ignore(c_RemoveActionScriptItemJPanel_1__u_removeJButtonActionPerformed_1__hU__xActionEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

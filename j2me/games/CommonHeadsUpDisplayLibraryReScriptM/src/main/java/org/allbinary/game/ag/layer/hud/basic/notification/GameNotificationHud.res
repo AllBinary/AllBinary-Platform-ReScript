@@ -97,7 +97,7 @@ and c_GameNotificationHud__new_4 = (jp_p_location, jp_p_direction, jp_p_bufferZo
   | JReturn(jrv) => jrv
   }
 }
-and c_GameNotificationHud__m_onEvent_1__pO = (jp_this, jp_p_eventObject) => {
+and c_GameNotificationHud__m_onEvent_1__pO__xAllBinaryEventObject = (jp_this, jp_p_eventObject) => {
   let this = ref(jp_this)
   let p_eventObject = ref(jp_p_eventObject)
   let l_eventObject = ref(0.0)
@@ -112,7 +112,7 @@ and c_GameNotificationHud__m_onEvent_1__pO = (jp_this, jp_p_eventObject) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GameNotificationHud__m_onGameNotificationEvent_1__pO = (jp_this, jp_p_gameNotificationEvent) => {
+and c_GameNotificationHud__m_onGameNotificationEvent_1__pO__xGameNotificationEvent = (jp_this, jp_p_gameNotificationEvent) => {
   let this = ref(jp_this)
   let p_gameNotificationEvent = ref(jp_p_gameNotificationEvent)
   let l_gameNotificationEvent = ref(0.0)
@@ -134,7 +134,7 @@ and c_GameNotificationHud__m_onGameNotificationEvent_1__pO = (jp_this, jp_p_game
   | JReturn(jrv) => jrv
   }
 }
-and c_GameNotificationHud__m_add_4__pSOOO = (jp_this, jp_p_string, jp_p_seconds, jp_p_basicColor, jp_p_permanent) => {
+and c_GameNotificationHud__m_add_4__pSOOO__xString_Integer_BasicColor_Boolean = (jp_this, jp_p_string, jp_p_seconds, jp_p_basicColor, jp_p_permanent) => {
   let this = ref(jp_this)
   let p_string = ref(jp_p_string)
   let p_seconds = ref(jp_p_seconds)
@@ -154,7 +154,7 @@ and c_GameNotificationHud__m_processTick_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_GameNotificationHud__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_GameNotificationHud__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)

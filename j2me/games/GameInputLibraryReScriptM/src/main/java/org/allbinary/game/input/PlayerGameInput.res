@@ -78,17 +78,17 @@ and c_PlayerGameInput__new_3 = (jp_p_gameKeyEventList, jp_p_removalGameKeyEventL
   | JReturn(jrv) => jrv
   }
 }
-and c_PlayerGameInput__m_onPressGameKeyEvent_1__pO = (jp_this, jp_p_gameKeyEvent) => {
+and c_PlayerGameInput__m_onPressGameKeyEvent_1__pO__xGameKeyEvent = (jp_this, jp_p_gameKeyEvent) => {
   let this = ref(jp_this)
   let p_gameKeyEvent = ref(jp_p_gameKeyEvent)
   let l_gameKeyEvent = ref(0.0)
   try {
     l_gameKeyEvent := p_gameKeyEvent.contents
-    ignore(jm_add_1__hO(this.contents, l_gameKeyEvent.contents))
+    ignore(jm_add_1__hO__xGameKeyEvent(this.contents, l_gameKeyEvent.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addForRemoval_1__hO(this.contents, l_gameKeyEvent.contents))
+    ignore(jm_addForRemoval_1__hO__xGameKeyEvent(this.contents, l_gameKeyEvent.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -97,13 +97,13 @@ and c_PlayerGameInput__m_onPressGameKeyEvent_1__pO = (jp_this, jp_p_gameKeyEvent
   | JReturn(jrv) => jrv
   }
 }
-and c_PlayerGameInput__m_onDownGameKeyEvent_1__pO = (jp_this, jp_p_gameKeyEvent) => {
+and c_PlayerGameInput__m_onDownGameKeyEvent_1__pO__xGameKeyEvent = (jp_this, jp_p_gameKeyEvent) => {
   let this = ref(jp_this)
   let p_gameKeyEvent = ref(jp_p_gameKeyEvent)
   let l_gameKeyEvent = ref(0.0)
   try {
     l_gameKeyEvent := p_gameKeyEvent.contents
-    ignore(jm_add_1__hO(this.contents, l_gameKeyEvent.contents))
+    ignore(jm_add_1__hO__xGameKeyEvent(this.contents, l_gameKeyEvent.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -112,17 +112,17 @@ and c_PlayerGameInput__m_onDownGameKeyEvent_1__pO = (jp_this, jp_p_gameKeyEvent)
   | JReturn(jrv) => jrv
   }
 }
-and c_PlayerGameInput__m_onDownKeyEvent_1__pO = (jp_this, jp_p_gameKeyEvent) => {
+and c_PlayerGameInput__m_onDownKeyEvent_1__pO__xGameKeyEvent = (jp_this, jp_p_gameKeyEvent) => {
   let this = ref(jp_this)
   let p_gameKeyEvent = ref(jp_p_gameKeyEvent)
   let l_gameKeyEvent = ref(0.0)
   try {
     l_gameKeyEvent := p_gameKeyEvent.contents
-    ignore(jm_add_1__hO(this.contents, l_gameKeyEvent.contents))
+    ignore(jm_add_1__hO__xGameKeyEvent(this.contents, l_gameKeyEvent.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addForRemoval_1__hO(this.contents, l_gameKeyEvent.contents))
+    ignore(jm_addForRemoval_1__hO__xGameKeyEvent(this.contents, l_gameKeyEvent.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -131,7 +131,7 @@ and c_PlayerGameInput__m_onDownKeyEvent_1__pO = (jp_this, jp_p_gameKeyEvent) => 
   | JReturn(jrv) => jrv
   }
 }
-and c_PlayerGameInput__m_onDownKey_1__pO = (jp_this, jp_p_gameKeyEvent) => {
+and c_PlayerGameInput__m_onDownKey_1__pO__xInteger = (jp_this, jp_p_gameKeyEvent) => {
   let this = ref(jp_this)
   let p_gameKeyEvent = ref(jp_p_gameKeyEvent)
   let l_gameKeyEvent = ref(0.0)
@@ -146,13 +146,13 @@ and c_PlayerGameInput__m_onDownKey_1__pO = (jp_this, jp_p_gameKeyEvent) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_PlayerGameInput__m_onUpGameKeyEvent_1__pO = (jp_this, jp_p_gameKeyEvent) => {
+and c_PlayerGameInput__m_onUpGameKeyEvent_1__pO__xGameKeyEvent = (jp_this, jp_p_gameKeyEvent) => {
   let this = ref(jp_this)
   let p_gameKeyEvent = ref(jp_p_gameKeyEvent)
   let l_gameKeyEvent = ref(0.0)
   try {
     l_gameKeyEvent := p_gameKeyEvent.contents
-    ignore(jm_addForRemoval_1__hO(this.contents, l_gameKeyEvent.contents))
+    ignore(jm_addForRemoval_1__hO__xGameKeyEvent(this.contents, l_gameKeyEvent.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -161,14 +161,14 @@ and c_PlayerGameInput__m_onUpGameKeyEvent_1__pO = (jp_this, jp_p_gameKeyEvent) =
   | JReturn(jrv) => jrv
   }
 }
-and c_PlayerGameInput__m_onUpKeyEvent_1__pO = (jp_this, jp_p_gameKeyEvent) => {
+and c_PlayerGameInput__m_onUpKeyEvent_1__pO__xInteger = (jp_this, jp_p_gameKeyEvent) => {
   let this = ref(jp_this)
   let p_gameKeyEvent = ref(jp_p_gameKeyEvent)
   let l_gameKeyEvent = ref(0.0)
     l_gameKeyEvent := p_gameKeyEvent.contents
     0.0
 }
-and c_PlayerGameInput__m_onEvent_1__pO = (jp_this, jp_p_eventObject) => {
+and c_PlayerGameInput__m_onEvent_1__pO__xAllBinaryEventObject = (jp_this, jp_p_eventObject) => {
   let this = ref(jp_this)
   let p_eventObject = ref(jp_p_eventObject)
   let l_eventObject = ref(0.0)

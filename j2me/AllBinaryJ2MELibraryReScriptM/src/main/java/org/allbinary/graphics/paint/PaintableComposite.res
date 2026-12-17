@@ -62,7 +62,7 @@ and c_PaintableComposite__new_1 = (jp_p_paintableArray) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_PaintableComposite__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_PaintableComposite__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -78,7 +78,7 @@ and c_PaintableComposite__m_paint_1__pO = (jp_this, jp_p_graphics) => {
     jfirst_N66519 := 0.0
     try {
       while !(!((l_index.contents >= 0.0))) {
-          ignore(jm_paint_1__hO(jr_aget(c_PaintableComposite__uget_paintableArray(this.contents), l_index.contents), l_graphics.contents))
+          ignore(jm_paint_1__hO__xGraphics(jr_aget(c_PaintableComposite__uget_paintableArray(this.contents), l_index.contents), l_graphics.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -98,7 +98,7 @@ and c_PaintableComposite__m_paint_1__pO = (jp_this, jp_p_graphics) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_PaintableComposite__m_paintThreed_1__pO = (jp_this, jp_p_graphics) => {
+and c_PaintableComposite__m_paintThreed_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -114,7 +114,7 @@ and c_PaintableComposite__m_paintThreed_1__pO = (jp_this, jp_p_graphics) => {
     jfirst_N66722 := 0.0
     try {
       while !(!((l_index.contents >= 0.0))) {
-          ignore(jm_paintThreed_1__hO(jr_aget(c_PaintableComposite__uget_paintableArray(this.contents), l_index.contents), l_graphics.contents))
+          ignore(jm_paintThreed_1__hO__xGraphics(jr_aget(c_PaintableComposite__uget_paintableArray(this.contents), l_index.contents), l_graphics.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

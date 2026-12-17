@@ -98,11 +98,11 @@ and c_NativeLibraryHelperWrapper__m_load_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_constructor := jm_getConstructor_1__hA(l_myClass.contents, l_classes.contents)
+    l_constructor := jm_getConstructor_1__hA__xClassA(l_myClass.contents, l_classes.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_NativeLibraryHelperWrapper__uset_anyType(this.contents, jm_newInstance_1__hA(l_constructor.contents, l_params.contents)))
+    ignore(c_NativeLibraryHelperWrapper__uset_anyType(this.contents, jm_newInstance_1__hA__xAnyA(l_constructor.contents, l_params.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

@@ -179,7 +179,7 @@ and c_AllBinaryArrayImageRotationAnimationFactory__m_getInstance_1__pI = (jp_thi
   let l_size = ref(0.0)
   let l_image = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N74391 = ref(0.0)
+  let jfirst_N74418 = ref(0.0)
   try {
     l_instanceId := p_instanceId.contents
     l_scaledImageArray := jr_newArray(jr_alen(c_AllBinaryArrayImageRotationAnimationFactory__uget_imageArray(this.contents)))
@@ -192,21 +192,21 @@ and c_AllBinaryArrayImageRotationAnimationFactory__m_getInstance_1__pI = (jp_thi
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N74391 := 1.0
-    if !((jfirst_N74391.contents != 0.0)) {
+    jfirst_N74418 := 1.0
+    if !((jfirst_N74418.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N74391 := 0.0
+    jfirst_N74418 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
-          ignore(jr_aset(l_scaledImageArray.contents, l_index.contents, jm_createImage_5__hOIIII(c_AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil(this.contents), l_image.contents, jm_getWidth_0(l_image.contents), jm_getHeight_0(l_image.contents), jgetf_scaleWidth(c_AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties(this.contents)), jgetf_scaleHeight(c_AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties(this.contents)))))
+          ignore(jr_aset(l_scaledImageArray.contents, l_index.contents, jm_createImage_5__hOIIII__xImage_int_int_int_int(c_AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil(this.contents), l_image.contents, jm_getWidth_0(l_image.contents), jm_getHeight_0(l_image.contents), jgetf_scaleWidth(c_AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties(this.contents)), jgetf_scaleHeight(c_AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties(this.contents)))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N74391.contents != 0.0)) {
+        if !((jfirst_N74418.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N74391 := 0.0
+        jfirst_N74418 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -227,7 +227,7 @@ and c_AllBinaryArrayImageRotationAnimationFactory__m_getInstance_1__pI = (jp_thi
   | JReturn(jrv) => jrv
   }
 }
-and c_AllBinaryArrayImageRotationAnimationFactory__m_setImageArray_1__pA = (jp_this, jp_p_imageArray) => {
+and c_AllBinaryArrayImageRotationAnimationFactory__m_setImageArray_1__pA__xImageA = (jp_this, jp_p_imageArray) => {
   let this = ref(jp_this)
   let p_imageArray = ref(jp_p_imageArray)
   let l_imageArray = ref(0.0)

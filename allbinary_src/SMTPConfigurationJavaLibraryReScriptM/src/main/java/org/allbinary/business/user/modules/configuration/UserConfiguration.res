@@ -116,7 +116,7 @@ and c_UserConfiguration__m_getUserEmailConfigurationInterface_0 = (jp_this) => {
   let this = ref(jp_this)
     c_UserConfiguration__uget_userEmailConfigurationInterface(this.contents)
 }
-and c_UserConfiguration__m_setUserEmailConfigurationInterface_1__pO = (jp_this, jp_p_userEmailConfigurationInterface) => {
+and c_UserConfiguration__m_setUserEmailConfigurationInterface_1__pO__xUserEmailConfigurationInterface = (jp_this, jp_p_userEmailConfigurationInterface) => {
   let this = ref(jp_this)
   let p_userEmailConfigurationInterface = ref(jp_p_userEmailConfigurationInterface)
   let l_userEmailConfigurationInterface = ref(0.0)
@@ -132,7 +132,7 @@ and c_UserConfiguration__m_getTimeLastModified_0 = (jp_this) => {
   let this = ref(jp_this)
     c_UserConfiguration__uget_timeLastModified(this.contents)
 }
-and c_UserConfiguration__m_setTimeCreated_1__pO = (jp_this, jp_p_timeCreated) => {
+and c_UserConfiguration__m_setTimeCreated_1__pO__xTimeCreated = (jp_this, jp_p_timeCreated) => {
   let this = ref(jp_this)
   let p_timeCreated = ref(jp_p_timeCreated)
   let l_timeCreated = ref(0.0)
@@ -140,7 +140,7 @@ and c_UserConfiguration__m_setTimeCreated_1__pO = (jp_this, jp_p_timeCreated) =>
     ignore(c_UserConfiguration__uset_timeCreated(this.contents, l_timeCreated.contents))
     0.0
 }
-and c_UserConfiguration__m_setTimeLastModified_1__pO = (jp_this, jp_p_timeLastModified) => {
+and c_UserConfiguration__m_setTimeLastModified_1__pO__xTimeLastModified = (jp_this, jp_p_timeLastModified) => {
   let this = ref(jp_this)
   let p_timeLastModified = ref(jp_p_timeLastModified)
   let l_timeLastModified = ref(0.0)

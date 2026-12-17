@@ -85,7 +85,7 @@ and c_VectorMirrorGenerator__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_VectorMirrorGenerator__m_getInstance_2__pAI = (jp_this, jp_p_points, jp_p_width) => {
+and c_VectorMirrorGenerator__m_getInstance_2__pAI__xintAAA_int = (jp_this, jp_p_points, jp_p_width) => {
   let this = ref(jp_this)
   let p_points = ref(jp_p_points)
   let p_width = ref(jp_p_width)
@@ -159,7 +159,7 @@ and c_VectorMirrorGenerator__m_getInstance_2__pAI = (jp_this, jp_p_points, jp_p_
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                ignore(jm_add_1__hO(l_pointsBasicArrayList.contents, l_pointBasicArrayList.contents))
+                ignore(jm_add_1__hO__xBasicArrayList(l_pointsBasicArrayList.contents, l_pointBasicArrayList.contents))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
@@ -182,7 +182,7 @@ and c_VectorMirrorGenerator__m_getInstance_2__pAI = (jp_this, jp_p_points, jp_p_
           jfirst_N69097 := 0.0
           try {
             while !(!((l_index.contents < jr_alen(l_points.contents)))) {
-                ignore(jm_add_1__hU(l_pointsBasicArrayList.contents, jm_getInstance_2__hOI(this.contents, jr_aget(jgetf_objectArray(l_pointsBasicArrayList.contents), l_index.contents), l_width.contents)))
+                ignore(jm_add_1__hU(l_pointsBasicArrayList.contents, jm_getInstance_2__hOI__xBasicArrayList_int(this.contents, jr_aget(jgetf_objectArray(l_pointsBasicArrayList.contents), l_index.contents), l_width.contents)))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
@@ -197,7 +197,7 @@ and c_VectorMirrorGenerator__m_getInstance_2__pAI = (jp_this, jp_p_points, jp_p_
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_newPoints := jm_toAnimationArrayFromListOfPointList_1__hO(c_VectorMirrorGenerator__uget_vectorAnimationUtil(this.contents), l_pointsBasicArrayList.contents)
+          l_newPoints := jm_toAnimationArrayFromListOfPointList_1__hO__xBasicArrayList(c_VectorMirrorGenerator__uget_vectorAnimationUtil(this.contents), l_pointsBasicArrayList.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -230,7 +230,7 @@ and c_VectorMirrorGenerator__m_getInstance_2__pAI = (jp_this, jp_p_points, jp_p_
   | JReturn(jrv) => jrv
   }
 }
-and c_VectorMirrorGenerator__m_getInstance_2__pOI = (jp_this, jp_p_pointBasicArrayList, jp_p_width) => {
+and c_VectorMirrorGenerator__m_getInstance_2__pOI__xBasicArrayList_int = (jp_this, jp_p_pointBasicArrayList, jp_p_width) => {
   let this = ref(jp_this)
   let p_pointBasicArrayList = ref(jp_p_pointBasicArrayList)
   let p_width = ref(jp_p_width)

@@ -122,7 +122,7 @@ and c_PaymentGatewayHelper__m_insert_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_add_1__hO(c_PaymentGatewayEntityFactory__s_getInstance_0(), l_paymentGatewayInterface.contents))
+          ignore(jm_add_1__hO__xPaymentGatewayInterface(c_PaymentGatewayEntityFactory__s_getInstance_0(), l_paymentGatewayInterface.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -202,7 +202,7 @@ and c_PaymentGatewayHelper__m_update_0 = (jp_this) => {
               throw(JBreak)
             }
           }
-          ignore(jm_update_1__hO(c_PaymentGatewayEntityFactory__s_getInstance_0(), l_paymentGatewayInterface.contents))
+          ignore(jm_update_1__hO__xPaymentGatewayInterface(c_PaymentGatewayEntityFactory__s_getInstance_0(), l_paymentGatewayInterface.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

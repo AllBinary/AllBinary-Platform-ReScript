@@ -93,7 +93,7 @@ and c_PreGameSelectorPaintable__m_update_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_PreGameSelectorPaintable__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_PreGameSelectorPaintable__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -103,11 +103,11 @@ and c_PreGameSelectorPaintable__m_paint_1__pO = (jp_this, jp_p_graphics) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_paint_3__hOSI(c_PreGameSelectorPaintable__uget_canvasDrawLineString(this.contents), l_graphics.contents, c_PreGameSelectorPaintable__uget_title(this.contents), 0.0))
+    ignore(jm_paint_3__hOSI__xGraphics_String_int(c_PreGameSelectorPaintable__uget_canvasDrawLineString(this.contents), l_graphics.contents, c_PreGameSelectorPaintable__uget_title(this.contents), 0.0))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_paint_1__hO(jm_getPreGameSelectionForm_0(this.contents), l_graphics.contents))
+    ignore(jm_paint_1__hO__xGraphics(jm_getPreGameSelectionForm_0(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

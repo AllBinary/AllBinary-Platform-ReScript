@@ -99,7 +99,7 @@ and c_HelpPaintable__new_3 = (jp_p_title, jp_p_backgroundBasicColor, jp_p_basicC
   | JReturn(jrv) => jrv
   }
 }
-and c_HelpPaintable__m_updateMeasurement_1__pO = (jp_this, jp_p_graphics) => {
+and c_HelpPaintable__m_updateMeasurement_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -154,7 +154,7 @@ and c_HelpPaintable__m_updateMeasurement_1__pO = (jp_this, jp_p_graphics) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_HelpPaintable__m_setInputInfoP_1__pA = (jp_this, jp_p_inputInfo) => {
+and c_HelpPaintable__m_setInputInfoP_1__pA__xStringA = (jp_this, jp_p_inputInfo) => {
   let this = ref(jp_this)
   let p_inputInfo = ref(jp_p_inputInfo)
   let l_inputInfo = ref(0.0)
@@ -171,7 +171,7 @@ and c_HelpPaintable__m_setInputInfoP_1__pA = (jp_this, jp_p_inputInfo) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_HelpPaintable__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_HelpPaintable__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -181,7 +181,7 @@ and c_HelpPaintable__m_paint_1__pO = (jp_this, jp_p_graphics) => {
   let jfirst_N71179 = ref(0.0)
   try {
     l_graphics := p_graphics.contents
-    ignore(jm_process_1__hO(c_HelpPaintable__uget_myFontProcessor(this.contents), l_graphics.contents))
+    ignore(jm_process_1__hO__xGraphics(c_HelpPaintable__uget_myFontProcessor(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

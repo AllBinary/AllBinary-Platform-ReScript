@@ -163,7 +163,7 @@ and c_RootStoreCategoryProperties__init_b_2 = (jp_this, jp_p_transformInfoInterf
     }
     ignore(c_RootStoreCategoryProperties__initFields(this.contents))
     ignore(c_RootStoreCategoryProperties__uset_transformInfoInterface(this.contents, l_transformInfoInterface.contents))
-    l_categoryPath := c_CategoryUtil__s_getNameFromNode_1__hO(l_node.contents)
+    l_categoryPath := c_CategoryUtil__s_getNameFromNode_1__hO__xNode(l_node.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -299,7 +299,7 @@ and c_RootStoreCategoryProperties__m_initPath_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setRootFilePath_1__hO(this.contents, c_AbPath__new_2(jr_concat(c_URLGLOBALS__s_getMainPath_0(), l_postPath.contents), jgetf_EMPTY_STRING(c_StringUtil__s_getInstance_0()))))
+    ignore(jm_setRootFilePath_1__hO__xAbPath(this.contents, c_AbPath__new_2(jr_concat(c_URLGLOBALS__s_getMainPath_0(), l_postPath.contents), jgetf_EMPTY_STRING(c_StringUtil__s_getInstance_0()))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -320,7 +320,7 @@ and c_RootStoreCategoryProperties__m_getKey_0 = (jp_this) => {
   let this = ref(jp_this)
     jm_getValue_0(this.contents)
 }
-and c_RootStoreCategoryProperties__m_setPath_1__pO = (jp_this, jp_p_path) => {
+and c_RootStoreCategoryProperties__m_setPath_1__pO__xAbPath = (jp_this, jp_p_path) => {
   let this = ref(jp_this)
   let p_path = ref(jp_p_path)
   let l_path = ref(0.0)
@@ -328,7 +328,7 @@ and c_RootStoreCategoryProperties__m_setPath_1__pO = (jp_this, jp_p_path) => {
     ignore(c_RootStoreCategoryProperties__uset_abPath(this.contents, l_path.contents))
     0.0
 }
-and c_RootStoreCategoryProperties__m_setRootFilePath_1__pO = (jp_this, jp_p_value) => {
+and c_RootStoreCategoryProperties__m_setRootFilePath_1__pO__xAbPath = (jp_this, jp_p_value) => {
   let this = ref(jp_this)
   let p_value = ref(jp_p_value)
   let l_value = ref(0.0)
@@ -348,7 +348,7 @@ and c_RootStoreCategoryProperties__m_getWebAppPath_0 = (jp_this) => {
   let this = ref(jp_this)
     c_RootStoreCategoryProperties__uget_webAppAbPath(this.contents)
 }
-and c_RootStoreCategoryProperties__m_getPath_1__pO = (jp_this, jp_p_categoryHierarchyInterface) => {
+and c_RootStoreCategoryProperties__m_getPath_1__pO__xCategoryHierarchyInterface = (jp_this, jp_p_categoryHierarchyInterface) => {
   let this = ref(jp_this)
   let p_categoryHierarchyInterface = ref(jp_p_categoryHierarchyInterface)
   let l_categoryHierarchyInterface = ref(0.0)
@@ -409,7 +409,7 @@ and c_RootStoreCategoryProperties__m_toValidationInfoDoc_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_RootStoreCategoryProperties__m_toValidationInfoNode_1__pO = (jp_this, jp_p_document) => {
+and c_RootStoreCategoryProperties__m_toValidationInfoNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)

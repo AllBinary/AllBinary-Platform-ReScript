@@ -95,7 +95,7 @@ and c_StoreAdminUserEmailEventHandlerSingletons__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_StoreAdminUserEmailEventHandlerSingletons__m_getInstance_3__pOOO = (jp_this, jp_p_userEmailEventNameData, jp_p_abeClientInformation, jp_p_storeFrontInterface) => {
+and c_StoreAdminUserEmailEventHandlerSingletons__m_getInstance_3__pOOO__xUserEmailEventNameData_AbeClientInformationInterface_StoreFrontInterface = (jp_this, jp_p_userEmailEventNameData, jp_p_abeClientInformation, jp_p_storeFrontInterface) => {
   let this = ref(jp_this)
   let p_userEmailEventNameData = ref(jp_p_userEmailEventNameData)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
@@ -116,7 +116,7 @@ and c_StoreAdminUserEmailEventHandlerSingletons__m_getInstance_3__pOOO = (jp_thi
         throw(JReturn(0.0))
       }
     }
-    l_userEmailEventHandler := jm_get_1__hO(c_StoreAdminUserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap(this.contents), l_userEmailEventNameData.contents)
+    l_userEmailEventHandler := jm_get_1__hO__xUserEmailEventNameData(c_StoreAdminUserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap(this.contents), l_userEmailEventNameData.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -127,15 +127,15 @@ and c_StoreAdminUserEmailEventHandlerSingletons__m_getInstance_3__pOOO = (jp_thi
           throw(JReturn(0.0))
         }
       }
-      l_userVector := jm_getStoreManagers_1__hO(c_UserEntityFactory__s_getInstance_0(), l_storeFrontInterface.contents)
+      l_userVector := jm_getStoreManagers_1__hO__xStoreFrontInterface(c_UserEntityFactory__s_getInstance_0(), l_storeFrontInterface.contents)
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      l_newUserEmailEventHandler := jm_getEventHandler_3__hOOO(c_EmailEventHandlerUtil__s_getInstance_0(), l_abeClientInformation.contents, l_userEmailEventNameData.contents, l_userVector.contents)
+      l_newUserEmailEventHandler := jm_getEventHandler_3__hOOO__xAbeClientInformationInterface_UserEmailEventNameData_BasicArrayList(c_EmailEventHandlerUtil__s_getInstance_0(), l_abeClientInformation.contents, l_userEmailEventNameData.contents, l_userVector.contents)
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_put_2__hOO(c_StoreAdminUserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap(this.contents), l_userEmailEventNameData.contents, l_newUserEmailEventHandler.contents))
+      ignore(jm_put_2__hOO__xUserEmailEventNameData_UserEmailEventHandler(c_StoreAdminUserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap(this.contents), l_userEmailEventNameData.contents, l_newUserEmailEventHandler.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }

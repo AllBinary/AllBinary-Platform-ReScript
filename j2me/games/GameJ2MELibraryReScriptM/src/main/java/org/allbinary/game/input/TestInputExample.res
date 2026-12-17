@@ -82,14 +82,14 @@ and c_TestInputExample__m_strafeRight_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_TestInputExample__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_TestInputExample__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
     l_graphics := p_graphics.contents
     0.0
 }
-and c_TestInputExample__m_paintThreed_1__pO = (jp_this, jp_p_graphics) => {
+and c_TestInputExample__m_paintThreed_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)

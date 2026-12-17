@@ -69,7 +69,7 @@ and c_TwoDimensionalConstraint__m_getWidth_0 = (jp_this) => {
   let this = ref(jp_this)
     c_TwoDimensionalConstraint__uget_widthSizeConstraintInterface(this.contents)
 }
-and c_TwoDimensionalConstraint__m_setHeight_1__pO = (jp_this, jp_p_heightSizeConstraintInterface) => {
+and c_TwoDimensionalConstraint__m_setHeight_1__pO__xSizeConstraintInterface = (jp_this, jp_p_heightSizeConstraintInterface) => {
   let this = ref(jp_this)
   let p_heightSizeConstraintInterface = ref(jp_p_heightSizeConstraintInterface)
   let l_heightSizeConstraintInterface = ref(0.0)
@@ -77,7 +77,7 @@ and c_TwoDimensionalConstraint__m_setHeight_1__pO = (jp_this, jp_p_heightSizeCon
     ignore(c_TwoDimensionalConstraint__uset_heightSizeConstraintInterface(this.contents, l_heightSizeConstraintInterface.contents))
     0.0
 }
-and c_TwoDimensionalConstraint__m_setWidth_1__pO = (jp_this, jp_p_widthSizeConstraintInterface) => {
+and c_TwoDimensionalConstraint__m_setWidth_1__pO__xSizeConstraintInterface = (jp_this, jp_p_widthSizeConstraintInterface) => {
   let this = ref(jp_this)
   let p_widthSizeConstraintInterface = ref(jp_p_widthSizeConstraintInterface)
   let l_widthSizeConstraintInterface = ref(0.0)

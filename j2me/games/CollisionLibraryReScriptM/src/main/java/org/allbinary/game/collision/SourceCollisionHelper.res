@@ -60,7 +60,7 @@ and c_SourceCollisionHelper__new_1 = (jp_p_layerInterface) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_SourceCollisionHelper__m_isCollidable_1__pO = (jp_this, jp_p_layerInterface) => {
+and c_SourceCollisionHelper__m_isCollidable_1__pO__xCollidableCompositeLayer = (jp_this, jp_p_layerInterface) => {
   let this = ref(jp_this)
   let p_layerInterface = ref(jp_p_layerInterface)
   let l_layerInterface = ref(0.0)

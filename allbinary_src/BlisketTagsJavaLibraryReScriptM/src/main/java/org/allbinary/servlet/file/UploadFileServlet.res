@@ -68,7 +68,7 @@ and c_UploadFileServlet__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_UploadFileServlet__m_processRequest_2__pOO = (jp_this, jp_p_request, jp_p_response) => {
+and c_UploadFileServlet__m_processRequest_2__pOO__xHttpServletRequest_HttpServletResponse = (jp_this, jp_p_request, jp_p_response) => {
   let this = ref(jp_this)
   let p_request = ref(jp_p_request)
   let p_response = ref(jp_p_response)
@@ -80,13 +80,13 @@ and c_UploadFileServlet__m_processRequest_2__pOO = (jp_this, jp_p_request, jp_p_
   let l_hashMap = ref(0.0)
   let l_authenticationHelper = ref(0.0)
   let l_e = ref(0.0)
-  let jsave_N73397 = ref(0.0)
+  let jsave_N73499 = ref(0.0)
   try {
     l_request := p_request.contents
     l_response := p_response.contents
     l_isError := 0.0
     l_inputStream := 0.0
-    ignore(jm_init_1__hO(c_BlisketServletUtil__s_getInstance_0(), l_request.contents))
+    ignore(jm_init_1__hO__xHttpServletRequest(c_BlisketServletUtil__s_getInstance_0(), l_request.contents))
     try {
       while !((jexc.contents != 0.0)) {
           ignore(c_UploadFileServlet__uset_requestHashMap(this.contents, jm_toHashMap_0(c_MultipartRequestParams__new_1(l_request.contents))))
@@ -109,12 +109,12 @@ and c_UploadFileServlet__m_processRequest_2__pOO = (jp_this, jp_p_request, jp_p_
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_authenticationHelper := jm_getInstance_2__hOO(c_AuthenticationHelperFactory__new_0(), l_hashMap.contents, l_request.contents)
+          l_authenticationHelper := jm_getInstance_2__hOO__xHashMap_HttpServletRequest(c_AuthenticationHelperFactory__new_0(), l_hashMap.contents, l_request.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
           if (jm_isAuthenticated_0(l_authenticationHelper.contents) != 0.0) {
-            if (jm_isAuthorized_2__hOS(c_AuthenticationHelperUtil__s_getInstance_0(), l_authenticationHelper.contents, l_filePath.contents) != 0.0) {
+            if (jm_isAuthorized_2__hOS__xAuthenticationHelper_String(c_AuthenticationHelperUtil__s_getInstance_0(), l_authenticationHelper.contents, l_filePath.contents) != 0.0) {
               ignore(jm_saveFile_1__hS(this.contents, l_filePath.contents))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
@@ -142,7 +142,7 @@ and c_UploadFileServlet__m_processRequest_2__pOO = (jp_this, jp_p_request, jp_p_
             }
           }
           throw(JBreak)
-        ignore(jm_init_1__hO(c_BlisketServletUtil__s_getInstance_0(), l_request.contents))
+        ignore(jm_init_1__hO__xHttpServletRequest(c_BlisketServletUtil__s_getInstance_0(), l_request.contents))
       }
     } catch {
     | JBreak => ()
@@ -162,7 +162,7 @@ and c_UploadFileServlet__m_processRequest_2__pOO = (jp_this, jp_p_request, jp_p_
         throw(JReturn(0.0))
       }
     }
-    jsave_N73397 := jexc.contents
+    jsave_N73499 := jexc.contents
     jexc := 0.0
     if (jnot(l_isError.contents) != 0.0) {
       ignore(jm_close_1__hU(c_StreamUtil__s_getInstance_0(), jm_getOutputStream_0(l_response.contents)))
@@ -170,11 +170,11 @@ and c_UploadFileServlet__m_processRequest_2__pOO = (jp_this, jp_p_request, jp_p_
         throw(JReturn(0.0))
       }
     }
-    if (jnot(jm_close_1__hO(c_StreamUtil__s_getInstance_0(), l_inputStream.contents)) != 0.0) {
+    if (jnot(jm_close_1__hO__xInputStream(c_StreamUtil__s_getInstance_0(), l_inputStream.contents)) != 0.0) {
       ()
     }
     if (jexc.contents == 0.0) {
-      jexc := jsave_N73397.contents
+      jexc := jsave_N73499.contents
     }
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
@@ -193,7 +193,7 @@ and c_UploadFileServlet__m_saveFile_1__pS = (jp_this, jp_p_filePath) => {
   let l_file = ref(0.0)
   let l_stringBuffer = ref(0.0)
   let l_byteArray = ref(0.0)
-  let jsave_N74590 = ref(0.0)
+  let jsave_N74692 = ref(0.0)
   try {
     l_filePath := p_filePath.contents
     l_fileOutputStream := 0.0
@@ -238,7 +238,7 @@ and c_UploadFileServlet__m_saveFile_1__pS = (jp_this, jp_p_filePath) => {
                 throw(JBreak)
               }
             }
-            ignore(c_HttpFileUploadUtil__s_log_1__hO(l_fileItem.contents))
+            ignore(c_HttpFileUploadUtil__s_log_1__hO__xFileItem(l_fileItem.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -256,11 +256,11 @@ and c_UploadFileServlet__m_saveFile_1__pS = (jp_this, jp_p_filePath) => {
                 throw(JBreak)
               }
             }
-            l_fileOutputStream := c_AbFileOutputStream__s_createFromAbFile_1__hO(l_file.contents)
+            l_fileOutputStream := c_AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile(l_file.contents)
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_write_1__hA(l_fileOutputStream.contents, l_byteArray.contents))
+            ignore(jm_write_1__hA__xbyteA(l_fileOutputStream.contents, l_byteArray.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -271,7 +271,7 @@ and c_UploadFileServlet__m_saveFile_1__pS = (jp_this, jp_p_filePath) => {
     } catch {
     | JBreak => ()
     }
-    jsave_N74590 := jexc.contents
+    jsave_N74692 := jexc.contents
     jexc := 0.0
     if (l_fileOutputStream.contents != 0.0) {
       ignore(jm_close_0(l_fileOutputStream.contents))
@@ -280,7 +280,7 @@ and c_UploadFileServlet__m_saveFile_1__pS = (jp_this, jp_p_filePath) => {
       }
     }
     if (jexc.contents == 0.0) {
-      jexc := jsave_N74590.contents
+      jexc := jsave_N74692.contents
     }
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
@@ -290,7 +290,7 @@ and c_UploadFileServlet__m_saveFile_1__pS = (jp_this, jp_p_filePath) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_UploadFileServlet__m_doGet_2__pOO = (jp_this, jp_p_request, jp_p_response) => {
+and c_UploadFileServlet__m_doGet_2__pOO__xHttpServletRequest_HttpServletResponse = (jp_this, jp_p_request, jp_p_response) => {
   let this = ref(jp_this)
   let p_request = ref(jp_p_request)
   let p_response = ref(jp_p_response)
@@ -299,7 +299,7 @@ and c_UploadFileServlet__m_doGet_2__pOO = (jp_this, jp_p_request, jp_p_response)
   try {
     l_request := p_request.contents
     l_response := p_response.contents
-    ignore(jm_processRequest_2__hOO(this.contents, l_request.contents, l_response.contents))
+    ignore(jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse(this.contents, l_request.contents, l_response.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -308,7 +308,7 @@ and c_UploadFileServlet__m_doGet_2__pOO = (jp_this, jp_p_request, jp_p_response)
   | JReturn(jrv) => jrv
   }
 }
-and c_UploadFileServlet__m_doPost_2__pOO = (jp_this, jp_p_request, jp_p_response) => {
+and c_UploadFileServlet__m_doPost_2__pOO__xHttpServletRequest_HttpServletResponse = (jp_this, jp_p_request, jp_p_response) => {
   let this = ref(jp_this)
   let p_request = ref(jp_p_request)
   let p_response = ref(jp_p_response)
@@ -317,7 +317,7 @@ and c_UploadFileServlet__m_doPost_2__pOO = (jp_this, jp_p_request, jp_p_response
   try {
     l_request := p_request.contents
     l_response := p_response.contents
-    ignore(jm_processRequest_2__hOO(this.contents, l_request.contents, l_response.contents))
+    ignore(jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse(this.contents, l_request.contents, l_response.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

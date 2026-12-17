@@ -64,7 +64,7 @@ and c_UniformLightColorOpenGLProcessor__new_2 = (jp_p_shaderComposite, jp_p_hand
   | JReturn(jrv) => jrv
   }
 }
-and c_UniformLightColorOpenGLProcessor__m_process_2__pOO = (jp_this, jp_p_gl, jp_p_unused) => {
+and c_UniformLightColorOpenGLProcessor__m_process_2__pOO__xGL10_Any = (jp_this, jp_p_gl, jp_p_unused) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let p_unused = ref(jp_p_unused)

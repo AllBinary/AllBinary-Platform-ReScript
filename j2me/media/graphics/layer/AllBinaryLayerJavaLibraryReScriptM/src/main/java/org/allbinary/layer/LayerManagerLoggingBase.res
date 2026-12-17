@@ -55,14 +55,14 @@ and c_LayerManagerLoggingBase__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_LayerManagerLoggingBase__m_append_1__pO = (jp_this, jp_p_layerInterface) => {
+and c_LayerManagerLoggingBase__m_append_1__pO__xAllBinaryLayer = (jp_this, jp_p_layerInterface) => {
   let this = ref(jp_this)
   let p_layerInterface = ref(jp_p_layerInterface)
   let l_layerInterface = ref(0.0)
     l_layerInterface := p_layerInterface.contents
     0.0
 }
-and c_LayerManagerLoggingBase__m_appendAt_2__pOI = (jp_this, jp_p_layerInterface, jp_p_index) => {
+and c_LayerManagerLoggingBase__m_appendAt_2__pOI__xAllBinaryLayer_int = (jp_this, jp_p_layerInterface, jp_p_index) => {
   let this = ref(jp_this)
   let p_layerInterface = ref(jp_p_layerInterface)
   let p_index = ref(jp_p_index)
@@ -72,14 +72,14 @@ and c_LayerManagerLoggingBase__m_appendAt_2__pOI = (jp_this, jp_p_layerInterface
     l_index := p_index.contents
     0.0
 }
-and c_LayerManagerLoggingBase__m_remove_1__pO = (jp_this, jp_p_layerInterface) => {
+and c_LayerManagerLoggingBase__m_remove_1__pO__xAllBinaryLayer = (jp_this, jp_p_layerInterface) => {
   let this = ref(jp_this)
   let p_layerInterface = ref(jp_p_layerInterface)
   let l_layerInterface = ref(0.0)
     l_layerInterface := p_layerInterface.contents
     0.0
 }
-and c_LayerManagerLoggingBase__m_removeResult_3__pOOZ = (jp_this, jp_p_layerManager, jp_p_layerInterface, jp_p_result) => {
+and c_LayerManagerLoggingBase__m_removeResult_3__pOOZ__xLayerManager_AllBinaryLayer_boolean = (jp_this, jp_p_layerManager, jp_p_layerInterface, jp_p_result) => {
   let this = ref(jp_this)
   let p_layerManager = ref(jp_p_layerManager)
   let p_layerInterface = ref(jp_p_layerInterface)

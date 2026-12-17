@@ -115,7 +115,7 @@ and c_AllBinaryMediaManager__s_init_1__pO = (jp_p_soundsFactoryInterface) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_AllBinaryMediaManager__s_shutdown_1__hO(l_soundsFactoryInterface.contents))
+    ignore(c_AllBinaryMediaManager__s_shutdown_1__hO__xSoundsFactoryInterface(l_soundsFactoryInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

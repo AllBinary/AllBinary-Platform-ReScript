@@ -72,7 +72,7 @@ and c_GameInputProcessor__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GameInputProcessor__m_processEvent_2__pOO = (jp_this, jp_p_allbinaryLayerManager, jp_p_gameKeyEvent) => {
+and c_GameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent = (jp_this, jp_p_allbinaryLayerManager, jp_p_gameKeyEvent) => {
   let this = ref(jp_this)
   let p_allbinaryLayerManager = ref(jp_p_allbinaryLayerManager)
   let p_gameKeyEvent = ref(jp_p_gameKeyEvent)
@@ -82,7 +82,7 @@ and c_GameInputProcessor__m_processEvent_2__pOO = (jp_this, jp_p_allbinaryLayerM
     l_gameKeyEvent := p_gameKeyEvent.contents
     0.0
 }
-and c_GameInputProcessor__m_processReleasedEvent_2__pOO = (jp_this, jp_p_allbinaryLayerManager, jp_p_gameKeyEvent) => {
+and c_GameInputProcessor__m_processReleasedEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent = (jp_this, jp_p_allbinaryLayerManager, jp_p_gameKeyEvent) => {
   let this = ref(jp_this)
   let p_allbinaryLayerManager = ref(jp_p_allbinaryLayerManager)
   let p_gameKeyEvent = ref(jp_p_gameKeyEvent)
@@ -92,7 +92,7 @@ and c_GameInputProcessor__m_processReleasedEvent_2__pOO = (jp_this, jp_p_allbina
     l_gameKeyEvent := p_gameKeyEvent.contents
     0.0
 }
-and c_GameInputProcessor__m_processAnalog_3__pOOI = (jp_this, jp_p_allbinaryLayerManager, jp_p_gameKeyEvent, jp_p_analogValue) => {
+and c_GameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int = (jp_this, jp_p_allbinaryLayerManager, jp_p_gameKeyEvent, jp_p_analogValue) => {
   let this = ref(jp_this)
   let p_allbinaryLayerManager = ref(jp_p_allbinaryLayerManager)
   let p_gameKeyEvent = ref(jp_p_gameKeyEvent)
@@ -105,7 +105,7 @@ and c_GameInputProcessor__m_processAnalog_3__pOOI = (jp_this, jp_p_allbinaryLaye
     l_analogValue := p_analogValue.contents
     0.0
 }
-and c_GameInputProcessor__m_process_2__pOO = (jp_this, jp_p_allbinaryLayerManager, jp_p_keyAsInteger) => {
+and c_GameInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_Integer = (jp_this, jp_p_allbinaryLayerManager, jp_p_keyAsInteger) => {
   let this = ref(jp_this)
   let p_allbinaryLayerManager = ref(jp_p_allbinaryLayerManager)
   let p_keyAsInteger = ref(jp_p_keyAsInteger)
@@ -115,7 +115,7 @@ and c_GameInputProcessor__m_process_2__pOO = (jp_this, jp_p_allbinaryLayerManage
     l_keyAsInteger := p_keyAsInteger.contents
     0.0
 }
-and c_GameInputProcessor__m_processReleased_2__pOO = (jp_this, jp_p_allbinaryLayerManager, jp_p_keyAsInteger) => {
+and c_GameInputProcessor__m_processReleased_2__pOO__xAllBinaryLayerManager_Integer = (jp_this, jp_p_allbinaryLayerManager, jp_p_keyAsInteger) => {
   let this = ref(jp_this)
   let p_allbinaryLayerManager = ref(jp_p_allbinaryLayerManager)
   let p_keyAsInteger = ref(jp_p_keyAsInteger)

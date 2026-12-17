@@ -50,7 +50,7 @@ and c_OpenGLObject3dProcessor__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_OpenGLObject3dProcessor__m_process_2__pOO = (jp_this, jp_p_gl, jp_p_object3d) => {
+and c_OpenGLObject3dProcessor__m_process_2__pOO__xGL10_Any = (jp_this, jp_p_gl, jp_p_object3d) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let p_object3d = ref(jp_p_object3d)
@@ -60,7 +60,7 @@ and c_OpenGLObject3dProcessor__m_process_2__pOO = (jp_this, jp_p_gl, jp_p_object
     l_object3d := p_object3d.contents
     0.0
 }
-and c_OpenGLObject3dProcessor__m_process_3__pOOI = (jp_this, jp_p_gl, jp_p_object3d, jp_p_index) => {
+and c_OpenGLObject3dProcessor__m_process_3__pOOI__xGL10_Any_int = (jp_this, jp_p_gl, jp_p_object3d, jp_p_index) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let p_object3d = ref(jp_p_object3d)

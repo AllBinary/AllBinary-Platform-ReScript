@@ -93,7 +93,7 @@ and c_CustomLoaderTag__m_setCustomLoaderWebappPath_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(c_URLGLOBALS__s_init_1__hO(l_urlGlobals.contents))
+          ignore(c_URLGLOBALS__s_init_1__hO__xAppUrlGlobals(l_urlGlobals.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

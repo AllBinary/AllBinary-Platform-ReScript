@@ -41,7 +41,7 @@ and c_TimeCreatedView__init_1 = (jp_this, jp_p_timeCreated) => {
       throw(JReturn(0.0))
     }
     ignore(c_TimeCreatedView__initFields(this.contents))
-    ignore(jm_setTimeCreated_1__hO(this.contents, l_timeCreated.contents))
+    ignore(jm_setTimeCreated_1__hO__xTimeCreated(this.contents, l_timeCreated.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -76,7 +76,7 @@ and c_TimeCreatedView__init_b_1 = (jp_this, jp_p_node) => {
       throw(JReturn(0.0))
     }
     ignore(c_TimeCreatedView__initFields(this.contents))
-    ignore(jm_setTimeCreated_1__hO(this.contents, c_TimeCreated__new_1(c_DomNodeHelper__s_getTextNodeValue_1__hO(l_node.contents))))
+    ignore(jm_setTimeCreated_1__hO__xTimeCreated(this.contents, c_TimeCreated__new_1(c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_node.contents))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -100,18 +100,18 @@ and c_TimeCreatedView__new_b_1 = (jp_p_node) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_TimeCreatedView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_TimeCreatedView__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
     l_document := p_document.contents
-    c_ModDomHelper__s_createTextNode_3__hOSS(l_document.contents, jgetf_TIMECREATED(c_EntryData__s_getInstance_0()), jm_toString_0(jm_getTimeCreated_0(this.contents)))
+    c_ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String(l_document.contents, jgetf_TIMECREATED(c_EntryData__s_getInstance_0()), jm_toString_0(jm_getTimeCreated_0(this.contents)))
 }
 and c_TimeCreatedView__m_getTimeCreated_0 = (jp_this) => {
   let this = ref(jp_this)
     c_TimeCreatedView__uget_timeCreated(this.contents)
 }
-and c_TimeCreatedView__m_setTimeCreated_1__pO = (jp_this, jp_p_timeCreated) => {
+and c_TimeCreatedView__m_setTimeCreated_1__pO__xTimeCreated = (jp_this, jp_p_timeCreated) => {
   let this = ref(jp_this)
   let p_timeCreated = ref(jp_p_timeCreated)
   let l_timeCreated = ref(0.0)

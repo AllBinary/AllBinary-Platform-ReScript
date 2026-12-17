@@ -70,14 +70,14 @@ and c_AdvancedRTSLayerUtil__s_getInstance_0 = () => {
     ignore(c_AdvancedRTSLayerUtil__clinit())
     c_AdvancedRTSLayerUtil__sget_instance()
 }
-and c_AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO = (jp_this, jp_p_baseRaceTrackGeographicMap) => {
+and c_AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO__xBaseRaceTrackGeographicMap = (jp_this, jp_p_baseRaceTrackGeographicMap) => {
   let this = ref(jp_this)
   let p_baseRaceTrackGeographicMap = ref(jp_p_baseRaceTrackGeographicMap)
   let l_baseRaceTrackGeographicMap = ref(0.0)
   let l_hashtable = ref(0.0)
   try {
     l_baseRaceTrackGeographicMap := p_baseRaceTrackGeographicMap.contents
-    l_hashtable := jm_createFakeRTSLayerHashtable_1__hO(c_RTSLayerUtil__s_getInstance_0(), l_baseRaceTrackGeographicMap.contents)
+    l_hashtable := jm_createFakeRTSLayerHashtable_1__hO__xBaseRaceTrackGeographicMap(c_RTSLayerUtil__s_getInstance_0(), l_baseRaceTrackGeographicMap.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

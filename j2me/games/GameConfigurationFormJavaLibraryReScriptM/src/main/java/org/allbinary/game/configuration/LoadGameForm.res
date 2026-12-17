@@ -66,7 +66,7 @@ and c_LoadGameForm__init_4 = (jp_this, jp_p_commandListener, jp_p_title, jp_p_ba
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_initCommands_1__hO(this.contents, l_commandListener.contents))
+    ignore(jm_initCommands_1__hO__xCommandListener(this.contents, l_commandListener.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -93,7 +93,7 @@ and c_LoadGameForm__new_4 = (jp_p_commandListener, jp_p_title, jp_p_backgrounBas
   | JReturn(jrv) => jrv
   }
 }
-and c_LoadGameForm__m_initCommands_1__pO = (jp_this, jp_p_cmdListener) => {
+and c_LoadGameForm__m_initCommands_1__pO__xCommandListener = (jp_this, jp_p_cmdListener) => {
   let this = ref(jp_this)
   let p_cmdListener = ref(jp_p_cmdListener)
   let l_cmdListener = ref(0.0)
@@ -120,7 +120,7 @@ and c_LoadGameForm__m_initCommands_1__pO = (jp_this, jp_p_cmdListener) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setCommandListener_1__hO(this.contents, l_cmdListener.contents))
+    ignore(jm_setCommandListener_1__hO__xCommandListener(this.contents, l_cmdListener.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -142,7 +142,7 @@ and c_LoadGameForm__m_update_0 = (jp_this) => {
       throw(JReturn(0.0))
     }
     if (jm_size_0(l_list.contents) > 0.0) {
-      ignore(jm_add_3__hOSI(this.contents, l_list.contents, jr_str(jr_lit("jls_42f6c435eac3d83b")), c_Choice__sget_EXCLUSIVE()))
+      ignore(jm_add_3__hOSI__xBasicArrayList_String_int(this.contents, l_list.contents, jr_str(jr_lit("jls_42f6c435eac3d83b")), c_Choice__sget_EXCLUSIVE()))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -163,7 +163,7 @@ and c_LoadGameForm__m_update_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_LoadGameForm__m_add_3__pOSI = (jp_this, jp_p_list, jp_p_name, jp_p_option) => {
+and c_LoadGameForm__m_add_3__pOSI__xBasicArrayList_String_int = (jp_this, jp_p_list, jp_p_name, jp_p_option) => {
   let this = ref(jp_this)
   let p_list = ref(jp_p_list)
   let p_name = ref(jp_p_name)
@@ -176,7 +176,7 @@ and c_LoadGameForm__m_add_3__pOSI = (jp_this, jp_p_list, jp_p_name, jp_p_option)
     l_list := p_list.contents
     l_name := p_name.contents
     l_option := p_option.contents
-    l_choiceGroup := jm_getChoiceGroup_3__hOSI(this.contents, l_list.contents, l_name.contents, l_option.contents)
+    l_choiceGroup := jm_getChoiceGroup_3__hOSI__xBasicArrayList_String_int(this.contents, l_list.contents, l_name.contents, l_option.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -195,7 +195,7 @@ and c_LoadGameForm__m_add_3__pOSI = (jp_this, jp_p_list, jp_p_name, jp_p_option)
   | JReturn(jrv) => jrv
   }
 }
-and c_LoadGameForm__m_getChoiceGroup_3__pOSI = (jp_this, jp_p_list, jp_p_name, jp_p_option) => {
+and c_LoadGameForm__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int = (jp_this, jp_p_list, jp_p_name, jp_p_option) => {
   let this = ref(jp_this)
   let p_list = ref(jp_p_list)
   let p_name = ref(jp_p_name)
@@ -208,7 +208,7 @@ and c_LoadGameForm__m_getChoiceGroup_3__pOSI = (jp_this, jp_p_list, jp_p_name, j
   let l_choiceGroup = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N80747 = ref(0.0)
+  let jfirst_N81226 = ref(0.0)
   let l_anyType = ref(0.0)
   try {
     l_list := p_list.contents
@@ -225,11 +225,11 @@ and c_LoadGameForm__m_getChoiceGroup_3__pOSI = (jp_this, jp_p_list, jp_p_name, j
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N80747 := 1.0
-    if !((jfirst_N80747.contents != 0.0)) {
+    jfirst_N81226 := 1.0
+    if !((jfirst_N81226.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N80747 := 0.0
+    jfirst_N81226 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_anyType := jr_aget(jgetf_objectArray(l_list.contents), l_index.contents)
@@ -244,10 +244,10 @@ and c_LoadGameForm__m_getChoiceGroup_3__pOSI = (jp_this, jp_p_list, jp_p_name, j
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N80747.contents != 0.0)) {
+        if !((jfirst_N81226.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N80747 := 0.0
+        jfirst_N81226 := 0.0
       }
     } catch {
     | JBreak => ()

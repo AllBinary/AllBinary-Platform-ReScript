@@ -69,7 +69,7 @@ and c_MotionRectanglesImageInputOutput__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MotionRectanglesImageInputOutput__m_save_1__pO = (jp_this, jp_p_frame) => {
+and c_MotionRectanglesImageInputOutput__m_save_1__pO__xLong = (jp_this, jp_p_frame) => {
   let this = ref(jp_this)
   let p_frame = ref(jp_p_frame)
   let l_frame = ref(0.0)
@@ -82,7 +82,7 @@ and c_MotionRectanglesImageInputOutput__m_save_1__pO = (jp_this, jp_p_frame) => 
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_motionRectanglesResultsFrameCacheable := jm_get_1__hO((c_AllMotionRectanglesResultsCacheSingleton__s_getInstance_0()), l_frame.contents)
+    l_motionRectanglesResultsFrameCacheable := jm_get_1__hO__xLong((c_AllMotionRectanglesResultsCacheSingleton__s_getInstance_0()), l_frame.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -91,23 +91,11 @@ and c_MotionRectanglesImageInputOutput__m_save_1__pO = (jp_this, jp_p_frame) => 
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_save_2__hOO(this.contents, l_motionRectangles.contents, l_frame.contents))
+      ignore(jm_save_2__hOO__xMotionRectangles_Long(this.contents, l_motionRectangles.contents, l_frame.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      l_motionRectanglesResultsFrameCacheable := jm_get_1__hO((c_ConsolidatedMotionRectanglesResultsCacheSingleton__s_getInstance_0()), l_frame.contents)
-      if (jexc.contents != 0.0) {
-        throw(JReturn(0.0))
-      }
-      l_motionRectangles := jm_getMotionRectangles_0(l_motionRectanglesResultsFrameCacheable.contents)
-      if (jexc.contents != 0.0) {
-        throw(JReturn(0.0))
-      }
-      ignore(jm_save_2__hOO(this.contents, l_motionRectangles.contents, l_frame.contents))
-      if (jexc.contents != 0.0) {
-        throw(JReturn(0.0))
-      }
-      l_motionRectanglesResultsFrameCacheable := jm_get_1__hO((c_ConstrainedMotionRectanglesResultsCacheSingleton__s_getInstance_0()), l_frame.contents)
+      l_motionRectanglesResultsFrameCacheable := jm_get_1__hO__xLong((c_ConsolidatedMotionRectanglesResultsCacheSingleton__s_getInstance_0()), l_frame.contents)
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -115,7 +103,19 @@ and c_MotionRectanglesImageInputOutput__m_save_1__pO = (jp_this, jp_p_frame) => 
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_save_2__hOO(this.contents, l_motionRectangles.contents, l_frame.contents))
+      ignore(jm_save_2__hOO__xMotionRectangles_Long(this.contents, l_motionRectangles.contents, l_frame.contents))
+      if (jexc.contents != 0.0) {
+        throw(JReturn(0.0))
+      }
+      l_motionRectanglesResultsFrameCacheable := jm_get_1__hO__xLong((c_ConstrainedMotionRectanglesResultsCacheSingleton__s_getInstance_0()), l_frame.contents)
+      if (jexc.contents != 0.0) {
+        throw(JReturn(0.0))
+      }
+      l_motionRectangles := jm_getMotionRectangles_0(l_motionRectanglesResultsFrameCacheable.contents)
+      if (jexc.contents != 0.0) {
+        throw(JReturn(0.0))
+      }
+      ignore(jm_save_2__hOO__xMotionRectangles_Long(this.contents, l_motionRectangles.contents, l_frame.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -130,7 +130,7 @@ and c_MotionRectanglesImageInputOutput__m_save_1__pO = (jp_this, jp_p_frame) => 
   | JReturn(jrv) => jrv
   }
 }
-and c_MotionRectanglesImageInputOutput__m_save_2__pOO = (jp_this, jp_p_motionRectangles, jp_p_frame) => {
+and c_MotionRectanglesImageInputOutput__m_save_2__pOO__xMotionRectangles_Long = (jp_this, jp_p_motionRectangles, jp_p_frame) => {
   let this = ref(jp_this)
   let p_motionRectangles = ref(jp_p_motionRectangles)
   let p_frame = ref(jp_p_frame)
@@ -147,16 +147,16 @@ and c_MotionRectanglesImageInputOutput__m_save_2__pOO = (jp_this, jp_p_motionRec
   let l_bufferedImageInfo = ref(0.0)
   let l_poolInterface = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N72815 = ref(0.0)
+  let jfirst_N72842 = ref(0.0)
   let l_bufferedImageGraphicsArray = ref(0.0)
-  let jfirst_N73216 = ref(0.0)
+  let jfirst_N73243 = ref(0.0)
   let l_rectangelList = ref(0.0)
   let l_size = ref(0.0)
   let l_index2 = ref(0.0)
-  let jfirst_N73454 = ref(0.0)
+  let jfirst_N73481 = ref(0.0)
   let l_motionRectangle = ref(0.0)
   let l_rectangle = ref(0.0)
-  let jfirst_N73571 = ref(0.0)
+  let jfirst_N73598 = ref(0.0)
   let l_imagePersistanceUtil = ref(0.0)
   try {
     l_motionRectangles := p_motionRectangles.contents
@@ -262,21 +262,21 @@ and c_MotionRectanglesImageInputOutput__m_save_2__pOO = (jp_this, jp_p_motionRec
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N72815 := 1.0
-    if !((jfirst_N72815.contents != 0.0)) {
+    jfirst_N72842 := 1.0
+    if !((jfirst_N72842.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N72815 := 0.0
+    jfirst_N72842 := 0.0
     try {
       while !(!((l_index.contents < c_MotionRectanglesImageInputOutput__uget_NUMBER_OF_IMAGES(this.contents)))) {
-          ignore(jr_aset(l_bufferedImageCacheables.contents, l_index.contents, jm_remove_1__hO(l_poolInterface.contents, l_bufferedImageInfo.contents)))
+          ignore(jr_aset(l_bufferedImageCacheables.contents, l_index.contents, jm_remove_1__hO__xBufferedImageInfo(l_poolInterface.contents, l_bufferedImageInfo.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N72815.contents != 0.0)) {
+        if !((jfirst_N72842.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N72815 := 0.0
+        jfirst_N72842 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -300,21 +300,21 @@ and c_MotionRectanglesImageInputOutput__m_save_2__pOO = (jp_this, jp_p_motionRec
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N73216 := 1.0
-    if !((jfirst_N73216.contents != 0.0)) {
+    jfirst_N73243 := 1.0
+    if !((jfirst_N73243.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N73216 := 0.0
+    jfirst_N73243 := 0.0
     try {
       while !(!((l_index.contents < c_MotionRectanglesImageInputOutput__uget_NUMBER_OF_IMAGES(this.contents)))) {
           ignore(jr_aset(l_bufferedImageGraphicsArray.contents, l_index.contents, jm_getGraphics_0(jm_getBufferedImage_0(jr_aget(l_bufferedImageCacheables.contents, l_index.contents)))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N73216.contents != 0.0)) {
+        if !((jfirst_N73243.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N73216 := 0.0
+        jfirst_N73243 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -331,11 +331,11 @@ and c_MotionRectanglesImageInputOutput__m_save_2__pOO = (jp_this, jp_p_motionRec
       throw(JReturn(0.0))
     }
     l_index2 := 0.0
-    jfirst_N73454 := 1.0
-    if !((jfirst_N73454.contents != 0.0)) {
+    jfirst_N73481 := 1.0
+    if !((jfirst_N73481.contents != 0.0)) {
       l_index2 := ji((l_index2.contents +. 1.0))
     }
-    jfirst_N73454 := 0.0
+    jfirst_N73481 := 0.0
     try {
       while !(!((l_index2.contents < l_size.contents))) {
           l_motionRectangle := jm_get_1__hI(l_rectangelList.contents, l_index2.contents)
@@ -347,11 +347,11 @@ and c_MotionRectanglesImageInputOutput__m_save_2__pOO = (jp_this, jp_p_motionRec
             throw(JBreak)
           }
           l_index := 0.0
-          jfirst_N73571 := 1.0
-          if !((jfirst_N73571.contents != 0.0)) {
+          jfirst_N73598 := 1.0
+          if !((jfirst_N73598.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N73571 := 0.0
+          jfirst_N73598 := 0.0
           try {
             while !(!((l_index.contents < c_MotionRectanglesImageInputOutput__uget_NUMBER_OF_IMAGES(this.contents)))) {
                 ignore(jm_setColor_1__hU(jr_aget(l_bufferedImageGraphicsArray.contents, l_index.contents), c_Color__sget_ORANGE()))
@@ -362,10 +362,10 @@ and c_MotionRectanglesImageInputOutput__m_save_2__pOO = (jp_this, jp_p_motionRec
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-              if !((jfirst_N73571.contents != 0.0)) {
+              if !((jfirst_N73598.contents != 0.0)) {
                 l_index := ji((l_index.contents +. 1.0))
               }
-              jfirst_N73571 := 0.0
+              jfirst_N73598 := 0.0
             }
           } catch {
           | JBreak => ()
@@ -373,10 +373,10 @@ and c_MotionRectanglesImageInputOutput__m_save_2__pOO = (jp_this, jp_p_motionRec
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N73454.contents != 0.0)) {
+        if !((jfirst_N73481.contents != 0.0)) {
           l_index2 := ji((l_index2.contents +. 1.0))
         }
-        jfirst_N73454 := 0.0
+        jfirst_N73481 := 0.0
       }
     } catch {
     | JBreak => ()

@@ -68,7 +68,7 @@ and c_NonPlayerTopViewCharacterBehavior__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO = (jp_this, jp_p_layer, jp_p_direction, jp_p_x, jp_p_y, jp_p_geographicMapInterfaceArray, jp_p_geographicMapCellTypeArray, jp_p_geographicMapCellPosition) => {
+and c_NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO__xAllBinaryLayer_Direction_int_int_BasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition = (jp_this, jp_p_layer, jp_p_direction, jp_p_x, jp_p_y, jp_p_geographicMapInterfaceArray, jp_p_geographicMapCellTypeArray, jp_p_geographicMapCellPosition) => {
   let this = ref(jp_this)
   let p_layer = ref(jp_p_layer)
   let p_direction = ref(jp_p_direction)
@@ -118,11 +118,11 @@ and c_NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO = (jp_this, 
           throw(JReturn(0.0))
         }
       }
-      ignore(jm_getCellTypeAt_3__hAAO(c_NonPlayerTopViewCharacterBehavior__uget_geographicMapBehavior(this.contents), l_geographicMapInterfaceArray.contents, l_geographicMapCellTypeArray.contents, l_nextTerrainGeographicMapCellPosition.contents))
+      ignore(jm_getCellTypeAt_3__hAAO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition(c_NonPlayerTopViewCharacterBehavior__uget_geographicMapBehavior(this.contents), l_geographicMapInterfaceArray.contents, l_geographicMapCellTypeArray.contents, l_nextTerrainGeographicMapCellPosition.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      l_hasSolidBlock := jm_hasSolidBlock_2__hAA(this.contents, l_geographicMapInterfaceArray.contents, l_geographicMapCellTypeArray.contents)
+      l_hasSolidBlock := jm_hasSolidBlock_2__hAA__xBasicGeographicMapA_GeographicMapCellTypeA(this.contents, l_geographicMapInterfaceArray.contents, l_geographicMapCellTypeArray.contents)
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -131,7 +131,7 @@ and c_NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO = (jp_this, 
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
-        ignore(jm_fireEvent_1__hO(c_TerrainEventHandler__s_getInstance_1__hO(l_layer.contents), l_terrainEvent.contents))
+        ignore(jm_fireEvent_1__hO__xTerrainEvent(c_TerrainEventHandler__s_getInstance_1__hO__xAllBinaryLayer(l_layer.contents), l_terrainEvent.contents))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
@@ -142,7 +142,7 @@ and c_NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO = (jp_this, 
   | JReturn(jrv) => jrv
   }
 }
-and c_NonPlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII = (jp_this, jp_p_layer, jp_p_geographicMapInterfaceArray, jp_p_x, jp_p_y) => {
+and c_NonPlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII__xAllBinaryLayer_BasicGeographicMapA_int_int = (jp_this, jp_p_layer, jp_p_geographicMapInterfaceArray, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_layer = ref(jp_p_layer)
   let p_geographicMapInterfaceArray = ref(jp_p_geographicMapInterfaceArray)

@@ -68,13 +68,13 @@ and c_HighScoresHelper__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_HighScoresHelper__m_setHighScoresArray_1__pA = (jp_this, jp_p_highScoresArrayP) => {
+and c_HighScoresHelper__m_setHighScoresArray_1__pA__xHighScoresA = (jp_this, jp_p_highScoresArrayP) => {
   let this = ref(jp_this)
   let p_highScoresArrayP = ref(jp_p_highScoresArrayP)
   let l_highScoresArrayP = ref(0.0)
   try {
     l_highScoresArrayP := p_highScoresArrayP.contents
-    ignore(c_HighScoresHelperBase__m_setHighScoresArray_1__hA(this.contents, l_highScoresArrayP.contents))
+    ignore(c_HighScoresHelperBase__m_setHighScoresArray_1__hA__xHighScoresA(this.contents, l_highScoresArrayP.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

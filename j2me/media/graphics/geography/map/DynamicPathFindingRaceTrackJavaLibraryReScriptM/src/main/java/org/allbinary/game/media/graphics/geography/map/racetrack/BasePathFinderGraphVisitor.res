@@ -77,7 +77,7 @@ and c_BasePathFinderGraphVisitor__new_4 = (jp_p_geographicMapInterface, jp_p_edg
   | JReturn(jrv) => jrv
   }
 }
-and c_BasePathFinderGraphVisitor__m_visit_3__pOOO = (jp_this, jp_p_graph, jp_p_startPathFindingNodeList, jp_p_endPathFindingNodeList) => {
+and c_BasePathFinderGraphVisitor__m_visit_3__pOOO__xSimpleWeightedGraph_BasicArrayList_BasicArrayList = (jp_this, jp_p_graph, jp_p_startPathFindingNodeList, jp_p_endPathFindingNodeList) => {
   let this = ref(jp_this)
   let p_graph = ref(jp_p_graph)
   let p_startPathFindingNodeList = ref(jp_p_startPathFindingNodeList)
@@ -90,7 +90,7 @@ and c_BasePathFinderGraphVisitor__m_visit_3__pOOO = (jp_this, jp_p_graph, jp_p_s
     l_endPathFindingNodeList := p_endPathFindingNodeList.contents
     0.0
 }
-and c_BasePathFinderGraphVisitor__m_fixPath_3__pOOO = (jp_this, jp_p_startPathFindingNodeList, jp_p_endPathFindingNodeList, jp_p_pathList) => {
+and c_BasePathFinderGraphVisitor__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList = (jp_this, jp_p_startPathFindingNodeList, jp_p_endPathFindingNodeList, jp_p_pathList) => {
   let this = ref(jp_this)
   let p_startPathFindingNodeList = ref(jp_p_startPathFindingNodeList)
   let p_endPathFindingNodeList = ref(jp_p_endPathFindingNodeList)
@@ -99,18 +99,18 @@ and c_BasePathFinderGraphVisitor__m_fixPath_3__pOOO = (jp_this, jp_p_startPathFi
   let l_endPathFindingNodeList = ref(0.0)
   let l_pathList = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N69098 = ref(0.0)
+  let jfirst_N70307 = ref(0.0)
   let l_startPathFindingNode = ref(0.0)
   try {
     l_startPathFindingNodeList := p_startPathFindingNodeList.contents
     l_endPathFindingNodeList := p_endPathFindingNodeList.contents
     l_pathList := p_pathList.contents
     l_index := ji((jm_size_0(l_startPathFindingNodeList.contents) -. 1.0))
-    jfirst_N69098 := 1.0
-    if !((jfirst_N69098.contents != 0.0)) {
+    jfirst_N70307 := 1.0
+    if !((jfirst_N70307.contents != 0.0)) {
       l_index := ji((l_index.contents -. 1.0))
     }
-    jfirst_N69098 := 0.0
+    jfirst_N70307 := 0.0
     try {
       while !(!((l_index.contents >= 0.0))) {
           l_startPathFindingNode := jm_get_1__hI(l_startPathFindingNodeList.contents, l_index.contents)
@@ -125,10 +125,10 @@ and c_BasePathFinderGraphVisitor__m_fixPath_3__pOOO = (jp_this, jp_p_startPathFi
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N69098.contents != 0.0)) {
+        if !((jfirst_N70307.contents != 0.0)) {
           l_index := ji((l_index.contents -. 1.0))
         }
-        jfirst_N69098 := 0.0
+        jfirst_N70307 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -141,7 +141,7 @@ and c_BasePathFinderGraphVisitor__m_fixPath_3__pOOO = (jp_this, jp_p_startPathFi
   | JReturn(jrv) => jrv
   }
 }
-and c_BasePathFinderGraphVisitor__m_isValid_1__pO = (jp_this, jp_p_graphPath) => {
+and c_BasePathFinderGraphVisitor__m_isValid_1__pO__xGraphPath = (jp_this, jp_p_graphPath) => {
   let this = ref(jp_this)
   let p_graphPath = ref(jp_p_graphPath)
   let l_graphPath = ref(0.0)
@@ -152,7 +152,7 @@ and c_BasePathFinderGraphVisitor__m_isValid_1__pO = (jp_this, jp_p_graphPath) =>
       0.0
     }
 }
-and c_BasePathFinderGraphVisitor__m_getInvalidReason_1__pO = (jp_this, jp_p_graphPath) => {
+and c_BasePathFinderGraphVisitor__m_getInvalidReason_1__pO__xGraphPath = (jp_this, jp_p_graphPath) => {
   let this = ref(jp_this)
   let p_graphPath = ref(jp_p_graphPath)
   let l_graphPath = ref(0.0)

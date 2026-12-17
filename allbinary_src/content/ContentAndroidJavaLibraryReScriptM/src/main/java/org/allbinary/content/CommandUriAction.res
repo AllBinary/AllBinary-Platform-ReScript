@@ -84,7 +84,7 @@ and c_CommandUriAction__s_getInstance_0 = () => {
     ignore(c_CommandUriAction__clinit())
     c_CommandUriAction__sget_instance()
 }
-and c_CommandUriAction__m_add_2__pOS = (jp_this, jp_p_command, jp_p_url) => {
+and c_CommandUriAction__m_add_2__pOS__xCommand_String = (jp_this, jp_p_command, jp_p_url) => {
   let this = ref(jp_this)
   let p_command = ref(jp_p_command)
   let p_url = ref(jp_p_url)
@@ -93,7 +93,7 @@ and c_CommandUriAction__m_add_2__pOS = (jp_this, jp_p_command, jp_p_url) => {
   try {
     l_command := p_command.contents
     l_url := p_url.contents
-    ignore(jm_put_2__hOS(c_CommandUriAction__uget_hashtable(this.contents), l_command.contents, l_url.contents))
+    ignore(jm_put_2__hOS__xCommand_String(c_CommandUriAction__uget_hashtable(this.contents), l_command.contents, l_url.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -102,7 +102,7 @@ and c_CommandUriAction__m_add_2__pOS = (jp_this, jp_p_command, jp_p_url) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CommandUriAction__m_process_1__pO = (jp_this, jp_p_command) => {
+and c_CommandUriAction__m_process_1__pO__xCommand = (jp_this, jp_p_command) => {
   let this = ref(jp_this)
   let p_command = ref(jp_p_command)
   let l_command = ref(0.0)
@@ -111,15 +111,15 @@ and c_CommandUriAction__m_process_1__pO = (jp_this, jp_p_command) => {
   let l_commonStrings = ref(0.0)
   try {
     l_command := p_command.contents
-    l_intent := jm_getIntent_1__hO(this.contents, l_command.contents)
+    l_intent := jm_getIntent_1__hO__xCommand(this.contents, l_command.contents)
     try {
       while !((jexc.contents != 0.0)) {
-          ignore(jm_startActivity_1__hO(jm_getContext_0(c_ResourceUtil__s_getInstance_0()), l_intent.contents))
+          ignore(jm_startActivity_1__hO__xIntent(jm_getContext_0(c_ResourceUtil__s_getInstance_0()), l_intent.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
           throw(JBreak)
-        l_intent := jm_getIntent_1__hO(this.contents, l_command.contents)
+        l_intent := jm_getIntent_1__hO__xCommand(this.contents, l_command.contents)
       }
     } catch {
     | JBreak => ()
@@ -144,7 +144,7 @@ and c_CommandUriAction__m_process_1__pO = (jp_this, jp_p_command) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CommandUriAction__m_getIntent_1__pO = (jp_this, jp_p_command) => {
+and c_CommandUriAction__m_getIntent_1__pO__xCommand = (jp_this, jp_p_command) => {
   let this = ref(jp_this)
   let p_command = ref(jp_p_command)
   let l_command = ref(0.0)
@@ -153,7 +153,7 @@ and c_CommandUriAction__m_getIntent_1__pO = (jp_this, jp_p_command) => {
   let l_intent = ref(0.0)
   try {
     l_command := p_command.contents
-    l_url := jm_get_1__hO(c_CommandUriAction__uget_hashtable(this.contents), l_command.contents)
+    l_url := jm_get_1__hO__xCommand(c_CommandUriAction__uget_hashtable(this.contents), l_command.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

@@ -86,7 +86,7 @@ and c_GameMotionGestureListener__new_1 = (jp_p_signed) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GameMotionGestureListener__m_onEvent_1__pO = (jp_this, jp_p_eventObject) => {
+and c_GameMotionGestureListener__m_onEvent_1__pO__xAllBinaryEventObject = (jp_this, jp_p_eventObject) => {
   let this = ref(jp_this)
   let p_eventObject = ref(jp_p_eventObject)
   let l_eventObject = ref(0.0)
@@ -101,13 +101,13 @@ and c_GameMotionGestureListener__m_onEvent_1__pO = (jp_this, jp_p_eventObject) =
   | JReturn(jrv) => jrv
   }
 }
-and c_GameMotionGestureListener__m_onUpMotionGestureEvent_1__pO = (jp_this, jp_p_ev) => {
+and c_GameMotionGestureListener__m_onUpMotionGestureEvent_1__pO__xMotionGestureEvent = (jp_this, jp_p_ev) => {
   let this = ref(jp_this)
   let p_ev = ref(jp_p_ev)
   let l_ev = ref(0.0)
   try {
     l_ev := p_ev.contents
-    ignore(jm_onMotionGestureEvent_1__hO(this.contents, l_ev.contents))
+    ignore(jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this.contents, l_ev.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -116,13 +116,13 @@ and c_GameMotionGestureListener__m_onUpMotionGestureEvent_1__pO = (jp_this, jp_p
   | JReturn(jrv) => jrv
   }
 }
-and c_GameMotionGestureListener__m_onDownMotionGestureEvent_1__pO = (jp_this, jp_p_ev) => {
+and c_GameMotionGestureListener__m_onDownMotionGestureEvent_1__pO__xMotionGestureEvent = (jp_this, jp_p_ev) => {
   let this = ref(jp_this)
   let p_ev = ref(jp_p_ev)
   let l_ev = ref(0.0)
   try {
     l_ev := p_ev.contents
-    ignore(jm_onMotionGestureEvent_1__hO(this.contents, l_ev.contents))
+    ignore(jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this.contents, l_ev.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -131,13 +131,13 @@ and c_GameMotionGestureListener__m_onDownMotionGestureEvent_1__pO = (jp_this, jp
   | JReturn(jrv) => jrv
   }
 }
-and c_GameMotionGestureListener__m_onLeftMotionGestureEvent_1__pO = (jp_this, jp_p_ev) => {
+and c_GameMotionGestureListener__m_onLeftMotionGestureEvent_1__pO__xMotionGestureEvent = (jp_this, jp_p_ev) => {
   let this = ref(jp_this)
   let p_ev = ref(jp_p_ev)
   let l_ev = ref(0.0)
   try {
     l_ev := p_ev.contents
-    ignore(jm_onMotionGestureEvent_1__hO(this.contents, l_ev.contents))
+    ignore(jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this.contents, l_ev.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -146,13 +146,13 @@ and c_GameMotionGestureListener__m_onLeftMotionGestureEvent_1__pO = (jp_this, jp
   | JReturn(jrv) => jrv
   }
 }
-and c_GameMotionGestureListener__m_onRightMotionGestureEvent_1__pO = (jp_this, jp_p_ev) => {
+and c_GameMotionGestureListener__m_onRightMotionGestureEvent_1__pO__xMotionGestureEvent = (jp_this, jp_p_ev) => {
   let this = ref(jp_this)
   let p_ev = ref(jp_p_ev)
   let l_ev = ref(0.0)
   try {
     l_ev := p_ev.contents
-    ignore(jm_onMotionGestureEvent_1__hO(this.contents, l_ev.contents))
+    ignore(jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this.contents, l_ev.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -161,13 +161,13 @@ and c_GameMotionGestureListener__m_onRightMotionGestureEvent_1__pO = (jp_this, j
   | JReturn(jrv) => jrv
   }
 }
-and c_GameMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO = (jp_this, jp_p_ev) => {
+and c_GameMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO__xMotionGestureEvent = (jp_this, jp_p_ev) => {
   let this = ref(jp_this)
   let p_ev = ref(jp_p_ev)
   let l_ev = ref(0.0)
   try {
     l_ev := p_ev.contents
-    ignore(jm_onMotionGestureEvent_1__hO(this.contents, l_ev.contents))
+    ignore(jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this.contents, l_ev.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -176,13 +176,13 @@ and c_GameMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO =
   | JReturn(jrv) => jrv
   }
 }
-and c_GameMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO = (jp_this, jp_p_ev) => {
+and c_GameMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO__xMotionGestureEvent = (jp_this, jp_p_ev) => {
   let this = ref(jp_this)
   let p_ev = ref(jp_p_ev)
   let l_ev = ref(0.0)
   try {
     l_ev := p_ev.contents
-    ignore(jm_onMotionGestureEvent_1__hO(this.contents, l_ev.contents))
+    ignore(jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this.contents, l_ev.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -191,13 +191,13 @@ and c_GameMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO = 
   | JReturn(jrv) => jrv
   }
 }
-and c_GameMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO = (jp_this, jp_p_ev) => {
+and c_GameMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO__xMotionGestureEvent = (jp_this, jp_p_ev) => {
   let this = ref(jp_this)
   let p_ev = ref(jp_p_ev)
   let l_ev = ref(0.0)
   try {
     l_ev := p_ev.contents
-    ignore(jm_onMotionGestureEvent_1__hO(this.contents, l_ev.contents))
+    ignore(jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this.contents, l_ev.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -206,13 +206,13 @@ and c_GameMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO = (
   | JReturn(jrv) => jrv
   }
 }
-and c_GameMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO = (jp_this, jp_p_ev) => {
+and c_GameMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO__xMotionGestureEvent = (jp_this, jp_p_ev) => {
   let this = ref(jp_this)
   let p_ev = ref(jp_p_ev)
   let l_ev = ref(0.0)
   try {
     l_ev := p_ev.contents
-    ignore(jm_onMotionGestureEvent_1__hO(this.contents, l_ev.contents))
+    ignore(jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this.contents, l_ev.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -221,7 +221,7 @@ and c_GameMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO = (j
   | JReturn(jrv) => jrv
   }
 }
-and c_GameMotionGestureListener__m_onPressedMotionGestureEvent_1__pO = (jp_this, jp_p_ev) => {
+and c_GameMotionGestureListener__m_onPressedMotionGestureEvent_1__pO__xMotionGestureEvent = (jp_this, jp_p_ev) => {
   let this = ref(jp_this)
   let p_ev = ref(jp_p_ev)
   let l_ev = ref(0.0)
@@ -236,7 +236,7 @@ and c_GameMotionGestureListener__m_onPressedMotionGestureEvent_1__pO = (jp_this,
   | JReturn(jrv) => jrv
   }
 }
-and c_GameMotionGestureListener__m_released_1__pO = (jp_this, jp_p_ev) => {
+and c_GameMotionGestureListener__m_released_1__pO__xMotionGestureEvent = (jp_this, jp_p_ev) => {
   let this = ref(jp_this)
   let p_ev = ref(jp_p_ev)
   let l_ev = ref(0.0)
@@ -289,14 +289,14 @@ and c_GameMotionGestureListener__m_released_1__pO = (jp_this, jp_p_ev) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GameMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO = (jp_this, jp_p_motionGestureEvent) => {
+and c_GameMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent = (jp_this, jp_p_motionGestureEvent) => {
   let this = ref(jp_this)
   let p_motionGestureEvent = ref(jp_p_motionGestureEvent)
   let l_motionGestureEvent = ref(0.0)
     l_motionGestureEvent := p_motionGestureEvent.contents
     0.0
 }
-and c_GameMotionGestureListener__m_onMotionGestureEvent_1__pO = (jp_this, jp_p_ev) => {
+and c_GameMotionGestureListener__m_onMotionGestureEvent_1__pO__xMotionGestureEvent = (jp_this, jp_p_ev) => {
   let this = ref(jp_this)
   let p_ev = ref(jp_p_ev)
   let l_ev = ref(0.0)
@@ -309,17 +309,17 @@ and c_GameMotionGestureListener__m_onMotionGestureEvent_1__pO = (jp_this, jp_p_e
     try {
       while !((jexc.contents != 0.0)) {
           if (l_motionGestureInput.contents == jgetf_PRESSED(c_TouchMotionGestureFactory__s_getInstance_0())) {
-            ignore(jm_onPressedMotionGestureEvent_1__hO(this.contents, l_ev.contents))
+            ignore(jm_onPressedMotionGestureEvent_1__hO__xMotionGestureEvent(this.contents, l_ev.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
           } else if (l_motionGestureInput.contents == jgetf_RELEASED(c_TouchMotionGestureFactory__s_getInstance_0())) {
-            ignore(jm_released_1__hO(this.contents, l_ev.contents))
+            ignore(jm_released_1__hO__xMotionGestureEvent(this.contents, l_ev.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
           } else {
-            ignore(jm_add_1__hO(c_GameMotionGestureListener__uget_motionGestureCollection(this.contents), l_motionGestureInput.contents))
+            ignore(jm_add_1__hO__xMotionGestureInput(c_GameMotionGestureListener__uget_motionGestureCollection(this.contents), l_motionGestureInput.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }

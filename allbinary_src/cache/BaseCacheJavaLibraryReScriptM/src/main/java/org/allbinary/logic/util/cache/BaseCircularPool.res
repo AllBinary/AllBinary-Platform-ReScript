@@ -85,7 +85,7 @@ and c_BaseCircularPool__m_getNextInstance_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BaseCircularPool__m_init_1__pO = (jp_this, jp_p_allBinaryObjectFactoryInterface) => {
+and c_BaseCircularPool__m_init_1__pO__xAllBinaryObjectFactoryInterface = (jp_this, jp_p_allBinaryObjectFactoryInterface) => {
   let this = ref(jp_this)
   let p_allBinaryObjectFactoryInterface = ref(jp_p_allBinaryObjectFactoryInterface)
   let l_allBinaryObjectFactoryInterface = ref(0.0)

@@ -83,12 +83,12 @@ and c_AbResponseHandler__s_sendJspTagRedirect_2__pOO = (jp_p_pageContext, jp_p_e
     try {
       while true {
           if (jm_contains_1__hU(c_LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGERROR(c_LogConfigTypeFactory__s_getInstance_0())) != 0.0) {
-            ignore(jm_put_4__hSSSO(l_logUtil.contents, jr_str(jr_lit("jls_d1daafc81f64aec7")), jr_str(jr_lit("jls_d85bf434255d6138")), jr_str(jr_lit("jls_586204600855deed")), l_e.contents))
+            ignore(jm_put_4__hSSSO__xString_String_String_Exception(l_logUtil.contents, jr_str(jr_lit("jls_d1daafc81f64aec7")), jr_str(jr_lit("jls_d85bf434255d6138")), jr_str(jr_lit("jls_586204600855deed")), l_e.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
           }
-          ignore(c_AbResponseHandler__s_sendRedirect_2__hOS(l_pageContext.contents, jgetf_ERRORPAGE(c_FREEBLISKET_PATH_GLOBALS__s_getInstance_0())))
+          ignore(c_AbResponseHandler__s_sendRedirect_2__hOS__xPageContext_String(l_pageContext.contents, jgetf_ERRORPAGE(c_FREEBLISKET_PATH_GLOBALS__s_getInstance_0())))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -101,7 +101,7 @@ and c_AbResponseHandler__s_sendJspTagRedirect_2__pOO = (jp_p_pageContext, jp_p_e
       l_e2 := jexc.contents
       jexc := 0.0
       if (jm_contains_1__hU(c_LogConfigTypes__sget_LOGGING(), jgetf_LICENSINGERROR(c_LogConfigTypeFactory__s_getInstance_0())) != 0.0) {
-        ignore(jm_put_4__hSSSO(l_logUtil.contents, jr_str(jr_lit("jls_066ea23153212a0e")), jr_str(jr_lit("jls_d85bf434255d6138")), jr_str(jr_lit("jls_afa76682603272aa")), l_e.contents))
+        ignore(jm_put_4__hSSSO__xString_String_String_Exception(l_logUtil.contents, jr_str(jr_lit("jls_066ea23153212a0e")), jr_str(jr_lit("jls_d85bf434255d6138")), jr_str(jr_lit("jls_afa76682603272aa")), l_e.contents))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
@@ -137,12 +137,12 @@ and c_AbResponseHandler__s_sendServletRedirect_2__pOO = (jp_p_pageContext, jp_p_
     try {
       while true {
           if (jm_contains_1__hU(c_LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGERROR(c_LogConfigTypeFactory__s_getInstance_0())) != 0.0) {
-            ignore(jm_put_4__hSSSO(l_logUtil.contents, jr_str(jr_lit("jls_d1daafc81f64aec7")), jr_str(jr_lit("jls_d85bf434255d6138")), jr_str(jr_lit("jls_586204600855deed")), l_e.contents))
+            ignore(jm_put_4__hSSSO__xString_String_String_Exception(l_logUtil.contents, jr_str(jr_lit("jls_d1daafc81f64aec7")), jr_str(jr_lit("jls_d85bf434255d6138")), jr_str(jr_lit("jls_586204600855deed")), l_e.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
           }
-          ignore(c_AbResponseHandler__s_sendRedirect_2__hOS(l_pageContext.contents, jgetf_ERRORPAGE(c_FREEBLISKET_PATH_GLOBALS__s_getInstance_0())))
+          ignore(c_AbResponseHandler__s_sendRedirect_2__hOS__xPageContext_String(l_pageContext.contents, jgetf_ERRORPAGE(c_FREEBLISKET_PATH_GLOBALS__s_getInstance_0())))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -155,7 +155,7 @@ and c_AbResponseHandler__s_sendServletRedirect_2__pOO = (jp_p_pageContext, jp_p_
       l_e2 := jexc.contents
       jexc := 0.0
       if (jm_contains_1__hU(c_LogConfigTypes__sget_LOGGING(), jgetf_LICENSINGERROR(c_LogConfigTypeFactory__s_getInstance_0())) != 0.0) {
-        ignore(jm_put_4__hSSSO(l_logUtil.contents, jr_str(jr_lit("jls_066ea23153212a0e")), jr_str(jr_lit("jls_d85bf434255d6138")), jr_str(jr_lit("jls_afa76682603272aa")), l_e.contents))
+        ignore(jm_put_4__hSSSO__xString_String_String_Exception(l_logUtil.contents, jr_str(jr_lit("jls_066ea23153212a0e")), jr_str(jr_lit("jls_d85bf434255d6138")), jr_str(jr_lit("jls_afa76682603272aa")), l_e.contents))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
@@ -191,12 +191,12 @@ and c_AbResponseHandler__s_sendJspTagLicensingRedirect_2__pOO = (jp_p_pageContex
     try {
       while true {
           if (jm_contains_1__hU(c_LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGERROR(c_LogConfigTypeFactory__s_getInstance_0())) != 0.0) {
-            ignore(jm_put_4__hSSSO(l_logUtil.contents, jr_str(jr_lit("jls_edf6ba5fa8acf30a")), jr_str(jr_lit("jls_d85bf434255d6138")), jr_str(jr_lit("jls_d5f3ee3e444594bb")), l_e.contents))
+            ignore(jm_put_4__hSSSO__xString_String_String_Exception(l_logUtil.contents, jr_str(jr_lit("jls_edf6ba5fa8acf30a")), jr_str(jr_lit("jls_d85bf434255d6138")), jr_str(jr_lit("jls_d5f3ee3e444594bb")), l_e.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
           }
-          ignore(c_AbResponseHandler__s_sendRedirect_2__hOS(l_pageContext.contents, jgetf_LICENSEERRORPAGE(c_FREEBLISKET_PATH_GLOBALS__s_getInstance_0())))
+          ignore(c_AbResponseHandler__s_sendRedirect_2__hOS__xPageContext_String(l_pageContext.contents, jgetf_LICENSEERRORPAGE(c_FREEBLISKET_PATH_GLOBALS__s_getInstance_0())))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -209,7 +209,7 @@ and c_AbResponseHandler__s_sendJspTagLicensingRedirect_2__pOO = (jp_p_pageContex
       l_e2 := jexc.contents
       jexc := 0.0
       if (jm_contains_1__hU(c_LogConfigTypes__sget_LOGGING(), jgetf_LICENSINGERROR(c_LogConfigTypeFactory__s_getInstance_0())) != 0.0) {
-        ignore(jm_put_4__hSSSO(l_logUtil.contents, jr_str(jr_lit("jls_066ea23153212a0e")), jr_str(jr_lit("jls_d85bf434255d6138")), jr_str(jr_lit("jls_03b0d9cfc37550f9")), l_e.contents))
+        ignore(jm_put_4__hSSSO__xString_String_String_Exception(l_logUtil.contents, jr_str(jr_lit("jls_066ea23153212a0e")), jr_str(jr_lit("jls_d85bf434255d6138")), jr_str(jr_lit("jls_03b0d9cfc37550f9")), l_e.contents))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
@@ -245,12 +245,12 @@ and c_AbResponseHandler__s_sendServletLicensingRedirect_2__pOO = (jp_p_pageConte
     try {
       while true {
           if (jm_contains_1__hU(c_LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGERROR(c_LogConfigTypeFactory__s_getInstance_0())) != 0.0) {
-            ignore(jm_put_4__hSSSO(l_logUtil.contents, jr_str(jr_lit("jls_edf6ba5fa8acf30a")), jr_str(jr_lit("jls_d85bf434255d6138")), jr_str(jr_lit("jls_467019ce0f0f46dc")), l_e.contents))
+            ignore(jm_put_4__hSSSO__xString_String_String_Exception(l_logUtil.contents, jr_str(jr_lit("jls_edf6ba5fa8acf30a")), jr_str(jr_lit("jls_d85bf434255d6138")), jr_str(jr_lit("jls_467019ce0f0f46dc")), l_e.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
           }
-          ignore(c_AbResponseHandler__s_sendRedirect_2__hOS(l_pageContext.contents, jgetf_LICENSEERRORPAGE(c_FREEBLISKET_PATH_GLOBALS__s_getInstance_0())))
+          ignore(c_AbResponseHandler__s_sendRedirect_2__hOS__xPageContext_String(l_pageContext.contents, jgetf_LICENSEERRORPAGE(c_FREEBLISKET_PATH_GLOBALS__s_getInstance_0())))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -263,7 +263,7 @@ and c_AbResponseHandler__s_sendServletLicensingRedirect_2__pOO = (jp_p_pageConte
       l_e2 := jexc.contents
       jexc := 0.0
       if (jm_contains_1__hU(c_LogConfigTypes__sget_LOGGING(), jgetf_LICENSINGERROR(c_LogConfigTypeFactory__s_getInstance_0())) != 0.0) {
-        ignore(jm_put_4__hSSSO(l_logUtil.contents, jr_str(jr_lit("jls_066ea23153212a0e")), jr_str(jr_lit("jls_d85bf434255d6138")), jr_str(jr_lit("jls_3ac8818ff6243687")), l_e.contents))
+        ignore(jm_put_4__hSSSO__xString_String_String_Exception(l_logUtil.contents, jr_str(jr_lit("jls_066ea23153212a0e")), jr_str(jr_lit("jls_d85bf434255d6138")), jr_str(jr_lit("jls_3ac8818ff6243687")), l_e.contents))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
@@ -312,11 +312,11 @@ and c_AbResponseHandler__s_sendRedirect_2__pOS = (jp_p_pageContext, jp_p_page) =
         throw(JReturn(0.0))
       }
     } else {
-      ignore(jm_forward_2__hOO(l_requestDispatcher.contents, l_request.contents, l_response.contents))
+      ignore(jm_forward_2__hOO__xHttpServletRequest_HttpServletResponse(l_requestDispatcher.contents, l_request.contents, l_response.contents))
       try {
         while !((jexc.contents != 0.0)) {
             throw(JBreak)
-          ignore(jm_forward_2__hOO(l_requestDispatcher.contents, l_request.contents, l_response.contents))
+          ignore(jm_forward_2__hOO__xHttpServletRequest_HttpServletResponse(l_requestDispatcher.contents, l_request.contents, l_response.contents))
         }
       } catch {
       | JBreak => ()

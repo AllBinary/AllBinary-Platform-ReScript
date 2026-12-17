@@ -127,9 +127,9 @@ and c_TouchButtonsMappingPaintable__m_createPaintableTable_0 = (jp_this) => {
   let l_cellPositionFactory = ref(0.0)
   let l_commonButtons = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N70377 = ref(0.0)
+  let jfirst_N70404 = ref(0.0)
   let l_rowIndex = ref(0.0)
-  let jfirst_N70385 = ref(0.0)
+  let jfirst_N70412 = ref(0.0)
   try {
     l_totalColumns := jm_getTotalColumns_0(c_TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this.contents))
     if (jexc.contents != 0.0) {
@@ -152,29 +152,29 @@ and c_TouchButtonsMappingPaintable__m_createPaintableTable_0 = (jp_this) => {
       throw(JReturn(0.0))
     }
     l_index := ji((l_totalColumns.contents -. 1.0))
-    jfirst_N70377 := 1.0
-    if !((jfirst_N70377.contents != 0.0)) {
+    jfirst_N70404 := 1.0
+    if !((jfirst_N70404.contents != 0.0)) {
       l_index := ji((l_index.contents -. 1.0))
     }
-    jfirst_N70377 := 0.0
+    jfirst_N70404 := 0.0
     try {
       while !(!((l_index.contents >= 0.0))) {
           l_rowIndex := ji((l_totalRows.contents -. 1.0))
-          jfirst_N70385 := 1.0
-          if !((jfirst_N70385.contents != 0.0)) {
+          jfirst_N70412 := 1.0
+          if !((jfirst_N70412.contents != 0.0)) {
             l_rowIndex := ji((l_rowIndex.contents -. 1.0))
           }
-          jfirst_N70385 := 0.0
+          jfirst_N70412 := 0.0
           try {
             while !(!((l_rowIndex.contents >= 0.0))) {
                 ignore(jr_aset(jr_aget(c_TouchButtonsMappingPaintable__uget_paintableTable(this.contents), l_index.contents), l_rowIndex.contents, c_TouchButton__s_createButton_6__hUUUUII(jgetf_NONE(c_BasicTouchInputFactory__s_getInstance_0()), c_TouchButtonBlankResource__s_getInstance_0(), jgetf_NORMAL_BUTTON(l_commonButtons.contents), jm_getInstanceColRow_2__hII(l_cellPositionFactory.contents, l_index.contents, l_rowIndex.contents), jm_getColumnsRemainderHalf_0(c_TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this.contents)), jm_getRowsRemainderHalf_0(c_TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this.contents)))))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-              if !((jfirst_N70385.contents != 0.0)) {
+              if !((jfirst_N70412.contents != 0.0)) {
                 l_rowIndex := ji((l_rowIndex.contents -. 1.0))
               }
-              jfirst_N70385 := 0.0
+              jfirst_N70412 := 0.0
             }
           } catch {
           | JBreak => ()
@@ -182,10 +182,10 @@ and c_TouchButtonsMappingPaintable__m_createPaintableTable_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N70377.contents != 0.0)) {
+        if !((jfirst_N70404.contents != 0.0)) {
           l_index := ji((l_index.contents -. 1.0))
         }
-        jfirst_N70377 := 0.0
+        jfirst_N70404 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -198,16 +198,16 @@ and c_TouchButtonsMappingPaintable__m_createPaintableTable_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_TouchButtonsMappingPaintable__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_TouchButtonsMappingPaintable__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
   let l_totalColumns = ref(0.0)
   let l_totalRows = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N70882 = ref(0.0)
+  let jfirst_N70909 = ref(0.0)
   let l_rowIndex = ref(0.0)
-  let jfirst_N70890 = ref(0.0)
+  let jfirst_N70917 = ref(0.0)
   try {
     l_graphics := p_graphics.contents
     l_totalColumns := jm_getTotalColumns_0(c_TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this.contents))
@@ -219,29 +219,29 @@ and c_TouchButtonsMappingPaintable__m_paint_1__pO = (jp_this, jp_p_graphics) => 
       throw(JReturn(0.0))
     }
     l_index := ji((l_totalColumns.contents -. 1.0))
-    jfirst_N70882 := 1.0
-    if !((jfirst_N70882.contents != 0.0)) {
+    jfirst_N70909 := 1.0
+    if !((jfirst_N70909.contents != 0.0)) {
       l_index := ji((l_index.contents -. 1.0))
     }
-    jfirst_N70882 := 0.0
+    jfirst_N70909 := 0.0
     try {
       while !(!((l_index.contents >= 0.0))) {
           l_rowIndex := ji((l_totalRows.contents -. 1.0))
-          jfirst_N70890 := 1.0
-          if !((jfirst_N70890.contents != 0.0)) {
+          jfirst_N70917 := 1.0
+          if !((jfirst_N70917.contents != 0.0)) {
             l_rowIndex := ji((l_rowIndex.contents -. 1.0))
           }
-          jfirst_N70890 := 0.0
+          jfirst_N70917 := 0.0
           try {
             while !(!((l_rowIndex.contents >= 0.0))) {
-                ignore(jm_paint_1__hO(jr_aget(jr_aget(c_TouchButtonsMappingPaintable__uget_paintableTable(this.contents), l_index.contents), l_rowIndex.contents), l_graphics.contents))
+                ignore(jm_paint_1__hO__xGraphics(jr_aget(jr_aget(c_TouchButtonsMappingPaintable__uget_paintableTable(this.contents), l_index.contents), l_rowIndex.contents), l_graphics.contents))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-              if !((jfirst_N70890.contents != 0.0)) {
+              if !((jfirst_N70917.contents != 0.0)) {
                 l_rowIndex := ji((l_rowIndex.contents -. 1.0))
               }
-              jfirst_N70890 := 0.0
+              jfirst_N70917 := 0.0
             }
           } catch {
           | JBreak => ()
@@ -249,10 +249,10 @@ and c_TouchButtonsMappingPaintable__m_paint_1__pO = (jp_this, jp_p_graphics) => 
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N70882.contents != 0.0)) {
+        if !((jfirst_N70909.contents != 0.0)) {
           l_index := ji((l_index.contents -. 1.0))
         }
-        jfirst_N70882 := 0.0
+        jfirst_N70909 := 0.0
       }
     } catch {
     | JBreak => ()

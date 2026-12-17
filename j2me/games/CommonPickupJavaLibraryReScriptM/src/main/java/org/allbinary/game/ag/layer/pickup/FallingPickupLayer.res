@@ -72,7 +72,7 @@ and c_FallingPickupLayer__new_1 = (jp_p_remoteInfo) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_FallingPickupLayer__m_processTick_1__pO = (jp_this, jp_p_allBinaryLayerManager) => {
+and c_FallingPickupLayer__m_processTick_1__pO__xAllBinaryLayerManager = (jp_this, jp_p_allBinaryLayerManager) => {
   let this = ref(jp_this)
   let p_allBinaryLayerManager = ref(jp_p_allBinaryLayerManager)
   let l_allBinaryLayerManager = ref(0.0)

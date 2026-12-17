@@ -55,7 +55,7 @@ and c_RaceTracksPathPrinter__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_RaceTracksPathPrinter__m_printPath_1__pO = (jp_this, jp_p_list) => {
+and c_RaceTracksPathPrinter__m_printPath_1__pO__xBasicArrayList = (jp_this, jp_p_list) => {
   let this = ref(jp_this)
   let p_list = ref(jp_p_list)
   let l_list = ref(0.0)
@@ -101,7 +101,7 @@ and c_RaceTracksPathPrinter__m_printPath_1__pO = (jp_this, jp_p_list) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_RaceTracksPathPrinter__m_printPaths_1__pO = (jp_this, jp_p_list) => {
+and c_RaceTracksPathPrinter__m_printPaths_1__pO__xBasicArrayList = (jp_this, jp_p_list) => {
   let this = ref(jp_this)
   let p_list = ref(jp_p_list)
   let l_list = ref(0.0)
@@ -126,7 +126,7 @@ and c_RaceTracksPathPrinter__m_printPaths_1__pO = (jp_this, jp_p_list) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_printPath_1__hO(this.contents, jm_get_1__hI(l_list.contents, l_index.contents)))
+          ignore(jm_printPath_1__hO__xBasicArrayList(this.contents, jm_get_1__hI(l_list.contents, l_index.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

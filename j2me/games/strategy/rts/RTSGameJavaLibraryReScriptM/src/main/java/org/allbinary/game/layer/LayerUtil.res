@@ -101,7 +101,7 @@ and c_LayerUtil__s_toString_4__pOIII = (jp_p_hashtable, jp_p_x, jp_p_y, jp_p_z) 
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_append_1__hS(l_stringBuffer.contents, jm_toString_1__hO(c_StringUtil__s_getInstance_0(), l_hashtable.contents)))
+    ignore(jm_append_1__hS(l_stringBuffer.contents, jm_toString_1__hO__xABHashtable(c_StringUtil__s_getInstance_0(), l_hashtable.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

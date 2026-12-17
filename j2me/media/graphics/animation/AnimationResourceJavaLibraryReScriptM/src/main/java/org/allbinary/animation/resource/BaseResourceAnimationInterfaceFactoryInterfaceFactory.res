@@ -117,7 +117,7 @@ and c_BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_init_1__pI = (jp_
   | JReturn(jrv) => jrv
   }
 }
-and c_BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI = (jp_this, jp_p_imageCache, jp_p_level) => {
+and c_BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int = (jp_this, jp_p_imageCache, jp_p_level) => {
   let this = ref(jp_this)
   let p_imageCache = ref(jp_p_imageCache)
   let p_level = ref(jp_p_level)
@@ -127,7 +127,7 @@ and c_BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2_
     l_level := p_level.contents
     0.0
 }
-and c_BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO = (jp_this, jp_p_resource, jp_p_animationInterfaceFactoryInterface) => {
+and c_BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO__xString_BasicAnimationInterfaceFactoryInterface = (jp_this, jp_p_resource, jp_p_animationInterfaceFactoryInterface) => {
   let this = ref(jp_this)
   let p_resource = ref(jp_p_resource)
   let p_animationInterfaceFactoryInterface = ref(jp_p_animationInterfaceFactoryInterface)
@@ -136,13 +136,13 @@ and c_BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO = (jp_
   try {
     l_resource := p_resource.contents
     l_animationInterfaceFactoryInterface := p_animationInterfaceFactoryInterface.contents
-    if (jm_containsKey_1__hO(c_BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this.contents), l_resource.contents) != 0.0) {
+    if (jm_containsKey_1__hO__xAny(c_BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this.contents), l_resource.contents) != 0.0) {
       ignore(jthrow(c_Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jr_str(jr_lit("jls_6b489aa3cb1cbc56"))), l_resource.contents)))))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
     }
-    ignore(jm_put_2__hSO(c_BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this.contents), l_resource.contents, l_animationInterfaceFactoryInterface.contents))
+    ignore(jm_put_2__hSO__xString_BasicAnimationInterfaceFactoryInterface(c_BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this.contents), l_resource.contents, l_animationInterfaceFactoryInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -191,7 +191,7 @@ and c_BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangle_1__p
   | JReturn(jrv) => jrv
   }
 }
-and c_BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO = (jp_this, jp_p_resource, jp_p_rectangle) => {
+and c_BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO__xString_Rectangle = (jp_this, jp_p_resource, jp_p_rectangle) => {
   let this = ref(jp_this)
   let p_resource = ref(jp_p_resource)
   let p_rectangle = ref(jp_p_rectangle)
@@ -200,7 +200,7 @@ and c_BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__p
   try {
     l_resource := p_resource.contents
     l_rectangle := p_rectangle.contents
-    ignore(jm_put_2__hSO(c_BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable(this.contents), l_resource.contents, l_rectangle.contents))
+    ignore(jm_put_2__hSO__xString_Rectangle(c_BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable(this.contents), l_resource.contents, l_rectangle.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -231,7 +231,7 @@ and c_BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangleArray
   | JReturn(jrv) => jrv
   }
 }
-and c_BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA = (jp_this, jp_p_resource, jp_p_rectangleArrayOfArrays) => {
+and c_BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA__xString_RectangleAA = (jp_this, jp_p_resource, jp_p_rectangleArrayOfArrays) => {
   let this = ref(jp_this)
   let p_resource = ref(jp_p_resource)
   let p_rectangleArrayOfArrays = ref(jp_p_rectangleArrayOfArrays)
@@ -240,7 +240,7 @@ and c_BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArray
   try {
     l_resource := p_resource.contents
     l_rectangleArrayOfArrays := p_rectangleArrayOfArrays.contents
-    ignore(jm_put_2__hSA(c_BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable(this.contents), l_resource.contents, l_rectangleArrayOfArrays.contents))
+    ignore(jm_put_2__hSA__xString_RectangleAA(c_BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable(this.contents), l_resource.contents, l_rectangleArrayOfArrays.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

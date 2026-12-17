@@ -101,7 +101,7 @@ and c_GameFeatureChoiceGroups__m_get_0 = (jp_this) => {
   let this = ref(jp_this)
     c_GameFeatureChoiceGroups__uget_hashtable(this.contents)
 }
-and c_GameFeatureChoiceGroups__m_add_2__pSO = (jp_this, jp_p_name, jp_p_list) => {
+and c_GameFeatureChoiceGroups__m_add_2__pSO__xString_BasicArrayList = (jp_this, jp_p_name, jp_p_list) => {
   let this = ref(jp_this)
   let p_name = ref(jp_p_name)
   let p_list = ref(jp_p_list)
@@ -110,7 +110,7 @@ and c_GameFeatureChoiceGroups__m_add_2__pSO = (jp_this, jp_p_name, jp_p_list) =>
   try {
     l_name := p_name.contents
     l_list := p_list.contents
-    ignore(jm_put_2__hSO(c_GameFeatureChoiceGroups__uget_hashtable(this.contents), l_name.contents, l_list.contents))
+    ignore(jm_put_2__hSO__xString_BasicArrayList(c_GameFeatureChoiceGroups__uget_hashtable(this.contents), l_name.contents, l_list.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

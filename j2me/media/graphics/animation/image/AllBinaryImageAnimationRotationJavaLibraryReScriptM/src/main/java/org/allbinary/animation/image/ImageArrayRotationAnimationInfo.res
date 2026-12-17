@@ -82,7 +82,7 @@ and c_ImageArrayRotationAnimationInfo__new_5 = (jp_p_imageArray, jp_p_angleIncre
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageArrayRotationAnimationInfo__m_setImageArray_1__pA = (jp_this, jp_p_imageArray) => {
+and c_ImageArrayRotationAnimationInfo__m_setImageArray_1__pA__xImageA = (jp_this, jp_p_imageArray) => {
   let this = ref(jp_this)
   let p_imageArray = ref(jp_p_imageArray)
   let l_imageArray = ref(0.0)

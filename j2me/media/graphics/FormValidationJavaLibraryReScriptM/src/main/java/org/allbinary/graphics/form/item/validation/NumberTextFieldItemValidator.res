@@ -77,14 +77,14 @@ and c_NumberTextFieldItemValidator__new_4 = (jp_p_textFieldItem, jp_p_maxChars, 
   | JReturn(jrv) => jrv
   }
 }
-and c_NumberTextFieldItemValidator__m_isNumberValid_1__pO = (jp_this, jp_p_value) => {
+and c_NumberTextFieldItemValidator__m_isNumberValid_1__pO__xInteger = (jp_this, jp_p_value) => {
   let this = ref(jp_this)
   let p_value = ref(jp_p_value)
   let l_value = ref(0.0)
     l_value := p_value.contents
     jgetf_TRUE(c_BooleanFactory__s_getInstance_0())
 }
-and c_NumberTextFieldItemValidator__m_toNumberVector_1__pO = (jp_this, jp_p_value) => {
+and c_NumberTextFieldItemValidator__m_toNumberVector_1__pO__xInteger = (jp_this, jp_p_value) => {
   let this = ref(jp_this)
   let p_value = ref(jp_p_value)
   let l_value = ref(0.0)

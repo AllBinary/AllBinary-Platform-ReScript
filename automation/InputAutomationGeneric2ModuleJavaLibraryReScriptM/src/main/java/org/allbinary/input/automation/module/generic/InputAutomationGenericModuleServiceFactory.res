@@ -67,7 +67,7 @@ and c_InputAutomationGenericModuleServiceFactory__init_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_setInputAutomationModuleInterfaceArray_1__hA(this.contents, l_inputAutomationModuleInterfaceArray.contents))
+          ignore(jm_setInputAutomationModuleInterfaceArray_1__hA__xInputAutomationModuleFactoryInterfaceA(this.contents, l_inputAutomationModuleInterfaceArray.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

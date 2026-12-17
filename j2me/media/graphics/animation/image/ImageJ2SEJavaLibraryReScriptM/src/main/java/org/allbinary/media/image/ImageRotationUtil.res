@@ -81,7 +81,7 @@ and c_ImageRotationUtil__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageRotationUtil__m_rotateImage_3__pOOI = (jp_this, jp_p_originalImage, jp_p_image, jp_p_totalAngle) => {
+and c_ImageRotationUtil__m_rotateImage_3__pOOI__xImage_Image_int = (jp_this, jp_p_originalImage, jp_p_image, jp_p_totalAngle) => {
   let this = ref(jp_this)
   let p_originalImage = ref(jp_p_originalImage)
   let p_image = ref(jp_p_image)
@@ -117,7 +117,7 @@ and c_ImageRotationUtil__m_rotateImage_3__pOOI = (jp_this, jp_p_originalImage, j
           throw(JReturn(0.0))
         }
       }
-      ignore(jm_rotateImage_3__hOOI(c_ImageRotationUtil__uget_imageJ2SERotationUtil(this.contents), l_originalAwtImage.contents, l_newBufferedImage.contents, l_totalAngle.contents))
+      ignore(jm_rotateImage_3__hOOI__xImage_BufferedImage_int(c_ImageRotationUtil__uget_imageJ2SERotationUtil(this.contents), l_originalAwtImage.contents, l_newBufferedImage.contents, l_totalAngle.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -132,7 +132,7 @@ and c_ImageRotationUtil__m_rotateImage_3__pOOI = (jp_this, jp_p_originalImage, j
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageRotationUtil__m_createRotatedImage_2__pOI = (jp_this, jp_p_originalImage, jp_p_rotationInDegrees) => {
+and c_ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int = (jp_this, jp_p_originalImage, jp_p_rotationInDegrees) => {
   let this = ref(jp_this)
   let p_originalImage = ref(jp_p_originalImage)
   let p_rotationInDegrees = ref(jp_p_rotationInDegrees)
@@ -171,7 +171,7 @@ and c_ImageRotationUtil__m_createRotatedImage_2__pOI = (jp_this, jp_p_originalIm
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      l_bufferedImage := jm_createRotatedImage_3__hOOI(c_ImageRotationUtil__uget_imageJ2SERotationUtil(this.contents), l_originalAwtImage.contents, l_newBufferedImage.contents, l_rotationInDegrees.contents)
+      l_bufferedImage := jm_createRotatedImage_3__hOOI__xImage_BufferedImage_int(c_ImageRotationUtil__uget_imageJ2SERotationUtil(this.contents), l_originalAwtImage.contents, l_newBufferedImage.contents, l_rotationInDegrees.contents)
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }

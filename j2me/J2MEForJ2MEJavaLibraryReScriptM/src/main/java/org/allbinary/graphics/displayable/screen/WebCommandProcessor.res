@@ -88,7 +88,7 @@ and c_WebCommandProcessor__s_getInstance_0 = () => {
     ignore(c_WebCommandProcessor__clinit())
     c_WebCommandProcessor__sget_instance()
 }
-and c_WebCommandProcessor__m_process_3__pOOO = (jp_this, jp_p_midletCommandListener, jp_p_command, jp_p_canvas) => {
+and c_WebCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas = (jp_this, jp_p_midletCommandListener, jp_p_command, jp_p_canvas) => {
   let this = ref(jp_this)
   let p_midletCommandListener = ref(jp_p_midletCommandListener)
   let p_command = ref(jp_p_command)

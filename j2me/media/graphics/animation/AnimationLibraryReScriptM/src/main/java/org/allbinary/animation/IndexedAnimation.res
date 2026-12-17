@@ -133,7 +133,7 @@ and c_IndexedAnimation__m_isLastFrame_0 = (jp_this) => {
       0.0
     }
 }
-and c_IndexedAnimation__m_setSequence_1__pA = (jp_this, jp_p_sequence) => {
+and c_IndexedAnimation__m_setSequence_1__pA__xintA = (jp_this, jp_p_sequence) => {
   let this = ref(jp_this)
   let p_sequence = ref(jp_p_sequence)
   let l_sequence = ref(0.0)
@@ -144,7 +144,7 @@ and c_IndexedAnimation__m_getSequence_0 = (jp_this) => {
   let this = ref(jp_this)
     c_PrimitiveIntUtil__s_getArrayInstance_0()
 }
-and c_IndexedAnimation__m_setState_1__pO = (jp_this, jp_p_indexedAnimation) => {
+and c_IndexedAnimation__m_setState_1__pO__xIndexedAnimation = (jp_this, jp_p_indexedAnimation) => {
   let this = ref(jp_this)
   let p_indexedAnimation = ref(jp_p_indexedAnimation)
   let l_indexedAnimation = ref(0.0)

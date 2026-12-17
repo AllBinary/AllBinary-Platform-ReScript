@@ -149,7 +149,7 @@ and c_Tokenizer__m_getInsideSep_1__pS = (jp_this, jp_p_string) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_Tokenizer__m_getTokensFromString_2__pSO = (jp_this, jp_p_string, jp_p_tokenVector) => {
+and c_Tokenizer__m_getTokensFromString_2__pSO__xString_BasicArrayList = (jp_this, jp_p_string, jp_p_tokenVector) => {
   let this = ref(jp_this)
   let p_string = ref(jp_p_string)
   let p_tokenVector = ref(jp_p_tokenVector)
@@ -196,7 +196,7 @@ and c_Tokenizer__m_getTokensFromString_2__pSO = (jp_this, jp_p_string, jp_p_toke
   | JReturn(jrv) => jrv
   }
 }
-and c_Tokenizer__m_getTokens_1__pO = (jp_this, jp_p_stringVector) => {
+and c_Tokenizer__m_getTokens_1__pO__xBasicArrayList = (jp_this, jp_p_stringVector) => {
   let this = ref(jp_this)
   let p_stringVector = ref(jp_p_stringVector)
   let l_stringVector = ref(0.0)
@@ -205,7 +205,7 @@ and c_Tokenizer__m_getTokens_1__pO = (jp_this, jp_p_stringVector) => {
   let l_end = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N69647 = ref(0.0)
+  let jfirst_N70873 = ref(0.0)
   try {
     l_stringVector := p_stringVector.contents
     l_tokenHashtable := jm_createHashtable_0(c_StdUtil__s_getInstance_0())
@@ -222,11 +222,11 @@ and c_Tokenizer__m_getTokens_1__pO = (jp_this, jp_p_stringVector) => {
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N69647 := 1.0
-    if !((jfirst_N69647.contents != 0.0)) {
+    jfirst_N70873 := 1.0
+    if !((jfirst_N70873.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N69647 := 0.0
+    jfirst_N70873 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_string := jr_aget(jgetf_objectArray(l_stringVector.contents), l_index.contents)
@@ -243,10 +243,10 @@ and c_Tokenizer__m_getTokens_1__pO = (jp_this, jp_p_stringVector) => {
               throw(JBreak)
             }
           }
-        if !((jfirst_N69647.contents != 0.0)) {
+        if !((jfirst_N70873.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N69647 := 0.0
+        jfirst_N70873 := 0.0
       }
     } catch {
     | JBreak => ()

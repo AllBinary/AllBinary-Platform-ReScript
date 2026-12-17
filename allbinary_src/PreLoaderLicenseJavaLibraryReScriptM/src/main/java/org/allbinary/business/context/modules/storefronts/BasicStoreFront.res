@@ -358,7 +358,7 @@ and c_BasicStoreFront__m_getSubStores_0 = (jp_this) => {
     l_tokenizer := c_Tokenizer__new_1(jgetf_SEMICOLON(c_CommonSeps__s_getInstance_0()))
     try {
       while !((jexc.contents != 0.0)) {
-          l_subStoreVector := jm_getTokensFromString_2__hSO(l_tokenizer.contents, c_BasicStoreFront__uget_subStores(this.contents), c_BasicArrayListD__new_0())
+          l_subStoreVector := jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_tokenizer.contents, c_BasicStoreFront__uget_subStores(this.contents), c_BasicArrayListD__new_0())
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

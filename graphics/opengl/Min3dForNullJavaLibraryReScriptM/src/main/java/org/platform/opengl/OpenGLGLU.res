@@ -57,7 +57,7 @@ and c_OpenGLGLU__s_getInstance_0 = () => {
     ignore(c_OpenGLGLU__clinit())
     c_OpenGLGLU__sget_instance()
 }
-and c_OpenGLGLU__m_gluLookAt_10__pODDDDDDDDD = (jp_this, jp_p_gl, jp_p_eyeX, jp_p_eyeY, jp_p_eyeZ, jp_p_centerX, jp_p_centerY, jp_p_centerZ, jp_p_upX, jp_p_upY, jp_p_upZ) => {
+and c_OpenGLGLU__m_gluLookAt_10__pODDDDDDDDD__xGL10_float_float_float_float_float_float_float_float_float = (jp_this, jp_p_gl, jp_p_eyeX, jp_p_eyeY, jp_p_eyeZ, jp_p_centerX, jp_p_centerY, jp_p_centerZ, jp_p_upX, jp_p_upY, jp_p_upZ) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let p_eyeX = ref(jp_p_eyeX)
@@ -99,7 +99,7 @@ and c_OpenGLGLU__m_gluLookAt_10__pODDDDDDDDD = (jp_this, jp_p_gl, jp_p_eyeX, jp_
   | JReturn(jrv) => jrv
   }
 }
-and c_OpenGLGLU__m_gluProject_12__pODDDAIAIAIAI = (jp_this, jp_p_gl, jp_p_objX, jp_p_objY, jp_p_objZ, jp_p_model, jp_p_modelOffset, jp_p_project, jp_p_projectOffset, jp_p_view, jp_p_viewOffset, jp_p_win, jp_p_winOffset) => {
+and c_OpenGLGLU__m_gluProject_12__pODDDAIAIAIAI__xGL10_float_float_float_floatA_int_floatA_int_intA_int_floatA_int = (jp_this, jp_p_gl, jp_p_objX, jp_p_objY, jp_p_objZ, jp_p_model, jp_p_modelOffset, jp_p_project, jp_p_projectOffset, jp_p_view, jp_p_viewOffset, jp_p_win, jp_p_winOffset) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let p_objX = ref(jp_p_objX)
@@ -147,7 +147,7 @@ and c_OpenGLGLU__m_gluProject_12__pODDDAIAIAIAI = (jp_this, jp_p_gl, jp_p_objX, 
   | JReturn(jrv) => jrv
   }
 }
-and c_OpenGLGLU__m_gluUnProject_12__pODDDAIAIAIAI = (jp_this, jp_p_gl, jp_p_winX, jp_p_winY, jp_p_winZ, jp_p_model, jp_p_modelOffset, jp_p_project, jp_p_projectOffset, jp_p_view, jp_p_viewOffset, jp_p_obj, jp_p_objOffset) => {
+and c_OpenGLGLU__m_gluUnProject_12__pODDDAIAIAIAI__xGL10_float_float_float_floatA_int_floatA_int_intA_int_floatA_int = (jp_this, jp_p_gl, jp_p_winX, jp_p_winY, jp_p_winZ, jp_p_model, jp_p_modelOffset, jp_p_project, jp_p_projectOffset, jp_p_view, jp_p_viewOffset, jp_p_obj, jp_p_objOffset) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let p_winX = ref(jp_p_winX)
@@ -195,7 +195,7 @@ and c_OpenGLGLU__m_gluUnProject_12__pODDDAIAIAIAI = (jp_this, jp_p_gl, jp_p_winX
   | JReturn(jrv) => jrv
   }
 }
-and c_OpenGLGLU__m_glFrustumf_7__pODDDDDD = (jp_this, jp_p_gl, jp_p_lt, jp_p_rt, jp_p_btm, jp_p_top, jp_p_zNear, jp_p_zFar) => {
+and c_OpenGLGLU__m_glFrustumf_7__pODDDDDD__xGL10_float_float_float_float_float_float = (jp_this, jp_p_gl, jp_p_lt, jp_p_rt, jp_p_btm, jp_p_top, jp_p_zNear, jp_p_zFar) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let p_lt = ref(jp_p_lt)

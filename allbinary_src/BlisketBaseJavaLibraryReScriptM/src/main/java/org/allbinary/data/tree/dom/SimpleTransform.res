@@ -77,11 +77,11 @@ and c_SimpleTransform__m_transform_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_document := c_DomDocumentHelper__s_create_1__hO(c_AbFileLocalInputStream__new_1(c_AbFile__s_createAbFileFromAbPath_1__hO(c_SimpleTransform__uget_dataFilePath(this.contents))))
+    l_document := c_DomDocumentHelper__s_create_1__hO__xAbFileLocalInputStream(c_AbFileLocalInputStream__new_1(c_AbFile__s_createAbFileFromAbPath_1__hO(c_SimpleTransform__uget_dataFilePath(this.contents))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_result := jm_translate_2__hOO(c_XslHelper__s_getInstance_0(), c_StreamSource__new_1(l_inputStream.contents), c_StreamSource__new_1(c_StringBufferInputStream__new_1(c_XmlDocumentHelper__s_toString_1__hO(l_document.contents))))
+    l_result := jm_translate_2__hOO__xStreamSource_StreamSource(c_XslHelper__s_getInstance_0(), c_StreamSource__new_1(l_inputStream.contents), c_StreamSource__new_1(c_StringBufferInputStream__new_1(c_XmlDocumentHelper__s_toString_1__hO__xDocument(l_document.contents))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

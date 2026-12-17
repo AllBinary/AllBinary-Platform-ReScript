@@ -57,7 +57,7 @@ and c_AlwaysActionScriptCondition__init_1 = (jp_this, jp_p_node) => {
   let l_actionNode = ref(0.0)
   let l_nodeList = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N70228 = ref(0.0)
+  let jfirst_N71526 = ref(0.0)
   let l_childNode = ref(0.0)
   let l_booleanString = ref(0.0)
   try {
@@ -77,11 +77,11 @@ and c_AlwaysActionScriptCondition__init_1 = (jp_this, jp_p_node) => {
         throw(JReturn(0.0))
       }
       l_index := 0.0
-      jfirst_N70228 := 1.0
-      if !((jfirst_N70228.contents != 0.0)) {
+      jfirst_N71526 := 1.0
+      if !((jfirst_N71526.contents != 0.0)) {
         l_index := ji((l_index.contents +. 1.0))
       }
-      jfirst_N70228 := 0.0
+      jfirst_N71526 := 0.0
       try {
         while !(!((l_index.contents < jm_getLength_0(l_nodeList.contents)))) {
             l_childNode := jm_item_1__hI(l_nodeList.contents, l_index.contents)
@@ -89,7 +89,7 @@ and c_AlwaysActionScriptCondition__init_1 = (jp_this, jp_p_node) => {
               throw(JBreak)
             }
             if (jm_compareTo_1__hS(jm_getNodeName_0(l_childNode.contents), c_AlwaysActionScriptConditionData__sget_IS_ON()) == 0.0) {
-              l_booleanString := c_DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode.contents)
+              l_booleanString := c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode.contents)
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
@@ -103,10 +103,10 @@ and c_AlwaysActionScriptCondition__init_1 = (jp_this, jp_p_node) => {
                 throw(JBreak)
               }
             }
-          if !((jfirst_N70228.contents != 0.0)) {
+          if !((jfirst_N71526.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N70228 := 0.0
+          jfirst_N71526 := 0.0
         }
       } catch {
       | JBreak => ()
@@ -232,14 +232,14 @@ and c_AlwaysActionScriptCondition__m_toHashMap_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AlwaysActionScriptCondition__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_AlwaysActionScriptCondition__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
   let l_node = ref(0.0)
   try {
     l_document := p_document.contents
-    l_node := c_BasicProfileActionScriptCondition__m_toXmlNode_1__hO(this.contents, l_document.contents)
+    l_node := c_BasicProfileActionScriptCondition__m_toXmlNode_1__hO__xDocument(this.contents, l_document.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -252,13 +252,13 @@ and c_AlwaysActionScriptCondition__m_toXmlNode_1__pO = (jp_this, jp_p_document) 
   | JReturn(jrv) => jrv
   }
 }
-and c_AlwaysActionScriptCondition__m_shouldProcess_1__pO = (jp_this, jp_p_frame) => {
+and c_AlwaysActionScriptCondition__m_shouldProcess_1__pO__xLong = (jp_this, jp_p_frame) => {
   let this = ref(jp_this)
   let p_frame = ref(jp_p_frame)
   let l_frame = ref(0.0)
     l_frame := p_frame.contents
     if (jm_isIsOn_0(this.contents) != 0.0) {
-      c_BasicProfileActionScriptCondition__m_shouldProcess_1__hO(this.contents, l_frame.contents)
+      c_BasicProfileActionScriptCondition__m_shouldProcess_1__hO__xLong(this.contents, l_frame.contents)
     } else {
       0.0
     }

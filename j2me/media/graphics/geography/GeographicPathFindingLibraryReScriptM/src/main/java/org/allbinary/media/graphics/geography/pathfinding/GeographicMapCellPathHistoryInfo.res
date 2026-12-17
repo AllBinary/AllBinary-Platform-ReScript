@@ -84,7 +84,7 @@ and c_GeographicMapCellPathHistoryInfo__m_getPreviousGeographicMapCellPosition_0
   let this = ref(jp_this)
     c_GeographicMapCellPathHistoryInfo__uget_previousGeographicMapCellPosition(this.contents)
 }
-and c_GeographicMapCellPathHistoryInfo__m_setPreviousGeographicMapCellPosition_1__pO = (jp_this, jp_p_previousGeographicMapCellPosition) => {
+and c_GeographicMapCellPathHistoryInfo__m_setPreviousGeographicMapCellPosition_1__pO__xGeographicMapCellPosition = (jp_this, jp_p_previousGeographicMapCellPosition) => {
   let this = ref(jp_this)
   let p_previousGeographicMapCellPosition = ref(jp_p_previousGeographicMapCellPosition)
   let l_previousGeographicMapCellPosition = ref(0.0)
@@ -96,7 +96,7 @@ and c_GeographicMapCellPathHistoryInfo__m_getPreviousOnPathGeographicMapCellPosi
   let this = ref(jp_this)
     c_GeographicMapCellPathHistoryInfo__uget_previousOnPathGeographicMapCellPosition(this.contents)
 }
-and c_GeographicMapCellPathHistoryInfo__m_setPreviousOnPathGeographicMapCellPosition_1__pO = (jp_this, jp_p_previousOnPathGeographicMapCellPosition) => {
+and c_GeographicMapCellPathHistoryInfo__m_setPreviousOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition = (jp_this, jp_p_previousOnPathGeographicMapCellPosition) => {
   let this = ref(jp_this)
   let p_previousOnPathGeographicMapCellPosition = ref(jp_p_previousOnPathGeographicMapCellPosition)
   let l_previousOnPathGeographicMapCellPosition = ref(0.0)
@@ -108,7 +108,7 @@ and c_GeographicMapCellPathHistoryInfo__m_getNextUnvisitedOnPathGeographicMapCel
   let this = ref(jp_this)
     c_GeographicMapCellPathHistoryInfo__uget_nextUnvisitedOnPathGeographicMapCellPosition(this.contents)
 }
-and c_GeographicMapCellPathHistoryInfo__m_setNextUnvisitedOnPathGeographicMapCellPosition_1__pO = (jp_this, jp_p_nextUnvisitedOnPathGeographicMapCellPosition) => {
+and c_GeographicMapCellPathHistoryInfo__m_setNextUnvisitedOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition = (jp_this, jp_p_nextUnvisitedOnPathGeographicMapCellPosition) => {
   let this = ref(jp_this)
   let p_nextUnvisitedOnPathGeographicMapCellPosition = ref(jp_p_nextUnvisitedOnPathGeographicMapCellPosition)
   let l_nextUnvisitedOnPathGeographicMapCellPosition = ref(0.0)
@@ -120,7 +120,7 @@ and c_GeographicMapCellPathHistoryInfo__m_getNextOnPathGeographicMapCellPosition
   let this = ref(jp_this)
     c_GeographicMapCellPathHistoryInfo__uget_nextOnPathGeographicMapCellPosition(this.contents)
 }
-and c_GeographicMapCellPathHistoryInfo__m_setNextOnPathGeographicMapCellPosition_1__pO = (jp_this, jp_p_nextOnPathGeographicMapCellPosition) => {
+and c_GeographicMapCellPathHistoryInfo__m_setNextOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition = (jp_this, jp_p_nextOnPathGeographicMapCellPosition) => {
   let this = ref(jp_this)
   let p_nextOnPathGeographicMapCellPosition = ref(jp_p_nextOnPathGeographicMapCellPosition)
   let l_nextOnPathGeographicMapCellPosition = ref(0.0)
@@ -132,7 +132,7 @@ and c_GeographicMapCellPathHistoryInfo__m_getNextChosenOnPathGeographicMapCellPo
   let this = ref(jp_this)
     c_GeographicMapCellPathHistoryInfo__uget_nextChosenOnPathGeographicMapCellPosition(this.contents)
 }
-and c_GeographicMapCellPathHistoryInfo__m_setNextChosenOnPathGeographicMapCellPosition_1__pO = (jp_this, jp_p_nextChosenOnPathGeographicMapCellPosition) => {
+and c_GeographicMapCellPathHistoryInfo__m_setNextChosenOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition = (jp_this, jp_p_nextChosenOnPathGeographicMapCellPosition) => {
   let this = ref(jp_this)
   let p_nextChosenOnPathGeographicMapCellPosition = ref(jp_p_nextChosenOnPathGeographicMapCellPosition)
   let l_nextChosenOnPathGeographicMapCellPosition = ref(0.0)

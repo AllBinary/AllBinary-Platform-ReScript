@@ -41,7 +41,7 @@ and c_PaymentGateway__init_1 = (jp_this, jp_p_hashMap) => {
       throw(JReturn(0.0))
     }
     ignore(c_PaymentGateway__initFields(this.contents))
-    ignore(jm_getFormData_1__hO(this.contents, l_hashMap.contents))
+    ignore(jm_getFormData_1__hO__xHashMap(this.contents, l_hashMap.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -65,7 +65,7 @@ and c_PaymentGateway__new_1 = (jp_p_hashMap) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_PaymentGateway__m_getFormData_1__pO = (jp_this, jp_p_hashMap) => {
+and c_PaymentGateway__m_getFormData_1__pO__xHashMap = (jp_this, jp_p_hashMap) => {
   let this = ref(jp_this)
   let p_hashMap = ref(jp_p_hashMap)
   let l_hashMap = ref(0.0)
@@ -86,27 +86,27 @@ and c_PaymentGateway__m_getFormData_1__pO = (jp_this, jp_p_hashMap) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_PaymentGateway__uset_enable(this.contents, jm_getNonNull_1__hO(l_stringUtil.contents, jm_get_1__hS(l_hashMap.contents, jm_toString_0(jgetf_ENABLE(c_EntryData__s_getInstance_0()))))))
+    ignore(c_PaymentGateway__uset_enable(this.contents, jm_getNonNull_1__hO__xString(l_stringUtil.contents, jm_get_1__hS(l_hashMap.contents, jm_toString_0(jgetf_ENABLE(c_EntryData__s_getInstance_0()))))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_PaymentGateway__uset_paymentMethod(this.contents, jm_getNonNull_1__hO(l_stringUtil.contents, jm_get_1__hS(l_hashMap.contents, jm_toString_0(c_PaymentData__sget_METHOD())))))
+    ignore(c_PaymentGateway__uset_paymentMethod(this.contents, jm_getNonNull_1__hO__xString(l_stringUtil.contents, jm_get_1__hS(l_hashMap.contents, jm_toString_0(c_PaymentData__sget_METHOD())))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_PaymentGateway__uset_mode(this.contents, jm_getNonNull_1__hO(l_stringUtil.contents, jm_get_1__hS(l_hashMap.contents, jm_toString_0(c_PaymentGatewayData__sget_MODE())))))
+    ignore(c_PaymentGateway__uset_mode(this.contents, jm_getNonNull_1__hO__xString(l_stringUtil.contents, jm_get_1__hS(l_hashMap.contents, jm_toString_0(c_PaymentGatewayData__sget_MODE())))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_PaymentGateway__uset_testProtocol(this.contents, jm_getNonNull_1__hO(l_stringUtil.contents, jm_get_1__hS(l_hashMap.contents, jm_toString_0(c_PaymentGatewayData__sget_TESTPROTOCOL())))))
+    ignore(c_PaymentGateway__uset_testProtocol(this.contents, jm_getNonNull_1__hO__xString(l_stringUtil.contents, jm_get_1__hS(l_hashMap.contents, jm_toString_0(c_PaymentGatewayData__sget_TESTPROTOCOL())))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_PaymentGateway__uset_testServer(this.contents, jm_getNonNull_1__hO(l_stringUtil.contents, jm_get_1__hS(l_hashMap.contents, jm_toString_0(c_PaymentGatewayData__sget_TESTSERVER())))))
+    ignore(c_PaymentGateway__uset_testServer(this.contents, jm_getNonNull_1__hO__xString(l_stringUtil.contents, jm_get_1__hS(l_hashMap.contents, jm_toString_0(c_PaymentGatewayData__sget_TESTSERVER())))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_PaymentGateway__uset_testPort(this.contents, jm_getNonNull_1__hO(l_stringUtil.contents, jm_get_1__hS(l_hashMap.contents, jm_toString_0(c_PaymentGatewayData__sget_TESTPORT())))))
+    ignore(c_PaymentGateway__uset_testPort(this.contents, jm_getNonNull_1__hO__xString(l_stringUtil.contents, jm_get_1__hS(l_hashMap.contents, jm_toString_0(c_PaymentGatewayData__sget_TESTPORT())))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

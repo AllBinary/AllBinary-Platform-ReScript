@@ -56,7 +56,7 @@ and c_SingleLayerLayerProcessor__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_SingleLayerLayerProcessor__m_process_1__pO = (jp_this, jp_p_allBinaryLayerManager) => {
+and c_SingleLayerLayerProcessor__m_process_1__pO__xAllBinaryLayerManager = (jp_this, jp_p_allBinaryLayerManager) => {
   let this = ref(jp_this)
   let p_allBinaryLayerManager = ref(jp_p_allBinaryLayerManager)
   let l_allBinaryLayerManager = ref(0.0)
@@ -67,7 +67,7 @@ and c_SingleLayerLayerProcessor__m_process_1__pO = (jp_this, jp_p_allBinaryLayer
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_processAt_3__hOOI(this.contents, l_allBinaryLayerManager.contents, jm_getLayerAt_1__hI(l_layerManager.contents, 0.0), 0.0))
+    ignore(jm_processAt_3__hOOI__xAllBinaryLayerManager_AllBinaryLayer_int(this.contents, l_allBinaryLayerManager.contents, jm_getLayerAt_1__hI(l_layerManager.contents, 0.0), 0.0))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

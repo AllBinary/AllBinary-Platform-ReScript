@@ -62,7 +62,7 @@ and c_ScrollSelectionFormTempHorizontalPaintable__new_1 = (jp_p_scrollSelectionF
   | JReturn(jrv) => jrv
   }
 }
-and c_ScrollSelectionFormTempHorizontalPaintable__m_paint_5__pOIOII = (jp_this, jp_p_graphics, jp_p_index, jp_p_item, jp_p_dx, jp_p_dy) => {
+and c_ScrollSelectionFormTempHorizontalPaintable__m_paint_5__pOIOII__xGraphics_int_ABCustomItem_int_int = (jp_this, jp_p_graphics, jp_p_index, jp_p_item, jp_p_dx, jp_p_dy) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_index = ref(jp_p_index)
@@ -79,6 +79,6 @@ and c_ScrollSelectionFormTempHorizontalPaintable__m_paint_5__pOIOII = (jp_this, 
     l_item := p_item.contents
     l_dx := p_dx.contents
     l_dy := p_dy.contents
-    jm_paintItemTempHorizontal_5__hOIOII(c_ScrollSelectionFormTempHorizontalPaintable__uget_scrollSelectionForm(this.contents), l_graphics.contents, l_index.contents, l_item.contents, l_dx.contents, l_dy.contents)
+    jm_paintItemTempHorizontal_5__hOIOII__xGraphics_int_ABCustomItem_int_int(c_ScrollSelectionFormTempHorizontalPaintable__uget_scrollSelectionForm(this.contents), l_graphics.contents, l_index.contents, l_item.contents, l_dx.contents, l_dy.contents)
 }
 

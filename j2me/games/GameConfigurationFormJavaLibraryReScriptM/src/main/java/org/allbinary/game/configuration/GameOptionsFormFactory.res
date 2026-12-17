@@ -81,7 +81,7 @@ and c_GameOptionsFormFactory__s_getInstance_0 = () => {
     ignore(c_GameOptionsFormFactory__clinit())
     c_GameOptionsFormFactory__sget_instance()
 }
-and c_GameOptionsFormFactory__m_init_4__pOSOO = (jp_this, jp_p_commandListener, jp_p_title, jp_p_backgrounBasicColor, jp_p_foregroundBasicColor) => {
+and c_GameOptionsFormFactory__m_init_4__pOSOO__xCommandListener_String_BasicColor_BasicColor = (jp_this, jp_p_commandListener, jp_p_title, jp_p_backgrounBasicColor, jp_p_foregroundBasicColor) => {
   let this = ref(jp_this)
   let p_commandListener = ref(jp_p_commandListener)
   let p_title = ref(jp_p_title)

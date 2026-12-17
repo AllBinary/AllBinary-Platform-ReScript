@@ -65,7 +65,7 @@ and c_ActionScriptItemJPanel__m_getNewActionScriptInputJPanel_0 = (jp_this) => {
   let this = ref(jp_this)
     c_ActionScriptItemJPanel__uget_newActionScriptInputJPanel(this.contents)
 }
-and c_ActionScriptItemJPanel__m_setNewActionScriptInputJPanel_1__pO = (jp_this, jp_p_newActionScriptInputJPanel) => {
+and c_ActionScriptItemJPanel__m_setNewActionScriptInputJPanel_1__pO__xJPanel = (jp_this, jp_p_newActionScriptInputJPanel) => {
   let this = ref(jp_this)
   let p_newActionScriptInputJPanel = ref(jp_p_newActionScriptInputJPanel)
   let l_newActionScriptInputJPanel = ref(0.0)
@@ -77,7 +77,7 @@ and c_ActionScriptItemJPanel__m_getRemoveJPanel_0 = (jp_this) => {
   let this = ref(jp_this)
     c_ActionScriptItemJPanel__uget_removeJPanel(this.contents)
 }
-and c_ActionScriptItemJPanel__m_setRemoveJPanel_1__pO = (jp_this, jp_p_removeJPanel) => {
+and c_ActionScriptItemJPanel__m_setRemoveJPanel_1__pO__xJPanel = (jp_this, jp_p_removeJPanel) => {
   let this = ref(jp_this)
   let p_removeJPanel = ref(jp_p_removeJPanel)
   let l_removeJPanel = ref(0.0)
@@ -89,7 +89,7 @@ and c_ActionScriptItemJPanel__m_getScriptItemJPanel_0 = (jp_this) => {
   let this = ref(jp_this)
     c_ActionScriptItemJPanel__uget_scriptItemJPanel(this.contents)
 }
-and c_ActionScriptItemJPanel__m_setScriptItemJPanel_1__pO = (jp_this, jp_p_scriptItemJPanel) => {
+and c_ActionScriptItemJPanel__m_setScriptItemJPanel_1__pO__xJPanel = (jp_this, jp_p_scriptItemJPanel) => {
   let this = ref(jp_this)
   let p_scriptItemJPanel = ref(jp_p_scriptItemJPanel)
   let l_scriptItemJPanel = ref(0.0)
@@ -101,7 +101,7 @@ and c_ActionScriptItemJPanel__m_getNewActionScriptConditionJPanel_0 = (jp_this) 
   let this = ref(jp_this)
     c_ActionScriptItemJPanel__uget_newActionScriptConditionJPanel(this.contents)
 }
-and c_ActionScriptItemJPanel__m_setNewActionScriptConditionJPanel_1__pO = (jp_this, jp_p_newActionScriptConditionJPanel) => {
+and c_ActionScriptItemJPanel__m_setNewActionScriptConditionJPanel_1__pO__xJPanel = (jp_this, jp_p_newActionScriptConditionJPanel) => {
   let this = ref(jp_this)
   let p_newActionScriptConditionJPanel = ref(jp_p_newActionScriptConditionJPanel)
   let l_newActionScriptConditionJPanel = ref(0.0)
@@ -113,7 +113,7 @@ and c_ActionScriptItemJPanel__m_getChildActionScriptConditionJPanel_0 = (jp_this
   let this = ref(jp_this)
     c_ActionScriptItemJPanel__uget_childActionScriptConditionJPanel(this.contents)
 }
-and c_ActionScriptItemJPanel__m_setChildActionScriptConditionJPanel_1__pO = (jp_this, jp_p_childActionScriptConditionJPanel) => {
+and c_ActionScriptItemJPanel__m_setChildActionScriptConditionJPanel_1__pO__xJPanel = (jp_this, jp_p_childActionScriptConditionJPanel) => {
   let this = ref(jp_this)
   let p_childActionScriptConditionJPanel = ref(jp_p_childActionScriptConditionJPanel)
   let l_childActionScriptConditionJPanel = ref(0.0)
@@ -146,7 +146,7 @@ and c_ActionScriptItemJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setLayout_1__hO(c_ActionScriptItemJPanel__uget_newActionScriptInputJPanel(this.contents), c_GridLayout__new_2(1.0, 0.0)))
+    ignore(jm_setLayout_1__hO__xGridLayout(c_ActionScriptItemJPanel__uget_newActionScriptInputJPanel(this.contents), c_GridLayout__new_2(1.0, 0.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -154,7 +154,7 @@ and c_ActionScriptItemJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setLayout_1__hO(c_ActionScriptItemJPanel__uget_childActionScriptConditionJPanel(this.contents), l_childActionScriptConditionJPanelLayout.contents))
+    ignore(jm_setLayout_1__hO__xGroupLayout(c_ActionScriptItemJPanel__uget_childActionScriptConditionJPanel(this.contents), l_childActionScriptConditionJPanelLayout.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -166,19 +166,19 @@ and c_ActionScriptItemJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setLayout_1__hO(c_ActionScriptItemJPanel__uget_newActionScriptConditionJPanel(this.contents), c_GridLayout__new_2(1.0, 0.0)))
+    ignore(jm_setLayout_1__hO__xGridLayout(c_ActionScriptItemJPanel__uget_newActionScriptConditionJPanel(this.contents), c_GridLayout__new_2(1.0, 0.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setLayout_1__hO(c_ActionScriptItemJPanel__uget_scriptItemJPanel(this.contents), c_GridLayout__new_2(1.0, 1.0)))
+    ignore(jm_setLayout_1__hO__xGridLayout(c_ActionScriptItemJPanel__uget_scriptItemJPanel(this.contents), c_GridLayout__new_2(1.0, 1.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setLayout_1__hO(c_ActionScriptItemJPanel__uget_removeJPanel(this.contents), c_GridLayout__new_2(1.0, 1.0)))
+    ignore(jm_setLayout_1__hO__xGridLayout(c_ActionScriptItemJPanel__uget_removeJPanel(this.contents), c_GridLayout__new_2(1.0, 1.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setMinimumSize_1__hO(c_ActionScriptItemJPanel__uget_removeJPanel(this.contents), c_Dimension__new_2(30.0, 20.0)))
+    ignore(jm_setMinimumSize_1__hO__xDimension(c_ActionScriptItemJPanel__uget_removeJPanel(this.contents), c_Dimension__new_2(30.0, 20.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -186,7 +186,7 @@ and c_ActionScriptItemJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setLayout_1__hO(this.contents, l_layout.contents))
+    ignore(jm_setLayout_1__hO__xGroupLayout(this.contents, l_layout.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

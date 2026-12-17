@@ -83,11 +83,11 @@ and c_AllBinaryMediaManagerShutdown__s_shutdown_1__pO = (jp_p_soundsFactoryInter
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_putF_3__hSOS(l_logUtil.contents, jgetf_START(l_commonStrings.contents), c_AllBinaryMediaManagerShutdown__uget_instance(0.0), jr_str(jr_lit("jls_aa08f4c243a0cad2"))))
+    ignore(jm_putF_3__hSOS__xString_AllBinaryMediaManagerShutdown_String(l_logUtil.contents, jgetf_START(l_commonStrings.contents), c_AllBinaryMediaManagerShutdown__uget_instance(0.0), jr_str(jr_lit("jls_aa08f4c243a0cad2"))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_AllBinaryMediaManager__s_shutdown_1__hO(l_soundsFactoryInterface.contents))
+    ignore(c_AllBinaryMediaManager__s_shutdown_1__hO__xSoundsFactoryInterface(l_soundsFactoryInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

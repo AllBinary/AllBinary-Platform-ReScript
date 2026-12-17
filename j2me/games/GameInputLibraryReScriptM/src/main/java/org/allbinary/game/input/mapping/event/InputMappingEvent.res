@@ -69,7 +69,7 @@ and c_InputMappingEvent__new_1 = (jp_p_anyType) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_InputMappingEvent__m_setInputToGameKeyMapping_1__pO = (jp_this, jp_p_inputToGameKeyMapping) => {
+and c_InputMappingEvent__m_setInputToGameKeyMapping_1__pO__xInputToGameKeyMapping = (jp_this, jp_p_inputToGameKeyMapping) => {
   let this = ref(jp_this)
   let p_inputToGameKeyMapping = ref(jp_p_inputToGameKeyMapping)
   let l_inputToGameKeyMapping = ref(0.0)

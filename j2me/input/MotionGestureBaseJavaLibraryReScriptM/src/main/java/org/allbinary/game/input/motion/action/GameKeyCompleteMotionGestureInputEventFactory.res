@@ -84,13 +84,13 @@ and c_GameKeyCompleteMotionGestureInputEventFactory__s_getInstance_0 = () => {
     ignore(c_GameKeyCompleteMotionGestureInputEventFactory__clinit())
     c_GameKeyCompleteMotionGestureInputEventFactory__sget_SINGLETON()
 }
-and c_GameKeyCompleteMotionGestureInputEventFactory__m_add_1__pO = (jp_this, jp_p_gameKeyCompleteMotionGestureInputEvent) => {
+and c_GameKeyCompleteMotionGestureInputEventFactory__m_add_1__pO__xGameKeyCompleteMotionGestureInputEvent = (jp_this, jp_p_gameKeyCompleteMotionGestureInputEvent) => {
   let this = ref(jp_this)
   let p_gameKeyCompleteMotionGestureInputEvent = ref(jp_p_gameKeyCompleteMotionGestureInputEvent)
   let l_gameKeyCompleteMotionGestureInputEvent = ref(0.0)
   try {
     l_gameKeyCompleteMotionGestureInputEvent := p_gameKeyCompleteMotionGestureInputEvent.contents
-    ignore(jm_add_1__hO(c_GameKeyCompleteMotionGestureInputEventFactory__uget_eventList(this.contents), l_gameKeyCompleteMotionGestureInputEvent.contents))
+    ignore(jm_add_1__hO__xGameKeyCompleteMotionGestureInputEvent(c_GameKeyCompleteMotionGestureInputEventFactory__uget_eventList(this.contents), l_gameKeyCompleteMotionGestureInputEvent.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

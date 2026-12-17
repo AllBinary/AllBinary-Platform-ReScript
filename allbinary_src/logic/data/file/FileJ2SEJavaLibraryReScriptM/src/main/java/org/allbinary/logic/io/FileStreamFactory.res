@@ -97,11 +97,11 @@ and c_FileStreamFactory__m_getFileInputStreamInstance_2__pSS = (jp_this, jp_p_pa
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_file := c_AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH.contents)
+    l_file := c_AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    c_AbFileInputStream__s_createFromAbFile_1__hO(l_file.contents)
+    c_AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_file.contents)
   } catch {
   | JReturn(jrv) => jrv
   }
@@ -121,7 +121,7 @@ and c_FileStreamFactory__m_getFileOutputStreamInstance_2__pSS = (jp_this, jp_p_p
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_file := c_AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH.contents)
+    l_file := c_AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -135,7 +135,7 @@ and c_FileStreamFactory__m_getFileOutputStreamInstance_2__pSS = (jp_this, jp_p_p
         throw(JReturn(0.0))
       }
     }
-    c_AbFileOutputStream__s_createFromAbFile_1__hO(l_file.contents)
+    c_AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile(l_file.contents)
   } catch {
   | JReturn(jrv) => jrv
   }
@@ -155,7 +155,7 @@ and c_FileStreamFactory__m_delete_2__pSS = (jp_this, jp_p_path, jp_p_fileName) =
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_file := c_AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH.contents)
+    l_file := c_AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

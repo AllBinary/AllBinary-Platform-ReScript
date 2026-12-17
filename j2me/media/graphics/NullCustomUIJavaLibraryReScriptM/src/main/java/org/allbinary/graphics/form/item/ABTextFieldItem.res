@@ -117,14 +117,14 @@ and c_ABTextFieldItem__m_getFontHeight_0 = (jp_this) => {
   let this = ref(jp_this)
     jm_getHeight_0(c_ABTextFieldItem__uget_font(this.contents))
 }
-and c_ABTextFieldItem__m_setBackgroundBasicColorP_1__pO = (jp_this, jp_p_basicColor) => {
+and c_ABTextFieldItem__m_setBackgroundBasicColorP_1__pO__xBasicColor = (jp_this, jp_p_basicColor) => {
   let this = ref(jp_this)
   let p_basicColor = ref(jp_p_basicColor)
   let l_basicColor = ref(0.0)
     l_basicColor := p_basicColor.contents
     0.0
 }
-and c_ABTextFieldItem__m_setForegroundBasicColorP_1__pO = (jp_this, jp_p_basicColor) => {
+and c_ABTextFieldItem__m_setForegroundBasicColorP_1__pO__xBasicColor = (jp_this, jp_p_basicColor) => {
   let this = ref(jp_this)
   let p_basicColor = ref(jp_p_basicColor)
   let l_basicColor = ref(0.0)

@@ -101,7 +101,7 @@ and c_NullInputRobot__m_getMousePoint_0 = (jp_this) => {
   let this = ref(jp_this)
     c_PointFactory__s_getInstance_2__hII(0.0, 0.0)
 }
-and c_NullInputRobot__m_keyPress_1__pO = (jp_this, jp_p_keycode) => {
+and c_NullInputRobot__m_keyPress_1__pO__xInteger = (jp_this, jp_p_keycode) => {
   let this = ref(jp_this)
   let p_keycode = ref(jp_p_keycode)
   let l_keycode = ref(0.0)
@@ -116,7 +116,7 @@ and c_NullInputRobot__m_keyPress_1__pO = (jp_this, jp_p_keycode) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_NullInputRobot__m_keyRelease_1__pO = (jp_this, jp_p_keycode) => {
+and c_NullInputRobot__m_keyRelease_1__pO__xInteger = (jp_this, jp_p_keycode) => {
   let this = ref(jp_this)
   let p_keycode = ref(jp_p_keycode)
   let l_keycode = ref(0.0)
@@ -131,7 +131,7 @@ and c_NullInputRobot__m_keyRelease_1__pO = (jp_this, jp_p_keycode) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_NullInputRobot__m_mouseMove_2__pOO = (jp_this, jp_p_x, jp_p_y) => {
+and c_NullInputRobot__m_mouseMove_2__pOO__xInteger_Integer = (jp_this, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_x = ref(jp_p_x)
   let p_y = ref(jp_p_y)
@@ -149,7 +149,7 @@ and c_NullInputRobot__m_mouseMove_2__pOO = (jp_this, jp_p_x, jp_p_y) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_NullInputRobot__m_mousePress_1__pO = (jp_this, jp_p_buttons) => {
+and c_NullInputRobot__m_mousePress_1__pO__xInteger = (jp_this, jp_p_buttons) => {
   let this = ref(jp_this)
   let p_buttons = ref(jp_p_buttons)
   let l_buttons = ref(0.0)
@@ -164,7 +164,7 @@ and c_NullInputRobot__m_mousePress_1__pO = (jp_this, jp_p_buttons) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_NullInputRobot__m_mouseRelease_1__pO = (jp_this, jp_p_buttons) => {
+and c_NullInputRobot__m_mouseRelease_1__pO__xInteger = (jp_this, jp_p_buttons) => {
   let this = ref(jp_this)
   let p_buttons = ref(jp_p_buttons)
   let l_buttons = ref(0.0)
@@ -179,14 +179,14 @@ and c_NullInputRobot__m_mouseRelease_1__pO = (jp_this, jp_p_buttons) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_NullInputRobot__m_createScreenCapture_1__pO = (jp_this, jp_p_screenRect) => {
+and c_NullInputRobot__m_createScreenCapture_1__pO__xRectangle = (jp_this, jp_p_screenRect) => {
   let this = ref(jp_this)
   let p_screenRect = ref(jp_p_screenRect)
   let l_screenRect = ref(0.0)
     l_screenRect := p_screenRect.contents
     0.0
 }
-and c_NullInputRobot__m_delay_1__pO = (jp_this, jp_p_ms) => {
+and c_NullInputRobot__m_delay_1__pO__xInteger = (jp_this, jp_p_ms) => {
   let this = ref(jp_this)
   let p_ms = ref(jp_p_ms)
   let l_ms = ref(0.0)
@@ -197,7 +197,7 @@ and c_NullInputRobot__m_getAutoDelay_0 = (jp_this) => {
   let this = ref(jp_this)
     ((0.0 -. 1.0))
 }
-and c_NullInputRobot__m_getPixelColor_2__pOO = (jp_this, jp_p_x, jp_p_y) => {
+and c_NullInputRobot__m_getPixelColor_2__pOO__xInteger_Integer = (jp_this, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_x = ref(jp_p_x)
   let p_y = ref(jp_p_y)
@@ -211,14 +211,14 @@ and c_NullInputRobot__m_isAutoWaitForIdle_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_NullInputRobot__m_mouseWheel_1__pO = (jp_this, jp_p_wheelAmt) => {
+and c_NullInputRobot__m_mouseWheel_1__pO__xInteger = (jp_this, jp_p_wheelAmt) => {
   let this = ref(jp_this)
   let p_wheelAmt = ref(jp_p_wheelAmt)
   let l_wheelAmt = ref(0.0)
     l_wheelAmt := p_wheelAmt.contents
     0.0
 }
-and c_NullInputRobot__m_setAutoDelay_1__pO = (jp_this, jp_p_ms) => {
+and c_NullInputRobot__m_setAutoDelay_1__pO__xInteger = (jp_this, jp_p_ms) => {
   let this = ref(jp_this)
   let p_ms = ref(jp_p_ms)
   let l_ms = ref(0.0)
@@ -240,13 +240,13 @@ and c_NullInputRobot__m_waitForIdle_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_NullInputRobot__m_mouseMove_1__pO = (jp_this, jp_p_point) => {
+and c_NullInputRobot__m_mouseMove_1__pO__xPoint = (jp_this, jp_p_point) => {
   let this = ref(jp_this)
   let p_point = ref(jp_p_point)
   let l_point = ref(0.0)
   try {
     l_point := p_point.contents
-    ignore(c_AbstractInputRobot__m_mouseMove_1__hO(this.contents, l_point.contents))
+    ignore(c_AbstractInputRobot__m_mouseMove_1__hO__xPoint(this.contents, l_point.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -255,13 +255,13 @@ and c_NullInputRobot__m_mouseMove_1__pO = (jp_this, jp_p_point) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_NullInputRobot__m_mouseMoveToTarget_1__pO = (jp_this, jp_p_rectangle) => {
+and c_NullInputRobot__m_mouseMoveToTarget_1__pO__xRectangle = (jp_this, jp_p_rectangle) => {
   let this = ref(jp_this)
   let p_rectangle = ref(jp_p_rectangle)
   let l_rectangle = ref(0.0)
   try {
     l_rectangle := p_rectangle.contents
-    ignore(c_AbstractInputRobot__m_mouseMoveToTarget_1__hO(this.contents, l_rectangle.contents))
+    ignore(c_AbstractInputRobot__m_mouseMoveToTarget_1__hO__xRectangle(this.contents, l_rectangle.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -270,7 +270,7 @@ and c_NullInputRobot__m_mouseMoveToTarget_1__pO = (jp_this, jp_p_rectangle) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_NullInputRobot__m_mouseMoveToTarget_3__pOOO = (jp_this, jp_p_rectangle, jp_p_x, jp_p_y) => {
+and c_NullInputRobot__m_mouseMoveToTarget_3__pOOO__xRectangle_Integer_Integer = (jp_this, jp_p_rectangle, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_rectangle = ref(jp_p_rectangle)
   let p_x = ref(jp_p_x)
@@ -282,7 +282,7 @@ and c_NullInputRobot__m_mouseMoveToTarget_3__pOOO = (jp_this, jp_p_rectangle, jp
     l_rectangle := p_rectangle.contents
     l_x := p_x.contents
     l_y := p_y.contents
-    ignore(c_AbstractInputRobot__m_mouseMoveToTarget_3__hOOO(this.contents, l_rectangle.contents, l_x.contents, l_y.contents))
+    ignore(c_AbstractInputRobot__m_mouseMoveToTarget_3__hOOO__xRectangle_Integer_Integer(this.contents, l_rectangle.contents, l_x.contents, l_y.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

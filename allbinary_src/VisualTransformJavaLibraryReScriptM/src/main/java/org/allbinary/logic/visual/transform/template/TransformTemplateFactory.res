@@ -81,7 +81,7 @@ and c_TransformTemplateFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_TransformTemplateFactory__m_getInstance_4__pOSOO = (jp_this, jp_p_abeClientInformation, jp_p_templateName, jp_p_propertiesHashMap, jp_p_pageContext) => {
+and c_TransformTemplateFactory__m_getInstance_4__pOSOO__xAbeClientInformationInterface_String_HashMap_PageContext = (jp_this, jp_p_abeClientInformation, jp_p_templateName, jp_p_propertiesHashMap, jp_p_pageContext) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let p_templateName = ref(jp_p_templateName)
@@ -103,11 +103,11 @@ and c_TransformTemplateFactory__m_getInstance_4__pOSOO = (jp_this, jp_p_abeClien
     l_transformInfoEntity := c_TransformInfoEntityBuilder__s_getInstance_0()
     try {
       while !((jexc.contents != 0.0)) {
-          l_transformInfoInterface := jm_get_3__hSOO(l_transformInfoEntity.contents, l_templateName.contents, l_propertiesHashMap.contents, l_pageContext.contents)
+          l_transformInfoInterface := jm_get_3__hSOO__xString_HashMap_PageContext(l_transformInfoEntity.contents, l_templateName.contents, l_propertiesHashMap.contents, l_pageContext.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          throw(JReturn(jm_getInstance_2__hOO(c_TransformInfoObjectFactory__s_getInstance_0(), l_abeClientInformation.contents, l_transformInfoInterface.contents)))
+          throw(JReturn(jm_getInstance_2__hOO__xAbeClientInformationInterface_TransformInfoInterface(c_TransformInfoObjectFactory__s_getInstance_0(), l_abeClientInformation.contents, l_transformInfoInterface.contents)))
           throw(JBreak)
         l_transformInfoEntity := c_TransformInfoEntityBuilder__s_getInstance_0()
       }

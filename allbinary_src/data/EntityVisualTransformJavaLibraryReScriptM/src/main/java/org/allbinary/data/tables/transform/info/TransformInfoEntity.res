@@ -92,14 +92,14 @@ and c_TransformInfoEntity__new_3 = (jp_p_transformInfoObjectConfigGeneratorFacto
   | JReturn(jrv) => jrv
   }
 }
-and c_TransformInfoEntity__m_insert_1__pO = (jp_this, jp_p_values) => {
+and c_TransformInfoEntity__m_insert_1__pO__xBasicArrayList = (jp_this, jp_p_values) => {
   let this = ref(jp_this)
   let p_values = ref(jp_p_values)
   let l_values = ref(0.0)
   let l_e = ref(0.0)
   try {
     l_values := p_values.contents
-    ignore(c_AbSqlBean__m_insert_1__hO(this.contents, l_values.contents))
+    ignore(c_AbSqlBean__m_insert_1__hO__xBasicArrayList(this.contents, l_values.contents))
     try {
       while !((jexc.contents != 0.0)) {
           if (jm_contains_1__hU(c_LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(c_LogConfigTypeFactory__s_getInstance_0())) != 0.0) {
@@ -109,7 +109,7 @@ and c_TransformInfoEntity__m_insert_1__pO = (jp_this, jp_p_values) => {
             }
           }
           throw(JBreak)
-        ignore(c_AbSqlBean__m_insert_1__hO(this.contents, l_values.contents))
+        ignore(c_AbSqlBean__m_insert_1__hO__xBasicArrayList(this.contents, l_values.contents))
       }
     } catch {
     | JBreak => ()
@@ -172,7 +172,7 @@ and c_TransformInfoEntity__m_delete_1__pS = (jp_this, jp_p_value) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_TransformInfoEntity__m_get_3__pSOO = (jp_this, jp_p_name, jp_p_propertiesHashMap, jp_p_pageContext) => {
+and c_TransformInfoEntity__m_get_3__pSOO__xString_HashMap_PageContext = (jp_this, jp_p_name, jp_p_propertiesHashMap, jp_p_pageContext) => {
   let this = ref(jp_this)
   let p_name = ref(jp_p_name)
   let p_propertiesHashMap = ref(jp_p_propertiesHashMap)
@@ -202,7 +202,7 @@ and c_TransformInfoEntity__m_get_3__pSOO = (jp_this, jp_p_name, jp_p_propertiesH
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_hashMap := c_AbSqlBean__m_getRow_1__hO(this.contents, l_keysAndValues.contents)
+    l_hashMap := c_AbSqlBean__m_getRow_1__hO__xHashMap(this.contents, l_keysAndValues.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -213,7 +213,7 @@ and c_TransformInfoEntity__m_get_3__pSOO = (jp_this, jp_p_name, jp_p_propertiesH
       }
       if (l_anyType.contents != 0.0) {
         l_string := l_anyType.contents
-        ignore(jm_put_2__hSO(l_hashMap.contents, jgetf_OBJECTCONFIG(l_transformInfoData.contents), jr_newString1(c_Encoder__s_decode_1__hS(l_string.contents))))
+        ignore(jm_put_2__hSO__xString_String(l_hashMap.contents, jgetf_OBJECTCONFIG(l_transformInfoData.contents), jr_newString1(c_Encoder__s_decode_1__hS(l_string.contents))))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
@@ -224,12 +224,12 @@ and c_TransformInfoEntity__m_get_3__pSOO = (jp_this, jp_p_name, jp_p_propertiesH
       }
       if (l_objectData.contents != 0.0) {
         l_string := l_objectData.contents
-        ignore(jm_put_2__hSO(l_hashMap.contents, jgetf_DATA(l_transformInfoData.contents), jr_newString1(c_Encoder__s_decode_1__hS(l_string.contents))))
+        ignore(jm_put_2__hSO__xString_String(l_hashMap.contents, jgetf_DATA(l_transformInfoData.contents), jr_newString1(c_Encoder__s_decode_1__hS(l_string.contents))))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
       }
-      jm_getInstance_3__hOOO(c_TransformInfoEntity__uget_transformInfoFactoryInterface(this.contents), l_hashMap.contents, l_propertiesHashMap.contents, l_pageContext.contents)
+      jm_getInstance_3__hOOO__xHashMap_HashMap_PageContext(c_TransformInfoEntity__uget_transformInfoFactoryInterface(this.contents), l_hashMap.contents, l_propertiesHashMap.contents, l_pageContext.contents)
     } else {
       0.0
     }
@@ -245,7 +245,7 @@ and c_TransformInfoEntity__m_getObjectConfigs_1__pS = (jp_this, jp_p_storeName) 
   let l_objectConfigColumnVector = ref(0.0)
   let l_size = ref(0.0)
   let l_i = ref(0.0)
-  let jfirst_N76768 = ref(0.0)
+  let jfirst_N76870 = ref(0.0)
   let l_objectConfigString = ref(0.0)
   try {
     l_storeName := p_storeName.contents
@@ -262,11 +262,11 @@ and c_TransformInfoEntity__m_getObjectConfigs_1__pS = (jp_this, jp_p_storeName) 
       throw(JReturn(0.0))
     }
     l_i := 0.0
-    jfirst_N76768 := 1.0
-    if !((jfirst_N76768.contents != 0.0)) {
+    jfirst_N76870 := 1.0
+    if !((jfirst_N76870.contents != 0.0)) {
       l_i := ji((l_i.contents +. 1.0))
     }
-    jfirst_N76768 := 0.0
+    jfirst_N76870 := 0.0
     try {
       while !(!((l_i.contents < l_size.contents))) {
           l_objectConfigString := jm_get_1__hI(l_objectConfigColumnVector.contents, l_i.contents)
@@ -281,10 +281,10 @@ and c_TransformInfoEntity__m_getObjectConfigs_1__pS = (jp_this, jp_p_storeName) 
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N76768.contents != 0.0)) {
+        if !((jfirst_N76870.contents != 0.0)) {
           l_i := ji((l_i.contents +. 1.0))
         }
-        jfirst_N76768 := 0.0
+        jfirst_N76870 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -305,7 +305,7 @@ and c_TransformInfoEntity__m_getNames_1__pS = (jp_this, jp_p_storeName) => {
   let l_columnVector = ref(0.0)
   let l_size = ref(0.0)
   let l_i = ref(0.0)
-  let jfirst_N77317 = ref(0.0)
+  let jfirst_N77419 = ref(0.0)
   let l_viewNameString = ref(0.0)
   try {
     l_storeName := p_storeName.contents
@@ -322,11 +322,11 @@ and c_TransformInfoEntity__m_getNames_1__pS = (jp_this, jp_p_storeName) => {
       throw(JReturn(0.0))
     }
     l_i := 0.0
-    jfirst_N77317 := 1.0
-    if !((jfirst_N77317.contents != 0.0)) {
+    jfirst_N77419 := 1.0
+    if !((jfirst_N77419.contents != 0.0)) {
       l_i := ji((l_i.contents +. 1.0))
     }
-    jfirst_N77317 := 0.0
+    jfirst_N77419 := 0.0
     try {
       while !(!((l_i.contents < l_size.contents))) {
           l_viewNameString := jm_get_1__hI(l_columnVector.contents, l_i.contents)
@@ -337,10 +337,10 @@ and c_TransformInfoEntity__m_getNames_1__pS = (jp_this, jp_p_storeName) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N77317.contents != 0.0)) {
+        if !((jfirst_N77419.contents != 0.0)) {
           l_i := ji((l_i.contents +. 1.0))
         }
-        jfirst_N77317 := 0.0
+        jfirst_N77419 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -491,13 +491,13 @@ and c_TransformInfoEntity__m_createTable_0 = (jp_this) => {
   let this = ref(jp_this)
     c_AbSqlBean__m_createTable_1__hO(this.contents, jm_createTableStatement_0(this.contents))
 }
-and c_TransformInfoEntity__m_update_1__pO = (jp_this, jp_p_updatedValues) => {
+and c_TransformInfoEntity__m_update_1__pO__xHashMap = (jp_this, jp_p_updatedValues) => {
   let this = ref(jp_this)
   let p_updatedValues = ref(jp_p_updatedValues)
   let l_updatedValues = ref(0.0)
   try {
     l_updatedValues := p_updatedValues.contents
-    ignore(c_AbSqlBean__m_updateWhere_3__hSOO(this.contents, jgetf_NAME(c_TransformInfoData__s_getInstance_0()), jm_get_1__hS(l_updatedValues.contents, jgetf_NAME(c_TransformInfoData__s_getInstance_0())), l_updatedValues.contents))
+    ignore(c_AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap(this.contents, jgetf_NAME(c_TransformInfoData__s_getInstance_0()), jm_get_1__hS(l_updatedValues.contents, jgetf_NAME(c_TransformInfoData__s_getInstance_0())), l_updatedValues.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

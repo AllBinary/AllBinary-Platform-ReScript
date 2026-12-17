@@ -112,11 +112,11 @@ and c_VectorAnimation__init_3 = (jp_this, jp_p_currentPoints, jp_p_basicColor, j
       throw(JReturn(0.0))
     }
     ignore(c_VectorAnimation__initFields(this.contents))
-    ignore(jm_setPoints_1__hA(this.contents, l_currentPoints.contents))
+    ignore(jm_setPoints_1__hA__xintAAA(this.contents, l_currentPoints.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setBasicColorP_1__hO(this.contents, l_basicColor.contents))
+    ignore(jm_setBasicColorP_1__hO__xBasicColor(this.contents, l_basicColor.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -142,7 +142,7 @@ and c_VectorAnimation__new_3 = (jp_p_currentPoints, jp_p_basicColor, jp_p_animat
   | JReturn(jrv) => jrv
   }
 }
-and c_VectorAnimation__m_setBasicColorP_1__pO = (jp_this, jp_p_basicColor) => {
+and c_VectorAnimation__m_setBasicColorP_1__pO__xBasicColor = (jp_this, jp_p_basicColor) => {
   let this = ref(jp_this)
   let p_basicColor = ref(jp_p_basicColor)
   let l_basicColor = ref(0.0)
@@ -153,7 +153,7 @@ and c_VectorAnimation__m_setBasicColorP_1__pO = (jp_this, jp_p_basicColor) => {
     if ((jm_getBasicColorP_0(this.contents) == 0.0) || (jm_intValue_0(jm_getBasicColorP_0(this.contents)) != jm_intValue_0(l_basicColor.contents))) {
       l_changed := 1.0
     }
-    ignore(c_IndexedAnimation__m_setBasicColorP_1__hO(this.contents, l_basicColor.contents))
+    ignore(c_IndexedAnimation__m_setBasicColorP_1__hO__xBasicColor(this.contents, l_basicColor.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -168,7 +168,7 @@ and c_VectorAnimation__m_setBasicColorP_1__pO = (jp_this, jp_p_basicColor) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_VectorAnimation__m_changeBasicColor_1__pO = (jp_this, jp_p_basicColor) => {
+and c_VectorAnimation__m_changeBasicColor_1__pO__xBasicColor = (jp_this, jp_p_basicColor) => {
   let this = ref(jp_this)
   let p_basicColor = ref(jp_p_basicColor)
   let l_basicColor = ref(0.0)
@@ -179,7 +179,7 @@ and c_VectorAnimation__m_changeBasicColor_1__pO = (jp_this, jp_p_basicColor) => 
     if ((jm_getChangeBasicColor_0(this.contents) == 0.0) || (jm_intValue_0(jm_getChangeBasicColor_0(this.contents)) != jm_intValue_0(l_basicColor.contents))) {
       l_changed := 1.0
     }
-    ignore(c_IndexedAnimation__m_changeBasicColor_1__hO(this.contents, l_basicColor.contents))
+    ignore(c_IndexedAnimation__m_changeBasicColor_1__hO__xBasicColor(this.contents, l_basicColor.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -252,7 +252,7 @@ and c_VectorAnimation__m_getSize_0 = (jp_this) => {
   let this = ref(jp_this)
     jr_alen(c_VectorAnimation__uget_currentPoints(this.contents))
 }
-and c_VectorAnimation__m_setSequence_1__pA = (jp_this, jp_p_sequence) => {
+and c_VectorAnimation__m_setSequence_1__pA__xintA = (jp_this, jp_p_sequence) => {
   let this = ref(jp_this)
   let p_sequence = ref(jp_p_sequence)
   let l_sequence = ref(0.0)
@@ -287,7 +287,7 @@ and c_VectorAnimation__m_previousFrame_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_VectorAnimation__m_paintVectors_3__pOII = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
+and c_VectorAnimation__m_paintVectors_3__pOII__xGraphics_int_int = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_x = ref(jp_p_x)
@@ -375,7 +375,7 @@ and c_VectorAnimation__m_paintVectors_3__pOII = (jp_this, jp_p_graphics, jp_p_x,
   | JReturn(jrv) => jrv
   }
 }
-and c_VectorAnimation__m_paintXY_3__pOII = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
+and c_VectorAnimation__m_paintXY_3__pOII__xGraphics_int_int = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_x = ref(jp_p_x)
@@ -391,7 +391,7 @@ and c_VectorAnimation__m_paintXY_3__pOII = (jp_this, jp_p_graphics, jp_p_x, jp_p
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_paintVectors_3__hOII(this.contents, l_graphics.contents, l_x.contents, l_y.contents))
+    ignore(jm_paintVectors_3__hOII__xGraphics_int_int(this.contents, l_graphics.contents, l_x.contents, l_y.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -426,7 +426,7 @@ and c_VectorAnimation__m_getPoints_1__pI = (jp_this, jp_p_frame) => {
     l_frame := p_frame.contents
     jr_aget(c_VectorAnimation__uget_currentPoints(this.contents), l_frame.contents)
 }
-and c_VectorAnimation__m_setPoints_1__pA = (jp_this, jp_p_currentPoints) => {
+and c_VectorAnimation__m_setPoints_1__pA__xintAAA = (jp_this, jp_p_currentPoints) => {
   let this = ref(jp_this)
   let p_currentPoints = ref(jp_p_currentPoints)
   let l_currentPoints = ref(0.0)

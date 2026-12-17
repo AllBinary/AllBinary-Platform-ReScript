@@ -71,7 +71,7 @@ and c_VectorUtil__s_getInstance_0 = () => {
     ignore(c_VectorUtil__clinit())
     c_VectorUtil__sget_instance()
 }
-and c_VectorUtil__m_getSize_1__pO = (jp_this, jp_p_anyType) => {
+and c_VectorUtil__m_getSize_1__pO__xAny = (jp_this, jp_p_anyType) => {
   let this = ref(jp_this)
   let p_anyType = ref(jp_p_anyType)
   let l_anyType = ref(0.0)
@@ -80,7 +80,7 @@ and c_VectorUtil__m_getSize_1__pO = (jp_this, jp_p_anyType) => {
     l_vector := l_anyType.contents
     jm_size_0(l_vector.contents)
 }
-and c_VectorUtil__m_elementAt_2__pOI = (jp_this, jp_p_anyType, jp_p_index) => {
+and c_VectorUtil__m_elementAt_2__pOI__xAny_int = (jp_this, jp_p_anyType, jp_p_index) => {
   let this = ref(jp_this)
   let p_anyType = ref(jp_p_anyType)
   let p_index = ref(jp_p_index)

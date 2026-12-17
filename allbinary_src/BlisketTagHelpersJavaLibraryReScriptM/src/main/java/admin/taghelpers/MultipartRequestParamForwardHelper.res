@@ -65,7 +65,7 @@ and c_MultipartRequestParamForwardHelper__init_5 = (jp_this, jp_p_parentHelperTa
     ignore(c_MultipartRequestParamForwardHelper__uset_page(this.contents, l_page.contents))
     ignore(c_MultipartRequestParamForwardHelper__uset_command(this.contents, l_command.contents))
     ignore(c_MultipartRequestParamForwardHelper__uset_paramVector(this.contents, l_paramVector.contents))
-    ignore(c_MultipartRequestParamForwardHelper__uset_requestMapInterface(this.contents, jm_getRequestMapInterface_1__hO(c_InventoryItemViewParentTagHelper__s_getInstance_0(), l_parentHelperTag.contents)))
+    ignore(c_MultipartRequestParamForwardHelper__uset_requestMapInterface(this.contents, jm_getRequestMapInterface_1__hO__xHelperTag(c_InventoryItemViewParentTagHelper__s_getInstance_0(), l_parentHelperTag.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

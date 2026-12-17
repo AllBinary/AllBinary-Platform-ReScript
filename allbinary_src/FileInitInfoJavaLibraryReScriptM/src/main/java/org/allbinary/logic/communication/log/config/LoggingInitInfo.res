@@ -119,11 +119,11 @@ and c_LoggingInitInfo__s_getDoc_0 = () => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_file := c_AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH.contents)
+    l_file := c_AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_document := c_DomDocumentHelper__s_create_1__hO(c_AbFileLocalInputStream__new_1(l_file.contents))
+    l_document := c_DomDocumentHelper__s_create_1__hO__xAbFileLocalInputStream(c_AbFileLocalInputStream__new_1(l_file.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -167,7 +167,7 @@ and c_LoggingInitInfo__s_read_0 = () => {
   let l_logConfigNodeVector = ref(0.0)
   let l_size = ref(0.0)
   let l_i = ref(0.0)
-  let jfirst_N71818 = ref(0.0)
+  let jfirst_N73116 = ref(0.0)
   let l_node = ref(0.0)
   let l_logConfigInfo = ref(0.0)
   let l_e = ref(0.0)
@@ -197,11 +197,11 @@ and c_LoggingInitInfo__s_read_0 = () => {
             throw(JBreak)
           }
           l_i := 0.0
-          jfirst_N71818 := 1.0
-          if !((jfirst_N71818.contents != 0.0)) {
+          jfirst_N73116 := 1.0
+          if !((jfirst_N73116.contents != 0.0)) {
             l_i := ji((l_i.contents +. 1.0))
           }
-          jfirst_N71818 := 0.0
+          jfirst_N73116 := 0.0
           try {
             while !(!((l_i.contents < l_size.contents))) {
                 l_node := jm_get_1__hI(l_logConfigNodeVector.contents, l_i.contents)
@@ -212,14 +212,14 @@ and c_LoggingInitInfo__s_read_0 = () => {
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                ignore(jm_add_1__hO(c_LoggingInitInfo__sget_logConfigInfoList(), l_logConfigInfo.contents))
+                ignore(jm_add_1__hO__xLogConfig(c_LoggingInitInfo__sget_logConfigInfoList(), l_logConfigInfo.contents))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-              if !((jfirst_N71818.contents != 0.0)) {
+              if !((jfirst_N73116.contents != 0.0)) {
                 l_i := ji((l_i.contents +. 1.0))
               }
-              jfirst_N71818 := 0.0
+              jfirst_N73116 := 0.0
             }
           } catch {
           | JBreak => ()
@@ -325,7 +325,7 @@ and c_LoggingInitInfo__s_getTypeNameList_0 = () => {
   let l_allLogTypeVector = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N72777 = ref(0.0)
+  let jfirst_N74075 = ref(0.0)
   let l_logConfigInfo = ref(0.0)
   let l_logTypeVector = ref(0.0)
   try {
@@ -343,11 +343,11 @@ and c_LoggingInitInfo__s_getTypeNameList_0 = () => {
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N72777 := 1.0
-    if !((jfirst_N72777.contents != 0.0)) {
+    jfirst_N74075 := 1.0
+    if !((jfirst_N74075.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N72777 := 0.0
+    jfirst_N74075 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_logConfigInfo := jr_aget(jgetf_objectArray(c_LoggingInitInfo__sget_logConfigInfoList()), l_index.contents)
@@ -359,15 +359,15 @@ and c_LoggingInitInfo__s_getTypeNameList_0 = () => {
             throw(JBreak)
           }
           if (jm_isEnabled_0(l_logConfigInfo.contents) != 0.0) {
-            ignore(jm_addAllList_1__hO(l_allLogTypeVector.contents, l_logTypeVector.contents))
+            ignore(jm_addAllList_1__hO__xBasicArrayList(l_allLogTypeVector.contents, l_logTypeVector.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
           }
-        if !((jfirst_N72777.contents != 0.0)) {
+        if !((jfirst_N74075.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N72777 := 0.0
+        jfirst_N74075 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -384,7 +384,7 @@ and c_LoggingInitInfo__s_getTypeList_0 = () => {
   let l_allLogTypeVector = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N73211 = ref(0.0)
+  let jfirst_N74509 = ref(0.0)
   let l_logConfigInfo = ref(0.0)
   let l_logTypeVector = ref(0.0)
   try {
@@ -402,11 +402,11 @@ and c_LoggingInitInfo__s_getTypeList_0 = () => {
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N73211 := 1.0
-    if !((jfirst_N73211.contents != 0.0)) {
+    jfirst_N74509 := 1.0
+    if !((jfirst_N74509.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N73211 := 0.0
+    jfirst_N74509 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_logConfigInfo := jr_aget(jgetf_objectArray(c_LoggingInitInfo__sget_logConfigInfoList()), l_index.contents)
@@ -418,15 +418,15 @@ and c_LoggingInitInfo__s_getTypeList_0 = () => {
             throw(JBreak)
           }
           if (jm_isEnabled_0(l_logConfigInfo.contents) != 0.0) {
-            ignore(jm_addAllList_1__hO(l_allLogTypeVector.contents, l_logTypeVector.contents))
+            ignore(jm_addAllList_1__hO__xBasicArrayList(l_allLogTypeVector.contents, l_logTypeVector.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
           }
-        if !((jfirst_N73211.contents != 0.0)) {
+        if !((jfirst_N74509.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N73211 := 0.0
+        jfirst_N74509 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -451,7 +451,7 @@ and c_LoggingInitInfo__m_toString_0 = (jp_this) => {
     l_document := c_LoggingInitInfo__s_getDoc_0()
     try {
       while !((jexc.contents != 0.0)) {
-          throw(JReturn(c_XmlDocumentHelper__s_toString_1__hO(l_document.contents)))
+          throw(JReturn(c_XmlDocumentHelper__s_toString_1__hO__xDocument(l_document.contents)))
           throw(JBreak)
         l_document := c_LoggingInitInfo__s_getDoc_0()
       }

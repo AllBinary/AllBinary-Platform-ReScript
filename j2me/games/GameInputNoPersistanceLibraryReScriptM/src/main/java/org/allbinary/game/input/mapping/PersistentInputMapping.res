@@ -131,7 +131,7 @@ and c_PersistentInputMapping__m_getDefault_0 = (jp_this) => {
   let this = ref(jp_this)
     c_InputToGameKeyMapping__s_getNullInstance_0()
 }
-and c_PersistentInputMapping__m_setDefault_1__pO = (jp_this, jp_p_abeClientInformation) => {
+and c_PersistentInputMapping__m_setDefault_1__pO__xAbeClientInformationInterface = (jp_this, jp_p_abeClientInformation) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let l_abeClientInformation = ref(0.0)
@@ -145,7 +145,7 @@ and c_PersistentInputMapping__m_setDefault_1__pO = (jp_this, jp_p_abeClientInfor
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_save_1__hO(this.contents, l_abeClientInformation.contents))
+    ignore(jm_save_1__hO__xAbeClientInformationInterface(this.contents, l_abeClientInformation.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -154,17 +154,17 @@ and c_PersistentInputMapping__m_setDefault_1__pO = (jp_this, jp_p_abeClientInfor
   | JReturn(jrv) => jrv
   }
 }
-and c_PersistentInputMapping__m_update_1__pO = (jp_this, jp_p_abeClientInformation) => {
+and c_PersistentInputMapping__m_update_1__pO__xAbeClientInformationInterface = (jp_this, jp_p_abeClientInformation) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let l_abeClientInformation = ref(0.0)
   try {
     l_abeClientInformation := p_abeClientInformation.contents
-    ignore(jm_deleteAll_1__hO(c_PersistentInputMapping__uget_inputPersistance(this.contents), l_abeClientInformation.contents))
+    ignore(jm_deleteAll_1__hO__xAbeClientInformationInterface(c_PersistentInputMapping__uget_inputPersistance(this.contents), l_abeClientInformation.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_save_1__hO(this.contents, l_abeClientInformation.contents))
+    ignore(jm_save_1__hO__xAbeClientInformationInterface(this.contents, l_abeClientInformation.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -173,7 +173,7 @@ and c_PersistentInputMapping__m_update_1__pO = (jp_this, jp_p_abeClientInformati
   | JReturn(jrv) => jrv
   }
 }
-and c_PersistentInputMapping__m_save_1__pO = (jp_this, jp_p_abeClientInformation) => {
+and c_PersistentInputMapping__m_save_1__pO__xAbeClientInformationInterface = (jp_this, jp_p_abeClientInformation) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let l_abeClientInformation = ref(0.0)
@@ -198,7 +198,7 @@ and c_PersistentInputMapping__m_save_1__pO = (jp_this, jp_p_abeClientInformation
   | JReturn(jrv) => jrv
   }
 }
-and c_PersistentInputMapping__m_init_1__pO = (jp_this, jp_p_abeClientInformation) => {
+and c_PersistentInputMapping__m_init_1__pO__xAbeClientInformationInterface = (jp_this, jp_p_abeClientInformation) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let l_abeClientInformation = ref(0.0)
@@ -211,7 +211,7 @@ and c_PersistentInputMapping__m_init_1__pO = (jp_this, jp_p_abeClientInformation
   let l_mappedToInput = ref(0.0)
   let l_gameActionInput = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N72047 = ref(0.0)
+  let jfirst_N72090 = ref(0.0)
   let l_stringBuffer = ref(0.0)
   try {
     l_abeClientInformation := p_abeClientInformation.contents
@@ -219,11 +219,11 @@ and c_PersistentInputMapping__m_init_1__pO = (jp_this, jp_p_abeClientInformation
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_loadAll_1__hO(c_PersistentInputMapping__uget_inputPersistance(this.contents), l_abeClientInformation.contents))
+    ignore(jm_loadAll_1__hO__xAbeClientInformationInterface(c_PersistentInputMapping__uget_inputPersistance(this.contents), l_abeClientInformation.contents))
     try {
       while !((jexc.contents != 0.0)) {
           throw(JBreak)
-        ignore(jm_loadAll_1__hO(c_PersistentInputMapping__uget_inputPersistance(this.contents), l_abeClientInformation.contents))
+        ignore(jm_loadAll_1__hO__xAbeClientInformationInterface(c_PersistentInputMapping__uget_inputPersistance(this.contents), l_abeClientInformation.contents))
       }
     } catch {
     | JBreak => ()
@@ -235,15 +235,15 @@ and c_PersistentInputMapping__m_init_1__pO = (jp_this, jp_p_abeClientInformation
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_deleteRecoreStore_1__hO(c_PersistentInputMapping__uget_inputPersistance(this.contents), l_abeClientInformation.contents))
+      ignore(jm_deleteRecoreStore_1__hO__xAbeClientInformationInterface(c_PersistentInputMapping__uget_inputPersistance(this.contents), l_abeClientInformation.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_setDefault_1__hO(this.contents, l_abeClientInformation.contents))
+      ignore(jm_setDefault_1__hO__xAbeClientInformationInterface(this.contents, l_abeClientInformation.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_loadAll_1__hO(c_PersistentInputMapping__uget_inputPersistance(this.contents), l_abeClientInformation.contents))
+      ignore(jm_loadAll_1__hO__xAbeClientInformationInterface(c_PersistentInputMapping__uget_inputPersistance(this.contents), l_abeClientInformation.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -265,11 +265,11 @@ and c_PersistentInputMapping__m_init_1__pO = (jp_this, jp_p_abeClientInformation
     l_mappedToInput := 0.0
     l_gameActionInput := 0.0
     l_index := 0.0
-    jfirst_N72047 := 1.0
-    if !((jfirst_N72047.contents != 0.0)) {
+    jfirst_N72090 := 1.0
+    if !((jfirst_N72090.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N72047 := 0.0
+    jfirst_N72090 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_hashtable := jr_aget(jgetf_objectArray(l_list.contents), l_index.contents)
@@ -281,17 +281,17 @@ and c_PersistentInputMapping__m_init_1__pO = (jp_this, jp_p_abeClientInformation
             throw(JBreak)
           }
           try {
-            while (jm_hasMoreElements_1__hO(c_PersistentInputMapping__uget_enumerationUtil(this.contents), l_enumeration.contents) != 0.0) {
-                l_mappedToInput := jm_nextElement_1__hO(c_PersistentInputMapping__uget_enumerationUtil(this.contents), l_enumeration.contents)
+            while (jm_hasMoreElements_1__hO__xEnumeration(c_PersistentInputMapping__uget_enumerationUtil(this.contents), l_enumeration.contents) != 0.0) {
+                l_mappedToInput := jm_nextElement_1__hO__xEnumeration(c_PersistentInputMapping__uget_enumerationUtil(this.contents), l_enumeration.contents)
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                l_gameActionInput := jm_get_1__hO(l_hashtable.contents, l_mappedToInput.contents)
+                l_gameActionInput := jm_get_1__hO__xInput(l_hashtable.contents, l_mappedToInput.contents)
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
                 l_totalMappedTo := ji((l_totalMappedTo.contents +. 1.0))
-                ignore(jm_add_2__hOO(jm_getInputMapping_0(this.contents), l_gameActionInput.contents, l_mappedToInput.contents))
+                ignore(jm_add_2__hOO__xInput_Input(jm_getInputMapping_0(this.contents), l_gameActionInput.contents, l_mappedToInput.contents))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
@@ -302,10 +302,10 @@ and c_PersistentInputMapping__m_init_1__pO = (jp_this, jp_p_abeClientInformation
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N72047.contents != 0.0)) {
+        if !((jfirst_N72090.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N72047 := 0.0
+        jfirst_N72090 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -342,7 +342,7 @@ and c_PersistentInputMapping__m_init_1__pO = (jp_this, jp_p_abeClientInformation
   | JReturn(jrv) => jrv
   }
 }
-and c_PersistentInputMapping__m_setInputMappingEventListenerInterface_1__pO = (jp_this, jp_p_inputMappingEventListenerInterface) => {
+and c_PersistentInputMapping__m_setInputMappingEventListenerInterface_1__pO__xInputMappingEventListenerInterface = (jp_this, jp_p_inputMappingEventListenerInterface) => {
   let this = ref(jp_this)
   let p_inputMappingEventListenerInterface = ref(jp_p_inputMappingEventListenerInterface)
   let l_inputMappingEventListenerInterface = ref(0.0)
@@ -358,7 +358,7 @@ and c_PersistentInputMapping__m_getInputMapping_0 = (jp_this) => {
   let this = ref(jp_this)
     c_PersistentInputMapping__uget_inputMapping(this.contents)
 }
-and c_PersistentInputMapping__m_isDelete_1__pO = (jp_this, jp_p_input) => {
+and c_PersistentInputMapping__m_isDelete_1__pO__xInput = (jp_this, jp_p_input) => {
   let this = ref(jp_this)
   let p_input = ref(jp_p_input)
   let l_input = ref(0.0)
@@ -373,7 +373,7 @@ and c_PersistentInputMapping__m_isDelete_1__pO = (jp_this, jp_p_input) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_PersistentInputMapping__m_isSystemInput_1__pO = (jp_this, jp_p_input) => {
+and c_PersistentInputMapping__m_isSystemInput_1__pO__xInput = (jp_this, jp_p_input) => {
   let this = ref(jp_this)
   let p_input = ref(jp_p_input)
   let l_input = ref(0.0)

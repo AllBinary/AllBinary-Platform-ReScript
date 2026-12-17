@@ -55,7 +55,7 @@ and c_ItemPaintable__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ItemPaintable__m_paint_4__pOIII = (jp_this, jp_p_graphics, jp_p_currentIndex, jp_p_x, jp_p_y) => {
+and c_ItemPaintable__m_paint_4__pOIII__xGraphics_int_int_int = (jp_this, jp_p_graphics, jp_p_currentIndex, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_currentIndex = ref(jp_p_currentIndex)

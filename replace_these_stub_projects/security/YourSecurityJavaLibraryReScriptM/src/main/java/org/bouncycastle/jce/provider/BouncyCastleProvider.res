@@ -66,7 +66,7 @@ and c_BouncyCastleProvider__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BouncyCastleProvider__m_setParameter_2__pSO = (jp_this, jp_p_parameterName, jp_p_parameter) => {
+and c_BouncyCastleProvider__m_setParameter_2__pSO__xString_Any = (jp_this, jp_p_parameterName, jp_p_parameter) => {
   let this = ref(jp_this)
   let p_parameterName = ref(jp_p_parameterName)
   let p_parameter = ref(jp_p_parameter)

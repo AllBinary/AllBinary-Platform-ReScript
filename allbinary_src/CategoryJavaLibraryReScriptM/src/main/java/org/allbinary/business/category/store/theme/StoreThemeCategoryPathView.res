@@ -60,7 +60,7 @@ and c_StoreThemeCategoryPathView__new_1 = (jp_p_categoryInterface) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_StoreThemeCategoryPathView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_StoreThemeCategoryPathView__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -69,12 +69,12 @@ and c_StoreThemeCategoryPathView__m_toXmlNode_1__pO = (jp_this, jp_p_document) =
   let l_themeArray = ref(0.0)
   let l_size = ref(0.0)
   let l_i = ref(0.0)
-  let jfirst_N68781 = ref(0.0)
+  let jfirst_N69909 = ref(0.0)
   let l_themeValidation = ref(0.0)
   let l_domNodeInterface = ref(0.0)
   try {
     l_document := p_document.contents
-    l_node := c_CategoryView__m_toXmlNode_1__hO(this.contents, l_document.contents)
+    l_node := c_CategoryView__m_toXmlNode_1__hO__xDocument(this.contents, l_document.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -88,11 +88,11 @@ and c_StoreThemeCategoryPathView__m_toXmlNode_1__pO = (jp_this, jp_p_document) =
     }
     l_size := jr_alen(l_themeArray.contents)
     l_i := 0.0
-    jfirst_N68781 := 1.0
-    if !((jfirst_N68781.contents != 0.0)) {
+    jfirst_N69909 := 1.0
+    if !((jfirst_N69909.contents != 0.0)) {
       l_i := ji((l_i.contents +. 1.0))
     }
-    jfirst_N68781 := 0.0
+    jfirst_N69909 := 0.0
     try {
       while !(!((l_i.contents < l_size.contents))) {
           l_themeValidation := jr_aget(l_themeArray.contents, l_i.contents)
@@ -103,14 +103,14 @@ and c_StoreThemeCategoryPathView__m_toXmlNode_1__pO = (jp_this, jp_p_document) =
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_appendChild_1__hU(l_node.contents, jm_toXmlNode_1__hO(l_domNodeInterface.contents, l_document.contents)))
+          ignore(jm_appendChild_1__hU(l_node.contents, jm_toXmlNode_1__hO__xDocument(l_domNodeInterface.contents, l_document.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N68781.contents != 0.0)) {
+        if !((jfirst_N69909.contents != 0.0)) {
           l_i := ji((l_i.contents +. 1.0))
         }
-        jfirst_N68781 := 0.0
+        jfirst_N69909 := 0.0
       }
     } catch {
     | JBreak => ()

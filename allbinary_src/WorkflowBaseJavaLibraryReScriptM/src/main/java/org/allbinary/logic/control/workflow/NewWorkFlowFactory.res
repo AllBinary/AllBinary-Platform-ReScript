@@ -81,7 +81,7 @@ and c_NewWorkFlowFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_NewWorkFlowFactory__m_getInstance_3__pOOO = (jp_this, jp_p_abeClientInformation, jp_p_hashMap, jp_p_pageContext) => {
+and c_NewWorkFlowFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_HashMap_PageContext = (jp_this, jp_p_abeClientInformation, jp_p_hashMap, jp_p_pageContext) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let p_hashMap = ref(jp_p_hashMap)
@@ -114,7 +114,7 @@ and c_NewWorkFlowFactory__m_getInstance_3__pOOO = (jp_this, jp_p_abeClientInform
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jr_aset(l_classes.contents, 1.0, jm_getClass_2__hOS(c_AbeFactory__s_getInstance_0(), l_abeClientInformation.contents, jr_str(jr_lit("jls_a9d13ba130eb6e27")))))
+          ignore(jr_aset(l_classes.contents, 1.0, jm_getClass_2__hOS__xAbeClientInformationInterface_String(c_AbeFactory__s_getInstance_0(), l_abeClientInformation.contents, jr_str(jr_lit("jls_a9d13ba130eb6e27")))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -126,7 +126,7 @@ and c_NewWorkFlowFactory__m_getInstance_3__pOOO = (jp_this, jp_p_abeClientInform
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_anyType := jm_getInstance_4__hOSAA(c_AbeFactory__s_getInstance_0(), l_abeClientInformation.contents, l_className.contents, l_classes.contents, l_params.contents)
+          l_anyType := jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA(c_AbeFactory__s_getInstance_0(), l_abeClientInformation.contents, l_className.contents, l_classes.contents, l_params.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -180,7 +180,7 @@ and c_NewWorkFlowFactory__m_getInstance_3__pOOO = (jp_this, jp_p_abeClientInform
   | JReturn(jrv) => jrv
   }
 }
-and c_NewWorkFlowFactory__m_getInstance_2__pOS = (jp_this, jp_p_abeClientInformation, jp_p_className) => {
+and c_NewWorkFlowFactory__m_getInstance_2__pOS__xAbeClientInformationInterface_String = (jp_this, jp_p_abeClientInformation, jp_p_className) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let p_className = ref(jp_p_className)

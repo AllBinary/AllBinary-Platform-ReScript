@@ -63,7 +63,7 @@ and c_TransactionResult__init_1 = (jp_this, jp_p_result) => {
     l_tokenizer := c_Tokenizer__new_1(jgetf_AMPERSAND(c_CommonSeps__s_getInstance_0()))
     try {
       while !((jexc.contents != 0.0)) {
-          l_tokens := jm_getTokensFromString_2__hSO(l_tokenizer.contents, l_result.contents, c_BasicArrayListD__new_0())
+          l_tokens := jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_tokenizer.contents, l_result.contents, c_BasicArrayListD__new_0())
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -71,11 +71,11 @@ and c_TransactionResult__init_1 = (jp_this, jp_p_result) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_hashtable := jm_getTokens_1__hO(l_tokenizer2.contents, l_tokens.contents)
+          l_hashtable := jm_getTokens_1__hO__xBasicArrayList(l_tokenizer2.contents, l_tokens.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_putAll_1__hO(c_TransactionResult__uget_keyValuePairs(this.contents), l_hashtable.contents))
+          ignore(jm_putAll_1__hO__xABHashtable(c_TransactionResult__uget_keyValuePairs(this.contents), l_hashtable.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -271,7 +271,7 @@ and c_TransactionResult__m_getValues_0 = (jp_this) => {
   let l_valueVector = ref(0.0)
   let l_size = ref(0.0)
   let l_i = ref(0.0)
-  let jfirst_N71551 = ref(0.0)
+  let jfirst_N72777 = ref(0.0)
   let l_key = ref(0.0)
   let l_stringUtil = ref(0.0)
   try {
@@ -288,11 +288,11 @@ and c_TransactionResult__m_getValues_0 = (jp_this) => {
       throw(JReturn(0.0))
     }
     l_i := 0.0
-    jfirst_N71551 := 1.0
-    if !((jfirst_N71551.contents != 0.0)) {
+    jfirst_N72777 := 1.0
+    if !((jfirst_N72777.contents != 0.0)) {
       l_i := ji((l_i.contents +. 1.0))
     }
-    jfirst_N71551 := 0.0
+    jfirst_N72777 := 0.0
     try {
       while !(!((l_i.contents < l_size.contents))) {
           l_key := jm_get_1__hI(l_keyVector.contents, l_i.contents)
@@ -314,10 +314,10 @@ and c_TransactionResult__m_getValues_0 = (jp_this) => {
               throw(JBreak)
             }
           }
-        if !((jfirst_N71551.contents != 0.0)) {
+        if !((jfirst_N72777.contents != 0.0)) {
           l_i := ji((l_i.contents +. 1.0))
         }
-        jfirst_N71551 := 0.0
+        jfirst_N72777 := 0.0
       }
     } catch {
     | JBreak => ()

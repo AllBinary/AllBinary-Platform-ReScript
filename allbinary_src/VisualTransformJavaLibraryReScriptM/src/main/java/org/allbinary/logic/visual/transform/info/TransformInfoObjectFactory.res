@@ -81,7 +81,7 @@ and c_TransformInfoObjectFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_TransformInfoObjectFactory__m_getInstance_2__pOO = (jp_this, jp_p_abeClientInformation, jp_p_transformInfoInterface) => {
+and c_TransformInfoObjectFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_TransformInfoInterface = (jp_this, jp_p_abeClientInformation, jp_p_transformInfoInterface) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let p_transformInfoInterface = ref(jp_p_transformInfoInterface)
@@ -125,7 +125,7 @@ and c_TransformInfoObjectFactory__m_getInstance_2__pOO = (jp_this, jp_p_abeClien
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_anyType := jm_getInstance_4__hOSAA(c_AbeFactory__s_getInstance_0(), l_abeClientInformation.contents, jm_getObjectFile_0(l_transformInfoInterface.contents), l_classes.contents, l_params.contents)
+          l_anyType := jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA(c_AbeFactory__s_getInstance_0(), l_abeClientInformation.contents, jm_getObjectFile_0(l_transformInfoInterface.contents), l_classes.contents, l_params.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

@@ -100,7 +100,7 @@ and c_LayerInterfaceFactory__m_init_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_LayerInterfaceFactory__m_getNexInstance_4__pOIII = (jp_this, jp_p_hashtable, jp_p_x, jp_p_y, jp_p_z) => {
+and c_LayerInterfaceFactory__m_getNexInstance_4__pOIII__xABHashtable_int_int_int = (jp_this, jp_p_hashtable, jp_p_x, jp_p_y, jp_p_z) => {
   let this = ref(jp_this)
   let p_hashtable = ref(jp_p_hashtable)
   let p_x = ref(jp_p_x)
@@ -122,11 +122,11 @@ and c_LayerInterfaceFactory__m_getNexInstance_4__pOIII = (jp_this, jp_p_hashtabl
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_putF_3__hSOS(c_LayerInterfaceFactory__uget_logUtil(this.contents), jm_toString_0(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), c_LayerInterfaceFactory__uget_HASHTABLE_LABEL(this.contents)), jm_toString_1__hO(c_StringUtil__s_getInstance_0(), l_hashtable.contents))), this.contents, jgetf_GET_INSTANCE(l_commonStrings.contents)))
+    ignore(jm_putF_3__hSOS(c_LayerInterfaceFactory__uget_logUtil(this.contents), jm_toString_0(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), c_LayerInterfaceFactory__uget_HASHTABLE_LABEL(this.contents)), jm_toString_1__hO__xABHashtable(c_StringUtil__s_getInstance_0(), l_hashtable.contents))), this.contents, jgetf_GET_INSTANCE(l_commonStrings.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_typeInteger := jm_get_1__hO(l_hashtable.contents, c_Layer__sget_ID())
+    l_typeInteger := jm_get_1__hO__xAny(l_hashtable.contents, c_Layer__sget_ID())
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -134,18 +134,18 @@ and c_LayerInterfaceFactory__m_getNexInstance_4__pOIII = (jp_this, jp_p_hashtabl
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    jm_getNextInstance_4__hOIII(l_layerInterfaceFactoryInterface.contents, l_hashtable.contents, l_x.contents, l_y.contents, l_z.contents)
+    jm_getNextInstance_4__hOIII__xABHashtable_int_int_int(l_layerInterfaceFactoryInterface.contents, l_hashtable.contents, l_x.contents, l_y.contents, l_z.contents)
   } catch {
   | JReturn(jrv) => jrv
   }
 }
-and c_LayerInterfaceFactory__m_add_1__pO = (jp_this, jp_p_layerInterfaceFactoryInterface) => {
+and c_LayerInterfaceFactory__m_add_1__pO__xLayerInterfaceFactoryInterface = (jp_this, jp_p_layerInterfaceFactoryInterface) => {
   let this = ref(jp_this)
   let p_layerInterfaceFactoryInterface = ref(jp_p_layerInterfaceFactoryInterface)
   let l_layerInterfaceFactoryInterface = ref(0.0)
   try {
     l_layerInterfaceFactoryInterface := p_layerInterfaceFactoryInterface.contents
-    ignore(jm_add_1__hO(c_LayerInterfaceFactory__uget_list(this.contents), l_layerInterfaceFactoryInterface.contents))
+    ignore(jm_add_1__hO__xLayerInterfaceFactoryInterface(c_LayerInterfaceFactory__uget_list(this.contents), l_layerInterfaceFactoryInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

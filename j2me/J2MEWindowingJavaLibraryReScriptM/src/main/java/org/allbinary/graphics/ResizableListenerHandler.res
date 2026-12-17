@@ -71,7 +71,7 @@ and c_ResizableListenerHandler__s_getInstance_0 = () => {
     ignore(c_ResizableListenerHandler__clinit())
     c_ResizableListenerHandler__sget_instance()
 }
-and c_ResizableListenerHandler__m_setListener_1__pO = (jp_this, jp_p_resizableListenerInterface) => {
+and c_ResizableListenerHandler__m_setListener_1__pO__xResizableListenerInterface = (jp_this, jp_p_resizableListenerInterface) => {
   let this = ref(jp_this)
   let p_resizableListenerInterface = ref(jp_p_resizableListenerInterface)
   let l_resizableListenerInterface = ref(0.0)

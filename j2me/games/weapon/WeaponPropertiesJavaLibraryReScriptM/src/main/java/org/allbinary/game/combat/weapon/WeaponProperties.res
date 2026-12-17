@@ -162,7 +162,7 @@ and c_WeaponProperties__init_5 = (jp_this, jp_p_reloadTime, jp_p_targetingTime, 
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setSpeed_1__hO(this.contents, c_BasicDecimal__new_1(l_speed.contents)))
+    ignore(jm_setSpeed_1__hO__xBasicDecimal(this.contents, c_BasicDecimal__new_1(l_speed.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -233,7 +233,7 @@ and c_WeaponProperties__m_getSpeed_0 = (jp_this) => {
   let this = ref(jp_this)
     c_WeaponProperties__uget_speed(this.contents)
 }
-and c_WeaponProperties__m_setSpeed_1__pO = (jp_this, jp_p_speed) => {
+and c_WeaponProperties__m_setSpeed_1__pO__xBasicDecimal = (jp_this, jp_p_speed) => {
   let this = ref(jp_this)
   let p_speed = ref(jp_p_speed)
   let l_speed = ref(0.0)

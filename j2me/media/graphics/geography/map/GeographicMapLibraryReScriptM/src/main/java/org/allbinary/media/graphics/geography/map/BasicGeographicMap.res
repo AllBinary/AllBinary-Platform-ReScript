@@ -119,7 +119,7 @@ and c_BasicGeographicMap__new_9 = (jp_p_id, jp_p_name, jp_p_cellTypeIdToGeograph
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicGeographicMap__m_getCellPosition_2__pIO = (jp_this, jp_p_direction, jp_p_oldGeographicMapCellPosition) => {
+and c_BasicGeographicMap__m_getCellPosition_2__pIO__xint_GeographicMapCellPosition = (jp_this, jp_p_direction, jp_p_oldGeographicMapCellPosition) => {
   let this = ref(jp_this)
   let p_direction = ref(jp_p_direction)
   let p_oldGeographicMapCellPosition = ref(jp_p_oldGeographicMapCellPosition)
@@ -161,7 +161,7 @@ and c_BasicGeographicMap__m_getCellPosition_2__pIO = (jp_this, jp_p_direction, j
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicGeographicMap__m_getCellPositionNoThrow_2__pIO = (jp_this, jp_p_direction, jp_p_oldGeographicMapCellPosition) => {
+and c_BasicGeographicMap__m_getCellPositionNoThrow_2__pIO__xint_GeographicMapCellPosition = (jp_this, jp_p_direction, jp_p_oldGeographicMapCellPosition) => {
   let this = ref(jp_this)
   let p_direction = ref(jp_p_direction)
   let p_oldGeographicMapCellPosition = ref(jp_p_oldGeographicMapCellPosition)
@@ -216,7 +216,7 @@ and c_BasicGeographicMap__m_getCellPositionNoThrow_2__pIO = (jp_this, jp_p_direc
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicGeographicMap__m_isOfFourDirections_2__pOO = (jp_this, jp_p_oldGeographicMapCellPosition, jp_p_newGeographicMapCellPosition) => {
+and c_BasicGeographicMap__m_isOfFourDirections_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition = (jp_this, jp_p_oldGeographicMapCellPosition, jp_p_newGeographicMapCellPosition) => {
   let this = ref(jp_this)
   let p_oldGeographicMapCellPosition = ref(jp_p_oldGeographicMapCellPosition)
   let p_newGeographicMapCellPosition = ref(jp_p_newGeographicMapCellPosition)
@@ -234,7 +234,7 @@ and c_BasicGeographicMap__m_isOfFourDirections_2__pOO = (jp_this, jp_p_oldGeogra
     }
     jfirst_N70866 := 0.0
     while !(!((l_index.contents < 4.0))) {
-          if (l_newGeographicMapCellPosition.contents == jm_getCellPositionNoThrow_2__hIO(this.contents, l_index.contents, l_oldGeographicMapCellPosition.contents)) {
+          if (l_newGeographicMapCellPosition.contents == jm_getCellPositionNoThrow_2__hIO__xint_GeographicMapCellPosition(this.contents, l_index.contents, l_oldGeographicMapCellPosition.contents)) {
             throw(JReturn(1.0))
           }
         if !((jfirst_N70866.contents != 0.0)) {
@@ -330,7 +330,7 @@ and c_BasicGeographicMap__m_getCellPositionAtXYNoThrow_2__pII = (jp_this, jp_p_x
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicGeographicMap__m_isOnMap_1__pO = (jp_this, jp_p_geographicMapCellPosition) => {
+and c_BasicGeographicMap__m_isOnMap_1__pO__xGeographicMapCellPosition = (jp_this, jp_p_geographicMapCellPosition) => {
   let this = ref(jp_this)
   let p_geographicMapCellPosition = ref(jp_p_geographicMapCellPosition)
   let l_geographicMapCellPosition = ref(0.0)
@@ -360,7 +360,7 @@ and c_BasicGeographicMap__m_isOnMap_1__pO = (jp_this, jp_p_geographicMapCellPosi
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO = (jp_this, jp_p_x, jp_p_y, jp_p_x2, jp_p_y2, jp_p_geographicMapCellPositionList) => {
+and c_BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO__xint_int_int_int_BasicArrayList = (jp_this, jp_p_x, jp_p_y, jp_p_x2, jp_p_y2, jp_p_geographicMapCellPositionList) => {
   let this = ref(jp_this)
   let p_x = ref(jp_p_x)
   let p_y = ref(jp_p_y)
@@ -460,7 +460,7 @@ and c_BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO = (jp_this, jp_p_
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicGeographicMap__m_getCellPositionsAt_3__pOAA = (jp_this, jp_p_layer, jp_p_currentCellPositionArray, jp_p_cellPositionArray) => {
+and c_BasicGeographicMap__m_getCellPositionsAt_3__pOAA__xLayer_GeographicMapCellPositionAA_GeographicMapCellPositionAA = (jp_this, jp_p_layer, jp_p_currentCellPositionArray, jp_p_cellPositionArray) => {
   let this = ref(jp_this)
   let p_layer = ref(jp_p_layer)
   let p_currentCellPositionArray = ref(jp_p_currentCellPositionArray)
@@ -563,7 +563,7 @@ and c_BasicGeographicMap__m_getCellTypeAtXY_2__pII = (jp_this, jp_p_x, jp_p_y) =
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    jm_getCellTypeAt_1__hO(this.contents, l_cellPosition.contents)
+    jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(this.contents, l_cellPosition.contents)
   } catch {
   | JReturn(jrv) => jrv
   }
@@ -611,12 +611,12 @@ and c_BasicGeographicMap__m_getCellTypeFromMapCellTypeInt_1__pI = (jp_this, jp_p
     l_cellTypeId := p_cellTypeId.contents
     c_SimpleGeographicMap__m_getCellTypeFromMapCellTypeInt_1__hI(this.contents, l_cellTypeId.contents)
 }
-and c_BasicGeographicMap__m_getCellTypeAt_1__pO = (jp_this, jp_p_cellPosition) => {
+and c_BasicGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition = (jp_this, jp_p_cellPosition) => {
   let this = ref(jp_this)
   let p_cellPosition = ref(jp_p_cellPosition)
   let l_cellPosition = ref(0.0)
     l_cellPosition := p_cellPosition.contents
-    c_SimpleGeographicMap__m_getCellTypeAt_1__hO(this.contents, l_cellPosition.contents)
+    c_SimpleGeographicMap__m_getCellTypeAt_1__hO__xGeographicMapCellPosition(this.contents, l_cellPosition.contents)
 }
 and c_BasicGeographicMap__m_getForegroundBasicColor_0 = (jp_this) => {
   let this = ref(jp_this)

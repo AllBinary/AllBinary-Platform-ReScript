@@ -55,7 +55,7 @@ and c_OpenGLESStrings__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_OpenGLESStrings__m_set_1__pO = (jp_this, jp_p_gl) => {
+and c_OpenGLESStrings__m_set_1__pO__xGL10 = (jp_this, jp_p_gl) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let l_gl = ref(0.0)
@@ -70,28 +70,7 @@ and c_OpenGLESStrings__m_set_1__pO = (jp_this, jp_p_gl) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_OpenGLESStrings__m_initFont_3__pOII = (jp_this, jp_p_gl, jp_p_width, jp_p_height) => {
-  let this = ref(jp_this)
-  let p_gl = ref(jp_p_gl)
-  let p_width = ref(jp_p_width)
-  let p_height = ref(jp_p_height)
-  let l_gl = ref(0.0)
-  let l_width = ref(0.0)
-  let l_height = ref(0.0)
-  try {
-    l_gl := p_gl.contents
-    l_width := p_width.contents
-    l_height := p_height.contents
-    ignore(jthrow(c_RuntimeException__new_0()))
-    if (jexc.contents != 0.0) {
-      throw(JReturn(0.0))
-    }
-    0.0
-  } catch {
-  | JReturn(jrv) => jrv
-  }
-}
-and c_OpenGLESStrings__m_update_3__pOII = (jp_this, jp_p_gl, jp_p_width, jp_p_height) => {
+and c_OpenGLESStrings__m_initFont_3__pOII__xGL10_int_int = (jp_this, jp_p_gl, jp_p_width, jp_p_height) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let p_width = ref(jp_p_width)
@@ -112,7 +91,28 @@ and c_OpenGLESStrings__m_update_3__pOII = (jp_this, jp_p_gl, jp_p_width, jp_p_he
   | JReturn(jrv) => jrv
   }
 }
-and c_OpenGLESStrings__m_drawChar_6__pOOCIII = (jp_this, jp_p_gl, jp_p_graphics, jp_p_character, jp_p_x, jp_p_y, jp_p_anchor) => {
+and c_OpenGLESStrings__m_update_3__pOII__xGL10_int_int = (jp_this, jp_p_gl, jp_p_width, jp_p_height) => {
+  let this = ref(jp_this)
+  let p_gl = ref(jp_p_gl)
+  let p_width = ref(jp_p_width)
+  let p_height = ref(jp_p_height)
+  let l_gl = ref(0.0)
+  let l_width = ref(0.0)
+  let l_height = ref(0.0)
+  try {
+    l_gl := p_gl.contents
+    l_width := p_width.contents
+    l_height := p_height.contents
+    ignore(jthrow(c_RuntimeException__new_0()))
+    if (jexc.contents != 0.0) {
+      throw(JReturn(0.0))
+    }
+    0.0
+  } catch {
+  | JReturn(jrv) => jrv
+  }
+}
+and c_OpenGLESStrings__m_drawChar_6__pOOCIII__xGL10_Graphics_char_int_int_int = (jp_this, jp_p_gl, jp_p_graphics, jp_p_character, jp_p_x, jp_p_y, jp_p_anchor) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let p_graphics = ref(jp_p_graphics)
@@ -142,7 +142,7 @@ and c_OpenGLESStrings__m_drawChar_6__pOOCIII = (jp_this, jp_p_gl, jp_p_graphics,
   | JReturn(jrv) => jrv
   }
 }
-and c_OpenGLESStrings__m_drawChars_8__pOOAIIIII = (jp_this, jp_p_gl, jp_p_graphics, jp_p_data, jp_p_offset, jp_p_length, jp_p_x, jp_p_y, jp_p_anchor) => {
+and c_OpenGLESStrings__m_drawChars_8__pOOAIIIII__xGL10_Graphics_charA_int_int_int_int_int = (jp_this, jp_p_gl, jp_p_graphics, jp_p_data, jp_p_offset, jp_p_length, jp_p_x, jp_p_y, jp_p_anchor) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let p_graphics = ref(jp_p_graphics)
@@ -178,7 +178,7 @@ and c_OpenGLESStrings__m_drawChars_8__pOOAIIIII = (jp_this, jp_p_gl, jp_p_graphi
   | JReturn(jrv) => jrv
   }
 }
-and c_OpenGLESStrings__m_drawString_6__pOOSIII = (jp_this, jp_p_gl, jp_p_graphics, jp_p_string, jp_p_x, jp_p_y, jp_p_anchor) => {
+and c_OpenGLESStrings__m_drawString_6__pOOSIII__xGL10_Graphics_String_int_int_int = (jp_this, jp_p_gl, jp_p_graphics, jp_p_string, jp_p_x, jp_p_y, jp_p_anchor) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let p_graphics = ref(jp_p_graphics)
@@ -208,7 +208,7 @@ and c_OpenGLESStrings__m_drawString_6__pOOSIII = (jp_this, jp_p_gl, jp_p_graphic
   | JReturn(jrv) => jrv
   }
 }
-and c_OpenGLESStrings__m_drawSubstring_8__pOOSIIIII = (jp_this, jp_p_gl, jp_p_graphics, jp_p_string, jp_p_offset, jp_p_len, jp_p_x, jp_p_y, jp_p_anchor) => {
+and c_OpenGLESStrings__m_drawSubstring_8__pOOSIIIII__xGL10_Graphics_String_int_int_int_int_int = (jp_this, jp_p_gl, jp_p_graphics, jp_p_string, jp_p_offset, jp_p_len, jp_p_x, jp_p_y, jp_p_anchor) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let p_graphics = ref(jp_p_graphics)
@@ -259,7 +259,7 @@ and c_OpenGLESStrings__m_charWidth_1__pC = (jp_this, jp_p_ch) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_OpenGLESStrings__m_charsWidth_3__pAII = (jp_this, jp_p_ch, jp_p_offset, jp_p_length) => {
+and c_OpenGLESStrings__m_charsWidth_3__pAII__xcharA_int_int = (jp_this, jp_p_ch, jp_p_offset, jp_p_length) => {
   let this = ref(jp_this)
   let p_ch = ref(jp_p_ch)
   let p_offset = ref(jp_p_offset)

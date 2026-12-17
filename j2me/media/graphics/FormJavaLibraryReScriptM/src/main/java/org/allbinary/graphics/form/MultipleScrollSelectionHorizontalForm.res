@@ -73,7 +73,7 @@ and c_MultipleScrollSelectionHorizontalForm__s_createForm_7__pSAOOIOO = (jp_p_ti
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_init_2__hOO(l_scrollSelectionForm.contents, l_rectangle.contents, l_formType.contents))
+    ignore(jm_init_2__hOO__xRectangle_FormType(l_scrollSelectionForm.contents, l_rectangle.contents, l_formType.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -141,7 +141,7 @@ and c_MultipleScrollSelectionHorizontalForm__new_6 = (jp_p_title, jp_p_items, jp
   | JReturn(jrv) => jrv
   }
 }
-and c_MultipleScrollSelectionHorizontalForm__m_fillRect_1__pO = (jp_this, jp_p_graphics) => {
+and c_MultipleScrollSelectionHorizontalForm__m_fillRect_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -160,7 +160,7 @@ and c_MultipleScrollSelectionHorizontalForm__m_fillRect_1__pO = (jp_this, jp_p_g
   | JReturn(jrv) => jrv
   }
 }
-and c_MultipleScrollSelectionHorizontalForm__m_init_2__pOO = (jp_this, jp_p_rectangle, jp_p_formType) => {
+and c_MultipleScrollSelectionHorizontalForm__m_init_2__pOO__xRectangle_FormType = (jp_this, jp_p_rectangle, jp_p_formType) => {
   let this = ref(jp_this)
   let p_rectangle = ref(jp_p_rectangle)
   let p_formType = ref(jp_p_formType)
@@ -170,7 +170,7 @@ and c_MultipleScrollSelectionHorizontalForm__m_init_2__pOO = (jp_this, jp_p_rect
   try {
     l_rectangle := p_rectangle.contents
     l_formType := p_formType.contents
-    ignore(c_ScrollSelectionForm__m_init_2__hOO(this.contents, l_rectangle.contents, l_formType.contents))
+    ignore(c_ScrollSelectionForm__m_init_2__hOO__xRectangle_FormType(this.contents, l_rectangle.contents, l_formType.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -201,7 +201,7 @@ and c_MultipleScrollSelectionHorizontalForm__m_init_2__pOO = (jp_this, jp_p_rect
   | JReturn(jrv) => jrv
   }
 }
-and c_MultipleScrollSelectionHorizontalForm__m_updateMeasurement_1__pO = (jp_this, jp_p_graphics) => {
+and c_MultipleScrollSelectionHorizontalForm__m_updateMeasurement_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -225,7 +225,7 @@ and c_MultipleScrollSelectionHorizontalForm__m_updateMeasurement_1__pO = (jp_thi
   | JReturn(jrv) => jrv
   }
 }
-and c_MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII = (jp_this, jp_p_graphics, jp_p_index, jp_p_item, jp_p_dx, jp_p_dy) => {
+and c_MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII__xGraphics_int_ABCustomItem_int_int = (jp_this, jp_p_graphics, jp_p_index, jp_p_item, jp_p_dx, jp_p_dy) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_index = ref(jp_p_index)
@@ -244,11 +244,11 @@ and c_MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII = (jp_t
     l_item := p_item.contents
     l_dx := p_dx.contents
     l_dy := p_dy.contents
-    l_dx2 := ji((jm_paintItem_5__hOIOII(this.contents, l_graphics.contents, l_index.contents, l_item.contents, l_dx.contents, l_dy.contents) +. c_MultipleScrollSelectionHorizontalForm__uget_border(this.contents)))
+    l_dx2 := ji((jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this.contents, l_graphics.contents, l_index.contents, l_item.contents, l_dx.contents, l_dy.contents) +. c_MultipleScrollSelectionHorizontalForm__uget_border(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_paint_4__hOIII(c_MultipleScrollSelectionHorizontalForm__uget_paintable(this.contents), l_graphics.contents, l_index.contents, l_dx.contents, l_dy.contents))
+    ignore(jm_paint_4__hOIII__xGraphics_int_int_int(c_MultipleScrollSelectionHorizontalForm__uget_paintable(this.contents), l_graphics.contents, l_index.contents, l_dx.contents, l_dy.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -258,7 +258,7 @@ and c_MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII = (jp_t
   | JReturn(jrv) => jrv
   }
 }
-and c_MultipleScrollSelectionHorizontalForm__m_paintVertical_5__pOIOII = (jp_this, jp_p_graphics, jp_p_index, jp_p_item, jp_p_dx, jp_p_dy) => {
+and c_MultipleScrollSelectionHorizontalForm__m_paintVertical_5__pOIOII__xGraphics_int_ABCustomItem_int_int = (jp_this, jp_p_graphics, jp_p_index, jp_p_item, jp_p_dx, jp_p_dy) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_index = ref(jp_p_index)
@@ -276,11 +276,11 @@ and c_MultipleScrollSelectionHorizontalForm__m_paintVertical_5__pOIOII = (jp_thi
     l_item := p_item.contents
     l_dx := p_dx.contents
     l_dy := p_dy.contents
-    ignore(jm_paintItem_5__hOIOII(this.contents, l_graphics.contents, l_index.contents, l_item.contents, l_dx.contents, l_dy.contents))
+    ignore(jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this.contents, l_graphics.contents, l_index.contents, l_item.contents, l_dx.contents, l_dy.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_paint_4__hOIII(c_MultipleScrollSelectionHorizontalForm__uget_paintable(this.contents), l_graphics.contents, l_index.contents, l_dx.contents, l_dy.contents))
+    ignore(jm_paint_4__hOIII__xGraphics_int_int_int(c_MultipleScrollSelectionHorizontalForm__uget_paintable(this.contents), l_graphics.contents, l_index.contents, l_dx.contents, l_dy.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -293,7 +293,7 @@ and c_MultipleScrollSelectionHorizontalForm__m_getStartIndex_0 = (jp_this) => {
   let this = ref(jp_this)
     jm_getSelectedIndex_0(this.contents)
 }
-and c_MultipleScrollSelectionHorizontalForm__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_MultipleScrollSelectionHorizontalForm__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -303,11 +303,11 @@ and c_MultipleScrollSelectionHorizontalForm__m_paint_1__pO = (jp_this, jp_p_grap
   let l_dy = ref(0.0)
   let l_item = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N77537 = ref(0.0)
+  let jfirst_N77557 = ref(0.0)
   let l_e = ref(0.0)
   try {
     l_graphics := p_graphics.contents
-    ignore(jm_process_1__hO(c_MultipleScrollSelectionHorizontalForm__uget_myFontProcessor(this.contents), l_graphics.contents))
+    ignore(jm_process_1__hO__xGraphics(c_MultipleScrollSelectionHorizontalForm__uget_myFontProcessor(this.contents), l_graphics.contents))
     try {
       while !((jexc.contents != 0.0)) {
           l_start := jm_getStartIndex_0(this.contents)
@@ -320,7 +320,7 @@ and c_MultipleScrollSelectionHorizontalForm__m_paint_1__pO = (jp_this, jp_p_grap
           }
           l_dx := c_MultipleScrollSelectionHorizontalForm__uget_x(this.contents)
           l_dy := c_MultipleScrollSelectionHorizontalForm__uget_y(this.contents)
-          ignore(jm_paint_1__hO(c_MultipleScrollSelectionHorizontalForm__uget_rectPaintable(this.contents), l_graphics.contents))
+          ignore(jm_paint_1__hO__xGraphics(c_MultipleScrollSelectionHorizontalForm__uget_rectPaintable(this.contents), l_graphics.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -330,11 +330,11 @@ and c_MultipleScrollSelectionHorizontalForm__m_paint_1__pO = (jp_this, jp_p_grap
           }
           l_item := 0.0
           l_index := l_start.contents
-          jfirst_N77537 := 1.0
-          if !((jfirst_N77537.contents != 0.0)) {
+          jfirst_N77557 := 1.0
+          if !((jfirst_N77557.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N77537 := 0.0
+          jfirst_N77557 := 0.0
           try {
             while !(!((l_index.contents < l_size.contents))) {
                 l_item := jm_get_1__hI(this.contents, l_index.contents)
@@ -352,14 +352,14 @@ and c_MultipleScrollSelectionHorizontalForm__m_paint_1__pO = (jp_this, jp_p_grap
                     }
                   }
                 }
-                l_dx := jm_paint_5__hOIOII(c_MultipleScrollSelectionHorizontalForm__uget_multipleScrollSelectionHorizontalFormTypeItemIndexPaintable(this.contents), l_graphics.contents, l_index.contents, l_item.contents, l_dx.contents, l_dy.contents)
+                l_dx := jm_paint_5__hOIOII__xGraphics_int_ABCustomItem_int_int(c_MultipleScrollSelectionHorizontalForm__uget_multipleScrollSelectionHorizontalFormTypeItemIndexPaintable(this.contents), l_graphics.contents, l_index.contents, l_item.contents, l_dx.contents, l_dy.contents)
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-              if !((jfirst_N77537.contents != 0.0)) {
+              if !((jfirst_N77557.contents != 0.0)) {
                 l_index := ji((l_index.contents +. 1.0))
               }
-              jfirst_N77537 := 0.0
+              jfirst_N77557 := 0.0
             }
           } catch {
           | JBreak => ()
@@ -368,7 +368,7 @@ and c_MultipleScrollSelectionHorizontalForm__m_paint_1__pO = (jp_this, jp_p_grap
             throw(JBreak)
           }
           throw(JBreak)
-        ignore(jm_process_1__hO(c_MultipleScrollSelectionHorizontalForm__uget_myFontProcessor(this.contents), l_graphics.contents))
+        ignore(jm_process_1__hO__xGraphics(c_MultipleScrollSelectionHorizontalForm__uget_myFontProcessor(this.contents), l_graphics.contents))
       }
     } catch {
     | JBreak => ()

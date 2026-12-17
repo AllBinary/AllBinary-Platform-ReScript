@@ -49,7 +49,7 @@ and c_GameScrollMenuPaintable__init_4 = (jp_this, jp_p_mainDemoStatePaintable, j
       throw(JReturn(0.0))
     }
     ignore(c_GameScrollMenuPaintable__initFields(this.contents))
-    ignore(jm_setColor_1__hO(this.contents, l_basicColor.contents))
+    ignore(jm_setColor_1__hO__xBasicColor(this.contents, l_basicColor.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -95,14 +95,14 @@ and c_GameScrollMenuPaintable__m_setState_1__pI = (jp_this, jp_p_state) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GameScrollMenuPaintable__m_onEvent_1__pO = (jp_this, jp_p_eventObject) => {
+and c_GameScrollMenuPaintable__m_onEvent_1__pO__xAllBinaryEventObject = (jp_this, jp_p_eventObject) => {
   let this = ref(jp_this)
   let p_eventObject = ref(jp_p_eventObject)
   let l_eventObject = ref(0.0)
     l_eventObject := p_eventObject.contents
     0.0
 }
-and c_GameScrollMenuPaintable__m_setColor_1__pO = (jp_this, jp_p_basicColor) => {
+and c_GameScrollMenuPaintable__m_setColor_1__pO__xBasicColor = (jp_this, jp_p_basicColor) => {
   let this = ref(jp_this)
   let p_basicColor = ref(jp_p_basicColor)
   let l_basicColor = ref(0.0)
@@ -112,7 +112,7 @@ and c_GameScrollMenuPaintable__m_setColor_1__pO = (jp_this, jp_p_basicColor) => 
   let l_item = ref(0.0)
   let l_stringComponent = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N74560 = ref(0.0)
+  let jfirst_N74595 = ref(0.0)
   try {
     l_basicColor := p_basicColor.contents
     l_mainGameDemoStatePaintable := jm_getMainDemoStatePaintable_0(this.contents)
@@ -127,22 +127,22 @@ and c_GameScrollMenuPaintable__m_setColor_1__pO = (jp_this, jp_p_basicColor) => 
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setBasicColorP_1__hO(jm_getOwnershipPaintableInterface_0(l_mainGameDemoStatePaintable.contents), l_basicColor.contents))
+    ignore(jm_setBasicColorP_1__hO__xBasicColor(jm_getOwnershipPaintableInterface_0(l_mainGameDemoStatePaintable.contents), l_basicColor.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setButtonBasicColor_1__hO(l_scrollSelectionForm.contents, l_basicColor.contents))
+    ignore(jm_setButtonBasicColor_1__hO__xBasicColor(l_scrollSelectionForm.contents, l_basicColor.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
     l_item := 0.0
     l_stringComponent := 0.0
     l_index := ji((jm_size_0(l_scrollSelectionForm.contents) -. 1.0))
-    jfirst_N74560 := 1.0
-    if !((jfirst_N74560.contents != 0.0)) {
+    jfirst_N74595 := 1.0
+    if !((jfirst_N74595.contents != 0.0)) {
       l_index := ji((l_index.contents -. 1.0))
     }
-    jfirst_N74560 := 0.0
+    jfirst_N74595 := 0.0
     try {
       while !(!((l_index.contents >= 0.0))) {
           l_item := jm_get_1__hI(l_scrollSelectionForm.contents, l_index.contents)
@@ -154,15 +154,15 @@ and c_GameScrollMenuPaintable__m_setColor_1__pO = (jp_this, jp_p_basicColor) => 
             throw(JBreak)
           }
           if (l_stringComponent.contents != 0.0) {
-            ignore(jm_setForegroundBasicColor_1__hO(l_stringComponent.contents, l_basicColor.contents))
+            ignore(jm_setForegroundBasicColor_1__hO__xBasicColor(l_stringComponent.contents, l_basicColor.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
           }
-        if !((jfirst_N74560.contents != 0.0)) {
+        if !((jfirst_N74595.contents != 0.0)) {
           l_index := ji((l_index.contents -. 1.0))
         }
-        jfirst_N74560 := 0.0
+        jfirst_N74595 := 0.0
       }
     } catch {
     | JBreak => ()

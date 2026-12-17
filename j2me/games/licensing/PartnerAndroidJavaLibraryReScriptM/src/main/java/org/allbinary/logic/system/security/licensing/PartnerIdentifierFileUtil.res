@@ -110,7 +110,7 @@ and c_PartnerIdentifierFileUtil__m_get_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_size := jm_read_1__hA(l_inputStreamReader.contents, l_chars.contents)
+          l_size := jm_read_1__hA__xcharA(l_inputStreamReader.contents, l_chars.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

@@ -79,7 +79,7 @@ and c_PostGameCommandFactory__s_getInstance_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_PostGameCommandFactory__m_addCommands_1__pO = (jp_this, jp_p_canvas) => {
+and c_PostGameCommandFactory__m_addCommands_1__pO__xCanvas = (jp_this, jp_p_canvas) => {
   let this = ref(jp_this)
   let p_canvas = ref(jp_p_canvas)
   let l_canvas = ref(0.0)

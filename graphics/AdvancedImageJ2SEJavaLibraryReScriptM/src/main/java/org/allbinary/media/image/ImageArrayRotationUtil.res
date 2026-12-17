@@ -88,7 +88,7 @@ and c_ImageArrayRotationUtil__s_getInstance_0 = () => {
     ignore(c_ImageArrayRotationUtil__clinit())
     c_ImageArrayRotationUtil__sget_instance()
 }
-and c_ImageArrayRotationUtil__m_process_3__pOSO = (jp_this, jp_p_imageProcessorInput, jp_p_input, jp_p_visitor) => {
+and c_ImageArrayRotationUtil__m_process_3__pOSO__xImageProcessorInput_String_ImageProcessedVisitor = (jp_this, jp_p_imageProcessorInput, jp_p_input, jp_p_visitor) => {
   let this = ref(jp_this)
   let p_imageProcessorInput = ref(jp_p_imageProcessorInput)
   let p_input = ref(jp_p_input)
@@ -143,7 +143,7 @@ and c_ImageArrayRotationUtil__m_process_3__pOSO = (jp_this, jp_p_imageProcessorI
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_visit_3__hOSI(l_visitor.contents, l_generatedBufferedImage.contents, l_input.contents, l_index.contents))
+          ignore(jm_visit_3__hOSI__xBufferedImage_String_int(l_visitor.contents, l_generatedBufferedImage.contents, l_input.contents, l_index.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

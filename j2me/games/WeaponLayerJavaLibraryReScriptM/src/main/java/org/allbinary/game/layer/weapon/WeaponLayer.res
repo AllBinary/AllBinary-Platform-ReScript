@@ -91,7 +91,7 @@ and c_WeaponLayer__init_8 = (jp_this, jp_p_name, jp_p_remoteInfo, jp_p_multiPlay
     }
     ignore(c_WeaponLayer__initFields(this.contents))
     ignore(c_WeaponLayer__uset_initAnimationInterface(this.contents, l_animationInterface.contents))
-    ignore(jm_setAnimationInterface_1__hO(this.contents, l_animationInterface.contents))
+    ignore(jm_setAnimationInterface_1__hO__xAnimation(this.contents, l_animationInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -125,13 +125,13 @@ and c_WeaponLayer__new_8 = (jp_p_name, jp_p_remoteInfo, jp_p_multiPlayerType, jp
   | JReturn(jrv) => jrv
   }
 }
-and c_WeaponLayer__m_setCollidableInferface_1__pO = (jp_this, jp_p_collidableInferface) => {
+and c_WeaponLayer__m_setCollidableInferface_1__pO__xCollidableBaseBehavior = (jp_this, jp_p_collidableInferface) => {
   let this = ref(jp_this)
   let p_collidableInferface = ref(jp_p_collidableInferface)
   let l_collidableInferface = ref(0.0)
   try {
     l_collidableInferface := p_collidableInferface.contents
-    ignore(c_MultiPlayerGameLayer__m_setCollidableInferface_1__hO(this.contents, l_collidableInferface.contents))
+    ignore(c_MultiPlayerGameLayer__m_setCollidableInferface_1__hO__xCollidableBaseBehavior(this.contents, l_collidableInferface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -160,7 +160,7 @@ and c_WeaponLayer__m_initXYZ_3__pIII = (jp_this, jp_p_x, jp_p_y, jp_p_z) => {
     ignore(c_WeaponLayer__uset_z(this.contents, l_z.contents))
     0.0
 }
-and c_WeaponLayer__m_init_5__pOIIOO = (jp_this, jp_p_sourceLayerInterface, jp_p_angle, jp_p_otherAngle, jp_p_weaponProperties, jp_p_scoreable) => {
+and c_WeaponLayer__m_init_5__pOIIOO__xAllBinaryLayer_int_int_WeaponProperties_ScoreableInterface = (jp_this, jp_p_sourceLayerInterface, jp_p_angle, jp_p_otherAngle, jp_p_weaponProperties, jp_p_scoreable) => {
   let this = ref(jp_this)
   let p_sourceLayerInterface = ref(jp_p_sourceLayerInterface)
   let p_angle = ref(jp_p_angle)
@@ -178,7 +178,7 @@ and c_WeaponLayer__m_init_5__pOIIOO = (jp_this, jp_p_sourceLayerInterface, jp_p_
     l_otherAngle := p_otherAngle.contents
     l_weaponProperties := p_weaponProperties.contents
     l_scoreable := p_scoreable.contents
-    ignore(jm_setWeaponPropertiesP_1__hO(this.contents, l_weaponProperties.contents))
+    ignore(jm_setWeaponPropertiesP_1__hO__xWeaponProperties(this.contents, l_weaponProperties.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -190,11 +190,11 @@ and c_WeaponLayer__m_init_5__pOIIOO = (jp_this, jp_p_sourceLayerInterface, jp_p_
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setOwnerLayerInterface_1__hO(this.contents, l_sourceLayerInterface.contents))
+    ignore(jm_setOwnerLayerInterface_1__hO__xAllBinaryLayer(this.contents, l_sourceLayerInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_init_1__hO(c_WeaponLayer__uget_collidableWeaponBehavior(this.contents), l_sourceLayerInterface.contents))
+    ignore(jm_init_1__hO__xAllBinaryLayer(c_WeaponLayer__uget_collidableWeaponBehavior(this.contents), l_sourceLayerInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -247,7 +247,7 @@ and c_WeaponLayer__m_setGroupInterfaces_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_WeaponLayer__m_processTick_1__pO = (jp_this, jp_p_allBinaryLayerManager) => {
+and c_WeaponLayer__m_processTick_1__pO__xAllBinaryLayerManager = (jp_this, jp_p_allBinaryLayerManager) => {
   let this = ref(jp_this)
   let p_allBinaryLayerManager = ref(jp_p_allBinaryLayerManager)
   let l_allBinaryLayerManager = ref(0.0)
@@ -404,7 +404,7 @@ and c_WeaponLayer__m_getInitDamage_0 = (jp_this) => {
   let this = ref(jp_this)
     c_WeaponLayer__uget_initDamage(this.contents)
 }
-and c_WeaponLayer__m_setAnimationInterface_1__pO = (jp_this, jp_p_animationInterface) => {
+and c_WeaponLayer__m_setAnimationInterface_1__pO__xAnimation = (jp_this, jp_p_animationInterface) => {
   let this = ref(jp_this)
   let p_animationInterface = ref(jp_p_animationInterface)
   let l_animationInterface = ref(0.0)
@@ -420,7 +420,7 @@ and c_WeaponLayer__m_getInitAnimationInterfaceP_0 = (jp_this) => {
   let this = ref(jp_this)
     c_WeaponLayer__uget_initAnimationInterface(this.contents)
 }
-and c_WeaponLayer__m_setInitAnimationInterfaceP_1__pO = (jp_this, jp_p_initAnimationInterface) => {
+and c_WeaponLayer__m_setInitAnimationInterfaceP_1__pO__xAnimation = (jp_this, jp_p_initAnimationInterface) => {
   let this = ref(jp_this)
   let p_initAnimationInterface = ref(jp_p_initAnimationInterface)
   let l_initAnimationInterface = ref(0.0)
@@ -436,7 +436,7 @@ and c_WeaponLayer__m_getOwnerLayerInterface_0 = (jp_this) => {
   let this = ref(jp_this)
     c_WeaponLayer__uget_sourceLayerInterface(this.contents)
 }
-and c_WeaponLayer__m_setOwnerLayerInterface_1__pO = (jp_this, jp_p_sourceLayerInterface) => {
+and c_WeaponLayer__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer = (jp_this, jp_p_sourceLayerInterface) => {
   let this = ref(jp_this)
   let p_sourceLayerInterface = ref(jp_p_sourceLayerInterface)
   let l_sourceLayerInterface = ref(0.0)
@@ -444,7 +444,7 @@ and c_WeaponLayer__m_setOwnerLayerInterface_1__pO = (jp_this, jp_p_sourceLayerIn
     ignore(c_WeaponLayer__uset_sourceLayerInterface(this.contents, l_sourceLayerInterface.contents))
     0.0
 }
-and c_WeaponLayer__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_WeaponLayer__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -455,7 +455,7 @@ and c_WeaponLayer__m_paint_1__pO = (jp_this, jp_p_graphics) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_paintXY_3__hOII(c_WeaponLayer__uget_animationInterface(this.contents), l_graphics.contents, ji((jm_getX_0(l_viewPosition.contents) -. jm_getHalfWidth_0(this.contents))), ji((jm_getY_0(l_viewPosition.contents) -. jm_getHalfHeight_0(this.contents)))))
+    ignore(jm_paintXY_3__hOII__xGraphics_int_int(c_WeaponLayer__uget_animationInterface(this.contents), l_graphics.contents, ji((jm_getX_0(l_viewPosition.contents) -. jm_getHalfWidth_0(this.contents))), ji((jm_getY_0(l_viewPosition.contents) -. jm_getHalfHeight_0(this.contents)))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -464,7 +464,7 @@ and c_WeaponLayer__m_paint_1__pO = (jp_this, jp_p_graphics) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_WeaponLayer__m_paintThreed_1__pO = (jp_this, jp_p_graphics) => {
+and c_WeaponLayer__m_paintThreed_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -475,7 +475,7 @@ and c_WeaponLayer__m_paintThreed_1__pO = (jp_this, jp_p_graphics) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_paintThreedXYZ_4__hOIII(c_WeaponLayer__uget_animationInterface(this.contents), l_graphics.contents, ji((jm_getX_0(l_viewPosition.contents) -. jm_getHalfWidth_0(this.contents))), ji((jm_getY_0(l_viewPosition.contents) -. jm_getHalfHeight_0(this.contents))), ji((jm_getZ_0(l_viewPosition.contents) -. jm_getHalfDepth_0(this.contents)))))
+    ignore(jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(c_WeaponLayer__uget_animationInterface(this.contents), l_graphics.contents, ji((jm_getX_0(l_viewPosition.contents) -. jm_getHalfWidth_0(this.contents))), ji((jm_getY_0(l_viewPosition.contents) -. jm_getHalfHeight_0(this.contents))), ji((jm_getZ_0(l_viewPosition.contents) -. jm_getHalfDepth_0(this.contents)))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -488,7 +488,7 @@ and c_WeaponLayer__m_getMovement_0 = (jp_this) => {
   let this = ref(jp_this)
     c_WeaponLayer__uget_movement(this.contents)
 }
-and c_WeaponLayer__m_setMovement_1__pO = (jp_this, jp_p_movement) => {
+and c_WeaponLayer__m_setMovement_1__pO__xMovement = (jp_this, jp_p_movement) => {
   let this = ref(jp_this)
   let p_movement = ref(jp_p_movement)
   let l_movement = ref(0.0)
@@ -508,7 +508,7 @@ and c_WeaponLayer__m_getMultiPlayerType_0 = (jp_this) => {
   let this = ref(jp_this)
     c_WeaponLayer__uget_multiPlayerType(this.contents)
 }
-and c_WeaponLayer__m_setWeaponPropertiesP_1__pO = (jp_this, jp_p_weaponProperties) => {
+and c_WeaponLayer__m_setWeaponPropertiesP_1__pO__xWeaponProperties = (jp_this, jp_p_weaponProperties) => {
   let this = ref(jp_this)
   let p_weaponProperties = ref(jp_p_weaponProperties)
   let l_weaponProperties = ref(0.0)
@@ -524,13 +524,13 @@ and c_WeaponLayer__m_implmentsTickableInterface_0 = (jp_this) => {
   let this = ref(jp_this)
     1.0
 }
-and c_WeaponLayer__m_set_1__pO = (jp_this, jp_p_gl) => {
+and c_WeaponLayer__m_set_1__pO__xGL = (jp_this, jp_p_gl) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let l_gl = ref(0.0)
   try {
     l_gl := p_gl.contents
-    ignore(jm_set_1__hO(c_WeaponLayer__uget_initAnimationInterface(this.contents), l_gl.contents))
+    ignore(jm_set_1__hO__xGL(c_WeaponLayer__uget_initAnimationInterface(this.contents), l_gl.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

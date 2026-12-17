@@ -79,7 +79,7 @@ and c_BasicGeographicMapExtractedPathCacheFactory__m_init_2__pII = (jp_this, jp_
       jfirst_N66590 := 0.0
       try {
         while !(!((l_index.contents >= c_BasicGeographicMapExtractedPathCacheFactory__uget_maxConcurrentPaths(this.contents)))) {
-            ignore(jm_add_1__hO(c_BasicGeographicMapExtractedPathCacheFactory__uget_list(this.contents), c_BasicArrayListS__new_1(l_maxPaths.contents)))
+            ignore(jm_add_1__hO__xBasicArrayListS(c_BasicGeographicMapExtractedPathCacheFactory__uget_list(this.contents), c_BasicArrayListS__new_1(l_maxPaths.contents)))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -110,7 +110,7 @@ and c_BasicGeographicMapExtractedPathCacheFactory__m_getPath_0 = (jp_this) => {
       c_BasicArrayListS__new_1(c_BasicGeographicMapExtractedPathCacheFactory__uget_maxPaths(this.contents))
     }
 }
-and c_BasicGeographicMapExtractedPathCacheFactory__m_release_1__pO = (jp_this, jp_p_list) => {
+and c_BasicGeographicMapExtractedPathCacheFactory__m_release_1__pO__xBasicArrayList = (jp_this, jp_p_list) => {
   let this = ref(jp_this)
   let p_list = ref(jp_p_list)
   let l_list = ref(0.0)
@@ -120,7 +120,7 @@ and c_BasicGeographicMapExtractedPathCacheFactory__m_release_1__pO = (jp_this, j
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_add_1__hO(c_BasicGeographicMapExtractedPathCacheFactory__uget_list(this.contents), l_list.contents))
+    ignore(jm_add_1__hO__xBasicArrayList(c_BasicGeographicMapExtractedPathCacheFactory__uget_list(this.contents), l_list.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

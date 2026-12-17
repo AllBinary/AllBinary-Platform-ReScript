@@ -67,7 +67,7 @@ and c_NullRecordComparator__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_NullRecordComparator__m_compare_2__pAA = (jp_this, jp_p_rec1, jp_p_rec2) => {
+and c_NullRecordComparator__m_compare_2__pAA__xbyteA_byteA = (jp_this, jp_p_rec1, jp_p_rec2) => {
   let this = ref(jp_this)
   let p_rec1 = ref(jp_p_rec1)
   let p_rec2 = ref(jp_p_rec2)

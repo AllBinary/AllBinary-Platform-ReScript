@@ -112,7 +112,7 @@ and c_SpriteSplitterUtil__s_getInstance_0 = () => {
     ignore(c_SpriteSplitterUtil__clinit())
     c_SpriteSplitterUtil__sget_instance()
 }
-and c_SpriteSplitterUtil__m_process_9__pOIIIIIISO = (jp_this, jp_p_imageProcessorInput, jp_p_totalFrames, jp_p_totalAnimations, jp_p_widthReduction, jp_p_heightReduction, jp_p_increaseWidth, jp_p_increaseHeight, jp_p_spriteType, jp_p_visitor) => {
+and c_SpriteSplitterUtil__m_process_9__pOIIIIIISO__xImageProcessorInput_int_int_int_int_int_int_String_ImageProcessedVisitor = (jp_this, jp_p_imageProcessorInput, jp_p_totalFrames, jp_p_totalAnimations, jp_p_widthReduction, jp_p_heightReduction, jp_p_increaseWidth, jp_p_increaseHeight, jp_p_spriteType, jp_p_visitor) => {
   let this = ref(jp_this)
   let p_imageProcessorInput = ref(jp_p_imageProcessorInput)
   let p_totalFrames = ref(jp_p_totalFrames)
@@ -300,7 +300,7 @@ and c_SpriteSplitterUtil__m_process_9__pOIIIIIISO = (jp_this, jp_p_imageProcesso
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_setImageUnifierCell_1__hO(l_imageUnifierProperties.contents, l_imageUnifierCell.contents))
+            ignore(jm_setImageUnifierCell_1__hO__xImageUnifierCell(l_imageUnifierProperties.contents, l_imageUnifierCell.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -344,11 +344,11 @@ and c_SpriteSplitterUtil__m_process_9__pOIIIIIISO = (jp_this, jp_p_imageProcesso
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
-                  l_generatedBufferedImage := jm_getImage_2__hAO(c_ImageUnifierUtil__s_getInstance_0(), l_tempBufferedImageArray.contents, l_imageUnifierProperties.contents)
+                  l_generatedBufferedImage := jm_getImage_2__hAO__xBufferedImageA_ImageUnifierProperties(c_ImageUnifierUtil__s_getInstance_0(), l_tempBufferedImageArray.contents, l_imageUnifierProperties.contents)
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
-                  ignore(jm_visit_3__hOSI(l_visitor.contents, l_generatedBufferedImage.contents, l_nameEnding.contents, l_index.contents))
+                  ignore(jm_visit_3__hOSI__xBufferedImage_String_int(l_visitor.contents, l_generatedBufferedImage.contents, l_nameEnding.contents, l_index.contents))
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
@@ -462,7 +462,7 @@ and c_SpriteSplitterUtil__m_process_9__pOIIIIIISO = (jp_this, jp_p_imageProcesso
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_setImageUnifierCell_1__hO(l_imageUnifierProperties.contents, l_imageUnifierCell.contents))
+            ignore(jm_setImageUnifierCell_1__hO__xImageUnifierCell(l_imageUnifierProperties.contents, l_imageUnifierCell.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -510,11 +510,11 @@ and c_SpriteSplitterUtil__m_process_9__pOIIIIIISO = (jp_this, jp_p_imageProcesso
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
-                  l_generatedBufferedImage := jm_getImage_2__hAO(c_ImageUnifierUtil__s_getInstance_0(), l_tempBufferedImageArray.contents, l_imageUnifierProperties.contents)
+                  l_generatedBufferedImage := jm_getImage_2__hAO__xBufferedImageA_ImageUnifierProperties(c_ImageUnifierUtil__s_getInstance_0(), l_tempBufferedImageArray.contents, l_imageUnifierProperties.contents)
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
-                  ignore(jm_visit_3__hOSI(l_visitor.contents, l_generatedBufferedImage.contents, l_nameEnding.contents, l_index.contents))
+                  ignore(jm_visit_3__hOSI__xBufferedImage_String_int(l_visitor.contents, l_generatedBufferedImage.contents, l_nameEnding.contents, l_index.contents))
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }

@@ -83,7 +83,7 @@ and c_BoundBounceAI__new_4 = (jp_p_ownerLayerInterface, jp_p_gameInput, jp_p_lay
   | JReturn(jrv) => jrv
   }
 }
-and c_BoundBounceAI__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_BoundBounceAI__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -103,7 +103,7 @@ and c_BoundBounceAI__m_paint_1__pO = (jp_this, jp_p_graphics) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BoundBounceAI__m_processAI_1__pO = (jp_this, jp_p_allBinaryLayerManager) => {
+and c_BoundBounceAI__m_processAI_1__pO__xAllBinaryLayerManager = (jp_this, jp_p_allBinaryLayerManager) => {
   let this = ref(jp_this)
   let p_allBinaryLayerManager = ref(jp_p_allBinaryLayerManager)
   let l_allBinaryLayerManager = ref(0.0)

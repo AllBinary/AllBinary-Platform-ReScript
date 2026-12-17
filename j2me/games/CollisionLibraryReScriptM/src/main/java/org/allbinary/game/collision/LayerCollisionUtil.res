@@ -94,7 +94,7 @@ and c_LayerCollisionUtil__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_LayerCollisionUtil__m_isCollision_2__pOO = (jp_this, jp_p_myLayer, jp_p_myLayer2) => {
+and c_LayerCollisionUtil__m_isCollision_2__pOO__xAllBinaryLayer_AllBinaryLayer = (jp_this, jp_p_myLayer, jp_p_myLayer2) => {
   let this = ref(jp_this)
   let p_myLayer = ref(jp_p_myLayer)
   let p_myLayer2 = ref(jp_p_myLayer2)
@@ -102,6 +102,6 @@ and c_LayerCollisionUtil__m_isCollision_2__pOO = (jp_this, jp_p_myLayer, jp_p_my
   let l_myLayer2 = ref(0.0)
     l_myLayer := p_myLayer.contents
     l_myLayer2 := p_myLayer2.contents
-    jm_isCollision_2__hOO(c_LayerCollisionUtil__uget_collisionProcessor(this.contents), l_myLayer.contents, l_myLayer2.contents)
+    jm_isCollision_2__hOO__xAllBinaryLayer_AllBinaryLayer(c_LayerCollisionUtil__uget_collisionProcessor(this.contents), l_myLayer.contents, l_myLayer2.contents)
 }
 

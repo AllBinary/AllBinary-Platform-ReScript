@@ -65,7 +65,7 @@ and c_NoLicense__s_init_2__pOS = (jp_p_classLoader, jp_p_pathString) => {
     ignore(c_NoLicense__clinit())
     l_classLoader := p_classLoader.contents
     l_pathString := p_pathString.contents
-    ignore(c_Globals__s_init_2__hOS(l_classLoader.contents, l_pathString.contents))
+    ignore(c_Globals__s_init_2__hOS__xClassLoader_String(l_classLoader.contents, l_pathString.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

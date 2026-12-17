@@ -67,7 +67,7 @@ and c_NullRecordFilter__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_NullRecordFilter__m_matches_1__pA = (jp_this, jp_p_candidate) => {
+and c_NullRecordFilter__m_matches_1__pA__xbyteA = (jp_this, jp_p_candidate) => {
   let this = ref(jp_this)
   let p_candidate = ref(jp_p_candidate)
   let l_candidate = ref(0.0)

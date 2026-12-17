@@ -101,7 +101,7 @@ and c_AllBinaryGameLayer__new_3 = (jp_p_name, jp_p_layerInfo, jp_p_viewPosition)
   | JReturn(jrv) => jrv
   }
 }
-and c_AllBinaryGameLayer__m_set_1__pO = (jp_this, jp_p_gl) => {
+and c_AllBinaryGameLayer__m_set_1__pO__xGL = (jp_this, jp_p_gl) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let l_gl = ref(0.0)
@@ -124,7 +124,7 @@ and c_AllBinaryGameLayer__m_getGameKeyEventList_0 = (jp_this) => {
   let this = ref(jp_this)
     c_AllBinaryGameLayer__uget_gameKeyEventList(this.contents)
 }
-and c_AllBinaryGameLayer__m_processInput_1__pO = (jp_this, jp_p_allBinaryLayerManager) => {
+and c_AllBinaryGameLayer__m_processInput_1__pO__xAllBinaryLayerManager = (jp_this, jp_p_allBinaryLayerManager) => {
   let this = ref(jp_this)
   let p_allBinaryLayerManager = ref(jp_p_allBinaryLayerManager)
   let l_allBinaryLayerManager = ref(0.0)
@@ -139,7 +139,7 @@ and c_AllBinaryGameLayer__m_processInput_1__pO = (jp_this, jp_p_allBinaryLayerMa
   | JReturn(jrv) => jrv
   }
 }
-and c_AllBinaryGameLayer__m_processTick_1__pO = (jp_this, jp_p_allBinaryLayerManager) => {
+and c_AllBinaryGameLayer__m_processTick_1__pO__xAllBinaryLayerManager = (jp_this, jp_p_allBinaryLayerManager) => {
   let this = ref(jp_this)
   let p_allBinaryLayerManager = ref(jp_p_allBinaryLayerManager)
   let l_allBinaryLayerManager = ref(0.0)
@@ -154,7 +154,7 @@ and c_AllBinaryGameLayer__m_processTick_1__pO = (jp_this, jp_p_allBinaryLayerMan
   | JReturn(jrv) => jrv
   }
 }
-and c_AllBinaryGameLayer__m_onEvent_1__pO = (jp_this, jp_p_eventObject) => {
+and c_AllBinaryGameLayer__m_onEvent_1__pO__xAllBinaryEventObject = (jp_this, jp_p_eventObject) => {
   let this = ref(jp_this)
   let p_eventObject = ref(jp_p_eventObject)
   let l_eventObject = ref(0.0)
@@ -181,7 +181,7 @@ and c_AllBinaryGameLayer__m_onViewPositionChangeEvent_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AllBinaryGameLayer__m_onChangeEvent_1__pO = (jp_this, jp_p_layerManagerEvent) => {
+and c_AllBinaryGameLayer__m_onChangeEvent_1__pO__xViewPositionEvent = (jp_this, jp_p_layerManagerEvent) => {
   let this = ref(jp_this)
   let p_layerManagerEvent = ref(jp_p_layerManagerEvent)
   let l_layerManagerEvent = ref(0.0)
@@ -203,13 +203,13 @@ and c_AllBinaryGameLayer__m_onChangeEvent_1__pO = (jp_this, jp_p_layerManagerEve
   | JReturn(jrv) => jrv
   }
 }
-and c_AllBinaryGameLayer__m_paintFirst_1__pO = (jp_this, jp_p_graphics) => {
+and c_AllBinaryGameLayer__m_paintFirst_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
   try {
     l_graphics := p_graphics.contents
-    ignore(jm_paint_1__hO(c_AllBinaryGameLayer__uget_paintable(this.contents), l_graphics.contents))
+    ignore(jm_paint_1__hO__xGraphics(c_AllBinaryGameLayer__uget_paintable(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -218,7 +218,7 @@ and c_AllBinaryGameLayer__m_paintFirst_1__pO = (jp_this, jp_p_graphics) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AllBinaryGameLayer__m_paintDebug_1__pO = (jp_this, jp_p_graphics) => {
+and c_AllBinaryGameLayer__m_paintDebug_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)

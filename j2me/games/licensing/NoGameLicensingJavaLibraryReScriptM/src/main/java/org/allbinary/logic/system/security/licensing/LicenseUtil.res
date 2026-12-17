@@ -86,7 +86,7 @@ and c_LicenseUtil__m_setRunning_1__pZ = (jp_this, jp_p_running) => {
     l_running := p_running.contents
     0.0
 }
-and c_LicenseUtil__m_shouldWait_1__pO = (jp_this, jp_p_commandListener) => {
+and c_LicenseUtil__m_shouldWait_1__pO__xCommandListener = (jp_this, jp_p_commandListener) => {
   let this = ref(jp_this)
   let p_commandListener = ref(jp_p_commandListener)
   let l_commandListener = ref(0.0)

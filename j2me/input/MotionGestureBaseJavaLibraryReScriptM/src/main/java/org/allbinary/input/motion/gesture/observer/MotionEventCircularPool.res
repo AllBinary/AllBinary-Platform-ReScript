@@ -60,7 +60,7 @@ and c_MotionEventCircularPool__init_1 = (jp_this, jp_p_id) => {
       throw(JReturn(0.0))
     }
     ignore(c_MotionEventCircularPool__initFields(this.contents))
-    ignore(jm_initAllBinaryEventCircularPool_1__hO(c_MotionEventCircularPool__uget_eventPool(this.contents), c_MotionEventFactory__new_2(c_MotionEventCircularPool__uget_eventPool(this.contents), l_id.contents)))
+    ignore(jm_initAllBinaryEventCircularPool_1__hO__xMotionEventFactory(c_MotionEventCircularPool__uget_eventPool(this.contents), c_MotionEventFactory__new_2(c_MotionEventCircularPool__uget_eventPool(this.contents), l_id.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -84,7 +84,7 @@ and c_MotionEventCircularPool__new_1 = (jp_p_id) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MotionEventCircularPool__m_getInstance_1__pO = (jp_this, jp_p_motionGestureInput) => {
+and c_MotionEventCircularPool__m_getInstance_1__pO__xMotionGestureInput = (jp_this, jp_p_motionGestureInput) => {
   let this = ref(jp_this)
   let p_motionGestureInput = ref(jp_p_motionGestureInput)
   let l_motionGestureInput = ref(0.0)

@@ -72,7 +72,7 @@ and c_CssCustomizerView__new_1 = (jp_p_transformInfoInterface) => {
 and c_CssCustomizerView__m_addDomNodeInterfaces_0 = (jp_this) => {
   let this = ref(jp_this)
   try {
-    ignore(jm_addDomNodeInterface_1__hO(this.contents, c_CssCustomizerView__uget_styleValidationInterface(this.contents)))
+    ignore(jm_addDomNodeInterface_1__hO__xDomNodeInterface(this.contents, c_CssCustomizerView__uget_styleValidationInterface(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

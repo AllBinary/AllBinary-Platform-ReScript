@@ -48,7 +48,7 @@ and c_OpenGLBitmap__new_1 = (jp_p_bitmap) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_OpenGLBitmap__m_getPixels_7__pAIIIIII = (jp_this, jp_p_pixels, jp_p_offset, jp_p_stride, jp_p_x, jp_p_y, jp_p_width, jp_p_height) => {
+and c_OpenGLBitmap__m_getPixels_7__pAIIIIII__xintA_int_int_int_int_int_int = (jp_this, jp_p_pixels, jp_p_offset, jp_p_stride, jp_p_x, jp_p_y, jp_p_width, jp_p_height) => {
   let this = ref(jp_this)
   let p_pixels = ref(jp_p_pixels)
   let p_offset = ref(jp_p_offset)
@@ -73,7 +73,7 @@ and c_OpenGLBitmap__m_getPixels_7__pAIIIIII = (jp_this, jp_p_pixels, jp_p_offset
     l_height := p_height.contents
     0.0
 }
-and c_OpenGLBitmap__m_setPixels_7__pAIIIIII = (jp_this, jp_p_pixels, jp_p_offset, jp_p_stride, jp_p_x, jp_p_y, jp_p_width, jp_p_height) => {
+and c_OpenGLBitmap__m_setPixels_7__pAIIIIII__xintA_int_int_int_int_int_int = (jp_this, jp_p_pixels, jp_p_offset, jp_p_stride, jp_p_x, jp_p_y, jp_p_width, jp_p_height) => {
   let this = ref(jp_this)
   let p_pixels = ref(jp_p_pixels)
   let p_offset = ref(jp_p_offset)

@@ -122,7 +122,7 @@ and c_HighScoreUtil__new_7 = (jp_p_highScoresFactoryInterface, jp_p_highScoresHe
   | JReturn(jrv) => jrv
   }
 }
-and c_HighScoreUtil__m_setHighScoresArray_1__pA = (jp_this, jp_p_highScoresArray) => {
+and c_HighScoreUtil__m_setHighScoresArray_1__pA__xHighScoresA = (jp_this, jp_p_highScoresArray) => {
   let this = ref(jp_this)
   let p_highScoresArray = ref(jp_p_highScoresArray)
   let l_highScoresArray = ref(0.0)
@@ -164,7 +164,7 @@ and c_HighScoreUtil__m_saveHighScore_0 = (jp_this) => {
   let l_highScores = ref(0.0)
   let l_highScoresAsString = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N80081 = ref(0.0)
+  let jfirst_N80167 = ref(0.0)
   try {
     ignore(jm_putF_3__hSOS(c_HighScoreUtil__uget_logUtil(this.contents), jm_toString_0(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jgetf_START(c_HighScoreUtil__uget_commonStrings(this.contents))), jm_toString_1__hO(c_StringUtil__s_getInstance_0(), c_HighScoreUtil__uget_highScore(this.contents)))), this.contents, jr_str(jr_lit("jls_a3e56dd859883685"))))
     if (jexc.contents != 0.0) {
@@ -185,11 +185,11 @@ and c_HighScoreUtil__m_saveHighScore_0 = (jp_this) => {
       l_highScores := 0.0
       l_highScoresAsString := 0.0
       l_index := 0.0
-      jfirst_N80081 := 1.0
-      if !((jfirst_N80081.contents != 0.0)) {
+      jfirst_N80167 := 1.0
+      if !((jfirst_N80167.contents != 0.0)) {
         l_index := ji((l_index.contents +. 1.0))
       }
-      jfirst_N80081 := 0.0
+      jfirst_N80167 := 0.0
       try {
         while !(!((l_index.contents < l_size.contents))) {
             l_highScores := jr_aget(c_HighScoreUtil__uget_highScoresArray(this.contents), l_index.contents)
@@ -208,10 +208,10 @@ and c_HighScoreUtil__m_saveHighScore_0 = (jp_this) => {
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-          if !((jfirst_N80081.contents != 0.0)) {
+          if !((jfirst_N80167.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N80081 := 0.0
+          jfirst_N80167 := 0.0
         }
       } catch {
       | JBreak => ()
@@ -229,7 +229,7 @@ and c_HighScoreUtil__m_saveHighScore_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_HighScoreUtil__m_submit_1__pO = (jp_this, jp_p_myCanvas) => {
+and c_HighScoreUtil__m_submit_1__pO__xMyCanvas = (jp_this, jp_p_myCanvas) => {
   let this = ref(jp_this)
   let p_myCanvas = ref(jp_p_myCanvas)
   let l_myCanvas = ref(0.0)

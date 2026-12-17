@@ -70,13 +70,13 @@ and c_HighScoresCanvasInputProcessor__m_close_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO = (jp_this, jp_p_gameKeyEvent) => {
+and c_HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO__xGameKeyEvent = (jp_this, jp_p_gameKeyEvent) => {
   let this = ref(jp_this)
   let p_gameKeyEvent = ref(jp_p_gameKeyEvent)
   let l_gameKeyEvent = ref(0.0)
   try {
     l_gameKeyEvent := p_gameKeyEvent.contents
-    ignore(c_PlayerGameInput__m_onPressGameKeyEvent_1__hO(this.contents, l_gameKeyEvent.contents))
+    ignore(c_PlayerGameInput__m_onPressGameKeyEvent_1__hO__xGameKeyEvent(this.contents, l_gameKeyEvent.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -89,13 +89,13 @@ and c_HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO = (jp_this, jp
   | JReturn(jrv) => jrv
   }
 }
-and c_HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO = (jp_this, jp_p_gameKeyEvent) => {
+and c_HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent = (jp_this, jp_p_gameKeyEvent) => {
   let this = ref(jp_this)
   let p_gameKeyEvent = ref(jp_p_gameKeyEvent)
   let l_gameKeyEvent = ref(0.0)
   try {
     l_gameKeyEvent := p_gameKeyEvent.contents
-    ignore(c_PlayerGameInput__m_onDownGameKeyEvent_1__hO(this.contents, l_gameKeyEvent.contents))
+    ignore(c_PlayerGameInput__m_onDownGameKeyEvent_1__hO__xGameKeyEvent(this.contents, l_gameKeyEvent.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -108,13 +108,13 @@ and c_HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO = (jp_this, jp_
   | JReturn(jrv) => jrv
   }
 }
-and c_HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO = (jp_this, jp_p_gameKeyEvent) => {
+and c_HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent = (jp_this, jp_p_gameKeyEvent) => {
   let this = ref(jp_this)
   let p_gameKeyEvent = ref(jp_p_gameKeyEvent)
   let l_gameKeyEvent = ref(0.0)
   try {
     l_gameKeyEvent := p_gameKeyEvent.contents
-    ignore(c_PlayerGameInput__m_onUpGameKeyEvent_1__hO(this.contents, l_gameKeyEvent.contents))
+    ignore(c_PlayerGameInput__m_onUpGameKeyEvent_1__hO__xGameKeyEvent(this.contents, l_gameKeyEvent.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -127,7 +127,7 @@ and c_HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO = (jp_this, jp_p_
   | JReturn(jrv) => jrv
   }
 }
-and c_HighScoresCanvasInputProcessor__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_HighScoresCanvasInputProcessor__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)

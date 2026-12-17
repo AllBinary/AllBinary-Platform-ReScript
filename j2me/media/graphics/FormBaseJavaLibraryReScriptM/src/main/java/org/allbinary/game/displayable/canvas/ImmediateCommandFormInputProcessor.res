@@ -82,14 +82,14 @@ and c_ImmediateCommandFormInputProcessor__new_4 = (jp_p_gameKeyEventList, jp_p_p
   | JReturn(jrv) => jrv
   }
 }
-and c_ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO = (jp_this, jp_p_gameKeyEvent) => {
+and c_ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO__xGameKeyEvent = (jp_this, jp_p_gameKeyEvent) => {
   let this = ref(jp_this)
   let p_gameKeyEvent = ref(jp_p_gameKeyEvent)
   let l_gameKeyEvent = ref(0.0)
   let l_e = ref(0.0)
   try {
     l_gameKeyEvent := p_gameKeyEvent.contents
-    ignore(c_CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO(this.contents, l_gameKeyEvent.contents))
+    ignore(c_CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO__xGameKeyEvent(this.contents, l_gameKeyEvent.contents))
     try {
       while !((jexc.contents != 0.0)) {
           if (jm_isTimeTNT_0(c_ImmediateCommandFormInputProcessor__uget_timeHelper(this.contents)) != 0.0) {
@@ -103,7 +103,7 @@ and c_ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO = (jp_this
             }
           }
           throw(JBreak)
-        ignore(c_CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO(this.contents, l_gameKeyEvent.contents))
+        ignore(c_CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO__xGameKeyEvent(this.contents, l_gameKeyEvent.contents))
       }
     } catch {
     | JBreak => ()
@@ -124,14 +124,14 @@ and c_ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO = (jp_this
   | JReturn(jrv) => jrv
   }
 }
-and c_ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO = (jp_this, jp_p_gameKeyEvent) => {
+and c_ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent = (jp_this, jp_p_gameKeyEvent) => {
   let this = ref(jp_this)
   let p_gameKeyEvent = ref(jp_p_gameKeyEvent)
   let l_gameKeyEvent = ref(0.0)
   let l_e = ref(0.0)
   try {
     l_gameKeyEvent := p_gameKeyEvent.contents
-    ignore(c_CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO(this.contents, l_gameKeyEvent.contents))
+    ignore(c_CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO__xGameKeyEvent(this.contents, l_gameKeyEvent.contents))
     try {
       while !((jexc.contents != 0.0)) {
           if (jm_isTimeTNT_0(c_ImmediateCommandFormInputProcessor__uget_timeHelper(this.contents)) != 0.0) {
@@ -145,7 +145,7 @@ and c_ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO = (jp_this,
             }
           }
           throw(JBreak)
-        ignore(c_CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO(this.contents, l_gameKeyEvent.contents))
+        ignore(c_CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO__xGameKeyEvent(this.contents, l_gameKeyEvent.contents))
       }
     } catch {
     | JBreak => ()
@@ -166,14 +166,14 @@ and c_ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO = (jp_this,
   | JReturn(jrv) => jrv
   }
 }
-and c_ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO = (jp_this, jp_p_gameKeyEvent) => {
+and c_ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent = (jp_this, jp_p_gameKeyEvent) => {
   let this = ref(jp_this)
   let p_gameKeyEvent = ref(jp_p_gameKeyEvent)
   let l_gameKeyEvent = ref(0.0)
   let l_e = ref(0.0)
   try {
     l_gameKeyEvent := p_gameKeyEvent.contents
-    ignore(c_CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO(this.contents, l_gameKeyEvent.contents))
+    ignore(c_CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO__xGameKeyEvent(this.contents, l_gameKeyEvent.contents))
     try {
       while !((jexc.contents != 0.0)) {
           if (jm_isTimeTNT_0(c_ImmediateCommandFormInputProcessor__uget_timeHelper(this.contents)) != 0.0) {
@@ -187,7 +187,7 @@ and c_ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO = (jp_this, j
             }
           }
           throw(JBreak)
-        ignore(c_CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO(this.contents, l_gameKeyEvent.contents))
+        ignore(c_CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO__xGameKeyEvent(this.contents, l_gameKeyEvent.contents))
       }
     } catch {
     | JBreak => ()
@@ -208,14 +208,14 @@ and c_ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO = (jp_this, j
   | JReturn(jrv) => jrv
   }
 }
-and c_ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO = (jp_this, jp_p_motionGestureEvent) => {
+and c_ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent = (jp_this, jp_p_motionGestureEvent) => {
   let this = ref(jp_this)
   let p_motionGestureEvent = ref(jp_p_motionGestureEvent)
   let l_motionGestureEvent = ref(0.0)
   let l_e = ref(0.0)
   try {
     l_motionGestureEvent := p_motionGestureEvent.contents
-    ignore(c_CommandFormInputProcessor__m_onMotionGestureEvent_1__hO(this.contents, l_motionGestureEvent.contents))
+    ignore(c_CommandFormInputProcessor__m_onMotionGestureEvent_1__hO__xMotionGestureEvent(this.contents, l_motionGestureEvent.contents))
     try {
       while !((jexc.contents != 0.0)) {
           if (jm_isTimeTNT_0(c_ImmediateCommandFormInputProcessor__uget_timeHelper(this.contents)) != 0.0) {
@@ -229,7 +229,7 @@ and c_ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO = (jp_thi
             }
           }
           throw(JBreak)
-        ignore(c_CommandFormInputProcessor__m_onMotionGestureEvent_1__hO(this.contents, l_motionGestureEvent.contents))
+        ignore(c_CommandFormInputProcessor__m_onMotionGestureEvent_1__hO__xMotionGestureEvent(this.contents, l_motionGestureEvent.contents))
       }
     } catch {
     | JBreak => ()

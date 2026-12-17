@@ -41,7 +41,7 @@ and c_Item__init_1 = (jp_this, jp_p_itemHashMap) => {
       throw(JReturn(0.0))
     }
     ignore(c_Item__initFields(this.contents))
-    ignore(jm_setData_1__hO(this.contents, l_itemHashMap.contents))
+    ignore(jm_setData_1__hO__xHashMap(this.contents, l_itemHashMap.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -105,7 +105,7 @@ and c_Item__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_Item__m_setData_1__pO = (jp_this, jp_p_itemHashMap) => {
+and c_Item__m_setData_1__pO__xHashMap = (jp_this, jp_p_itemHashMap) => {
   let this = ref(jp_this)
   let p_itemHashMap = ref(jp_p_itemHashMap)
   let l_itemHashMap = ref(0.0)
@@ -196,7 +196,7 @@ and c_Item__m_setShippingCost_1__pS = (jp_this, jp_p_value) => {
     ignore(c_Item__uset_shippingCost(this.contents, l_value.contents))
     0.0
 }
-and c_Item__m_setShippingAddress_1__pO = (jp_this, jp_p_value) => {
+and c_Item__m_setShippingAddress_1__pO__xStreetAddress = (jp_this, jp_p_value) => {
   let this = ref(jp_this)
   let p_value = ref(jp_p_value)
   let l_value = ref(0.0)

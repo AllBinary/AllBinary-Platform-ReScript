@@ -67,7 +67,7 @@ and c_MediaUtil__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MediaUtil__m_saveImageFile_6__pOSSOII = (jp_this, jp_p_originalImageFile, jp_p_newImageFileName, jp_p_category, jp_p_mediaData, jp_p_newWidth, jp_p_newHeight) => {
+and c_MediaUtil__m_saveImageFile_6__pOSSOII__xAbFile_String_String_MediaData_int_int = (jp_this, jp_p_originalImageFile, jp_p_newImageFileName, jp_p_category, jp_p_mediaData, jp_p_newWidth, jp_p_newHeight) => {
   let this = ref(jp_this)
   let p_originalImageFile = ref(jp_p_originalImageFile)
   let p_newImageFileName = ref(jp_p_newImageFileName)
@@ -102,7 +102,7 @@ and c_MediaUtil__m_saveImageFile_6__pOSSOII = (jp_this, jp_p_originalImageFile, 
         throw(JReturn(0.0))
       }
     }
-    l_bufferedImage := c_ImageIOUtil__s_read_1__hO(l_originalImageFile.contents)
+    l_bufferedImage := c_ImageIOUtil__s_read_1__hO__xAbFile(l_originalImageFile.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -113,7 +113,7 @@ and c_MediaUtil__m_saveImageFile_6__pOSSOII = (jp_this, jp_p_originalImageFile, 
       }
     }
     if (jm_contains_1__hU(c_LogConfigTypes__sget_LOGGING(), jgetf_VIEW(c_LogConfigTypeFactory__s_getInstance_0())) != 0.0) {
-      l_hashMap := jm_getImageBufferPropertyHashMap_1__hO(this.contents, l_bufferedImage.contents)
+      l_hashMap := jm_getImageBufferPropertyHashMap_1__hO__xBufferedImage(this.contents, l_bufferedImage.contents)
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -134,11 +134,11 @@ and c_MediaUtil__m_saveImageFile_6__pOSSOII = (jp_this, jp_p_originalImageFile, 
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_newBufferedImage := jm_createBufferedImageForSave_3__hOII(l_imageUtil.contents, l_bufferedImage.contents, l_newWidth.contents, l_newHeight.contents)
+    l_newBufferedImage := jm_createBufferedImageForSave_3__hOII__xBufferedImage_int_int(l_imageUtil.contents, l_bufferedImage.contents, l_newWidth.contents, l_newHeight.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_isWritten := c_ImageIOUtil__s_write_3__hOSO(l_newBufferedImage.contents, jm_getName_0(l_mediaData.contents), l_imageFile.contents)
+    l_isWritten := c_ImageIOUtil__s_write_3__hOSO__xRenderedImage_String_AbFile(l_newBufferedImage.contents, jm_getName_0(l_mediaData.contents), l_imageFile.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

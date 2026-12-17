@@ -83,7 +83,7 @@ and c_AdjustedSpriteIndexedAnimation__new_6 = (jp_p_sprite, jp_p_image, jp_p_bas
   | JReturn(jrv) => jrv
   }
 }
-and c_AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII = (jp_this, jp_p_graphics, jp_p_frame, jp_p_x, jp_p_y) => {
+and c_AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int = (jp_this, jp_p_graphics, jp_p_frame, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_frame = ref(jp_p_frame)
@@ -106,7 +106,7 @@ and c_AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII = (jp_this, jp_p_gra
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_SpriteIndexedAnimation__m_paint_1__hO(this.contents, l_graphics.contents))
+    ignore(c_SpriteIndexedAnimation__m_paint_1__hO__xGraphics(this.contents, l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -115,7 +115,7 @@ and c_AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII = (jp_this, jp_p_gra
   | JReturn(jrv) => jrv
   }
 }
-and c_AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII = (jp_this, jp_p_g, jp_p_x, jp_p_y) => {
+and c_AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int = (jp_this, jp_p_g, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_g = ref(jp_p_g)
   let p_x = ref(jp_p_x)
@@ -131,7 +131,7 @@ and c_AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII = (jp_this, jp_p_g, jp_p
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_SpriteIndexedAnimation__m_paint_1__hO(this.contents, l_g.contents))
+    ignore(c_SpriteIndexedAnimation__m_paint_1__hO__xGraphics(this.contents, l_g.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -140,7 +140,7 @@ and c_AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII = (jp_this, jp_p_g, jp_p
   | JReturn(jrv) => jrv
   }
 }
-and c_AdjustedSpriteIndexedAnimation__m_paint_1__pO = (jp_this, jp_p_g) => {
+and c_AdjustedSpriteIndexedAnimation__m_paint_1__pO__xGraphics = (jp_this, jp_p_g) => {
   let this = ref(jp_this)
   let p_g = ref(jp_p_g)
   let l_g = ref(0.0)
@@ -150,7 +150,7 @@ and c_AdjustedSpriteIndexedAnimation__m_paint_1__pO = (jp_this, jp_p_g) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_SpriteIndexedAnimation__m_paint_1__hO(this.contents, l_g.contents))
+    ignore(c_SpriteIndexedAnimation__m_paint_1__hO__xGraphics(this.contents, l_g.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

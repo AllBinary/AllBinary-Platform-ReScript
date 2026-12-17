@@ -84,7 +84,7 @@ and c_CountedLayerInterfaceFactoryPart__init_2 = (jp_this, jp_p_total, jp_p_coun
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_init_2__hIO(this.contents, l_total.contents, l_countedPickedUpLayerInterfaceFactory.contents))
+    ignore(jm_init_2__hIO__xint_CountedPickedUpLayerInterfaceFactory(this.contents, l_total.contents, l_countedPickedUpLayerInterfaceFactory.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -109,7 +109,7 @@ and c_CountedLayerInterfaceFactoryPart__new_2 = (jp_p_total, jp_p_countedPickedU
   | JReturn(jrv) => jrv
   }
 }
-and c_CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO = (jp_this, jp_p_graphics) => {
+and c_CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -133,7 +133,7 @@ and c_CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO = (jp_this, jp
   | JReturn(jrv) => jrv
   }
 }
-and c_CountedLayerInterfaceFactoryPart__m_init_2__pIO = (jp_this, jp_p_total, jp_p_countedPickedUpLayerInterfaceFactory) => {
+and c_CountedLayerInterfaceFactoryPart__m_init_2__pIO__xint_CountedPickedUpLayerInterfaceFactory = (jp_this, jp_p_total, jp_p_countedPickedUpLayerInterfaceFactory) => {
   let this = ref(jp_this)
   let p_total = ref(jp_p_total)
   let p_countedPickedUpLayerInterfaceFactory = ref(jp_p_countedPickedUpLayerInterfaceFactory)
@@ -142,7 +142,7 @@ and c_CountedLayerInterfaceFactoryPart__m_init_2__pIO = (jp_this, jp_p_total, jp
   try {
     l_total := p_total.contents
     l_countedPickedUpLayerInterfaceFactory := p_countedPickedUpLayerInterfaceFactory.contents
-    ignore(jm_setCountedPickedUpLayerInterfaceFactory_1__hO(this.contents, l_countedPickedUpLayerInterfaceFactory.contents))
+    ignore(jm_setCountedPickedUpLayerInterfaceFactory_1__hO__xCountedPickedUpLayerInterfaceFactory(this.contents, l_countedPickedUpLayerInterfaceFactory.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -152,7 +152,7 @@ and c_CountedLayerInterfaceFactoryPart__m_init_2__pIO = (jp_this, jp_p_total, jp
   | JReturn(jrv) => jrv
   }
 }
-and c_CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII = (jp_this, jp_p_hashtable, jp_p_x, jp_p_y, jp_p_z) => {
+and c_CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII__xABHashtable_int_int_int = (jp_this, jp_p_hashtable, jp_p_x, jp_p_y, jp_p_z) => {
   let this = ref(jp_this)
   let p_hashtable = ref(jp_p_hashtable)
   let p_x = ref(jp_p_x)
@@ -172,7 +172,7 @@ and c_CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII = (jp_this, jp_p_
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      jm_getNextInstance_4__hOIII(jm_getCountedPickedUpLayerInterfaceFactory_0(this.contents), l_hashtable.contents, l_x.contents, l_y.contents, l_z.contents)
+      jm_getNextInstance_4__hOIII__xABHashtable_int_int_int(jm_getCountedPickedUpLayerInterfaceFactory_0(this.contents), l_hashtable.contents, l_x.contents, l_y.contents, l_z.contents)
     } else {
       ignore(jthrow(c_Exception__new_1(jr_str(jr_lit("jls_041b17b5a75c10c9")))))
       if (jexc.contents != 0.0) {
@@ -205,13 +205,13 @@ and c_CountedLayerInterfaceFactoryPart__m_setTotal_1__pI = (jp_this, jp_p_total)
   | JReturn(jrv) => jrv
   }
 }
-and c_CountedLayerInterfaceFactoryPart__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_CountedLayerInterfaceFactoryPart__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
   try {
     l_graphics := p_graphics.contents
-    ignore(jm_process_1__hO(c_CountedLayerInterfaceFactoryPart__uget_myFontProcessor(this.contents), l_graphics.contents))
+    ignore(jm_process_1__hO__xGraphics(c_CountedLayerInterfaceFactoryPart__uget_myFontProcessor(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -220,7 +220,7 @@ and c_CountedLayerInterfaceFactoryPart__m_paint_1__pO = (jp_this, jp_p_graphics)
   | JReturn(jrv) => jrv
   }
 }
-and c_CountedLayerInterfaceFactoryPart__m_paintThreed_1__pO = (jp_this, jp_p_graphics) => {
+and c_CountedLayerInterfaceFactoryPart__m_paintThreed_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -231,7 +231,7 @@ and c_CountedLayerInterfaceFactoryPart__m_getAnimationInterface_0 = (jp_this) =>
   let this = ref(jp_this)
     c_CountedLayerInterfaceFactoryPart__uget_animationInterface(this.contents)
 }
-and c_CountedLayerInterfaceFactoryPart__m_setAnimationInterface_1__pO = (jp_this, jp_p_animationInterface) => {
+and c_CountedLayerInterfaceFactoryPart__m_setAnimationInterface_1__pO__xAnimation = (jp_this, jp_p_animationInterface) => {
   let this = ref(jp_this)
   let p_animationInterface = ref(jp_p_animationInterface)
   let l_animationInterface = ref(0.0)
@@ -259,7 +259,7 @@ and c_CountedLayerInterfaceFactoryPart__m_getCountedPickedUpLayerInterfaceFactor
   let this = ref(jp_this)
     c_CountedLayerInterfaceFactoryPart__uget_countedPickedUpLayerInterfaceFactory(this.contents)
 }
-and c_CountedLayerInterfaceFactoryPart__m_setCountedPickedUpLayerInterfaceFactory_1__pO = (jp_this, jp_p_countedPickedUpLayerInterfaceFactory) => {
+and c_CountedLayerInterfaceFactoryPart__m_setCountedPickedUpLayerInterfaceFactory_1__pO__xCountedPickedUpLayerInterfaceFactory = (jp_this, jp_p_countedPickedUpLayerInterfaceFactory) => {
   let this = ref(jp_this)
   let p_countedPickedUpLayerInterfaceFactory = ref(jp_p_countedPickedUpLayerInterfaceFactory)
   let l_countedPickedUpLayerInterfaceFactory = ref(0.0)

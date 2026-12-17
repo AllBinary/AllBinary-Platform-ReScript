@@ -161,7 +161,7 @@ and c_UniqueTokens__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO = (jp_this, jp_p_stringVector) => {
+and c_UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO__xBasicArrayList = (jp_this, jp_p_stringVector) => {
   let this = ref(jp_this)
   let p_stringVector = ref(jp_p_stringVector)
   let l_stringVector = ref(0.0)
@@ -172,12 +172,12 @@ and c_UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO = (jp_this,
   let l_tokenizer = ref(0.0)
   let l_keywordVector = ref(0.0)
   let l_forIndex = ref(0.0)
-  let jfirst_N68815 = ref(0.0)
+  let jfirst_N69998 = ref(0.0)
   let l_cleanString = ref(0.0)
   let l_spaceTokenizer = ref(0.0)
   let l_subKeywordVector = ref(0.0)
   let l_spaceIndex = ref(0.0)
-  let jfirst_N69234 = ref(0.0)
+  let jfirst_N70417 = ref(0.0)
   let l_subCleanString = ref(0.0)
   let l_e = ref(0.0)
   try {
@@ -200,16 +200,16 @@ and c_UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO = (jp_this,
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                l_keywordVector := jm_getTokensFromString_2__hSO(l_tokenizer.contents, l_keywords.contents, c_BasicArrayListD__new_0())
+                l_keywordVector := jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_tokenizer.contents, l_keywords.contents, c_BasicArrayListD__new_0())
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
                 l_forIndex := 0.0
-                jfirst_N68815 := 1.0
-                if !((jfirst_N68815.contents != 0.0)) {
+                jfirst_N69998 := 1.0
+                if !((jfirst_N69998.contents != 0.0)) {
                   l_forIndex := ji((l_forIndex.contents +. 1.0))
                 }
-                jfirst_N68815 := 0.0
+                jfirst_N69998 := 0.0
                 try {
                   while !(!((l_forIndex.contents < jm_size_0(l_keywordVector.contents)))) {
                       l_cleanString := jm_get_1__hI(l_keywordVector.contents, l_forIndex.contents)
@@ -235,16 +235,16 @@ and c_UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO = (jp_this,
                         if (jexc.contents != 0.0) {
                           throw(JBreak)
                         }
-                        l_subKeywordVector := jm_getTokensFromString_2__hSO(l_spaceTokenizer.contents, l_cleanString.contents, c_BasicArrayListD__new_0())
+                        l_subKeywordVector := jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_spaceTokenizer.contents, l_cleanString.contents, c_BasicArrayListD__new_0())
                         if (jexc.contents != 0.0) {
                           throw(JBreak)
                         }
                         l_spaceIndex := 0.0
-                        jfirst_N69234 := 1.0
-                        if !((jfirst_N69234.contents != 0.0)) {
+                        jfirst_N70417 := 1.0
+                        if !((jfirst_N70417.contents != 0.0)) {
                           l_spaceIndex := ji((l_spaceIndex.contents +. 1.0))
                         }
-                        jfirst_N69234 := 0.0
+                        jfirst_N70417 := 0.0
                         try {
                           while !(!((l_spaceIndex.contents < jm_size_0(l_subKeywordVector.contents)))) {
                               l_subCleanString := jm_get_1__hI(l_subKeywordVector.contents, l_spaceIndex.contents)
@@ -257,10 +257,10 @@ and c_UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO = (jp_this,
                                   throw(JBreak)
                                 }
                               }
-                            if !((jfirst_N69234.contents != 0.0)) {
+                            if !((jfirst_N70417.contents != 0.0)) {
                               l_spaceIndex := ji((l_spaceIndex.contents +. 1.0))
                             }
-                            jfirst_N69234 := 0.0
+                            jfirst_N70417 := 0.0
                           }
                         } catch {
                         | JBreak => ()
@@ -269,10 +269,10 @@ and c_UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO = (jp_this,
                           throw(JBreak)
                         }
                       }
-                    if !((jfirst_N68815.contents != 0.0)) {
+                    if !((jfirst_N69998.contents != 0.0)) {
                       l_forIndex := ji((l_forIndex.contents +. 1.0))
                     }
-                    jfirst_N68815 := 0.0
+                    jfirst_N69998 := 0.0
                   }
                 } catch {
                 | JBreak => ()
@@ -347,23 +347,23 @@ and c_UniqueTokens__m_isSpecialCharacter_1__pS = (jp_this, jp_p_subCleaningStrin
   let p_subCleaningString = ref(jp_p_subCleaningString)
   let l_subCleaningString = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N69864 = ref(0.0)
+  let jfirst_N71047 = ref(0.0)
   try {
     l_subCleaningString := p_subCleaningString.contents
     l_index := 0.0
-    jfirst_N69864 := 1.0
-    if !((jfirst_N69864.contents != 0.0)) {
+    jfirst_N71047 := 1.0
+    if !((jfirst_N71047.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N69864 := 0.0
+    jfirst_N71047 := 0.0
     while !(!((l_index.contents < jm_size_0(c_UniqueTokens__uget_specialCharacters(this.contents))))) {
-          if (jm_compareTo_1__hO(l_subCleaningString.contents, jm_get_1__hI(c_UniqueTokens__uget_specialCharacters(this.contents), l_index.contents)) == 0.0) {
+          if (jm_compareTo_1__hO__xString(l_subCleaningString.contents, jm_get_1__hI(c_UniqueTokens__uget_specialCharacters(this.contents), l_index.contents)) == 0.0) {
             throw(JReturn(1.0))
           }
-        if !((jfirst_N69864.contents != 0.0)) {
+        if !((jfirst_N71047.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N69864 := 0.0
+        jfirst_N71047 := 0.0
     }
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))

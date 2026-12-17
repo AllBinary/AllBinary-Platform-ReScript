@@ -202,7 +202,7 @@ and c_StaticPagesRequestHelper__m_generateStaticPages_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_success := jm_generateAll_1__hS(c_ProductListingFactory__s_getInstance_1__hO(l_searchRequest.contents), c_StaticPagesRequestHelper__uget_storeName(this.contents))
+          l_success := jm_generateAll_1__hS(c_ProductListingFactory__s_getInstance_1__hO__xSearchRequest(l_searchRequest.contents), c_StaticPagesRequestHelper__uget_storeName(this.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -264,7 +264,7 @@ and c_StaticPagesRequestHelper__m_makePublic_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_copy_2__hOO(c_FileUtil__s_getInstance_0(), l_fromAbPath.contents, l_toAbPath.contents))
+          ignore(jm_copy_2__hOO__xAbPath_AbPath(c_FileUtil__s_getInstance_0(), l_fromAbPath.contents, l_toAbPath.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

@@ -161,7 +161,7 @@ and c_TransformInfoDomNodeView__new_b_1 = (jp_p_name) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_TransformInfoDomNodeView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_TransformInfoDomNodeView__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -192,7 +192,7 @@ and c_TransformInfoDomNodeView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => 
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setNamedItem_1__hO(l_componentNodeAttributes.contents, l_viewNameAttr.contents))
+    ignore(jm_setNamedItem_1__hO__xAttr(l_componentNodeAttributes.contents, l_viewNameAttr.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -205,7 +205,7 @@ and c_TransformInfoDomNodeView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => 
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_setNamedItem_1__hO(l_componentNodeAttributes.contents, l_mappedNameAttr.contents))
+      ignore(jm_setNamedItem_1__hO__xAttr(l_componentNodeAttributes.contents, l_mappedNameAttr.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }

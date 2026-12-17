@@ -62,14 +62,14 @@ and c_PointsLayer__new_1 = (jp_p_points) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_PointsLayer__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_PointsLayer__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
     l_graphics := p_graphics.contents
     0.0
 }
-and c_PointsLayer__m_visit_1__pO = (jp_this, jp_p_scoreableInterface) => {
+and c_PointsLayer__m_visit_1__pO__xScoreableInterface = (jp_this, jp_p_scoreableInterface) => {
   let this = ref(jp_this)
   let p_scoreableInterface = ref(jp_p_scoreableInterface)
   let l_scoreableInterface = ref(0.0)

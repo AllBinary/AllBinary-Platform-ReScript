@@ -72,7 +72,7 @@ and c_ImageToRotationImageArrayUtil__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageToRotationImageArrayUtil__m_generate_3__pOII = (jp_this, jp_p_image, jp_p_angleIncrement, jp_p_totalAngle) => {
+and c_ImageToRotationImageArrayUtil__m_generate_3__pOII__xImage_int_int = (jp_this, jp_p_image, jp_p_angleIncrement, jp_p_totalAngle) => {
   let this = ref(jp_this)
   let p_image = ref(jp_p_image)
   let p_angleIncrement = ref(jp_p_angleIncrement)
@@ -84,7 +84,7 @@ and c_ImageToRotationImageArrayUtil__m_generate_3__pOII = (jp_this, jp_p_image, 
   let l_totalFrames = ref(0.0)
   let l_imageArray = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N70815 = ref(0.0)
+  let jfirst_N70842 = ref(0.0)
   try {
     l_image := p_image.contents
     l_angleIncrement := p_angleIncrement.contents
@@ -103,21 +103,21 @@ and c_ImageToRotationImageArrayUtil__m_generate_3__pOII = (jp_this, jp_p_image, 
       throw(JReturn(0.0))
     }
     l_index := 1.0
-    jfirst_N70815 := 1.0
-    if !((jfirst_N70815.contents != 0.0)) {
+    jfirst_N70842 := 1.0
+    if !((jfirst_N70842.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N70815 := 0.0
+    jfirst_N70842 := 0.0
     try {
       while !(!((l_index.contents < l_totalFrames.contents))) {
-          ignore(jr_aset(l_imageArray.contents, l_index.contents, jm_createRotatedImage_2__hOI(l_imageRotationUtil.contents, l_image.contents, ji(jr_imul(l_index.contents, l_angleIncrement.contents)))))
+          ignore(jr_aset(l_imageArray.contents, l_index.contents, jm_createRotatedImage_2__hOI__xImage_int(l_imageRotationUtil.contents, l_image.contents, ji(jr_imul(l_index.contents, l_angleIncrement.contents)))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N70815.contents != 0.0)) {
+        if !((jfirst_N70842.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N70815 := 0.0
+        jfirst_N70842 := 0.0
       }
     } catch {
     | JBreak => ()

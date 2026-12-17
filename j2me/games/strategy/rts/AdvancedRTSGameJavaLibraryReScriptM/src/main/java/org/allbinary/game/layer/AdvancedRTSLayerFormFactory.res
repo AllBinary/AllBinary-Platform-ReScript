@@ -63,7 +63,7 @@ and c_AdvancedRTSLayerFormFactory__init_2 = (jp_this, jp_p_label, jp_p_itemArray
     l_items := jm_getItems_0(l_itemArrayFactoryInterface.contents)
     try {
       while !((jexc.contents != 0.0)) {
-          l_scrollSelectionForm := c_RTSScrollSelectionFormFactory__s_getInstance_2__hSA(l_label.contents, l_items.contents)
+          l_scrollSelectionForm := c_RTSScrollSelectionFormFactory__s_getInstance_2__hSA__xString_ABCustomItemA(l_label.contents, l_items.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -110,7 +110,7 @@ and c_AdvancedRTSLayerFormFactory__new_2 = (jp_p_label, jp_p_itemArrayFactoryInt
   | JReturn(jrv) => jrv
   }
 }
-and c_AdvancedRTSLayerFormFactory__m_getInstance_1__pO = (jp_this, jp_p_rtsLayer) => {
+and c_AdvancedRTSLayerFormFactory__m_getInstance_1__pO__xRTSLayer = (jp_this, jp_p_rtsLayer) => {
   let this = ref(jp_this)
   let p_rtsLayer = ref(jp_p_rtsLayer)
   let l_rtsLayer = ref(0.0)

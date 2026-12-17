@@ -55,14 +55,14 @@ and c_OpenGLESGraphics__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_OpenGLESGraphics__m_updateGL_1__pO = (jp_this, jp_p_gl) => {
+and c_OpenGLESGraphics__m_updateGL_1__pO__xGL = (jp_this, jp_p_gl) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let l_gl = ref(0.0)
     l_gl := p_gl.contents
     0.0
 }
-and c_OpenGLESGraphics__m_set_1__pO = (jp_this, jp_p_gl) => {
+and c_OpenGLESGraphics__m_set_1__pO__xGL = (jp_this, jp_p_gl) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let l_gl = ref(0.0)
@@ -89,7 +89,7 @@ and c_OpenGLESGraphics__m_getGl10_0 = (jp_this) => {
   let this = ref(jp_this)
     c_OpenGLESGraphics__uget_gl(this.contents)
 }
-and c_OpenGLESGraphics__m_setFontDebug_2__pOO = (jp_this, jp_p_font, jp_p_fontDebug) => {
+and c_OpenGLESGraphics__m_setFontDebug_2__pOO__xFont_FontDebugBase = (jp_this, jp_p_font, jp_p_fontDebug) => {
   let this = ref(jp_this)
   let p_font = ref(jp_p_font)
   let p_fontDebug = ref(jp_p_fontDebug)

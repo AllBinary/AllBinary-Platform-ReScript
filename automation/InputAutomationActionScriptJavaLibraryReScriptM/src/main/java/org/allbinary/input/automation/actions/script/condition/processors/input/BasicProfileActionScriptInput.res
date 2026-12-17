@@ -64,7 +64,7 @@ and c_BasicProfileActionScriptInput__init_2 = (jp_this, jp_p_label, jp_p_node) =
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_inputTypeString := c_DomNodeHelper__s_getTextNodeValue_1__hO(l_actionNode.contents)
+    l_inputTypeString := c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_actionNode.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -73,7 +73,7 @@ and c_BasicProfileActionScriptInput__init_2 = (jp_this, jp_p_label, jp_p_node) =
       throw(JReturn(0.0))
     }
     if (l_timeNode.contents != 0.0) {
-      l_delayString := c_DomNodeHelper__s_getTextNodeValue_1__hO(l_timeNode.contents)
+      l_delayString := c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_timeNode.contents)
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -147,7 +147,7 @@ and c_BasicProfileActionScriptInput__init_1 = (jp_this, jp_p_label) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setInputRobotInterface_1__hU(this.contents, jm_get_1__hO(l_inputRobotFactory.contents, jm_next_0(l_iterator.contents))))
+    ignore(jm_setInputRobotInterface_1__hU(this.contents, jm_get_1__hO__xString(l_inputRobotFactory.contents, jm_next_0(l_iterator.contents))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -212,7 +212,7 @@ and c_BasicProfileActionScriptInput__m_BasicProfileActionScriptInput_toHashMap_0
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicProfileActionScriptInput__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_BasicProfileActionScriptInput__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -228,7 +228,7 @@ and c_BasicProfileActionScriptInput__m_toXmlNode_1__pO = (jp_this, jp_p_document
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicProfileActionScriptInput__m_setInputRobotInterface_1__pO = (jp_this, jp_p_inputRobotInterface) => {
+and c_BasicProfileActionScriptInput__m_setInputRobotInterface_1__pO__xInputRobotInterface = (jp_this, jp_p_inputRobotInterface) => {
   let this = ref(jp_this)
   let p_inputRobotInterface = ref(jp_p_inputRobotInterface)
   let l_inputRobotInterface = ref(0.0)

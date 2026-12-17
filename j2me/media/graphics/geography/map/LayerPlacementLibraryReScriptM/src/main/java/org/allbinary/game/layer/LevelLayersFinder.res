@@ -80,7 +80,7 @@ and c_LevelLayersFinder__s_getInstance_0 = () => {
     ignore(c_LevelLayersFinder__clinit())
     c_LevelLayersFinder__sget_instance()
 }
-and c_LevelLayersFinder__m_get_1__pO = (jp_this, jp_p_hashtable) => {
+and c_LevelLayersFinder__m_get_1__pO__xABHashtable = (jp_this, jp_p_hashtable) => {
   let this = ref(jp_this)
   let p_hashtable = ref(jp_p_hashtable)
   let l_hashtable = ref(0.0)
@@ -108,12 +108,12 @@ and c_LevelLayersFinder__m_get_1__pO = (jp_this, jp_p_hashtable) => {
     l_integerCanBeNull := 0.0
     l_cachedIntegerCanBeNull := 0.0
     try {
-      while (jm_hasMoreElements_1__hO(c_LevelLayersFinder__uget_enumerationUtil(this.contents), l_enumeration.contents) != 0.0) {
-          l_layerHashtableCanBeNull := jm_get_1__hO(l_hashtable.contents, jm_nextElement_1__hO(c_LevelLayersFinder__uget_enumerationUtil(this.contents), l_enumeration.contents))
+      while (jm_hasMoreElements_1__hO__xEnumeration(c_LevelLayersFinder__uget_enumerationUtil(this.contents), l_enumeration.contents) != 0.0) {
+          l_layerHashtableCanBeNull := jm_get_1__hO__xAny(l_hashtable.contents, jm_nextElement_1__hO__xEnumeration(c_LevelLayersFinder__uget_enumerationUtil(this.contents), l_enumeration.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_integerCanBeNull := jm_get_1__hO(l_layerHashtableCanBeNull.contents, c_Layer__sget_ID())
+          l_integerCanBeNull := jm_get_1__hO__xAny(l_layerHashtableCanBeNull.contents, c_Layer__sget_ID())
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -121,8 +121,8 @@ and c_LevelLayersFinder__m_get_1__pO = (jp_this, jp_p_hashtable) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          if (jnot(jm_contains_1__hO(l_list.contents, l_cachedIntegerCanBeNull.contents)) != 0.0) {
-            ignore(jm_add_1__hO(l_list.contents, l_cachedIntegerCanBeNull.contents))
+          if (jnot(jm_contains_1__hO__xInteger(l_list.contents, l_cachedIntegerCanBeNull.contents)) != 0.0) {
+            ignore(jm_add_1__hO__xInteger(l_list.contents, l_cachedIntegerCanBeNull.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }

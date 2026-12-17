@@ -112,7 +112,7 @@ and c_BufferedImageInfoFactory__s_getInstance_3__pIII = (jp_p_width, jp_p_height
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_put_2__hSO(c_BufferedImageInfoFactory__sget_hashMap(), l_key.contents, l_bufferedImageInfo.contents))
+      ignore(jm_put_2__hSO__xString_BufferedImageInfo(c_BufferedImageInfoFactory__sget_hashMap(), l_key.contents, l_bufferedImageInfo.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }

@@ -95,7 +95,7 @@ and c_OpenGLESImage__init_3 = (jp_this, jp_p_image, jp_p_bitmapFactory, jp_p_tex
       throw(JReturn(0.0))
     }
     ignore(c_OpenGLESImage__initFields(this.contents))
-    ignore(c_OpenGLESImage__uset_openGLBitmap(this.contents, jm_createBitmap_1__hO(l_bitmapFactory.contents, l_image.contents)))
+    ignore(c_OpenGLESImage__uset_openGLBitmap(this.contents, jm_createBitmap_1__hO__xImage(l_bitmapFactory.contents, l_image.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -122,7 +122,7 @@ and c_OpenGLESImage__new_3 = (jp_p_image, jp_p_bitmapFactory, jp_p_textureFactor
   | JReturn(jrv) => jrv
   }
 }
-and c_OpenGLESImage__m_set_1__pO = (jp_this, jp_p_gl) => {
+and c_OpenGLESImage__m_set_1__pO__xGL = (jp_this, jp_p_gl) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let l_gl = ref(0.0)
@@ -137,14 +137,14 @@ and c_OpenGLESImage__m_set_1__pO = (jp_this, jp_p_gl) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_OpenGLESImage__m_initTexture_1__pO = (jp_this, jp_p_gl) => {
+and c_OpenGLESImage__m_initTexture_1__pO__xGL10 = (jp_this, jp_p_gl) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let l_gl = ref(0.0)
     l_gl := p_gl.contents
     0.0
 }
-and c_OpenGLESImage__m_drawRegion_9__pOIDDDDIII = (jp_this, jp_p_gl, jp_p_viewHeight, jp_p_x_src, jp_p_y_src, jp_p_width, jp_p_height, jp_p_x, jp_p_y, jp_p_z) => {
+and c_OpenGLESImage__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int = (jp_this, jp_p_gl, jp_p_viewHeight, jp_p_x_src, jp_p_y_src, jp_p_width, jp_p_height, jp_p_x, jp_p_y, jp_p_z) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let p_viewHeight = ref(jp_p_viewHeight)
@@ -175,7 +175,7 @@ and c_OpenGLESImage__m_drawRegion_9__pOIDDDDIII = (jp_this, jp_p_gl, jp_p_viewHe
     l_z := p_z.contents
     0.0
 }
-and c_OpenGLESImage__m_draw_4__pOIII = (jp_this, jp_p_gl, jp_p_x, jp_p_y, jp_p_z) => {
+and c_OpenGLESImage__m_draw_4__pOIII__xGL10_int_int_int = (jp_this, jp_p_gl, jp_p_x, jp_p_y, jp_p_z) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let p_x = ref(jp_p_x)

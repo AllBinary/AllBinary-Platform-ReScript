@@ -111,13 +111,13 @@ and c_BasicGameDemoPaintable__m_setState_1__pI = (jp_this, jp_p_state) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicGameDemoPaintable__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_BasicGameDemoPaintable__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
   try {
     l_graphics := p_graphics.contents
-    ignore(jm_paint_1__hO(jm_getCurrentStatePaintable_0(this.contents), l_graphics.contents))
+    ignore(jm_paint_1__hO__xGraphics(jm_getCurrentStatePaintable_0(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -130,7 +130,7 @@ and c_BasicGameDemoPaintable__m_getHelpPaintableInterface_0 = (jp_this) => {
   let this = ref(jp_this)
     c_BasicGameDemoPaintable__uget_helpPaintableInterface(this.contents)
 }
-and c_BasicGameDemoPaintable__m_setCurrentStatePaintable_1__pO = (jp_this, jp_p_currentStatePaintable) => {
+and c_BasicGameDemoPaintable__m_setCurrentStatePaintable_1__pO__xPaintable = (jp_this, jp_p_currentStatePaintable) => {
   let this = ref(jp_this)
   let p_currentStatePaintable = ref(jp_p_currentStatePaintable)
   let l_currentStatePaintable = ref(0.0)

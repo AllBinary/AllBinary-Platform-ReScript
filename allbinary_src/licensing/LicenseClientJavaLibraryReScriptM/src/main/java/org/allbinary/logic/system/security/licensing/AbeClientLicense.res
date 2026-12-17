@@ -39,7 +39,7 @@ and c_AbeClientLicense__init_1 = (jp_this, jp_p_hashtable) => {
   let l_vector = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N69126 = ref(0.0)
+  let jfirst_N69169 = ref(0.0)
   let l_stringUtil = ref(0.0)
   let l_licenseTypeString = ref(0.0)
   try {
@@ -63,7 +63,7 @@ and c_AbeClientLicense__init_1 = (jp_this, jp_p_hashtable) => {
     }
     if (l_keyValue.contents != 0.0) {
       if (jisa(jclass(l_keyValue.contents), jcid_String) != 0.0) {
-        ignore(jm_put_2__hSO(c_AbeClientLicense__uget_hashtable(this.contents), jgetf_KEY(l_abeClientInformationData.contents), l_keyValue.contents))
+        ignore(jm_put_2__hSO__xString_Any(c_AbeClientLicense__uget_hashtable(this.contents), jgetf_KEY(l_abeClientInformationData.contents), l_keyValue.contents))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
@@ -86,21 +86,21 @@ and c_AbeClientLicense__init_1 = (jp_this, jp_p_hashtable) => {
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N69126 := 1.0
-    if !((jfirst_N69126.contents != 0.0)) {
+    jfirst_N69169 := 1.0
+    if !((jfirst_N69169.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N69126 := 0.0
+    jfirst_N69169 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           ignore(jm_add_1__hU(c_AbeClientLicense__uget_servers(this.contents), jm_get_1__hI(l_vector.contents, l_index.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N69126.contents != 0.0)) {
+        if !((jfirst_N69169.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N69126 := 0.0
+        jfirst_N69169 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -112,11 +112,11 @@ and c_AbeClientLicense__init_1 = (jp_this, jp_p_hashtable) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setSpecial_1__hS(this.contents, jm_getNonNull_1__hO(l_stringUtil.contents, jm_get_1__hS(l_hashtable.contents, jgetf_SPECIAL(l_abeClientInformationData.contents)))))
+    ignore(jm_setSpecial_1__hS(this.contents, jm_getNonNull_1__hO__xString(l_stringUtil.contents, jm_get_1__hS(l_hashtable.contents, jgetf_SPECIAL(l_abeClientInformationData.contents)))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_licenseTypeString := jm_getNonNull_1__hO(l_stringUtil.contents, jm_get_1__hS(l_hashtable.contents, jgetf_LICENSE_TYPE(l_abeClientInformationData.contents)))
+    l_licenseTypeString := jm_getNonNull_1__hO__xString(l_stringUtil.contents, jm_get_1__hS(l_hashtable.contents, jgetf_LICENSE_TYPE(l_abeClientInformationData.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -207,7 +207,7 @@ and c_AbeClientLicense__m_toString_0 = (jp_this) => {
   let l_serverVector = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N70742 = ref(0.0)
+  let jfirst_N70785 = ref(0.0)
   let l_nextServerString = ref(0.0)
   try {
     l_stringBuffer := c_StringMaker__new_0()
@@ -260,11 +260,11 @@ and c_AbeClientLicense__m_toString_0 = (jp_this) => {
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N70742 := 1.0
-    if !((jfirst_N70742.contents != 0.0)) {
+    jfirst_N70785 := 1.0
+    if !((jfirst_N70785.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N70742 := 0.0
+    jfirst_N70785 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_nextServerString := jm_get_1__hI(l_serverVector.contents, l_index.contents)
@@ -283,10 +283,10 @@ and c_AbeClientLicense__m_toString_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N70742.contents != 0.0)) {
+        if !((jfirst_N70785.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N70742 := 0.0
+        jfirst_N70785 := 0.0
       }
     } catch {
     | JBreak => ()

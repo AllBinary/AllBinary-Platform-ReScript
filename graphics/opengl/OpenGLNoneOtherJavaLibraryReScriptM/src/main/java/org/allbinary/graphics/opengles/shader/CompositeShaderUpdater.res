@@ -97,7 +97,7 @@ and c_CompositeShaderUpdater__new_4 = (jp_p_uniformBlockArray, jp_p_uniformArray
   | JReturn(jrv) => jrv
   }
 }
-and c_CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI = (jp_this, jp_p_gl, jp_p_eglConfig, jp_p_programHandle) => {
+and c_CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI__xGL10_EGLConfig_int = (jp_this, jp_p_gl, jp_p_eglConfig, jp_p_programHandle) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let p_eglConfig = ref(jp_p_eglConfig)
@@ -110,7 +110,7 @@ and c_CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI = (jp_this, jp_p_gl, jp
     l_programHandle := p_programHandle.contents
     0.0
 }
-and c_CompositeShaderUpdater__m_onSurfaceDestroyed_1__pO = (jp_this, jp_p_gl) => {
+and c_CompositeShaderUpdater__m_onSurfaceDestroyed_1__pO__xGL10 = (jp_this, jp_p_gl) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let l_gl = ref(0.0)

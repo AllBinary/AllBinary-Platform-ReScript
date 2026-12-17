@@ -80,7 +80,7 @@ and c_HashtableUtil__s_getInstance_0 = () => {
     ignore(c_HashtableUtil__clinit())
     c_HashtableUtil__sget_instance()
 }
-and c_HashtableUtil__m_putAll_2__pOO = (jp_this, jp_p_fromHashtable, jp_p_hashtable) => {
+and c_HashtableUtil__m_putAll_2__pOO__xABHashtable_ABHashtable = (jp_this, jp_p_fromHashtable, jp_p_hashtable) => {
   let this = ref(jp_this)
   let p_fromHashtable = ref(jp_p_fromHashtable)
   let p_hashtable = ref(jp_p_hashtable)
@@ -99,19 +99,19 @@ and c_HashtableUtil__m_putAll_2__pOO = (jp_this, jp_p_fromHashtable, jp_p_hashta
     l_keyCanBeNull := 0.0
     l_valueCanBeNull := 0.0
     try {
-      while (jm_hasMoreElements_1__hO(c_HashtableUtil__uget_enumerationUtil(this.contents), l_enumeration.contents) != 0.0) {
-          l_keyCanBeNull := jm_nextElement_1__hO(c_HashtableUtil__uget_enumerationUtil(this.contents), l_enumeration.contents)
+      while (jm_hasMoreElements_1__hO__xEnumeration(c_HashtableUtil__uget_enumerationUtil(this.contents), l_enumeration.contents) != 0.0) {
+          l_keyCanBeNull := jm_nextElement_1__hO__xEnumeration(c_HashtableUtil__uget_enumerationUtil(this.contents), l_enumeration.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_valueCanBeNull := jm_get_1__hO(l_hashtable.contents, l_keyCanBeNull.contents)
+          l_valueCanBeNull := jm_get_1__hO__xAny(l_hashtable.contents, l_keyCanBeNull.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
           if (l_valueCanBeNull.contents == 0.0) {
             ()
           } else {
-            ignore(jm_put_2__hOO(l_hashtable.contents, l_keyCanBeNull.contents, l_valueCanBeNull.contents))
+            ignore(jm_put_2__hOO__xAny_Any(l_hashtable.contents, l_keyCanBeNull.contents, l_valueCanBeNull.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -128,7 +128,7 @@ and c_HashtableUtil__m_putAll_2__pOO = (jp_this, jp_p_fromHashtable, jp_p_hashta
   | JReturn(jrv) => jrv
   }
 }
-and c_HashtableUtil__m_getKeysAsArray_1__pO = (jp_this, jp_p_hashtable) => {
+and c_HashtableUtil__m_getKeysAsArray_1__pO__xABHashtable = (jp_this, jp_p_hashtable) => {
   let this = ref(jp_this)
   let p_hashtable = ref(jp_p_hashtable)
   let l_hashtable = ref(0.0)
@@ -147,8 +147,8 @@ and c_HashtableUtil__m_getKeysAsArray_1__pO = (jp_this, jp_p_hashtable) => {
       throw(JReturn(0.0))
     }
     try {
-      while (jm_hasMoreElements_1__hO(c_HashtableUtil__uget_enumerationUtil(this.contents), l_enumeration.contents) != 0.0) {
-          ignore(jr_aset(l_objectArray.contents, jr_postinc(l_index), jm_nextElement_1__hO(c_HashtableUtil__uget_enumerationUtil(this.contents), l_enumeration.contents)))
+      while (jm_hasMoreElements_1__hO__xEnumeration(c_HashtableUtil__uget_enumerationUtil(this.contents), l_enumeration.contents) != 0.0) {
+          ignore(jr_aset(l_objectArray.contents, jr_postinc(l_index), jm_nextElement_1__hO__xEnumeration(c_HashtableUtil__uget_enumerationUtil(this.contents), l_enumeration.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -164,7 +164,7 @@ and c_HashtableUtil__m_getKeysAsArray_1__pO = (jp_this, jp_p_hashtable) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_HashtableUtil__m_getKeysAsList_1__pO = (jp_this, jp_p_hashtable) => {
+and c_HashtableUtil__m_getKeysAsList_1__pO__xABHashtable = (jp_this, jp_p_hashtable) => {
   let this = ref(jp_this)
   let p_hashtable = ref(jp_p_hashtable)
   let l_hashtable = ref(0.0)
@@ -181,8 +181,8 @@ and c_HashtableUtil__m_getKeysAsList_1__pO = (jp_this, jp_p_hashtable) => {
       throw(JReturn(0.0))
     }
     try {
-      while (jm_hasMoreElements_1__hO(c_HashtableUtil__uget_enumerationUtil(this.contents), l_enumeration.contents) != 0.0) {
-          ignore(jm_add_1__hU(l_list.contents, jm_nextElement_1__hO(c_HashtableUtil__uget_enumerationUtil(this.contents), l_enumeration.contents)))
+      while (jm_hasMoreElements_1__hO__xEnumeration(c_HashtableUtil__uget_enumerationUtil(this.contents), l_enumeration.contents) != 0.0) {
+          ignore(jm_add_1__hU(l_list.contents, jm_nextElement_1__hO__xEnumeration(c_HashtableUtil__uget_enumerationUtil(this.contents), l_enumeration.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

@@ -55,7 +55,7 @@ and c_BasicRandomAIFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicRandomAIFactory__m_getInstance_3__pOOO = (jp_this, jp_p_hashtable, jp_p_ownerLayerInterface, jp_p_gameInput) => {
+and c_BasicRandomAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput = (jp_this, jp_p_hashtable, jp_p_ownerLayerInterface, jp_p_gameInput) => {
   let this = ref(jp_this)
   let p_hashtable = ref(jp_p_hashtable)
   let p_ownerLayerInterface = ref(jp_p_ownerLayerInterface)
@@ -69,7 +69,7 @@ and c_BasicRandomAIFactory__m_getInstance_3__pOOO = (jp_this, jp_p_hashtable, jp
     l_hashtable := p_hashtable.contents
     l_ownerLayerInterface := p_ownerLayerInterface.contents
     l_gameInput := p_gameInput.contents
-    l_visitor := jm_get_1__hO(l_hashtable.contents, c_BasicAI__sget_AI_VISITOR())
+    l_visitor := jm_get_1__hO__xAny(l_hashtable.contents, c_BasicAI__sget_AI_VISITOR())
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -79,7 +79,7 @@ and c_BasicRandomAIFactory__m_getInstance_3__pOOO = (jp_this, jp_p_hashtable, jp
         throw(JReturn(0.0))
       }
     }
-    l_inputProbability := jm_get_1__hO(l_hashtable.contents, c_InputProbability__sget_INPUT_PROBABILITY())
+    l_inputProbability := jm_get_1__hO__xAny(l_hashtable.contents, c_InputProbability__sget_INPUT_PROBABILITY())
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

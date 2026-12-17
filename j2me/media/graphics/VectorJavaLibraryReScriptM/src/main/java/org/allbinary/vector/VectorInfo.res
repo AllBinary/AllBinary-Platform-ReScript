@@ -105,7 +105,7 @@ and c_VectorInfo__m_getPoints_0 = (jp_this) => {
   let this = ref(jp_this)
     c_VectorInfo__uget_points(this.contents)
 }
-and c_VectorInfo__m_setPoints_1__pA = (jp_this, jp_p_points) => {
+and c_VectorInfo__m_setPoints_1__pA__xintAA = (jp_this, jp_p_points) => {
   let this = ref(jp_this)
   let p_points = ref(jp_p_points)
   let l_points = ref(0.0)

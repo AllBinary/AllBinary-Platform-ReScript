@@ -162,8 +162,8 @@ and c_AllBinaryMediaManager__s_createPlayer_1__pS = (jp_p_resource) => {
   try {
     ignore(c_AllBinaryMediaManager__clinit())
     l_resource := p_resource.contents
-    if (jm_startsWith_1__hS(l_resource.contents, c_Manager__sget_TONE_DEVICE_LOCATOR()) != 0.0) {
-      c_AllBinaryMediaManager__s_createPlayerFromInputStream_2__hOS(c_ByteArrayInputStream__new_1(jgetf_NULL_BYTE_ARRAY(c_NullUtil__s_getInstance_0())), jm_getName_0(jgetf_MIME_AUDIO_TONE(c_AudioContentTypeDataFactory__s_getInstance_0())))
+    if (((l_resource.contents != 0.0) && (c_Manager__sget_TONE_DEVICE_LOCATOR() != 0.0)) && (jm_startsWith_1__hS(l_resource.contents, c_Manager__sget_TONE_DEVICE_LOCATOR()) != 0.0)) {
+      c_AllBinaryMediaManager__s_createPlayerFromInputStream_2__hOS__xByteArrayInputStream_String(c_ByteArrayInputStream__new_1(jgetf_NULL_BYTE_ARRAY(c_NullUtil__s_getInstance_0())), jm_getName_0(jgetf_MIME_AUDIO_TONE(c_AudioContentTypeDataFactory__s_getInstance_0())))
     } else {
       if (jm_isFeature_1__hU(c_Features__s_getInstance_0(), jgetf_SOUND(c_GameFeatureFactory__s_getInstance_0())) != 0.0) {
         l_inputStream := jm_getResourceAsStream_1__hS(c_ResourceUtil__s_getInstance_0(), l_resource.contents)

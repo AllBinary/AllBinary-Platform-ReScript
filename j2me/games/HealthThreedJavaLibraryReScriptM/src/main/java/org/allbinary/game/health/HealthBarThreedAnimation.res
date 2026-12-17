@@ -103,7 +103,7 @@ and c_HealthBarThreedAnimation__m_updateColor_0 = (jp_this) => {
   let l_colorBufferList = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N73483 = ref(0.0)
+  let jfirst_N73510 = ref(0.0)
   try {
     l_colorBufferList := jm_getColor4BufferList_0(jm_getVertices_0(c_HealthBarThreedAnimation__uget_rectangle(this.contents)))
     if (jexc.contents != 0.0) {
@@ -114,15 +114,15 @@ and c_HealthBarThreedAnimation__m_updateColor_0 = (jp_this) => {
       throw(JReturn(0.0))
     }
     l_index := l_size.contents
-    jfirst_N73483 := 1.0
-    jfirst_N73483 := 0.0
+    jfirst_N73510 := 1.0
+    jfirst_N73510 := 0.0
     try {
       while !(!((jr_predec(l_index) >= 0.0))) {
           ignore(jm_set_2__hIU(l_colorBufferList.contents, l_index.contents, c_HealthBarThreedAnimation__uget_basicColor(this.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        jfirst_N73483 := 0.0
+        jfirst_N73510 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -149,8 +149,8 @@ and c_HealthBarThreedAnimation__m_updateSize_0 = (jp_this) => {
   let l_width5 = ref(0.0)
   let l_height5 = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N74046 = ref(0.0)
-  let jfirst_N74054 = ref(0.0)
+  let jfirst_N74073 = ref(0.0)
+  let jfirst_N74081 = ref(0.0)
   try {
     l_number3dBufferList := jm_getPointsOnFacesNumber3dBufferList_0(jm_getVertices_0(c_HealthBarThreedAnimation__uget_rectangle(this.contents)))
     if (jexc.contents != 0.0) {
@@ -168,29 +168,29 @@ and c_HealthBarThreedAnimation__m_updateSize_0 = (jp_this) => {
     l_height5 := jr_f32((jr_f32(l_height.contents) /. 2.0))
     l_index := 0.0
     l_row := 0.0
-    jfirst_N74046 := 1.0
-    if !((jfirst_N74046.contents != 0.0)) {
+    jfirst_N74073 := 1.0
+    if !((jfirst_N74073.contents != 0.0)) {
       l_row := ji((l_row.contents +. 1.0))
     }
-    jfirst_N74046 := 0.0
+    jfirst_N74073 := 0.0
     try {
       while !(!((l_row.contents <= l_segsH.contents))) {
           l_col := 0.0
-          jfirst_N74054 := 1.0
-          if !((jfirst_N74054.contents != 0.0)) {
+          jfirst_N74081 := 1.0
+          if !((jfirst_N74081.contents != 0.0)) {
             l_col := ji((l_col.contents +. 1.0))
           }
-          jfirst_N74054 := 0.0
+          jfirst_N74081 := 0.0
           try {
             while !(!((l_col.contents <= l_segsW.contents))) {
                 ignore(jm_set_4__hIDDD(l_number3dBufferList.contents, jr_postinc(l_index), jr_f32((jr_f32((jr_f32(l_col.contents) *. l_w.contents)) -. l_width5.contents)), jr_f32((jr_f32((jr_f32(l_row.contents) *. l_h.contents)) -. l_height5.contents)), 0.0))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-              if !((jfirst_N74054.contents != 0.0)) {
+              if !((jfirst_N74081.contents != 0.0)) {
                 l_col := ji((l_col.contents +. 1.0))
               }
-              jfirst_N74054 := 0.0
+              jfirst_N74081 := 0.0
             }
           } catch {
           | JBreak => ()
@@ -198,10 +198,10 @@ and c_HealthBarThreedAnimation__m_updateSize_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N74046.contents != 0.0)) {
+        if !((jfirst_N74073.contents != 0.0)) {
           l_row := ji((l_row.contents +. 1.0))
         }
-        jfirst_N74046 := 0.0
+        jfirst_N74073 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -237,7 +237,7 @@ and c_HealthBarThreedAnimation__m_onHealthChange_1__pI = (jp_this, jp_p_newX2) =
   | JReturn(jrv) => jrv
   }
 }
-and c_HealthBarThreedAnimation__m_paintThreedXYZ_4__pOIII = (jp_this, jp_p_graphics, jp_p_x, jp_p_y, jp_p_z) => {
+and c_HealthBarThreedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int = (jp_this, jp_p_graphics, jp_p_x, jp_p_y, jp_p_z) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_x = ref(jp_p_x)

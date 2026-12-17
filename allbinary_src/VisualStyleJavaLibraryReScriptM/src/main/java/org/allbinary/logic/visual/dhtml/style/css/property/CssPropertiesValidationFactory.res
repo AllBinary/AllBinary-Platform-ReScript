@@ -56,12 +56,12 @@ and c_CssPropertiesValidationFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CssPropertiesValidationFactory__s_getInstance_1__pO = (jp_p_nodeList) => {
+and c_CssPropertiesValidationFactory__s_getInstance_1__pO__xNodeList = (jp_p_nodeList) => {
   let p_nodeList = ref(jp_p_nodeList)
   let l_nodeList = ref(0.0)
   let l_propertiesVector = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N68124 = ref(0.0)
+  let jfirst_N69422 = ref(0.0)
   let l_node = ref(0.0)
   let l_cssPropertyValidationInterface = ref(0.0)
   try {
@@ -72,11 +72,11 @@ and c_CssPropertiesValidationFactory__s_getInstance_1__pO = (jp_p_nodeList) => {
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N68124 := 1.0
-    if !((jfirst_N68124.contents != 0.0)) {
+    jfirst_N69422 := 1.0
+    if !((jfirst_N69422.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N68124 := 0.0
+    jfirst_N69422 := 0.0
     try {
       while !(!((l_index.contents < jm_getLength_0(l_nodeList.contents)))) {
           l_node := jm_item_1__hI(l_nodeList.contents, l_index.contents)
@@ -84,19 +84,19 @@ and c_CssPropertiesValidationFactory__s_getInstance_1__pO = (jp_p_nodeList) => {
             throw(JBreak)
           }
           if (jm_compareTo_1__hS(jm_getNodeName_0(l_node.contents), jgetf_NAME(c_CssPropertyData__s_getInstance_0())) == 0.0) {
-            l_cssPropertyValidationInterface := c_CssPropertyValidationFactory__s_getInstance_1__hO(l_node.contents)
+            l_cssPropertyValidationInterface := c_CssPropertyValidationFactory__s_getInstance_1__hO__xNode(l_node.contents)
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_add_1__hO(l_propertiesVector.contents, l_cssPropertyValidationInterface.contents))
+            ignore(jm_add_1__hO__xValidationInterface(l_propertiesVector.contents, l_cssPropertyValidationInterface.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
           }
-        if !((jfirst_N68124.contents != 0.0)) {
+        if !((jfirst_N69422.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N68124 := 0.0
+        jfirst_N69422 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -109,7 +109,7 @@ and c_CssPropertiesValidationFactory__s_getInstance_1__pO = (jp_p_nodeList) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CssPropertiesValidationFactory__s_getInstance_1__pO = (jp_p_hashMap) => {
+and c_CssPropertiesValidationFactory__s_getInstance_1__pO__xHashMap = (jp_p_hashMap) => {
   let p_hashMap = ref(jp_p_hashMap)
   let l_hashMap = ref(0.0)
   let l_styles = ref(0.0)

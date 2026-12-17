@@ -142,7 +142,7 @@ and c_InputFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_InputFactory__m_add_2__pIO = (jp_this, jp_p_id, jp_p_input) => {
+and c_InputFactory__m_add_2__pIO__xint_Input = (jp_this, jp_p_id, jp_p_input) => {
   let this = ref(jp_this)
   let p_id = ref(jp_p_id)
   let p_input = ref(jp_p_input)

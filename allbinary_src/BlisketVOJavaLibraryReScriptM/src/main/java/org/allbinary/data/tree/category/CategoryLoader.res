@@ -75,7 +75,7 @@ and c_CategoryLoader__new_1 = (jp_p_categoryFactoryInterface) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CategoryLoader__m_getDoc_1__pO = (jp_this, jp_p_categoryInterface) => {
+and c_CategoryLoader__m_getDoc_1__pO__xCategoryInterface = (jp_this, jp_p_categoryInterface) => {
   let this = ref(jp_this)
   let p_categoryInterface = ref(jp_p_categoryInterface)
   let l_categoryInterface = ref(0.0)
@@ -106,7 +106,7 @@ and c_CategoryLoader__m_getDoc_1__pO = (jp_this, jp_p_categoryInterface) => {
                     throw(JBreak)
                   }
                 }
-                ignore(jm_save_1__hO(this.contents, l_categoryInterface.contents))
+                ignore(jm_save_1__hO__xCategoryInterface(this.contents, l_categoryInterface.contents))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
@@ -120,7 +120,7 @@ and c_CategoryLoader__m_getDoc_1__pO = (jp_this, jp_p_categoryInterface) => {
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            l_document := c_DomDocumentHelper__s_create_1__hU(jm_get_1__hO(l_cryptFileReader.contents, l_fileAbPath.contents))
+            l_document := c_DomDocumentHelper__s_create_1__hU(jm_get_1__hO__xAbPath(l_cryptFileReader.contents, l_fileAbPath.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -176,7 +176,7 @@ and c_CategoryLoader__m_getDoc_1__pO = (jp_this, jp_p_categoryInterface) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CategoryLoader__m_get_1__pO = (jp_this, jp_p_categoryInterface) => {
+and c_CategoryLoader__m_get_1__pO__xCategoryInterface = (jp_this, jp_p_categoryInterface) => {
   let this = ref(jp_this)
   let p_categoryInterface = ref(jp_p_categoryInterface)
   let l_categoryInterface = ref(0.0)
@@ -185,7 +185,7 @@ and c_CategoryLoader__m_get_1__pO = (jp_this, jp_p_categoryInterface) => {
   let l_e = ref(0.0)
   try {
     l_categoryInterface := p_categoryInterface.contents
-    l_document := jm_getDoc_1__hO(this.contents, l_categoryInterface.contents)
+    l_document := jm_getDoc_1__hO__xCategoryInterface(this.contents, l_categoryInterface.contents)
     try {
       while !((jexc.contents != 0.0)) {
           l_categoryNode := c_DomSearchHelper__s_getNode_2__hSU(jgetf_NAME(c_CategoryData__s_getInstance_0()), jm_getChildNodes_0(l_document.contents))
@@ -194,7 +194,7 @@ and c_CategoryLoader__m_get_1__pO = (jp_this, jp_p_categoryInterface) => {
           }
           throw(JReturn(jm_addProperties_2__hOU(this.contents, l_categoryInterface.contents, jm_getChildNodes_0(l_categoryNode.contents))))
           throw(JBreak)
-        l_document := jm_getDoc_1__hO(this.contents, l_categoryInterface.contents)
+        l_document := jm_getDoc_1__hO__xCategoryInterface(this.contents, l_categoryInterface.contents)
       }
     } catch {
     | JBreak => ()
@@ -219,7 +219,7 @@ and c_CategoryLoader__m_get_1__pO = (jp_this, jp_p_categoryInterface) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CategoryLoader__m_get_1__pO = (jp_this, jp_p_document) => {
+and c_CategoryLoader__m_get_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -231,7 +231,7 @@ and c_CategoryLoader__m_get_1__pO = (jp_this, jp_p_document) => {
     l_categoryNode := c_DomSearchHelper__s_getNode_2__hSU(jgetf_NAME(c_CategoryData__s_getInstance_0()), jm_getChildNodes_0(l_document.contents))
     try {
       while !((jexc.contents != 0.0)) {
-          l_loadedCategoryInterface := jm_getRootInstanceFromNode_1__hO(c_CategoryLoader__uget_categoryFactoryInterface(this.contents), l_categoryNode.contents)
+          l_loadedCategoryInterface := jm_getRootInstanceFromNode_1__hO__xNode(c_CategoryLoader__uget_categoryFactoryInterface(this.contents), l_categoryNode.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -262,7 +262,7 @@ and c_CategoryLoader__m_get_1__pO = (jp_this, jp_p_document) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CategoryLoader__m_getAll_1__pO = (jp_this, jp_p_categoryInterface) => {
+and c_CategoryLoader__m_getAll_1__pO__xCategoryInterface = (jp_this, jp_p_categoryInterface) => {
   let this = ref(jp_this)
   let p_categoryInterface = ref(jp_p_categoryInterface)
   let l_categoryInterface = ref(0.0)
@@ -270,12 +270,12 @@ and c_CategoryLoader__m_getAll_1__pO = (jp_this, jp_p_categoryInterface) => {
   let l_e = ref(0.0)
   try {
     l_categoryInterface := p_categoryInterface.contents
-    l_document := jm_getDoc_1__hO(this.contents, l_categoryInterface.contents)
+    l_document := jm_getDoc_1__hO__xCategoryInterface(this.contents, l_categoryInterface.contents)
     try {
       while !((jexc.contents != 0.0)) {
-          throw(JReturn(jm_getAll_1__hO(this.contents, l_document.contents)))
+          throw(JReturn(jm_getAll_1__hO__xDocument(this.contents, l_document.contents)))
           throw(JBreak)
-        l_document := jm_getDoc_1__hO(this.contents, l_categoryInterface.contents)
+        l_document := jm_getDoc_1__hO__xCategoryInterface(this.contents, l_categoryInterface.contents)
       }
     } catch {
     | JBreak => ()
@@ -300,7 +300,7 @@ and c_CategoryLoader__m_getAll_1__pO = (jp_this, jp_p_categoryInterface) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CategoryLoader__m_getAll_1__pO = (jp_this, jp_p_document) => {
+and c_CategoryLoader__m_getAll_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -312,7 +312,7 @@ and c_CategoryLoader__m_getAll_1__pO = (jp_this, jp_p_document) => {
     l_categoryNode := c_DomSearchHelper__s_getNode_2__hSU(jgetf_NAME(c_CategoryData__s_getInstance_0()), jm_getChildNodes_0(l_document.contents))
     try {
       while !((jexc.contents != 0.0)) {
-          l_loadedCategoryInterface := jm_getRootInstanceFromNode_1__hO(c_CategoryLoader__uget_categoryFactoryInterface(this.contents), l_categoryNode.contents)
+          l_loadedCategoryInterface := jm_getRootInstanceFromNode_1__hO__xNode(c_CategoryLoader__uget_categoryFactoryInterface(this.contents), l_categoryNode.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -343,14 +343,14 @@ and c_CategoryLoader__m_getAll_1__pO = (jp_this, jp_p_document) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CategoryLoader__m_getAll_2__pOO = (jp_this, jp_p_parentCategoryInterface, jp_p_categoryNodeList) => {
+and c_CategoryLoader__m_getAll_2__pOO__xCategoryInterface_NodeList = (jp_this, jp_p_parentCategoryInterface, jp_p_categoryNodeList) => {
   let this = ref(jp_this)
   let p_parentCategoryInterface = ref(jp_p_parentCategoryInterface)
   let p_categoryNodeList = ref(jp_p_categoryNodeList)
   let l_parentCategoryInterface = ref(0.0)
   let l_categoryNodeList = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N74337 = ref(0.0)
+  let jfirst_N75635 = ref(0.0)
   let l_categoryNode = ref(0.0)
   let l_categoryInterface = ref(0.0)
   let l_e = ref(0.0)
@@ -361,11 +361,11 @@ and c_CategoryLoader__m_getAll_2__pOO = (jp_this, jp_p_parentCategoryInterface, 
       while true {
           if (l_categoryNodeList.contents != 0.0) {
             l_index := 0.0
-            jfirst_N74337 := 1.0
-            if !((jfirst_N74337.contents != 0.0)) {
+            jfirst_N75635 := 1.0
+            if !((jfirst_N75635.contents != 0.0)) {
               l_index := ji((l_index.contents +. 1.0))
             }
-            jfirst_N74337 := 0.0
+            jfirst_N75635 := 0.0
             try {
               while !(!((l_index.contents < jm_getLength_0(l_categoryNodeList.contents)))) {
                   l_categoryNode := jm_item_1__hI(l_categoryNodeList.contents, l_index.contents)
@@ -377,15 +377,15 @@ and c_CategoryLoader__m_getAll_2__pOO = (jp_this, jp_p_parentCategoryInterface, 
                     if (jexc.contents != 0.0) {
                       throw(JBreak)
                     }
-                    ignore(jm_addChild_1__hO(l_parentCategoryInterface.contents, l_categoryInterface.contents))
+                    ignore(jm_addChild_1__hO__xCategoryInterface(l_parentCategoryInterface.contents, l_categoryInterface.contents))
                     if (jexc.contents != 0.0) {
                       throw(JBreak)
                     }
                   }
-                if !((jfirst_N74337.contents != 0.0)) {
+                if !((jfirst_N75635.contents != 0.0)) {
                   l_index := ji((l_index.contents +. 1.0))
                 }
-                jfirst_N74337 := 0.0
+                jfirst_N75635 := 0.0
               }
             } catch {
             | JBreak => ()
@@ -420,14 +420,14 @@ and c_CategoryLoader__m_getAll_2__pOO = (jp_this, jp_p_parentCategoryInterface, 
   | JReturn(jrv) => jrv
   }
 }
-and c_CategoryLoader__m_addProperties_2__pOO = (jp_this, jp_p_loadedCategoryInterface, jp_p_categoryNodeList) => {
+and c_CategoryLoader__m_addProperties_2__pOO__xCategoryInterface_NodeList = (jp_this, jp_p_loadedCategoryInterface, jp_p_categoryNodeList) => {
   let this = ref(jp_this)
   let p_loadedCategoryInterface = ref(jp_p_loadedCategoryInterface)
   let p_categoryNodeList = ref(jp_p_categoryNodeList)
   let l_loadedCategoryInterface = ref(0.0)
   let l_categoryNodeList = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N74993 = ref(0.0)
+  let jfirst_N76291 = ref(0.0)
   let l_categoryNode = ref(0.0)
   let l_categoryPropertiesInterface = ref(0.0)
   let l_e = ref(0.0)
@@ -438,11 +438,11 @@ and c_CategoryLoader__m_addProperties_2__pOO = (jp_this, jp_p_loadedCategoryInte
       while true {
           if (l_categoryNodeList.contents != 0.0) {
             l_index := 0.0
-            jfirst_N74993 := 1.0
-            if !((jfirst_N74993.contents != 0.0)) {
+            jfirst_N76291 := 1.0
+            if !((jfirst_N76291.contents != 0.0)) {
               l_index := ji((l_index.contents +. 1.0))
             }
-            jfirst_N74993 := 0.0
+            jfirst_N76291 := 0.0
             try {
               while !(!((l_index.contents < jm_getLength_0(l_categoryNodeList.contents)))) {
                   l_categoryNode := jm_item_1__hI(l_categoryNodeList.contents, l_index.contents)
@@ -454,15 +454,15 @@ and c_CategoryLoader__m_addProperties_2__pOO = (jp_this, jp_p_loadedCategoryInte
                     if (jexc.contents != 0.0) {
                       throw(JBreak)
                     }
-                    ignore(jm_addChildProperty_1__hO(l_loadedCategoryInterface.contents, l_categoryPropertiesInterface.contents))
+                    ignore(jm_addChildProperty_1__hO__xCategoryPropertiesInterface(l_loadedCategoryInterface.contents, l_categoryPropertiesInterface.contents))
                     if (jexc.contents != 0.0) {
                       throw(JBreak)
                     }
                   }
-                if !((jfirst_N74993.contents != 0.0)) {
+                if !((jfirst_N76291.contents != 0.0)) {
                   l_index := ji((l_index.contents +. 1.0))
                 }
-                jfirst_N74993 := 0.0
+                jfirst_N76291 := 0.0
               }
             } catch {
             | JBreak => ()

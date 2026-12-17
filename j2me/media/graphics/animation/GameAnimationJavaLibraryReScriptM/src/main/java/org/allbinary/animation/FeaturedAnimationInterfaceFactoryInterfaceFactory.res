@@ -92,7 +92,7 @@ and c_FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getRectangleXY_3__pSI
   let l_scale = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N69182 = ref(0.0)
+  let jfirst_N69194 = ref(0.0)
   let l_featureInterface = ref(0.0)
   let l_rectangle = ref(0.0)
   try {
@@ -116,11 +116,11 @@ and c_FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getRectangleXY_3__pSI
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N69182 := 1.0
-    if !((jfirst_N69182.contents != 0.0)) {
+    jfirst_N69194 := 1.0
+    if !((jfirst_N69194.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N69182 := 0.0
+    jfirst_N69194 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_featureInterface := jr_aget(jgetf_objectArray(l_list.contents), l_index.contents)
@@ -136,10 +136,10 @@ and c_FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getRectangleXY_3__pSI
               throw(JReturn(c_Rectangle__new_3(jm_createXY_2__hII(l_pointFactory.contents, l_x.contents, l_y.contents), (jishr((ji(jr_imul(jm_getWidth_0(l_rectangle.contents), l_scale.contents))), 1.0)), (jishr((ji(jr_imul(jm_getHeight_0(l_rectangle.contents), l_scale.contents))), 1.0)))))
             }
           }
-        if !((jfirst_N69182.contents != 0.0)) {
+        if !((jfirst_N69194.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N69182 := 0.0
+        jfirst_N69194 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -180,7 +180,7 @@ and c_FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInte
   let l_featureInterface = ref(0.0)
   let l_animationInterfaceFactoryInterface = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N70174 = ref(0.0)
+  let jfirst_N70186 = ref(0.0)
   let l_NO_ANIMATION_AVAILABLE_FROM = ref(0.0)
   let l_FOR_FACTORIES = ref(0.0)
   let l_FOR_RESOURCE = ref(0.0)
@@ -188,9 +188,9 @@ and c_FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInte
   let l_RESOURCES_LABEL = ref(0.0)
   let l_stringBuffer = ref(0.0)
   let l_size2 = ref(0.0)
-  let jfirst_N71419 = ref(0.0)
-  let jfirst_N71660 = ref(0.0)
-  let jfirst_N70538 = ref(0.0)
+  let jfirst_N71431 = ref(0.0)
+  let jfirst_N71672 = ref(0.0)
+  let jfirst_N70550 = ref(0.0)
   let l_result = ref(0.0)
   try {
     l_resource := p_resource.contents
@@ -209,11 +209,11 @@ and c_FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInte
     l_featureInterface := 0.0
     l_animationInterfaceFactoryInterface := 0.0
     l_index := 0.0
-    jfirst_N70174 := 1.0
-    if !((jfirst_N70174.contents != 0.0)) {
+    jfirst_N70186 := 1.0
+    if !((jfirst_N70186.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N70174 := 0.0
+    jfirst_N70186 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_featureInterface := jr_aget(jgetf_objectArray(l_list.contents), l_index.contents)
@@ -221,7 +221,7 @@ and c_FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInte
             throw(JBreak)
           }
           if (jm_isFeature_0(l_featureInterface.contents) != 0.0) {
-            ignore(jm_add_1__hO(l_resourceTypeAvailableList.contents, l_featureInterface.contents))
+            ignore(jm_add_1__hO__xFeatureResourceAnimationInterfaceFactoryInterface(l_resourceTypeAvailableList.contents, l_featureInterface.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -233,10 +233,10 @@ and c_FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInte
               throw(JReturn(l_animationInterfaceFactoryInterface.contents))
             }
           }
-        if !((jfirst_N70174.contents != 0.0)) {
+        if !((jfirst_N70186.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N70174 := 0.0
+        jfirst_N70186 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -279,11 +279,11 @@ and c_FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInte
         throw(JReturn(0.0))
       }
       l_index := 0.0
-      jfirst_N71419 := 1.0
-      if !((jfirst_N71419.contents != 0.0)) {
+      jfirst_N71431 := 1.0
+      if !((jfirst_N71431.contents != 0.0)) {
         l_index := ji((l_index.contents +. 1.0))
       }
-      jfirst_N71419 := 0.0
+      jfirst_N71431 := 0.0
       try {
         while !(!((l_index.contents < l_size2.contents))) {
             ignore(jm_append_1__hS(l_stringBuffer.contents, jm_toString_0(jm_get_1__hI(l_resourceTypeAvailableList.contents, l_index.contents))))
@@ -294,10 +294,10 @@ and c_FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInte
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-          if !((jfirst_N71419.contents != 0.0)) {
+          if !((jfirst_N71431.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N71419 := 0.0
+          jfirst_N71431 := 0.0
         }
       } catch {
       | JBreak => ()
@@ -314,11 +314,11 @@ and c_FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInte
         throw(JReturn(0.0))
       }
       l_index := 0.0
-      jfirst_N71660 := 1.0
-      if !((jfirst_N71660.contents != 0.0)) {
+      jfirst_N71672 := 1.0
+      if !((jfirst_N71672.contents != 0.0)) {
         l_index := ji((l_index.contents +. 1.0))
       }
-      jfirst_N71660 := 0.0
+      jfirst_N71672 := 0.0
       try {
         while !(!((l_index.contents < l_size.contents))) {
             ignore(jm_append_1__hS(l_stringBuffer.contents, jgetf_NEW_LINE(c_CommonSeps__s_getInstance_0())))
@@ -330,7 +330,7 @@ and c_FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInte
               throw(JBreak)
             }
             if (jm_isFeature_0(l_featureInterface.contents) != 0.0) {
-              ignore(jm_append_1__hS(l_stringBuffer.contents, jm_toString_1__hO(c_StringUtil__s_getInstance_0(), l_featureInterface.contents)))
+              ignore(jm_append_1__hS(l_stringBuffer.contents, jm_toString_1__hO__xFeatureResourceAnimationInterfaceFactoryInterface(c_StringUtil__s_getInstance_0(), l_featureInterface.contents)))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
@@ -347,10 +347,10 @@ and c_FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInte
                 throw(JBreak)
               }
             }
-          if !((jfirst_N71660.contents != 0.0)) {
+          if !((jfirst_N71672.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N71660 := 0.0
+          jfirst_N71672 := 0.0
         }
       } catch {
       | JBreak => ()
@@ -368,11 +368,11 @@ and c_FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInte
         throw(JReturn(0.0))
       }
       l_index := 0.0
-      jfirst_N70538 := 1.0
-      if !((jfirst_N70538.contents != 0.0)) {
+      jfirst_N70550 := 1.0
+      if !((jfirst_N70550.contents != 0.0)) {
         l_index := ji((l_index.contents +. 1.0))
       }
-      jfirst_N70538 := 0.0
+      jfirst_N70550 := 0.0
       try {
         while !(!((l_index.contents < l_size.contents))) {
             l_featureInterface := jr_aget(jgetf_objectArray(l_list.contents), l_index.contents)
@@ -387,10 +387,10 @@ and c_FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInte
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-          if !((jfirst_N70538.contents != 0.0)) {
+          if !((jfirst_N70550.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N70538 := 0.0
+          jfirst_N70550 := 0.0
         }
       } catch {
       | JBreak => ()

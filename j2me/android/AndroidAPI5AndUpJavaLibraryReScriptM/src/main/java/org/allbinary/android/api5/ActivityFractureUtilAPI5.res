@@ -88,7 +88,7 @@ and c_ActivityFractureUtilAPI5__s_getInstance_0 = () => {
     ignore(c_ActivityFractureUtilAPI5__clinit())
     c_ActivityFractureUtilAPI5__sget_instance5()
 }
-and c_ActivityFractureUtilAPI5__m_process_1__pO = (jp_this, jp_p_activity) => {
+and c_ActivityFractureUtilAPI5__m_process_1__pO__xActivity = (jp_this, jp_p_activity) => {
   let this = ref(jp_this)
   let p_activity = ref(jp_p_activity)
   let l_activity = ref(0.0)
@@ -105,19 +105,19 @@ and c_ActivityFractureUtilAPI5__m_process_1__pO = (jp_this, jp_p_activity) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setTouch_1__hZ(l_touchScreenFactory.contents, jm_isTouch_1__hO(this.contents, l_activity.contents)))
+    ignore(jm_setTouch_1__hZ(l_touchScreenFactory.contents, jm_isTouch_1__hO__xActivity(this.contents, l_activity.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setMultiTouch_1__hZ(l_touchScreenFactory.contents, jm_isMultiTouch_1__hO(this.contents, l_activity.contents)))
+    ignore(jm_setMultiTouch_1__hZ(l_touchScreenFactory.contents, jm_isMultiTouch_1__hO__xActivity(this.contents, l_activity.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setMultiTouchDistinct_1__hZ(l_touchScreenFactory.contents, jm_isMultiTouchDistinct_1__hO(this.contents, l_activity.contents)))
+    ignore(jm_setMultiTouchDistinct_1__hZ(l_touchScreenFactory.contents, jm_isMultiTouchDistinct_1__hO__xActivity(this.contents, l_activity.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_update_1__hO(l_touchScreenTypeFactory.contents, l_activity.contents))
+    ignore(jm_update_1__hO__xActivity(l_touchScreenTypeFactory.contents, l_activity.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -134,28 +134,28 @@ and c_ActivityFractureUtilAPI5__m_process_1__pO = (jp_this, jp_p_activity) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ActivityFractureUtilAPI5__m_isTouch_1__pO = (jp_this, jp_p_activity) => {
+and c_ActivityFractureUtilAPI5__m_isTouch_1__pO__xActivity = (jp_this, jp_p_activity) => {
   let this = ref(jp_this)
   let p_activity = ref(jp_p_activity)
   let l_activity = ref(0.0)
     l_activity := p_activity.contents
-    jm_isFeature_2__hOS(this.contents, l_activity.contents, c_ActivityFractureUtilAPI5__uget_FEATURE_TOUCHSCREEN(this.contents))
+    jm_isFeature_2__hOS__xActivity_String(this.contents, l_activity.contents, c_ActivityFractureUtilAPI5__uget_FEATURE_TOUCHSCREEN(this.contents))
 }
-and c_ActivityFractureUtilAPI5__m_isMultiTouch_1__pO = (jp_this, jp_p_activity) => {
+and c_ActivityFractureUtilAPI5__m_isMultiTouch_1__pO__xActivity = (jp_this, jp_p_activity) => {
   let this = ref(jp_this)
   let p_activity = ref(jp_p_activity)
   let l_activity = ref(0.0)
     l_activity := p_activity.contents
-    jm_isFeature_2__hOS(this.contents, l_activity.contents, c_ActivityFractureUtilAPI5__uget_FEATURE_TOUCHSCREEN_MULTITOUCH(this.contents))
+    jm_isFeature_2__hOS__xActivity_String(this.contents, l_activity.contents, c_ActivityFractureUtilAPI5__uget_FEATURE_TOUCHSCREEN_MULTITOUCH(this.contents))
 }
-and c_ActivityFractureUtilAPI5__m_isMultiTouchDistinct_1__pO = (jp_this, jp_p_activity) => {
+and c_ActivityFractureUtilAPI5__m_isMultiTouchDistinct_1__pO__xActivity = (jp_this, jp_p_activity) => {
   let this = ref(jp_this)
   let p_activity = ref(jp_p_activity)
   let l_activity = ref(0.0)
     l_activity := p_activity.contents
-    jm_isFeature_2__hOS(this.contents, l_activity.contents, c_ActivityFractureUtilAPI5__uget_FEATURE_TOUCHSCREEN_MULTITOUCH_DISTINCT(this.contents))
+    jm_isFeature_2__hOS__xActivity_String(this.contents, l_activity.contents, c_ActivityFractureUtilAPI5__uget_FEATURE_TOUCHSCREEN_MULTITOUCH_DISTINCT(this.contents))
 }
-and c_ActivityFractureUtilAPI5__m_isFeature_2__pOS = (jp_this, jp_p_activity, jp_p_property) => {
+and c_ActivityFractureUtilAPI5__m_isFeature_2__pOS__xActivity_String = (jp_this, jp_p_activity, jp_p_property) => {
   let this = ref(jp_this)
   let p_activity = ref(jp_p_activity)
   let p_property = ref(jp_p_property)

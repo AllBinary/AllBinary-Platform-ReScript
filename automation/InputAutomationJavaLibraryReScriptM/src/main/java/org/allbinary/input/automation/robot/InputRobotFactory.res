@@ -68,7 +68,7 @@ and c_InputRobotFactory__init_0 = (jp_this) => {
   let l_screens = ref(0.0)
   let l_inputRobotInterface = ref(0.0)
   let l_i = ref(0.0)
-  let jfirst_N70404 = ref(0.0)
+  let jfirst_N70473 = ref(0.0)
   let l_e = ref(0.0)
   try {
     ignore(c_Object__init_0(this.contents))
@@ -85,11 +85,11 @@ and c_InputRobotFactory__init_0 = (jp_this) => {
           }
           l_inputRobotInterface := 0.0
           l_i := 0.0
-          jfirst_N70404 := 1.0
-          if !((jfirst_N70404.contents != 0.0)) {
+          jfirst_N70473 := 1.0
+          if !((jfirst_N70473.contents != 0.0)) {
             l_i := ji((l_i.contents +. 1.0))
           }
-          jfirst_N70404 := 0.0
+          jfirst_N70473 := 0.0
           try {
             while !(!((l_i.contents < jr_alen(l_screens.contents)))) {
                 l_inputRobotInterface := c_InputRobot__new_1(jr_aget(l_screens.contents, l_i.contents))
@@ -100,14 +100,14 @@ and c_InputRobotFactory__init_0 = (jp_this) => {
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                ignore(jm_put_2__hSO(jm_get_0(this.contents), jm_getName_0(l_inputRobotInterface.contents), l_inputRobotInterface.contents))
+                ignore(jm_put_2__hSO__xString_InputRobotInterface(jm_get_0(this.contents), jm_getName_0(l_inputRobotInterface.contents), l_inputRobotInterface.contents))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-              if !((jfirst_N70404.contents != 0.0)) {
+              if !((jfirst_N70473.contents != 0.0)) {
                 l_i := ji((l_i.contents +. 1.0))
               }
-              jfirst_N70404 := 0.0
+              jfirst_N70473 := 0.0
             }
           } catch {
           | JBreak => ()
@@ -155,7 +155,7 @@ and c_InputRobotFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_InputRobotFactory__m_addListener_1__pO = (jp_this, jp_p_helpSetListenerInterface) => {
+and c_InputRobotFactory__m_addListener_1__pO__xHelpSetListener = (jp_this, jp_p_helpSetListenerInterface) => {
   let this = ref(jp_this)
   let p_helpSetListenerInterface = ref(jp_p_helpSetListenerInterface)
   let l_helpSetListenerInterface = ref(0.0)
@@ -163,7 +163,7 @@ and c_InputRobotFactory__m_addListener_1__pO = (jp_this, jp_p_helpSetListenerInt
     ignore(c_InputRobotFactory__uset_helpSetListenerInterface(this.contents, l_helpSetListenerInterface.contents))
     0.0
 }
-and c_InputRobotFactory__m_add_1__pO = (jp_this, jp_p_inputRobotInterface) => {
+and c_InputRobotFactory__m_add_1__pO__xInputRobotInterface = (jp_this, jp_p_inputRobotInterface) => {
   let this = ref(jp_this)
   let p_inputRobotInterface = ref(jp_p_inputRobotInterface)
   let l_inputRobotInterface = ref(0.0)
@@ -175,7 +175,7 @@ and c_InputRobotFactory__m_add_1__pO = (jp_this, jp_p_inputRobotInterface) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_put_2__hSO(jm_get_0(this.contents), jm_getName_0(l_inputRobotInterface.contents), l_inputRobotInterface.contents))
+    ignore(jm_put_2__hSO__xString_InputRobotInterface(jm_get_0(this.contents), jm_getName_0(l_inputRobotInterface.contents), l_inputRobotInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -185,12 +185,12 @@ and c_InputRobotFactory__m_add_1__pO = (jp_this, jp_p_inputRobotInterface) => {
     }
     if (c_InputRobotFactory__uget_helpSetListenerInterface(this.contents) != 0.0) {
       if (l_helpSet.contents != 0.0) {
-        if (jnot(c_JavaHelpSetNotifier__s_isNotified_1__hO(l_helpSet.contents)) != 0.0) {
+        if (jnot(c_JavaHelpSetNotifier__s_isNotified_1__hO__xHelpSet(l_helpSet.contents)) != 0.0) {
           l_helpSetEvent := c_HelpSetEvent__new_3(this.contents, l_helpSet.contents, c_HelpSetEvent__sget_HELPSET_ADDED())
           if (jexc.contents != 0.0) {
             throw(JReturn(0.0))
           }
-          ignore(jm_helpSetAdded_1__hO(c_InputRobotFactory__uget_helpSetListenerInterface(this.contents), l_helpSetEvent.contents))
+          ignore(jm_helpSetAdded_1__hO__xHelpSetEvent(c_InputRobotFactory__uget_helpSetListenerInterface(this.contents), l_helpSetEvent.contents))
           if (jexc.contents != 0.0) {
             throw(JReturn(0.0))
           }
@@ -218,7 +218,7 @@ and c_InputRobotFactory__m_loadLibraries_0 = (jp_this) => {
   let l_nameArray = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N71653 = ref(0.0)
+  let jfirst_N71722 = ref(0.0)
   let l_inputRobotInterface = ref(0.0)
   try {
     l_set := jm_keySet_0(jm_get_0(this.contents))
@@ -235,25 +235,25 @@ and c_InputRobotFactory__m_loadLibraries_0 = (jp_this) => {
     }
     l_size := jr_alen(l_nameArray.contents)
     l_index := 0.0
-    jfirst_N71653 := 1.0
-    if !((jfirst_N71653.contents != 0.0)) {
+    jfirst_N71722 := 1.0
+    if !((jfirst_N71722.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N71653 := 0.0
+    jfirst_N71722 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
-          l_inputRobotInterface := jm_get_1__hO(c_InputRobotFactory__s_getInstance_0(), jr_aget(l_nameArray.contents, l_index.contents))
+          l_inputRobotInterface := jm_get_1__hO__xString(c_InputRobotFactory__s_getInstance_0(), jr_aget(l_nameArray.contents, l_index.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(c_InputRobotFactory__s_loadLibrary_1__hO(l_inputRobotInterface.contents))
+          ignore(c_InputRobotFactory__s_loadLibrary_1__hO__xInputRobotInterface(l_inputRobotInterface.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N71653.contents != 0.0)) {
+        if !((jfirst_N71722.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N71653 := 0.0
+        jfirst_N71722 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -288,7 +288,7 @@ and c_InputRobotFactory__s_loadLibraries_1__pO = (jp_p_collection) => {
     }
     try {
       while (jm_hasNext_0(l_iterator.contents) != 0.0) {
-          ignore(c_InputRobotFactory__s_loadLibrary_1__hO(jm_next_0(l_iterator.contents)))
+          ignore(c_InputRobotFactory__s_loadLibrary_1__hO__xInputRobotInterface(jm_next_0(l_iterator.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -316,7 +316,7 @@ and c_InputRobotFactory__s_loadLibrary_1__pO = (jp_p_inputRobotInterface) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    if (c_InterfaceUtil__s_isImplemented_2__hUO(jr_str(jr_lit("jls_b0af598e180f6a69")), l_inputRobotInterface.contents) != 0.0) {
+    if (c_InterfaceUtil__s_isImplemented_2__hUO__xClass_InputRobotInterface(jr_str(jr_lit("jls_b0af598e180f6a69")), l_inputRobotInterface.contents) != 0.0) {
       ignore(jm_putF_3__hSSS(l_logUtil.contents, jr_concat(jr_str(jr_lit("jls_c614412c19b2e328")), jm_getName_0(l_inputRobotInterface.contents)), jr_str(jr_lit("jls_073b959a0fec9e08")), jr_str(jr_lit("jls_c40d29a7f15537eb"))))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
@@ -339,7 +339,7 @@ and c_InputRobotFactory__m_unloadLibraries_0 = (jp_this) => {
   let l_inputRobotArray = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N72668 = ref(0.0)
+  let jfirst_N72737 = ref(0.0)
   let l_securedNativeLibraryInterface = ref(0.0)
   try {
     ignore(jm_putF_3__hSOS(c_InputRobotFactory__uget_logUtil(this.contents), jr_str(jr_lit("jls_0cea98bed9b1839c")), this.contents, jr_str(jr_lit("jls_d00f5936ab556326"))))
@@ -357,18 +357,18 @@ and c_InputRobotFactory__m_unloadLibraries_0 = (jp_this) => {
     }
     l_size := jr_alen(l_inputRobotArray.contents)
     l_index := 0.0
-    jfirst_N72668 := 1.0
-    if !((jfirst_N72668.contents != 0.0)) {
+    jfirst_N72737 := 1.0
+    if !((jfirst_N72737.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N72668 := 0.0
+    jfirst_N72737 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
-          l_inputRobotInterface := jm_get_1__hO(this.contents, jr_aget(l_inputRobotArray.contents, l_index.contents))
+          l_inputRobotInterface := jm_get_1__hO__xString(this.contents, jr_aget(l_inputRobotArray.contents, l_index.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          if (c_InterfaceUtil__s_isImplemented_2__hUO(jr_str(jr_lit("jls_b0af598e180f6a69")), l_inputRobotInterface.contents) != 0.0) {
+          if (c_InterfaceUtil__s_isImplemented_2__hUO__xClass_InputRobotInterface(jr_str(jr_lit("jls_b0af598e180f6a69")), l_inputRobotInterface.contents) != 0.0) {
             ignore(jm_putF_3__hSOS(c_InputRobotFactory__uget_logUtil(this.contents), jr_concat(jr_str(jr_lit("jls_a60ab6c0c4c17d97")), jm_getName_0(l_inputRobotInterface.contents)), this.contents, jr_str(jr_lit("jls_d00f5936ab556326"))))
             if (jexc.contents != 0.0) {
               throw(JBreak)
@@ -379,10 +379,10 @@ and c_InputRobotFactory__m_unloadLibraries_0 = (jp_this) => {
               throw(JBreak)
             }
           }
-        if !((jfirst_N72668.contents != 0.0)) {
+        if !((jfirst_N72737.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N72668 := 0.0
+        jfirst_N72737 := 0.0
       }
     } catch {
     | JBreak => ()

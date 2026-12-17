@@ -237,7 +237,7 @@ and c_ThemeValidation__init_b_2 = (jp_this, jp_p_storeThemeCategoryInterface, jp
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_ThemeValidation__uset_themeName(this.contents, c_DomNodeHelper__s_getTextNodeValue_1__hO(l_valueNode.contents)))
+    ignore(c_ThemeValidation__uset_themeName(this.contents, c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_valueNode.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -249,7 +249,7 @@ and c_ThemeValidation__init_b_2 = (jp_this, jp_p_storeThemeCategoryInterface, jp
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_ThemeValidation__uset_themePreviewImageName(this.contents, c_DomNodeHelper__s_getTextNodeValue_1__hO(l_previewImageNameValueNode.contents)))
+    ignore(c_ThemeValidation__uset_themePreviewImageName(this.contents, c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_previewImageNameValueNode.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -257,7 +257,7 @@ and c_ThemeValidation__init_b_2 = (jp_this, jp_p_storeThemeCategoryInterface, jp
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_init_1__hO(this.contents, l_storeThemeCategoryInterface.contents))
+    ignore(jm_init_1__hO__xStoreThemeCategoryInterface(this.contents, l_storeThemeCategoryInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -292,7 +292,7 @@ and c_ThemeValidation__m_init_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_categoryLoaderInterface := c_CategoryLoaderFactory__s_getInstance_1__hO(l_categoryFactoryInterface.contents)
+    l_categoryLoaderInterface := c_CategoryLoaderFactory__s_getInstance_1__hO__xCategoryFactoryInterface(l_categoryFactoryInterface.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -300,7 +300,7 @@ and c_ThemeValidation__m_init_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_init_1__hO(this.contents, l_rootStoreThemeCategoryInterface.contents))
+    ignore(jm_init_1__hO__xStoreThemeCategoryInterface(this.contents, l_rootStoreThemeCategoryInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -309,7 +309,7 @@ and c_ThemeValidation__m_init_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ThemeValidation__m_init_1__pO = (jp_this, jp_p_storeThemeCategoryInterface) => {
+and c_ThemeValidation__m_init_1__pO__xStoreThemeCategoryInterface = (jp_this, jp_p_storeThemeCategoryInterface) => {
   let this = ref(jp_this)
   let p_storeThemeCategoryInterface = ref(jp_p_storeThemeCategoryInterface)
   let l_storeThemeCategoryInterface = ref(0.0)
@@ -363,7 +363,7 @@ and c_ThemeValidation__m_getCssStyleValidation_0 = (jp_this) => {
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      l_document := c_DomDocumentHelper__s_create_1__hU(jm_get_1__hO(l_cryptFileReader.contents, l_cssStyleFileAbPath.contents))
+      l_document := c_DomDocumentHelper__s_create_1__hU(jm_get_1__hO__xAbPath(l_cryptFileReader.contents, l_cssStyleFileAbPath.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -475,7 +475,7 @@ and c_ThemeValidation__m_toValidationInfoDoc_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_ThemeValidation__m_toValidationInfoNode_1__pO = (jp_this, jp_p_document) => {
+and c_ThemeValidation__m_toValidationInfoNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -549,7 +549,7 @@ and c_ThemeValidation__m_toHashMap_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ThemeValidation__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_ThemeValidation__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -565,7 +565,7 @@ and c_ThemeValidation__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hU(l_node.contents, jm_toXmlNode_1__hO(l_domNodeInterface.contents, l_document.contents)))
+    ignore(jm_appendChild_1__hU(l_node.contents, jm_toXmlNode_1__hO__xDocument(l_domNodeInterface.contents, l_document.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

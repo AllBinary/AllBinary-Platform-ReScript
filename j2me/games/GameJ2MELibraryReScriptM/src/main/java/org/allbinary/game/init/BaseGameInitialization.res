@@ -106,7 +106,7 @@ and c_BaseGameInitialization__m_initKey_1__pI = (jp_this, jp_p_portion) => {
     l_portion := p_portion.contents
     0.0
 }
-and c_BaseGameInitialization__m_initKeyMapping_2__pOI = (jp_this, jp_p_abeClientInformation, jp_p_portion) => {
+and c_BaseGameInitialization__m_initKeyMapping_2__pOI__xAbeClientInformationInterface_int = (jp_this, jp_p_abeClientInformation, jp_p_portion) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let p_portion = ref(jp_p_portion)
@@ -116,7 +116,7 @@ and c_BaseGameInitialization__m_initKeyMapping_2__pOI = (jp_this, jp_p_abeClient
     l_abeClientInformation := p_abeClientInformation.contents
     l_portion := p_portion.contents
     if (jm_isChangedFeature_1__hU(c_ChangedGameFeatureListener__s_getInstance_0(), jgetf_INPUT_MAPPING(c_InputFeatureFactory__s_getInstance_0())) != 0.0) {
-      ignore(jm_init_1__hO(jm_getPersistentInputMappingInstance_0(c_PlatformInputMappingFactory__s_getInstance_0()), l_abeClientInformation.contents))
+      ignore(jm_init_1__hO__xAbeClientInformationInterface(jm_getPersistentInputMappingInstance_0(c_PlatformInputMappingFactory__s_getInstance_0()), l_abeClientInformation.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -134,7 +134,7 @@ and c_BaseGameInitialization__m_initKeyMapping_2__pOI = (jp_this, jp_p_abeClient
   | JReturn(jrv) => jrv
   }
 }
-and c_BaseGameInitialization__m_init_3__pOOI = (jp_this, jp_p_abeClientInformation, jp_p_commandListener, jp_p_level) => {
+and c_BaseGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_CommandListener_int = (jp_this, jp_p_abeClientInformation, jp_p_commandListener, jp_p_level) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let p_commandListener = ref(jp_p_commandListener)
@@ -166,7 +166,7 @@ and c_BaseGameInitialization__m_init_3__pOOI = (jp_this, jp_p_abeClientInformati
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_initKeyMapping_2__hOI(this.contents, l_abeClientInformation.contents, jm_getPortion_0(this.contents)))
+      ignore(jm_initKeyMapping_2__hOI__xAbeClientInformationInterface_int(this.contents, l_abeClientInformation.contents, jm_getPortion_0(this.contents)))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }

@@ -74,14 +74,14 @@ and c_LayerBounds__m_getRectangleP_0 = (jp_this) => {
   let this = ref(jp_this)
     c_LayerBounds__uget_rectangle(this.contents)
 }
-and c_LayerBounds__m_visit_1__pO = (jp_this, jp_p_boundsVisitorInterface) => {
+and c_LayerBounds__m_visit_1__pO__xBoundsVisitorInterface = (jp_this, jp_p_boundsVisitorInterface) => {
   let this = ref(jp_this)
   let p_boundsVisitorInterface = ref(jp_p_boundsVisitorInterface)
   let l_boundsVisitorInterface = ref(0.0)
     l_boundsVisitorInterface := p_boundsVisitorInterface.contents
     0.0
 }
-and c_LayerBounds__m_onEvent_1__pO = (jp_this, jp_p_eventObject) => {
+and c_LayerBounds__m_onEvent_1__pO__xAllBinaryEventObject = (jp_this, jp_p_eventObject) => {
   let this = ref(jp_this)
   let p_eventObject = ref(jp_p_eventObject)
   let l_eventObject = ref(0.0)
@@ -96,7 +96,7 @@ and c_LayerBounds__m_onEvent_1__pO = (jp_this, jp_p_eventObject) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_LayerBounds__m_onBoundsChangeEvent_1__pO = (jp_this, jp_p_boundsChangeEvent) => {
+and c_LayerBounds__m_onBoundsChangeEvent_1__pO__xBoundsChangeEvent = (jp_this, jp_p_boundsChangeEvent) => {
   let this = ref(jp_this)
   let p_boundsChangeEvent = ref(jp_p_boundsChangeEvent)
   let l_boundsChangeEvent = ref(0.0)

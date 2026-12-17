@@ -55,7 +55,7 @@ and c_NumberLayersSequenceAIFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_NumberLayersSequenceAIFactory__m_getInstance_4__pIAOO = (jp_this, jp_p_numberOfEnemiesLeft, jp_p_artificialIntelligenceInterface, jp_p_ownerLayerInterface, jp_p_gameInput) => {
+and c_NumberLayersSequenceAIFactory__m_getInstance_4__pIAOO__xint_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput = (jp_this, jp_p_numberOfEnemiesLeft, jp_p_artificialIntelligenceInterface, jp_p_ownerLayerInterface, jp_p_gameInput) => {
   let this = ref(jp_this)
   let p_numberOfEnemiesLeft = ref(jp_p_numberOfEnemiesLeft)
   let p_artificialIntelligenceInterface = ref(jp_p_artificialIntelligenceInterface)

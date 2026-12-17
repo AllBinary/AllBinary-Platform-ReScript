@@ -202,7 +202,7 @@ and c_LinesGraphicItem__init_1 = (jp_this, jp_p_linesNode) => {
   let l_lineNodes = ref(0.0)
   let l_numberOfLines = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N77546 = ref(0.0)
+  let jfirst_N78886 = ref(0.0)
   let l_lineNode = ref(0.0)
   let l_pointNodes = ref(0.0)
   let l_pointOneNode = ref(0.0)
@@ -232,11 +232,11 @@ and c_LinesGraphicItem__init_1 = (jp_this, jp_p_linesNode) => {
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N77546 := 1.0
-    if !((jfirst_N77546.contents != 0.0)) {
+    jfirst_N78886 := 1.0
+    if !((jfirst_N78886.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N77546 := 0.0
+    jfirst_N78886 := 0.0
     try {
       while !(!((l_index.contents < l_numberOfLines.contents))) {
           l_lineNode := jm_get_1__hI(l_lineNodes.contents, l_index.contents)
@@ -247,7 +247,7 @@ and c_LinesGraphicItem__init_1 = (jp_this, jp_p_linesNode) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_pointOneNode := jm_searchNodeList_2__hSO(c_DomHelper__s_getInstance_0(), jgetf_POINTONE(c_PointsDomUtil__s_getInstance_0()), l_pointNodes.contents)
+          l_pointOneNode := jm_searchNodeList_2__hSO__xString_BasicArrayList(c_DomHelper__s_getInstance_0(), jgetf_POINTONE(c_PointsDomUtil__s_getInstance_0()), l_pointNodes.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -256,7 +256,7 @@ and c_LinesGraphicItem__init_1 = (jp_this, jp_p_linesNode) => {
             throw(JBreak)
           }
           if (l_index.contents == ji((l_numberOfLines.contents -. 1.0))) {
-            l_pointTwoNode := jm_searchNodeList_2__hSO(c_DomHelper__s_getInstance_0(), jgetf_POINTTWO(c_PointsDomUtil__s_getInstance_0()), l_pointNodes.contents)
+            l_pointTwoNode := jm_searchNodeList_2__hSO__xString_BasicArrayList(c_DomHelper__s_getInstance_0(), jgetf_POINTTWO(c_PointsDomUtil__s_getInstance_0()), l_pointNodes.contents)
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -265,10 +265,10 @@ and c_LinesGraphicItem__init_1 = (jp_this, jp_p_linesNode) => {
               throw(JBreak)
             }
           }
-        if !((jfirst_N77546.contents != 0.0)) {
+        if !((jfirst_N78886.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N77546 := 0.0
+        jfirst_N78886 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -433,7 +433,7 @@ and c_LinesGraphicItem__s_getStaticName_0 = () => {
     ignore(c_LinesGraphicItem__clinit())
     c_LinesGraphicItem__sget_NAME()
 }
-and c_LinesGraphicItem__m_addPoint_1__pO = (jp_this, jp_p_pointNodes) => {
+and c_LinesGraphicItem__m_addPoint_1__pO__xNodeList = (jp_this, jp_p_pointNodes) => {
   let this = ref(jp_this)
   let p_pointNodes = ref(jp_p_pointNodes)
   let l_pointNodes = ref(0.0)
@@ -447,11 +447,11 @@ and c_LinesGraphicItem__m_addPoint_1__pO = (jp_this, jp_p_pointNodes) => {
   let l_point = ref(0.0)
   try {
     l_pointNodes := p_pointNodes.contents
-    l_list := jm_getWithoutTextNodes_1__hO(c_DomHelper__s_getInstance_0(), l_pointNodes.contents)
+    l_list := jm_getWithoutTextNodes_1__hO__xNodeList(c_DomHelper__s_getInstance_0(), l_pointNodes.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_xNode := jm_searchNodeList_2__hSO(c_DomHelper__s_getInstance_0(), jgetf_X(c_PositionStrings__s_getInstance_0()), l_list.contents)
+    l_xNode := jm_searchNodeList_2__hSO__xString_BasicArrayList(c_DomHelper__s_getInstance_0(), jgetf_X(c_PositionStrings__s_getInstance_0()), l_list.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -463,7 +463,7 @@ and c_LinesGraphicItem__m_addPoint_1__pO = (jp_this, jp_p_pointNodes) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_yNode := jm_searchNodeList_2__hSO(c_DomHelper__s_getInstance_0(), jgetf_Y(c_PositionStrings__s_getInstance_0()), l_list.contents)
+    l_yNode := jm_searchNodeList_2__hSO__xString_BasicArrayList(c_DomHelper__s_getInstance_0(), jgetf_Y(c_PositionStrings__s_getInstance_0()), l_list.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -479,7 +479,7 @@ and c_LinesGraphicItem__m_addPoint_1__pO = (jp_this, jp_p_pointNodes) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addPoint_1__hO(this.contents, l_point.contents))
+    ignore(jm_addPoint_1__hO__xGPoint(this.contents, l_point.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -488,13 +488,13 @@ and c_LinesGraphicItem__m_addPoint_1__pO = (jp_this, jp_p_pointNodes) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_LinesGraphicItem__m_addPoint_1__pO = (jp_this, jp_p_point) => {
+and c_LinesGraphicItem__m_addPoint_1__pO__xGPoint = (jp_this, jp_p_point) => {
   let this = ref(jp_this)
   let p_point = ref(jp_p_point)
   let l_point = ref(0.0)
   try {
     l_point := p_point.contents
-    ignore(jm_add_1__hO(jm_getPoints_0(c_LinesGraphicItem__uget_points(this.contents)), l_point.contents))
+    ignore(jm_add_1__hO__xGPoint(jm_getPoints_0(c_LinesGraphicItem__uget_points(this.contents)), l_point.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -502,11 +502,11 @@ and c_LinesGraphicItem__m_addPoint_1__pO = (jp_this, jp_p_point) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_add_1__hO(c_LinesGraphicItem__uget_pointTreeNodeVector(this.contents), c_DefaultMutableTreeNode__new_1(jm_toString_0(l_point.contents))))
+    ignore(jm_add_1__hO__xDefaultMutableTreeNode(c_LinesGraphicItem__uget_pointTreeNodeVector(this.contents), c_DefaultMutableTreeNode__new_1(jm_toString_0(l_point.contents))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_add_1__hO(c_LinesGraphicItem__uget_treeNode(this.contents), jm_get_1__hI(c_LinesGraphicItem__uget_pointTreeNodeVector(this.contents), ji((jm_size_0(c_LinesGraphicItem__uget_pointTreeNodeVector(this.contents)) -. 1.0)))))
+    ignore(jm_add_1__hO__xDefaultMutableTreeNode(c_LinesGraphicItem__uget_treeNode(this.contents), jm_get_1__hI(c_LinesGraphicItem__uget_pointTreeNodeVector(this.contents), ji((jm_size_0(c_LinesGraphicItem__uget_pointTreeNodeVector(this.contents)) -. 1.0)))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -536,7 +536,7 @@ and c_LinesGraphicItem__m_removePoint_0 = (jp_this) => {
         throw(JReturn(0.0))
       }
       if (l_index.contents > 0.0) {
-        ignore(jm_remove_1__hO(c_LinesGraphicItem__uget_treeNode(this.contents), jm_get_1__hI(c_LinesGraphicItem__uget_pointTreeNodeVector(this.contents), l_index.contents)))
+        ignore(jm_remove_1__hO__xDefaultMutableTreeNode(c_LinesGraphicItem__uget_treeNode(this.contents), jm_get_1__hI(c_LinesGraphicItem__uget_pointTreeNodeVector(this.contents), l_index.contents)))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
@@ -565,13 +565,13 @@ and c_LinesGraphicItem__m_activate_0 = (jp_this) => {
     ignore(c_LinesGraphicItem__uset_active(this.contents, 1.0))
     0.0
 }
-and c_LinesGraphicItem__m_duplicatePoints_1__pO = (jp_this, jp_p_list) => {
+and c_LinesGraphicItem__m_duplicatePoints_1__pO__xBasicArrayList = (jp_this, jp_p_list) => {
   let this = ref(jp_this)
   let p_list = ref(jp_p_list)
   let l_list = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N80879 = ref(0.0)
+  let jfirst_N82219 = ref(0.0)
   let l_point = ref(0.0)
   try {
     l_list := p_list.contents
@@ -580,11 +580,11 @@ and c_LinesGraphicItem__m_duplicatePoints_1__pO = (jp_this, jp_p_list) => {
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N80879 := 1.0
-    if !((jfirst_N80879.contents != 0.0)) {
+    jfirst_N82219 := 1.0
+    if !((jfirst_N82219.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N80879 := 0.0
+    jfirst_N82219 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_point := jm_get_1__hI(l_list.contents, l_index.contents)
@@ -596,19 +596,19 @@ and c_LinesGraphicItem__m_duplicatePoints_1__pO = (jp_this, jp_p_list) => {
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_add_1__hO(c_LinesGraphicItem__uget_pointTreeNodeVector(this.contents), c_DefaultMutableTreeNode__new_1(jm_toString_0(l_point.contents))))
+            ignore(jm_add_1__hO__xDefaultMutableTreeNode(c_LinesGraphicItem__uget_pointTreeNodeVector(this.contents), c_DefaultMutableTreeNode__new_1(jm_toString_0(l_point.contents))))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_add_1__hO(c_LinesGraphicItem__uget_treeNode(this.contents), jm_get_1__hI(c_LinesGraphicItem__uget_pointTreeNodeVector(this.contents), ji((jm_size_0(c_LinesGraphicItem__uget_pointTreeNodeVector(this.contents)) -. 1.0)))))
+            ignore(jm_add_1__hO__xDefaultMutableTreeNode(c_LinesGraphicItem__uget_treeNode(this.contents), jm_get_1__hI(c_LinesGraphicItem__uget_pointTreeNodeVector(this.contents), ji((jm_size_0(c_LinesGraphicItem__uget_pointTreeNodeVector(this.contents)) -. 1.0)))))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
           }
-        if !((jfirst_N80879.contents != 0.0)) {
+        if !((jfirst_N82219.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N80879 := 0.0
+        jfirst_N82219 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -646,7 +646,7 @@ and c_LinesGraphicItem__m_getAngle_0 = (jp_this) => {
   let this = ref(jp_this)
     c_Math__s_toDegrees_1(c_LinesGraphicItem__uget_theta(this.contents))
 }
-and c_LinesGraphicItem__m_setFulcrumPoint_1__pO = (jp_this, jp_p_point) => {
+and c_LinesGraphicItem__m_setFulcrumPoint_1__pO__xGPoint = (jp_this, jp_p_point) => {
   let this = ref(jp_this)
   let p_point = ref(jp_p_point)
   let l_point = ref(0.0)
@@ -654,7 +654,7 @@ and c_LinesGraphicItem__m_setFulcrumPoint_1__pO = (jp_this, jp_p_point) => {
     ignore(c_LinesGraphicItem__uset_fulcrumPoint(this.contents, l_point.contents))
     0.0
 }
-and c_LinesGraphicItem__m_paint_5__pOOOII = (jp_this, jp_p_g, jp_p_canvasAngle, jp_p_dimension, jp_p_x, jp_p_y) => {
+and c_LinesGraphicItem__m_paint_5__pOOOII__xGraphics_Double_IntegerDimension_int_int = (jp_this, jp_p_g, jp_p_canvasAngle, jp_p_dimension, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_g = ref(jp_p_g)
   let p_canvasAngle = ref(jp_p_canvasAngle)
@@ -671,7 +671,7 @@ and c_LinesGraphicItem__m_paint_5__pOOOII = (jp_this, jp_p_g, jp_p_canvasAngle, 
   let l_size = ref(0.0)
   let l_firstPoint = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N82275 = ref(0.0)
+  let jfirst_N83615 = ref(0.0)
   let l_secondPoint = ref(0.0)
   let l_e = ref(0.0)
   try {
@@ -684,7 +684,7 @@ and c_LinesGraphicItem__m_paint_5__pOOOII = (jp_this, jp_p_g, jp_p_canvasAngle, 
     ignore(jm_setColor_1__hO(l_graphics.contents, c_LinesGraphicItem__u_getColor_0(this.contents)))
     try {
       while !((jexc.contents != 0.0)) {
-          ignore(jm_setStroke_1__hO(l_graphics.contents, c_BasicStroke__new_1(l_x.contents)))
+          ignore(jm_setStroke_1__hO__xBasicStroke(l_graphics.contents, c_BasicStroke__new_1(l_x.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -716,11 +716,11 @@ and c_LinesGraphicItem__m_paint_5__pOOOII = (jp_this, jp_p_g, jp_p_canvasAngle, 
             }
           }
           l_index := 1.0
-          jfirst_N82275 := 1.0
-          if !((jfirst_N82275.contents != 0.0)) {
+          jfirst_N83615 := 1.0
+          if !((jfirst_N83615.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N82275 := 0.0
+          jfirst_N83615 := 0.0
           try {
             while !(!((l_index.contents < l_size.contents))) {
                 l_secondPoint := jm_get_1__hI(l_tempPointVector.contents, l_index.contents)
@@ -732,10 +732,10 @@ and c_LinesGraphicItem__m_paint_5__pOOOII = (jp_this, jp_p_g, jp_p_canvasAngle, 
                   throw(JBreak)
                 }
                 l_firstPoint := l_secondPoint.contents
-              if !((jfirst_N82275.contents != 0.0)) {
+              if !((jfirst_N83615.contents != 0.0)) {
                 l_index := ji((l_index.contents +. 1.0))
               }
-              jfirst_N82275 := 0.0
+              jfirst_N83615 := 0.0
             }
           } catch {
           | JBreak => ()
@@ -766,7 +766,7 @@ and c_LinesGraphicItem__m_paint_5__pOOOII = (jp_this, jp_p_g, jp_p_canvasAngle, 
   | JReturn(jrv) => jrv
   }
 }
-and c_LinesGraphicItem__m_toDom_1__pO = (jp_this, jp_p_canvasDom) => {
+and c_LinesGraphicItem__m_toDom_1__pO__xCanvasDom = (jp_this, jp_p_canvasDom) => {
   let this = ref(jp_this)
   let p_canvasDom = ref(jp_p_canvasDom)
   let l_canvasDom = ref(0.0)
@@ -781,7 +781,7 @@ and c_LinesGraphicItem__m_getPointsInterface_0 = (jp_this) => {
   let this = ref(jp_this)
     c_LinesGraphicItem__uget_points(this.contents)
 }
-and c_LinesGraphicItem__m_setPointsInterface_1__pO = (jp_this, jp_p_points) => {
+and c_LinesGraphicItem__m_setPointsInterface_1__pO__xPoints = (jp_this, jp_p_points) => {
   let this = ref(jp_this)
   let p_points = ref(jp_p_points)
   let l_points = ref(0.0)
@@ -793,7 +793,7 @@ and c_LinesGraphicItem__m_getColor_0 = (jp_this) => {
   let this = ref(jp_this)
     c_LinesGraphicItem__uget_color(this.contents)
 }
-and c_LinesGraphicItem__m_setColor_1__pO = (jp_this, jp_p_color) => {
+and c_LinesGraphicItem__m_setColor_1__pO__xColor = (jp_this, jp_p_color) => {
   let this = ref(jp_this)
   let p_color = ref(jp_p_color)
   let l_color = ref(0.0)
@@ -801,7 +801,7 @@ and c_LinesGraphicItem__m_setColor_1__pO = (jp_this, jp_p_color) => {
     ignore(c_LinesGraphicItem__uset_color(this.contents, l_color.contents))
     0.0
 }
-and c_LinesGraphicItem__m_mouseClicked_3__pOII = (jp_this, jp_p_mouseEvent, jp_p_x, jp_p_y) => {
+and c_LinesGraphicItem__m_mouseClicked_3__pOII__xMouseEvent_int_int = (jp_this, jp_p_mouseEvent, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_mouseEvent = ref(jp_p_mouseEvent)
   let p_x = ref(jp_p_x)
@@ -828,7 +828,7 @@ and c_LinesGraphicItem__m_mouseClicked_3__pOII = (jp_this, jp_p_mouseEvent, jp_p
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_addPoint_1__hO(this.contents, l_point.contents))
+            ignore(jm_addPoint_1__hO__xGPoint(this.contents, l_point.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -865,34 +865,21 @@ and c_LinesGraphicItem__m_mouseClicked_3__pOII = (jp_this, jp_p_mouseEvent, jp_p
   | JReturn(jrv) => jrv
   }
 }
-and c_LinesGraphicItem__m_mouseEntered_1__pO = (jp_this, jp_p_mouseEvent) => {
+and c_LinesGraphicItem__m_mouseEntered_1__pO__xMouseEvent = (jp_this, jp_p_mouseEvent) => {
   let this = ref(jp_this)
   let p_mouseEvent = ref(jp_p_mouseEvent)
   let l_mouseEvent = ref(0.0)
     l_mouseEvent := p_mouseEvent.contents
     0.0
 }
-and c_LinesGraphicItem__m_mouseExited_1__pO = (jp_this, jp_p_mouseEvent) => {
+and c_LinesGraphicItem__m_mouseExited_1__pO__xMouseEvent = (jp_this, jp_p_mouseEvent) => {
   let this = ref(jp_this)
   let p_mouseEvent = ref(jp_p_mouseEvent)
   let l_mouseEvent = ref(0.0)
     l_mouseEvent := p_mouseEvent.contents
     0.0
 }
-and c_LinesGraphicItem__m_mousePressed_3__pOII = (jp_this, jp_p_mouseEvent, jp_p_xPixelsPerCell, jp_p_yPixelsPerCell) => {
-  let this = ref(jp_this)
-  let p_mouseEvent = ref(jp_p_mouseEvent)
-  let p_xPixelsPerCell = ref(jp_p_xPixelsPerCell)
-  let p_yPixelsPerCell = ref(jp_p_yPixelsPerCell)
-  let l_mouseEvent = ref(0.0)
-  let l_xPixelsPerCell = ref(0.0)
-  let l_yPixelsPerCell = ref(0.0)
-    l_mouseEvent := p_mouseEvent.contents
-    l_xPixelsPerCell := p_xPixelsPerCell.contents
-    l_yPixelsPerCell := p_yPixelsPerCell.contents
-    0.0
-}
-and c_LinesGraphicItem__m_mouseReleased_3__pOII = (jp_this, jp_p_mouseEvent, jp_p_xPixelsPerCell, jp_p_yPixelsPerCell) => {
+and c_LinesGraphicItem__m_mousePressed_3__pOII__xMouseEvent_int_int = (jp_this, jp_p_mouseEvent, jp_p_xPixelsPerCell, jp_p_yPixelsPerCell) => {
   let this = ref(jp_this)
   let p_mouseEvent = ref(jp_p_mouseEvent)
   let p_xPixelsPerCell = ref(jp_p_xPixelsPerCell)
@@ -905,7 +892,7 @@ and c_LinesGraphicItem__m_mouseReleased_3__pOII = (jp_this, jp_p_mouseEvent, jp_
     l_yPixelsPerCell := p_yPixelsPerCell.contents
     0.0
 }
-and c_LinesGraphicItem__m_mouseDragged_3__pOII = (jp_this, jp_p_mouseEvent, jp_p_xPixelsPerCell, jp_p_yPixelsPerCell) => {
+and c_LinesGraphicItem__m_mouseReleased_3__pOII__xMouseEvent_int_int = (jp_this, jp_p_mouseEvent, jp_p_xPixelsPerCell, jp_p_yPixelsPerCell) => {
   let this = ref(jp_this)
   let p_mouseEvent = ref(jp_p_mouseEvent)
   let p_xPixelsPerCell = ref(jp_p_xPixelsPerCell)
@@ -918,7 +905,20 @@ and c_LinesGraphicItem__m_mouseDragged_3__pOII = (jp_this, jp_p_mouseEvent, jp_p
     l_yPixelsPerCell := p_yPixelsPerCell.contents
     0.0
 }
-and c_LinesGraphicItem__m_mouseMoved_3__pOII = (jp_this, jp_p_mouseEvent, jp_p_x, jp_p_y) => {
+and c_LinesGraphicItem__m_mouseDragged_3__pOII__xMouseEvent_int_int = (jp_this, jp_p_mouseEvent, jp_p_xPixelsPerCell, jp_p_yPixelsPerCell) => {
+  let this = ref(jp_this)
+  let p_mouseEvent = ref(jp_p_mouseEvent)
+  let p_xPixelsPerCell = ref(jp_p_xPixelsPerCell)
+  let p_yPixelsPerCell = ref(jp_p_yPixelsPerCell)
+  let l_mouseEvent = ref(0.0)
+  let l_xPixelsPerCell = ref(0.0)
+  let l_yPixelsPerCell = ref(0.0)
+    l_mouseEvent := p_mouseEvent.contents
+    l_xPixelsPerCell := p_xPixelsPerCell.contents
+    l_yPixelsPerCell := p_yPixelsPerCell.contents
+    0.0
+}
+and c_LinesGraphicItem__m_mouseMoved_3__pOII__xMouseEvent_int_int = (jp_this, jp_p_mouseEvent, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_mouseEvent = ref(jp_p_mouseEvent)
   let p_x = ref(jp_p_x)
@@ -963,7 +963,7 @@ and c_LinesGraphicItem__m_mouseMoved_3__pOII = (jp_this, jp_p_mouseEvent, jp_p_x
   | JReturn(jrv) => jrv
   }
 }
-and c_LinesGraphicItem__m_keyPressed_1__pO = (jp_this, jp_p_keyEvent) => {
+and c_LinesGraphicItem__m_keyPressed_1__pO__xAwtKeyEvent = (jp_this, jp_p_keyEvent) => {
   let this = ref(jp_this)
   let p_keyEvent = ref(jp_p_keyEvent)
   let l_keyEvent = ref(0.0)
@@ -1026,14 +1026,14 @@ and c_LinesGraphicItem__m_keyPressed_1__pO = (jp_this, jp_p_keyEvent) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_LinesGraphicItem__m_keyReleased_1__pO = (jp_this, jp_p_keyEvent) => {
+and c_LinesGraphicItem__m_keyReleased_1__pO__xAwtKeyEvent = (jp_this, jp_p_keyEvent) => {
   let this = ref(jp_this)
   let p_keyEvent = ref(jp_p_keyEvent)
   let l_keyEvent = ref(0.0)
     l_keyEvent := p_keyEvent.contents
     0.0
 }
-and c_LinesGraphicItem__m_keyTyped_1__pO = (jp_this, jp_p_keyEvent) => {
+and c_LinesGraphicItem__m_keyTyped_1__pO__xAwtKeyEvent = (jp_this, jp_p_keyEvent) => {
   let this = ref(jp_this)
   let p_keyEvent = ref(jp_p_keyEvent)
   let l_keyEvent = ref(0.0)

@@ -283,7 +283,7 @@ and c_StoreFront__init_b_1 = (jp_this, jp_p_hashMap) => {
       throw(JReturn(0.0))
     }
     ignore(c_StoreFront__initFields(this.contents))
-    ignore(jm_getFormData_1__hO(this.contents, l_hashMap.contents))
+    ignore(jm_getFormData_1__hO__xHashMap(this.contents, l_hashMap.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -296,7 +296,7 @@ and c_StoreFront__init_b_1 = (jp_this, jp_p_hashMap) => {
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_setContextConfigurationInterface_1__hU(this.contents, jm_getInstance_1__hO(c_ContextConfigurationInterfaceFactory__s_getInstance_0(), l_document.contents)))
+      ignore(jm_setContextConfigurationInterface_1__hU(this.contents, jm_getInstance_1__hO__xDocument(c_ContextConfigurationInterfaceFactory__s_getInstance_0(), l_document.contents)))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -332,7 +332,7 @@ and c_StoreFront__m_isColumn_1__pS = (jp_this, jp_p_columnName) => {
       0.0
     }
 }
-and c_StoreFront__m_createPath_2__pSO = (jp_this, jp_p_key, jp_p_hashMap) => {
+and c_StoreFront__m_createPath_2__pSO__xString_HashMap = (jp_this, jp_p_key, jp_p_hashMap) => {
   let this = ref(jp_this)
   let p_key = ref(jp_p_key)
   let p_hashMap = ref(jp_p_hashMap)
@@ -340,9 +340,9 @@ and c_StoreFront__m_createPath_2__pSO = (jp_this, jp_p_key, jp_p_hashMap) => {
   let l_hashMap = ref(0.0)
     l_key := p_key.contents
     l_hashMap := p_hashMap.contents
-    c_AbPath__new_2(jm_create_3__hSSO(this.contents, c_StoreFront__uget_EMPTY_STRING(this.contents), l_key.contents, l_hashMap.contents), jgetf_EMPTY_STRING(c_StringUtil__s_getInstance_0()))
+    c_AbPath__new_2(jm_create_3__hSSO__xString_String_HashMap(this.contents, c_StoreFront__uget_EMPTY_STRING(this.contents), l_key.contents, l_hashMap.contents), jgetf_EMPTY_STRING(c_StringUtil__s_getInstance_0()))
 }
-and c_StoreFront__m_createPath_3__pSSO = (jp_this, jp_p_append, jp_p_key, jp_p_hashMap) => {
+and c_StoreFront__m_createPath_3__pSSO__xString_String_HashMap = (jp_this, jp_p_append, jp_p_key, jp_p_hashMap) => {
   let this = ref(jp_this)
   let p_append = ref(jp_p_append)
   let p_key = ref(jp_p_key)
@@ -353,9 +353,9 @@ and c_StoreFront__m_createPath_3__pSSO = (jp_this, jp_p_append, jp_p_key, jp_p_h
     l_append := p_append.contents
     l_key := p_key.contents
     l_hashMap := p_hashMap.contents
-    c_AbPath__new_2(jm_create_3__hSSO(this.contents, l_append.contents, l_key.contents, l_hashMap.contents), jgetf_EMPTY_STRING(c_StringUtil__s_getInstance_0()))
+    c_AbPath__new_2(jm_create_3__hSSO__xString_String_HashMap(this.contents, l_append.contents, l_key.contents, l_hashMap.contents), jgetf_EMPTY_STRING(c_StringUtil__s_getInstance_0()))
 }
-and c_StoreFront__m_get_2__pSO = (jp_this, jp_p_key, jp_p_hashMap) => {
+and c_StoreFront__m_get_2__pSO__xString_HashMap = (jp_this, jp_p_key, jp_p_hashMap) => {
   let this = ref(jp_this)
   let p_key = ref(jp_p_key)
   let p_hashMap = ref(jp_p_hashMap)
@@ -363,9 +363,9 @@ and c_StoreFront__m_get_2__pSO = (jp_this, jp_p_key, jp_p_hashMap) => {
   let l_hashMap = ref(0.0)
     l_key := p_key.contents
     l_hashMap := p_hashMap.contents
-    jm_create_3__hSSO(this.contents, c_StoreFront__uget_EMPTY_STRING(this.contents), l_key.contents, l_hashMap.contents)
+    jm_create_3__hSSO__xString_String_HashMap(this.contents, c_StoreFront__uget_EMPTY_STRING(this.contents), l_key.contents, l_hashMap.contents)
 }
-and c_StoreFront__m_create_3__pSSO = (jp_this, jp_p_append, jp_p_key, jp_p_hashMap) => {
+and c_StoreFront__m_create_3__pSSO__xString_String_HashMap = (jp_this, jp_p_append, jp_p_key, jp_p_hashMap) => {
   let this = ref(jp_this)
   let p_append = ref(jp_p_append)
   let p_key = ref(jp_p_key)
@@ -395,7 +395,7 @@ and c_StoreFront__m_create_3__pSSO = (jp_this, jp_p_append, jp_p_key, jp_p_hashM
   | JReturn(jrv) => jrv
   }
 }
-and c_StoreFront__m_getFormData_1__pO = (jp_this, jp_p_storeHashMap) => {
+and c_StoreFront__m_getFormData_1__pO__xHashMap = (jp_this, jp_p_storeHashMap) => {
   let this = ref(jp_this)
   let p_storeHashMap = ref(jp_p_storeHashMap)
   let l_storeHashMap = ref(0.0)
@@ -418,7 +418,7 @@ and c_StoreFront__m_getFormData_1__pO = (jp_this, jp_p_storeHashMap) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_StoreFront__uset_homeHostNamePath(this.contents, jm_createPath_2__hSO(this.contents, jgetf_HOMEHOSTNAMEPATH(l_storeFrontData.contents), l_storeHashMap.contents)))
+    ignore(c_StoreFront__uset_homeHostNamePath(this.contents, jm_createPath_2__hSO__xString_HashMap(this.contents, jgetf_HOMEHOSTNAMEPATH(l_storeFrontData.contents), l_storeHashMap.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -426,7 +426,7 @@ and c_StoreFront__m_getFormData_1__pO = (jp_this, jp_p_storeHashMap) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_StoreFront__uset_hostNamePath(this.contents, jm_createPath_2__hSO(this.contents, jgetf_HOSTNAMEPATH(l_storeFrontData.contents), l_storeHashMap.contents)))
+    ignore(c_StoreFront__uset_hostNamePath(this.contents, jm_createPath_2__hSO__xString_HashMap(this.contents, jgetf_HOSTNAMEPATH(l_storeFrontData.contents), l_storeHashMap.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -434,7 +434,7 @@ and c_StoreFront__m_getFormData_1__pO = (jp_this, jp_p_storeHashMap) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_StoreFront__uset_testHomeHostNamePath(this.contents, jm_createPath_2__hSO(this.contents, jgetf_TESTHOMEHOSTNAMEPATH(l_storeFrontData.contents), l_storeHashMap.contents)))
+    ignore(c_StoreFront__uset_testHomeHostNamePath(this.contents, jm_createPath_2__hSO__xString_HashMap(this.contents, jgetf_TESTHOMEHOSTNAMEPATH(l_storeFrontData.contents), l_storeHashMap.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -442,19 +442,19 @@ and c_StoreFront__m_getFormData_1__pO = (jp_this, jp_p_storeHashMap) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_StoreFront__uset_testHostNamePath(this.contents, jm_createPath_2__hSO(this.contents, jgetf_TESTHOSTNAMEPATH(l_storeFrontData.contents), l_storeHashMap.contents)))
+    ignore(c_StoreFront__uset_testHostNamePath(this.contents, jm_createPath_2__hSO__xString_HashMap(this.contents, jgetf_TESTHOSTNAMEPATH(l_storeFrontData.contents), l_storeHashMap.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_StoreFront__uset_imagePath(this.contents, jm_createPath_3__hSSO(this.contents, c_StoreFront__sget_RESOURCES(), jgetf_IMAGEPATH(l_storeFrontData.contents), l_storeHashMap.contents)))
+    ignore(c_StoreFront__uset_imagePath(this.contents, jm_createPath_3__hSSO__xString_String_HashMap(this.contents, c_StoreFront__sget_RESOURCES(), jgetf_IMAGEPATH(l_storeFrontData.contents), l_storeHashMap.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_StoreFront__uset_staticPath(this.contents, jm_createPath_3__hSSO(this.contents, jr_concat(jr_str(jr_lit("jls_023e68d58c2f941e")), jgetf_SEPARATOR(c_AbPathData__s_getInstance_0())), jgetf_STATICPATH(l_storeFrontData.contents), l_storeHashMap.contents)))
+    ignore(c_StoreFront__uset_staticPath(this.contents, jm_createPath_3__hSSO__xString_String_HashMap(this.contents, jr_concat(jr_str(jr_lit("jls_023e68d58c2f941e")), jgetf_SEPARATOR(c_AbPathData__s_getInstance_0())), jgetf_STATICPATH(l_storeFrontData.contents), l_storeHashMap.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_StoreFront__uset_categoryPath(this.contents, jm_createPath_3__hSSO(this.contents, c_StoreFront__sget_RESOURCES(), jgetf_CATEGORYPATH(l_storeFrontData.contents), l_storeHashMap.contents)))
+    ignore(c_StoreFront__uset_categoryPath(this.contents, jm_createPath_3__hSSO__xString_String_HashMap(this.contents, c_StoreFront__sget_RESOURCES(), jgetf_CATEGORYPATH(l_storeFrontData.contents), l_storeHashMap.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -478,7 +478,7 @@ and c_StoreFront__m_getFormData_1__pO = (jp_this, jp_p_storeHashMap) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_StoreFront__uset_ftpPath(this.contents, jm_createPath_2__hSO(this.contents, jgetf_FTPPATH(l_storeFrontData.contents), l_storeHashMap.contents)))
+    ignore(c_StoreFront__uset_ftpPath(this.contents, jm_createPath_2__hSO__xString_HashMap(this.contents, jgetf_FTPPATH(l_storeFrontData.contents), l_storeHashMap.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -494,7 +494,7 @@ and c_StoreFront__m_getFormData_1__pO = (jp_this, jp_p_storeHashMap) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_StoreFront__uset_testFtpPath(this.contents, jm_createPath_2__hSO(this.contents, jgetf_TESTFTPPATH(l_storeFrontData.contents), l_storeHashMap.contents)))
+    ignore(c_StoreFront__uset_testFtpPath(this.contents, jm_createPath_2__hSO__xString_HashMap(this.contents, jgetf_TESTFTPPATH(l_storeFrontData.contents), l_storeHashMap.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -1072,7 +1072,7 @@ and c_StoreFront__m_getSubStores_0 = (jp_this) => {
     l_tokenizer := c_Tokenizer__new_1(jgetf_SEMICOLON(c_CommonSeps__s_getInstance_0()))
     try {
       while !((jexc.contents != 0.0)) {
-          l_subStoreVector := jm_getTokensFromString_2__hSO(l_tokenizer.contents, c_StoreFront__uget_subStores(this.contents), c_BasicArrayListD__new_0())
+          l_subStoreVector := jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_tokenizer.contents, c_StoreFront__uget_subStores(this.contents), c_BasicArrayListD__new_0())
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -1442,13 +1442,13 @@ and c_StoreFront__m_createDirectories_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    if (jnot(jm_create_1__hO(c_StoreFront__uget_directory(this.contents), l_storeAbPath.contents)) != 0.0) {
+    if (jnot(jm_create_1__hO__xAbPath(c_StoreFront__uget_directory(this.contents), l_storeAbPath.contents)) != 0.0) {
       0.0
     } else {
-      if (jnot(jm_create_1__hO(c_StoreFront__uget_directory(this.contents), c_AbPath__new_2(jladd(l_storeAbPath.contents, jm_getCategoryPath_0(this.contents)), jgetf_EMPTY_STRING(c_StringUtil__s_getInstance_0())))) != 0.0) {
+      if (jnot(jm_create_1__hO__xAbPath(c_StoreFront__uget_directory(this.contents), c_AbPath__new_2(jladd(l_storeAbPath.contents, jm_getCategoryPath_0(this.contents)), jgetf_EMPTY_STRING(c_StringUtil__s_getInstance_0())))) != 0.0) {
         0.0
       } else {
-        if (jnot(jm_create_1__hO(c_StoreFront__uget_directory(this.contents), c_AbPath__new_2(jladd(l_storeAbPath.contents, jm_getStaticPath_0(this.contents)), jgetf_EMPTY_STRING(c_StringUtil__s_getInstance_0())))) != 0.0) {
+        if (jnot(jm_create_1__hO__xAbPath(c_StoreFront__uget_directory(this.contents), c_AbPath__new_2(jladd(l_storeAbPath.contents, jm_getStaticPath_0(this.contents)), jgetf_EMPTY_STRING(c_StringUtil__s_getInstance_0())))) != 0.0) {
           0.0
         } else {
           1.0
@@ -1563,7 +1563,7 @@ and c_StoreFront__m_install_2__pII = (jp_this, jp_p_current, jp_p_total) => {
             throw(JBreak)
           }
           if (l_current.contents == 0.0) {
-            if (jnot(jm_create_1__hO(c_StoreFront__uget_directory(this.contents), l_toDirectoryAbPath.contents)) != 0.0) {
+            if (jnot(jm_create_1__hO__xAbPath(c_StoreFront__uget_directory(this.contents), l_toDirectoryAbPath.contents)) != 0.0) {
               ignore(jthrow(c_Exception__new_1(jr_concat(jr_str(jr_lit("jls_756e4876829cfe94")), jm_toString_0(l_toDirectoryAbPath.contents)))))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
@@ -1573,36 +1573,36 @@ and c_StoreFront__m_install_2__pII = (jp_this, jp_p_current, jp_p_total) => {
           l_viewTotal := jidiv((ji(jr_imul(l_total.contents, 85.0))), 100.0)
           l_installTotal := jidiv((ji(jr_imul(l_total.contents, 93.0))), 100.0)
           if (l_current.contents < l_viewTotal.contents) {
-            l_file := c_AbFile__s_createAbFileFromAbPath_1__hO(l_fromSpecialDirectoryAbPath.contents)
+            l_file := c_AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_fromSpecialDirectoryAbPath.contents)
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
             if (jm_isDirectory_0(l_file.contents) != 0.0) {
               l_halfViewTotal := jidiv(l_viewTotal.contents, 2.0)
               if (l_current.contents < l_halfViewTotal.contents) {
-                ignore(jm_installViews_4__hOOII(this.contents, l_fromSpecialDirectoryAbPath.contents, l_toDirectoryAbPath.contents, l_current.contents, l_halfViewTotal.contents))
+                ignore(jm_installViews_4__hOOII__xAbPath_AbPath_int_int(this.contents, l_fromSpecialDirectoryAbPath.contents, l_toDirectoryAbPath.contents, l_current.contents, l_halfViewTotal.contents))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
               } else if (l_current.contents < l_viewTotal.contents) {
-                ignore(jm_installViews_4__hOOII(this.contents, l_fromDirectoryAbPath.contents, l_toDirectoryAbPath.contents, ji((l_current.contents -. l_halfViewTotal.contents)), ji((l_viewTotal.contents -. l_halfViewTotal.contents))))
+                ignore(jm_installViews_4__hOOII__xAbPath_AbPath_int_int(this.contents, l_fromDirectoryAbPath.contents, l_toDirectoryAbPath.contents, ji((l_current.contents -. l_halfViewTotal.contents)), ji((l_viewTotal.contents -. l_halfViewTotal.contents))))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
               }
             } else {
-              ignore(jm_installViews_4__hOOII(this.contents, l_fromDirectoryAbPath.contents, l_toDirectoryAbPath.contents, l_current.contents, l_viewTotal.contents))
+              ignore(jm_installViews_4__hOOII__xAbPath_AbPath_int_int(this.contents, l_fromDirectoryAbPath.contents, l_toDirectoryAbPath.contents, l_current.contents, l_viewTotal.contents))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
             }
           } else if (l_current.contents < l_installTotal.contents) {
-            ignore(jm_installResources_3__hOII(this.contents, l_fromDirectoryAbPath.contents, ji((l_current.contents -. l_viewTotal.contents)), ji((l_installTotal.contents -. l_viewTotal.contents))))
+            ignore(jm_installResources_3__hOII__xAbPath_int_int(this.contents, l_fromDirectoryAbPath.contents, ji((l_current.contents -. l_viewTotal.contents)), ji((l_installTotal.contents -. l_viewTotal.contents))))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
           } else {
-            ignore(jm_installMedia_3__hOII(this.contents, l_fromDirectoryAbPath.contents, ji((l_current.contents -. l_installTotal.contents)), ji((l_total.contents -. l_installTotal.contents))))
+            ignore(jm_installMedia_3__hOII__xAbPath_int_int(this.contents, l_fromDirectoryAbPath.contents, ji((l_current.contents -. l_installTotal.contents)), ji((l_total.contents -. l_installTotal.contents))))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -1634,7 +1634,7 @@ and c_StoreFront__m_install_2__pII = (jp_this, jp_p_current, jp_p_total) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_StoreFront__m_installViews_4__pOOII = (jp_this, jp_p_fromDirectoryAbPath, jp_p_toDirectoryAbPath, jp_p_current, jp_p_total) => {
+and c_StoreFront__m_installViews_4__pOOII__xAbPath_AbPath_int_int = (jp_this, jp_p_fromDirectoryAbPath, jp_p_toDirectoryAbPath, jp_p_current, jp_p_total) => {
   let this = ref(jp_this)
   let p_fromDirectoryAbPath = ref(jp_p_fromDirectoryAbPath)
   let p_toDirectoryAbPath = ref(jp_p_toDirectoryAbPath)
@@ -1649,7 +1649,7 @@ and c_StoreFront__m_installViews_4__pOOII = (jp_this, jp_p_fromDirectoryAbPath, 
     l_toDirectoryAbPath := p_toDirectoryAbPath.contents
     l_current := p_current.contents
     l_total := p_total.contents
-    ignore(jm_copyDirectoryPortion_6__hOOZZII(c_FileUtil__s_getInstance_0(), l_fromDirectoryAbPath.contents, l_toDirectoryAbPath.contents, 1.0, 0.0, l_current.contents, l_total.contents))
+    ignore(jm_copyDirectoryPortion_6__hOOZZII__xAbPath_AbPath_boolean_boolean_int_int(c_FileUtil__s_getInstance_0(), l_fromDirectoryAbPath.contents, l_toDirectoryAbPath.contents, 1.0, 0.0, l_current.contents, l_total.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -1658,7 +1658,7 @@ and c_StoreFront__m_installViews_4__pOOII = (jp_this, jp_p_fromDirectoryAbPath, 
   | JReturn(jrv) => jrv
   }
 }
-and c_StoreFront__m_installResources_3__pOII = (jp_this, jp_p_fromDirectoryAbPath, jp_p_current, jp_p_total) => {
+and c_StoreFront__m_installResources_3__pOII__xAbPath_int_int = (jp_this, jp_p_fromDirectoryAbPath, jp_p_current, jp_p_total) => {
   let this = ref(jp_this)
   let p_fromDirectoryAbPath = ref(jp_p_fromDirectoryAbPath)
   let p_current = ref(jp_p_current)
@@ -1721,7 +1721,7 @@ and c_StoreFront__m_installResources_3__pOII = (jp_this, jp_p_fromDirectoryAbPat
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_copyDirectoryPortion_6__hOOZZII(c_FileUtil__s_getInstance_0(), l_installCategoryAbPath.contents, l_categoryAbPath.contents, 1.0, 0.0, l_current.contents, l_total.contents))
+    ignore(jm_copyDirectoryPortion_6__hOOZZII__xAbPath_AbPath_boolean_boolean_int_int(c_FileUtil__s_getInstance_0(), l_installCategoryAbPath.contents, l_categoryAbPath.contents, 1.0, 0.0, l_current.contents, l_total.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -1730,7 +1730,7 @@ and c_StoreFront__m_installResources_3__pOII = (jp_this, jp_p_fromDirectoryAbPat
   | JReturn(jrv) => jrv
   }
 }
-and c_StoreFront__m_installMedia_3__pOII = (jp_this, jp_p_fromDirectoryAbPath, jp_p_current, jp_p_total) => {
+and c_StoreFront__m_installMedia_3__pOII__xAbPath_int_int = (jp_this, jp_p_fromDirectoryAbPath, jp_p_current, jp_p_total) => {
   let this = ref(jp_this)
   let p_fromDirectoryAbPath = ref(jp_p_fromDirectoryAbPath)
   let p_current = ref(jp_p_current)
@@ -1777,7 +1777,7 @@ and c_StoreFront__m_installMedia_3__pOII = (jp_this, jp_p_fromDirectoryAbPath, j
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_copyDirectoryPortion_6__hOOZZII(c_FileUtil__s_getInstance_0(), l_viewStoreImagesDirectoryAbPath.contents, l_storeAbPath.contents, 1.0, 0.0, l_current.contents, l_total.contents))
+    ignore(jm_copyDirectoryPortion_6__hOOZZII__xAbPath_AbPath_boolean_boolean_int_int(c_FileUtil__s_getInstance_0(), l_viewStoreImagesDirectoryAbPath.contents, l_storeAbPath.contents, 1.0, 0.0, l_current.contents, l_total.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -2067,7 +2067,7 @@ and c_StoreFront__m_getContextConfigurationInterface_0 = (jp_this) => {
   let this = ref(jp_this)
     c_StoreFront__uget_contextConfigurationInterface(this.contents)
 }
-and c_StoreFront__m_setContextConfigurationInterface_1__pO = (jp_this, jp_p_contextConfigurationInterface) => {
+and c_StoreFront__m_setContextConfigurationInterface_1__pO__xContextConfigurationInterface = (jp_this, jp_p_contextConfigurationInterface) => {
   let this = ref(jp_this)
   let p_contextConfigurationInterface = ref(jp_p_contextConfigurationInterface)
   let l_contextConfigurationInterface = ref(0.0)

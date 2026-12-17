@@ -83,7 +83,7 @@ and c_InputAutomationModuleConfiguration__init_2 = (jp_this, jp_p_abeClientInfor
       throw(JReturn(0.0))
     }
     ignore(c_InputAutomationModuleConfiguration__initFields(this.contents))
-    ignore(jm_init_2__hOO(this.contents, l_abeClientInformation.contents, l_node.contents))
+    ignore(jm_init_2__hOO__xAbeClientInformationInterface_Node(this.contents, l_abeClientInformation.contents, l_node.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -133,7 +133,7 @@ and c_InputAutomationModuleConfiguration__init_3 = (jp_this, jp_p_abeClientInfor
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_init_1__hO(this.contents, l_abeClientInformation.contents))
+    ignore(jm_init_1__hO__xAbeClientInformationInterface(this.contents, l_abeClientInformation.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -170,7 +170,7 @@ and c_InputAutomationModuleConfiguration__init_1 = (jp_this, jp_p_inputAutomatio
       throw(JReturn(0.0))
     }
     ignore(c_InputAutomationModuleConfiguration__initFields(this.contents))
-    ignore(jm_setInputAutomationModuleInterface_1__hO(this.contents, l_inputAutomationModuleInterface.contents))
+    ignore(jm_setInputAutomationModuleInterface_1__hO__xInputAutomationModuleFactoryInterface(this.contents, l_inputAutomationModuleInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -198,7 +198,7 @@ and c_InputAutomationModuleConfiguration__new_1 = (jp_p_inputAutomationModuleInt
   | JReturn(jrv) => jrv
   }
 }
-and c_InputAutomationModuleConfiguration__m_init_2__pOO = (jp_this, jp_p_abeClientInformation, jp_p_node) => {
+and c_InputAutomationModuleConfiguration__m_init_2__pOO__xAbeClientInformationInterface_Node = (jp_this, jp_p_abeClientInformation, jp_p_node) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let p_node = ref(jp_p_node)
@@ -214,16 +214,16 @@ and c_InputAutomationModuleConfiguration__m_init_2__pOO = (jp_this, jp_p_abeClie
       throw(JReturn(0.0))
     }
     if (l_nodeList.contents != 0.0) {
-      l_classNameNode := c_DomSearchHelper__s_getNode_2__hSO(c_DynamicObjectData__sget_NAME(), l_nodeList.contents)
+      l_classNameNode := c_DomSearchHelper__s_getNode_2__hSO__xString_NodeList(c_DynamicObjectData__sget_NAME(), l_nodeList.contents)
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
       if (l_classNameNode.contents != 0.0) {
-        ignore(jm_setClassName_1__hS(this.contents, c_DomNodeHelper__s_getTextNodeValue_1__hO(l_classNameNode.contents)))
+        ignore(jm_setClassName_1__hS(this.contents, c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_classNameNode.contents)))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
-        ignore(jm_init_1__hO(this.contents, l_abeClientInformation.contents))
+        ignore(jm_init_1__hO__xAbeClientInformationInterface(this.contents, l_abeClientInformation.contents))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
@@ -244,7 +244,7 @@ and c_InputAutomationModuleConfiguration__m_init_2__pOO = (jp_this, jp_p_abeClie
   | JReturn(jrv) => jrv
   }
 }
-and c_InputAutomationModuleConfiguration__m_init_1__pO = (jp_this, jp_p_abeClientInformation) => {
+and c_InputAutomationModuleConfiguration__m_init_1__pO__xAbeClientInformationInterface = (jp_this, jp_p_abeClientInformation) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let l_abeClientInformation = ref(0.0)
@@ -258,7 +258,7 @@ and c_InputAutomationModuleConfiguration__m_init_1__pO = (jp_this, jp_p_abeClien
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_setInputAutomationModuleInterface_1__hO(this.contents, jm_getInstance_2__hOO(jm_getInstance_0(c_AbeFactory__s_getInstance_0()), l_abeClientInformation.contents, c_InputAutomationModuleConfiguration__u_getClassName_0(this.contents))))
+          ignore(jm_setInputAutomationModuleInterface_1__hO__xInputAutomationModuleFactoryInterface(this.contents, jm_getInstance_2__hOO(jm_getInstance_0(c_AbeFactory__s_getInstance_0()), l_abeClientInformation.contents, c_InputAutomationModuleConfiguration__u_getClassName_0(this.contents))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -288,7 +288,7 @@ and c_InputAutomationModuleConfiguration__m_init_1__pO = (jp_this, jp_p_abeClien
   | JReturn(jrv) => jrv
   }
 }
-and c_InputAutomationModuleConfiguration__m_toDomNode_1__pO = (jp_this, jp_p_document) => {
+and c_InputAutomationModuleConfiguration__m_toDomNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -304,7 +304,7 @@ and c_InputAutomationModuleConfiguration__m_toDomNode_1__pO = (jp_this, jp_p_doc
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hO(l_node.contents, l_classNameNode.contents))
+    ignore(jm_appendChild_1__hO__xNode(l_node.contents, l_classNameNode.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -357,7 +357,7 @@ and c_InputAutomationModuleConfiguration__m_getInputAutomationModuleInterface_0 
   let this = ref(jp_this)
     c_InputAutomationModuleConfiguration__uget_inputAutomationModuleInterface(this.contents)
 }
-and c_InputAutomationModuleConfiguration__m_setInputAutomationModuleInterface_1__pO = (jp_this, jp_p_inputAutomationModuleInterface) => {
+and c_InputAutomationModuleConfiguration__m_setInputAutomationModuleInterface_1__pO__xInputAutomationModuleFactoryInterface = (jp_this, jp_p_inputAutomationModuleInterface) => {
   let this = ref(jp_this)
   let p_inputAutomationModuleInterface = ref(jp_p_inputAutomationModuleInterface)
   let l_inputAutomationModuleInterface = ref(0.0)

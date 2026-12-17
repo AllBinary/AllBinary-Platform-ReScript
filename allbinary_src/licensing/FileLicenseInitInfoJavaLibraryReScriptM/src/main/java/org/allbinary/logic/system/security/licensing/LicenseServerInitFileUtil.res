@@ -127,7 +127,7 @@ and c_LicenseServerInitFileUtil__m_write_0 = (jp_this) => {
   let l_b = ref(0.0)
   let l_index = ref(0.0)
   let l_e = ref(0.0)
-  let jsave_N71670 = ref(0.0)
+  let jsave_N72461 = ref(0.0)
   try {
     l_fileOutputStream := c_LicenseServerInitFileUtil__uget_NULL_OUTPUT_STREAM(this.contents)
     l_resourceUtil := c_ResourceUtil__s_getInstance_0()
@@ -198,14 +198,14 @@ and c_LicenseServerInitFileUtil__m_write_0 = (jp_this) => {
         throw(JReturn(0.0))
       }
     }
-    jsave_N71670 := jexc.contents
+    jsave_N72461 := jexc.contents
     jexc := 0.0
-    ignore(jm_close_1__hO(c_StreamUtil__s_getInstance_0(), l_fileOutputStream.contents))
+    ignore(jm_close_1__hO__xOutputStream(c_StreamUtil__s_getInstance_0(), l_fileOutputStream.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
     if (jexc.contents == 0.0) {
-      jexc := jsave_N71670.contents
+      jexc := jsave_N72461.contents
     }
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))

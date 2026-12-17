@@ -81,7 +81,7 @@ and c_PathFinderGraphHackVisitor__new_4 = (jp_p_geographicMapInterface, jp_p_edg
   | JReturn(jrv) => jrv
   }
 }
-and c_PathFinderGraphHackVisitor__m_visit_3__pOOO = (jp_this, jp_p_graph, jp_p_startPathFindingNodeList, jp_p_endPathFindingNodeList) => {
+and c_PathFinderGraphHackVisitor__m_visit_3__pOOO__xSimpleWeightedGraph_BasicArrayList_BasicArrayList = (jp_this, jp_p_graph, jp_p_startPathFindingNodeList, jp_p_endPathFindingNodeList) => {
   let this = ref(jp_this)
   let p_graph = ref(jp_p_graph)
   let p_startPathFindingNodeList = ref(jp_p_startPathFindingNodeList)
@@ -93,15 +93,15 @@ and c_PathFinderGraphHackVisitor__m_visit_3__pOOO = (jp_this, jp_p_graph, jp_p_s
     l_graph := p_graph.contents
     l_startPathFindingNodeList := p_startPathFindingNodeList.contents
     l_endPathFindingNodeList := p_endPathFindingNodeList.contents
-    ignore(jm_fixStart_2__hOO(this.contents, l_graph.contents, l_startPathFindingNodeList.contents))
+    ignore(jm_fixStart_2__hOO__xSimpleWeightedGraph_BasicArrayList(this.contents, l_graph.contents, l_startPathFindingNodeList.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_fixEnd_2__hOO(this.contents, l_graph.contents, l_endPathFindingNodeList.contents))
+    ignore(jm_fixEnd_2__hOO__xSimpleWeightedGraph_BasicArrayList(this.contents, l_graph.contents, l_endPathFindingNodeList.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_fixOverPassEdges_1__hO(this.contents, l_graph.contents))
+    ignore(jm_fixOverPassEdges_1__hO__xSimpleWeightedGraph(this.contents, l_graph.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -110,7 +110,7 @@ and c_PathFinderGraphHackVisitor__m_visit_3__pOOO = (jp_this, jp_p_graph, jp_p_s
   | JReturn(jrv) => jrv
   }
 }
-and c_PathFinderGraphHackVisitor__m_fixStart_2__pOO = (jp_this, jp_p_graph, jp_p_startPathFindingNodeList) => {
+and c_PathFinderGraphHackVisitor__m_fixStart_2__pOO__xSimpleWeightedGraph_BasicArrayList = (jp_this, jp_p_graph, jp_p_startPathFindingNodeList) => {
   let this = ref(jp_this)
   let p_graph = ref(jp_p_graph)
   let p_startPathFindingNodeList = ref(jp_p_startPathFindingNodeList)
@@ -119,7 +119,7 @@ and c_PathFinderGraphHackVisitor__m_fixStart_2__pOO = (jp_this, jp_p_graph, jp_p
   let l_geographicMapCellPositionFactory = ref(0.0)
   let l_tiledLayer = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N71733 = ref(0.0)
+  let jfirst_N72942 = ref(0.0)
   let l_startPathFindingNode = ref(0.0)
   let l_geographicMapCellPosition = ref(0.0)
   let l_column = ref(0.0)
@@ -138,11 +138,11 @@ and c_PathFinderGraphHackVisitor__m_fixStart_2__pOO = (jp_this, jp_p_graph, jp_p
       throw(JReturn(0.0))
     }
     l_index := ji((jm_size_0(l_startPathFindingNodeList.contents) -. 1.0))
-    jfirst_N71733 := 1.0
-    if !((jfirst_N71733.contents != 0.0)) {
+    jfirst_N72942 := 1.0
+    if !((jfirst_N72942.contents != 0.0)) {
       l_index := ji((l_index.contents -. 1.0))
     }
-    jfirst_N71733 := 0.0
+    jfirst_N72942 := 0.0
     try {
       while !(!((l_index.contents >= 0.0))) {
           l_startPathFindingNode := jm_get_1__hI(l_startPathFindingNodeList.contents, l_index.contents)
@@ -164,15 +164,15 @@ and c_PathFinderGraphHackVisitor__m_fixStart_2__pOO = (jp_this, jp_p_graph, jp_p
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_removeEdge_2__hOO(l_graph.contents, l_geographicMapCellPosition.contents, l_geographicMapCellPositionNeighbor.contents))
+            ignore(jm_removeEdge_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(l_graph.contents, l_geographicMapCellPosition.contents, l_geographicMapCellPositionNeighbor.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
           }
-        if !((jfirst_N71733.contents != 0.0)) {
+        if !((jfirst_N72942.contents != 0.0)) {
           l_index := ji((l_index.contents -. 1.0))
         }
-        jfirst_N71733 := 0.0
+        jfirst_N72942 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -185,7 +185,7 @@ and c_PathFinderGraphHackVisitor__m_fixStart_2__pOO = (jp_this, jp_p_graph, jp_p
   | JReturn(jrv) => jrv
   }
 }
-and c_PathFinderGraphHackVisitor__m_fixEnd_2__pOO = (jp_this, jp_p_graph, jp_p_endPathFindingNodeList) => {
+and c_PathFinderGraphHackVisitor__m_fixEnd_2__pOO__xSimpleWeightedGraph_BasicArrayList = (jp_this, jp_p_graph, jp_p_endPathFindingNodeList) => {
   let this = ref(jp_this)
   let p_graph = ref(jp_p_graph)
   let p_endPathFindingNodeList = ref(jp_p_endPathFindingNodeList)
@@ -194,7 +194,7 @@ and c_PathFinderGraphHackVisitor__m_fixEnd_2__pOO = (jp_this, jp_p_graph, jp_p_e
   let l_geographicMapCellPositionFactory = ref(0.0)
   let l_tiledLayer = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N72390 = ref(0.0)
+  let jfirst_N73599 = ref(0.0)
   let l_endPathFindingNode = ref(0.0)
   let l_geographicMapCellPosition = ref(0.0)
   let l_column = ref(0.0)
@@ -213,11 +213,11 @@ and c_PathFinderGraphHackVisitor__m_fixEnd_2__pOO = (jp_this, jp_p_graph, jp_p_e
       throw(JReturn(0.0))
     }
     l_index := ji((jm_size_0(l_endPathFindingNodeList.contents) -. 1.0))
-    jfirst_N72390 := 1.0
-    if !((jfirst_N72390.contents != 0.0)) {
+    jfirst_N73599 := 1.0
+    if !((jfirst_N73599.contents != 0.0)) {
       l_index := ji((l_index.contents -. 1.0))
     }
-    jfirst_N72390 := 0.0
+    jfirst_N73599 := 0.0
     try {
       while !(!((l_index.contents >= 0.0))) {
           l_endPathFindingNode := jm_get_1__hI(l_endPathFindingNodeList.contents, l_index.contents)
@@ -225,7 +225,7 @@ and c_PathFinderGraphHackVisitor__m_fixEnd_2__pOO = (jp_this, jp_p_graph, jp_p_e
             throw(JBreak)
           }
           l_geographicMapCellPosition := jgetf_geographicMapCellPosition(l_endPathFindingNode.contents)
-          ignore(jm_addVertex_1__hO(l_graph.contents, l_geographicMapCellPosition.contents))
+          ignore(jm_addVertex_1__hO__xGeographicMapCellPosition(l_graph.contents, l_geographicMapCellPosition.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -243,15 +243,15 @@ and c_PathFinderGraphHackVisitor__m_fixEnd_2__pOO = (jp_this, jp_p_graph, jp_p_e
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_addEdge_2__hOO(l_graph.contents, l_geographicMapCellPosition.contents, l_geographicMapCellPositionNeighbor.contents))
+            ignore(jm_addEdge_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(l_graph.contents, l_geographicMapCellPosition.contents, l_geographicMapCellPositionNeighbor.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
           }
-        if !((jfirst_N72390.contents != 0.0)) {
+        if !((jfirst_N73599.contents != 0.0)) {
           l_index := ji((l_index.contents -. 1.0))
         }
-        jfirst_N72390 := 0.0
+        jfirst_N73599 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -264,7 +264,7 @@ and c_PathFinderGraphHackVisitor__m_fixEnd_2__pOO = (jp_this, jp_p_graph, jp_p_e
   | JReturn(jrv) => jrv
   }
 }
-and c_PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO = (jp_this, jp_p_graph) => {
+and c_PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO__xSimpleWeightedGraph = (jp_this, jp_p_graph) => {
   let this = ref(jp_this)
   let p_graph = ref(jp_p_graph)
   let l_graph = ref(0.0)
@@ -272,7 +272,7 @@ and c_PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO = (jp_this, jp_p_grap
   let l_raceTrackGeographicMap = ref(0.0)
   let l_CellPositionArray = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N73138 = ref(0.0)
+  let jfirst_N74347 = ref(0.0)
   let l_overPassGeographicMapCellPosition = ref(0.0)
   let l_underPassGeographicMapCellPosition = ref(0.0)
   let l_rightUnderPassGeographicMapCellPosition = ref(0.0)
@@ -289,11 +289,11 @@ and c_PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO = (jp_this, jp_p_grap
       throw(JReturn(0.0))
     }
     l_index := ji((jr_alen(l_CellPositionArray.contents) -. 1.0))
-    jfirst_N73138 := 1.0
-    if !((jfirst_N73138.contents != 0.0)) {
+    jfirst_N74347 := 1.0
+    if !((jfirst_N74347.contents != 0.0)) {
       l_index := ji((l_index.contents -. 1.0))
     }
-    jfirst_N73138 := 0.0
+    jfirst_N74347 := 0.0
     try {
       while !(!((l_index.contents >= 0.0))) {
           l_overPassGeographicMapCellPosition := jr_aget(l_CellPositionArray.contents, l_index.contents)
@@ -316,30 +316,30 @@ and c_PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO = (jp_this, jp_p_grap
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_removeEdge_2__hOO(l_graph.contents, l_underPassGeographicMapCellPosition.contents, l_rightUnderPassGeographicMapCellPosition.contents))
+          ignore(jm_removeEdge_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(l_graph.contents, l_underPassGeographicMapCellPosition.contents, l_rightUnderPassGeographicMapCellPosition.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_removeEdge_2__hOO(l_graph.contents, l_underPassGeographicMapCellPosition.contents, l_leftUnderPassGeographicMapCellPosition.contents))
+          ignore(jm_removeEdge_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(l_graph.contents, l_underPassGeographicMapCellPosition.contents, l_leftUnderPassGeographicMapCellPosition.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_addVertex_1__hO(l_graph.contents, l_overPassGeographicMapCellPosition.contents))
+          ignore(jm_addVertex_1__hO__xCellPosition(l_graph.contents, l_overPassGeographicMapCellPosition.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_addEdge_2__hOO(l_graph.contents, l_overPassGeographicMapCellPosition.contents, l_rightUnderPassGeographicMapCellPosition.contents))
+          ignore(jm_addEdge_2__hOO__xCellPosition_GeographicMapCellPosition(l_graph.contents, l_overPassGeographicMapCellPosition.contents, l_rightUnderPassGeographicMapCellPosition.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_addEdge_2__hOO(l_graph.contents, l_overPassGeographicMapCellPosition.contents, l_leftUnderPassGeographicMapCellPosition.contents))
+          ignore(jm_addEdge_2__hOO__xCellPosition_GeographicMapCellPosition(l_graph.contents, l_overPassGeographicMapCellPosition.contents, l_leftUnderPassGeographicMapCellPosition.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N73138.contents != 0.0)) {
+        if !((jfirst_N74347.contents != 0.0)) {
           l_index := ji((l_index.contents -. 1.0))
         }
-        jfirst_N73138 := 0.0
+        jfirst_N74347 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -352,7 +352,7 @@ and c_PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO = (jp_this, jp_p_grap
   | JReturn(jrv) => jrv
   }
 }
-and c_PathFinderGraphHackVisitor__m_fixPath_3__pOOO = (jp_this, jp_p_startPathFindingNodeList, jp_p_endPathFindingNodeList, jp_p_pathList) => {
+and c_PathFinderGraphHackVisitor__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList = (jp_this, jp_p_startPathFindingNodeList, jp_p_endPathFindingNodeList, jp_p_pathList) => {
   let this = ref(jp_this)
   let p_startPathFindingNodeList = ref(jp_p_startPathFindingNodeList)
   let p_endPathFindingNodeList = ref(jp_p_endPathFindingNodeList)
@@ -361,7 +361,7 @@ and c_PathFinderGraphHackVisitor__m_fixPath_3__pOOO = (jp_this, jp_p_startPathFi
   let l_endPathFindingNodeList = ref(0.0)
   let l_pathList = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N73882 = ref(0.0)
+  let jfirst_N75091 = ref(0.0)
   let l_endPathFindingNode = ref(0.0)
   let l_startPathFindingNode = ref(0.0)
   try {
@@ -369,11 +369,11 @@ and c_PathFinderGraphHackVisitor__m_fixPath_3__pOOO = (jp_this, jp_p_startPathFi
     l_endPathFindingNodeList := p_endPathFindingNodeList.contents
     l_pathList := p_pathList.contents
     l_index := ji((jm_size_0(l_startPathFindingNodeList.contents) -. 1.0))
-    jfirst_N73882 := 1.0
-    if !((jfirst_N73882.contents != 0.0)) {
+    jfirst_N75091 := 1.0
+    if !((jfirst_N75091.contents != 0.0)) {
       l_index := ji((l_index.contents -. 1.0))
     }
-    jfirst_N73882 := 0.0
+    jfirst_N75091 := 0.0
     try {
       while !(!((l_index.contents >= 0.0))) {
           l_endPathFindingNode := jm_get_1__hI(l_endPathFindingNodeList.contents, l_index.contents)
@@ -396,10 +396,10 @@ and c_PathFinderGraphHackVisitor__m_fixPath_3__pOOO = (jp_this, jp_p_startPathFi
               }
             }
           }
-        if !((jfirst_N73882.contents != 0.0)) {
+        if !((jfirst_N75091.contents != 0.0)) {
           l_index := ji((l_index.contents -. 1.0))
         }
-        jfirst_N73882 := 0.0
+        jfirst_N75091 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -407,7 +407,7 @@ and c_PathFinderGraphHackVisitor__m_fixPath_3__pOOO = (jp_this, jp_p_startPathFi
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_removeOverPassEdges_1__hO(this.contents, l_pathList.contents))
+    ignore(jm_removeOverPassEdges_1__hO__xBasicArrayList(this.contents, l_pathList.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -416,7 +416,7 @@ and c_PathFinderGraphHackVisitor__m_fixPath_3__pOOO = (jp_this, jp_p_startPathFi
   | JReturn(jrv) => jrv
   }
 }
-and c_PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO = (jp_this, jp_p_pathList) => {
+and c_PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO__xBasicArrayList = (jp_this, jp_p_pathList) => {
   let this = ref(jp_this)
   let p_pathList = ref(jp_p_pathList)
   let l_pathList = ref(0.0)
@@ -424,7 +424,7 @@ and c_PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO = (jp_this, jp_p_p
   let l_raceTrackGeographicMap = ref(0.0)
   let l_CellPositionArray = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N74583 = ref(0.0)
+  let jfirst_N75792 = ref(0.0)
   let l_overPassGeographicMapCellPosition = ref(0.0)
   let l_underPassGeographicMapCellPosition = ref(0.0)
   let l_indexOf = ref(0.0)
@@ -440,11 +440,11 @@ and c_PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO = (jp_this, jp_p_p
       throw(JReturn(0.0))
     }
     l_index := ji((jr_alen(l_CellPositionArray.contents) -. 1.0))
-    jfirst_N74583 := 1.0
-    if !((jfirst_N74583.contents != 0.0)) {
+    jfirst_N75792 := 1.0
+    if !((jfirst_N75792.contents != 0.0)) {
       l_index := ji((l_index.contents -. 1.0))
     }
-    jfirst_N74583 := 0.0
+    jfirst_N75792 := 0.0
     try {
       while !(!((l_index.contents >= 0.0))) {
           l_overPassGeographicMapCellPosition := jr_aget(l_CellPositionArray.contents, l_index.contents)
@@ -455,20 +455,20 @@ and c_PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO = (jp_this, jp_p_p
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_indexOf := jm_indexOf_1__hO(l_pathList.contents, l_overPassGeographicMapCellPosition.contents)
+          l_indexOf := jm_indexOf_1__hO__xCellPosition(l_pathList.contents, l_overPassGeographicMapCellPosition.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
           if (l_indexOf.contents != ((0.0 -. 1.0))) {
-            ignore(jm_set_2__hIO(l_pathList.contents, l_indexOf.contents, l_underPassGeographicMapCellPosition.contents))
+            ignore(jm_set_2__hIO__xint_GeographicMapCellPosition(l_pathList.contents, l_indexOf.contents, l_underPassGeographicMapCellPosition.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
           }
-        if !((jfirst_N74583.contents != 0.0)) {
+        if !((jfirst_N75792.contents != 0.0)) {
           l_index := ji((l_index.contents -. 1.0))
         }
-        jfirst_N74583 := 0.0
+        jfirst_N75792 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -481,7 +481,7 @@ and c_PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO = (jp_this, jp_p_p
   | JReturn(jrv) => jrv
   }
 }
-and c_PathFinderGraphHackVisitor__m_isValid_1__pO = (jp_this, jp_p_graphPath) => {
+and c_PathFinderGraphHackVisitor__m_isValid_1__pO__xGraphPath = (jp_this, jp_p_graphPath) => {
   let this = ref(jp_this)
   let p_graphPath = ref(jp_p_graphPath)
   let l_graphPath = ref(0.0)

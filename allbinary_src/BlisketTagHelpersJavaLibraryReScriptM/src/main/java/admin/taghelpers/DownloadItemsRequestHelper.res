@@ -63,7 +63,7 @@ and c_DownloadItemsRequestHelper__init_2 = (jp_this, jp_p_hashMap, jp_p_pageCont
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_downloadableInventoryItemView := jm_getDownloadableInventoryItemView_1__hO(l_inventoryItemViewParentTagHelper.contents, l_inventoryTag.contents)
+    l_downloadableInventoryItemView := jm_getDownloadableInventoryItemView_1__hO__xHelperTag(l_inventoryItemViewParentTagHelper.contents, l_inventoryTag.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -102,7 +102,7 @@ and c_DownloadItemsRequestHelper__m_insert_0 = (jp_this) => {
     l_vector := jm_toVector_0(c_DownloadItemsRequestHelper__uget_downloadableItem(this.contents))
     try {
       while !((jexc.contents != 0.0)) {
-          ignore(jm_insert_1__hO(jm_getDownloadItemsEntityInstance_0(c_DownloadItemsEntityFactory__s_getInstance_0()), l_vector.contents))
+          ignore(jm_insert_1__hO__xBasicArrayList(jm_getDownloadItemsEntityInstance_0(c_DownloadItemsEntityFactory__s_getInstance_0()), l_vector.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -202,7 +202,7 @@ and c_DownloadItemsRequestHelper__m_update_0 = (jp_this) => {
     l_values := jm_toHashMap_0(c_DownloadItemsRequestHelper__uget_downloadableItem(this.contents))
     try {
       while !((jexc.contents != 0.0)) {
-          ignore(jm_update_1__hO(jm_getDownloadItemsEntityInstance_0(c_DownloadItemsEntityFactory__s_getInstance_0()), l_values.contents))
+          ignore(jm_update_1__hO__xHashMap(jm_getDownloadItemsEntityInstance_0(c_DownloadItemsEntityFactory__s_getInstance_0()), l_values.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

@@ -122,7 +122,7 @@ and c_GLUtil__m_makeFloatBuffer3_3__pDDD = (jp_this, jp_p_p_a, jp_p_p_b, jp_p_p_
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_position_2__hOI(this.contents, l_buffer.contents, 0.0))
+    ignore(jm_position_2__hOI__xFloatBuffer_int(this.contents, l_buffer.contents, 0.0))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -176,7 +176,7 @@ and c_GLUtil__m_makeFloatBuffer4_4__pDDDD = (jp_this, jp_p_p_a, jp_p_p_b, jp_p_p
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_position_2__hOI(this.contents, l_buffer.contents, 0.0))
+    ignore(jm_position_2__hOI__xFloatBuffer_int(this.contents, l_buffer.contents, 0.0))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -185,7 +185,7 @@ and c_GLUtil__m_makeFloatBuffer4_4__pDDDD = (jp_this, jp_p_p_a, jp_p_p_b, jp_p_p
   | JReturn(jrv) => jrv
   }
 }
-and c_GLUtil__m_makeFloatBuffer_1__pO = (jp_this, jp_p_byteBuffer) => {
+and c_GLUtil__m_makeFloatBuffer_1__pO__xByteBuffer = (jp_this, jp_p_byteBuffer) => {
   let this = ref(jp_this)
   let p_byteBuffer = ref(jp_p_byteBuffer)
   let l_byteBuffer = ref(0.0)
@@ -227,7 +227,7 @@ and c_GLUtil__m_makeFloatBuffer_1__pO = (jp_this, jp_p_byteBuffer) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_position_2__hOI(this.contents, l_buffer.contents, 0.0))
+    ignore(jm_position_2__hOI__xFloatBuffer_int(this.contents, l_buffer.contents, 0.0))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -236,7 +236,7 @@ and c_GLUtil__m_makeFloatBuffer_1__pO = (jp_this, jp_p_byteBuffer) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GLUtil__m_position_2__pOI = (jp_this, jp_p_buffer, jp_p_newPosition) => {
+and c_GLUtil__m_position_2__pOI__xBuffer_int = (jp_this, jp_p_buffer, jp_p_newPosition) => {
   let this = ref(jp_this)
   let p_buffer = ref(jp_p_buffer)
   let p_newPosition = ref(jp_p_newPosition)
@@ -246,7 +246,7 @@ and c_GLUtil__m_position_2__pOI = (jp_this, jp_p_buffer, jp_p_newPosition) => {
     l_newPosition := p_newPosition.contents
     jm_position_1__hI(l_buffer.contents, l_newPosition.contents)
 }
-and c_GLUtil__m_rotateUVs_4__pADDD = (jp_this, jp_p_uvs, jp_p_angleDegrees, jp_p_pivotU, jp_p_pivotV) => {
+and c_GLUtil__m_rotateUVs_4__pADDD__xfloatA_float_float_float = (jp_this, jp_p_uvs, jp_p_angleDegrees, jp_p_pivotU, jp_p_pivotV) => {
   let this = ref(jp_this)
   let p_uvs = ref(jp_p_uvs)
   let p_angleDegrees = ref(jp_p_angleDegrees)

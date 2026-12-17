@@ -105,7 +105,7 @@ and c_ImageScaleUtil__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageScaleUtil__m_createImage2_7__pOODDDDZ = (jp_this, jp_p_imageCache, jp_p_originalImage, jp_p_scaleNominatorX, jp_p_scaleDenominatorX, jp_p_scaleNominatorY, jp_p_scaleDenominatorY, jp_p_cached) => {
+and c_ImageScaleUtil__m_createImage2_7__pOODDDDZ__xImageCache_Image_float_float_float_float_boolean = (jp_this, jp_p_imageCache, jp_p_originalImage, jp_p_scaleNominatorX, jp_p_scaleDenominatorX, jp_p_scaleNominatorY, jp_p_scaleDenominatorY, jp_p_cached) => {
   let this = ref(jp_this)
   let p_imageCache = ref(jp_p_imageCache)
   let p_originalImage = ref(jp_p_originalImage)
@@ -128,9 +128,9 @@ and c_ImageScaleUtil__m_createImage2_7__pOODDDDZ = (jp_this, jp_p_imageCache, jp
     l_scaleNominatorY := p_scaleNominatorY.contents
     l_scaleDenominatorY := p_scaleDenominatorY.contents
     l_cached := p_cached.contents
-    jm_createImage3_8__hOODDDDZZ(this.contents, l_imageCache.contents, l_originalImage.contents, l_scaleNominatorX.contents, l_scaleDenominatorX.contents, l_scaleNominatorY.contents, l_scaleDenominatorY.contents, l_cached.contents, 1.0)
+    jm_createImage3_8__hOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean(this.contents, l_imageCache.contents, l_originalImage.contents, l_scaleNominatorX.contents, l_scaleDenominatorX.contents, l_scaleNominatorY.contents, l_scaleDenominatorY.contents, l_cached.contents, 1.0)
 }
-and c_ImageScaleUtil__m_createImage3_8__pOODDDDZZ = (jp_this, jp_p_imageCache, jp_p_originalImage, jp_p_scaleNominatorX, jp_p_scaleDenominatorX, jp_p_scaleNominatorY, jp_p_scaleDenominatorY, jp_p_cached, jp_p_mutable) => {
+and c_ImageScaleUtil__m_createImage3_8__pOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean = (jp_this, jp_p_imageCache, jp_p_originalImage, jp_p_scaleNominatorX, jp_p_scaleDenominatorX, jp_p_scaleNominatorY, jp_p_scaleDenominatorY, jp_p_cached, jp_p_mutable) => {
   let this = ref(jp_this)
   let p_imageCache = ref(jp_p_imageCache)
   let p_originalImage = ref(jp_p_originalImage)
@@ -160,9 +160,9 @@ and c_ImageScaleUtil__m_createImage3_8__pOODDDDZZ = (jp_this, jp_p_imageCache, j
     l_mutable := p_mutable.contents
     l_scaleX := jr_f32((l_scaleNominatorX.contents /. l_scaleDenominatorX.contents))
     l_scaleY := jr_f32((l_scaleNominatorY.contents /. l_scaleDenominatorY.contents))
-    jm_createImage_5__hOODDZ(this.contents, l_imageCache.contents, l_originalImage.contents, l_scaleX.contents, l_scaleY.contents, l_cached.contents)
+    jm_createImage_5__hOODDZ__xImageCache_Image_float_float_boolean(this.contents, l_imageCache.contents, l_originalImage.contents, l_scaleX.contents, l_scaleY.contents, l_cached.contents)
 }
-and c_ImageScaleUtil__m_createImage_5__pOODDZ = (jp_this, jp_p_imageCache, jp_p_originalImage, jp_p_scaleX, jp_p_scaleY, jp_p_cached) => {
+and c_ImageScaleUtil__m_createImage_5__pOODDZ__xImageCache_Image_float_float_boolean = (jp_this, jp_p_imageCache, jp_p_originalImage, jp_p_scaleX, jp_p_scaleY, jp_p_cached) => {
   let this = ref(jp_this)
   let p_imageCache = ref(jp_p_imageCache)
   let p_originalImage = ref(jp_p_originalImage)
@@ -204,7 +204,7 @@ and c_ImageScaleUtil__m_createImage_5__pOODDZ = (jp_this, jp_p_imageCache, jp_p_
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_index := jm_indexOf_1__hO(c_ImageScaleUtil__uget_imageBasicArrayList(this.contents), l_originalImage.contents)
+    l_index := jm_indexOf_1__hO__xImage(c_ImageScaleUtil__uget_imageBasicArrayList(this.contents), l_originalImage.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -233,15 +233,15 @@ and c_ImageScaleUtil__m_createImage_5__pOODDZ = (jp_this, jp_p_imageCache, jp_p_
     if (l_alreadyAvailable.contents != 0.0) {
       jm_get_1__hI(c_ImageScaleUtil__uget_scaledImageBasicArrayList(this.contents), l_index.contents)
     } else {
-      l_scaledImage := jm_getScaledImage_7__hOODDIIZ(this.contents, l_imageCache.contents, l_originalImage.contents, l_scaleX.contents, l_scaleY.contents, l_width.contents, l_height.contents, l_cached.contents)
+      l_scaledImage := jm_getScaledImage_7__hOODDIIZ__xImageCache_Image_float_float_int_int_boolean(this.contents, l_imageCache.contents, l_originalImage.contents, l_scaleX.contents, l_scaleY.contents, l_width.contents, l_height.contents, l_cached.contents)
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_add_1__hO(c_ImageScaleUtil__uget_imageBasicArrayList(this.contents), l_originalImage.contents))
+      ignore(jm_add_1__hO__xImage(c_ImageScaleUtil__uget_imageBasicArrayList(this.contents), l_originalImage.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_add_1__hO(c_ImageScaleUtil__uget_scaledImageBasicArrayList(this.contents), l_scaledImage.contents))
+      ignore(jm_add_1__hO__xImage(c_ImageScaleUtil__uget_scaledImageBasicArrayList(this.contents), l_scaledImage.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -259,7 +259,7 @@ and c_ImageScaleUtil__m_createImage_5__pOODDZ = (jp_this, jp_p_imageCache, jp_p_
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageScaleUtil__m_getScaledImage_7__pOODDIIZ = (jp_this, jp_p_imageCache, jp_p_originalImage, jp_p_scaleX, jp_p_scaleY, jp_p_width, jp_p_height, jp_p_cached) => {
+and c_ImageScaleUtil__m_getScaledImage_7__pOODDIIZ__xImageCache_Image_float_float_int_int_boolean = (jp_this, jp_p_imageCache, jp_p_originalImage, jp_p_scaleX, jp_p_scaleY, jp_p_width, jp_p_height, jp_p_cached) => {
   let this = ref(jp_this)
   let p_imageCache = ref(jp_p_imageCache)
   let p_originalImage = ref(jp_p_originalImage)
@@ -302,11 +302,11 @@ and c_ImageScaleUtil__m_getScaledImage_7__pOODDIIZ = (jp_this, jp_p_imageCache, 
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_scale_4__hOODD(this.contents, l_image.contents, l_matrix.contents, l_scaleX.contents, l_scaleY.contents))
+      ignore(jm_scale_4__hOODD__xImage_Matrix_float_float(this.contents, l_image.contents, l_matrix.contents, l_scaleX.contents, l_scaleY.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_drawImage_4__hOIII(jm_getGraphics_0(l_image.contents), l_originalImage.contents, 0.0, 0.0, c_ImageScaleUtil__uget_anchor(this.contents)))
+      ignore(jm_drawImage_4__hOIII__xImage_int_int_int(jm_getGraphics_0(l_image.contents), l_originalImage.contents, 0.0, 0.0, c_ImageScaleUtil__uget_anchor(this.contents)))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -322,7 +322,7 @@ and c_ImageScaleUtil__m_getScaledImage_7__pOODDIIZ = (jp_this, jp_p_imageCache, 
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageScaleUtil__m_scale_4__pOODD = (jp_this, jp_p_image, jp_p_matrix, jp_p_scaleX, jp_p_scaleY) => {
+and c_ImageScaleUtil__m_scale_4__pOODD__xImage_Matrix_float_float = (jp_this, jp_p_image, jp_p_matrix, jp_p_scaleX, jp_p_scaleY) => {
   let this = ref(jp_this)
   let p_image = ref(jp_p_image)
   let p_matrix = ref(jp_p_matrix)
@@ -346,7 +346,7 @@ and c_ImageScaleUtil__m_scale_4__pOODD = (jp_this, jp_p_image, jp_p_matrix, jp_p
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_concat_1__hO(l_canvas.contents, l_matrix.contents))
+    ignore(jm_concat_1__hO__xMatrix(l_canvas.contents, l_matrix.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

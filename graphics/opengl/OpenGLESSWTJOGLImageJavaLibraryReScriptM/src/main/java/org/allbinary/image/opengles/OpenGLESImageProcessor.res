@@ -71,7 +71,7 @@ and c_OpenGLESImageProcessor__s_getInstance_0 = () => {
     ignore(c_OpenGLESImageProcessor__clinit())
     c_OpenGLESImageProcessor__sget_instance()
 }
-and c_OpenGLESImageProcessor__m_translate_3__pODD = (jp_this, jp_p_gl, jp_p_translateX, jp_p_translateY) => {
+and c_OpenGLESImageProcessor__m_translate_3__pODD__xGL10_float_float = (jp_this, jp_p_gl, jp_p_translateX, jp_p_translateY) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let p_translateX = ref(jp_p_translateX)
@@ -92,7 +92,7 @@ and c_OpenGLESImageProcessor__m_translate_3__pODD = (jp_this, jp_p_gl, jp_p_tran
   | JReturn(jrv) => jrv
   }
 }
-and c_OpenGLESImageProcessor__m_rotate_2__pOD = (jp_this, jp_p_gl, jp_p_angle) => {
+and c_OpenGLESImageProcessor__m_rotate_2__pOD__xGL10_float = (jp_this, jp_p_gl, jp_p_angle) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let p_angle = ref(jp_p_angle)
@@ -110,7 +110,7 @@ and c_OpenGLESImageProcessor__m_rotate_2__pOD = (jp_this, jp_p_gl, jp_p_angle) =
   | JReturn(jrv) => jrv
   }
 }
-and c_OpenGLESImageProcessor__m_scale_3__pODD = (jp_this, jp_p_gl, jp_p_scaleX, jp_p_scaleY) => {
+and c_OpenGLESImageProcessor__m_scale_3__pODD__xGL10_float_float = (jp_this, jp_p_gl, jp_p_scaleX, jp_p_scaleY) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let p_scaleX = ref(jp_p_scaleX)
@@ -131,7 +131,7 @@ and c_OpenGLESImageProcessor__m_scale_3__pODD = (jp_this, jp_p_gl, jp_p_scaleX, 
   | JReturn(jrv) => jrv
   }
 }
-and c_OpenGLESImageProcessor__m_colorMask_5__pODDDD = (jp_this, jp_p_gl, jp_p_red, jp_p_green, jp_p_blue, jp_p_alpha) => {
+and c_OpenGLESImageProcessor__m_colorMask_5__pODDDD__xGL10_float_float_float_float = (jp_this, jp_p_gl, jp_p_red, jp_p_green, jp_p_blue, jp_p_alpha) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let p_red = ref(jp_p_red)

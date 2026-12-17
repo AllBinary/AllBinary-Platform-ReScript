@@ -71,7 +71,7 @@ and c_DecalAnimationInterfaceFactory__s_getInstance_0 = () => {
     ignore(c_DecalAnimationInterfaceFactory__clinit())
     c_DecalAnimationInterfaceFactory__sget_instance()
 }
-and c_DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO = (jp_this, jp_p_basicGameResources, jp_p_basicColor) => {
+and c_DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO__xBasicGameResources_BasicColor = (jp_this, jp_p_basicGameResources, jp_p_basicColor) => {
   let this = ref(jp_this)
   let p_basicGameResources = ref(jp_p_basicGameResources)
   let p_basicColor = ref(jp_p_basicColor)

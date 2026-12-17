@@ -89,7 +89,7 @@ and c_PaintableToImageUtil__s_getImage_3__pOII = (jp_p_paintableInterface, jp_p_
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_paint_1__hO(l_paintableInterface.contents, l_graphics.contents))
+    ignore(jm_paint_1__hO__xGraphics(l_paintableInterface.contents, l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

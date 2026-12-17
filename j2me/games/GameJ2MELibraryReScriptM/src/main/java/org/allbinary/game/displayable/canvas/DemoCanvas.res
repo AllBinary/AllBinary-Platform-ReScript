@@ -251,7 +251,7 @@ and c_DemoCanvas__init_7 = (jp_this, jp_p_abeClientInformation, jp_p_commandList
     }
     ignore(c_DemoCanvas__uset_overlayPaintable(this.contents, l_overlayPaintable.contents))
     ignore(c_DemoCanvas__uset_highScoresFactoryInterface(this.contents, l_highScoresFactoryInterface.contents))
-    ignore(jm_setDefaultPaintableInterface_1__hO(this.contents, l_paintable.contents))
+    ignore(jm_setDefaultPaintableInterface_1__hO__xPaintable(this.contents, l_paintable.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -305,7 +305,7 @@ and c_DemoCanvas__new_7 = (jp_p_abeClientInformation, jp_p_commandListener, jp_p
   | JReturn(jrv) => jrv
   }
 }
-and c_DemoCanvas__m_onEvent_1__pO = (jp_this, jp_p_eventObject) => {
+and c_DemoCanvas__m_onEvent_1__pO__xAllBinaryEventObject = (jp_this, jp_p_eventObject) => {
   let this = ref(jp_this)
   let p_eventObject = ref(jp_p_eventObject)
   let l_eventObject = ref(0.0)
@@ -320,7 +320,7 @@ and c_DemoCanvas__m_onEvent_1__pO = (jp_this, jp_p_eventObject) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_DemoCanvas__m_onDisplayChangeEvent_1__pO = (jp_this, jp_p_displayChangeEvent) => {
+and c_DemoCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent = (jp_this, jp_p_displayChangeEvent) => {
   let this = ref(jp_this)
   let p_displayChangeEvent = ref(jp_p_displayChangeEvent)
   let l_displayChangeEvent = ref(0.0)
@@ -346,7 +346,7 @@ and c_DemoCanvas__m_onDisplayChangeEvent_1__pO = (jp_this, jp_p_displayChangeEve
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_init_2__hOO(l_scrollSelectionForm.contents, l_rectangle.contents, l_formType.contents))
+            ignore(jm_init_2__hOO__xRectangle_FormType(l_scrollSelectionForm.contents, l_rectangle.contents, l_formType.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -415,7 +415,7 @@ and c_DemoCanvas__m_getCustomCommands_0 = (jp_this) => {
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
-        if ((jm_size_0(l_list.contents) > 0.0) && (jnot(jm_isPurchased_1__hO(l_inApplicationPurchaseFactory.contents, jm_get_1__hI(l_list.contents, 0.0))) != 0.0)) {
+        if ((jm_size_0(l_list.contents) > 0.0) && (jnot(jm_isPurchased_1__hO__xLockableFeature(l_inApplicationPurchaseFactory.contents, jm_get_1__hI(l_list.contents, 0.0))) != 0.0)) {
           ignore(jm_add_1__hU(l_commandList.contents, jgetf_BUY_COMMAND(l_gameCommandsFactory.contents)))
           if (jexc.contents != 0.0) {
             throw(JReturn(0.0))
@@ -475,14 +475,14 @@ and c_DemoCanvas__m_getCustomCommands_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_DemoCanvas__m_initCommands_1__pO = (jp_this, jp_p_cmdListener) => {
+and c_DemoCanvas__m_initCommands_1__pO__xCommandListener = (jp_this, jp_p_cmdListener) => {
   let this = ref(jp_this)
   let p_cmdListener = ref(jp_p_cmdListener)
   let l_cmdListener = ref(0.0)
   let l_commandArray = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N106225 = ref(0.0)
+  let jfirst_N106765 = ref(0.0)
   try {
     l_cmdListener := p_cmdListener.contents
     ignore(jm_removeAllCommands_0(this.contents))
@@ -495,21 +495,21 @@ and c_DemoCanvas__m_initCommands_1__pO = (jp_this, jp_p_cmdListener) => {
     }
     l_size := jr_alen(l_commandArray.contents)
     l_index := 0.0
-    jfirst_N106225 := 1.0
-    if !((jfirst_N106225.contents != 0.0)) {
+    jfirst_N106765 := 1.0
+    if !((jfirst_N106765.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N106225 := 0.0
+    jfirst_N106765 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
-          ignore(jm_addCommand_1__hO(this.contents, jr_aget(l_commandArray.contents, l_index.contents)))
+          ignore(jm_addCommand_1__hO__xCommand(this.contents, jr_aget(l_commandArray.contents, l_index.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N106225.contents != 0.0)) {
+        if !((jfirst_N106765.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N106225 := 0.0
+        jfirst_N106765 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -521,7 +521,7 @@ and c_DemoCanvas__m_initCommands_1__pO = (jp_this, jp_p_cmdListener) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setCommandListener_1__hO(this.contents, l_cmdListener.contents))
+    ignore(jm_setCommandListener_1__hO__xCommandListener(this.contents, l_cmdListener.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -546,7 +546,7 @@ and c_DemoCanvas__m_mediaInit_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_DemoCanvas__m_itemStateChanged_1__pO = (jp_this, jp_p_item) => {
+and c_DemoCanvas__m_itemStateChanged_1__pO__xLcduiItem = (jp_this, jp_p_item) => {
   let this = ref(jp_this)
   let p_item = ref(jp_p_item)
   let l_item = ref(0.0)
@@ -599,7 +599,7 @@ and c_DemoCanvas__m_initMenu_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setMenuForm_1__hO(this.contents, l_scrollSelectionForm.contents))
+    ignore(jm_setMenuForm_1__hO__xScrollSelectionForm(this.contents, l_scrollSelectionForm.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -611,12 +611,12 @@ and c_DemoCanvas__m_initMenu_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_init_2__hOO(l_scrollSelectionForm.contents, l_rectangle2.contents, l_formType2.contents))
+    ignore(jm_init_2__hOO__xRectangle_FormType(l_scrollSelectionForm.contents, l_rectangle2.contents, l_formType2.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
     if (jm_getMenuForm_0(this.contents) != c_ScrollSelectionFormNoneFactory__s_getInstance_0()) {
-      ignore(jm_setMenuInputProcessor_1__hO(this.contents, c_CommandFormInputProcessor__new_4(c_BasicArrayListD__new_0(), ((0.0 -. 1.0)), this.contents, jm_getMenuForm_0(this.contents))))
+      ignore(jm_setMenuInputProcessor_1__hO__xCommandFormInputProcessor(this.contents, c_CommandFormInputProcessor__new_4(c_BasicArrayListD__new_0(), ((0.0 -. 1.0)), this.contents, jm_getMenuForm_0(this.contents))))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -787,7 +787,7 @@ and c_DemoCanvas__m_addGameKeyEvent_2__pIZ = (jp_this, jp_p_keyCode, jp_p_repeat
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_fireEvent_1__hO(c_DownGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent.contents))
+            ignore(jm_fireEvent_1__hO__xGameKeyEvent(c_DownGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -840,7 +840,7 @@ and c_DemoCanvas__m_removeGameKeyEvent_2__pIZ = (jp_this, jp_p_keyCode, jp_p_rep
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_fireEvent_1__hO(c_UpGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent.contents))
+            ignore(jm_fireEvent_1__hO__xGameKeyEvent(c_UpGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -937,7 +937,7 @@ and c_DemoCanvas__m_isGameOver_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_DemoCanvas__m_setLoadStateHashtable_1__pO = (jp_this, jp_p_hashtable) => {
+and c_DemoCanvas__m_setLoadStateHashtable_1__pO__xABHashtable = (jp_this, jp_p_hashtable) => {
   let this = ref(jp_this)
   let p_hashtable = ref(jp_p_hashtable)
   let l_hashtable = ref(0.0)
@@ -983,37 +983,37 @@ and c_DemoCanvas__m_setHighScoreSubmitted_1__pZ = (jp_this, jp_p_isNotUsed) => {
     l_isNotUsed := p_isNotUsed.contents
     0.0
 }
-and c_DemoCanvas__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_DemoCanvas__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
   try {
     l_graphics := p_graphics.contents
-    ignore(jm_paint_1__hO(c_DemoCanvas__uget_paintableInterface(this.contents), l_graphics.contents))
+    ignore(jm_paint_1__hO__xGraphics(c_DemoCanvas__uget_paintableInterface(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_paintXY_3__hOII(c_DemoCanvas__uget_paintedSpecialAnimationInterface(this.contents), l_graphics.contents, 0.0, 0.0))
+    ignore(jm_paintXY_3__hOII__xGraphics_int_int(c_DemoCanvas__uget_paintedSpecialAnimationInterface(this.contents), l_graphics.contents, 0.0, 0.0))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_paint_1__hO(c_DemoCanvas__uget_highScoresPaintable(this.contents), l_graphics.contents))
+    ignore(jm_paint_1__hO__xGraphics(c_DemoCanvas__uget_highScoresPaintable(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_paint_1__hO(jm_getBasicGameDemoPaintable_0(this.contents), l_graphics.contents))
+    ignore(jm_paint_1__hO__xGraphics(jm_getBasicGameDemoPaintable_0(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_paint_1__hO(c_DemoCanvas__uget_overlayPaintable(this.contents), l_graphics.contents))
+    ignore(jm_paint_1__hO__xGraphics(c_DemoCanvas__uget_overlayPaintable(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_paint_1__hO(c_DemoCanvas__uget_fullscreenPaintable(this.contents), l_graphics.contents))
+    ignore(jm_paint_1__hO__xGraphics(c_DemoCanvas__uget_fullscreenPaintable(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_paint_1__hO(c_DemoCanvas__uget_progressPaintable(this.contents), l_graphics.contents))
+    ignore(jm_paint_1__hO__xGraphics(c_DemoCanvas__uget_progressPaintable(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -1022,17 +1022,17 @@ and c_DemoCanvas__m_paint_1__pO = (jp_this, jp_p_graphics) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_DemoCanvas__m_paintThreed_1__pO = (jp_this, jp_p_graphics) => {
+and c_DemoCanvas__m_paintThreed_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
   try {
     l_graphics := p_graphics.contents
-    ignore(jm_paintThreed_1__hO(c_DemoCanvas__uget_paintableInterface(this.contents), l_graphics.contents))
+    ignore(jm_paintThreed_1__hO__xGraphics(c_DemoCanvas__uget_paintableInterface(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_paintThreedXYZ_4__hOIII(c_DemoCanvas__uget_paintedSpecialAnimationInterface(this.contents), l_graphics.contents, 0.0, 0.0, 0.0))
+    ignore(jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(c_DemoCanvas__uget_paintedSpecialAnimationInterface(this.contents), l_graphics.contents, 0.0, 0.0, 0.0))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -1072,7 +1072,7 @@ and c_DemoCanvas__m_demoStateChange_0 = (jp_this) => {
         if (l_highScores.contents == c_NullHighScoresSingletonFactory__s_getInstance_0()) {
           l_newState := 0.0
         } else {
-          ignore(jm_setHighScores_1__hO(jm_getRealHighScoresPaintable_0(this.contents), l_highScores.contents))
+          ignore(jm_setHighScores_1__hO__xHighScores(jm_getRealHighScoresPaintable_0(this.contents), l_highScores.contents))
           if (jexc.contents != 0.0) {
             throw(JReturn(0.0))
           }
@@ -1236,11 +1236,11 @@ and c_DemoCanvas__m_start_0 = (jp_this) => {
   let l_gameCanvas = ref(0.0)
   try {
     l_gameCanvas := c_DemoCanvas__uget_gameCanvas(this.contents)
-    ignore(c_PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jr_str(jr_lit("jls_08db6608c310a9f8"))), jm_toString_1__hO(c_DemoCanvas__uget_stringUtil(this.contents), l_gameCanvas.contents))), this.contents, jgetf_START(c_DemoCanvas__uget_commonStrings(this.contents))))
+    ignore(c_PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jr_str(jr_lit("jls_08db6608c310a9f8"))), jm_toString_1__hO__xAllBinaryGameCanvas(c_DemoCanvas__uget_stringUtil(this.contents), l_gameCanvas.contents))), this.contents, jgetf_START(c_DemoCanvas__uget_commonStrings(this.contents))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_DemoCanvas__uset_canvasThread(this.contents, jm_getInstanceGameCanvasRunnable_1__hO(c_DemoCanvas__uget_threadFactoryUtil(this.contents), l_gameCanvas.contents)))
+    ignore(c_DemoCanvas__uset_canvasThread(this.contents, jm_getInstanceGameCanvasRunnable_1__hO__xAllBinaryGameCanvas(c_DemoCanvas__uget_threadFactoryUtil(this.contents), l_gameCanvas.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -1359,11 +1359,11 @@ and c_DemoCanvas__m_process_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JReturn(0.0))
           }
-          ignore(jm_setThread_1__hO(c_DemoCanvas__uget_demoGameRunnable(this.contents), l_thread.contents))
+          ignore(jm_setThread_1__hO__xThread(c_DemoCanvas__uget_demoGameRunnable(this.contents), l_thread.contents))
           if (jexc.contents != 0.0) {
             throw(JReturn(0.0))
           }
-          ignore(jm_start_1__hO(c_DemoCanvas__uget_threadFactoryUtil(this.contents), l_thread.contents))
+          ignore(jm_start_1__hO__xThread(c_DemoCanvas__uget_threadFactoryUtil(this.contents), l_thread.contents))
           if (jexc.contents != 0.0) {
             throw(JReturn(0.0))
           }
@@ -1578,7 +1578,7 @@ and c_DemoCanvas__m_run_0 = (jp_this) => {
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_setRunnable_1__hO(l_currentDisplayableFactory.contents, l_demoGameRunnable.contents))
+            ignore(jm_setRunnable_1__hO__xDemoGameRunnable(l_currentDisplayableFactory.contents, l_demoGameRunnable.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -1600,7 +1600,7 @@ and c_DemoCanvas__m_run_0 = (jp_this) => {
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_setRunnable_1__hO(l_currentDisplayableFactory.contents, l_demoGameRunnable.contents))
+            ignore(jm_setRunnable_1__hO__xDemoGameRunnable(l_currentDisplayableFactory.contents, l_demoGameRunnable.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -1609,20 +1609,7 @@ and c_DemoCanvas__m_run_0 = (jp_this) => {
               throw(JBreak)
             }
           } else {
-            try {
-              while (jm_isRunning_0(this.contents) != 0.0) {
-                  ignore(jm_run3_0(this.contents))
-                  if (jexc.contents != 0.0) {
-                    throw(JBreak)
-                  }
-              }
-            } catch {
-            | JBreak => ()
-            }
-            if (jexc.contents != 0.0) {
-              throw(JBreak)
-            }
-            ignore(jm_end_0(this.contents))
+            ignore(jm_runCanvasLoop_0(this.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -1645,6 +1632,31 @@ and c_DemoCanvas__m_run_0 = (jp_this) => {
       throw(JReturn(0.0))
     }
     ignore(jm_putF_3__hSOS(c_DemoCanvas__uget_logUtil(this.contents), jgetf_END_RUNNABLE(c_DemoCanvas__uget_commonStrings(this.contents)), this.contents, jgetf_RUN(c_DemoCanvas__uget_commonStrings(this.contents))))
+    if (jexc.contents != 0.0) {
+      throw(JReturn(0.0))
+    }
+    0.0
+  } catch {
+  | JReturn(jrv) => jrv
+  }
+}
+and c_DemoCanvas__m_runCanvasLoop_0 = (jp_this) => {
+  let this = ref(jp_this)
+  try {
+    try {
+      while (jm_isRunning_0(this.contents) != 0.0) {
+          ignore(jm_run3_0(this.contents))
+          if (jexc.contents != 0.0) {
+            throw(JBreak)
+          }
+      }
+    } catch {
+    | JBreak => ()
+    }
+    if (jexc.contents != 0.0) {
+      throw(JReturn(0.0))
+    }
+    ignore(jm_end_0(this.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -1780,7 +1792,7 @@ and c_DemoCanvas__m_end_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_DemoCanvas__m_setGameState_1__pO = (jp_this, jp_p_gameState) => {
+and c_DemoCanvas__m_setGameState_1__pO__xGameState = (jp_this, jp_p_gameState) => {
   let this = ref(jp_this)
   let p_gameState = ref(jp_p_gameState)
   let l_gameState = ref(0.0)
@@ -1837,7 +1849,7 @@ and c_DemoCanvas__m_getRealHighScoresPaintable_0 = (jp_this) => {
   let this = ref(jp_this)
     c_DemoCanvas__uget_realHighScoresPaintable(this.contents)
 }
-and c_DemoCanvas__m_setSpecialAnimationInterface_1__pO = (jp_this, jp_p_specialAnimationInterface) => {
+and c_DemoCanvas__m_setSpecialAnimationInterface_1__pO__xSpecialAnimation = (jp_this, jp_p_specialAnimationInterface) => {
   let this = ref(jp_this)
   let p_specialAnimationInterface = ref(jp_p_specialAnimationInterface)
   let l_specialAnimationInterface = ref(0.0)
@@ -1857,7 +1869,7 @@ and c_DemoCanvas__m_getSpecialAnimationInterface_0 = (jp_this) => {
   let this = ref(jp_this)
     c_DemoCanvas__uget_specialAnimationInterface(this.contents)
 }
-and c_DemoCanvas__m_setPaintableInterface_1__pO = (jp_this, jp_p_paintableInterface) => {
+and c_DemoCanvas__m_setPaintableInterface_1__pO__xPaintableInterface = (jp_this, jp_p_paintableInterface) => {
   let this = ref(jp_this)
   let p_paintableInterface = ref(jp_p_paintableInterface)
   let l_paintableInterface = ref(0.0)
@@ -1869,7 +1881,7 @@ and c_DemoCanvas__m_getPaintableInterface_0 = (jp_this) => {
   let this = ref(jp_this)
     c_DemoCanvas__uget_paintableInterface(this.contents)
 }
-and c_DemoCanvas__m_setDefaultPaintableInterface_1__pO = (jp_this, jp_p_defaultPaintableInterface) => {
+and c_DemoCanvas__m_setDefaultPaintableInterface_1__pO__xPaintable = (jp_this, jp_p_defaultPaintableInterface) => {
   let this = ref(jp_this)
   let p_defaultPaintableInterface = ref(jp_p_defaultPaintableInterface)
   let l_defaultPaintableInterface = ref(0.0)
@@ -1885,7 +1897,7 @@ and c_DemoCanvas__m_getHighScoresFactoryInterface_0 = (jp_this) => {
   let this = ref(jp_this)
     c_DemoCanvas__uget_highScoresFactoryInterface(this.contents)
 }
-and c_DemoCanvas__m_setMenuInputProcessor_1__pO = (jp_this, jp_p_menuInputProcessor) => {
+and c_DemoCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor = (jp_this, jp_p_menuInputProcessor) => {
   let this = ref(jp_this)
   let p_menuInputProcessor = ref(jp_p_menuInputProcessor)
   let l_menuInputProcessor = ref(0.0)
@@ -1901,7 +1913,7 @@ and c_DemoCanvas__m_getMenuForm_0 = (jp_this) => {
   let this = ref(jp_this)
     c_DemoCanvas__uget_menuForm(this.contents)
 }
-and c_DemoCanvas__m_setMenuForm_1__pO = (jp_this, jp_p_menuForm) => {
+and c_DemoCanvas__m_setMenuForm_1__pO__xScrollSelectionForm = (jp_this, jp_p_menuForm) => {
   let this = ref(jp_this)
   let p_menuForm = ref(jp_p_menuForm)
   let l_menuForm = ref(0.0)
@@ -1917,7 +1929,7 @@ and c_DemoCanvas__m_getOverlayPaintable_0 = (jp_this) => {
   let this = ref(jp_this)
     c_DemoCanvas__uget_overlayPaintable(this.contents)
 }
-and c_DemoCanvas__m_setBasicGameDemoPaintable_1__pO = (jp_this, jp_p_basicGameDemoPaintable) => {
+and c_DemoCanvas__m_setBasicGameDemoPaintable_1__pO__xStatePaintable = (jp_this, jp_p_basicGameDemoPaintable) => {
   let this = ref(jp_this)
   let p_basicGameDemoPaintable = ref(jp_p_basicGameDemoPaintable)
   let l_basicGameDemoPaintable = ref(0.0)

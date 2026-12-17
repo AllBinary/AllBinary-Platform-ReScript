@@ -48,7 +48,7 @@ and c_OpenGLBitmap__new_1 = (jp_p_bitmap) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_OpenGLBitmap__m_getPixels_7__pAIIIIII = (jp_this, jp_p_pixels, jp_p_offset, jp_p_stride, jp_p_x, jp_p_y, jp_p_width, jp_p_height) => {
+and c_OpenGLBitmap__m_getPixels_7__pAIIIIII__xintA_int_int_int_int_int_int = (jp_this, jp_p_pixels, jp_p_offset, jp_p_stride, jp_p_x, jp_p_y, jp_p_width, jp_p_height) => {
   let this = ref(jp_this)
   let p_pixels = ref(jp_p_pixels)
   let p_offset = ref(jp_p_offset)
@@ -72,7 +72,7 @@ and c_OpenGLBitmap__m_getPixels_7__pAIIIIII = (jp_this, jp_p_pixels, jp_p_offset
     l_y := p_y.contents
     l_width := p_width.contents
     l_height := p_height.contents
-    ignore(jm_getPixels_7__hAIIIIII(c_OpenGLBitmap__uget_bitmap(this.contents), l_pixels.contents, l_offset.contents, l_stride.contents, l_x.contents, l_y.contents, l_width.contents, l_height.contents))
+    ignore(jm_getPixels_7__hAIIIIII__xintA_int_int_int_int_int_int(c_OpenGLBitmap__uget_bitmap(this.contents), l_pixels.contents, l_offset.contents, l_stride.contents, l_x.contents, l_y.contents, l_width.contents, l_height.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -81,7 +81,7 @@ and c_OpenGLBitmap__m_getPixels_7__pAIIIIII = (jp_this, jp_p_pixels, jp_p_offset
   | JReturn(jrv) => jrv
   }
 }
-and c_OpenGLBitmap__m_setPixels_7__pAIIIIII = (jp_this, jp_p_pixels, jp_p_offset, jp_p_stride, jp_p_x, jp_p_y, jp_p_width, jp_p_height) => {
+and c_OpenGLBitmap__m_setPixels_7__pAIIIIII__xintA_int_int_int_int_int_int = (jp_this, jp_p_pixels, jp_p_offset, jp_p_stride, jp_p_x, jp_p_y, jp_p_width, jp_p_height) => {
   let this = ref(jp_this)
   let p_pixels = ref(jp_p_pixels)
   let p_offset = ref(jp_p_offset)
@@ -105,7 +105,7 @@ and c_OpenGLBitmap__m_setPixels_7__pAIIIIII = (jp_this, jp_p_pixels, jp_p_offset
     l_y := p_y.contents
     l_width := p_width.contents
     l_height := p_height.contents
-    ignore(jm_setPixels_7__hAIIIIII(c_OpenGLBitmap__uget_bitmap(this.contents), l_pixels.contents, l_offset.contents, l_stride.contents, l_x.contents, l_y.contents, l_width.contents, l_height.contents))
+    ignore(jm_setPixels_7__hAIIIIII__xintA_int_int_int_int_int_int(c_OpenGLBitmap__uget_bitmap(this.contents), l_pixels.contents, l_offset.contents, l_stride.contents, l_x.contents, l_y.contents, l_width.contents, l_height.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

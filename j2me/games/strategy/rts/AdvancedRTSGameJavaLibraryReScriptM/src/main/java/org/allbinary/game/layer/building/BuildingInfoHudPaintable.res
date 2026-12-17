@@ -162,7 +162,7 @@ and c_BuildingInfoHudPaintable__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BuildingInfoHudPaintable__m_updateMeasurement_1__pO = (jp_this, jp_p_graphics) => {
+and c_BuildingInfoHudPaintable__m_updateMeasurement_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -178,7 +178,7 @@ and c_BuildingInfoHudPaintable__m_updateMeasurement_1__pO = (jp_this, jp_p_graph
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setX_1__hU(c_BuildingInfoHudPaintable__uget_maxHealthHud(this.contents), ji((c_BuildingInfoHudPaintable__uget_textX(this.contents) +. c_MyFontProcessor__s_defaultStringWidth_2__hOI(l_font.contents, l_totalLength.contents)))))
+    ignore(jm_setX_1__hU(c_BuildingInfoHudPaintable__uget_maxHealthHud(this.contents), ji((c_BuildingInfoHudPaintable__uget_textX(this.contents) +. c_MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font.contents, l_totalLength.contents)))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -191,29 +191,29 @@ and c_BuildingInfoHudPaintable__m_updateMeasurement_1__pO = (jp_this, jp_p_graph
   | JReturn(jrv) => jrv
   }
 }
-and c_BuildingInfoHudPaintable__m_setBasicColorP_1__pO = (jp_this, jp_p_basicColor) => {
+and c_BuildingInfoHudPaintable__m_setBasicColorP_1__pO__xBasicColor = (jp_this, jp_p_basicColor) => {
   let this = ref(jp_this)
   let p_basicColor = ref(jp_p_basicColor)
   let l_basicColor = ref(0.0)
   try {
     l_basicColor := p_basicColor.contents
-    ignore(c_SelectionHudPaintable__m_setBasicColorP_1__hO(this.contents, l_basicColor.contents))
+    ignore(c_SelectionHudPaintable__m_setBasicColorP_1__hO__xBasicColor(this.contents, l_basicColor.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setBasicColorP_1__hO(c_BuildingInfoHudPaintable__uget_productivityHud(this.contents), l_basicColor.contents))
+    ignore(jm_setBasicColorP_1__hO__xBasicColor(c_BuildingInfoHudPaintable__uget_productivityHud(this.contents), l_basicColor.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setBasicColorP_1__hO(c_BuildingInfoHudPaintable__uget_efficiencyHud(this.contents), l_basicColor.contents))
+    ignore(jm_setBasicColorP_1__hO__xBasicColor(c_BuildingInfoHudPaintable__uget_efficiencyHud(this.contents), l_basicColor.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setBasicColorP_1__hO(c_BuildingInfoHudPaintable__uget_healthHud(this.contents), l_basicColor.contents))
+    ignore(jm_setBasicColorP_1__hO__xBasicColor(c_BuildingInfoHudPaintable__uget_healthHud(this.contents), l_basicColor.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setBasicColorP_1__hO(c_BuildingInfoHudPaintable__uget_maxHealthHud(this.contents), l_basicColor.contents))
+    ignore(jm_setBasicColorP_1__hO__xBasicColor(c_BuildingInfoHudPaintable__uget_maxHealthHud(this.contents), l_basicColor.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -222,33 +222,33 @@ and c_BuildingInfoHudPaintable__m_setBasicColorP_1__pO = (jp_this, jp_p_basicCol
   | JReturn(jrv) => jrv
   }
 }
-and c_BuildingInfoHudPaintable__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_BuildingInfoHudPaintable__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
   try {
     l_graphics := p_graphics.contents
-    ignore(c_SelectionHudPaintable__m_paint_1__hO(this.contents, l_graphics.contents))
+    ignore(c_SelectionHudPaintable__m_paint_1__hO__xGraphics(this.contents, l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_process_1__hO(c_BuildingInfoHudPaintable__uget_myFontProcessor(this.contents), l_graphics.contents))
+    ignore(jm_process_1__hO__xGraphics(c_BuildingInfoHudPaintable__uget_myFontProcessor(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_paint_1__hO(c_BuildingInfoHudPaintable__uget_productivityHud(this.contents), l_graphics.contents))
+    ignore(jm_paint_1__hO__xGraphics(c_BuildingInfoHudPaintable__uget_productivityHud(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_paint_1__hO(c_BuildingInfoHudPaintable__uget_efficiencyHud(this.contents), l_graphics.contents))
+    ignore(jm_paint_1__hO__xGraphics(c_BuildingInfoHudPaintable__uget_efficiencyHud(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_paint_1__hO(c_BuildingInfoHudPaintable__uget_healthHud(this.contents), l_graphics.contents))
+    ignore(jm_paint_1__hO__xGraphics(c_BuildingInfoHudPaintable__uget_healthHud(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_paint_1__hO(c_BuildingInfoHudPaintable__uget_maxHealthHud(this.contents), l_graphics.contents))
+    ignore(jm_paint_1__hO__xGraphics(c_BuildingInfoHudPaintable__uget_maxHealthHud(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -300,7 +300,7 @@ and c_BuildingInfoHudPaintable__m_updateSelectionInfo_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BuildingInfoHudPaintable__m_setRtsLayer_1__pO = (jp_this, jp_p_rtsLayer) => {
+and c_BuildingInfoHudPaintable__m_setRtsLayer_1__pO__xPathFindingLayerInterface = (jp_this, jp_p_rtsLayer) => {
   let this = ref(jp_this)
   let p_rtsLayer = ref(jp_p_rtsLayer)
   let l_rtsLayer = ref(0.0)
@@ -308,7 +308,7 @@ and c_BuildingInfoHudPaintable__m_setRtsLayer_1__pO = (jp_this, jp_p_rtsLayer) =
     ignore(c_BuildingInfoHudPaintable__uset_rtsLayer(this.contents, l_rtsLayer.contents))
     0.0
 }
-// jclass BuildingNumberHud extends SelectionHudPaintable
+// jclass BuildingNumberHud extends NumberStringHud
 // jfield BuildingNumberHud baseTextX baseY row prefixLength positionBeforeMeasurement
 // jouter BuildingNumberHud BuildingInfoHudPaintable
 let c_BuildingNumberHud__sinit = ref(0.0)
@@ -317,7 +317,7 @@ and c_BuildingNumberHud__clinit = () => {
       0.0
     } else {
       c_BuildingNumberHud__sinit := 1.0
-      ignore(c_SelectionHudPaintable__clinit())
+      ignore(c_NumberStringHud__clinit())
       0.0
     }
 }
@@ -325,7 +325,7 @@ and c_BuildingNumberHud__initFields = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_BuildingInfoHudPaintable__init_9 = (jp_this, jp_p_label, jp_p_maximum, jp_p_basicHudFactory, jp_p_basicColor, jp_p_baseTextX, jp_p_baseY, jp_p_row, jp_p_prefixLength, jp_p_positionBeforeMeasurement) => {
+and c_BuildingNumberHud__init_9 = (jp_this, jp_p_label, jp_p_maximum, jp_p_basicHudFactory, jp_p_basicColor, jp_p_baseTextX, jp_p_baseY, jp_p_row, jp_p_prefixLength, jp_p_positionBeforeMeasurement) => {
   let this = ref(jp_this)
   let p_label = ref(jp_p_label)
   let p_maximum = ref(jp_p_maximum)
@@ -355,22 +355,22 @@ and c_BuildingInfoHudPaintable__init_9 = (jp_this, jp_p_label, jp_p_maximum, jp_
     l_row := p_row.contents
     l_prefixLength := p_prefixLength.contents
     l_positionBeforeMeasurement := p_positionBeforeMeasurement.contents
-    ignore(c_SelectionHudPaintable__init_6(this.contents, l_label.contents, l_maximum.contents, jgetf_ABSOLUTE(l_basicHudFactory.contents), jgetf_HORIZONTAL(l_basicHudFactory.contents), 0.0, l_basicColor.contents))
+    ignore(c_NumberStringHud__init_6(this.contents, l_label.contents, l_maximum.contents, jgetf_ABSOLUTE(l_basicHudFactory.contents), jgetf_HORIZONTAL(l_basicHudFactory.contents), 0.0, l_basicColor.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_BuildingInfoHudPaintable__initFields(this.contents))
-    ignore(c_BuildingInfoHudPaintable__uset_baseTextX(this.contents, l_baseTextX.contents))
-    ignore(c_BuildingInfoHudPaintable__uset_baseY(this.contents, l_baseY.contents))
-    ignore(c_BuildingInfoHudPaintable__uset_row(this.contents, l_row.contents))
-    ignore(c_BuildingInfoHudPaintable__uset_prefixLength(this.contents, l_prefixLength.contents))
-    ignore(c_BuildingInfoHudPaintable__uset_positionBeforeMeasurement(this.contents, l_positionBeforeMeasurement.contents))
+    ignore(c_BuildingNumberHud__initFields(this.contents))
+    ignore(c_BuildingNumberHud__uset_baseTextX(this.contents, l_baseTextX.contents))
+    ignore(c_BuildingNumberHud__uset_baseY(this.contents, l_baseY.contents))
+    ignore(c_BuildingNumberHud__uset_row(this.contents, l_row.contents))
+    ignore(c_BuildingNumberHud__uset_prefixLength(this.contents, l_prefixLength.contents))
+    ignore(c_BuildingNumberHud__uset_positionBeforeMeasurement(this.contents, l_positionBeforeMeasurement.contents))
     0.0
   } catch {
   | JReturn(jrv) => jrv
   }
 }
-and c_BuildingInfoHudPaintable__new_9 = (jp_p_label, jp_p_maximum, jp_p_basicHudFactory, jp_p_basicColor, jp_p_baseTextX, jp_p_baseY, jp_p_row, jp_p_prefixLength, jp_p_positionBeforeMeasurement) => {
+and c_BuildingNumberHud__new_9 = (jp_p_label, jp_p_maximum, jp_p_basicHudFactory, jp_p_basicColor, jp_p_baseTextX, jp_p_baseY, jp_p_row, jp_p_prefixLength, jp_p_positionBeforeMeasurement) => {
   let p_label = ref(jp_p_label)
   let p_maximum = ref(jp_p_maximum)
   let p_basicHudFactory = ref(jp_p_basicHudFactory)
@@ -382,9 +382,9 @@ and c_BuildingInfoHudPaintable__new_9 = (jp_p_label, jp_p_maximum, jp_p_basicHud
   let p_positionBeforeMeasurement = ref(jp_p_positionBeforeMeasurement)
   let this = ref(0.0)
   try {
-    ignore(c_BuildingInfoHudPaintable__clinit())
-    this := jnew(jcid_BuildingInfoHudPaintable, jsize_BuildingInfoHudPaintable)
-    ignore(c_BuildingInfoHudPaintable__init_9(this.contents, p_label.contents, p_maximum.contents, p_basicHudFactory.contents, p_basicColor.contents, p_baseTextX.contents, p_baseY.contents, p_row.contents, p_prefixLength.contents, p_positionBeforeMeasurement.contents))
+    ignore(c_BuildingNumberHud__clinit())
+    this := jnew(jcid_BuildingNumberHud, jsize_BuildingNumberHud)
+    ignore(c_BuildingNumberHud__init_9(this.contents, p_label.contents, p_maximum.contents, p_basicHudFactory.contents, p_basicColor.contents, p_baseTextX.contents, p_baseY.contents, p_row.contents, p_prefixLength.contents, p_positionBeforeMeasurement.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -393,15 +393,15 @@ and c_BuildingInfoHudPaintable__new_9 = (jp_p_label, jp_p_maximum, jp_p_basicHud
   | JReturn(jrv) => jrv
   }
 }
-and c_BuildingInfoHudPaintable__m_updateMeasurement_1__pO = (jp_this, jp_p_graphics) => {
+and c_BuildingNumberHud__m_updateMeasurement_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
   let l_font = ref(0.0)
   try {
     l_graphics := p_graphics.contents
-    if (jnot(c_BuildingInfoHudPaintable__uget_positionBeforeMeasurement(this.contents)) != 0.0) {
-      ignore(c_SelectionHudPaintable__m_updateMeasurement_1__hO(this.contents, l_graphics.contents))
+    if (jnot(c_BuildingNumberHud__uget_positionBeforeMeasurement(this.contents)) != 0.0) {
+      ignore(c_NumberStringHud__m_updateMeasurement_1__hO__xGraphics(this.contents, l_graphics.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -410,16 +410,16 @@ and c_BuildingInfoHudPaintable__m_updateMeasurement_1__pO = (jp_this, jp_p_graph
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_BuildingInfoHudPaintable__uset_updateMaxWidth(this.contents, ji((c_BuildingInfoHudPaintable__uget_baseTextX(this.contents) +. ji(jr_imul(c_BuildingInfoHudPaintable__uget_prefixLength(this.contents), jm_getHeight_0(l_font.contents)))))))
+    ignore(c_BuildingNumberHud__uset_updateMaxWidth(this.contents, ji((c_BuildingNumberHud__uget_baseTextX(this.contents) +. ji(jr_imul(c_BuildingNumberHud__uget_prefixLength(this.contents), jm_getHeight_0(l_font.contents)))))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_BuildingInfoHudPaintable__uset_updateMaxHeight(this.contents, ji((c_BuildingInfoHudPaintable__uget_baseY(this.contents) +. ji(jr_imul(c_BuildingInfoHudPaintable__uget_row(this.contents), jm_getHeight_0(l_font.contents)))))))
+    ignore(c_BuildingNumberHud__uset_updateMaxHeight(this.contents, ji((c_BuildingNumberHud__uget_baseY(this.contents) +. ji(jr_imul(c_BuildingNumberHud__uget_row(this.contents), jm_getHeight_0(l_font.contents)))))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    if (c_BuildingInfoHudPaintable__uget_positionBeforeMeasurement(this.contents) != 0.0) {
-      ignore(c_SelectionHudPaintable__m_updateMeasurement_1__hO(this.contents, l_graphics.contents))
+    if (c_BuildingNumberHud__uget_positionBeforeMeasurement(this.contents) != 0.0) {
+      ignore(c_NumberStringHud__m_updateMeasurement_1__hO__xGraphics(this.contents, l_graphics.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }

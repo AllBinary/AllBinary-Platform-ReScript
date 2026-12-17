@@ -88,14 +88,14 @@ and c_BasicArrayListUtil__s_getInstance_0 = () => {
     ignore(c_BasicArrayListUtil__clinit())
     c_BasicArrayListUtil__sget_instance()
 }
-and c_BasicArrayListUtil__m_getRandom_1__pO = (jp_this, jp_p_list) => {
+and c_BasicArrayListUtil__m_getRandom_1__pO__xBasicArrayList = (jp_this, jp_p_list) => {
   let this = ref(jp_this)
   let p_list = ref(jp_p_list)
   let l_list = ref(0.0)
   let l_i_random = ref(0.0)
   try {
     l_list := p_list.contents
-    l_i_random := jm_getRandomIndex_1__hO(this.contents, l_list.contents)
+    l_i_random := jm_getRandomIndex_1__hO__xBasicArrayList(this.contents, l_list.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -104,14 +104,14 @@ and c_BasicArrayListUtil__m_getRandom_1__pO = (jp_this, jp_p_list) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicArrayListUtil__m_getRandomIndex_1__pO = (jp_this, jp_p_list) => {
+and c_BasicArrayListUtil__m_getRandomIndex_1__pO__xBasicArrayList = (jp_this, jp_p_list) => {
   let this = ref(jp_this)
   let p_list = ref(jp_p_list)
   let l_list = ref(0.0)
     l_list := p_list.contents
     jm_getAbsoluteNextInt_1__hI(c_BasicArrayListUtil__uget_myRandomFactory(this.contents), jm_size_0(l_list.contents))
 }
-and c_BasicArrayListUtil__m_reverse_1__pO = (jp_this, jp_p_list) => {
+and c_BasicArrayListUtil__m_reverse_1__pO__xBasicArrayList = (jp_this, jp_p_list) => {
   let this = ref(jp_this)
   let p_list = ref(jp_p_list)
   let l_list = ref(0.0)
@@ -147,7 +147,7 @@ and c_BasicArrayListUtil__m_reverse_1__pO = (jp_this, jp_p_list) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_addAt_2__hIO(l_list.contents, ji((l_secondSwapIndex.contents +. 1.0)), l_temp.contents))
+          ignore(jm_addAt_2__hIO__xint_Any(l_list.contents, ji((l_secondSwapIndex.contents +. 1.0)), l_temp.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -167,7 +167,7 @@ and c_BasicArrayListUtil__m_reverse_1__pO = (jp_this, jp_p_list) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicArrayListUtil__m_log_1__pO = (jp_this, jp_p_list) => {
+and c_BasicArrayListUtil__m_log_1__pO__xBasicArrayList = (jp_this, jp_p_list) => {
   let this = ref(jp_this)
   let p_list = ref(jp_p_list)
   let l_list = ref(0.0)
@@ -288,7 +288,7 @@ and c_BasicArrayListUtil__s_main_1__pA = (jp_p_args) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_reverse_1__hO(c_BasicArrayListUtil__s_getInstance_0(), l_list.contents))
+    ignore(jm_reverse_1__hO__xBasicArrayList(c_BasicArrayListUtil__s_getInstance_0(), l_list.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

@@ -57,7 +57,7 @@ and c_ScreenRelationalUtil__s_getInstance_0 = () => {
     ignore(c_ScreenRelationalUtil__clinit())
     c_ScreenRelationalUtil__sget_instance()
 }
-and c_ScreenRelationalUtil__m_getScaleImage_1__pO = (jp_this, jp_p_image) => {
+and c_ScreenRelationalUtil__m_getScaleImage_1__pO__xImage = (jp_this, jp_p_image) => {
   let this = ref(jp_this)
   let p_image = ref(jp_p_image)
   let l_image = ref(0.0)

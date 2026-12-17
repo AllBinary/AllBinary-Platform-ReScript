@@ -70,7 +70,7 @@ and c_UserEmailConfigurationView__init_1 = (jp_this, jp_p_node) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_userEmailEventsConfigurationNode := c_DomSearchHelper__s_getNodeNoThrow_2__hSO(c_UserEmailEventsConfigurationData__sget_NAME(), l_childNodeList.contents)
+    l_userEmailEventsConfigurationNode := c_DomSearchHelper__s_getNodeNoThrow_2__hSO__xString_NodeList(c_UserEmailEventsConfigurationData__sget_NAME(), l_childNodeList.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -138,7 +138,7 @@ and c_UserEmailConfigurationView__m_getEmailConfigurationInterface_0 = (jp_this)
   let this = ref(jp_this)
     c_UserEmailConfigurationView__uget_userEmailConfigurationInterface(this.contents)
 }
-and c_UserEmailConfigurationView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_UserEmailConfigurationView__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -158,7 +158,7 @@ and c_UserEmailConfigurationView__m_toXmlNode_1__pO = (jp_this, jp_p_document) =
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_node := c_ModDomHelper__s_createNameValueNodes_3__hOSO(l_document.contents, c_UserEmailConfigurationData__sget_NAME(), l_hashMap.contents)
+    l_node := c_ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document.contents, c_UserEmailConfigurationData__sget_NAME(), l_hashMap.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -174,7 +174,7 @@ and c_UserEmailConfigurationView__m_toXmlNode_1__pO = (jp_this, jp_p_document) =
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hU(l_node.contents, jm_toXmlNode_1__hO(l_userEmailEventsConfigurationView.contents, l_document.contents)))
+    ignore(jm_appendChild_1__hU(l_node.contents, jm_toXmlNode_1__hO__xDocument(l_userEmailEventsConfigurationView.contents, l_document.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

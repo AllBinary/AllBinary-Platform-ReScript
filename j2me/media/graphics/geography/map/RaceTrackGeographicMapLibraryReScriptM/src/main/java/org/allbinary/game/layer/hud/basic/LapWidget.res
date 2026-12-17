@@ -87,7 +87,7 @@ and c_LapWidget__new_3 = (jp_p_location, jp_p_direction, jp_p_basicColor) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_LapWidget__m_update_1__pO = (jp_this, jp_p_lapInfo) => {
+and c_LapWidget__m_update_1__pO__xLapInfo = (jp_this, jp_p_lapInfo) => {
   let this = ref(jp_this)
   let p_lapInfo = ref(jp_p_lapInfo)
   let l_lapInfo = ref(0.0)
@@ -127,13 +127,13 @@ and c_LapWidget__m_update_1__pO = (jp_this, jp_p_lapInfo) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_LapWidget__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_LapWidget__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
   try {
     l_graphics := p_graphics.contents
-    ignore(c_BasicHud__m_paintString_2__hOS(this.contents, l_graphics.contents, c_LapWidget__uget_string(this.contents)))
+    ignore(c_BasicHud__m_paintString_2__hOS__xGraphics_String(this.contents, l_graphics.contents, c_LapWidget__uget_string(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

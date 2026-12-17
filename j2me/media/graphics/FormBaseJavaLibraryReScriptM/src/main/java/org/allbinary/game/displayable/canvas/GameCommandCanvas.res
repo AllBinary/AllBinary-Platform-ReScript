@@ -137,7 +137,7 @@ and c_GameCommandCanvas__init_4 = (jp_this, jp_p_cmdListener, jp_p_name, jp_p_ba
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_initCommands_1__hO(this.contents, l_cmdListener.contents))
+    ignore(jm_initCommands_1__hO__xCommandListener(this.contents, l_cmdListener.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -190,7 +190,7 @@ and c_GameCommandCanvas__new_4 = (jp_p_cmdListener, jp_p_name, jp_p_backgroundBa
   | JReturn(jrv) => jrv
   }
 }
-and c_GameCommandCanvas__m_updateMeasurement_1__pO = (jp_this, jp_p_graphics) => {
+and c_GameCommandCanvas__m_updateMeasurement_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -202,7 +202,7 @@ and c_GameCommandCanvas__m_updateMeasurement_1__pO = (jp_this, jp_p_graphics) =>
     l_font := jm_getFont_0(l_graphics.contents)
     try {
       while !((jexc.contents != 0.0)) {
-          ignore(jm_putF_3__hSOS(c_GameCommandCanvas__uget_logUtil(this.contents), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jgetf_START(c_GameCommandCanvas__uget_commonStrings(this.contents))), jgetf_FD_WIDTH(c_GameCommandCanvas__uget_canvasStrings(this.contents))), c_MyFontProcessor__s_defaultCharWidth_1__hO(l_font.contents)), jgetf_FD_HEIGHT(c_GameCommandCanvas__uget_canvasStrings(this.contents))), jm_getHeight_0(l_font.contents))), this.contents, jgetf_UPDATE_MEASUREMENT(c_GameCommandCanvas__uget_canvasStrings(this.contents))))
+          ignore(jm_putF_3__hSOS(c_GameCommandCanvas__uget_logUtil(this.contents), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jgetf_START(c_GameCommandCanvas__uget_commonStrings(this.contents))), jgetf_FD_WIDTH(c_GameCommandCanvas__uget_canvasStrings(this.contents))), c_MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font.contents)), jgetf_FD_HEIGHT(c_GameCommandCanvas__uget_canvasStrings(this.contents))), jm_getHeight_0(l_font.contents))), this.contents, jgetf_UPDATE_MEASUREMENT(c_GameCommandCanvas__uget_canvasStrings(this.contents))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -248,7 +248,7 @@ and c_GameCommandCanvas__m_updateMeasurement_1__pO = (jp_this, jp_p_graphics) =>
   | JReturn(jrv) => jrv
   }
 }
-and c_GameCommandCanvas__m_onEvent_1__pO = (jp_this, jp_p_eventObject) => {
+and c_GameCommandCanvas__m_onEvent_1__pO__xAllBinaryEventObject = (jp_this, jp_p_eventObject) => {
   let this = ref(jp_this)
   let p_eventObject = ref(jp_p_eventObject)
   let l_eventObject = ref(0.0)
@@ -263,7 +263,7 @@ and c_GameCommandCanvas__m_onEvent_1__pO = (jp_this, jp_p_eventObject) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GameCommandCanvas__m_onDisplayChangeEvent_1__pO = (jp_this, jp_p_displayChangeEvent) => {
+and c_GameCommandCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent = (jp_this, jp_p_displayChangeEvent) => {
   let this = ref(jp_this)
   let p_displayChangeEvent = ref(jp_p_displayChangeEvent)
   let l_displayChangeEvent = ref(0.0)
@@ -279,7 +279,7 @@ and c_GameCommandCanvas__m_onDisplayChangeEvent_1__pO = (jp_this, jp_p_displayCh
   | JReturn(jrv) => jrv
   }
 }
-and c_GameCommandCanvas__m_initCommands_1__pO = (jp_this, jp_p_cmdListener) => {
+and c_GameCommandCanvas__m_initCommands_1__pO__xCommandListener = (jp_this, jp_p_cmdListener) => {
   let this = ref(jp_this)
   let p_cmdListener = ref(jp_p_cmdListener)
   let l_cmdListener = ref(0.0)
@@ -293,7 +293,7 @@ and c_GameCommandCanvas__m_initCommands_1__pO = (jp_this, jp_p_cmdListener) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setCommandListener_1__hO(this.contents, l_cmdListener.contents))
+    ignore(jm_setCommandListener_1__hO__xCommandListener(this.contents, l_cmdListener.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -312,7 +312,7 @@ and c_GameCommandCanvas__m_initMenu_0 = (jp_this) => {
     }
     ignore(c_GameCommandCanvas__uset_menuForm(this.contents, l_form.contents))
     if (l_form.contents != c_ScrollSelectionFormNoneFactory__s_getInstance_0()) {
-      ignore(jm_setMenuInputProcessor_1__hO(this.contents, c_ImmediateCommandFormInputProcessor__new_4(c_BasicArrayListD__new_0(), ((0.0 -. 1.0)), this.contents, l_form.contents)))
+      ignore(jm_setMenuInputProcessor_1__hO__xImmediateCommandFormInputProcessor(this.contents, c_ImmediateCommandFormInputProcessor__new_4(c_BasicArrayListD__new_0(), ((0.0 -. 1.0)), this.contents, l_form.contents)))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -568,11 +568,11 @@ and c_GameCommandCanvas__m_addGameKeyEvent_3__pIIZ = (jp_this, jp_p_keyCode, jp_
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_fireEvent_1__hO(c_GameCommandCanvas__uget_downGameKeyEventHandler(this.contents), l_gameKeyEvent.contents))
+            ignore(jm_fireEvent_1__hO__xGameKeyEvent(c_GameCommandCanvas__uget_downGameKeyEventHandler(this.contents), l_gameKeyEvent.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(c_GameCommandCanvas__uget_downGameKeyEventHandler(this.contents), l_deviceId.contents), l_gameKeyEvent.contents))
+            ignore(jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(c_GameCommandCanvas__uget_downGameKeyEventHandler(this.contents), l_deviceId.contents), l_gameKeyEvent.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -627,11 +627,11 @@ and c_GameCommandCanvas__m_removeGameKeyEvent_3__pIIZ = (jp_this, jp_p_keyCode, 
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_fireEvent_1__hO(c_GameCommandCanvas__uget_upGameKeyEventHandler(this.contents), l_gameKeyEvent.contents))
+            ignore(jm_fireEvent_1__hO__xGameKeyEvent(c_GameCommandCanvas__uget_upGameKeyEventHandler(this.contents), l_gameKeyEvent.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(c_GameCommandCanvas__uget_upGameKeyEventHandler(this.contents), l_deviceId.contents), l_gameKeyEvent.contents))
+            ignore(jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(c_GameCommandCanvas__uget_upGameKeyEventHandler(this.contents), l_deviceId.contents), l_gameKeyEvent.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -663,17 +663,17 @@ and c_GameCommandCanvas__m_removeGameKeyEvent_3__pIIZ = (jp_this, jp_p_keyCode, 
   | JReturn(jrv) => jrv
   }
 }
-and c_GameCommandCanvas__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_GameCommandCanvas__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
   try {
     l_graphics := p_graphics.contents
-    ignore(jm_process_1__hO(c_GameCommandCanvas__uget_myFontProcessor(this.contents), l_graphics.contents))
+    ignore(jm_process_1__hO__xGraphics(c_GameCommandCanvas__uget_myFontProcessor(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_paint_1__hO(c_GameCommandCanvas__uget_menuPaintable(this.contents), l_graphics.contents))
+    ignore(jm_paint_1__hO__xGraphics(c_GameCommandCanvas__uget_menuPaintable(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -686,7 +686,7 @@ and c_GameCommandCanvas__m_paint_1__pO = (jp_this, jp_p_graphics) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GameCommandCanvas__m_setMenuInputProcessor_1__pO = (jp_this, jp_p_menuInputProcessor) => {
+and c_GameCommandCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor = (jp_this, jp_p_menuInputProcessor) => {
   let this = ref(jp_this)
   let p_menuInputProcessor = ref(jp_p_menuInputProcessor)
   let l_menuInputProcessor = ref(0.0)

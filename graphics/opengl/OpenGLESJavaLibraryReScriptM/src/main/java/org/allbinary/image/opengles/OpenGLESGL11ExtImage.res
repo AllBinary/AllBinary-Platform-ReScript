@@ -85,7 +85,7 @@ and c_OpenGLESGL11ExtImage__new_3 = (jp_p_image, jp_p_bitmapFactory, jp_p_textur
   | JReturn(jrv) => jrv
   }
 }
-and c_OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO = (jp_this, jp_p_displayChangeEvent) => {
+and c_OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent = (jp_this, jp_p_displayChangeEvent) => {
   let this = ref(jp_this)
   let p_displayChangeEvent = ref(jp_p_displayChangeEvent)
   let l_displayChangeEvent = ref(0.0)
@@ -121,7 +121,7 @@ and c_OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO = (jp_this, jp_p_displa
   | JReturn(jrv) => jrv
   }
 }
-and c_OpenGLESGL11ExtImage__m_set_1__pO = (jp_this, jp_p_gl) => {
+and c_OpenGLESGL11ExtImage__m_set_1__pO__xGL = (jp_this, jp_p_gl) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let l_gl = ref(0.0)
@@ -133,7 +133,7 @@ and c_OpenGLESGL11ExtImage__m_set_1__pO = (jp_this, jp_p_gl) => {
       throw(JReturn(0.0))
     }
     l_gl11 := l_gl.contents
-    if (c_OpenGLESImage__m_initTexture_1__hO(this.contents, l_gl11.contents) != 0.0) {
+    if (c_OpenGLESImage__m_initTexture_1__hO__xGL11(this.contents, l_gl11.contents) != 0.0) {
       ignore(jm_load_6__hOIIOIZ(c_OpenGLESGL11ExtImage__uget_textureFactory(this.contents), l_gl11.contents, c_GL10__sget_GL_TEXTURE_2D(), 0.0, this.contents, 0.0, 1.0))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
@@ -156,7 +156,7 @@ and c_OpenGLESGL11ExtImage__m_set_1__pO = (jp_this, jp_p_gl) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_OpenGLESGL11ExtImage__m_draw_4__pOIII = (jp_this, jp_p_gl, jp_p_x, jp_p_y, jp_p_z) => {
+and c_OpenGLESGL11ExtImage__m_draw_4__pOIII__xGL10_int_int_int = (jp_this, jp_p_gl, jp_p_x, jp_p_y, jp_p_z) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let p_x = ref(jp_p_x)

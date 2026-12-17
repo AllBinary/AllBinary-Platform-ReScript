@@ -143,7 +143,7 @@ and c_AllBinaryGameLayerManager__m_getBackgroundBasicColor_0 = (jp_this) => {
   let this = ref(jp_this)
     c_AllBinaryGameLayerManager__uget_backgroundBasicColor(this.contents)
 }
-and c_AllBinaryGameLayerManager__m_setBackgroundBasicColor_1__pO = (jp_this, jp_p_backgroundBasicColor) => {
+and c_AllBinaryGameLayerManager__m_setBackgroundBasicColor_1__pO__xBasicColor = (jp_this, jp_p_backgroundBasicColor) => {
   let this = ref(jp_this)
   let p_backgroundBasicColor = ref(jp_p_backgroundBasicColor)
   let l_backgroundBasicColor = ref(0.0)
@@ -163,7 +163,7 @@ and c_AllBinaryGameLayerManager__m_getForegroundBasicColor_0 = (jp_this) => {
   let this = ref(jp_this)
     c_AllBinaryGameLayerManager__uget_foregroundBasicColor(this.contents)
 }
-and c_AllBinaryGameLayerManager__m_setForegroundBasicColor_1__pO = (jp_this, jp_p_foregroundBasicColor) => {
+and c_AllBinaryGameLayerManager__m_setForegroundBasicColor_1__pO__xBasicColor = (jp_this, jp_p_foregroundBasicColor) => {
   let this = ref(jp_this)
   let p_foregroundBasicColor = ref(jp_p_foregroundBasicColor)
   let l_foregroundBasicColor = ref(0.0)
@@ -183,7 +183,7 @@ and c_AllBinaryGameLayerManager__m_getGameInfo_0 = (jp_this) => {
   let this = ref(jp_this)
     c_AllBinaryGameLayerManager__uget_gameInfo(this.contents)
 }
-and c_AllBinaryGameLayerManager__m_setGameInfo_1__pO = (jp_this, jp_p_gameInfo) => {
+and c_AllBinaryGameLayerManager__m_setGameInfo_1__pO__xGameInfo = (jp_this, jp_p_gameInfo) => {
   let this = ref(jp_this)
   let p_gameInfo = ref(jp_p_gameInfo)
   let l_gameInfo = ref(0.0)
@@ -191,7 +191,7 @@ and c_AllBinaryGameLayerManager__m_setGameInfo_1__pO = (jp_this, jp_p_gameInfo) 
     ignore(c_AllBinaryGameLayerManager__uset_gameInfo(this.contents, l_gameInfo.contents))
     0.0
 }
-and c_AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO = (jp_this, jp_p_list) => {
+and c_AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO__xBasicArrayList = (jp_this, jp_p_list) => {
   let this = ref(jp_this)
   let p_list = ref(jp_p_list)
   let l_list = ref(0.0)
@@ -229,7 +229,7 @@ and c_AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO = (jp_this, jp_p_
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setLayerProcessorArray_1__hA(this.contents, l_layerProcessorInterfaceArray.contents))
+    ignore(jm_setLayerProcessorArray_1__hA__xLayerProcessorA(this.contents, l_layerProcessorInterfaceArray.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -238,7 +238,7 @@ and c_AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO = (jp_this, jp_p_
   | JReturn(jrv) => jrv
   }
 }
-and c_AllBinaryGameLayerManager__m_setPlayerGameInputCompositeInterface_1__pO = (jp_this, jp_p_playerGameInputCompositeInterface) => {
+and c_AllBinaryGameLayerManager__m_setPlayerGameInputCompositeInterface_1__pO__xPlayerGameInputCompositeInterface = (jp_this, jp_p_playerGameInputCompositeInterface) => {
   let this = ref(jp_this)
   let p_playerGameInputCompositeInterface = ref(jp_p_playerGameInputCompositeInterface)
   let l_playerGameInputCompositeInterface = ref(0.0)

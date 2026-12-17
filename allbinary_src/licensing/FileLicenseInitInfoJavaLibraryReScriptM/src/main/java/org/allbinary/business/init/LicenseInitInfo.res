@@ -141,7 +141,7 @@ and c_LicenseInitInfo__m_getServerList_0 = (jp_this) => {
   let this = ref(jp_this)
     c_LicenseInitInfo__uget_serverVector(this.contents)
 }
-and c_LicenseInitInfo__m_setServerList_1__pO = (jp_this, jp_p_servers) => {
+and c_LicenseInitInfo__m_setServerList_1__pO__xBasicArrayList = (jp_this, jp_p_servers) => {
   let this = ref(jp_this)
   let p_servers = ref(jp_p_servers)
   let l_servers = ref(0.0)

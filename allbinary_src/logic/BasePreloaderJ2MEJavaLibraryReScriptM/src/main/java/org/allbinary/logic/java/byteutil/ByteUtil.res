@@ -72,7 +72,7 @@ and c_ByteUtil__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ByteUtil__m_xor_2__pAI = (jp_this, jp_p_array, jp_p_mask) => {
+and c_ByteUtil__m_xor_2__pAI__xbyteA_byte = (jp_this, jp_p_array, jp_p_mask) => {
   let this = ref(jp_this)
   let p_array = ref(jp_p_array)
   let p_mask = ref(jp_p_mask)
@@ -115,7 +115,7 @@ and c_ByteUtil__m_xor_2__pAI = (jp_this, jp_p_array, jp_p_mask) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ByteUtil__m_not_1__pA = (jp_this, jp_p_array) => {
+and c_ByteUtil__m_not_1__pA__xbyteA = (jp_this, jp_p_array) => {
   let this = ref(jp_this)
   let p_array = ref(jp_p_array)
   let l_array = ref(0.0)
@@ -149,7 +149,7 @@ and c_ByteUtil__m_not_1__pA = (jp_this, jp_p_array) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ByteUtil__m_xorByte_2__pAI = (jp_this, jp_p_array, jp_p_index) => {
+and c_ByteUtil__m_xorByte_2__pAI__xbyteA_int = (jp_this, jp_p_array, jp_p_index) => {
   let this = ref(jp_this)
   let p_array = ref(jp_p_array)
   let p_index = ref(jp_p_index)
@@ -183,9 +183,9 @@ and c_ByteUtil__m_xorByte_2__pAI = (jp_this, jp_p_array, jp_p_index) => {
     if (l_index.contents == 7.0) {
       l_mask := jr_i8(((0.0 -. 127.0)))
     }
-    jm_xor_2__hAI(this.contents, l_array.contents, l_mask.contents)
+    jm_xor_2__hAI__xbyteA_byte(this.contents, l_array.contents, l_mask.contents)
 }
-and c_ByteUtil__m_compare_2__pAA = (jp_this, jp_p_newByteArray, jp_p_oldByteArray) => {
+and c_ByteUtil__m_compare_2__pAA__xbyteA_byteA = (jp_this, jp_p_newByteArray, jp_p_oldByteArray) => {
   let this = ref(jp_this)
   let p_newByteArray = ref(jp_p_newByteArray)
   let p_oldByteArray = ref(jp_p_oldByteArray)
@@ -225,7 +225,7 @@ and c_ByteUtil__m_compare_2__pAA = (jp_this, jp_p_newByteArray, jp_p_oldByteArra
   | JReturn(jrv) => jrv
   }
 }
-and c_ByteUtil__m_compareWithStats_4__pAIAA = (jp_this, jp_p_newByteArray, jp_p_newSize, jp_p_oldByteArray, jp_p_stats) => {
+and c_ByteUtil__m_compareWithStats_4__pAIAA__xbyteA_int_byteA_intA = (jp_this, jp_p_newByteArray, jp_p_newSize, jp_p_oldByteArray, jp_p_stats) => {
   let this = ref(jp_this)
   let p_newByteArray = ref(jp_p_newByteArray)
   let p_newSize = ref(jp_p_newSize)

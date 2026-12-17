@@ -151,7 +151,7 @@ and c_NoTemplateTransformInfoObjectConfig__new_3 = (jp_p_transformInfoInterface,
   | JReturn(jrv) => jrv
   }
 }
-and c_NoTemplateTransformInfoObjectConfig__m_generate_1__pO = (jp_this, jp_p_objectConfigDocument) => {
+and c_NoTemplateTransformInfoObjectConfig__m_generate_1__pO__xDocument = (jp_this, jp_p_objectConfigDocument) => {
   let this = ref(jp_this)
   let p_objectConfigDocument = ref(jp_p_objectConfigDocument)
   let l_objectConfigDocument = ref(0.0)
@@ -165,7 +165,7 @@ and c_NoTemplateTransformInfoObjectConfig__m_generate_1__pO = (jp_this, jp_p_obj
   let l_newObjectConfigDocument = ref(0.0)
   try {
     l_objectConfigDocument := p_objectConfigDocument.contents
-    l_docString := c_XmlDocumentHelper__s_toString_1__hO(l_objectConfigDocument.contents)
+    l_docString := c_XmlDocumentHelper__s_toString_1__hO__xDocument(l_objectConfigDocument.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -216,7 +216,7 @@ and c_NoTemplateTransformInfoObjectConfig__m_generate_1__pO = (jp_this, jp_p_obj
       throw(JReturn(0.0))
     }
     if (jm_contains_1__hU(c_LogConfigTypes__sget_LOGGING(), jgetf_VIEW(c_LogConfigTypeFactory__s_getInstance_0())) != 0.0) {
-      ignore(jm_putF_3__hSOS(c_NoTemplateTransformInfoObjectConfig__uget_logUtil(this.contents), jr_concat(jr_str(jr_lit("jls_4f4b33a74005914e")), c_XmlDocumentHelper__s_toString_1__hO(l_newObjectConfigDocument.contents)), this.contents, jr_str(jr_lit("jls_9589b49b5825ffb9"))))
+      ignore(jm_putF_3__hSOS(c_NoTemplateTransformInfoObjectConfig__uget_logUtil(this.contents), jr_concat(jr_str(jr_lit("jls_4f4b33a74005914e")), c_XmlDocumentHelper__s_toString_1__hO__xDocument(l_newObjectConfigDocument.contents)), this.contents, jr_str(jr_lit("jls_9589b49b5825ffb9"))))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }

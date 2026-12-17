@@ -107,7 +107,7 @@ and c_AndroidServicesUtil__m_isServiceRunning_1__pS = (jp_this, jp_p_name) => {
   let l_serviceName = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N77343 = ref(0.0)
+  let jfirst_N77671 = ref(0.0)
   try {
     l_name := p_name.contents
     l_activityManager := jm_getSystemService_1__hU(jm_getContext_0(c_AndroidServicesUtil__uget_resourceUtil(this.contents)), c_Context__sget_ACTIVITY_SERVICE())
@@ -126,11 +126,11 @@ and c_AndroidServicesUtil__m_isServiceRunning_1__pS = (jp_this, jp_p_name) => {
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N77343 := 1.0
-    if !((jfirst_N77343.contents != 0.0)) {
+    jfirst_N77671 := 1.0
+    if !((jfirst_N77671.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N77343 := 0.0
+    jfirst_N77671 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_runningServiceInfo := jm_get_1__hI(l_runningServicesList.contents, l_index.contents)
@@ -145,10 +145,10 @@ and c_AndroidServicesUtil__m_isServiceRunning_1__pS = (jp_this, jp_p_name) => {
           if (jm_indexOf_1__hS(l_serviceName.contents, l_name.contents) >= 0.0) {
             throw(JReturn(1.0))
           }
-        if !((jfirst_N77343.contents != 0.0)) {
+        if !((jfirst_N77671.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N77343 := 0.0
+        jfirst_N77671 := 0.0
       }
     } catch {
     | JBreak => ()

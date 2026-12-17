@@ -56,7 +56,7 @@ and c_Movement__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_Movement__m_init_3__pOII = (jp_this, jp_p_speedBasicDecimal, jp_p_angle, jp_p_otherAngle) => {
+and c_Movement__m_init_3__pOII__xBasicDecimal_int_int = (jp_this, jp_p_speedBasicDecimal, jp_p_angle, jp_p_otherAngle) => {
   let this = ref(jp_this)
   let p_speedBasicDecimal = ref(jp_p_speedBasicDecimal)
   let p_angle = ref(jp_p_angle)
@@ -69,7 +69,7 @@ and c_Movement__m_init_3__pOII = (jp_this, jp_p_speedBasicDecimal, jp_p_angle, j
     l_otherAngle := p_otherAngle.contents
     0.0
 }
-and c_Movement__m_process_1__pO = (jp_this, jp_p_layer) => {
+and c_Movement__m_process_1__pO__xAllBinaryGameLayer = (jp_this, jp_p_layer) => {
   let this = ref(jp_this)
   let p_layer = ref(jp_p_layer)
   let l_layer = ref(0.0)

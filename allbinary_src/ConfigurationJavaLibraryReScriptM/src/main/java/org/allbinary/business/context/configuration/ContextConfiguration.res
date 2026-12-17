@@ -54,7 +54,7 @@ and c_ContextConfiguration__init_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setEmailServerConfigurationInterface_1__hO(this.contents, c_EmailServerConfiguration__new_0()))
+    ignore(jm_setEmailServerConfigurationInterface_1__hO__xEmailServerConfigurationInterface(this.contents, c_EmailServerConfiguration__new_0()))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -92,7 +92,7 @@ and c_ContextConfiguration__init_1 = (jp_this, jp_p_hashMap) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setEmailServerConfigurationInterface_1__hO(this.contents, c_EmailServerConfiguration__new_1(l_hashMap.contents)))
+    ignore(jm_setEmailServerConfigurationInterface_1__hO__xEmailServerConfigurationInterface(this.contents, c_EmailServerConfiguration__new_1(l_hashMap.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -120,7 +120,7 @@ and c_ContextConfiguration__m_getEmailServerConfigurationInterface_0 = (jp_this)
   let this = ref(jp_this)
     c_ContextConfiguration__uget_emailServerConfigurationInterface(this.contents)
 }
-and c_ContextConfiguration__m_setEmailServerConfigurationInterface_1__pO = (jp_this, jp_p_emailServerConfigurationInterface) => {
+and c_ContextConfiguration__m_setEmailServerConfigurationInterface_1__pO__xEmailServerConfigurationInterface = (jp_this, jp_p_emailServerConfigurationInterface) => {
   let this = ref(jp_this)
   let p_emailServerConfigurationInterface = ref(jp_p_emailServerConfigurationInterface)
   let l_emailServerConfigurationInterface = ref(0.0)

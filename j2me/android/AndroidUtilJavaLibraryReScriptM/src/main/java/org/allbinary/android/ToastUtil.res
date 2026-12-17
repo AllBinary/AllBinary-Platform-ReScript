@@ -66,7 +66,7 @@ and c_ToastUtil__s_getInstance_0 = () => {
     ignore(c_ToastUtil__clinit())
     c_ToastUtil__sget_instance()
 }
-and c_ToastUtil__m_makeToast_4__pOOSI = (jp_this, jp_p_view, jp_p_context, jp_p_message, jp_p_time) => {
+and c_ToastUtil__m_makeToast_4__pOOSI__xView_Context_String_int = (jp_this, jp_p_view, jp_p_context, jp_p_message, jp_p_time) => {
   let this = ref(jp_this)
   let p_view = ref(jp_p_view)
   let p_context = ref(jp_p_context)
@@ -81,7 +81,7 @@ and c_ToastUtil__m_makeToast_4__pOOSI = (jp_this, jp_p_view, jp_p_context, jp_p_
     l_context := p_context.contents
     l_message := p_message.contents
     l_time := p_time.contents
-    ignore(jm_post_1__hO(l_view.contents, c_MakeToast__new_3(l_context.contents, l_message.contents, l_time.contents)))
+    ignore(jm_post_1__hO__xMakeToast(l_view.contents, c_MakeToast__new_3(l_context.contents, l_message.contents, l_time.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -107,7 +107,7 @@ and c_MakeToast__initFields = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_ToastUtil__init_3 = (jp_this, jp_p_context, jp_p_string, jp_p_time) => {
+and c_MakeToast__init_3 = (jp_this, jp_p_context, jp_p_string, jp_p_time) => {
   let this = ref(jp_this)
   let p_context = ref(jp_p_context)
   let p_string = ref(jp_p_string)
@@ -123,24 +123,24 @@ and c_ToastUtil__init_3 = (jp_this, jp_p_context, jp_p_string, jp_p_time) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_ToastUtil__initFields(this.contents))
-    ignore(c_ToastUtil__uset_context(this.contents, l_context.contents))
-    ignore(c_ToastUtil__uset_string(this.contents, l_string.contents))
-    ignore(c_ToastUtil__uset_time(this.contents, l_time.contents))
+    ignore(c_MakeToast__initFields(this.contents))
+    ignore(c_MakeToast__uset_context(this.contents, l_context.contents))
+    ignore(c_MakeToast__uset_string(this.contents, l_string.contents))
+    ignore(c_MakeToast__uset_time(this.contents, l_time.contents))
     0.0
   } catch {
   | JReturn(jrv) => jrv
   }
 }
-and c_ToastUtil__new_3 = (jp_p_context, jp_p_string, jp_p_time) => {
+and c_MakeToast__new_3 = (jp_p_context, jp_p_string, jp_p_time) => {
   let p_context = ref(jp_p_context)
   let p_string = ref(jp_p_string)
   let p_time = ref(jp_p_time)
   let this = ref(0.0)
   try {
-    ignore(c_ToastUtil__clinit())
-    this := jnew(jcid_ToastUtil, jsize_ToastUtil)
-    ignore(c_ToastUtil__init_3(this.contents, p_context.contents, p_string.contents, p_time.contents))
+    ignore(c_MakeToast__clinit())
+    this := jnew(jcid_MakeToast, jsize_MakeToast)
+    ignore(c_MakeToast__init_3(this.contents, p_context.contents, p_string.contents, p_time.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -149,7 +149,7 @@ and c_ToastUtil__new_3 = (jp_p_context, jp_p_string, jp_p_time) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ToastUtil__m_run_0 = (jp_this) => {
+and c_MakeToast__m_run_0 = (jp_this) => {
   let this = ref(jp_this)
   let l_logUtil = ref(0.0)
   let l_e = ref(0.0)
@@ -159,11 +159,11 @@ and c_ToastUtil__m_run_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_show_0(c_Toast__s_makeText_3__hOSI(c_ToastUtil__uget_context(this.contents), c_ToastUtil__uget_string(this.contents), c_ToastUtil__uget_time(this.contents))))
+    ignore(jm_show_0(c_Toast__s_makeText_3__hOSI(c_MakeToast__uget_context(this.contents), c_MakeToast__uget_string(this.contents), c_MakeToast__uget_time(this.contents))))
     try {
       while !((jexc.contents != 0.0)) {
           throw(JBreak)
-        ignore(jm_show_0(c_Toast__s_makeText_3__hOSI(c_ToastUtil__uget_context(this.contents), c_ToastUtil__uget_string(this.contents), c_ToastUtil__uget_time(this.contents))))
+        ignore(jm_show_0(c_Toast__s_makeText_3__hOSI(c_MakeToast__uget_context(this.contents), c_MakeToast__uget_string(this.contents), c_MakeToast__uget_time(this.contents))))
       }
     } catch {
     | JBreak => ()

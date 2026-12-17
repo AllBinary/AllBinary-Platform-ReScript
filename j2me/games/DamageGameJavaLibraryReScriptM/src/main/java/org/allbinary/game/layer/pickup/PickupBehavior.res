@@ -101,7 +101,7 @@ and c_PickupBehavior__new_2 = (jp_p_ownerLayerInterface, jp_p_countedIndex) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_PickupBehavior__m_doPickup_1__pO = (jp_this, jp_p_pickupProcessorInterface) => {
+and c_PickupBehavior__m_doPickup_1__pO__xPickupProcessorInterface = (jp_this, jp_p_pickupProcessorInterface) => {
   let this = ref(jp_this)
   let p_pickupProcessorInterface = ref(jp_p_pickupProcessorInterface)
   let l_pickupProcessorInterface = ref(0.0)
@@ -144,7 +144,7 @@ and c_PickupBehavior__m_doPickup_1__pO = (jp_this, jp_p_pickupProcessorInterface
   | JReturn(jrv) => jrv
   }
 }
-and c_PickupBehavior__m_doPickupLayer_1__pO = (jp_this, jp_p_pickupLayerInterface) => {
+and c_PickupBehavior__m_doPickupLayer_1__pO__xPickedUpLayerInterface = (jp_this, jp_p_pickupLayerInterface) => {
   let this = ref(jp_this)
   let p_pickupLayerInterface = ref(jp_p_pickupLayerInterface)
   let l_pickupLayerInterface = ref(0.0)
@@ -169,13 +169,13 @@ and c_PickupBehavior__m_doPickupLayer_1__pO = (jp_this, jp_p_pickupLayerInterfac
             throw(JBreak)
           }
           if ((((l_pickedUpLayerType.contents == jgetf_BEAM(l_pickedUpLayerTypeFactory.contents)) || (l_pickedUpLayerType.contents == jgetf_MINE(l_pickedUpLayerTypeFactory.contents))) || (l_pickedUpLayerType.contents == jgetf_PROJECTILE(l_pickedUpLayerTypeFactory.contents))) || (l_pickedUpLayerType.contents == jgetf_ENHANCEMENT(l_pickedUpLayerTypeFactory.contents))) {
-            ignore(jm_add_1__hO(this.contents, l_pickedUpLayerInterfaceFactoryInterface.contents))
+            ignore(jm_add_1__hO__xCountedPickedUpLayerInterfaceFactoryInterface(this.contents, l_pickedUpLayerInterfaceFactoryInterface.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
           } else if (jm_getPickedUpLayerType_0(l_pickedUpLayerInterfaceFactoryInterface.contents) == jgetf_PART(l_pickedUpLayerTypeFactory.contents)) {
             l_collidableDestroyableDamageableLayer := c_PickupBehavior__uget_ownerLayerInterface(this.contents)
-            ignore(jm_addPart_1__hO(l_collidableDestroyableDamageableLayer.contents, l_pickedUpLayerInterfaceFactoryInterface.contents))
+            ignore(jm_addPart_1__hO__xPickedUpLayerInterfaceFactoryInterface(l_collidableDestroyableDamageableLayer.contents, l_pickedUpLayerInterfaceFactoryInterface.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -183,7 +183,7 @@ and c_PickupBehavior__m_doPickupLayer_1__pO = (jp_this, jp_p_pickupLayerInterfac
             ()
           } else {
             l_pickupProcessorInterface := l_pickedUpLayerInterfaceFactoryInterface.contents
-            ignore(jm_doPickup_1__hO(this.contents, l_pickupProcessorInterface.contents))
+            ignore(jm_doPickup_1__hO__xPickupProcessorInterface(this.contents, l_pickupProcessorInterface.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -218,7 +218,7 @@ and c_PickupBehavior__m_doPickupLayer_1__pO = (jp_this, jp_p_pickupLayerInterfac
   | JReturn(jrv) => jrv
   }
 }
-and c_PickupBehavior__m_add_1__pO = (jp_this, jp_p_countedPickedUpLayerInterfaceFactoryInterface) => {
+and c_PickupBehavior__m_add_1__pO__xCountedPickedUpLayerInterfaceFactoryInterface = (jp_this, jp_p_countedPickedUpLayerInterfaceFactoryInterface) => {
   let this = ref(jp_this)
   let p_countedPickedUpLayerInterfaceFactoryInterface = ref(jp_p_countedPickedUpLayerInterfaceFactoryInterface)
   let l_countedPickedUpLayerInterfaceFactoryInterface = ref(0.0)
@@ -229,7 +229,7 @@ and c_PickupBehavior__m_add_1__pO = (jp_this, jp_p_countedPickedUpLayerInterface
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addAt_2__hOI(this.contents, l_countedPickedUpLayerInterfaceFactoryInterface.contents, l_partIndex.contents))
+    ignore(jm_addAt_2__hOI__xCountedPickedUpLayerInterfaceFactoryInterface_int(this.contents, l_countedPickedUpLayerInterfaceFactoryInterface.contents, l_partIndex.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -238,7 +238,7 @@ and c_PickupBehavior__m_add_1__pO = (jp_this, jp_p_countedPickedUpLayerInterface
   | JReturn(jrv) => jrv
   }
 }
-and c_PickupBehavior__m_addAt_2__pOI = (jp_this, jp_p_countedPickedUpLayerInterfaceFactoryInterface, jp_p_partIndex) => {
+and c_PickupBehavior__m_addAt_2__pOI__xCountedPickedUpLayerInterfaceFactoryInterface_int = (jp_this, jp_p_countedPickedUpLayerInterfaceFactoryInterface, jp_p_partIndex) => {
   let this = ref(jp_this)
   let p_countedPickedUpLayerInterfaceFactoryInterface = ref(jp_p_countedPickedUpLayerInterfaceFactoryInterface)
   let p_partIndex = ref(jp_p_partIndex)
@@ -263,7 +263,7 @@ and c_PickupBehavior__m_addAt_2__pOI = (jp_this, jp_p_countedPickedUpLayerInterf
   | JReturn(jrv) => jrv
   }
 }
-and c_PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA = (jp_this, jp_p_pickedUpLayerTypeArray) => {
+and c_PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA__xPickedUpLayerTypeA = (jp_this, jp_p_pickedUpLayerTypeArray) => {
   let this = ref(jp_this)
   let p_pickedUpLayerTypeArray = ref(jp_p_pickedUpLayerTypeArray)
   let l_pickedUpLayerTypeArray = ref(0.0)
@@ -273,9 +273,9 @@ and c_PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA = (j
   let l_nextCountedLayerInterfaceFactory = ref(0.0)
   let l_countedPickedUpLayerInterfaceFactory = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N74677 = ref(0.0)
+  let jfirst_N74692 = ref(0.0)
   let l_index2 = ref(0.0)
-  let jfirst_N74775 = ref(0.0)
+  let jfirst_N74790 = ref(0.0)
   try {
     l_pickedUpLayerTypeArray := p_pickedUpLayerTypeArray.contents
     l_collidableDestroyableDamageableLayer := c_PickupBehavior__uget_ownerLayerInterface(this.contents)
@@ -287,11 +287,11 @@ and c_PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA = (j
     l_nextCountedLayerInterfaceFactory := 0.0
     l_countedPickedUpLayerInterfaceFactory := 0.0
     l_index := c_PickupBehavior__uget_countedIndex(this.contents)
-    jfirst_N74677 := 1.0
-    if !((jfirst_N74677.contents != 0.0)) {
+    jfirst_N74692 := 1.0
+    if !((jfirst_N74692.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N74677 := 0.0
+    jfirst_N74692 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_nextCountedLayerInterfaceFactory := jr_aget(jm_getPartInterfaceArray_0(l_collidableDestroyableDamageableLayer.contents), l_index.contents)
@@ -303,23 +303,23 @@ and c_PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA = (j
             throw(JBreak)
           }
           l_index2 := jr_alen(l_pickedUpLayerTypeArray.contents)
-          jfirst_N74775 := 1.0
-          jfirst_N74775 := 0.0
+          jfirst_N74790 := 1.0
+          jfirst_N74790 := 0.0
           while !(!((jr_predec(l_index2) >= 0.0))) {
                 if (jm_getPickedUpLayerType_0(l_countedPickedUpLayerInterfaceFactory.contents) == jr_aget(l_pickedUpLayerTypeArray.contents, l_index2.contents)) {
                   if (jm_getTotal_0(l_nextCountedLayerInterfaceFactory.contents) > 0.0) {
                     throw(JReturn(l_nextCountedLayerInterfaceFactory.contents))
                   }
                 }
-              jfirst_N74775 := 0.0
+              jfirst_N74790 := 0.0
           }
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N74677.contents != 0.0)) {
+        if !((jfirst_N74692.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N74677 := 0.0
+        jfirst_N74692 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -342,7 +342,7 @@ and c_PickupBehavior__m_getCountedLayerInterfaceFactoryForSlot_1__pI = (jp_this,
   let l_size = ref(0.0)
   let l_nextCountedLayerInterfaceFactory = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N75310 = ref(0.0)
+  let jfirst_N75325 = ref(0.0)
   try {
     l_slotIndex := p_slotIndex.contents
     l_currentSlot := 0.0
@@ -354,11 +354,11 @@ and c_PickupBehavior__m_getCountedLayerInterfaceFactoryForSlot_1__pI = (jp_this,
     l_size := jr_alen(l_partInterfaceArray.contents)
     l_nextCountedLayerInterfaceFactory := 0.0
     l_index := c_PickupBehavior__uget_countedIndex(this.contents)
-    jfirst_N75310 := 1.0
-    if !((jfirst_N75310.contents != 0.0)) {
+    jfirst_N75325 := 1.0
+    if !((jfirst_N75325.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N75310 := 0.0
+    jfirst_N75325 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_nextCountedLayerInterfaceFactory := jr_aget(jm_getPartInterfaceArray_0(l_collidableDestroyableDamageableLayer.contents), l_index.contents)
@@ -372,10 +372,10 @@ and c_PickupBehavior__m_getCountedLayerInterfaceFactoryForSlot_1__pI = (jp_this,
               l_currentSlot := ji((l_currentSlot.contents +. 1.0))
             }
           }
-        if !((jfirst_N75310.contents != 0.0)) {
+        if !((jfirst_N75325.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N75310 := 0.0
+        jfirst_N75325 := 0.0
       }
     } catch {
     | JBreak => ()

@@ -103,7 +103,7 @@ and c_PrintLicenseInitInfo__m_printInitInfo_0 = (jp_this) => {
   let l_list = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N68497 = ref(0.0)
+  let jfirst_N68617 = ref(0.0)
   let l_e = ref(0.0)
   try {
     l_licenseInitInfo := jm_getLicenseInitInfo_0(this.contents)
@@ -122,21 +122,21 @@ and c_PrintLicenseInitInfo__m_printInitInfo_0 = (jp_this) => {
             throw(JBreak)
           }
           l_index := 0.0
-          jfirst_N68497 := 1.0
-          if !((jfirst_N68497.contents != 0.0)) {
+          jfirst_N68617 := 1.0
+          if !((jfirst_N68617.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N68497 := 0.0
+          jfirst_N68617 := 0.0
           try {
             while !(!((l_index.contents < l_size.contents))) {
                 ignore(jr_println(jr_concat(jr_str(jr_lit("jls_530931797cb83722")), jr_strOf(jm_get_1__hI(l_list.contents, l_index.contents)))))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-              if !((jfirst_N68497.contents != 0.0)) {
+              if !((jfirst_N68617.contents != 0.0)) {
                 l_index := ji((l_index.contents +. 1.0))
               }
-              jfirst_N68497 := 0.0
+              jfirst_N68617 := 0.0
             }
           } catch {
           | JBreak => ()

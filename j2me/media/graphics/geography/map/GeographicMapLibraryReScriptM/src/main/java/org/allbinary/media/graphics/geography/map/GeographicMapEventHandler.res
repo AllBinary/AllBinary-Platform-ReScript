@@ -81,14 +81,14 @@ and c_GeographicMapEventHandler__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GeographicMapEventHandler__m_addListener_1__pO = (jp_this, jp_p_gameLayer) => {
+and c_GeographicMapEventHandler__m_addListener_1__pO__xAllBinaryGameLayer = (jp_this, jp_p_gameLayer) => {
   let this = ref(jp_this)
   let p_gameLayer = ref(jp_p_gameLayer)
   let l_gameLayer = ref(0.0)
   try {
     l_gameLayer := p_gameLayer.contents
-    if (jnot(jm_contains_1__hO(c_GeographicMapEventHandler__uget_list(this.contents), l_gameLayer.contents)) != 0.0) {
-      ignore(jm_add_1__hO(c_GeographicMapEventHandler__uget_list(this.contents), l_gameLayer.contents))
+    if (jnot(jm_contains_1__hO__xAllBinaryGameLayer(c_GeographicMapEventHandler__uget_list(this.contents), l_gameLayer.contents)) != 0.0) {
+      ignore(jm_add_1__hO__xAllBinaryGameLayer(c_GeographicMapEventHandler__uget_list(this.contents), l_gameLayer.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -114,17 +114,17 @@ and c_GeographicMapEventHandler__m_removeAllListeners_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GeographicMapEventHandler__m_removeListener_1__pO = (jp_this, jp_p_eventListenerInterface) => {
+and c_GeographicMapEventHandler__m_removeListener_1__pO__xEventListenerInterface = (jp_this, jp_p_eventListenerInterface) => {
   let this = ref(jp_this)
   let p_eventListenerInterface = ref(jp_p_eventListenerInterface)
   let l_eventListenerInterface = ref(0.0)
   try {
     l_eventListenerInterface := p_eventListenerInterface.contents
-    ignore(jm_remove_1__hO(c_GeographicMapEventHandler__uget_list(this.contents), l_eventListenerInterface.contents))
+    ignore(jm_remove_1__hO__xEventListenerInterface(c_GeographicMapEventHandler__uget_list(this.contents), l_eventListenerInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_BasicEventHandler__m_removeListener_1__hO(this.contents, l_eventListenerInterface.contents))
+    ignore(c_BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this.contents, l_eventListenerInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -136,13 +136,13 @@ and c_GeographicMapEventHandler__m_removeListener_1__pO = (jp_this, jp_p_eventLi
 and c_GeographicMapEventHandler__m_fireEvent_0 = (jp_this) => {
   let this = ref(jp_this)
   let l_index = ref(0.0)
-  let jfirst_N69961 = ref(0.0)
+  let jfirst_N69976 = ref(0.0)
   let l_gameLayer = ref(0.0)
   let l_e = ref(0.0)
   try {
     l_index := jm_size_0(c_GeographicMapEventHandler__uget_list(this.contents))
-    jfirst_N69961 := 1.0
-    jfirst_N69961 := 0.0
+    jfirst_N69976 := 1.0
+    jfirst_N69976 := 0.0
     try {
       while !(!((jr_predec(l_index) >= 0.0))) {
           l_gameLayer := jm_get_1__hI(c_GeographicMapEventHandler__uget_list(this.contents), l_index.contents)
@@ -169,7 +169,7 @@ and c_GeographicMapEventHandler__m_fireEvent_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        jfirst_N69961 := 0.0
+        jfirst_N69976 := 0.0
       }
     } catch {
     | JBreak => ()

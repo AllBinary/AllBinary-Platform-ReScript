@@ -199,7 +199,7 @@ and c_GameKeyMappingFactory__m_getGameKey_1__pI = (jp_this, jp_p_key) => {
     l_key := p_key.contents
     jr_aget(c_GameKeyMappingFactory__uget_intKeyToGameKey(this.contents), l_key.contents)
 }
-and c_GameKeyMappingFactory__m_setGameKey_1__pO = (jp_this, jp_p_gameKey) => {
+and c_GameKeyMappingFactory__m_setGameKey_1__pO__xGameKey = (jp_this, jp_p_gameKey) => {
   let this = ref(jp_this)
   let p_gameKey = ref(jp_p_gameKey)
   let l_gameKey = ref(0.0)

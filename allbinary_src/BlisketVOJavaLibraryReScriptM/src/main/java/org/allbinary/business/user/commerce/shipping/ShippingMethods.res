@@ -96,7 +96,7 @@ and c_ShippingMethods__m_getShippingInterface_1__pS = (jp_this, jp_p_name) => {
   let l_shipping = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N70384 = ref(0.0)
+  let jfirst_N70486 = ref(0.0)
   let l_error = ref(0.0)
   try {
     l_name := p_name.contents
@@ -106,11 +106,11 @@ and c_ShippingMethods__m_getShippingInterface_1__pS = (jp_this, jp_p_name) => {
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N70384 := 1.0
-    if !((jfirst_N70384.contents != 0.0)) {
+    jfirst_N70486 := 1.0
+    if !((jfirst_N70486.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N70384 := 0.0
+    jfirst_N70486 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_shipping := jm_get_1__hI(c_ShippingMethods__uget_shippingVector(this.contents), l_index.contents)
@@ -120,10 +120,10 @@ and c_ShippingMethods__m_getShippingInterface_1__pS = (jp_this, jp_p_name) => {
           if (jm_compareTo_1__hS(l_name.contents, jm_getName_0(l_shipping.contents)) == 0.0) {
             throw(JReturn(l_shipping.contents))
           }
-        if !((jfirst_N70384.contents != 0.0)) {
+        if !((jfirst_N70486.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N70384 := 0.0
+        jfirst_N70486 := 0.0
       }
     } catch {
     | JBreak => ()

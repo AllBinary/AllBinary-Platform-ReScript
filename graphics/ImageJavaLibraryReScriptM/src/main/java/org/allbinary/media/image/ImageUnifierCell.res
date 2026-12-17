@@ -44,11 +44,11 @@ and c_ImageUnifierCell__init_2 = (jp_this, jp_p_width, jp_p_height) => {
       throw(JReturn(0.0))
     }
     ignore(c_ImageUnifierCell__initFields(this.contents))
-    ignore(jm_setWidth_1__hO(this.contents, l_width.contents))
+    ignore(jm_setWidth_1__hO__xInteger(this.contents, l_width.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setHeight_1__hO(this.contents, l_height.contents))
+    ignore(jm_setHeight_1__hO__xInteger(this.contents, l_height.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -77,7 +77,7 @@ and c_ImageUnifierCell__m_getWidth_0 = (jp_this) => {
   let this = ref(jp_this)
     c_ImageUnifierCell__uget_width(this.contents)
 }
-and c_ImageUnifierCell__m_setWidth_1__pO = (jp_this, jp_p_width) => {
+and c_ImageUnifierCell__m_setWidth_1__pO__xInteger = (jp_this, jp_p_width) => {
   let this = ref(jp_this)
   let p_width = ref(jp_p_width)
   let l_width = ref(0.0)
@@ -89,7 +89,7 @@ and c_ImageUnifierCell__m_getHeight_0 = (jp_this) => {
   let this = ref(jp_this)
     c_ImageUnifierCell__uget_height(this.contents)
 }
-and c_ImageUnifierCell__m_setHeight_1__pO = (jp_this, jp_p_height) => {
+and c_ImageUnifierCell__m_setHeight_1__pO__xInteger = (jp_this, jp_p_height) => {
   let this = ref(jp_this)
   let p_height = ref(jp_p_height)
   let l_height = ref(0.0)

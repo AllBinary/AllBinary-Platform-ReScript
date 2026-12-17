@@ -155,11 +155,11 @@ and c_InitializeCloud__m_initialize_5__pSZZII = (jp_this, jp_p_cloud, jp_p_overw
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            l_file := c_AbFile__s_createAbFileFromAbPath_1__hO(l_path.contents)
+            l_file := c_AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_path.contents)
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            l_fileBasicArrayList := jm_search_2__hOZ(c_Directory__s_getInstance_0(), l_file.contents, 1.0)
+            l_fileBasicArrayList := jm_search_2__hOZ__xAbFile_boolean(c_Directory__s_getInstance_0(), l_file.contents, 1.0)
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -229,7 +229,7 @@ and c_InitializeCloud__m_initialize_5__pSZZII = (jp_this, jp_p_cloud, jp_p_overw
                   if (jm_isDirectory_0(l_nextFile.contents) != 0.0) {
                     ()
                   } else {
-                    ignore(jm_copyToCloud_6__hOOOSZZ(c_FileUtil__s_getInstance_0(), l_nextFile.contents, l_path.contents, l_realPath.contents, l_cloud.contents, l_overwriteNewer.contents, l_overwriteAll.contents))
+                    ignore(jm_copyToCloud_6__hOOOSZZ__xAbFile_AbPath_AbPath_String_boolean_boolean(c_FileUtil__s_getInstance_0(), l_nextFile.contents, l_path.contents, l_realPath.contents, l_cloud.contents, l_overwriteNewer.contents, l_overwriteAll.contents))
                     if (jexc.contents != 0.0) {
                       throw(JBreak)
                     }

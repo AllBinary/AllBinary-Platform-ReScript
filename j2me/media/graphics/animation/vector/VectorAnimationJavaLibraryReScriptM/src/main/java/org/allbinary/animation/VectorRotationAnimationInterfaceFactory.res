@@ -60,7 +60,7 @@ and c_VectorRotationAnimationInterfaceFactory__init_3 = (jp_this, jp_p_currentPo
     }
     ignore(c_VectorRotationAnimationInterfaceFactory__initFields(this.contents))
     ignore(c_VectorRotationAnimationInterfaceFactory__uset_currentPoints(this.contents, l_currentPoints.contents))
-    ignore(jm_setBasicColorP_1__hO(this.contents, l_basicColor.contents))
+    ignore(jm_setBasicColorP_1__hO__xBasicColor(this.contents, l_basicColor.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -94,7 +94,7 @@ and c_VectorRotationAnimationInterfaceFactory__m_getInstance_1__pI = (jp_this, j
     l_instanceId := p_instanceId.contents
     c_VectorRotationAnimation__new_3(c_VectorRotationAnimationInterfaceFactory__uget_currentPoints(this.contents), jm_getBasicColorP_0(this.contents), jm_getOrCreateInstance_0(c_VectorRotationAnimationInterfaceFactory__uget_animationBehaviorFactory(this.contents)))
 }
-and c_VectorRotationAnimationInterfaceFactory__m_setBasicColorP_1__pO = (jp_this, jp_p_basicColor) => {
+and c_VectorRotationAnimationInterfaceFactory__m_setBasicColorP_1__pO__xBasicColor = (jp_this, jp_p_basicColor) => {
   let this = ref(jp_this)
   let p_basicColor = ref(jp_p_basicColor)
   let l_basicColor = ref(0.0)
@@ -106,7 +106,7 @@ and c_VectorRotationAnimationInterfaceFactory__m_getBasicColorP_0 = (jp_this) =>
   let this = ref(jp_this)
     c_VectorRotationAnimationInterfaceFactory__uget_basicColor(this.contents)
 }
-and c_VectorRotationAnimationInterfaceFactory__m_setInitialScale_1__pO = (jp_this, jp_p_scaleProperties) => {
+and c_VectorRotationAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties = (jp_this, jp_p_scaleProperties) => {
   let this = ref(jp_this)
   let p_scaleProperties = ref(jp_p_scaleProperties)
   let l_scaleProperties = ref(0.0)

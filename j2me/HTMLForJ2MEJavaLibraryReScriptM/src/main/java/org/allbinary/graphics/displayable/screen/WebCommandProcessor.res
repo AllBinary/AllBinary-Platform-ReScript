@@ -88,7 +88,7 @@ and c_WebCommandProcessor__s_getInstance_0 = () => {
     ignore(c_WebCommandProcessor__clinit())
     c_WebCommandProcessor__sget_instance()
 }
-and c_WebCommandProcessor__m_process_3__pOOO = (jp_this, jp_p_midletCommandListener, jp_p_command, jp_p_canvas) => {
+and c_WebCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas = (jp_this, jp_p_midletCommandListener, jp_p_command, jp_p_canvas) => {
   let this = ref(jp_this)
   let p_midletCommandListener = ref(jp_p_midletCommandListener)
   let p_command = ref(jp_p_command)
@@ -102,11 +102,11 @@ and c_WebCommandProcessor__m_process_3__pOOO = (jp_this, jp_p_midletCommandListe
     l_midletCommandListener := p_midletCommandListener.contents
     l_command := p_command.contents
     l_canvas := p_canvas.contents
-    ignore(c_PlayN__s_openURL_1__hO(jm_removeAt_1__hI(c_WebCommandProcessor__uget_list(this.contents), 0.0)))
+    ignore(c_PlayN__s_openURL_1__hO__xString(jm_removeAt_1__hI(c_WebCommandProcessor__uget_list(this.contents), 0.0)))
     try {
       while !((jexc.contents != 0.0)) {
           throw(JBreak)
-        ignore(c_PlayN__s_openURL_1__hO(jm_removeAt_1__hI(c_WebCommandProcessor__uget_list(this.contents), 0.0)))
+        ignore(c_PlayN__s_openURL_1__hO__xString(jm_removeAt_1__hI(c_WebCommandProcessor__uget_list(this.contents), 0.0)))
       }
     } catch {
     | JBreak => ()

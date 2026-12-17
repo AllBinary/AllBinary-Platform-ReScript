@@ -44,7 +44,7 @@ and c_ImageComparisonResultsEvent__init_2 = (jp_this, jp_p_anyType, jp_p_imageCo
       throw(JReturn(0.0))
     }
     ignore(c_ImageComparisonResultsEvent__initFields(this.contents))
-    ignore(jm_setImageComparisonResult_1__hO(this.contents, l_imageComparisonInfo.contents))
+    ignore(jm_setImageComparisonResult_1__hO__xImageComparisonResult(this.contents, l_imageComparisonInfo.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -73,7 +73,7 @@ and c_ImageComparisonResultsEvent__m_getImageComparisonResult_0 = (jp_this) => {
   let this = ref(jp_this)
     c_ImageComparisonResultsEvent__uget_imageComparisonResult(this.contents)
 }
-and c_ImageComparisonResultsEvent__m_setImageComparisonResult_1__pO = (jp_this, jp_p_imageComparisonResult) => {
+and c_ImageComparisonResultsEvent__m_setImageComparisonResult_1__pO__xImageComparisonResult = (jp_this, jp_p_imageComparisonResult) => {
   let this = ref(jp_this)
   let p_imageComparisonResult = ref(jp_p_imageComparisonResult)
   let l_imageComparisonResult = ref(0.0)

@@ -62,7 +62,7 @@ and c_DatabaseEncoder__s_encode_1__pA = (jp_p_value) => {
   let l_array = ref(0.0)
   let l_stringBuffer = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N67942 = ref(0.0)
+  let jfirst_N69125 = ref(0.0)
   let l_e = ref(0.0)
   let l_commonStrings = ref(0.0)
   try {
@@ -73,11 +73,11 @@ and c_DatabaseEncoder__s_encode_1__pA = (jp_p_value) => {
     try {
       while !((jexc.contents != 0.0)) {
           l_index := 0.0
-          jfirst_N67942 := 1.0
-          if !((jfirst_N67942.contents != 0.0)) {
+          jfirst_N69125 := 1.0
+          if !((jfirst_N69125.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N67942 := 0.0
+          jfirst_N69125 := 0.0
           try {
             while !(!((l_index.contents < jr_alen(l_array.contents)))) {
                 ignore(jm_append_1__hS(l_stringBuffer.contents, jm_toString_0(c_Byte__new_1(jr_aget(l_array.contents, l_index.contents)))))
@@ -90,10 +90,10 @@ and c_DatabaseEncoder__s_encode_1__pA = (jp_p_value) => {
                     throw(JBreak)
                   }
                 }
-              if !((jfirst_N67942.contents != 0.0)) {
+              if !((jfirst_N69125.contents != 0.0)) {
                 l_index := ji((l_index.contents +. 1.0))
               }
-              jfirst_N67942 := 0.0
+              jfirst_N69125 := 0.0
             }
           } catch {
           | JBreak => ()
@@ -140,7 +140,7 @@ and c_DatabaseEncoder__s_decode_1__pS = (jp_p_value) => {
   let l_decode = ref(0.0)
   let l_byteOfData = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N68725 = ref(0.0)
+  let jfirst_N69908 = ref(0.0)
   let l_e = ref(0.0)
   let l_commonStrings = ref(0.0)
   try {
@@ -149,7 +149,7 @@ and c_DatabaseEncoder__s_decode_1__pS = (jp_p_value) => {
     l_tokenizer := c_Tokenizer__new_1(jgetf_SPACE(c_CommonSeps__s_getInstance_0()))
     try {
       while !((jexc.contents != 0.0)) {
-          l_vector := jm_getTokensFromString_2__hSO(l_tokenizer.contents, l_value.contents, c_BasicArrayListD__new_0())
+          l_vector := jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_tokenizer.contents, l_value.contents, c_BasicArrayListD__new_0())
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -163,11 +163,11 @@ and c_DatabaseEncoder__s_decode_1__pS = (jp_p_value) => {
           }
           l_byteOfData := 0.0
           l_index := 0.0
-          jfirst_N68725 := 1.0
-          if !((jfirst_N68725.contents != 0.0)) {
+          jfirst_N69908 := 1.0
+          if !((jfirst_N69908.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N68725 := 0.0
+          jfirst_N69908 := 0.0
           try {
             while !(!((l_index.contents < l_size.contents))) {
                 l_byteOfData := jr_aget(jgetf_objectArray(l_vector.contents), l_index.contents)
@@ -178,10 +178,10 @@ and c_DatabaseEncoder__s_decode_1__pS = (jp_p_value) => {
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-              if !((jfirst_N68725.contents != 0.0)) {
+              if !((jfirst_N69908.contents != 0.0)) {
                 l_index := ji((l_index.contents +. 1.0))
               }
-              jfirst_N68725 := 0.0
+              jfirst_N69908 := 0.0
             }
           } catch {
           | JBreak => ()

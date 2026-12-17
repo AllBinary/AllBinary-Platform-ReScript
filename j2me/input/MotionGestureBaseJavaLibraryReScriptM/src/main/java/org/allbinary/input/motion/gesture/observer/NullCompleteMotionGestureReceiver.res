@@ -74,7 +74,7 @@ and c_NullCompleteMotionGestureReceiver__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_NullCompleteMotionGestureReceiver__m_onMotionGestureCompleted_1__pO = (jp_this, jp_p_list) => {
+and c_NullCompleteMotionGestureReceiver__m_onMotionGestureCompleted_1__pO__xBasicArrayList = (jp_this, jp_p_list) => {
   let this = ref(jp_this)
   let p_list = ref(jp_p_list)
   let l_list = ref(0.0)

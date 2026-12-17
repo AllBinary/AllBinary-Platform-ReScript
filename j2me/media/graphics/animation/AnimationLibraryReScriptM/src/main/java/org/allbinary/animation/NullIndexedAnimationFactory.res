@@ -100,14 +100,14 @@ and c_NullIndexedAnimationFactory__m_getInstance_1__pI = (jp_this, jp_p_instance
     l_instanceId := p_instanceId.contents
     c_NullIndexedAnimationFactory__uget_NULL_ANIMATION(this.contents)
 }
-and c_NullIndexedAnimationFactory__m_getInstanceAnimation_1__pO = (jp_this, jp_p_animationInterface) => {
+and c_NullIndexedAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation = (jp_this, jp_p_animationInterface) => {
   let this = ref(jp_this)
   let p_animationInterface = ref(jp_p_animationInterface)
   let l_animationInterface = ref(0.0)
     l_animationInterface := p_animationInterface.contents
     c_NullIndexedAnimationFactory__uget_NULL_ANIMATION(this.contents)
 }
-and c_NullIndexedAnimationFactory__m_setInitialScale_1__pO = (jp_this, jp_p_scaleProperties) => {
+and c_NullIndexedAnimationFactory__m_setInitialScale_1__pO__xScaleProperties = (jp_this, jp_p_scaleProperties) => {
   let this = ref(jp_this)
   let p_scaleProperties = ref(jp_p_scaleProperties)
   let l_scaleProperties = ref(0.0)

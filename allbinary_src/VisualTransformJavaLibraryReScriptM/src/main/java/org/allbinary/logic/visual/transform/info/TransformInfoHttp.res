@@ -65,7 +65,7 @@ and c_TransformInfoHttp__init_3 = (jp_this, jp_p_propertiesHashMap, jp_p_pageCon
         throw(JReturn(0.0))
       }
     }
-    ignore(jm_override_1__hO(this.contents, l_propertiesHashMap.contents))
+    ignore(jm_override_1__hO__xHashMap(this.contents, l_propertiesHashMap.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -122,7 +122,7 @@ and c_TransformInfoHttp__init_b_3 = (jp_this, jp_p_request, jp_p_propertiesHashM
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_override_1__hO(this.contents, l_propertiesHashMap.contents))
+    ignore(jm_override_1__hO__xHashMap(this.contents, l_propertiesHashMap.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -175,7 +175,7 @@ and c_TransformInfoHttp__init_c_3 = (jp_this, jp_p_databaseHashMap, jp_p_propert
         throw(JReturn(0.0))
       }
     }
-    ignore(jm_set_1__hO(this.contents, l_databaseHashMap.contents))
+    ignore(jm_set_1__hO__xHashMap(this.contents, l_databaseHashMap.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -225,7 +225,7 @@ and c_TransformInfoHttp__init_2 = (jp_this, jp_p_propertiesHashMap, jp_p_pageCon
         throw(JReturn(0.0))
       }
     }
-    ignore(jm_set_1__hO(this.contents, l_propertiesHashMap.contents))
+    ignore(jm_set_1__hO__xHashMap(this.contents, l_propertiesHashMap.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -285,7 +285,7 @@ and c_TransformInfoHttp__new_1 = (jp_p_parentViewOfThisTransformInfoInterface) =
   | JReturn(jrv) => jrv
   }
 }
-and c_TransformInfoHttp__m_set_1__pO = (jp_this, jp_p_hashMap) => {
+and c_TransformInfoHttp__m_set_1__pO__xHashMap = (jp_this, jp_p_hashMap) => {
   let this = ref(jp_this)
   let p_hashMap = ref(jp_p_hashMap)
   let l_hashMap = ref(0.0)
@@ -304,19 +304,19 @@ and c_TransformInfoHttp__m_set_1__pO = (jp_this, jp_p_hashMap) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setName_1__hO(this.contents, jm_get_1__hS(l_hashMap.contents, jgetf_NAME(l_transformInfoData.contents))))
+    ignore(jm_setName_1__hO__xString(this.contents, jm_get_1__hS(l_hashMap.contents, jgetf_NAME(l_transformInfoData.contents))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setStoreName_1__hO(this.contents, jm_get_1__hS(l_hashMap.contents, jgetf_NAME(c_StoreFrontData__s_getInstance_0()))))
+    ignore(jm_setStoreName_1__hO__xString(this.contents, jm_get_1__hS(l_hashMap.contents, jgetf_NAME(c_StoreFrontData__s_getInstance_0()))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setObjectFile_1__hO(this.contents, jm_get_1__hS(l_hashMap.contents, jgetf_OBJECTFILENAME(l_transformInfoData.contents))))
+    ignore(jm_setObjectFile_1__hO__xString(this.contents, jm_get_1__hS(l_hashMap.contents, jgetf_OBJECTFILENAME(l_transformInfoData.contents))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setObject_1__hO(this.contents, jm_get_1__hS(l_hashMap.contents, jgetf_OBJECT(l_transformInfoData.contents))))
+    ignore(jm_setObject_1__hO__xString(this.contents, jm_get_1__hS(l_hashMap.contents, jgetf_OBJECT(l_transformInfoData.contents))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -339,25 +339,25 @@ and c_TransformInfoHttp__m_set_1__pO = (jp_this, jp_p_hashMap) => {
         throw(JReturn(0.0))
       }
     }
-    if (jnot(jm_isEmpty_1__hO(l_stringValidationUtil.contents, jm_get_1__hS(l_hashMap.contents, jgetf_OBJECTCONFIGFILENAME(l_transformInfoData.contents)))) != 0.0) {
-      ignore(jm_setObjectConfigFile_1__hO(this.contents, jm_get_1__hS(l_hashMap.contents, jgetf_OBJECTCONFIGFILENAME(l_transformInfoData.contents))))
+    if (jnot(jm_isEmpty_1__hO__xString(l_stringValidationUtil.contents, jm_get_1__hS(l_hashMap.contents, jgetf_OBJECTCONFIGFILENAME(l_transformInfoData.contents)))) != 0.0) {
+      ignore(jm_setObjectConfigFile_1__hO__xString(this.contents, jm_get_1__hS(l_hashMap.contents, jgetf_OBJECTCONFIGFILENAME(l_transformInfoData.contents))))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
     }
-    ignore(jm_setTemplateFile_1__hO(this.contents, jm_get_1__hS(l_hashMap.contents, jgetf_TEMPLATEFILENAME(l_transformInfoData.contents))))
+    ignore(jm_setTemplateFile_1__hO__xString(this.contents, jm_get_1__hS(l_hashMap.contents, jgetf_TEMPLATEFILENAME(l_transformInfoData.contents))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setTemplate_1__hO(this.contents, jm_get_1__hS(l_hashMap.contents, jgetf_TEMPLATE(l_transformInfoData.contents))))
+    ignore(jm_setTemplate_1__hO__xString(this.contents, jm_get_1__hS(l_hashMap.contents, jgetf_TEMPLATE(l_transformInfoData.contents))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setDataFile_1__hO(this.contents, jm_get_1__hS(l_hashMap.contents, jgetf_DATAFILENAME(l_transformInfoData.contents))))
+    ignore(jm_setDataFile_1__hO__xString(this.contents, jm_get_1__hS(l_hashMap.contents, jgetf_DATAFILENAME(l_transformInfoData.contents))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setData_1__hO(this.contents, jm_get_1__hS(l_hashMap.contents, jgetf_DATA(l_transformInfoData.contents))))
+    ignore(jm_setData_1__hO__xString(this.contents, jm_get_1__hS(l_hashMap.contents, jgetf_DATA(l_transformInfoData.contents))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

@@ -131,7 +131,7 @@ and c_AdminConfiguration__init_b_1 = (jp_this, jp_p_storeHashMap) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_getFormData_1__hO(this.contents, l_storeHashMap.contents))
+    ignore(jm_getFormData_1__hO__xHashMap(this.contents, l_storeHashMap.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -155,7 +155,7 @@ and c_AdminConfiguration__new_b_1 = (jp_p_storeHashMap) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AdminConfiguration__m_getFormData_1__pO = (jp_this, jp_p_storeHashMap) => {
+and c_AdminConfiguration__m_getFormData_1__pO__xHashMap = (jp_this, jp_p_storeHashMap) => {
   let this = ref(jp_this)
   let p_storeHashMap = ref(jp_p_storeHashMap)
   let l_storeHashMap = ref(0.0)
@@ -165,7 +165,7 @@ and c_AdminConfiguration__m_getFormData_1__pO = (jp_this, jp_p_storeHashMap) => 
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setContextConfigurationInterface_1__hO(this.contents, c_ContextConfiguration__new_1(l_storeHashMap.contents)))
+    ignore(jm_setContextConfigurationInterface_1__hO__xContextConfigurationInterface(this.contents, c_ContextConfiguration__new_1(l_storeHashMap.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -200,7 +200,7 @@ and c_AdminConfiguration__m_getContextConfigurationInterface_0 = (jp_this) => {
   let this = ref(jp_this)
     c_AdminConfiguration__uget_contextConfigurationInterface(this.contents)
 }
-and c_AdminConfiguration__m_setContextConfigurationInterface_1__pO = (jp_this, jp_p_contextConfigurationInterface) => {
+and c_AdminConfiguration__m_setContextConfigurationInterface_1__pO__xContextConfigurationInterface = (jp_this, jp_p_contextConfigurationInterface) => {
   let this = ref(jp_this)
   let p_contextConfigurationInterface = ref(jp_p_contextConfigurationInterface)
   let l_contextConfigurationInterface = ref(0.0)

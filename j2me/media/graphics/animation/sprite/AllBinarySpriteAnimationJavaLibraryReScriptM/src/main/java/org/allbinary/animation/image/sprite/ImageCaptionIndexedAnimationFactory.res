@@ -176,7 +176,7 @@ and c_ImageCaptionIndexedAnimationFactory__m_getInstance_1__pI = (jp_this, jp_p_
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageCaptionIndexedAnimationFactory__m_setInitialScale_1__pO = (jp_this, jp_p_scaleProperties) => {
+and c_ImageCaptionIndexedAnimationFactory__m_setInitialScale_1__pO__xScaleProperties = (jp_this, jp_p_scaleProperties) => {
   let this = ref(jp_this)
   let p_scaleProperties = ref(jp_p_scaleProperties)
   let l_scaleProperties = ref(0.0)

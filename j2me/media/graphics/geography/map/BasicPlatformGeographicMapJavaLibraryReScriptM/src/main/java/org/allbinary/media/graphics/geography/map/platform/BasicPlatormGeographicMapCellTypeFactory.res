@@ -93,8 +93,8 @@ and c_BasicPlatormGeographicMapCellTypeFactory__init_2 = (jp_this, jp_p_tileType
     l_key := 0.0
     l_basicPlatormGeographicMapCellType := 0.0
     try {
-      while (jm_hasMoreElements_1__hO(c_BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this.contents), l_enumeration.contents) != 0.0) {
-          l_key := jm_nextElement_1__hO(c_BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this.contents), l_enumeration.contents)
+      while (jm_hasMoreElements_1__hO__xEnumeration(c_BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this.contents), l_enumeration.contents) != 0.0) {
+          l_key := jm_nextElement_1__hO__xEnumeration(c_BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this.contents), l_enumeration.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -170,7 +170,7 @@ and c_BasicPlatormGeographicMapCellTypeFactory__m_getEmptyType_0 = (jp_this) => 
   let this = ref(jp_this)
     0.0
 }
-and c_BasicPlatormGeographicMapCellTypeFactory__m_isPath_1__pO = (jp_this, jp_p_cellType) => {
+and c_BasicPlatormGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType = (jp_this, jp_p_cellType) => {
   let this = ref(jp_this)
   let p_cellType = ref(jp_p_cellType)
   let l_cellType = ref(0.0)

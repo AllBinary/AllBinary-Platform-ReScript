@@ -54,7 +54,7 @@ and c_TransformInfoPropertiesDocument__init_1 = (jp_this, jp_p_filePath) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_TransformInfoPropertiesDocument__uset_document(this.contents, c_DomDocumentFileHelper__s_createDocument_1__hO(l_xmlFile.contents)))
+    ignore(c_TransformInfoPropertiesDocument__uset_document(this.contents, c_DomDocumentFileHelper__s_createDocument_1__hO__xAbFile(l_xmlFile.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -88,7 +88,7 @@ and c_TransformInfoPropertiesDocument__m_toTransformInfoPropertiesHashMap_0 = (j
   let l_node = ref(0.0)
   let l_transformInfoProperties = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N71845 = ref(0.0)
+  let jfirst_N73143 = ref(0.0)
   let l_e = ref(0.0)
   let l_commonStrings = ref(0.0)
   try {
@@ -103,7 +103,7 @@ and c_TransformInfoPropertiesDocument__m_toTransformInfoPropertiesHashMap_0 = (j
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_transformInfoNodeVector := c_DomSearchHelper__s_getAllNodes_2__hSO(jgetf_NAME(c_TransformInfoData__s_getInstance_0()), l_transformInfosChildNodeList.contents)
+          l_transformInfoNodeVector := c_DomSearchHelper__s_getAllNodes_2__hSO__xString_NodeList(jgetf_NAME(c_TransformInfoData__s_getInstance_0()), l_transformInfosChildNodeList.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -120,29 +120,29 @@ and c_TransformInfoPropertiesDocument__m_toTransformInfoPropertiesHashMap_0 = (j
           l_node := 0.0
           l_transformInfoProperties := 0.0
           l_index := 0.0
-          jfirst_N71845 := 1.0
-          if !((jfirst_N71845.contents != 0.0)) {
+          jfirst_N73143 := 1.0
+          if !((jfirst_N73143.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N71845 := 0.0
+          jfirst_N73143 := 0.0
           try {
             while !(!((l_index.contents < l_size.contents))) {
                 l_node := jm_get_1__hI(l_transformInfoNodeVector.contents, l_index.contents)
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                l_transformInfoProperties := jm_getInstance_1__hO(c_TransformInfoPropertiesFactory__s_getInstance_0(), l_node.contents)
+                l_transformInfoProperties := jm_getInstance_1__hO__xNode(c_TransformInfoPropertiesFactory__s_getInstance_0(), l_node.contents)
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                ignore(jm_put_2__hSO(l_transformInfoPropertiesHashMap.contents, jm_getName_0(l_transformInfoProperties.contents), l_transformInfoProperties.contents))
+                ignore(jm_put_2__hSO__xString_TransformInfoProperties(l_transformInfoPropertiesHashMap.contents, jm_getName_0(l_transformInfoProperties.contents), l_transformInfoProperties.contents))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-              if !((jfirst_N71845.contents != 0.0)) {
+              if !((jfirst_N73143.contents != 0.0)) {
                 l_index := ji((l_index.contents +. 1.0))
               }
-              jfirst_N71845 := 0.0
+              jfirst_N73143 := 0.0
             }
           } catch {
           | JBreak => ()

@@ -106,7 +106,7 @@ and c_RelativeRelationship__m_getTypesAllowedList_0 = (jp_this) => {
   let this = ref(jp_this)
     c_RelativeRelationship__uget_typesAllowedList(this.contents)
 }
-and c_RelativeRelationship__m_setTypesAllowedList_1__pO = (jp_this, jp_p_typesAllowedList) => {
+and c_RelativeRelationship__m_setTypesAllowedList_1__pO__xBasicArrayList = (jp_this, jp_p_typesAllowedList) => {
   let this = ref(jp_this)
   let p_typesAllowedList = ref(jp_p_typesAllowedList)
   let l_typesAllowedList = ref(0.0)

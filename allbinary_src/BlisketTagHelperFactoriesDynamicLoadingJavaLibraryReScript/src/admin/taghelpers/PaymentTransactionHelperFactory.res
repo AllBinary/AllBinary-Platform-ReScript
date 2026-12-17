@@ -80,7 +80,7 @@ and c_PaymentTransactionHelperFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_PaymentTransactionHelperFactory__m_getInstance_2__pOO = (jp_this, jp_p_hashMap, jp_p_pageContext) => {
+and c_PaymentTransactionHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext = (jp_this, jp_p_hashMap, jp_p_pageContext) => {
   let this = ref(jp_this)
   let p_hashMap = ref(jp_p_hashMap)
   let p_pageContext = ref(jp_p_pageContext)
@@ -88,7 +88,7 @@ and c_PaymentTransactionHelperFactory__m_getInstance_2__pOO = (jp_this, jp_p_has
   let l_pageContext = ref(0.0)
     l_hashMap := p_hashMap.contents
     l_pageContext := p_pageContext.contents
-    c_HelperFactory__s_getInstance_4__hSSOO(c_PaymentTransactionHelperFactory__uget_FACTORYNAME(this.contents), c_PaymentTransactionHelperFactory__uget_CLASSNAME(this.contents), l_hashMap.contents, l_pageContext.contents)
+    c_HelperFactory__s_getInstance_4__hSSOO__xString_String_HashMap_PageContext(c_PaymentTransactionHelperFactory__uget_FACTORYNAME(this.contents), c_PaymentTransactionHelperFactory__uget_CLASSNAME(this.contents), l_hashMap.contents, l_pageContext.contents)
 }
 // The String literals (UTF-16 code units) of this file
 jr_deflit("jls_ea1e1d3d73df753b", [97, 100, 109, 105, 110, 46, 116, 97, 103, 104, 101, 108, 112, 101, 114, 115, 46, 80, 97, 121, 109, 101, 110, 116, 84, 114, 97, 110, 115, 97, 99, 116, 105, 111, 110, 72, 101, 108, 112, 101, 114])

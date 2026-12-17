@@ -145,7 +145,7 @@ and c_NullShaderComposite_1__new_9 = (jp_p_jouter, jp_a1, jp_a2, jp_a3, jp_a4, j
   | JReturn(jrv) => jrv
   }
 }
-and c_NullShaderComposite_1__m_init_1__pO = (jp_this, jp_p_gl) => {
+and c_NullShaderComposite_1__m_init_1__pO__xGL10 = (jp_this, jp_p_gl) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let l_gl = ref(0.0)

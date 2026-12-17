@@ -65,7 +65,7 @@ and c_PaymentGatewayInterfaceFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_PaymentGatewayInterfaceFactory__m_getInstance_1__pO = (jp_this, jp_p_httpServletRequest) => {
+and c_PaymentGatewayInterfaceFactory__m_getInstance_1__pO__xHttpServletRequest = (jp_this, jp_p_httpServletRequest) => {
   let this = ref(jp_this)
   let p_httpServletRequest = ref(jp_p_httpServletRequest)
   let l_httpServletRequest = ref(0.0)
@@ -113,7 +113,7 @@ and c_PaymentGatewayInterfaceFactory__m_getInstance_1__pO = (jp_this, jp_p_httpS
   | JReturn(jrv) => jrv
   }
 }
-and c_PaymentGatewayInterfaceFactory__m_getInstance_1__pO = (jp_this, jp_p_paymentType) => {
+and c_PaymentGatewayInterfaceFactory__m_getInstance_1__pO__xBasicPaymentType = (jp_this, jp_p_paymentType) => {
   let this = ref(jp_this)
   let p_paymentType = ref(jp_p_paymentType)
   let l_paymentType = ref(0.0)
@@ -128,12 +128,12 @@ and c_PaymentGatewayInterfaceFactory__m_getInstance_1__pO = (jp_this, jp_p_payme
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    jm_getInstance_1__hO(this.contents, l_hashMap.contents)
+    jm_getInstance_1__hO__xHashMap(this.contents, l_hashMap.contents)
   } catch {
   | JReturn(jrv) => jrv
   }
 }
-and c_PaymentGatewayInterfaceFactory__m_getInstance_1__pO = (jp_this, jp_p_hashMap) => {
+and c_PaymentGatewayInterfaceFactory__m_getInstance_1__pO__xHashMap = (jp_this, jp_p_hashMap) => {
   let this = ref(jp_this)
   let p_hashMap = ref(jp_p_hashMap)
   let l_hashMap = ref(0.0)
@@ -165,7 +165,7 @@ and c_PaymentGatewayInterfaceFactory__m_getInstance_1__pO = (jp_this, jp_p_hashM
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          throw(JReturn(jm_getInstance_1__hO(l_paymentGatewayInterfaceFactoryInterface.contents, l_hashMap.contents)))
+          throw(JReturn(jm_getInstance_1__hO__xHashMap(l_paymentGatewayInterfaceFactoryInterface.contents, l_hashMap.contents)))
           throw(JBreak)
         l_gatewayName := jm_get_1__hS(l_hashMap.contents, jm_toString_0(c_PaymentGatewayData__sget_NAME()))
       }

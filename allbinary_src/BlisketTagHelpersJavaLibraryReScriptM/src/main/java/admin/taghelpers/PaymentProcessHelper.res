@@ -45,7 +45,7 @@ and c_PaymentProcessHelper__init_2 = (jp_this, jp_p_propertiesHashMap, jp_p_page
       throw(JReturn(0.0))
     }
     ignore(c_PaymentProcessHelper__initFields(this.contents))
-    l_transformInfoInterface := c_TransformInfoHttpFactory__s_getInstance_2__hOO(l_propertiesHashMap.contents, l_pageContext.contents)
+    l_transformInfoInterface := c_TransformInfoHttpFactory__s_getInstance_2__hOO__xHashMap_PageContext(l_propertiesHashMap.contents, l_pageContext.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

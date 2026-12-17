@@ -80,21 +80,21 @@ and c_ThreadFactoryUtil__s_getInstance_0 = () => {
     ignore(c_ThreadFactoryUtil__clinit())
     c_ThreadFactoryUtil__sget_instance()
 }
-and c_ThreadFactoryUtil__m_getInstanceGameCanvasRunnable_1__pO = (jp_this, jp_p_runnable) => {
+and c_ThreadFactoryUtil__m_getInstanceGameCanvasRunnable_1__pO__xGameCanvasRunnableInterface = (jp_this, jp_p_runnable) => {
   let this = ref(jp_this)
   let p_runnable = ref(jp_p_runnable)
   let l_runnable = ref(0.0)
     l_runnable := p_runnable.contents
-    jm_getInstanceType_2__hOI(this.contents, l_runnable.contents, jm_getType_0(l_runnable.contents))
+    jm_getInstanceType_2__hOI__xGameCanvasRunnableInterface_int(this.contents, l_runnable.contents, jm_getType_0(l_runnable.contents))
 }
-and c_ThreadFactoryUtil__m_getInstanceForRunnable_1__pO = (jp_this, jp_p_runnable) => {
+and c_ThreadFactoryUtil__m_getInstanceForRunnable_1__pO__xABRunnable = (jp_this, jp_p_runnable) => {
   let this = ref(jp_this)
   let p_runnable = ref(jp_p_runnable)
   let l_runnable = ref(0.0)
     l_runnable := p_runnable.contents
-    jm_getInstanceType_2__hOI(this.contents, l_runnable.contents, jm_getType_0(l_runnable.contents))
+    jm_getInstanceType_2__hOI__xABRunnable_int(this.contents, l_runnable.contents, jm_getType_0(l_runnable.contents))
 }
-and c_ThreadFactoryUtil__m_getInstanceType_2__pOI = (jp_this, jp_p_runnable, jp_p_type) => {
+and c_ThreadFactoryUtil__m_getInstanceType_2__pOI__xRunnable_int = (jp_this, jp_p_runnable, jp_p_type) => {
   let this = ref(jp_this)
   let p_runnable = ref(jp_p_runnable)
   let p_type = ref(jp_p_type)
@@ -117,7 +117,7 @@ and c_ThreadFactoryUtil__m_getInstanceType_2__pOI = (jp_this, jp_p_runnable, jp_
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
-        ignore(c_PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jr_str(jr_lit("jls_f3b8e0761c17e851"))), jm_toString_1__hO(c_StringUtil__s_getInstance_0(), l_runnable.contents))), this.contents, jgetf_CONSTRUCTOR(l_commonStrings.contents)))
+        ignore(c_PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jr_str(jr_lit("jls_f3b8e0761c17e851"))), jm_toString_1__hO__xRunnable(c_StringUtil__s_getInstance_0(), l_runnable.contents))), this.contents, jgetf_CONSTRUCTOR(l_commonStrings.contents)))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
@@ -125,12 +125,12 @@ and c_ThreadFactoryUtil__m_getInstanceType_2__pOI = (jp_this, jp_p_runnable, jp_
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
-        ignore(jm_runTask_1__hO(l_primaryThreadPool.contents, l_demoGameSingleThreadStartRunnable.contents))
+        ignore(jm_runTask_1__hO__xRunnableCanvasSingleThreadStartRunnable(l_primaryThreadPool.contents, l_demoGameSingleThreadStartRunnable.contents))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
       } else {
-        ignore(c_PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jr_str(jr_lit("jls_5d7dbc3ff0239ef0"))), jm_toString_1__hO(c_StringUtil__s_getInstance_0(), l_runnable.contents))), this.contents, jgetf_CONSTRUCTOR(l_commonStrings.contents)))
+        ignore(c_PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jr_str(jr_lit("jls_5d7dbc3ff0239ef0"))), jm_toString_1__hO__xRunnable(c_StringUtil__s_getInstance_0(), l_runnable.contents))), this.contents, jgetf_CONSTRUCTOR(l_commonStrings.contents)))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
@@ -138,7 +138,7 @@ and c_ThreadFactoryUtil__m_getInstanceType_2__pOI = (jp_this, jp_p_runnable, jp_
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
-        ignore(jm_runTask_1__hO(l_primaryThreadPool.contents, l_runnable.contents))
+        ignore(jm_runTask_1__hO__xRunnable(l_primaryThreadPool.contents, l_runnable.contents))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
@@ -157,7 +157,7 @@ and c_ThreadFactoryUtil__m_getInstanceType_2__pOI = (jp_this, jp_p_runnable, jp_
   | JReturn(jrv) => jrv
   }
 }
-and c_ThreadFactoryUtil__m_start_1__pO = (jp_this, jp_p_thread) => {
+and c_ThreadFactoryUtil__m_start_1__pO__xThread = (jp_this, jp_p_thread) => {
   let this = ref(jp_this)
   let p_thread = ref(jp_p_thread)
   let l_thread = ref(0.0)

@@ -80,14 +80,14 @@ and c_BuildingPropertiesFactory__s_getInstance_0 = () => {
     ignore(c_BuildingPropertiesFactory__clinit())
     c_BuildingPropertiesFactory__sget_instance()
 }
-and c_BuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO = (jp_this, jp_p_buildingLayer) => {
+and c_BuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO__xBuildingLayer = (jp_this, jp_p_buildingLayer) => {
   let this = ref(jp_this)
   let p_buildingLayer = ref(jp_p_buildingLayer)
   let l_buildingLayer = ref(0.0)
     l_buildingLayer := p_buildingLayer.contents
     ji((jidiv(10000.0, jm_getMaxLevel_0(l_buildingLayer.contents)) +. jirem(10000.0, jm_getMaxLevel_0(l_buildingLayer.contents))))
 }
-and c_BuildingPropertiesFactory__m_getDamageFloaters_1__pO = (jp_this, jp_p_buildingLayer) => {
+and c_BuildingPropertiesFactory__m_getDamageFloaters_1__pO__xBuildingLayer = (jp_this, jp_p_buildingLayer) => {
   let this = ref(jp_this)
   let p_buildingLayer = ref(jp_p_buildingLayer)
   let l_buildingLayer = ref(0.0)
@@ -115,7 +115,7 @@ and c_BuildingPropertiesFactory__m_getDamageFloaters_1__pO = (jp_this, jp_p_buil
   | JReturn(jrv) => jrv
   }
 }
-and c_BuildingPropertiesFactory__m_getHealthBar_1__pO = (jp_this, jp_p_buildingLayer) => {
+and c_BuildingPropertiesFactory__m_getHealthBar_1__pO__xBuildingLayer = (jp_this, jp_p_buildingLayer) => {
   let this = ref(jp_this)
   let p_buildingLayer = ref(jp_p_buildingLayer)
   let l_buildingLayer = ref(0.0)
@@ -141,7 +141,7 @@ and c_BuildingPropertiesFactory__m_getHashtable_0 = (jp_this) => {
   let this = ref(jp_this)
     jm_createHashtable_0(c_StdUtil__s_getInstance_0())
 }
-and c_BuildingPropertiesFactory__m_getTrackingEvent_1__pO = (jp_this, jp_p_buildingLayer) => {
+and c_BuildingPropertiesFactory__m_getTrackingEvent_1__pO__xBuildingLayer = (jp_this, jp_p_buildingLayer) => {
   let this = ref(jp_this)
   let p_buildingLayer = ref(jp_p_buildingLayer)
   let l_buildingLayer = ref(0.0)

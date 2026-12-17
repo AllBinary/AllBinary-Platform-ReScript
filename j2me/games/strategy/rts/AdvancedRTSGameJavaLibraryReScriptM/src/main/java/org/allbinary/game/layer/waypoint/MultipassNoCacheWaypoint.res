@@ -74,13 +74,13 @@ and c_MultipassNoCacheWaypoint__new_2 = (jp_p_ownerLayer, jp_p_sound) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MultipassNoCacheWaypoint__m_setAllBinaryGameLayerManager_1__pO = (jp_this, jp_p_allBinaryGameLayerManager) => {
+and c_MultipassNoCacheWaypoint__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager = (jp_this, jp_p_allBinaryGameLayerManager) => {
   let this = ref(jp_this)
   let p_allBinaryGameLayerManager = ref(jp_p_allBinaryGameLayerManager)
   let l_allBinaryGameLayerManager = ref(0.0)
   try {
     l_allBinaryGameLayerManager := p_allBinaryGameLayerManager.contents
-    ignore(c_WaypointBase__m_setAllBinaryGameLayerManager_1__hO(this.contents, l_allBinaryGameLayerManager.contents))
+    ignore(c_WaypointBase__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this.contents, l_allBinaryGameLayerManager.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -93,7 +93,7 @@ and c_MultipassNoCacheWaypoint__m_releaseCachedPaths_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_MultipassNoCacheWaypoint__m_getPathFindingInfo_1__pO = (jp_this, jp_p_geographicMapCellPosition) => {
+and c_MultipassNoCacheWaypoint__m_getPathFindingInfo_1__pO__xGeographicMapCellPosition = (jp_this, jp_p_geographicMapCellPosition) => {
   let this = ref(jp_this)
   let p_geographicMapCellPosition = ref(jp_p_geographicMapCellPosition)
   let l_geographicMapCellPosition = ref(0.0)
@@ -109,7 +109,7 @@ and c_MultipassNoCacheWaypoint__m_getPathFindingInfo_1__pO = (jp_this, jp_p_geog
   try {
     l_geographicMapCellPosition := p_geographicMapCellPosition.contents
     l_startGeographicMapCellPosition := l_geographicMapCellPosition.contents
-    l_endGeographicMapCellPosition := jm_getEndGeographicMapCellPosition_1__hO(this.contents, l_startGeographicMapCellPosition.contents)
+    l_endGeographicMapCellPosition := jm_getEndGeographicMapCellPosition_1__hO__xGeographicMapCellPosition(this.contents, l_startGeographicMapCellPosition.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -156,7 +156,7 @@ and c_MultipassNoCacheWaypoint__m_getPathFindingInfo_1__pO = (jp_this, jp_p_geog
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      l_pathFindingInfo := jm_getInstancePathFindingInfo_2__hOA(c_PathFindingInfoFactory__s_getInstance_0(), l_raceTrackGeographicMap.contents, l_customMapArray.contents)
+      l_pathFindingInfo := jm_getInstancePathFindingInfo_2__hOA__xRaceTrackGeographicMap_intAA(c_PathFindingInfoFactory__s_getInstance_0(), l_raceTrackGeographicMap.contents, l_customMapArray.contents)
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -166,7 +166,7 @@ and c_MultipassNoCacheWaypoint__m_getPathFindingInfo_1__pO = (jp_this, jp_p_geog
   | JReturn(jrv) => jrv
   }
 }
-and c_MultipassNoCacheWaypoint__m_getPathsList_3__pOOO = (jp_this, jp_p_geographicMapCellPosition, jp_p_pathFindingInfo, jp_p_multipassState) => {
+and c_MultipassNoCacheWaypoint__m_getPathsList_3__pOOO__xGeographicMapCellPosition_PathFindingInfo_MultipassState = (jp_this, jp_p_geographicMapCellPosition, jp_p_pathFindingInfo, jp_p_multipassState) => {
   let this = ref(jp_this)
   let p_geographicMapCellPosition = ref(jp_p_geographicMapCellPosition)
   let p_pathFindingInfo = ref(jp_p_pathFindingInfo)
@@ -197,7 +197,7 @@ and c_MultipassNoCacheWaypoint__m_getPathsList_3__pOOO = (jp_this, jp_p_geograph
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_list := jm_createN_4__hOOIO(c_PathGenerator__s_getInstance_0(), l_geographicMapInterface.contents, l_pathFindingInfo.contents, 2.0, l_multipassState.contents)
+          l_list := jm_createN_4__hOOIO__xBasicGeographicMap_PathFindingInfo_int_MultipassState(c_PathGenerator__s_getInstance_0(), l_geographicMapInterface.contents, l_pathFindingInfo.contents, 2.0, l_multipassState.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -238,31 +238,31 @@ and c_MultipassNoCacheWaypoint__m_getPathsList_3__pOOO = (jp_this, jp_p_geograph
   | JReturn(jrv) => jrv
   }
 }
-and c_MultipassNoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO = (jp_this, jp_p_startGeographicMapCellPosition) => {
+and c_MultipassNoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO__xGeographicMapCellPosition = (jp_this, jp_p_startGeographicMapCellPosition) => {
   let this = ref(jp_this)
   let p_startGeographicMapCellPosition = ref(jp_p_startGeographicMapCellPosition)
   let l_startGeographicMapCellPosition = ref(0.0)
   let l_endList = ref(0.0)
   let l_endGeographicMapCellPosition = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N82012 = ref(0.0)
+  let jfirst_N82027 = ref(0.0)
   try {
     l_startGeographicMapCellPosition := p_startGeographicMapCellPosition.contents
     l_endList := jm_getEndGeographicMapCellPositionList_0(c_MultipassNoCacheWaypoint__uget_ownerLayer(this.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_endGeographicMapCellPosition := jm_getRandom_1__hO(c_BasicArrayListUtil__s_getInstance_0(), l_endList.contents)
+    l_endGeographicMapCellPosition := jm_getRandom_1__hO__xBasicArrayList(c_BasicArrayListUtil__s_getInstance_0(), l_endList.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
     if (l_startGeographicMapCellPosition.contents == l_endGeographicMapCellPosition.contents) {
       l_index := ji((jm_size_0(l_endList.contents) -. 1.0))
-      jfirst_N82012 := 1.0
-      if !((jfirst_N82012.contents != 0.0)) {
+      jfirst_N82027 := 1.0
+      if !((jfirst_N82027.contents != 0.0)) {
         l_index := ji((l_index.contents -. 1.0))
       }
-      jfirst_N82012 := 0.0
+      jfirst_N82027 := 0.0
       try {
         while !(!((l_index.contents >= 0.0))) {
             l_endGeographicMapCellPosition := jm_get_1__hI(l_endList.contents, l_index.contents)
@@ -272,10 +272,10 @@ and c_MultipassNoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO = (jp_th
             if (l_startGeographicMapCellPosition.contents != l_endGeographicMapCellPosition.contents) {
               throw(JBreak)
             }
-          if !((jfirst_N82012.contents != 0.0)) {
+          if !((jfirst_N82027.contents != 0.0)) {
             l_index := ji((l_index.contents -. 1.0))
           }
-          jfirst_N82012 := 0.0
+          jfirst_N82027 := 0.0
         }
       } catch {
       | JBreak => ()
@@ -289,7 +289,7 @@ and c_MultipassNoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO = (jp_th
   | JReturn(jrv) => jrv
   }
 }
-and c_MultipassNoCacheWaypoint__m_onEvent_1__pO = (jp_this, jp_p_eventObject) => {
+and c_MultipassNoCacheWaypoint__m_onEvent_1__pO__xAllBinaryEventObject = (jp_this, jp_p_eventObject) => {
   let this = ref(jp_this)
   let p_eventObject = ref(jp_p_eventObject)
   let l_eventObject = ref(0.0)
@@ -304,7 +304,7 @@ and c_MultipassNoCacheWaypoint__m_onEvent_1__pO = (jp_this, jp_p_eventObject) =>
   | JReturn(jrv) => jrv
   }
 }
-and c_MultipassNoCacheWaypoint__m_onBuildingEvent_1__pO = (jp_this, jp_p_event) => {
+and c_MultipassNoCacheWaypoint__m_onBuildingEvent_1__pO__xRTSLayerEvent = (jp_this, jp_p_event) => {
   let this = ref(jp_this)
   let p_event = ref(jp_p_event)
   let l_event = ref(0.0)
@@ -323,7 +323,7 @@ and c_MultipassNoCacheWaypoint__m_reset_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MultipassNoCacheWaypoint__m_visit_1__pO = (jp_this, jp_p_unitLayer) => {
+and c_MultipassNoCacheWaypoint__m_visit_1__pO__xPathFindingLayerInterface = (jp_this, jp_p_unitLayer) => {
   let this = ref(jp_this)
   let p_unitLayer = ref(jp_p_unitLayer)
   let l_unitLayer = ref(0.0)
@@ -351,7 +351,7 @@ and c_MultipassNoCacheWaypoint__m_visit_1__pO = (jp_this, jp_p_unitLayer) => {
                 throw(JBreak)
               }
               if (jm_isDestroyed_0(l_rtsLayer.contents) != 0.0) {
-                ignore(jm_remove_1__hO(jm_getConnectedWaypointList_0(this.contents), l_rtsLayer.contents))
+                ignore(jm_remove_1__hO__xCollidableDestroyableDamageableLayer(jm_getConnectedWaypointList_0(this.contents), l_rtsLayer.contents))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
@@ -360,7 +360,7 @@ and c_MultipassNoCacheWaypoint__m_visit_1__pO = (jp_this, jp_p_unitLayer) => {
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                ignore(jm_insertWaypoint_2__hIO(l_unitWaypointBehavior.contents, 0.0, l_rtsLayer.contents))
+                ignore(jm_insertWaypoint_2__hIO__xint_CollidableDestroyableDamageableLayer(l_unitWaypointBehavior.contents, 0.0, l_rtsLayer.contents))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }

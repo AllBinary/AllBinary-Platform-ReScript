@@ -56,7 +56,7 @@ and c_StringComparator__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_StringComparator__m_compare_2__pOO = (jp_this, jp_p_anyType, jp_p_object2) => {
+and c_StringComparator__m_compare_2__pOO__xAny_Any = (jp_this, jp_p_anyType, jp_p_object2) => {
   let this = ref(jp_this)
   let p_anyType = ref(jp_p_anyType)
   let p_object2 = ref(jp_p_object2)

@@ -89,14 +89,14 @@ and c_VectorRotationGenerator__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_VectorRotationGenerator__m_getInstance_1__pO = (jp_this, jp_p_vectorRotationInfo) => {
+and c_VectorRotationGenerator__m_getInstance_1__pO__xVectorInfo = (jp_this, jp_p_vectorRotationInfo) => {
   let this = ref(jp_this)
   let p_vectorRotationInfo = ref(jp_p_vectorRotationInfo)
   let l_vectorRotationInfo = ref(0.0)
     l_vectorRotationInfo := p_vectorRotationInfo.contents
     jm_getInstanceFrames_4__hIIUI(this.contents, jm_getWidth_0(l_vectorRotationInfo.contents), jm_getHeight_0(l_vectorRotationInfo.contents), jm_getPoints_0(l_vectorRotationInfo.contents), jm_getTotalFrames_0(l_vectorRotationInfo.contents))
 }
-and c_VectorRotationGenerator__m_getInstanceFrames_4__pIIAI = (jp_this, jp_p_width, jp_p_height, jp_p_points, jp_p_frames) => {
+and c_VectorRotationGenerator__m_getInstanceFrames_4__pIIAI__xint_int_intAA_int = (jp_this, jp_p_width, jp_p_height, jp_p_points, jp_p_frames) => {
   let this = ref(jp_this)
   let p_width = ref(jp_p_width)
   let p_height = ref(jp_p_height)
@@ -174,7 +174,7 @@ and c_VectorRotationGenerator__m_getInstanceFrames_4__pIIAI = (jp_this, jp_p_wid
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_newPoints := jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI(c_VectorRotationGenerator__uget_vectorAnimationUtil(this.contents), l_pointsBasicArrayList.contents, jm_size_0(l_pointBasicArrayList.contents))
+          l_newPoints := jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI__xBasicArrayList_int(c_VectorRotationGenerator__uget_vectorAnimationUtil(this.contents), l_pointsBasicArrayList.contents, jm_size_0(l_pointBasicArrayList.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -209,7 +209,7 @@ and c_VectorRotationGenerator__m_getInstanceFrames_4__pIIAI = (jp_this, jp_p_wid
   | JReturn(jrv) => jrv
   }
 }
-and c_VectorRotationGenerator__m_getListAtAngle_4__pIIOO = (jp_this, jp_p_width, jp_p_height, jp_p_pointBasicArrayList, jp_p_angle) => {
+and c_VectorRotationGenerator__m_getListAtAngle_4__pIIOO__xint_int_BasicArrayList_Angle = (jp_this, jp_p_width, jp_p_height, jp_p_pointBasicArrayList, jp_p_angle) => {
   let this = ref(jp_this)
   let p_width = ref(jp_p_width)
   let p_height = ref(jp_p_height)
@@ -237,7 +237,7 @@ and c_VectorRotationGenerator__m_getListAtAngle_4__pIIOO = (jp_this, jp_p_width,
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_rotateToAngle_1__hO(l_graphicsPipe.contents, l_angle.contents))
+    ignore(jm_rotateToAngle_1__hO__xAngle(l_graphicsPipe.contents, l_angle.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

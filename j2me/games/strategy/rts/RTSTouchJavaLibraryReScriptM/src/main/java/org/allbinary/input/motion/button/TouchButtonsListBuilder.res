@@ -64,7 +64,7 @@ and c_TouchButtonsListBuilder__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_TouchButtonsListBuilder__m_addList_1__pO = (jp_this, jp_p_list) => {
+and c_TouchButtonsListBuilder__m_addList_1__pO__xBasicArrayList = (jp_this, jp_p_list) => {
   let this = ref(jp_this)
   let p_list = ref(jp_p_list)
   let l_list = ref(0.0)
@@ -111,13 +111,13 @@ and c_TouchButtonsListBuilder__m_addList_1__pO = (jp_this, jp_p_list) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_TouchButtonsListBuilder__m_add_1__pO = (jp_this, jp_p_baseTouchInput) => {
+and c_TouchButtonsListBuilder__m_add_1__pO__xBaseTouchInput = (jp_this, jp_p_baseTouchInput) => {
   let this = ref(jp_this)
   let p_baseTouchInput = ref(jp_p_baseTouchInput)
   let l_baseTouchInput = ref(0.0)
   try {
     l_baseTouchInput := p_baseTouchInput.contents
-    ignore(jm_add_1__hO(c_TouchButtonsListBuilder__uget_baseTouchInputList(this.contents), l_baseTouchInput.contents))
+    ignore(jm_add_1__hO__xBaseTouchInput(c_TouchButtonsListBuilder__uget_baseTouchInputList(this.contents), l_baseTouchInput.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

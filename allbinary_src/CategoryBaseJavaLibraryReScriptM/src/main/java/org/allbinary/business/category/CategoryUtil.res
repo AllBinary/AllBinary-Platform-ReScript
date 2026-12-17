@@ -97,7 +97,7 @@ and c_CategoryUtil__s_getNameFromNode_1__pO = (jp_p_node) => {
         throw(JReturn(0.0))
       }
       if (l_labelNode.contents != 0.0) {
-        c_DomNodeHelper__s_getTextNodeValue_1__hO(l_labelNode.contents)
+        c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_labelNode.contents)
       } else {
         jgetf_EMPTY_STRING(c_StringUtil__s_getInstance_0())
       }

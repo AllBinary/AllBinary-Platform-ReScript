@@ -80,7 +80,7 @@ and c_LayerDistanceUtil__s_getInstance_0 = () => {
     ignore(c_LayerDistanceUtil__clinit())
     c_LayerDistanceUtil__sget_instance()
 }
-and c_LayerDistanceUtil__m_getDistance_2__pOO = (jp_this, jp_p_layerInterface, jp_p_layerInterface2) => {
+and c_LayerDistanceUtil__m_getDistance_2__pOO__xAllBinaryLayer_AllBinaryLayer = (jp_this, jp_p_layerInterface, jp_p_layerInterface2) => {
   let this = ref(jp_this)
   let p_layerInterface = ref(jp_p_layerInterface)
   let p_layerInterface2 = ref(jp_p_layerInterface2)
@@ -104,7 +104,7 @@ and c_LayerDistanceUtil__m_getDistance_2__pOO = (jp_this, jp_p_layerInterface, j
   | JReturn(jrv) => jrv
   }
 }
-and c_LayerDistanceUtil__m_getDistance3D_2__pOO = (jp_this, jp_p_layerInterface, jp_p_layerInterface2) => {
+and c_LayerDistanceUtil__m_getDistance3D_2__pOO__xAllBinaryLayer_AllBinaryLayer = (jp_this, jp_p_layerInterface, jp_p_layerInterface2) => {
   let this = ref(jp_this)
   let p_layerInterface = ref(jp_p_layerInterface)
   let p_layerInterface2 = ref(jp_p_layerInterface2)
@@ -133,7 +133,7 @@ and c_LayerDistanceUtil__m_getDistance3D_2__pOO = (jp_this, jp_p_layerInterface,
   | JReturn(jrv) => jrv
   }
 }
-and c_LayerDistanceUtil__m_getDistanceAt_2__pOO = (jp_this, jp_p_layerInterface, jp_p_point) => {
+and c_LayerDistanceUtil__m_getDistanceAt_2__pOO__xAllBinaryLayer_GPoint = (jp_this, jp_p_layerInterface, jp_p_point) => {
   let this = ref(jp_this)
   let p_layerInterface = ref(jp_p_layerInterface)
   let p_point = ref(jp_p_point)

@@ -47,7 +47,7 @@ and c_ARectangleFilledAnimation__m_nextFrame_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_ARectangleFilledAnimation__m_paintXY_3__pOII = (jp_this, jp_p_graphics, jp_p_unusedX, jp_p_unusedY) => {
+and c_ARectangleFilledAnimation__m_paintXY_3__pOII__xGraphics_int_int = (jp_this, jp_p_graphics, jp_p_unusedX, jp_p_unusedY) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_unusedX = ref(jp_p_unusedX)
@@ -59,7 +59,7 @@ and c_ARectangleFilledAnimation__m_paintXY_3__pOII = (jp_this, jp_p_graphics, jp
     l_graphics := p_graphics.contents
     l_unusedX := p_unusedX.contents
     l_unusedY := p_unusedY.contents
-    ignore(c_RectangleFilledAnimation__m_paintXY_3__hOII(this.contents, l_graphics.contents, c_ARectangleFilledAnimation__uget_x(this.contents), c_ARectangleFilledAnimation__uget_y(this.contents)))
+    ignore(c_RectangleFilledAnimation__m_paintXY_3__hOII__xGraphics_int_int(this.contents, l_graphics.contents, c_ARectangleFilledAnimation__uget_x(this.contents), c_ARectangleFilledAnimation__uget_y(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

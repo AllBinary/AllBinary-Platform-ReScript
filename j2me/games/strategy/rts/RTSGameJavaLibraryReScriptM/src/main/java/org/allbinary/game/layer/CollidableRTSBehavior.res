@@ -60,7 +60,7 @@ and c_CollidableRTSBehavior__new_1 = (jp_p_collidable) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CollidableRTSBehavior__m_isCollision_2__pOO = (jp_this, jp_p_ownerLayer, jp_p_collidableInterfaceCompositeInterface) => {
+and c_CollidableRTSBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer = (jp_this, jp_p_ownerLayer, jp_p_collidableInterfaceCompositeInterface) => {
   let this = ref(jp_this)
   let p_ownerLayer = ref(jp_p_ownerLayer)
   let p_collidableInterfaceCompositeInterface = ref(jp_p_collidableInterfaceCompositeInterface)
@@ -75,7 +75,7 @@ and c_CollidableRTSBehavior__m_isCollision_2__pOO = (jp_this, jp_p_ownerLayer, j
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_collisionType := jm_getCollisionTypeWith_1__hO(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface.contents), l_ownerLayer.contents)
+    l_collisionType := jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface.contents), l_ownerLayer.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -83,7 +83,7 @@ and c_CollidableRTSBehavior__m_isCollision_2__pOO = (jp_this, jp_p_ownerLayer, j
       0.0
     } else {
       if (l_collisionType.contents == jgetf_COLLISION(l_collisionTypeFactory.contents)) {
-        c_CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO(this.contents, l_ownerLayer.contents, l_collidableInterfaceCompositeInterface.contents)
+        c_CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this.contents, l_ownerLayer.contents, l_collidableInterfaceCompositeInterface.contents)
       } else {
         if ((((jm_getX2_0(l_collidableInterfaceCompositeInterface.contents) <= jm_getXP_0(l_ownerLayer.contents)) || (jm_getY2_0(l_collidableInterfaceCompositeInterface.contents) <= jm_getYP_0(l_ownerLayer.contents))) || (jm_getYP_0(l_collidableInterfaceCompositeInterface.contents) >= jm_getY2_0(l_ownerLayer.contents))) || (jm_getXP_0(l_collidableInterfaceCompositeInterface.contents) >= jm_getX2_0(l_ownerLayer.contents))) {
           0.0
@@ -96,7 +96,7 @@ and c_CollidableRTSBehavior__m_isCollision_2__pOO = (jp_this, jp_p_ownerLayer, j
   | JReturn(jrv) => jrv
   }
 }
-and c_CollidableRTSBehavior__m_collide_2__pOO = (jp_this, jp_p_ownerLayer, jp_p_collidableInterfaceCompositeInterface) => {
+and c_CollidableRTSBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer = (jp_this, jp_p_ownerLayer, jp_p_collidableInterfaceCompositeInterface) => {
   let this = ref(jp_this)
   let p_ownerLayer = ref(jp_p_ownerLayer)
   let p_collidableInterfaceCompositeInterface = ref(jp_p_collidableInterfaceCompositeInterface)
@@ -111,19 +111,19 @@ and c_CollidableRTSBehavior__m_collide_2__pOO = (jp_this, jp_p_ownerLayer, jp_p_
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_collisionType := jm_getCollisionTypeWith_1__hO(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface.contents), l_ownerLayer.contents)
+    l_collisionType := jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface.contents), l_ownerLayer.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
     if (l_collisionType.contents == jgetf_PICKUP(l_collisionTypeFactory.contents)) {
       ()
     } else if (l_collisionType.contents == jgetf_COLLISION(l_collisionTypeFactory.contents)) {
-      ignore(c_CollidableDestroyableDamageableBehavior__m_collide_2__hOO(this.contents, l_ownerLayer.contents, l_collidableInterfaceCompositeInterface.contents))
+      ignore(c_CollidableDestroyableDamageableBehavior__m_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this.contents, l_ownerLayer.contents, l_collidableInterfaceCompositeInterface.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
     } else {
-      ignore(jm_collideNone_2__hOO(this.contents, l_ownerLayer.contents, l_collidableInterfaceCompositeInterface.contents))
+      ignore(jm_collideNone_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this.contents, l_ownerLayer.contents, l_collidableInterfaceCompositeInterface.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -133,7 +133,7 @@ and c_CollidableRTSBehavior__m_collide_2__pOO = (jp_this, jp_p_ownerLayer, jp_p_
   | JReturn(jrv) => jrv
   }
 }
-and c_CollidableRTSBehavior__m_collideNone_2__pOO = (jp_this, jp_p_ownerLayer, jp_p_collidableInterface) => {
+and c_CollidableRTSBehavior__m_collideNone_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer = (jp_this, jp_p_ownerLayer, jp_p_collidableInterface) => {
   let this = ref(jp_this)
   let p_ownerLayer = ref(jp_p_ownerLayer)
   let p_collidableInterface = ref(jp_p_collidableInterface)

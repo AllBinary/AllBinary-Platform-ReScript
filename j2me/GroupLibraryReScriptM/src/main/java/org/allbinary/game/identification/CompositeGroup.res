@@ -86,7 +86,7 @@ and c_CompositeGroup__m_clear_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CompositeGroup__m_add_1__pO = (jp_this, jp_p_groupInterface) => {
+and c_CompositeGroup__m_add_1__pO__xGroup = (jp_this, jp_p_groupInterface) => {
   let this = ref(jp_this)
   let p_groupInterface = ref(jp_p_groupInterface)
   let l_groupInterface = ref(0.0)
@@ -127,7 +127,7 @@ and c_CompositeGroup__m_add_1__pO = (jp_this, jp_p_groupInterface) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_add_1__hO(c_CompositeGroup__uget_list(this.contents), l_groupInterface.contents))
+    ignore(jm_add_1__hO__xGroup(c_CompositeGroup__uget_list(this.contents), l_groupInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -136,12 +136,12 @@ and c_CompositeGroup__m_add_1__pO = (jp_this, jp_p_groupInterface) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CompositeGroup__m_isInGroup_1__pO = (jp_this, jp_p_groupInterface) => {
+and c_CompositeGroup__m_isInGroup_1__pO__xGroup = (jp_this, jp_p_groupInterface) => {
   let this = ref(jp_this)
   let p_groupInterface = ref(jp_p_groupInterface)
   let l_groupInterface = ref(0.0)
     l_groupInterface := p_groupInterface.contents
-    if (jm_contains_1__hO(c_CompositeGroup__uget_list(this.contents), l_groupInterface.contents) != 0.0) {
+    if (jm_contains_1__hO__xGroup(c_CompositeGroup__uget_list(this.contents), l_groupInterface.contents) != 0.0) {
       1.0
     } else {
       0.0

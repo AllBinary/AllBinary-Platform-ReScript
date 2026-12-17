@@ -126,7 +126,7 @@ and c_GroupFactory__m_getNextGroupByName_1__pS = (jp_this, jp_p_name) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GroupFactory__m_init_2__pIA = (jp_this, jp_p_groups, jp_p_nameArray) => {
+and c_GroupFactory__m_init_2__pIA__xshort_StringA = (jp_this, jp_p_groups, jp_p_nameArray) => {
   let this = ref(jp_this)
   let p_groups = ref(jp_p_groups)
   let p_nameArray = ref(jp_p_nameArray)
@@ -177,7 +177,7 @@ and c_GroupFactory__m_init_2__pIA = (jp_this, jp_p_groups, jp_p_nameArray) => {
               throw(JBreak)
             }
           }
-          ignore(jm_add_1__hO(c_GroupFactory__uget_list(this.contents), c_Group__new_2(l_name.contents, jr_i16((ji((l_size.contents +. 3.0)))))))
+          ignore(jm_add_1__hO__xGroup(c_GroupFactory__uget_list(this.contents), c_Group__new_2(l_name.contents, jr_i16((ji((l_size.contents +. 3.0)))))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

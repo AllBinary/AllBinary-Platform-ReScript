@@ -71,7 +71,7 @@ and c_PointsUtil__s_getInstance_0 = () => {
     ignore(c_PointsUtil__clinit())
     c_PointsUtil__sget_instance()
 }
-and c_PointsUtil__m_adjustXY_3__pAII = (jp_this, jp_p_points, jp_p_x, jp_p_y) => {
+and c_PointsUtil__m_adjustXY_3__pAII__xintAAA_int_int = (jp_this, jp_p_points, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_points = ref(jp_p_points)
   let p_x = ref(jp_p_x)
@@ -165,7 +165,7 @@ and c_PointsUtil__m_adjustXY_3__pAII = (jp_this, jp_p_points, jp_p_x, jp_p_y) =>
   | JReturn(jrv) => jrv
   }
 }
-and c_PointsUtil__m_adjust_2__pAI = (jp_this, jp_p_points, jp_p_both) => {
+and c_PointsUtil__m_adjust_2__pAI__xintAA_int = (jp_this, jp_p_points, jp_p_both) => {
   let this = ref(jp_this)
   let p_points = ref(jp_p_points)
   let p_both = ref(jp_p_both)
@@ -173,9 +173,9 @@ and c_PointsUtil__m_adjust_2__pAI = (jp_this, jp_p_points, jp_p_both) => {
   let l_both = ref(0.0)
     l_points := p_points.contents
     l_both := p_both.contents
-    jm_adjust_3__hAII(this.contents, l_points.contents, l_both.contents, l_both.contents)
+    jm_adjust_3__hAII__xintAA_int_int(this.contents, l_points.contents, l_both.contents, l_both.contents)
 }
-and c_PointsUtil__m_adjust_3__pAII = (jp_this, jp_p_points, jp_p_x, jp_p_y) => {
+and c_PointsUtil__m_adjust_3__pAII__xintAA_int_int = (jp_this, jp_p_points, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_points = ref(jp_p_points)
   let p_x = ref(jp_p_x)

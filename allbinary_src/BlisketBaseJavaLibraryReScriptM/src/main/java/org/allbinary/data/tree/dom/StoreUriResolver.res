@@ -158,7 +158,7 @@ and c_StoreUriResolver__m_resolve_2__pSS = (jp_this, jp_p_href, jp_p_base) => {
               throw(JBreak)
             }
           }
-          throw(JReturn(c_StreamSource__new_1(jm_getInputStream_1__hO(c_CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(c_TransformInfoTemplateData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(c_TransformInfoTemplateData__s_getInstance_0())), l_fileAbPath.contents))))
+          throw(JReturn(c_StreamSource__new_1(jm_getInputStream_1__hO__xAbPath(c_CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(c_TransformInfoTemplateData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(c_TransformInfoTemplateData__s_getInstance_0())), l_fileAbPath.contents))))
           throw(JBreak)
         l_stringBuffer := c_StringMaker__new_0()
       }

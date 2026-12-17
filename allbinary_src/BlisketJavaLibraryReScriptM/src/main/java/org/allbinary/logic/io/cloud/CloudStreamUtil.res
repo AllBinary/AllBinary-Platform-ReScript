@@ -80,7 +80,7 @@ and c_CloudStreamUtil__s_getInstance_0 = () => {
     ignore(c_CloudStreamUtil__clinit())
     c_CloudStreamUtil__sget_instance()
 }
-and c_CloudStreamUtil__m_getFile_1__pO = (jp_this, jp_p_file) => {
+and c_CloudStreamUtil__m_getFile_1__pO__xAbFile = (jp_this, jp_p_file) => {
   let this = ref(jp_this)
   let p_file = ref(jp_p_file)
   let l_file = ref(0.0)
@@ -88,7 +88,7 @@ and c_CloudStreamUtil__m_getFile_1__pO = (jp_this, jp_p_file) => {
   let l_available = ref(0.0)
   try {
     l_file := p_file.contents
-    l_inputStream := c_AbFileInputStream__s_createFromAbFile_1__hO(l_file.contents)
+    l_inputStream := c_AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_file.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -109,7 +109,7 @@ and c_CloudStreamUtil__m_getFile_1__pO = (jp_this, jp_p_file) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CloudStreamUtil__m_getFileAnyWhere_1__pO = (jp_this, jp_p_file) => {
+and c_CloudStreamUtil__m_getFileAnyWhere_1__pO__xAbFile = (jp_this, jp_p_file) => {
   let this = ref(jp_this)
   let p_file = ref(jp_p_file)
   let l_file = ref(0.0)
@@ -133,7 +133,7 @@ and c_CloudStreamUtil__m_getFileAnyWhere_1__pO = (jp_this, jp_p_file) => {
         }
       }
     } else {
-      l_inputStream := c_AbFileInputStream__s_createFromAbFile_1__hO(l_file.contents)
+      l_inputStream := c_AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_file.contents)
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -155,7 +155,7 @@ and c_CloudStreamUtil__m_getFileAnyWhere_1__pO = (jp_this, jp_p_file) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CloudStreamUtil__m_getFileLocal_1__pO = (jp_this, jp_p_file) => {
+and c_CloudStreamUtil__m_getFileLocal_1__pO__xAbFile = (jp_this, jp_p_file) => {
   let this = ref(jp_this)
   let p_file = ref(jp_p_file)
   let l_file = ref(0.0)

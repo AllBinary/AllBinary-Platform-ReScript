@@ -77,7 +77,7 @@ and c_GeographicMapCellPositionTracking__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO = (jp_this, jp_p_geographicMap) => {
+and c_GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO__xBasicGeographicMap = (jp_this, jp_p_geographicMap) => {
   let this = ref(jp_this)
   let p_geographicMap = ref(jp_p_geographicMap)
   let l_geographicMap = ref(0.0)
@@ -86,7 +86,7 @@ and c_GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO = (jp_th
     l_geographicMap := p_geographicMap.contents
     l_geographicMapCellPosition := c_GeographicMapCellPositionTracking__uget_currentGeographicMapCellPosition(this.contents)
     if (l_geographicMapCellPosition.contents != c_GeographicMapCellPositionTracking__uget_previousGeographicMapCellPosition(this.contents)) {
-      ignore(c_GeographicMapCellPositionTracking__uset_currentCellType(this.contents, jm_getCellTypeAt_1__hO(l_geographicMap.contents, l_geographicMapCellPosition.contents)))
+      ignore(c_GeographicMapCellPositionTracking__uset_currentCellType(this.contents, jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(l_geographicMap.contents, l_geographicMapCellPosition.contents)))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -96,7 +96,7 @@ and c_GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO = (jp_th
   | JReturn(jrv) => jrv
   }
 }
-and c_GeographicMapCellPositionTracking__m_updateStart_2__pOO = (jp_this, jp_p_gameCanvasInterface, jp_p_layer) => {
+and c_GeographicMapCellPositionTracking__m_updateStart_2__pOO__xAllBinaryGameCanvasInterface_AllBinaryLayer = (jp_this, jp_p_gameCanvasInterface, jp_p_layer) => {
   let this = ref(jp_this)
   let p_gameCanvasInterface = ref(jp_p_gameCanvasInterface)
   let p_layer = ref(jp_p_layer)

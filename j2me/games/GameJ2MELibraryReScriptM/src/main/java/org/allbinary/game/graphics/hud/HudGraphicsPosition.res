@@ -68,7 +68,7 @@ and c_HudGraphicsPosition__init_2 = (jp_this, jp_p_point, jp_p_anchor) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setPoint_1__hO(this.contents, l_point.contents))
+    ignore(jm_setPoint_1__hO__xGPoint(this.contents, l_point.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -109,7 +109,7 @@ and c_HudGraphicsPosition__m_getPoint_0 = (jp_this) => {
   let this = ref(jp_this)
     c_HudGraphicsPosition__uget_point(this.contents)
 }
-and c_HudGraphicsPosition__m_setPoint_1__pO = (jp_this, jp_p_point) => {
+and c_HudGraphicsPosition__m_setPoint_1__pO__xGPoint = (jp_this, jp_p_point) => {
   let this = ref(jp_this)
   let p_point = ref(jp_p_point)
   let l_point = ref(0.0)

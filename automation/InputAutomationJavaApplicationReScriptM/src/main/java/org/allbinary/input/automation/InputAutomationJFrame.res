@@ -83,7 +83,7 @@ and c_InputAutomationJFrame__init_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_InputAutomationJFrame__uset_helpSet(this.contents, jm_getHelpSet_1__hO(c_JavaHelpUtil__s_getInstance_0(), l_url.contents)))
+    ignore(c_InputAutomationJFrame__uset_helpSet(this.contents, jm_getHelpSet_1__hO__xURL(c_JavaHelpUtil__s_getInstance_0(), l_url.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -122,7 +122,7 @@ and c_InputAutomationJFrame__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_InputAutomationJFrame__m_helpSetAdded_1__pO = (jp_this, jp_p_helpSetEvent) => {
+and c_InputAutomationJFrame__m_helpSetAdded_1__pO__xHelpSetEvent = (jp_this, jp_p_helpSetEvent) => {
   let this = ref(jp_this)
   let p_helpSetEvent = ref(jp_p_helpSetEvent)
   let l_helpSetEvent = ref(0.0)
@@ -137,7 +137,7 @@ and c_InputAutomationJFrame__m_helpSetAdded_1__pO = (jp_this, jp_p_helpSetEvent)
   | JReturn(jrv) => jrv
   }
 }
-and c_InputAutomationJFrame__m_helpSetRemoved_1__pO = (jp_this, jp_p_helpSetEvent) => {
+and c_InputAutomationJFrame__m_helpSetRemoved_1__pO__xHelpSetEvent = (jp_this, jp_p_helpSetEvent) => {
   let this = ref(jp_this)
   let p_helpSetEvent = ref(jp_p_helpSetEvent)
   let l_helpSetEvent = ref(0.0)
@@ -281,7 +281,7 @@ and c_InputAutomationJFrame__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setMinimumSize_1__hO(c_InputAutomationJFrame__uget_noModuleSelectedJDialog(this.contents), c_Dimension__new_2(200.0, 100.0)))
+    ignore(jm_setMinimumSize_1__hO__xDimension(c_InputAutomationJFrame__uget_noModuleSelectedJDialog(this.contents), c_Dimension__new_2(200.0, 100.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -293,11 +293,11 @@ and c_InputAutomationJFrame__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setLayout_1__hO(jm_getContentPane_0(c_InputAutomationJFrame__uget_noModuleSelectedJDialog(this.contents)), l_noModuleSelectedJDialogLayout.contents))
+    ignore(jm_setLayout_1__hO__xGroupLayout(jm_getContentPane_0(c_InputAutomationJFrame__uget_noModuleSelectedJDialog(this.contents)), l_noModuleSelectedJDialogLayout.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setHorizontalGroup_1__hU(l_noModuleSelectedJDialogLayout.contents, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_noModuleSelectedJDialogLayout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), jm_addContainerGap_2__hUI(jm_addComponent_1__hO(jm_addContainerGap_0(jm_createSequentialGroup_0(l_noModuleSelectedJDialogLayout.contents)), c_InputAutomationJFrame__uget_noModuleSelectedJLabel(this.contents)), c_GroupLayout__sget_DEFAULT_SIZE(), c_Short__sget_MAX_VALUE()))))
+    ignore(jm_setHorizontalGroup_1__hU(l_noModuleSelectedJDialogLayout.contents, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_noModuleSelectedJDialogLayout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), jm_addContainerGap_2__hUI(jm_addComponent_1__hO__xJLabel(jm_addContainerGap_0(jm_createSequentialGroup_0(l_noModuleSelectedJDialogLayout.contents)), c_InputAutomationJFrame__uget_noModuleSelectedJLabel(this.contents)), c_GroupLayout__sget_DEFAULT_SIZE(), c_Short__sget_MAX_VALUE()))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -309,7 +309,7 @@ and c_InputAutomationJFrame__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setMinimumSize_1__hO(this.contents, c_Dimension__new_2(325.0, 215.0)))
+    ignore(jm_setMinimumSize_1__hO__xDimension(this.contents, c_Dimension__new_2(325.0, 215.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -317,23 +317,23 @@ and c_InputAutomationJFrame__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_InputAutomationJFrame__u_addWindowFocusListener_1__hO(this.contents, c_InputAutomationJFrame_1__new_1(this.contents)))
+    ignore(c_InputAutomationJFrame__u_addWindowFocusListener_1__hO__xWindowFocusListener(this.contents, c_InputAutomationJFrame_1__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_InputAutomationJFrame__u_addFocusListener_1__hO(this.contents, c_InputAutomationJFrame_2__new_1(this.contents)))
+    ignore(c_InputAutomationJFrame__u_addFocusListener_1__hO__xFocusAdapter(this.contents, c_InputAutomationJFrame_2__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setMinimumSize_1__hO(c_InputAutomationJFrame__uget_gameRobotJTabbedPane(this.contents), c_Dimension__new_2(320.0, 200.0)))
+    ignore(jm_setMinimumSize_1__hO__xDimension(c_InputAutomationJFrame__uget_gameRobotJTabbedPane(this.contents), c_Dimension__new_2(320.0, 200.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setMinimumSize_1__hO(c_InputAutomationJFrame__uget_inputAutomationModuleJList(this.contents), c_Dimension__new_2(200.0, 0.0)))
+    ignore(jm_setMinimumSize_1__hO__xDimension(c_InputAutomationJFrame__uget_inputAutomationModuleJList(this.contents), c_Dimension__new_2(200.0, 0.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addListSelectionListener_1__hO(c_InputAutomationJFrame__uget_inputAutomationModuleJList(this.contents), c_InputAutomationJFrame_3__new_1(this.contents)))
+    ignore(jm_addListSelectionListener_1__hO__xListSelectionListener(c_InputAutomationJFrame__uget_inputAutomationModuleJList(this.contents), c_InputAutomationJFrame_3__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -345,7 +345,7 @@ and c_InputAutomationJFrame__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setLayout_1__hO(c_InputAutomationJFrame__uget_inputAutomationModuleJPanel(this.contents), l_inputAutomationModuleJPanelLayout.contents))
+    ignore(jm_setLayout_1__hO__xGroupLayout(c_InputAutomationJFrame__uget_inputAutomationModuleJPanel(this.contents), l_inputAutomationModuleJPanelLayout.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -357,7 +357,7 @@ and c_InputAutomationJFrame__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addTab_2__hSO(c_InputAutomationJFrame__uget_gameRobotJTabbedPane(this.contents), jr_str(jr_lit("jls_5a2c5f634d1becac")), c_InputAutomationJFrame__uget_inputAutomationModuleJPanel(this.contents)))
+    ignore(jm_addTab_2__hSO__xString_JPanel(c_InputAutomationJFrame__uget_gameRobotJTabbedPane(this.contents), jr_str(jr_lit("jls_5a2c5f634d1becac")), c_InputAutomationJFrame__uget_inputAutomationModuleJPanel(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -365,7 +365,7 @@ and c_InputAutomationJFrame__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setLayout_1__hO(c_InputAutomationJFrame__uget_automationModuleConfigurationJPanel(this.contents), l_automationModuleConfigurationJPanelLayout.contents))
+    ignore(jm_setLayout_1__hO__xGroupLayout(c_InputAutomationJFrame__uget_automationModuleConfigurationJPanel(this.contents), l_automationModuleConfigurationJPanelLayout.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -377,7 +377,7 @@ and c_InputAutomationJFrame__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addTab_2__hSO(c_InputAutomationJFrame__uget_gameRobotJTabbedPane(this.contents), jr_str(jr_lit("jls_2fa2f8fae260cfef")), c_InputAutomationJFrame__uget_automationModuleConfigurationJPanel(this.contents)))
+    ignore(jm_addTab_2__hSO__xString_JPanel(c_InputAutomationJFrame__uget_gameRobotJTabbedPane(this.contents), jr_str(jr_lit("jls_2fa2f8fae260cfef")), c_InputAutomationJFrame__uget_automationModuleConfigurationJPanel(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -393,7 +393,7 @@ and c_InputAutomationJFrame__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addActionListener_1__hO(c_InputAutomationJFrame__uget_startJMenuItem(this.contents), c_InputAutomationJFrame_4__new_1(this.contents)))
+    ignore(jm_addActionListener_1__hO__xActionListener(c_InputAutomationJFrame__uget_startJMenuItem(this.contents), c_InputAutomationJFrame_4__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -405,7 +405,7 @@ and c_InputAutomationJFrame__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addActionListener_1__hO(c_InputAutomationJFrame__uget_stopJMenuItem(this.contents), c_InputAutomationJFrame_5__new_1(this.contents)))
+    ignore(jm_addActionListener_1__hO__xActionListener(c_InputAutomationJFrame__uget_stopJMenuItem(this.contents), c_InputAutomationJFrame_5__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -421,7 +421,7 @@ and c_InputAutomationJFrame__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addActionListener_1__hO(c_InputAutomationJFrame__uget_optionsJMenu(this.contents), c_InputAutomationJFrame_6__new_1(this.contents)))
+    ignore(jm_addActionListener_1__hO__xActionListener(c_InputAutomationJFrame__uget_optionsJMenu(this.contents), c_InputAutomationJFrame_6__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -437,7 +437,7 @@ and c_InputAutomationJFrame__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addActionListener_1__hO(c_InputAutomationJFrame__uget_stopOnFocusJCheckBoxMenuItem(this.contents), c_InputAutomationJFrame_7__new_1(this.contents)))
+    ignore(jm_addActionListener_1__hO__xActionListener(c_InputAutomationJFrame__uget_stopOnFocusJCheckBoxMenuItem(this.contents), c_InputAutomationJFrame_7__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -457,7 +457,7 @@ and c_InputAutomationJFrame__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addActionListener_1__hO(c_InputAutomationJFrame__uget_helpJMenuItem(this.contents), c_InputAutomationJFrame_8__new_1(this.contents)))
+    ignore(jm_addActionListener_1__hO__xActionListener(c_InputAutomationJFrame__uget_helpJMenuItem(this.contents), c_InputAutomationJFrame_8__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -469,7 +469,7 @@ and c_InputAutomationJFrame__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addActionListener_1__hO(c_InputAutomationJFrame__uget_updatesJMenuItem(this.contents), c_InputAutomationJFrame_9__new_1(this.contents)))
+    ignore(jm_addActionListener_1__hO__xActionListener(c_InputAutomationJFrame__uget_updatesJMenuItem(this.contents), c_InputAutomationJFrame_9__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -481,7 +481,7 @@ and c_InputAutomationJFrame__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addActionListener_1__hO(c_InputAutomationJFrame__uget_subscriptionJMenuItem(this.contents), c_InputAutomationJFrame_10__new_1(this.contents)))
+    ignore(jm_addActionListener_1__hO__xActionListener(c_InputAutomationJFrame__uget_subscriptionJMenuItem(this.contents), c_InputAutomationJFrame_10__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -493,7 +493,7 @@ and c_InputAutomationJFrame__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addActionListener_1__hO(c_InputAutomationJFrame__uget_modulesJMenuItem(this.contents), c_InputAutomationJFrame_11__new_1(this.contents)))
+    ignore(jm_addActionListener_1__hO__xActionListener(c_InputAutomationJFrame__uget_modulesJMenuItem(this.contents), c_InputAutomationJFrame_11__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -505,7 +505,7 @@ and c_InputAutomationJFrame__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addActionListener_1__hO(c_InputAutomationJFrame__uget_aboutJMenuItem(this.contents), c_InputAutomationJFrame_12__new_1(this.contents)))
+    ignore(jm_addActionListener_1__hO__xActionListener(c_InputAutomationJFrame__uget_aboutJMenuItem(this.contents), c_InputAutomationJFrame_12__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -525,7 +525,7 @@ and c_InputAutomationJFrame__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setLayout_1__hO(c_InputAutomationJFrame__u_getContentPane_0(this.contents), l_layout.contents))
+    ignore(jm_setLayout_1__hO__xGroupLayout(c_InputAutomationJFrame__u_getContentPane_0(this.contents), l_layout.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -546,7 +546,7 @@ and c_InputAutomationJFrame__m_initComponents_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_InputAutomationJFrame__m_subscriptionJMenuItemActionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_InputAutomationJFrame__m_subscriptionJMenuItemActionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -578,7 +578,7 @@ and c_InputAutomationJFrame__m_subscriptionJMenuItemActionPerformed_1__pO = (jp_
   | JReturn(jrv) => jrv
   }
 }
-and c_InputAutomationJFrame__m_updatesJMenuItemActionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_InputAutomationJFrame__m_updatesJMenuItemActionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -610,7 +610,7 @@ and c_InputAutomationJFrame__m_updatesJMenuItemActionPerformed_1__pO = (jp_this,
   | JReturn(jrv) => jrv
   }
 }
-and c_InputAutomationJFrame__m_aboutJMenuItemActionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_InputAutomationJFrame__m_aboutJMenuItemActionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -634,7 +634,7 @@ and c_InputAutomationJFrame__m_aboutJMenuItemActionPerformed_1__pO = (jp_this, j
   | JReturn(jrv) => jrv
   }
 }
-and c_InputAutomationJFrame__m_modulesJMenuItemActionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_InputAutomationJFrame__m_modulesJMenuItemActionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -666,7 +666,7 @@ and c_InputAutomationJFrame__m_modulesJMenuItemActionPerformed_1__pO = (jp_this,
   | JReturn(jrv) => jrv
   }
 }
-and c_InputAutomationJFrame__m_helpJMenuItemActionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_InputAutomationJFrame__m_helpJMenuItemActionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -681,21 +681,21 @@ and c_InputAutomationJFrame__m_helpJMenuItemActionPerformed_1__pO = (jp_this, jp
   | JReturn(jrv) => jrv
   }
 }
-and c_InputAutomationJFrame__m_stopOnFocusJCheckBoxMenuItemActionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_InputAutomationJFrame__m_stopOnFocusJCheckBoxMenuItemActionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
     l_evt := p_evt.contents
     0.0
 }
-and c_InputAutomationJFrame__m_optionsJMenuActionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_InputAutomationJFrame__m_optionsJMenuActionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
     l_evt := p_evt.contents
     0.0
 }
-and c_InputAutomationJFrame__m_formWindowLostFocus_1__pO = (jp_this, jp_p_evt) => {
+and c_InputAutomationJFrame__m_formWindowLostFocus_1__pO__xAwtWindowEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -710,7 +710,7 @@ and c_InputAutomationJFrame__m_formWindowLostFocus_1__pO = (jp_this, jp_p_evt) =
   | JReturn(jrv) => jrv
   }
 }
-and c_InputAutomationJFrame__m_formWindowGainedFocus_1__pO = (jp_this, jp_p_evt) => {
+and c_InputAutomationJFrame__m_formWindowGainedFocus_1__pO__xAwtWindowEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -733,21 +733,21 @@ and c_InputAutomationJFrame__m_formWindowGainedFocus_1__pO = (jp_this, jp_p_evt)
   | JReturn(jrv) => jrv
   }
 }
-and c_InputAutomationJFrame__m_formFocusLost_1__pO = (jp_this, jp_p_evt) => {
+and c_InputAutomationJFrame__m_formFocusLost_1__pO__xAwtFocusEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
     l_evt := p_evt.contents
     0.0
 }
-and c_InputAutomationJFrame__m_formFocusGained_1__pO = (jp_this, jp_p_evt) => {
+and c_InputAutomationJFrame__m_formFocusGained_1__pO__xAwtFocusEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
     l_evt := p_evt.contents
     0.0
 }
-and c_InputAutomationJFrame__m_inputAutomationModuleJListValueChanged_1__pO = (jp_this, jp_p_evt) => {
+and c_InputAutomationJFrame__m_inputAutomationModuleJListValueChanged_1__pO__xListSelectionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -820,7 +820,7 @@ and c_InputAutomationJFrame__m_inputAutomationModuleJListValueChanged_1__pO = (j
   | JReturn(jrv) => jrv
   }
 }
-and c_InputAutomationJFrame__m_stopJMenuItemActionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_InputAutomationJFrame__m_stopJMenuItemActionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -846,7 +846,7 @@ and c_InputAutomationJFrame__m_stopJMenuItemActionPerformed_1__pO = (jp_this, jp
   | JReturn(jrv) => jrv
   }
 }
-and c_InputAutomationJFrame__m_startJMenuItemActionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_InputAutomationJFrame__m_startJMenuItemActionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -959,7 +959,7 @@ and c_InputAutomationJFrame__s_create_1__pO = (jp_p_inputAutomationBundleActivat
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_URLGLOBALS__s_init_1__hO(l_appUrlGlobals.contents))
+    ignore(c_URLGLOBALS__s_init_1__hO__xAppUrlGlobals(l_appUrlGlobals.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -967,7 +967,7 @@ and c_InputAutomationJFrame__s_create_1__pO = (jp_p_inputAutomationBundleActivat
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_EventQueue__s_invokeLater_1__hO(c_InputAutomationJFrame_13__new_2(0.0, l_inputAutomationBundleActivatorListenerInterface.contents)))
+    ignore(c_EventQueue__s_invokeLater_1__hO__xARunnable(c_InputAutomationJFrame_13__new_2(0.0, l_inputAutomationBundleActivatorListenerInterface.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -995,7 +995,7 @@ and c_InputAutomationJFrame__m_getAutomationModuleConfigurationJPanel_0 = (jp_th
   let this = ref(jp_this)
     c_InputAutomationJFrame__uget_automationModuleConfigurationJPanel(this.contents)
 }
-and c_InputAutomationJFrame__m_setAutomationModuleConfigurationJPanel_1__pO = (jp_this, jp_p_automationModuleConfigurationJPanel) => {
+and c_InputAutomationJFrame__m_setAutomationModuleConfigurationJPanel_1__pO__xJPanel = (jp_this, jp_p_automationModuleConfigurationJPanel) => {
   let this = ref(jp_this)
   let p_automationModuleConfigurationJPanel = ref(jp_p_automationModuleConfigurationJPanel)
   let l_automationModuleConfigurationJPanel = ref(0.0)
@@ -1003,7 +1003,7 @@ and c_InputAutomationJFrame__m_setAutomationModuleConfigurationJPanel_1__pO = (j
     ignore(c_InputAutomationJFrame__uset_automationModuleConfigurationJPanel(this.contents, l_automationModuleConfigurationJPanel.contents))
     0.0
 }
-and c_InputAutomationJFrame__m_onAdd_1__pO = (jp_this, jp_p_inputAutomationRobotChangeEvent) => {
+and c_InputAutomationJFrame__m_onAdd_1__pO__xInputAutomationRobotChangeEvent = (jp_this, jp_p_inputAutomationRobotChangeEvent) => {
   let this = ref(jp_this)
   let p_inputAutomationRobotChangeEvent = ref(jp_p_inputAutomationRobotChangeEvent)
   let l_inputAutomationRobotChangeEvent = ref(0.0)
@@ -1039,7 +1039,7 @@ and c_InputAutomationJFrame__m_onAdd_1__pO = (jp_this, jp_p_inputAutomationRobot
   | JReturn(jrv) => jrv
   }
 }
-and c_InputAutomationJFrame__m_onRemove_1__pO = (jp_this, jp_p_inputAutomationRobotChangeEvent) => {
+and c_InputAutomationJFrame__m_onRemove_1__pO__xInputAutomationRobotChangeEvent = (jp_this, jp_p_inputAutomationRobotChangeEvent) => {
   let this = ref(jp_this)
   let p_inputAutomationRobotChangeEvent = ref(jp_p_inputAutomationRobotChangeEvent)
   let l_inputAutomationRobotChangeEvent = ref(0.0)
@@ -1075,7 +1075,7 @@ and c_InputAutomationJFrame__m_onRemove_1__pO = (jp_this, jp_p_inputAutomationRo
   | JReturn(jrv) => jrv
   }
 }
-and c_InputAutomationJFrame__m_onAdd_1__pO = (jp_this, jp_p_inputAutomationConfigurationChangeEvent) => {
+and c_InputAutomationJFrame__m_onAdd_1__pO__xInputAutomationConfigurationModuleChangeEvent = (jp_this, jp_p_inputAutomationConfigurationChangeEvent) => {
   let this = ref(jp_this)
   let p_inputAutomationConfigurationChangeEvent = ref(jp_p_inputAutomationConfigurationChangeEvent)
   let l_inputAutomationConfigurationChangeEvent = ref(0.0)
@@ -1115,7 +1115,7 @@ and c_InputAutomationJFrame__m_onAdd_1__pO = (jp_this, jp_p_inputAutomationConfi
   | JReturn(jrv) => jrv
   }
 }
-and c_InputAutomationJFrame__m_onRemove_1__pO = (jp_this, jp_p_inputAutomationConfigurationChangeEvent) => {
+and c_InputAutomationJFrame__m_onRemove_1__pO__xInputAutomationConfigurationModuleChangeEvent = (jp_this, jp_p_inputAutomationConfigurationChangeEvent) => {
   let this = ref(jp_this)
   let p_inputAutomationConfigurationChangeEvent = ref(jp_p_inputAutomationConfigurationChangeEvent)
   let l_inputAutomationConfigurationChangeEvent = ref(0.0)
@@ -1219,13 +1219,13 @@ and c_InputAutomationJFrame_1__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_InputAutomationJFrame_1__m_windowGainedFocus_1__pO = (jp_this, jp_p_evt) => {
+and c_InputAutomationJFrame_1__m_windowGainedFocus_1__pO__xAwtWindowEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_InputAutomationJFrame_1__u_formWindowGainedFocus_1__hU(this.contents, l_evt.contents))
+    ignore(c_InputAutomationJFrame_1__u_formWindowGainedFocus_1__hU__xAwtWindowEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -1234,13 +1234,13 @@ and c_InputAutomationJFrame_1__m_windowGainedFocus_1__pO = (jp_this, jp_p_evt) =
   | JReturn(jrv) => jrv
   }
 }
-and c_InputAutomationJFrame_1__m_windowLostFocus_1__pO = (jp_this, jp_p_evt) => {
+and c_InputAutomationJFrame_1__m_windowLostFocus_1__pO__xAwtWindowEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_InputAutomationJFrame_1__u_formWindowLostFocus_1__hU(this.contents, l_evt.contents))
+    ignore(c_InputAutomationJFrame_1__u_formWindowLostFocus_1__hU__xAwtWindowEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -1278,13 +1278,13 @@ and c_InputAutomationJFrame_2__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_InputAutomationJFrame_2__m_focusGained_1__pO = (jp_this, jp_p_evt) => {
+and c_InputAutomationJFrame_2__m_focusGained_1__pO__xAwtFocusEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_InputAutomationJFrame_2__u_formFocusGained_1__hU(this.contents, l_evt.contents))
+    ignore(c_InputAutomationJFrame_2__u_formFocusGained_1__hU__xAwtWindowEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -1293,13 +1293,13 @@ and c_InputAutomationJFrame_2__m_focusGained_1__pO = (jp_this, jp_p_evt) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_InputAutomationJFrame_2__m_focusLost_1__pO = (jp_this, jp_p_evt) => {
+and c_InputAutomationJFrame_2__m_focusLost_1__pO__xAwtFocusEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_InputAutomationJFrame_2__u_formFocusLost_1__hU(this.contents, l_evt.contents))
+    ignore(c_InputAutomationJFrame_2__u_formFocusLost_1__hU__xAwtWindowEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -1337,13 +1337,13 @@ and c_InputAutomationJFrame_3__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_InputAutomationJFrame_3__m_valueChanged_1__pO = (jp_this, jp_p_evt) => {
+and c_InputAutomationJFrame_3__m_valueChanged_1__pO__xListSelectionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_InputAutomationJFrame_3__u_inputAutomationModuleJListValueChanged_1__hU(this.contents, l_evt.contents))
+    ignore(c_InputAutomationJFrame_3__u_inputAutomationModuleJListValueChanged_1__hU__xAwtWindowEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -1381,13 +1381,13 @@ and c_InputAutomationJFrame_4__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_InputAutomationJFrame_4__m_actionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_InputAutomationJFrame_4__m_actionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_InputAutomationJFrame_4__u_startJMenuItemActionPerformed_1__hU(this.contents, l_evt.contents))
+    ignore(c_InputAutomationJFrame_4__u_startJMenuItemActionPerformed_1__hU__xAwtWindowEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -1425,13 +1425,13 @@ and c_InputAutomationJFrame_5__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_InputAutomationJFrame_5__m_actionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_InputAutomationJFrame_5__m_actionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_InputAutomationJFrame_5__u_stopJMenuItemActionPerformed_1__hU(this.contents, l_evt.contents))
+    ignore(c_InputAutomationJFrame_5__u_stopJMenuItemActionPerformed_1__hU__xAwtWindowEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -1469,13 +1469,13 @@ and c_InputAutomationJFrame_6__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_InputAutomationJFrame_6__m_actionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_InputAutomationJFrame_6__m_actionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_InputAutomationJFrame_6__u_optionsJMenuActionPerformed_1__hU(this.contents, l_evt.contents))
+    ignore(c_InputAutomationJFrame_6__u_optionsJMenuActionPerformed_1__hU__xAwtWindowEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -1513,13 +1513,13 @@ and c_InputAutomationJFrame_7__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_InputAutomationJFrame_7__m_actionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_InputAutomationJFrame_7__m_actionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_InputAutomationJFrame_7__u_stopOnFocusJCheckBoxMenuItemActionPerformed_1__hU(this.contents, l_evt.contents))
+    ignore(c_InputAutomationJFrame_7__u_stopOnFocusJCheckBoxMenuItemActionPerformed_1__hU__xAwtWindowEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -1557,13 +1557,13 @@ and c_InputAutomationJFrame_8__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_InputAutomationJFrame_8__m_actionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_InputAutomationJFrame_8__m_actionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_InputAutomationJFrame_8__u_helpJMenuItemActionPerformed_1__hU(this.contents, l_evt.contents))
+    ignore(c_InputAutomationJFrame_8__u_helpJMenuItemActionPerformed_1__hU__xAwtWindowEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -1601,13 +1601,13 @@ and c_InputAutomationJFrame_9__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_InputAutomationJFrame_9__m_actionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_InputAutomationJFrame_9__m_actionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_InputAutomationJFrame_9__u_updatesJMenuItemActionPerformed_1__hU(this.contents, l_evt.contents))
+    ignore(c_InputAutomationJFrame_9__u_updatesJMenuItemActionPerformed_1__hU__xAwtWindowEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -1645,13 +1645,13 @@ and c_InputAutomationJFrame_10__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_InputAutomationJFrame_10__m_actionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_InputAutomationJFrame_10__m_actionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_InputAutomationJFrame_10__u_subscriptionJMenuItemActionPerformed_1__hU(this.contents, l_evt.contents))
+    ignore(c_InputAutomationJFrame_10__u_subscriptionJMenuItemActionPerformed_1__hU__xAwtWindowEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -1689,13 +1689,13 @@ and c_InputAutomationJFrame_11__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_InputAutomationJFrame_11__m_actionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_InputAutomationJFrame_11__m_actionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_InputAutomationJFrame_11__u_modulesJMenuItemActionPerformed_1__hU(this.contents, l_evt.contents))
+    ignore(c_InputAutomationJFrame_11__u_modulesJMenuItemActionPerformed_1__hU__xAwtWindowEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -1733,13 +1733,13 @@ and c_InputAutomationJFrame_12__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_InputAutomationJFrame_12__m_actionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_InputAutomationJFrame_12__m_actionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_InputAutomationJFrame_12__u_aboutJMenuItemActionPerformed_1__hU(this.contents, l_evt.contents))
+    ignore(c_InputAutomationJFrame_12__u_aboutJMenuItemActionPerformed_1__hU__xAwtWindowEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

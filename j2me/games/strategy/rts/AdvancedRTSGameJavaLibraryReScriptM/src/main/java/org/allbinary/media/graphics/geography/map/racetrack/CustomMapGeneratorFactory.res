@@ -55,7 +55,7 @@ and c_CustomMapGeneratorFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CustomMapGeneratorFactory__m_create_1__pO = (jp_this, jp_p_raceTrackGeographicMap) => {
+and c_CustomMapGeneratorFactory__m_create_1__pO__xRaceTrackGeographicMap = (jp_this, jp_p_raceTrackGeographicMap) => {
   let this = ref(jp_this)
   let p_raceTrackGeographicMap = ref(jp_p_raceTrackGeographicMap)
   let l_raceTrackGeographicMap = ref(0.0)

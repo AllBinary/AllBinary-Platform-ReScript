@@ -72,7 +72,7 @@ and c_WithNormalAttributePointerOpenGLProcessor__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_WithNormalAttributePointerOpenGLProcessor__m_process_2__pOO = (jp_this, jp_p_gl, jp_p_aObject3d) => {
+and c_WithNormalAttributePointerOpenGLProcessor__m_process_2__pOO__xGL10_Any = (jp_this, jp_p_gl, jp_p_aObject3d) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let p_aObject3d = ref(jp_p_aObject3d)

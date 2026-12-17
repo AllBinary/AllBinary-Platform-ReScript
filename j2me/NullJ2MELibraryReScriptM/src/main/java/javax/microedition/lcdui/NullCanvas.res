@@ -83,7 +83,7 @@ and c_NullCanvas__m_getCommandStack_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_NullCanvas__m_isCommand_1__pO = (jp_this, jp_p_command) => {
+and c_NullCanvas__m_isCommand_1__pO__xCommand = (jp_this, jp_p_command) => {
   let this = ref(jp_this)
   let p_command = ref(jp_p_command)
   let l_command = ref(0.0)
@@ -98,14 +98,14 @@ and c_NullCanvas__m_isCommand_1__pO = (jp_this, jp_p_command) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_NullCanvas__m_addCommand_1__pO = (jp_this, jp_p_command) => {
+and c_NullCanvas__m_addCommand_1__pO__xCommand = (jp_this, jp_p_command) => {
   let this = ref(jp_this)
   let p_command = ref(jp_p_command)
   let l_command = ref(0.0)
     l_command := p_command.contents
     0.0
 }
-and c_NullCanvas__m_removeCommand_1__pO = (jp_this, jp_p_command) => {
+and c_NullCanvas__m_removeCommand_1__pO__xCommand = (jp_this, jp_p_command) => {
   let this = ref(jp_this)
   let p_command = ref(jp_p_command)
   let l_command = ref(0.0)
@@ -116,7 +116,7 @@ and c_NullCanvas__m_removeAllCommands_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_NullCanvas__m_setCommandListener_1__pO = (jp_this, jp_p_l) => {
+and c_NullCanvas__m_setCommandListener_1__pO__xCommandListener = (jp_this, jp_p_l) => {
   let this = ref(jp_this)
   let p_l = ref(jp_p_l)
   let l_l = ref(0.0)
@@ -163,7 +163,7 @@ and c_NullCanvas__m_process_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_NullCanvas__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_NullCanvas__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)

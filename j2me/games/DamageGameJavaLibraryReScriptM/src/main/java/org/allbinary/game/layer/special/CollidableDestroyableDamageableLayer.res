@@ -176,13 +176,13 @@ and c_CollidableDestroyableDamageableLayer__m_initPositionXYZ_3__pIII = (jp_this
     ignore(c_CollidableDestroyableDamageableLayer__uset_initZ(this.contents, l_z.contents))
     0.0
 }
-and c_CollidableDestroyableDamageableLayer__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_CollidableDestroyableDamageableLayer__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
   try {
     l_graphics := p_graphics.contents
-    ignore(c_CollidableCompositeLayer__m_paint_1__hO(this.contents, l_graphics.contents))
+    ignore(c_CollidableCompositeLayer__m_paint_1__hO__xGraphics(this.contents, l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -240,7 +240,7 @@ and c_CollidableDestroyableDamageableLayer__m_getGroupInterface_0 = (jp_this) =>
   let this = ref(jp_this)
     c_CollidableDestroyableDamageableLayer__uget_groupInterface(this.contents)
 }
-and c_CollidableDestroyableDamageableLayer__m_setGroupInterface_1__pA = (jp_this, jp_p_teamInterface) => {
+and c_CollidableDestroyableDamageableLayer__m_setGroupInterface_1__pA__xGroupA = (jp_this, jp_p_teamInterface) => {
   let this = ref(jp_this)
   let p_teamInterface = ref(jp_p_teamInterface)
   let l_teamInterface = ref(0.0)
@@ -248,7 +248,7 @@ and c_CollidableDestroyableDamageableLayer__m_setGroupInterface_1__pA = (jp_this
     ignore(c_CollidableDestroyableDamageableLayer__uset_groupInterface(this.contents, l_teamInterface.contents))
     0.0
 }
-and c_CollidableDestroyableDamageableLayer__m_setAllBinaryGameLayerManager_1__pO = (jp_this, jp_p_allBinaryGameLayerManager) => {
+and c_CollidableDestroyableDamageableLayer__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager = (jp_this, jp_p_allBinaryGameLayerManager) => {
   let this = ref(jp_this)
   let p_allBinaryGameLayerManager = ref(jp_p_allBinaryGameLayerManager)
   let l_allBinaryGameLayerManager = ref(0.0)
@@ -318,7 +318,7 @@ and c_CollidableDestroyableDamageableLayer__m_strafeRight_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_CollidableDestroyableDamageableLayer__m_fire_2__pOO = (jp_this, jp_p_layerManager, jp_p_gameKeyEvent) => {
+and c_CollidableDestroyableDamageableLayer__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent = (jp_this, jp_p_layerManager, jp_p_gameKeyEvent) => {
   let this = ref(jp_this)
   let p_layerManager = ref(jp_p_layerManager)
   let p_gameKeyEvent = ref(jp_p_gameKeyEvent)
@@ -328,7 +328,7 @@ and c_CollidableDestroyableDamageableLayer__m_fire_2__pOO = (jp_this, jp_p_layer
     l_gameKeyEvent := p_gameKeyEvent.contents
     0.0
 }
-and c_CollidableDestroyableDamageableLayer__m_special1_2__pOO = (jp_this, jp_p_layerManager, jp_p_gameKeyEvent) => {
+and c_CollidableDestroyableDamageableLayer__m_special1_2__pOO__xAllBinaryLayerManager_GameKeyEvent = (jp_this, jp_p_layerManager, jp_p_gameKeyEvent) => {
   let this = ref(jp_this)
   let p_layerManager = ref(jp_p_layerManager)
   let p_gameKeyEvent = ref(jp_p_gameKeyEvent)
@@ -338,7 +338,7 @@ and c_CollidableDestroyableDamageableLayer__m_special1_2__pOO = (jp_this, jp_p_l
     l_gameKeyEvent := p_gameKeyEvent.contents
     0.0
 }
-and c_CollidableDestroyableDamageableLayer__m_special2_2__pOO = (jp_this, jp_p_layerManager, jp_p_gameKeyEvent) => {
+and c_CollidableDestroyableDamageableLayer__m_special2_2__pOO__xAllBinaryLayerManager_GameKeyEvent = (jp_this, jp_p_layerManager, jp_p_gameKeyEvent) => {
   let this = ref(jp_this)
   let p_layerManager = ref(jp_p_layerManager)
   let p_gameKeyEvent = ref(jp_p_gameKeyEvent)
@@ -348,7 +348,7 @@ and c_CollidableDestroyableDamageableLayer__m_special2_2__pOO = (jp_this, jp_p_l
     l_gameKeyEvent := p_gameKeyEvent.contents
     0.0
 }
-and c_CollidableDestroyableDamageableLayer__m_special3_2__pOO = (jp_this, jp_p_layerManager, jp_p_gameKeyEvent) => {
+and c_CollidableDestroyableDamageableLayer__m_special3_2__pOO__xAllBinaryLayerManager_GameKeyEvent = (jp_this, jp_p_layerManager, jp_p_gameKeyEvent) => {
   let this = ref(jp_this)
   let p_layerManager = ref(jp_p_layerManager)
   let p_gameKeyEvent = ref(jp_p_gameKeyEvent)
@@ -358,7 +358,7 @@ and c_CollidableDestroyableDamageableLayer__m_special3_2__pOO = (jp_this, jp_p_l
     l_gameKeyEvent := p_gameKeyEvent.contents
     0.0
 }
-and c_CollidableDestroyableDamageableLayer__m_special4_2__pOO = (jp_this, jp_p_layerManager, jp_p_gameKeyEvent) => {
+and c_CollidableDestroyableDamageableLayer__m_special4_2__pOO__xAllBinaryLayerManager_GameKeyEvent = (jp_this, jp_p_layerManager, jp_p_gameKeyEvent) => {
   let this = ref(jp_this)
   let p_layerManager = ref(jp_p_layerManager)
   let p_gameKeyEvent = ref(jp_p_gameKeyEvent)
@@ -368,7 +368,7 @@ and c_CollidableDestroyableDamageableLayer__m_special4_2__pOO = (jp_this, jp_p_l
     l_gameKeyEvent := p_gameKeyEvent.contents
     0.0
 }
-and c_CollidableDestroyableDamageableLayer__m_special5_2__pOO = (jp_this, jp_p_layerManager, jp_p_gameKeyEvent) => {
+and c_CollidableDestroyableDamageableLayer__m_special5_2__pOO__xAllBinaryLayerManager_GameKeyEvent = (jp_this, jp_p_layerManager, jp_p_gameKeyEvent) => {
   let this = ref(jp_this)
   let p_layerManager = ref(jp_p_layerManager)
   let p_gameKeyEvent = ref(jp_p_gameKeyEvent)
@@ -406,7 +406,7 @@ and c_CollidableDestroyableDamageableLayer__m_leftAnalog_1__pI = (jp_this, jp_p_
     l_xAnalogValue := p_xAnalogValue.contents
     0.0
 }
-and c_CollidableDestroyableDamageableLayer__m_rightTrigger_3__pOOI = (jp_this, jp_p_layerManager, jp_p_gameKeyEvent, jp_p_xAnalogValue) => {
+and c_CollidableDestroyableDamageableLayer__m_rightTrigger_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int = (jp_this, jp_p_layerManager, jp_p_gameKeyEvent, jp_p_xAnalogValue) => {
   let this = ref(jp_this)
   let p_layerManager = ref(jp_p_layerManager)
   let p_gameKeyEvent = ref(jp_p_gameKeyEvent)
@@ -419,7 +419,7 @@ and c_CollidableDestroyableDamageableLayer__m_rightTrigger_3__pOOI = (jp_this, j
     l_xAnalogValue := p_xAnalogValue.contents
     0.0
 }
-and c_CollidableDestroyableDamageableLayer__m_leftTrigger_3__pOOI = (jp_this, jp_p_layerManager, jp_p_gameKeyEvent, jp_p_xAnalogValue) => {
+and c_CollidableDestroyableDamageableLayer__m_leftTrigger_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int = (jp_this, jp_p_layerManager, jp_p_gameKeyEvent, jp_p_xAnalogValue) => {
   let this = ref(jp_this)
   let p_layerManager = ref(jp_p_layerManager)
   let p_gameKeyEvent = ref(jp_p_gameKeyEvent)
@@ -432,7 +432,7 @@ and c_CollidableDestroyableDamageableLayer__m_leftTrigger_3__pOOI = (jp_this, jp
     l_xAnalogValue := p_xAnalogValue.contents
     0.0
 }
-and c_CollidableDestroyableDamageableLayer__m_onDestroyed_1__pO = (jp_this, jp_p_destroyedEvent) => {
+and c_CollidableDestroyableDamageableLayer__m_onDestroyed_1__pO__xDestroyedEvent = (jp_this, jp_p_destroyedEvent) => {
   let this = ref(jp_this)
   let p_destroyedEvent = ref(jp_p_destroyedEvent)
   let l_destroyedEvent = ref(0.0)
@@ -443,7 +443,7 @@ and c_CollidableDestroyableDamageableLayer__m_getPickupBehavior_0 = (jp_this) =>
   let this = ref(jp_this)
     c_CollidableDestroyableDamageableLayer__uget_pickupBehavior(this.contents)
 }
-and c_CollidableDestroyableDamageableLayer__m_setPickupBehavior_1__pO = (jp_this, jp_p_pickupBehavior) => {
+and c_CollidableDestroyableDamageableLayer__m_setPickupBehavior_1__pO__xPickupBehavior = (jp_this, jp_p_pickupBehavior) => {
   let this = ref(jp_this)
   let p_pickupBehavior = ref(jp_p_pickupBehavior)
   let l_pickupBehavior = ref(0.0)
@@ -451,14 +451,14 @@ and c_CollidableDestroyableDamageableLayer__m_setPickupBehavior_1__pO = (jp_this
     ignore(c_CollidableDestroyableDamageableLayer__uset_pickupBehavior(this.contents, l_pickupBehavior.contents))
     0.0
 }
-and c_CollidableDestroyableDamageableLayer__m_addPart_1__pO = (jp_this, jp_p_pickedUpLayerInterfaceFactoryInterface) => {
+and c_CollidableDestroyableDamageableLayer__m_addPart_1__pO__xPickedUpLayerInterfaceFactoryInterface = (jp_this, jp_p_pickedUpLayerInterfaceFactoryInterface) => {
   let this = ref(jp_this)
   let p_pickedUpLayerInterfaceFactoryInterface = ref(jp_p_pickedUpLayerInterfaceFactoryInterface)
   let l_pickedUpLayerInterfaceFactoryInterface = ref(0.0)
     l_pickedUpLayerInterfaceFactoryInterface := p_pickedUpLayerInterfaceFactoryInterface.contents
     0.0
 }
-and c_CollidableDestroyableDamageableLayer__m_setPartInterfaceArray_1__pA = (jp_this, jp_p_partInterfaceArray) => {
+and c_CollidableDestroyableDamageableLayer__m_setPartInterfaceArray_1__pA__xPartInterfaceA = (jp_this, jp_p_partInterfaceArray) => {
   let this = ref(jp_this)
   let p_partInterfaceArray = ref(jp_p_partInterfaceArray)
   let l_partInterfaceArray = ref(0.0)
@@ -470,7 +470,7 @@ and c_CollidableDestroyableDamageableLayer__m_getPartInterfaceArray_0 = (jp_this
   let this = ref(jp_this)
     c_CollidableDestroyableDamageableLayer__uget_partInterfaceArrayP(this.contents)
 }
-and c_CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO = (jp_this, jp_p_stringBuffer) => {
+and c_CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO__xStringMaker = (jp_this, jp_p_stringBuffer) => {
   let this = ref(jp_this)
   let p_stringBuffer = ref(jp_p_stringBuffer)
   let l_stringBuffer = ref(0.0)
@@ -479,7 +479,7 @@ and c_CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO = (jp_this, j
   let l_groupInterfaceArray = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N81261 = ref(0.0)
+  let jfirst_N82082 = ref(0.0)
   let l_pickupBehavior = ref(0.0)
   try {
     l_stringBuffer := p_stringBuffer.contents
@@ -491,7 +491,7 @@ and c_CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO = (jp_this, j
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_CollidableCompositeLayer__m_toStringAppend_1__hO(this.contents, l_stringBuffer.contents))
+    ignore(c_CollidableCompositeLayer__m_toStringAppend_1__hO__xStringMaker(this.contents, l_stringBuffer.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -505,11 +505,11 @@ and c_CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO = (jp_this, j
     }
     l_size := jr_alen(l_groupInterfaceArray.contents)
     l_index := 0.0
-    jfirst_N81261 := 1.0
-    if !((jfirst_N81261.contents != 0.0)) {
+    jfirst_N82082 := 1.0
+    if !((jfirst_N82082.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N81261 := 0.0
+    jfirst_N82082 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           ignore(jm_append_1__hS(l_stringBuffer.contents, jm_toString_0(jr_aget(l_groupInterfaceArray.contents, l_index.contents))))
@@ -520,10 +520,10 @@ and c_CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO = (jp_this, j
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N81261.contents != 0.0)) {
+        if !((jfirst_N82082.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N81261 := 0.0
+        jfirst_N82082 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -606,7 +606,7 @@ and c_CollidableDestroyableDamageableLayer__m_toString_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_toStringAppend_1__hO(this.contents, l_stringBuffer.contents))
+    ignore(jm_toStringAppend_1__hO__xStringMaker(this.contents, l_stringBuffer.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

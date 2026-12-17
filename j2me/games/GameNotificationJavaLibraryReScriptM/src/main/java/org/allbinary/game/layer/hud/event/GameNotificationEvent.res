@@ -70,7 +70,7 @@ and c_GameNotificationEvent__init_5 = (jp_this, jp_p_anyType, jp_p_string, jp_p_
       throw(JReturn(0.0))
     }
     ignore(c_GameNotificationEvent__uset_seconds(this.contents, l_seconds.contents))
-    ignore(jm_setBasicColorP_1__hO(this.contents, l_basicColor.contents))
+    ignore(jm_setBasicColorP_1__hO__xBasicColor(this.contents, l_basicColor.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -123,7 +123,7 @@ and c_GameNotificationEvent__m_setString_1__pS = (jp_this, jp_p_string) => {
     ignore(c_GameNotificationEvent__uset_string(this.contents, l_string.contents))
     0.0
 }
-and c_GameNotificationEvent__m_setBasicColorP_1__pO = (jp_this, jp_p_basicColor) => {
+and c_GameNotificationEvent__m_setBasicColorP_1__pO__xBasicColor = (jp_this, jp_p_basicColor) => {
   let this = ref(jp_this)
   let p_basicColor = ref(jp_p_basicColor)
   let l_basicColor = ref(0.0)

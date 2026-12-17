@@ -125,7 +125,7 @@ and c_FrameLog__m_addInfo_1__pS = (jp_this, jp_p_infoString) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_FrameLog__m_addActions_1__pO = (jp_this, jp_p_vectorOfStrings) => {
+and c_FrameLog__m_addActions_1__pO__xBasicArrayList = (jp_this, jp_p_vectorOfStrings) => {
   let this = ref(jp_this)
   let p_vectorOfStrings = ref(jp_p_vectorOfStrings)
   let l_vectorOfStrings = ref(0.0)
@@ -146,7 +146,7 @@ and c_FrameLog__m_addActions_1__pO = (jp_this, jp_p_vectorOfStrings) => {
     jfirst_N67990 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
-          ignore(jm_addAction_1__hO(this.contents, jm_get_1__hI(l_vectorOfStrings.contents, l_index.contents)))
+          ignore(jm_addAction_1__hO__xString(this.contents, jm_get_1__hI(l_vectorOfStrings.contents, l_index.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

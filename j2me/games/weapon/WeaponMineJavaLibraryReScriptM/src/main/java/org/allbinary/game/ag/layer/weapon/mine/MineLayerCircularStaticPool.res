@@ -77,7 +77,7 @@ and c_MineLayerCircularStaticPool__s_init_1__pO = (jp_p_viewPositionFactoryInter
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_initAllBinaryLayerCircularPool_2__hOI(c_MineLayerCircularStaticPool__sget_WEAPON_LAYER_CIRCULAR_STATIC_POOL(), c_MineLayerFactory__new_1(l_viewPositionFactoryInterface.contents), 20.0))
+    ignore(jm_initAllBinaryLayerCircularPool_2__hOI__xMineLayerFactory_int(c_MineLayerCircularStaticPool__sget_WEAPON_LAYER_CIRCULAR_STATIC_POOL(), c_MineLayerFactory__new_1(l_viewPositionFactoryInterface.contents), 20.0))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

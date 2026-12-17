@@ -60,7 +60,7 @@ and c_ImageArrayAnimation__init_2 = (jp_this, jp_p_imageArray, jp_p_animationBeh
       throw(JReturn(0.0))
     }
     ignore(c_ImageArrayAnimation__initFields(this.contents))
-    ignore(jm_setImageArray_1__hA(this.contents, l_imageArray.contents))
+    ignore(jm_setImageArray_1__hA__xImageA(this.contents, l_imageArray.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -136,7 +136,7 @@ and c_ImageArrayAnimation__m_getSize_0 = (jp_this) => {
   let this = ref(jp_this)
     c_ImageArrayAnimation__uget_totalFrames(this.contents)
 }
-and c_ImageArrayAnimation__m_setSequence_1__pA = (jp_this, jp_p_sequence) => {
+and c_ImageArrayAnimation__m_setSequence_1__pA__xintA = (jp_this, jp_p_sequence) => {
   let this = ref(jp_this)
   let p_sequence = ref(jp_p_sequence)
   let l_sequence = ref(0.0)
@@ -158,7 +158,7 @@ and c_ImageArrayAnimation__m_getImageArray_0 = (jp_this) => {
   let this = ref(jp_this)
     c_ImageArrayAnimation__uget_imageArray(this.contents)
 }
-and c_ImageArrayAnimation__m_setImageArray_1__pA = (jp_this, jp_p_imageArray) => {
+and c_ImageArrayAnimation__m_setImageArray_1__pA__xImageA = (jp_this, jp_p_imageArray) => {
   let this = ref(jp_this)
   let p_imageArray = ref(jp_p_imageArray)
   let l_imageArray = ref(0.0)
@@ -175,7 +175,7 @@ and c_ImageArrayAnimation__m_setImageArray_1__pA = (jp_this, jp_p_imageArray) =>
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageArrayAnimation__m_paintXY_3__pOII = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
+and c_ImageArrayAnimation__m_paintXY_3__pOII__xGraphics_int_int = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_x = ref(jp_p_x)

@@ -72,21 +72,21 @@ and c_NoMenuInputProcessor__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_NoMenuInputProcessor__m_onDownGameKeyEvent_1__pO = (jp_this, jp_p_gameKeyEvent) => {
+and c_NoMenuInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent = (jp_this, jp_p_gameKeyEvent) => {
   let this = ref(jp_this)
   let p_gameKeyEvent = ref(jp_p_gameKeyEvent)
   let l_gameKeyEvent = ref(0.0)
     l_gameKeyEvent := p_gameKeyEvent.contents
     0.0
 }
-and c_NoMenuInputProcessor__m_onUpGameKeyEvent_1__pO = (jp_this, jp_p_gameKeyEvent) => {
+and c_NoMenuInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent = (jp_this, jp_p_gameKeyEvent) => {
   let this = ref(jp_this)
   let p_gameKeyEvent = ref(jp_p_gameKeyEvent)
   let l_gameKeyEvent = ref(0.0)
     l_gameKeyEvent := p_gameKeyEvent.contents
     0.0
 }
-and c_NoMenuInputProcessor__m_onMotionGestureEvent_1__pO = (jp_this, jp_p_motionGestureEvent) => {
+and c_NoMenuInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent = (jp_this, jp_p_motionGestureEvent) => {
   let this = ref(jp_this)
   let p_motionGestureEvent = ref(jp_p_motionGestureEvent)
   let l_motionGestureEvent = ref(0.0)

@@ -59,7 +59,7 @@ and c_GenericInputAutomationWorker__init_4 = (jp_this, jp_p_inputAutomationActio
   let l_vector = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N70828 = ref(0.0)
+  let jfirst_N70930 = ref(0.0)
   let l_genericProfileDataWorkerType = ref(0.0)
   try {
     l_inputAutomationActionInterface := p_inputAutomationActionInterface.contents
@@ -75,23 +75,23 @@ and c_GenericInputAutomationWorker__init_4 = (jp_this, jp_p_inputAutomationActio
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setCaptureWorker_1__hU(this.contents, c_GenericProfileCaptureWorkerFactory__s_getInstance_1__hO(l_genericProfile.contents)))
+    ignore(jm_setCaptureWorker_1__hU(this.contents, c_GenericProfileCaptureWorkerFactory__s_getInstance_1__hO__xGenericProfile(l_genericProfile.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setInputAutomationActionInterface_1__hO(this.contents, l_inputAutomationActionInterface.contents))
+    ignore(jm_setInputAutomationActionInterface_1__hO__xInputAutomationActionInterface(this.contents, l_inputAutomationActionInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setImageComparisonWorker_1__hO(this.contents, c_ImageComparisonWorker__new_1(l_imageComparatorConstraintsInterface.contents)))
+    ignore(jm_setImageComparisonWorker_1__hO__xImageComparisonWorker(this.contents, c_ImageComparisonWorker__new_1(l_imageComparatorConstraintsInterface.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setMotionRectanglesWorker_1__hO(this.contents, c_MotionRectanglesWorker__new_1(l_motionRectangleConstraintsInterface.contents)))
+    ignore(jm_setMotionRectanglesWorker_1__hO__xMotionRectanglesWorker(this.contents, c_MotionRectanglesWorker__new_1(l_motionRectangleConstraintsInterface.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setGenericProfile_1__hO(this.contents, l_genericProfile.contents))
+    ignore(jm_setGenericProfile_1__hO__xGenericProfile(this.contents, l_genericProfile.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -104,11 +104,11 @@ and c_GenericInputAutomationWorker__init_4 = (jp_this, jp_p_inputAutomationActio
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N70828 := 1.0
-    if !((jfirst_N70828.contents != 0.0)) {
+    jfirst_N70930 := 1.0
+    if !((jfirst_N70930.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N70828 := 0.0
+    jfirst_N70930 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_genericProfileDataWorkerType := jm_get_1__hI(l_vector.contents, l_index.contents)
@@ -130,10 +130,10 @@ and c_GenericInputAutomationWorker__init_4 = (jp_this, jp_p_inputAutomationActio
               throw(JBreak)
             }
           }
-        if !((jfirst_N70828.contents != 0.0)) {
+        if !((jfirst_N70930.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N70828 := 0.0
+        jfirst_N70930 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -173,7 +173,7 @@ and c_GenericInputAutomationWorker__m_processDataWorkerResults_0 = (jp_this) => 
   let l_actionNameArray = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N72095 = ref(0.0)
+  let jfirst_N72197 = ref(0.0)
   let l_actionNameString = ref(0.0)
   let l_genericProfileAction = ref(0.0)
   let l_genericProfileActionScript = ref(0.0)
@@ -200,7 +200,7 @@ and c_GenericInputAutomationWorker__m_processDataWorkerResults_0 = (jp_this) => 
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_setFrame_1__hO(this.contents, jr_aget(l_keyArray.contents, ji((jr_alen(l_keyArray.contents) -. 1.0)))))
+      ignore(jm_setFrame_1__hO__xLong(this.contents, jr_aget(l_keyArray.contents, ji((jr_alen(l_keyArray.contents) -. 1.0)))))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -227,11 +227,11 @@ and c_GenericInputAutomationWorker__m_processDataWorkerResults_0 = (jp_this) => 
         }
         l_size := jr_alen(l_actionNameArray.contents)
         l_index := 0.0
-        jfirst_N72095 := 1.0
-        if !((jfirst_N72095.contents != 0.0)) {
+        jfirst_N72197 := 1.0
+        if !((jfirst_N72197.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N72095 := 0.0
+        jfirst_N72197 := 0.0
         try {
           while !(!((l_index.contents < l_size.contents))) {
               l_actionNameString := jr_aget(l_actionNameArray.contents, l_index.contents)
@@ -258,10 +258,10 @@ and c_GenericInputAutomationWorker__m_processDataWorkerResults_0 = (jp_this) => 
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
-            if !((jfirst_N72095.contents != 0.0)) {
+            if !((jfirst_N72197.contents != 0.0)) {
               l_index := ji((l_index.contents +. 1.0))
             }
-            jfirst_N72095 := 0.0
+            jfirst_N72197 := 0.0
           }
         } catch {
         | JBreak => ()
@@ -309,7 +309,7 @@ and c_GenericInputAutomationWorker__m_getGenericProfile_0 = (jp_this) => {
   let this = ref(jp_this)
     c_GenericInputAutomationWorker__uget_genericProfile(this.contents)
 }
-and c_GenericInputAutomationWorker__m_setGenericProfile_1__pO = (jp_this, jp_p_genericProfile) => {
+and c_GenericInputAutomationWorker__m_setGenericProfile_1__pO__xGenericProfile = (jp_this, jp_p_genericProfile) => {
   let this = ref(jp_this)
   let p_genericProfile = ref(jp_p_genericProfile)
   let l_genericProfile = ref(0.0)
@@ -321,7 +321,7 @@ and c_GenericInputAutomationWorker__m_getFrame_0 = (jp_this) => {
   let this = ref(jp_this)
     c_GenericInputAutomationWorker__uget_frame(this.contents)
 }
-and c_GenericInputAutomationWorker__m_setFrame_1__pO = (jp_this, jp_p_frame) => {
+and c_GenericInputAutomationWorker__m_setFrame_1__pO__xLong = (jp_this, jp_p_frame) => {
   let this = ref(jp_this)
   let p_frame = ref(jp_p_frame)
   let l_frame = ref(0.0)

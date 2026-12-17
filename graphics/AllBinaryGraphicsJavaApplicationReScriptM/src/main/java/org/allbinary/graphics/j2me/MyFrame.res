@@ -145,15 +145,15 @@ and c_MyFrame__init_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setSize_1__hO(this.contents, c_Dimension__new_2(550.0, 400.0)))
+    ignore(jm_setSize_1__hO__xDimension(this.contents, c_Dimension__new_2(550.0, 400.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setSize_1__hO(c_MyFrame__uget_mainJPanel(this.contents), c_Dimension__new_2(550.0, 400.0)))
+    ignore(jm_setSize_1__hO__xDimension(c_MyFrame__uget_mainJPanel(this.contents), c_Dimension__new_2(550.0, 400.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setSize_1__hO(c_MyFrame__uget_jTabbedPane(this.contents), c_Dimension__new_2(550.0, 400.0)))
+    ignore(jm_setSize_1__hO__xDimension(c_MyFrame__uget_jTabbedPane(this.contents), c_Dimension__new_2(550.0, 400.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -379,7 +379,7 @@ and c_MyFrame__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_MyFrame__u_addWindowListener_1__hO(this.contents, c_MyFrame_1__new_1(this.contents)))
+    ignore(c_MyFrame__u_addWindowListener_1__hO__xWindowAdapter(this.contents, c_MyFrame_1__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -387,7 +387,7 @@ and c_MyFrame__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addActionListener_1__hO(c_MyFrame__uget_jButton2(this.contents), c_MyFrame_2__new_1(this.contents)))
+    ignore(jm_addActionListener_1__hO__xActionListener(c_MyFrame__uget_jButton2(this.contents), c_MyFrame_2__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -399,7 +399,7 @@ and c_MyFrame__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addActionListener_1__hO(c_MyFrame__uget_saveJButton(this.contents), c_MyFrame_3__new_1(this.contents)))
+    ignore(jm_addActionListener_1__hO__xActionListener(c_MyFrame__uget_saveJButton(this.contents), c_MyFrame_3__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -411,7 +411,7 @@ and c_MyFrame__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addActionListener_1__hO(c_MyFrame__uget_jButton1(this.contents), c_MyFrame_4__new_1(this.contents)))
+    ignore(jm_addActionListener_1__hO__xActionListener(c_MyFrame__uget_jButton1(this.contents), c_MyFrame_4__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -423,7 +423,7 @@ and c_MyFrame__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addActionListener_1__hO(c_MyFrame__uget_openJButton(this.contents), c_MyFrame_5__new_1(this.contents)))
+    ignore(jm_addActionListener_1__hO__xActionListener(c_MyFrame__uget_openJButton(this.contents), c_MyFrame_5__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -475,7 +475,7 @@ and c_MyFrame__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addMouseListener_1__hO(c_MyFrame__uget_playJButton(this.contents), c_MyFrame_6__new_1(this.contents)))
+    ignore(jm_addMouseListener_1__hO__xMouseAdapter(c_MyFrame__uget_playJButton(this.contents), c_MyFrame_6__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -487,7 +487,7 @@ and c_MyFrame__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addMouseListener_1__hO(c_MyFrame__uget_stopJjButton(this.contents), c_MyFrame_7__new_1(this.contents)))
+    ignore(jm_addMouseListener_1__hO__xMouseAdapter(c_MyFrame__uget_stopJjButton(this.contents), c_MyFrame_7__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -499,19 +499,19 @@ and c_MyFrame__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setLayout_1__hO(c_MyFrame__uget_jPanel1(this.contents), c_GridLayout__new_2(1.0, 0.0)))
+    ignore(jm_setLayout_1__hO__xGridLayout(c_MyFrame__uget_jPanel1(this.contents), c_GridLayout__new_2(1.0, 0.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setLayout_1__hO(c_MyFrame__uget_mainJPanel(this.contents), c_GridLayout__new_2(1.0, 0.0)))
+    ignore(jm_setLayout_1__hO__xGridLayout(c_MyFrame__uget_mainJPanel(this.contents), c_GridLayout__new_2(1.0, 0.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setMinimumSize_1__hO(c_MyFrame__uget_jTabbedPane(this.contents), c_Dimension__new_2(550.0, 400.0)))
+    ignore(jm_setMinimumSize_1__hO__xDimension(c_MyFrame__uget_jTabbedPane(this.contents), c_Dimension__new_2(550.0, 400.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addChangeListener_1__hO(c_MyFrame__uget_jTabbedPane(this.contents), c_MyFrame_8__new_1(this.contents)))
+    ignore(jm_addChangeListener_1__hO__xChangeListener(c_MyFrame__uget_jTabbedPane(this.contents), c_MyFrame_8__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -527,7 +527,7 @@ and c_MyFrame__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setLayout_1__hO(c_MyFrame__uget_statusJPanel(this.contents), c_GridLayout__new_2(1.0, 0.0)))
+    ignore(jm_setLayout_1__hO__xGridLayout(c_MyFrame__uget_statusJPanel(this.contents), c_GridLayout__new_2(1.0, 0.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -547,7 +547,7 @@ and c_MyFrame__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addActionListener_1__hO(c_MyFrame__uget_fileJMenu(this.contents), c_MyFrame_9__new_1(this.contents)))
+    ignore(jm_addActionListener_1__hO__xActionListener(c_MyFrame__uget_fileJMenu(this.contents), c_MyFrame_9__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -555,7 +555,7 @@ and c_MyFrame__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addActionListener_1__hO(c_MyFrame__uget_newJMenuItem(this.contents), c_MyFrame_10__new_1(this.contents)))
+    ignore(jm_addActionListener_1__hO__xActionListener(c_MyFrame__uget_newJMenuItem(this.contents), c_MyFrame_10__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -567,7 +567,7 @@ and c_MyFrame__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addActionListener_1__hO(c_MyFrame__uget_openJMenuItem(this.contents), c_MyFrame_11__new_1(this.contents)))
+    ignore(jm_addActionListener_1__hO__xActionListener(c_MyFrame__uget_openJMenuItem(this.contents), c_MyFrame_11__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -579,7 +579,7 @@ and c_MyFrame__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addMouseListener_1__hO(c_MyFrame__uget_saveJMenuItem(this.contents), c_MyFrame_12__new_1(this.contents)))
+    ignore(jm_addMouseListener_1__hO__xMouseAdapter(c_MyFrame__uget_saveJMenuItem(this.contents), c_MyFrame_12__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -599,7 +599,7 @@ and c_MyFrame__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addActionListener_1__hO(c_MyFrame__uget_exportJMenuItem1(this.contents), c_MyFrame_13__new_1(this.contents)))
+    ignore(jm_addActionListener_1__hO__xActionListener(c_MyFrame__uget_exportJMenuItem1(this.contents), c_MyFrame_13__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -611,7 +611,7 @@ and c_MyFrame__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addActionListener_1__hO(c_MyFrame__uget_exitJMenuItem(this.contents), c_MyFrame_14__new_1(this.contents)))
+    ignore(jm_addActionListener_1__hO__xActionListener(c_MyFrame__uget_exitJMenuItem(this.contents), c_MyFrame_14__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -631,7 +631,7 @@ and c_MyFrame__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addMouseListener_1__hO(c_MyFrame__uget_zoomInJMenuItem(this.contents), c_MyFrame_15__new_1(this.contents)))
+    ignore(jm_addMouseListener_1__hO__xMouseAdapter(c_MyFrame__uget_zoomInJMenuItem(this.contents), c_MyFrame_15__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -643,7 +643,7 @@ and c_MyFrame__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addMouseListener_1__hO(c_MyFrame__uget_zoomOutJMenuItem(this.contents), c_MyFrame_16__new_1(this.contents)))
+    ignore(jm_addMouseListener_1__hO__xMouseAdapter(c_MyFrame__uget_zoomOutJMenuItem(this.contents), c_MyFrame_16__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -663,7 +663,7 @@ and c_MyFrame__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addMouseListener_1__hO(c_MyFrame__uget_explodeAllJMenuItem(this.contents), c_MyFrame_17__new_1(this.contents)))
+    ignore(jm_addMouseListener_1__hO__xMouseAdapter(c_MyFrame__uget_explodeAllJMenuItem(this.contents), c_MyFrame_17__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -679,7 +679,7 @@ and c_MyFrame__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addActionListener_1__hO(c_MyFrame__uget_frameJMenu(this.contents), c_MyFrame_18__new_1(this.contents)))
+    ignore(jm_addActionListener_1__hO__xActionListener(c_MyFrame__uget_frameJMenu(this.contents), c_MyFrame_18__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -743,7 +743,7 @@ and c_MyFrame__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addActionListener_1__hO(c_MyFrame__uget_centerJMenuItem(this.contents), c_MyFrame_19__new_1(this.contents)))
+    ignore(jm_addActionListener_1__hO__xActionListener(c_MyFrame__uget_centerJMenuItem(this.contents), c_MyFrame_19__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -763,7 +763,7 @@ and c_MyFrame__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addMouseListener_1__hO(c_MyFrame__uget_autoExplodeJMenuItem(this.contents), c_MyFrame_20__new_1(this.contents)))
+    ignore(jm_addMouseListener_1__hO__xMouseAdapter(c_MyFrame__uget_autoExplodeJMenuItem(this.contents), c_MyFrame_20__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -783,7 +783,7 @@ and c_MyFrame__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addActionListener_1__hO(c_MyFrame__uget_jMenuItem1(this.contents), c_MyFrame_21__new_1(this.contents)))
+    ignore(jm_addActionListener_1__hO__xActionListener(c_MyFrame__uget_jMenuItem1(this.contents), c_MyFrame_21__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -795,7 +795,7 @@ and c_MyFrame__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addMouseListener_1__hO(c_MyFrame__uget_autoRotateGenerationJMenuItem(this.contents), c_MyFrame_22__new_1(this.contents)))
+    ignore(jm_addMouseListener_1__hO__xMouseAdapter(c_MyFrame__uget_autoRotateGenerationJMenuItem(this.contents), c_MyFrame_22__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -844,18 +844,18 @@ and c_MyFrame__m_initComponents_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MyFrame__m_explodeAllJMenuItemMousePressed_1__pO = (jp_this, jp_p_evt) => {
+and c_MyFrame__m_explodeAllJMenuItemMousePressed_1__pO__xMouseEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   let l_e = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_MyCanvasEventService__s_fire_1__hO(c_MyCanvasEvent__new_1(c_MyCanvasEventSource__new_2(c_MyCanvasEventService__sget_EXPLODE(), 0.0))))
+    ignore(c_MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent(c_MyCanvasEvent__new_1(c_MyCanvasEventSource__new_2(c_MyCanvasEventService__sget_EXPLODE(), 0.0))))
     try {
       while !((jexc.contents != 0.0)) {
           throw(JBreak)
-        ignore(c_MyCanvasEventService__s_fire_1__hO(c_MyCanvasEvent__new_1(c_MyCanvasEventSource__new_2(c_MyCanvasEventService__sget_EXPLODE(), 0.0))))
+        ignore(c_MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent(c_MyCanvasEvent__new_1(c_MyCanvasEventSource__new_2(c_MyCanvasEventService__sget_EXPLODE(), 0.0))))
       }
     } catch {
     | JBreak => ()
@@ -876,18 +876,18 @@ and c_MyFrame__m_explodeAllJMenuItemMousePressed_1__pO = (jp_this, jp_p_evt) => 
   | JReturn(jrv) => jrv
   }
 }
-and c_MyFrame__m_autoExplodeJMenuItemMousePressed_1__pO = (jp_this, jp_p_evt) => {
+and c_MyFrame__m_autoExplodeJMenuItemMousePressed_1__pO__xMouseEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   let l_e = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_MyCanvasEventService__s_fire_1__hO(c_MyCanvasEvent__new_1(c_MyCanvasEventSource__new_2(c_MyCanvasEventService__sget_AUTOEXPLODE(), 0.0))))
+    ignore(c_MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent(c_MyCanvasEvent__new_1(c_MyCanvasEventSource__new_2(c_MyCanvasEventService__sget_AUTOEXPLODE(), 0.0))))
     try {
       while !((jexc.contents != 0.0)) {
           throw(JBreak)
-        ignore(c_MyCanvasEventService__s_fire_1__hO(c_MyCanvasEvent__new_1(c_MyCanvasEventSource__new_2(c_MyCanvasEventService__sget_AUTOEXPLODE(), 0.0))))
+        ignore(c_MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent(c_MyCanvasEvent__new_1(c_MyCanvasEventSource__new_2(c_MyCanvasEventService__sget_AUTOEXPLODE(), 0.0))))
       }
     } catch {
     | JBreak => ()
@@ -908,7 +908,7 @@ and c_MyFrame__m_autoExplodeJMenuItemMousePressed_1__pO = (jp_this, jp_p_evt) =>
   | JReturn(jrv) => jrv
   }
 }
-and c_MyFrame__m_stopJjButtonMousePressed_1__pO = (jp_this, jp_p_evt) => {
+and c_MyFrame__m_stopJjButtonMousePressed_1__pO__xMouseEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -923,7 +923,7 @@ and c_MyFrame__m_stopJjButtonMousePressed_1__pO = (jp_this, jp_p_evt) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MyFrame__m_playJButtonMousePressed_1__pO = (jp_this, jp_p_evt) => {
+and c_MyFrame__m_playJButtonMousePressed_1__pO__xMouseEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -938,7 +938,7 @@ and c_MyFrame__m_playJButtonMousePressed_1__pO = (jp_this, jp_p_evt) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MyFrame__m_autoRotateGenerationJMenuItemMousePressed_1__pO = (jp_this, jp_p_evt) => {
+and c_MyFrame__m_autoRotateGenerationJMenuItemMousePressed_1__pO__xMouseEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -953,7 +953,7 @@ and c_MyFrame__m_autoRotateGenerationJMenuItemMousePressed_1__pO = (jp_this, jp_
   | JReturn(jrv) => jrv
   }
 }
-and c_MyFrame__m_zoomOutJMenuItemMousePressed_1__pO = (jp_this, jp_p_evt) => {
+and c_MyFrame__m_zoomOutJMenuItemMousePressed_1__pO__xMouseEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -968,7 +968,7 @@ and c_MyFrame__m_zoomOutJMenuItemMousePressed_1__pO = (jp_this, jp_p_evt) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MyFrame__m_zoomInJMenuItemMousePressed_1__pO = (jp_this, jp_p_evt) => {
+and c_MyFrame__m_zoomInJMenuItemMousePressed_1__pO__xMouseEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -983,7 +983,7 @@ and c_MyFrame__m_zoomInJMenuItemMousePressed_1__pO = (jp_this, jp_p_evt) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MyFrame__m_openJMenuItemActionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_MyFrame__m_openJMenuItemActionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -998,7 +998,7 @@ and c_MyFrame__m_openJMenuItemActionPerformed_1__pO = (jp_this, jp_p_evt) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MyFrame__m_exportJMenuItem1ActionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_MyFrame__m_exportJMenuItem1ActionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -1013,7 +1013,7 @@ and c_MyFrame__m_exportJMenuItem1ActionPerformed_1__pO = (jp_this, jp_p_evt) => 
   | JReturn(jrv) => jrv
   }
 }
-and c_MyFrame__m_saveJMenuItemMousePressed_1__pO = (jp_this, jp_p_evt) => {
+and c_MyFrame__m_saveJMenuItemMousePressed_1__pO__xMouseEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -1028,7 +1028,7 @@ and c_MyFrame__m_saveJMenuItemMousePressed_1__pO = (jp_this, jp_p_evt) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MyFrame__m_jTabbedPaneStateChanged_1__pO = (jp_this, jp_p_evt) => {
+and c_MyFrame__m_jTabbedPaneStateChanged_1__pO__xChangeEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -1043,14 +1043,14 @@ and c_MyFrame__m_jTabbedPaneStateChanged_1__pO = (jp_this, jp_p_evt) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MyFrame__m_frameJMenuActionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_MyFrame__m_frameJMenuActionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
     l_evt := p_evt.contents
     0.0
 }
-and c_MyFrame__m_exitJMenuItemActionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_MyFrame__m_exitJMenuItemActionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -1065,7 +1065,7 @@ and c_MyFrame__m_exitJMenuItemActionPerformed_1__pO = (jp_this, jp_p_evt) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MyFrame__m_newJMenuItemActionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_MyFrame__m_newJMenuItemActionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -1080,14 +1080,14 @@ and c_MyFrame__m_newJMenuItemActionPerformed_1__pO = (jp_this, jp_p_evt) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MyFrame__m_fileJMenuActionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_MyFrame__m_fileJMenuActionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
     l_evt := p_evt.contents
     0.0
 }
-and c_MyFrame__m_exitForm_1__pO = (jp_this, jp_p_evt) => {
+and c_MyFrame__m_exitForm_1__pO__xAwtWindowEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -1102,7 +1102,7 @@ and c_MyFrame__m_exitForm_1__pO = (jp_this, jp_p_evt) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MyFrame__m_openJButtonActionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_MyFrame__m_openJButtonActionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -1117,7 +1117,7 @@ and c_MyFrame__m_openJButtonActionPerformed_1__pO = (jp_this, jp_p_evt) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MyFrame__m_jButton2ActionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_MyFrame__m_jButton2ActionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -1132,18 +1132,18 @@ and c_MyFrame__m_jButton2ActionPerformed_1__pO = (jp_this, jp_p_evt) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MyFrame__m_centerJMenuItemActionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_MyFrame__m_centerJMenuItemActionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   let l_e = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_MyCanvasEventService__s_fire_1__hO(c_MyCanvasEvent__new_1(c_MyCanvasEventSource__new_2(c_MyCanvasEventService__sget_CENTER(), 0.0))))
+    ignore(c_MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent(c_MyCanvasEvent__new_1(c_MyCanvasEventSource__new_2(c_MyCanvasEventService__sget_CENTER(), 0.0))))
     try {
       while !((jexc.contents != 0.0)) {
           throw(JBreak)
-        ignore(c_MyCanvasEventService__s_fire_1__hO(c_MyCanvasEvent__new_1(c_MyCanvasEventSource__new_2(c_MyCanvasEventService__sget_CENTER(), 0.0))))
+        ignore(c_MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent(c_MyCanvasEvent__new_1(c_MyCanvasEventSource__new_2(c_MyCanvasEventService__sget_CENTER(), 0.0))))
       }
     } catch {
     | JBreak => ()
@@ -1164,7 +1164,7 @@ and c_MyFrame__m_centerJMenuItemActionPerformed_1__pO = (jp_this, jp_p_evt) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MyFrame__m_saveJButtonActionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_MyFrame__m_saveJButtonActionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -1179,7 +1179,7 @@ and c_MyFrame__m_saveJButtonActionPerformed_1__pO = (jp_this, jp_p_evt) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MyFrame__m_jButton1ActionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_MyFrame__m_jButton1ActionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -1194,7 +1194,7 @@ and c_MyFrame__m_jButton1ActionPerformed_1__pO = (jp_this, jp_p_evt) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MyFrame__m_jMenuItem1ActionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_MyFrame__m_jMenuItem1ActionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -1226,12 +1226,12 @@ and c_MyFrame__m_jMenuItem1ActionPerformed_1__pO = (jp_this, jp_p_evt) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MyFrame__m_onFiles_1__pA = (jp_this, jp_p_files) => {
+and c_MyFrame__m_onFiles_1__pA__xFileA = (jp_this, jp_p_files) => {
   let this = ref(jp_this)
   let p_files = ref(jp_p_files)
   let l_files = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N92139 = ref(0.0)
+  let jfirst_N89371 = ref(0.0)
   let l_document = ref(0.0)
   let l_workAreaJPanel = ref(0.0)
   let l_e = ref(0.0)
@@ -1241,11 +1241,11 @@ and c_MyFrame__m_onFiles_1__pA = (jp_this, jp_p_files) => {
     try {
       while !((jexc.contents != 0.0)) {
           l_index := 0.0
-          jfirst_N92139 := 1.0
-          if !((jfirst_N92139.contents != 0.0)) {
+          jfirst_N89371 := 1.0
+          if !((jfirst_N89371.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N92139 := 0.0
+          jfirst_N89371 := 0.0
           try {
             while !(!((l_index.contents < jr_alen(l_files.contents)))) {
                 l_document := jm_createDocument_1__hO(c_DomHelper__s_getInstance_0(), jr_aget(l_files.contents, l_index.contents))
@@ -1256,18 +1256,18 @@ and c_MyFrame__m_onFiles_1__pA = (jp_this, jp_p_files) => {
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                ignore(jm_setLayout_1__hO(l_workAreaJPanel.contents, c_GridLayout__new_2(1.0, 1.0)))
+                ignore(jm_setLayout_1__hO__xGridLayout(l_workAreaJPanel.contents, c_GridLayout__new_2(1.0, 1.0)))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                ignore(jm_add_1__hO(this.contents, l_workAreaJPanel.contents))
+                ignore(jm_add_1__hO__xWorkAreaJPanelInterface(this.contents, l_workAreaJPanel.contents))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-              if !((jfirst_N92139.contents != 0.0)) {
+              if !((jfirst_N89371.contents != 0.0)) {
                 l_index := ji((l_index.contents +. 1.0))
               }
-              jfirst_N92139 := 0.0
+              jfirst_N89371 := 0.0
             }
           } catch {
           | JBreak => ()
@@ -1394,11 +1394,11 @@ and c_MyFrame__m_export_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_putF_3__hSOS(c_MyFrame__uget_logUtil(this.contents), jr_concat(jr_str(jr_lit("jls_3d3913f7e19622e8")), jm_toString_1__hO(c_DomHelper__s_getInstance_0(), l_document.contents)), this.contents, jr_str(jr_lit("jls_298f1e0ccd0e62a2"))))
+          ignore(jm_putF_3__hSOS(c_MyFrame__uget_logUtil(this.contents), jr_concat(jr_str(jr_lit("jls_3d3913f7e19622e8")), jm_toString_1__hO__xDocument(c_DomHelper__s_getInstance_0(), l_document.contents)), this.contents, jr_str(jr_lit("jls_298f1e0ccd0e62a2"))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_export_3__hOSO(c_MyFrame__uget_xslHelper(this.contents), l_file.contents, jr_concat(jr_concat(c_MyFrame__sget_TEMPLATE_EXPORT_PATH(), jr_str(jr_lit("jls_885bf69dc0168f36"))), c_MyFrame__uget_JAVA_TEMPLATE(this.contents)), l_document.contents))
+          ignore(jm_export_3__hOSO__xFile_String_Document(c_MyFrame__uget_xslHelper(this.contents), l_file.contents, jr_concat(jr_concat(c_MyFrame__sget_TEMPLATE_EXPORT_PATH(), jr_str(jr_lit("jls_885bf69dc0168f36"))), c_MyFrame__uget_JAVA_TEMPLATE(this.contents)), l_document.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -1462,7 +1462,7 @@ and c_MyFrame__m_save_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MyFrame__m_onHashMap_1__pO = (jp_this, jp_p_hashMap) => {
+and c_MyFrame__m_onHashMap_1__pO__xHashMap = (jp_this, jp_p_hashMap) => {
   let this = ref(jp_this)
   let p_hashMap = ref(jp_p_hashMap)
   let l_hashMap = ref(0.0)
@@ -1495,7 +1495,7 @@ and c_MyFrame__m_updateSelectedWorkArea_0 = (jp_this) => {
   let this = ref(jp_this)
   let l_numberOfTabs = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N94482 = ref(0.0)
+  let jfirst_N91714 = ref(0.0)
   let l_workAreaJPanel = ref(0.0)
   try {
     l_numberOfTabs := jm_getTabCount_0(c_MyFrame__uget_jTabbedPane(this.contents))
@@ -1503,11 +1503,11 @@ and c_MyFrame__m_updateSelectedWorkArea_0 = (jp_this) => {
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N94482 := 1.0
-    if !((jfirst_N94482.contents != 0.0)) {
+    jfirst_N91714 := 1.0
+    if !((jfirst_N91714.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N94482 := 0.0
+    jfirst_N91714 := 0.0
     try {
       while !(!((l_index.contents < l_numberOfTabs.contents))) {
           l_workAreaJPanel := jm_getComponentAt_1__hI(c_MyFrame__uget_jTabbedPane(this.contents), l_index.contents)
@@ -1518,10 +1518,10 @@ and c_MyFrame__m_updateSelectedWorkArea_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N94482.contents != 0.0)) {
+        if !((jfirst_N91714.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N94482 := 0.0
+        jfirst_N91714 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -1544,7 +1544,7 @@ and c_MyFrame__m_updateSelectedWorkArea_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MyFrame__m_add_1__pO = (jp_this, jp_p_newCanvasInterface) => {
+and c_MyFrame__m_add_1__pO__xWorkAreaJPanelInterface = (jp_this, jp_p_newCanvasInterface) => {
   let this = ref(jp_this)
   let p_newCanvasInterface = ref(jp_p_newCanvasInterface)
   let l_newCanvasInterface = ref(0.0)
@@ -1561,11 +1561,11 @@ and c_MyFrame__m_add_1__pO = (jp_this, jp_p_newCanvasInterface) => {
               throw(JBreak)
             }
           }
-          ignore(jm_addTab_2__hSO(c_MyFrame__uget_jTabbedPane(this.contents), jm_getName_0(l_newCanvasInterface.contents), l_newCanvasInterface.contents))
+          ignore(jm_addTab_2__hSO__xString_JPanel(c_MyFrame__uget_jTabbedPane(this.contents), jm_getName_0(l_newCanvasInterface.contents), l_newCanvasInterface.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_setSelectedComponent_1__hO(c_MyFrame__uget_jTabbedPane(this.contents), l_newCanvasInterface.contents))
+          ignore(jm_setSelectedComponent_1__hO__xJPanel(c_MyFrame__uget_jTabbedPane(this.contents), l_newCanvasInterface.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -1604,13 +1604,13 @@ and c_MyFrame__m_add_1__pO = (jp_this, jp_p_newCanvasInterface) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MyFrame__m_keyPressed_1__pO = (jp_this, jp_p_keyEvent) => {
+and c_MyFrame__m_keyPressed_1__pO__xAwtKeyEvent = (jp_this, jp_p_keyEvent) => {
   let this = ref(jp_this)
   let p_keyEvent = ref(jp_p_keyEvent)
   let l_keyEvent = ref(0.0)
   try {
     l_keyEvent := p_keyEvent.contents
-    ignore(jm_keyPressed_1__hO(jm_getSelectedWorkArea_0(this.contents), l_keyEvent.contents))
+    ignore(jm_keyPressed_1__hO__xAwtKeyEvent(jm_getSelectedWorkArea_0(this.contents), l_keyEvent.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -1619,14 +1619,14 @@ and c_MyFrame__m_keyPressed_1__pO = (jp_this, jp_p_keyEvent) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MyFrame__m_keyReleased_1__pO = (jp_this, jp_p_keyEvent) => {
+and c_MyFrame__m_keyReleased_1__pO__xAwtKeyEvent = (jp_this, jp_p_keyEvent) => {
   let this = ref(jp_this)
   let p_keyEvent = ref(jp_p_keyEvent)
   let l_keyEvent = ref(0.0)
     l_keyEvent := p_keyEvent.contents
     0.0
 }
-and c_MyFrame__m_keyTyped_1__pO = (jp_this, jp_p_keyEvent) => {
+and c_MyFrame__m_keyTyped_1__pO__xAwtKeyEvent = (jp_this, jp_p_keyEvent) => {
   let this = ref(jp_this)
   let p_keyEvent = ref(jp_p_keyEvent)
   let l_keyEvent = ref(0.0)
@@ -1707,13 +1707,13 @@ and c_MyFrame_1__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MyFrame_1__m_windowClosing_1__pO = (jp_this, jp_p_evt) => {
+and c_MyFrame_1__m_windowClosing_1__pO__xAwtWindowEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_MyFrame_1__u_exitForm_1__hU(this.contents, l_evt.contents))
+    ignore(c_MyFrame_1__u_exitForm_1__hU__xAwtWindowEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -1751,13 +1751,13 @@ and c_MyFrame_2__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MyFrame_2__m_actionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_MyFrame_2__m_actionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_MyFrame_2__u_jButton2ActionPerformed_1__hU(this.contents, l_evt.contents))
+    ignore(c_MyFrame_2__u_jButton2ActionPerformed_1__hU__xAwtWindowEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -1795,13 +1795,13 @@ and c_MyFrame_3__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MyFrame_3__m_actionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_MyFrame_3__m_actionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_MyFrame_3__u_saveJButtonActionPerformed_1__hU(this.contents, l_evt.contents))
+    ignore(c_MyFrame_3__u_saveJButtonActionPerformed_1__hU__xAwtWindowEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -1839,13 +1839,13 @@ and c_MyFrame_4__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MyFrame_4__m_actionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_MyFrame_4__m_actionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_MyFrame_4__u_jButton1ActionPerformed_1__hU(this.contents, l_evt.contents))
+    ignore(c_MyFrame_4__u_jButton1ActionPerformed_1__hU__xAwtWindowEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -1883,13 +1883,13 @@ and c_MyFrame_5__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MyFrame_5__m_actionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_MyFrame_5__m_actionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_MyFrame_5__u_openJButtonActionPerformed_1__hU(this.contents, l_evt.contents))
+    ignore(c_MyFrame_5__u_openJButtonActionPerformed_1__hU__xAwtWindowEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -1927,13 +1927,13 @@ and c_MyFrame_6__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MyFrame_6__m_mousePressed_1__pO = (jp_this, jp_p_evt) => {
+and c_MyFrame_6__m_mousePressed_1__pO__xMouseEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_MyFrame_6__u_playJButtonMousePressed_1__hU(this.contents, l_evt.contents))
+    ignore(c_MyFrame_6__u_playJButtonMousePressed_1__hU__xAwtWindowEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -1971,13 +1971,13 @@ and c_MyFrame_7__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MyFrame_7__m_mousePressed_1__pO = (jp_this, jp_p_evt) => {
+and c_MyFrame_7__m_mousePressed_1__pO__xMouseEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_MyFrame_7__u_stopJjButtonMousePressed_1__hU(this.contents, l_evt.contents))
+    ignore(c_MyFrame_7__u_stopJjButtonMousePressed_1__hU__xAwtWindowEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -2015,13 +2015,13 @@ and c_MyFrame_8__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MyFrame_8__m_stateChanged_1__pO = (jp_this, jp_p_evt) => {
+and c_MyFrame_8__m_stateChanged_1__pO__xChangeEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_MyFrame_8__u_jTabbedPaneStateChanged_1__hU(this.contents, l_evt.contents))
+    ignore(c_MyFrame_8__u_jTabbedPaneStateChanged_1__hU__xAwtWindowEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -2059,13 +2059,13 @@ and c_MyFrame_9__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MyFrame_9__m_actionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_MyFrame_9__m_actionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_MyFrame_9__u_fileJMenuActionPerformed_1__hU(this.contents, l_evt.contents))
+    ignore(c_MyFrame_9__u_fileJMenuActionPerformed_1__hU__xAwtWindowEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -2103,13 +2103,13 @@ and c_MyFrame_10__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MyFrame_10__m_actionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_MyFrame_10__m_actionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_MyFrame_10__u_newJMenuItemActionPerformed_1__hU(this.contents, l_evt.contents))
+    ignore(c_MyFrame_10__u_newJMenuItemActionPerformed_1__hU__xAwtWindowEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -2147,13 +2147,13 @@ and c_MyFrame_11__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MyFrame_11__m_actionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_MyFrame_11__m_actionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_MyFrame_11__u_openJMenuItemActionPerformed_1__hU(this.contents, l_evt.contents))
+    ignore(c_MyFrame_11__u_openJMenuItemActionPerformed_1__hU__xAwtWindowEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -2191,13 +2191,13 @@ and c_MyFrame_12__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MyFrame_12__m_mousePressed_1__pO = (jp_this, jp_p_evt) => {
+and c_MyFrame_12__m_mousePressed_1__pO__xMouseEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_MyFrame_12__u_saveJMenuItemMousePressed_1__hU(this.contents, l_evt.contents))
+    ignore(c_MyFrame_12__u_saveJMenuItemMousePressed_1__hU__xAwtWindowEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -2235,13 +2235,13 @@ and c_MyFrame_13__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MyFrame_13__m_actionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_MyFrame_13__m_actionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_MyFrame_13__u_exportJMenuItem1ActionPerformed_1__hU(this.contents, l_evt.contents))
+    ignore(c_MyFrame_13__u_exportJMenuItem1ActionPerformed_1__hU__xAwtWindowEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -2279,13 +2279,13 @@ and c_MyFrame_14__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MyFrame_14__m_actionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_MyFrame_14__m_actionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_MyFrame_14__u_exitJMenuItemActionPerformed_1__hU(this.contents, l_evt.contents))
+    ignore(c_MyFrame_14__u_exitJMenuItemActionPerformed_1__hU__xAwtWindowEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -2323,13 +2323,13 @@ and c_MyFrame_15__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MyFrame_15__m_mousePressed_1__pO = (jp_this, jp_p_evt) => {
+and c_MyFrame_15__m_mousePressed_1__pO__xMouseEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_MyFrame_15__u_zoomInJMenuItemMousePressed_1__hU(this.contents, l_evt.contents))
+    ignore(c_MyFrame_15__u_zoomInJMenuItemMousePressed_1__hU__xAwtWindowEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -2367,13 +2367,13 @@ and c_MyFrame_16__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MyFrame_16__m_mousePressed_1__pO = (jp_this, jp_p_evt) => {
+and c_MyFrame_16__m_mousePressed_1__pO__xMouseEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_MyFrame_16__u_zoomOutJMenuItemMousePressed_1__hU(this.contents, l_evt.contents))
+    ignore(c_MyFrame_16__u_zoomOutJMenuItemMousePressed_1__hU__xAwtWindowEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -2411,13 +2411,13 @@ and c_MyFrame_17__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MyFrame_17__m_mousePressed_1__pO = (jp_this, jp_p_evt) => {
+and c_MyFrame_17__m_mousePressed_1__pO__xMouseEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_MyFrame_17__u_explodeAllJMenuItemMousePressed_1__hU(this.contents, l_evt.contents))
+    ignore(c_MyFrame_17__u_explodeAllJMenuItemMousePressed_1__hU__xAwtWindowEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -2455,13 +2455,13 @@ and c_MyFrame_18__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MyFrame_18__m_actionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_MyFrame_18__m_actionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_MyFrame_18__u_frameJMenuActionPerformed_1__hU(this.contents, l_evt.contents))
+    ignore(c_MyFrame_18__u_frameJMenuActionPerformed_1__hU__xAwtWindowEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -2499,13 +2499,13 @@ and c_MyFrame_19__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MyFrame_19__m_actionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_MyFrame_19__m_actionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_MyFrame_19__u_centerJMenuItemActionPerformed_1__hU(this.contents, l_evt.contents))
+    ignore(c_MyFrame_19__u_centerJMenuItemActionPerformed_1__hU__xAwtWindowEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -2543,13 +2543,13 @@ and c_MyFrame_20__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MyFrame_20__m_mousePressed_1__pO = (jp_this, jp_p_evt) => {
+and c_MyFrame_20__m_mousePressed_1__pO__xMouseEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_MyFrame_20__u_autoExplodeJMenuItemMousePressed_1__hU(this.contents, l_evt.contents))
+    ignore(c_MyFrame_20__u_autoExplodeJMenuItemMousePressed_1__hU__xAwtWindowEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -2587,13 +2587,13 @@ and c_MyFrame_21__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MyFrame_21__m_actionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_MyFrame_21__m_actionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_MyFrame_21__u_jMenuItem1ActionPerformed_1__hU(this.contents, l_evt.contents))
+    ignore(c_MyFrame_21__u_jMenuItem1ActionPerformed_1__hU__xAwtWindowEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -2631,13 +2631,13 @@ and c_MyFrame_22__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MyFrame_22__m_mousePressed_1__pO = (jp_this, jp_p_evt) => {
+and c_MyFrame_22__m_mousePressed_1__pO__xMouseEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_MyFrame_22__u_autoRotateGenerationJMenuItemMousePressed_1__hU(this.contents, l_evt.contents))
+    ignore(c_MyFrame_22__u_autoRotateGenerationJMenuItemMousePressed_1__hU__xAwtWindowEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

@@ -49,7 +49,7 @@ and c_BooleanFileVisitor__init_1 = (jp_this, jp_p_filterStringBasicArrayList) =>
       throw(JReturn(0.0))
     }
     ignore(c_BooleanFileVisitor__initFields(this.contents))
-    ignore(jm_setFilterStringBasicArrayList_1__hO(this.contents, l_filterStringBasicArrayList.contents))
+    ignore(jm_setFilterStringBasicArrayList_1__hO__xBasicArrayList(this.contents, l_filterStringBasicArrayList.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -77,14 +77,14 @@ and c_BooleanFileVisitor__new_1 = (jp_p_filterStringBasicArrayList) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BooleanFileVisitor__m_visit_1__pO = (jp_this, jp_p_anyType) => {
+and c_BooleanFileVisitor__m_visit_1__pO__xAny = (jp_this, jp_p_anyType) => {
   let this = ref(jp_this)
   let p_anyType = ref(jp_p_anyType)
   let l_anyType = ref(0.0)
     l_anyType := p_anyType.contents
-    jm_visit_1__hO(this.contents, l_anyType.contents)
+    jm_visit_1__hO__xAbFile(this.contents, l_anyType.contents)
 }
-and c_BooleanFileVisitor__m_visit_1__pO = (jp_this, jp_p_file) => {
+and c_BooleanFileVisitor__m_visit_1__pO__xAbFile = (jp_this, jp_p_file) => {
   let this = ref(jp_this)
   let p_file = ref(jp_p_file)
   let l_file = ref(0.0)
@@ -116,7 +116,7 @@ and c_BooleanFileVisitor__m_visit_1__pO = (jp_this, jp_p_file) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          if (jm_booleanValue_0(jm_visit_2__hOS(this.contents, l_file.contents, l_nextFileFilterString.contents)) != 0.0) {
+          if (jm_booleanValue_0(jm_visit_2__hOS__xAbFile_String(this.contents, l_file.contents, l_nextFileFilterString.contents)) != 0.0) {
             throw(JReturn(1.0))
           }
         if !((jfirst_N68408.contents != 0.0)) {
@@ -139,7 +139,7 @@ and c_BooleanFileVisitor__m_getFilterStringBasicArrayList_0 = (jp_this) => {
   let this = ref(jp_this)
     c_BooleanFileVisitor__uget_filterStringBasicArrayList(this.contents)
 }
-and c_BooleanFileVisitor__m_setFilterStringBasicArrayList_1__pO = (jp_this, jp_p_filterStringBasicArrayList) => {
+and c_BooleanFileVisitor__m_setFilterStringBasicArrayList_1__pO__xBasicArrayList = (jp_this, jp_p_filterStringBasicArrayList) => {
   let this = ref(jp_this)
   let p_filterStringBasicArrayList = ref(jp_p_filterStringBasicArrayList)
   let l_filterStringBasicArrayList = ref(0.0)
@@ -147,7 +147,7 @@ and c_BooleanFileVisitor__m_setFilterStringBasicArrayList_1__pO = (jp_this, jp_p
     ignore(c_BooleanFileVisitor__uset_filterStringBasicArrayList(this.contents, l_filterStringBasicArrayList.contents))
     0.0
 }
-and c_BooleanFileVisitor__m_visit_2__pOS = (jp_this, jp_p_file, jp_p_fileNameString) => {
+and c_BooleanFileVisitor__m_visit_2__pOS__xAbFile_String = (jp_this, jp_p_file, jp_p_fileNameString) => {
   let this = ref(jp_this)
   let p_file = ref(jp_p_file)
   let p_fileNameString = ref(jp_p_fileNameString)

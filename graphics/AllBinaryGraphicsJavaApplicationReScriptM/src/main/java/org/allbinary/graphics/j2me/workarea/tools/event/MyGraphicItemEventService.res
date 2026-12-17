@@ -134,7 +134,7 @@ and c_MyGraphicItemEventService__s_addListener_1__pO = (jp_p_listener) => {
   try {
     ignore(c_MyGraphicItemEventService__clinit())
     l_listener := p_listener.contents
-    ignore(jm_add_2__hOO(c_MyGraphicItemEventService__sget_listenerList(), jr_classNameOf(l_listener.contents), l_listener.contents))
+    ignore(jm_add_2__hOO__xClass_EventListener(c_MyGraphicItemEventService__sget_listenerList(), jr_classNameOf(l_listener.contents), l_listener.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -149,7 +149,7 @@ and c_MyGraphicItemEventService__s_removeListener_1__pO = (jp_p_listener) => {
   try {
     ignore(c_MyGraphicItemEventService__clinit())
     l_listener := p_listener.contents
-    ignore(jm_remove_2__hOO(c_MyGraphicItemEventService__sget_listenerList(), jr_classNameOf(l_listener.contents), l_listener.contents))
+    ignore(jm_remove_2__hOO__xClass_EventListener(c_MyGraphicItemEventService__sget_listenerList(), jr_classNameOf(l_listener.contents), l_listener.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -181,27 +181,27 @@ and c_MyGraphicItemEventService__s_fire_1__pO = (jp_p_evt) => {
       while !(!((l_i.contents < jr_alen(l_listeners.contents)))) {
           if (jr_aget(l_listeners.contents, l_i.contents) == jr_classNameOf(jr_aget(l_listeners.contents, ji((l_i.contents +. 1.0))))) {
             if (jm_compareTo_1__hS(jm_getCommand_0(l_evt.contents), c_MyGraphicItemEventService__sget_SELECT()) == 0.0) {
-              ignore(jm_highlight_1__hO((jr_aget(l_listeners.contents, ji((l_i.contents +. 1.0)))), l_evt.contents))
+              ignore(jm_highlight_1__hO__xMyGraphicItemEvent((jr_aget(l_listeners.contents, ji((l_i.contents +. 1.0)))), l_evt.contents))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
             } else if (jm_compareTo_1__hS(jm_getCommand_0(l_evt.contents), c_MyGraphicItemEventService__sget_DESELECT()) == 0.0) {
-              ignore(jm_deselect_1__hO((jr_aget(l_listeners.contents, ji((l_i.contents +. 1.0)))), l_evt.contents))
+              ignore(jm_deselect_1__hO__xMyGraphicItemEvent((jr_aget(l_listeners.contents, ji((l_i.contents +. 1.0)))), l_evt.contents))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
             } else if (jm_compareTo_1__hS(jm_getCommand_0(l_evt.contents), c_MyGraphicItemEventService__sget_DELETE()) == 0.0) {
-              ignore(jm_delete_1__hO((jr_aget(l_listeners.contents, ji((l_i.contents +. 1.0)))), l_evt.contents))
+              ignore(jm_delete_1__hO__xMyGraphicItemEvent((jr_aget(l_listeners.contents, ji((l_i.contents +. 1.0)))), l_evt.contents))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
             } else if (jm_compareTo_1__hS(jm_getCommand_0(l_evt.contents), c_MyGraphicItemEventService__sget_DUPLICATE()) == 0.0) {
-              ignore(jm_duplicate_1__hO((jr_aget(l_listeners.contents, ji((l_i.contents +. 1.0)))), l_evt.contents))
+              ignore(jm_duplicate_1__hO__xMyGraphicItemEvent((jr_aget(l_listeners.contents, ji((l_i.contents +. 1.0)))), l_evt.contents))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
             } else if (jm_compareTo_1__hS(jm_getCommand_0(l_evt.contents), c_MyGraphicItemEventService__sget_ROTATE()) == 0.0) {
-              ignore(jm_rotate_1__hO((jr_aget(l_listeners.contents, ji((l_i.contents +. 1.0)))), l_evt.contents))
+              ignore(jm_rotate_1__hO__xMyGraphicItemEvent((jr_aget(l_listeners.contents, ji((l_i.contents +. 1.0)))), l_evt.contents))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }

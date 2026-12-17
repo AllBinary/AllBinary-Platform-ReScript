@@ -112,13 +112,13 @@ and c_HtmlForm__m_setGet_0 = (jp_this) => {
     ignore(c_HtmlForm__uset_method(this.contents, c_HtmlForm__uget_GET(this.contents)))
     0.0
 }
-and c_HtmlForm__m_addInput_1__pO = (jp_this, jp_p_htmlInput) => {
+and c_HtmlForm__m_addInput_1__pO__xHtmlInput = (jp_this, jp_p_htmlInput) => {
   let this = ref(jp_this)
   let p_htmlInput = ref(jp_p_htmlInput)
   let l_htmlInput = ref(0.0)
   try {
     l_htmlInput := p_htmlInput.contents
-    ignore(jm_add_1__hO(c_HtmlForm__uget_inputs(this.contents), l_htmlInput.contents))
+    ignore(jm_add_1__hO__xHtmlInput(c_HtmlForm__uget_inputs(this.contents), l_htmlInput.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -127,13 +127,13 @@ and c_HtmlForm__m_addInput_1__pO = (jp_this, jp_p_htmlInput) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_HtmlForm__m_addTable_1__pO = (jp_this, jp_p_htmlTable) => {
+and c_HtmlForm__m_addTable_1__pO__xHtmlTable = (jp_this, jp_p_htmlTable) => {
   let this = ref(jp_this)
   let p_htmlTable = ref(jp_p_htmlTable)
   let l_htmlTable = ref(0.0)
   try {
     l_htmlTable := p_htmlTable.contents
-    ignore(jm_add_1__hO(c_HtmlForm__uget_inputs(this.contents), l_htmlTable.contents))
+    ignore(jm_add_1__hO__xHtmlTable(c_HtmlForm__uget_inputs(this.contents), l_htmlTable.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

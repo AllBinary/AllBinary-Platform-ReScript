@@ -60,7 +60,7 @@ and c_IncludeFileExtensionsBooleanFileVisitor__new_1 = (jp_p_filterStringBasicAr
   | JReturn(jrv) => jrv
   }
 }
-and c_IncludeFileExtensionsBooleanFileVisitor__m_visit_1__pO = (jp_this, jp_p_file) => {
+and c_IncludeFileExtensionsBooleanFileVisitor__m_visit_1__pO__xAbFile = (jp_this, jp_p_file) => {
   let this = ref(jp_this)
   let p_file = ref(jp_p_file)
   let l_file = ref(0.0)
@@ -68,10 +68,10 @@ and c_IncludeFileExtensionsBooleanFileVisitor__m_visit_1__pO = (jp_this, jp_p_fi
     if (jm_size_0(jm_getFilterStringBasicArrayList_0(this.contents)) == 0.0) {
       0.0
     } else {
-      c_BooleanFileVisitor__m_visit_1__hO(this.contents, l_file.contents)
+      c_BooleanFileVisitor__m_visit_1__hO__xAbFile(this.contents, l_file.contents)
     }
 }
-and c_IncludeFileExtensionsBooleanFileVisitor__m_visit_2__pOS = (jp_this, jp_p_file, jp_p_fileNameString) => {
+and c_IncludeFileExtensionsBooleanFileVisitor__m_visit_2__pOS__xAbFile_String = (jp_this, jp_p_file, jp_p_fileNameString) => {
   let this = ref(jp_this)
   let p_file = ref(jp_p_file)
   let p_fileNameString = ref(jp_p_fileNameString)

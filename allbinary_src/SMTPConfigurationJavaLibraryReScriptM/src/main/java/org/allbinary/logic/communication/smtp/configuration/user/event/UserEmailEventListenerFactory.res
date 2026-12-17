@@ -86,7 +86,7 @@ and c_UserEmailEventListenerFactory__s_getInstance_3__pOOO = (jp_p_abeClientInfo
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    jm_getInstance_4__hOSAA(c_AbeFactory__s_getInstance_0(), l_abeClientInformation.contents, jm_getEventListenerClassPath_0(l_userEmailEventConfigurationInterface.contents), l_classes.contents, l_params.contents)
+    jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA(c_AbeFactory__s_getInstance_0(), l_abeClientInformation.contents, jm_getEventListenerClassPath_0(l_userEmailEventConfigurationInterface.contents), l_classes.contents, l_params.contents)
   } catch {
   | JReturn(jrv) => jrv
   }

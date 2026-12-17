@@ -88,7 +88,7 @@ and c_PathFinder__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_PathFinder__m_init_1__pO = (jp_this, jp_p_geographicMapInterface) => {
+and c_PathFinder__m_init_1__pO__xBasicGeographicMap = (jp_this, jp_p_geographicMapInterface) => {
   let this = ref(jp_this)
   let p_geographicMapInterface = ref(jp_p_geographicMapInterface)
   let l_geographicMapInterface = ref(0.0)
@@ -180,7 +180,7 @@ and c_PathFinder__m_init_1__pO = (jp_this, jp_p_geographicMapInterface) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_PathFinder__m_searchTotalPath_3__pOOI = (jp_this, jp_p_startPathFindingNodeList, jp_p_endPathFindingNodeList, jp_p_totalPaths) => {
+and c_PathFinder__m_searchTotalPath_3__pOOI__xBasicArrayList_BasicArrayList_int = (jp_this, jp_p_startPathFindingNodeList, jp_p_endPathFindingNodeList, jp_p_totalPaths) => {
   let this = ref(jp_this)
   let p_startPathFindingNodeList = ref(jp_p_startPathFindingNodeList)
   let p_endPathFindingNodeList = ref(jp_p_endPathFindingNodeList)
@@ -196,7 +196,7 @@ and c_PathFinder__m_searchTotalPath_3__pOOI = (jp_this, jp_p_startPathFindingNod
     l_totalPaths := p_totalPaths.contents
     try {
       while true {
-          throw(JReturn(jm_search_2__hOO(this.contents, jm_get_1__hI(l_startPathFindingNodeList.contents, 0.0), jm_get_1__hI(l_endPathFindingNodeList.contents, 0.0))))
+          throw(JReturn(jm_search_2__hOO__xPathFindingNode_PathFindingNode(this.contents, jm_get_1__hI(l_startPathFindingNodeList.contents, 0.0), jm_get_1__hI(l_endPathFindingNodeList.contents, 0.0))))
           throw(JBreak)
       }
     } catch {
@@ -224,7 +224,7 @@ and c_PathFinder__m_searchTotalPath_3__pOOI = (jp_this, jp_p_startPathFindingNod
   | JReturn(jrv) => jrv
   }
 }
-and c_PathFinder__m_searchTotalPathN_4__pOOIO = (jp_this, jp_p_startPathFindingNodeList, jp_p_endPathFindingNodeList, jp_p_totalPaths, jp_p_multipassState) => {
+and c_PathFinder__m_searchTotalPathN_4__pOOIO__xBasicArrayList_BasicArrayList_int_MultipassState = (jp_this, jp_p_startPathFindingNodeList, jp_p_endPathFindingNodeList, jp_p_totalPaths, jp_p_multipassState) => {
   let this = ref(jp_this)
   let p_startPathFindingNodeList = ref(jp_p_startPathFindingNodeList)
   let p_endPathFindingNodeList = ref(jp_p_endPathFindingNodeList)
@@ -242,19 +242,19 @@ and c_PathFinder__m_searchTotalPathN_4__pOOIO = (jp_this, jp_p_startPathFindingN
     if (jgetf_step(l_multipassState.contents) == 0.0) {
       ignore(jsetf_step(l_multipassState.contents, ji((jgetf_step(l_multipassState.contents) +. 1.0))))
     } else if (jgetf_step(l_multipassState.contents) == 1.0) {
-      ignore(jm_searchStart_3__hOOO(this.contents, jm_get_1__hI(l_startPathFindingNodeList.contents, 0.0), jm_get_1__hI(l_endPathFindingNodeList.contents, 0.0), l_multipassState.contents))
+      ignore(jm_searchStart_3__hOOO__xPathFindingNode_PathFindingNode_MultipassState(this.contents, jm_get_1__hI(l_startPathFindingNodeList.contents, 0.0), jm_get_1__hI(l_endPathFindingNodeList.contents, 0.0), l_multipassState.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
     } else if (jgetf_step(l_multipassState.contents) == 2.0) {
-      throw(JReturn(jm_searchN_3__hOOO(this.contents, jm_get_1__hI(l_startPathFindingNodeList.contents, 0.0), jm_get_1__hI(l_endPathFindingNodeList.contents, 0.0), l_multipassState.contents)))
+      throw(JReturn(jm_searchN_3__hOOO__xPathFindingNode_PathFindingNode_MultipassState(this.contents, jm_get_1__hI(l_startPathFindingNodeList.contents, 0.0), jm_get_1__hI(l_endPathFindingNodeList.contents, 0.0), l_multipassState.contents)))
     }
     jm_getImmutableInstance_0(c_PathFinder__uget_basicArrayListUtil(this.contents))
   } catch {
   | JReturn(jrv) => jrv
   }
 }
-and c_PathFinder__m_search_2__pOO = (jp_this, jp_p_startPathFindingNode, jp_p_endPathFindingNode) => {
+and c_PathFinder__m_search_2__pOO__xPathFindingNode_PathFindingNode = (jp_this, jp_p_startPathFindingNode, jp_p_endPathFindingNode) => {
   let this = ref(jp_this)
   let p_startPathFindingNode = ref(jp_p_startPathFindingNode)
   let p_endPathFindingNode = ref(jp_p_endPathFindingNode)
@@ -273,7 +273,7 @@ and c_PathFinder__m_search_2__pOO = (jp_this, jp_p_startPathFindingNode, jp_p_en
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_add_1__hO(l_pathList.contents, l_list.contents))
+    ignore(jm_add_1__hO__xBasicArrayList(l_pathList.contents, l_list.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -282,7 +282,7 @@ and c_PathFinder__m_search_2__pOO = (jp_this, jp_p_startPathFindingNode, jp_p_en
   | JReturn(jrv) => jrv
   }
 }
-and c_PathFinder__m_searchStart_3__pOOO = (jp_this, jp_p_startPathFindingNode, jp_p_endPathFindingNode, jp_p_multipassState) => {
+and c_PathFinder__m_searchStart_3__pOOO__xPathFindingNode_PathFindingNode_MultipassState = (jp_this, jp_p_startPathFindingNode, jp_p_endPathFindingNode, jp_p_multipassState) => {
   let this = ref(jp_this)
   let p_startPathFindingNode = ref(jp_p_startPathFindingNode)
   let p_endPathFindingNode = ref(jp_p_endPathFindingNode)
@@ -303,7 +303,7 @@ and c_PathFinder__m_searchStart_3__pOOO = (jp_this, jp_p_startPathFindingNode, j
   | JReturn(jrv) => jrv
   }
 }
-and c_PathFinder__m_searchN_3__pOOO = (jp_this, jp_p_startPathFindingNode, jp_p_endPathFindingNode, jp_p_multipassState) => {
+and c_PathFinder__m_searchN_3__pOOO__xPathFindingNode_PathFindingNode_MultipassState = (jp_this, jp_p_startPathFindingNode, jp_p_endPathFindingNode, jp_p_multipassState) => {
   let this = ref(jp_this)
   let p_startPathFindingNode = ref(jp_p_startPathFindingNode)
   let p_endPathFindingNode = ref(jp_p_endPathFindingNode)
@@ -328,7 +328,7 @@ and c_PathFinder__m_searchN_3__pOOO = (jp_this, jp_p_startPathFindingNode, jp_p_
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_add_1__hO(l_pathList.contents, l_list.contents))
+      ignore(jm_add_1__hO__xBasicArrayList(l_pathList.contents, l_list.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -340,7 +340,7 @@ and c_PathFinder__m_searchN_3__pOOO = (jp_this, jp_p_startPathFindingNode, jp_p_
   | JReturn(jrv) => jrv
   }
 }
-and c_PathFinder__m_findPath_2__pOO = (jp_this, jp_p_start, jp_p_target) => {
+and c_PathFinder__m_findPath_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition = (jp_this, jp_p_start, jp_p_target) => {
   let this = ref(jp_this)
   let p_start = ref(jp_p_start)
   let p_target = ref(jp_p_target)
@@ -446,7 +446,7 @@ and c_PathFinder__m_findPath_2__pOO = (jp_this, jp_p_start, jp_p_target) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_add_1__hO(c_PathFinder__uget_openPriorityQueue(this.contents), l_startNode.contents))
+    ignore(jm_add_1__hO__xPathFindingNodeCost(c_PathFinder__uget_openPriorityQueue(this.contents), l_startNode.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -472,12 +472,12 @@ and c_PathFinder__m_findPath_2__pOO = (jp_this, jp_p_start, jp_p_target) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_add_1__hO(c_PathFinder__uget_closedSet(this.contents), l_current.contents))
+          ignore(jm_add_1__hO__xPathFindingNodeCost(c_PathFinder__uget_closedSet(this.contents), l_current.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          if (jm_equals_1__hO(l_current.contents, l_targetNode.contents) != 0.0) {
-            throw(JReturn(jm_extractPath_2__hOO(this.contents, l_start.contents, l_current.contents)))
+          if (jm_equals_1__hO__xPathFindingNodeCost(l_current.contents, l_targetNode.contents) != 0.0) {
+            throw(JReturn(jm_extractPath_2__hOO__xGeographicMapCellPosition_PathFindingNodeCost(this.contents, l_start.contents, l_current.contents)))
           }
           l_neighbor := 0.0
           l_neighborInfo := 0.0
@@ -504,17 +504,17 @@ and c_PathFinder__m_findPath_2__pOO = (jp_this, jp_p_start, jp_p_target) => {
                         if (jexc.contents != 0.0) {
                           throw(JBreak)
                         }
-                        if (jm_contains_1__hO(c_PathFinder__uget_closedSet(this.contents), l_neighbor.contents) != 0.0) {
+                        if (jm_contains_1__hO__xPathFindingNodeCost(c_PathFinder__uget_closedSet(this.contents), l_neighbor.contents) != 0.0) {
                           throw(JContinue)
                         }
                         l_neighborInfo := jgetf_pathFindingNodeCostInfoP(l_neighbor.contents)
                         l_calculatedCost := jladd(jladd(jgetf_costToEndP(l_neighborInfo.contents), jgetf_costFromStartP(l_neighborInfo.contents)), jgetf_totalCostP(jgetf_pathFindingNodeCostInfoP(l_current.contents)))
-                        if ((l_calculatedCost.contents < jgetf_totalCostP(l_neighborInfo.contents)) || (jnot(jm_contains_1__hO(c_PathFinder__uget_openPriorityQueue(this.contents), l_neighbor.contents)) != 0.0)) {
+                        if ((l_calculatedCost.contents < jgetf_totalCostP(l_neighborInfo.contents)) || (jnot(jm_contains_1__hO__xPathFindingNodeCost(c_PathFinder__uget_openPriorityQueue(this.contents), l_neighbor.contents)) != 0.0)) {
                           ignore(jsetf_totalCostP(l_neighborInfo.contents, l_calculatedCost.contents))
                           ignore(jsetf_parent(l_neighbor.contents, l_current.contents))
-                          if (jnot(jm_contains_1__hO(c_PathFinder__uget_openPriorityQueue(this.contents), l_neighbor.contents)) != 0.0) {
+                          if (jnot(jm_contains_1__hO__xPathFindingNodeCost(c_PathFinder__uget_openPriorityQueue(this.contents), l_neighbor.contents)) != 0.0) {
                             if (jm_isOfFourDirections_2__hUU(l_geographicMapInterface.contents, jgetf_geographicMapCellPosition(l_current.contents), jgetf_geographicMapCellPosition(l_neighbor.contents)) != 0.0) {
-                              ignore(jm_add_1__hO(c_PathFinder__uget_openPriorityQueue(this.contents), l_neighbor.contents))
+                              ignore(jm_add_1__hO__xPathFindingNodeCost(c_PathFinder__uget_openPriorityQueue(this.contents), l_neighbor.contents))
                               if (jexc.contents != 0.0) {
                                 throw(JBreak)
                               }
@@ -563,7 +563,7 @@ and c_PathFinder__m_findPath_2__pOO = (jp_this, jp_p_start, jp_p_target) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_PathFinder__m_findPathStart_3__pOOO = (jp_this, jp_p_start, jp_p_target, jp_p_multipassState) => {
+and c_PathFinder__m_findPathStart_3__pOOO__xGeographicMapCellPosition_GeographicMapCellPosition_MultipassState = (jp_this, jp_p_start, jp_p_target, jp_p_multipassState) => {
   let this = ref(jp_this)
   let p_start = ref(jp_p_start)
   let p_target = ref(jp_p_target)
@@ -661,7 +661,7 @@ and c_PathFinder__m_findPathStart_3__pOOO = (jp_this, jp_p_start, jp_p_target, j
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_add_1__hO(c_PathFinder__uget_openPriorityQueue(this.contents), l_startNode.contents))
+    ignore(jm_add_1__hO__xPathFindingNodeCost(c_PathFinder__uget_openPriorityQueue(this.contents), l_startNode.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -671,7 +671,7 @@ and c_PathFinder__m_findPathStart_3__pOOO = (jp_this, jp_p_start, jp_p_target, j
   | JReturn(jrv) => jrv
   }
 }
-and c_PathFinder__m_findPathEnd_3__pOOO = (jp_this, jp_p_start, jp_p_target, jp_p_multipassState) => {
+and c_PathFinder__m_findPathEnd_3__pOOO__xGeographicMapCellPosition_GeographicMapCellPosition_MultipassState = (jp_this, jp_p_start, jp_p_target, jp_p_multipassState) => {
   let this = ref(jp_this)
   let p_start = ref(jp_p_start)
   let p_target = ref(jp_p_target)
@@ -720,12 +720,12 @@ and c_PathFinder__m_findPathEnd_3__pOOO = (jp_this, jp_p_start, jp_p_target, jp_
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_add_1__hO(c_PathFinder__uget_closedSet(this.contents), l_current.contents))
+          ignore(jm_add_1__hO__xPathFindingNodeCost(c_PathFinder__uget_closedSet(this.contents), l_current.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          if (jm_equals_1__hO(l_current.contents, l_targetNode.contents) != 0.0) {
-            throw(JReturn(jm_extractPath_2__hOO(this.contents, l_start.contents, l_current.contents)))
+          if (jm_equals_1__hO__xPathFindingNodeCost(l_current.contents, l_targetNode.contents) != 0.0) {
+            throw(JReturn(jm_extractPath_2__hOO__xGeographicMapCellPosition_PathFindingNodeCost(this.contents, l_start.contents, l_current.contents)))
           }
           l_neighbor := 0.0
           l_neighborInfo := 0.0
@@ -752,17 +752,17 @@ and c_PathFinder__m_findPathEnd_3__pOOO = (jp_this, jp_p_start, jp_p_target, jp_
                         if (jexc.contents != 0.0) {
                           throw(JBreak)
                         }
-                        if (jm_contains_1__hO(c_PathFinder__uget_closedSet(this.contents), l_neighbor.contents) != 0.0) {
+                        if (jm_contains_1__hO__xPathFindingNodeCost(c_PathFinder__uget_closedSet(this.contents), l_neighbor.contents) != 0.0) {
                           throw(JContinue)
                         }
                         l_neighborInfo := jgetf_pathFindingNodeCostInfoP(l_neighbor.contents)
                         l_calculatedCost := jladd(jladd(jgetf_costToEndP(l_neighborInfo.contents), jgetf_costFromStartP(l_neighborInfo.contents)), jgetf_totalCostP(jgetf_pathFindingNodeCostInfoP(l_current.contents)))
-                        if ((l_calculatedCost.contents < jgetf_totalCostP(l_neighborInfo.contents)) || (jnot(jm_contains_1__hO(c_PathFinder__uget_openPriorityQueue(this.contents), l_neighbor.contents)) != 0.0)) {
+                        if ((l_calculatedCost.contents < jgetf_totalCostP(l_neighborInfo.contents)) || (jnot(jm_contains_1__hO__xPathFindingNodeCost(c_PathFinder__uget_openPriorityQueue(this.contents), l_neighbor.contents)) != 0.0)) {
                           ignore(jsetf_totalCostP(l_neighborInfo.contents, l_calculatedCost.contents))
                           ignore(jsetf_parent(l_neighbor.contents, l_current.contents))
-                          if (jnot(jm_contains_1__hO(c_PathFinder__uget_openPriorityQueue(this.contents), l_neighbor.contents)) != 0.0) {
+                          if (jnot(jm_contains_1__hO__xPathFindingNodeCost(c_PathFinder__uget_openPriorityQueue(this.contents), l_neighbor.contents)) != 0.0) {
                             if (jm_isOfFourDirections_2__hUU(l_geographicMapInterface.contents, jgetf_geographicMapCellPosition(l_current.contents), jgetf_geographicMapCellPosition(l_neighbor.contents)) != 0.0) {
-                              ignore(jm_add_1__hO(c_PathFinder__uget_openPriorityQueue(this.contents), l_neighbor.contents))
+                              ignore(jm_add_1__hO__xPathFindingNodeCost(c_PathFinder__uget_openPriorityQueue(this.contents), l_neighbor.contents))
                               if (jexc.contents != 0.0) {
                                 throw(JBreak)
                               }
@@ -815,7 +815,7 @@ and c_PathFinder__m_findPathEnd_3__pOOO = (jp_this, jp_p_start, jp_p_target, jp_
   | JReturn(jrv) => jrv
   }
 }
-and c_PathFinder__m_extractPath_2__pOO = (jp_this, jp_p_start, jp_p_current) => {
+and c_PathFinder__m_extractPath_2__pOO__xGeographicMapCellPosition_PathFindingNodeCost = (jp_this, jp_p_start, jp_p_current) => {
   let this = ref(jp_this)
   let p_start = ref(jp_p_start)
   let p_current = ref(jp_p_current)
@@ -843,11 +843,11 @@ and c_PathFinder__m_extractPath_2__pOO = (jp_this, jp_p_start, jp_p_current) => 
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_add_1__hO(l_path.contents, l_start.contents))
+    ignore(jm_add_1__hO__xGeographicMapCellPosition(l_path.contents, l_start.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_reverse_1__hO(c_PathFinder__uget_basicArrayListUtil(this.contents), l_path.contents))
+    ignore(jm_reverse_1__hO__xBasicArrayList(c_PathFinder__uget_basicArrayListUtil(this.contents), l_path.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

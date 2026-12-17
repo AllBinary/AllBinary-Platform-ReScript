@@ -83,7 +83,7 @@ and c_PickupLayer__init_7 = (jp_this, jp_p_name, jp_p_remoteInfo, jp_p_total, jp
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_init_2__hOO(this.contents, l_pickedUpLayerInterfaceFactoryInterface.contents, l_animationInterface.contents))
+    ignore(jm_init_2__hOO__xPickedUpLayerInterfaceFactoryInterface_Animation(this.contents, l_pickedUpLayerInterfaceFactoryInterface.contents, l_animationInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -113,7 +113,7 @@ and c_PickupLayer__new_7 = (jp_p_name, jp_p_remoteInfo, jp_p_total, jp_p_pickedU
   | JReturn(jrv) => jrv
   }
 }
-and c_PickupLayer__m_init_2__pOO = (jp_this, jp_p_pickedUpLayerInterfaceFactoryInterface, jp_p_animationInterface) => {
+and c_PickupLayer__m_init_2__pOO__xPickedUpLayerInterfaceFactoryInterface_Animation = (jp_this, jp_p_pickedUpLayerInterfaceFactoryInterface, jp_p_animationInterface) => {
   let this = ref(jp_this)
   let p_pickedUpLayerInterfaceFactoryInterface = ref(jp_p_pickedUpLayerInterfaceFactoryInterface)
   let p_animationInterface = ref(jp_p_animationInterface)
@@ -154,7 +154,7 @@ and c_PickupLayer__m_initXYZ_3__pIII = (jp_this, jp_p_x, jp_p_y, jp_p_z) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_PickupLayer__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_PickupLayer__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -175,7 +175,7 @@ and c_PickupLayer__m_paint_1__pO = (jp_this, jp_p_graphics) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_paintXY_3__hOII(c_PickupLayer__uget_animationInterface(this.contents), l_graphics.contents, l_viewX.contents, l_viewY.contents))
+    ignore(jm_paintXY_3__hOII__xGraphics_int_int(c_PickupLayer__uget_animationInterface(this.contents), l_graphics.contents, l_viewX.contents, l_viewY.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -184,7 +184,7 @@ and c_PickupLayer__m_paint_1__pO = (jp_this, jp_p_graphics) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_PickupLayer__m_paintThreed_1__pO = (jp_this, jp_p_graphics) => {
+and c_PickupLayer__m_paintThreed_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -205,7 +205,7 @@ and c_PickupLayer__m_paintThreed_1__pO = (jp_this, jp_p_graphics) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_paintThreedXYZ_4__hOIII(c_PickupLayer__uget_animationInterface(this.contents), l_graphics.contents, l_viewX.contents, l_viewY.contents, 3.0))
+    ignore(jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(c_PickupLayer__uget_animationInterface(this.contents), l_graphics.contents, l_viewX.contents, l_viewY.contents, 3.0))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -269,7 +269,7 @@ and c_PickupLayer__m_getDamage_1__pI = (jp_this, jp_p_damageType) => {
     l_damageType := p_damageType.contents
     0.0
 }
-and c_PickupLayer__m_set_1__pO = (jp_this, jp_p_gl) => {
+and c_PickupLayer__m_set_1__pO__xGL = (jp_this, jp_p_gl) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let l_gl = ref(0.0)
@@ -277,7 +277,7 @@ and c_PickupLayer__m_set_1__pO = (jp_this, jp_p_gl) => {
   try {
     l_gl := p_gl.contents
     l_openGLSurfaceChangedInterface := c_PickupLayer__uget_animationInterface(this.contents)
-    ignore(jm_set_1__hO(l_openGLSurfaceChangedInterface.contents, l_gl.contents))
+    ignore(jm_set_1__hO__xGL(l_openGLSurfaceChangedInterface.contents, l_gl.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

@@ -88,7 +88,7 @@ and c_InventorySearchProductUtil__s_getInstance_0 = () => {
     ignore(c_InventorySearchProductUtil__clinit())
     c_InventorySearchProductUtil__sget_instance()
 }
-and c_InventorySearchProductUtil__m_getProduct_3__pOOS = (jp_this, jp_p_abeClientInformation, jp_p_searchRequest, jp_p_product) => {
+and c_InventorySearchProductUtil__m_getProduct_3__pOOS__xAbeClientInformationInterface_SearchRequest_String = (jp_this, jp_p_abeClientInformation, jp_p_searchRequest, jp_p_product) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let p_searchRequest = ref(jp_p_searchRequest)
@@ -114,7 +114,7 @@ and c_InventorySearchProductUtil__m_getProduct_3__pOOS = (jp_this, jp_p_abeClien
             throw(JBreak)
           }
           if (l_itemInterface.contents != 0.0) {
-            l_viewDocumentInterface := c_TransformStoreDocumentFactory__s_getInstance_1__hO(l_searchRequest.contents)
+            l_viewDocumentInterface := c_TransformStoreDocumentFactory__s_getInstance_1__hO__xSearchRequest(l_searchRequest.contents)
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }

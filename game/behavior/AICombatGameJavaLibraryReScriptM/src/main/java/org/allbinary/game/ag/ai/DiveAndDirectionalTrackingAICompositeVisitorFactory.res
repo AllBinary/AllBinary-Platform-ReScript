@@ -55,7 +55,7 @@ and c_DiveAndDirectionalTrackingAICompositeVisitorFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_DiveAndDirectionalTrackingAICompositeVisitorFactory__m_getInstance_1__pO = (jp_this, jp_p_diveBombAI) => {
+and c_DiveAndDirectionalTrackingAICompositeVisitorFactory__m_getInstance_1__pO__xDiveAndDirectionalTrackingAI = (jp_this, jp_p_diveBombAI) => {
   let this = ref(jp_this)
   let p_diveBombAI = ref(jp_p_diveBombAI)
   let l_diveBombAI = ref(0.0)

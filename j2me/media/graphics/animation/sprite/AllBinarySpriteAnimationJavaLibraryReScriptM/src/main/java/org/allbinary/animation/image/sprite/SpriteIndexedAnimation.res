@@ -86,20 +86,20 @@ and c_SpriteIndexedAnimation__m_getAnimationSize_0 = (jp_this) => {
   let this = ref(jp_this)
     jm_getSize_0(this.contents)
 }
-and c_SpriteIndexedAnimation__m_setBasicColorP_1__pO = (jp_this, jp_p_basicColor) => {
+and c_SpriteIndexedAnimation__m_setBasicColorP_1__pO__xBasicColor = (jp_this, jp_p_basicColor) => {
   let this = ref(jp_this)
   let p_basicColor = ref(jp_p_basicColor)
   let l_basicColor = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N73762 = ref(0.0)
+  let jfirst_N73789 = ref(0.0)
   try {
     l_basicColor := p_basicColor.contents
     l_index := 0.0
-    jfirst_N73762 := 1.0
-    if !((jfirst_N73762.contents != 0.0)) {
+    jfirst_N73789 := 1.0
+    if !((jfirst_N73789.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N73762 := 0.0
+    jfirst_N73789 := 0.0
     try {
       while !(!((l_index.contents < jr_alen(c_SpriteIndexedAnimation__uget_basicColorArray(this.contents))))) {
           if (l_basicColor.contents == jr_aget(c_SpriteIndexedAnimation__uget_basicColorArray(this.contents), l_index.contents)) {
@@ -109,10 +109,10 @@ and c_SpriteIndexedAnimation__m_setBasicColorP_1__pO = (jp_this, jp_p_basicColor
             }
             throw(JBreak)
           }
-        if !((jfirst_N73762.contents != 0.0)) {
+        if !((jfirst_N73789.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N73762 := 0.0
+        jfirst_N73789 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -133,7 +133,7 @@ and c_SpriteIndexedAnimation__m_getBasicColorP_0 = (jp_this) => {
       jgetf_WHITE(c_BasicColorFactory__s_getInstance_0())
     }
 }
-and c_SpriteIndexedAnimation__m_paintFrame_4__pOIII = (jp_this, jp_p_graphics, jp_p_frame, jp_p_x, jp_p_y) => {
+and c_SpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int = (jp_this, jp_p_graphics, jp_p_frame, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_frame = ref(jp_p_frame)
@@ -156,7 +156,7 @@ and c_SpriteIndexedAnimation__m_paintFrame_4__pOIII = (jp_this, jp_p_graphics, j
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_paint_1__hO(c_SpriteIndexedAnimation__uget_sprite(this.contents), l_graphics.contents))
+    ignore(jm_paint_1__hO__xGraphics(c_SpriteIndexedAnimation__uget_sprite(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -165,7 +165,7 @@ and c_SpriteIndexedAnimation__m_paintFrame_4__pOIII = (jp_this, jp_p_graphics, j
   | JReturn(jrv) => jrv
   }
 }
-and c_SpriteIndexedAnimation__m_paintXY_3__pOII = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
+and c_SpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_x = ref(jp_p_x)
@@ -181,7 +181,7 @@ and c_SpriteIndexedAnimation__m_paintXY_3__pOII = (jp_this, jp_p_graphics, jp_p_
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_paint_1__hO(c_SpriteIndexedAnimation__uget_sprite(this.contents), l_graphics.contents))
+    ignore(jm_paint_1__hO__xGraphics(c_SpriteIndexedAnimation__uget_sprite(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -190,13 +190,13 @@ and c_SpriteIndexedAnimation__m_paintXY_3__pOII = (jp_this, jp_p_graphics, jp_p_
   | JReturn(jrv) => jrv
   }
 }
-and c_SpriteIndexedAnimation__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_SpriteIndexedAnimation__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
   try {
     l_graphics := p_graphics.contents
-    ignore(jm_paint_1__hO(c_SpriteIndexedAnimation__uget_sprite(this.contents), l_graphics.contents))
+    ignore(jm_paint_1__hO__xGraphics(c_SpriteIndexedAnimation__uget_sprite(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -264,7 +264,7 @@ and c_SpriteIndexedAnimation__m_getLastFrame_0 = (jp_this) => {
   let this = ref(jp_this)
     jm_getSize_0(this.contents)
 }
-and c_SpriteIndexedAnimation__m_setSequence_1__pA = (jp_this, jp_p_sequence) => {
+and c_SpriteIndexedAnimation__m_setSequence_1__pA__xintA = (jp_this, jp_p_sequence) => {
   let this = ref(jp_this)
   let p_sequence = ref(jp_p_sequence)
   let l_sequence = ref(0.0)

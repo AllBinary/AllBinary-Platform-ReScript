@@ -161,12 +161,12 @@ and c_DownloadableInventoryItemView__m_addDomNodeInterfaces_0 = (jp_this) => {
       throw(JReturn(0.0))
     }
     if (c_DownloadableInventoryItemView__uget_downloadableItem(this.contents) != 0.0) {
-      ignore(jm_add_1__hO(l_vector.contents, c_DownloadableItemView__new_1(c_DownloadableInventoryItemView__uget_downloadableItem(this.contents))))
+      ignore(jm_add_1__hO__xDownloadableItemView(l_vector.contents, c_DownloadableItemView__new_1(c_DownloadableInventoryItemView__uget_downloadableItem(this.contents))))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
     }
-    ignore(jm_addDomNodeInterface_1__hO(this.contents, c_BasicItemView__new_2(c_DownloadableInventoryItemView__uget_itemInterface(this.contents), l_vector.contents)))
+    ignore(jm_addDomNodeInterface_1__hO__xBasicItemView(this.contents, c_BasicItemView__new_2(c_DownloadableInventoryItemView__uget_itemInterface(this.contents), l_vector.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -211,7 +211,7 @@ and c_DownloadableInventoryItemView__m_view_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_DownloadableInventoryItemView__m_processFile_1__pO = (jp_this, jp_p_fileItem) => {
+and c_DownloadableInventoryItemView__m_processFile_1__pO__xFileItem = (jp_this, jp_p_fileItem) => {
   let this = ref(jp_this)
   let p_fileItem = ref(jp_p_fileItem)
   let l_fileItem = ref(0.0)
@@ -271,7 +271,7 @@ and c_DownloadableInventoryItemView__m_processFile_1__pO = (jp_this, jp_p_fileIt
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_write_2__hOO(c_FileUtil__s_getInstance_0(), c_ByteArrayInputStream__new_1(l_byteArray.contents), l_file.contents))
+    ignore(jm_write_2__hOO__xByteArrayInputStream_AbFile(c_FileUtil__s_getInstance_0(), c_ByteArrayInputStream__new_1(l_byteArray.contents), l_file.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -280,7 +280,7 @@ and c_DownloadableInventoryItemView__m_processFile_1__pO = (jp_this, jp_p_fileIt
   | JReturn(jrv) => jrv
   }
 }
-and c_DownloadableInventoryItemView__m_unzip_1__pO = (jp_this, jp_p_fileItem) => {
+and c_DownloadableInventoryItemView__m_unzip_1__pO__xFileItem = (jp_this, jp_p_fileItem) => {
   let this = ref(jp_this)
   let p_fileItem = ref(jp_p_fileItem)
   let l_fileItem = ref(0.0)
@@ -322,7 +322,7 @@ and c_DownloadableInventoryItemView__m_unzip_1__pO = (jp_this, jp_p_fileItem) =>
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_unzip_3__hSOS(c_ZipFileUtil__s_getInstance_0(), l_fullPath.contents, l_file.contents, l_fileName.contents))
+    ignore(jm_unzip_3__hSOS__xString_AbFile_String(c_ZipFileUtil__s_getInstance_0(), l_fullPath.contents, l_file.contents, l_fileName.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -386,7 +386,7 @@ and c_DownloadableInventoryItemView__m_getItemFilePath_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_DownloadableInventoryItemView__m_setRequestHashMap_1__pO = (jp_this, jp_p_requestHashMap) => {
+and c_DownloadableInventoryItemView__m_setRequestHashMap_1__pO__xHashMap = (jp_this, jp_p_requestHashMap) => {
   let this = ref(jp_this)
   let p_requestHashMap = ref(jp_p_requestHashMap)
   let l_requestHashMap = ref(0.0)

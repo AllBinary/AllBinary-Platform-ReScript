@@ -60,7 +60,7 @@ and c_AllBinaryJ2METiledLayer__init_4 = (jp_this, jp_p_dataId, jp_p_tiledLayer, 
     ignore(c_AllBinaryJ2METiledLayer__initFields(this.contents))
     ignore(c_AllBinaryJ2METiledLayer__uset_tiledLayerP(this.contents, l_tiledLayer.contents))
     ignore(c_AllBinaryJ2METiledLayer__uset_debugColor(this.contents, l_debugColor.contents))
-    ignore(jm_setCells_1__hA(this.contents, l_mapTwoDArray.contents))
+    ignore(jm_setCells_1__hA__xintAA(this.contents, l_mapTwoDArray.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -87,13 +87,13 @@ and c_AllBinaryJ2METiledLayer__new_4 = (jp_p_dataId, jp_p_tiledLayer, jp_p_mapTw
   | JReturn(jrv) => jrv
   }
 }
-and c_AllBinaryJ2METiledLayer__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_AllBinaryJ2METiledLayer__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
   try {
     l_graphics := p_graphics.contents
-    ignore(jm_paint_1__hO(c_AllBinaryJ2METiledLayer__uget_tiledLayerP(this.contents), l_graphics.contents))
+    ignore(jm_paint_1__hO__xGraphics(c_AllBinaryJ2METiledLayer__uget_tiledLayerP(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -102,7 +102,7 @@ and c_AllBinaryJ2METiledLayer__m_paint_1__pO = (jp_this, jp_p_graphics) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AllBinaryJ2METiledLayer__m_paintDebug_1__pO = (jp_this, jp_p_graphics) => {
+and c_AllBinaryJ2METiledLayer__m_paintDebug_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -242,7 +242,7 @@ and c_AllBinaryJ2METiledLayer__m_paintDebug_1__pO = (jp_this, jp_p_graphics) => 
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setFont_1__hO(l_graphics.contents, l_font.contents))
+    ignore(jm_setFont_1__hO__xFont(l_graphics.contents, l_font.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

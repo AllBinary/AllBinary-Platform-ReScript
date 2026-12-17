@@ -104,11 +104,11 @@ and c_BlisketBackupFactory__m_getFileBasicArrayList_1__pS = (jp_this, jp_p_pathS
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_file := c_AbFile__s_createAbFileFromAbPath_1__hO(l_path.contents)
+    l_file := c_AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_path.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    jm_search_2__hOZ(c_BlisketBackupFactory__uget_directory(this.contents), l_file.contents, 1.0)
+    jm_search_2__hOZ__xAbFile_boolean(c_BlisketBackupFactory__uget_directory(this.contents), l_file.contents, 1.0)
   } catch {
   | JReturn(jrv) => jrv
   }
@@ -148,7 +148,7 @@ and c_BlisketBackupFactory__m_backup_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_backup_2__hOS(this.contents, l_fileBasicArrayList.contents, jr_concat(jm_toFileSystemString_0(l_path.contents), jr_str(jr_lit("jls_3dc2d12d75f053d2")))))
+          ignore(jm_backup_2__hOS__xBasicArrayList_String(this.contents, l_fileBasicArrayList.contents, jr_concat(jm_toFileSystemString_0(l_path.contents), jr_str(jr_lit("jls_3dc2d12d75f053d2")))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -301,7 +301,7 @@ and c_BlisketBackupFactory__m_backupViews_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_backup_2__hOS(this.contents, l_fileBasicArrayList.contents, jr_concat(jm_toFileSystemString_0(l_path.contents), jr_str(jr_lit("jls_4a282849feb4fd53")))))
+          ignore(jm_backup_2__hOS__xBasicArrayList_String(this.contents, l_fileBasicArrayList.contents, jr_concat(jm_toFileSystemString_0(l_path.contents), jr_str(jr_lit("jls_4a282849feb4fd53")))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -460,7 +460,7 @@ and c_BlisketBackupFactory__m_backupResources_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_backup_2__hOS(this.contents, l_fileBasicArrayList.contents, jr_concat(jm_toFileSystemString_0(l_path.contents), jr_str(jr_lit("jls_309d77753c17ca93")))))
+          ignore(jm_backup_2__hOS__xBasicArrayList_String(this.contents, l_fileBasicArrayList.contents, jr_concat(jm_toFileSystemString_0(l_path.contents), jr_str(jr_lit("jls_309d77753c17ca93")))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -583,7 +583,7 @@ and c_BlisketBackupFactory__m_backupJsps_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_backup_2__hOS(this.contents, l_fileBasicArrayList.contents, jr_concat(jm_toFileSystemString_0(l_path.contents), jr_str(jr_lit("jls_4bdb791dcff2577a")))))
+          ignore(jm_backup_2__hOS__xBasicArrayList_String(this.contents, l_fileBasicArrayList.contents, jr_concat(jm_toFileSystemString_0(l_path.contents), jr_str(jr_lit("jls_4bdb791dcff2577a")))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -609,7 +609,7 @@ and c_BlisketBackupFactory__m_backupJsps_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BlisketBackupFactory__m_backup_2__pOS = (jp_this, jp_p_fileBasicArrayList, jp_p_zipFile) => {
+and c_BlisketBackupFactory__m_backup_2__pOS__xBasicArrayList_String = (jp_this, jp_p_fileBasicArrayList, jp_p_zipFile) => {
   let this = ref(jp_this)
   let p_fileBasicArrayList = ref(jp_p_fileBasicArrayList)
   let p_zipFile = ref(jp_p_zipFile)
@@ -647,7 +647,7 @@ and c_BlisketBackupFactory__m_backup_2__pOS = (jp_this, jp_p_fileBasicArrayList,
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_create_2__hSO(c_ZipFileUtil__s_getInstance_0(), l_zipFile.contents, l_fileBasicArrayList.contents))
+          ignore(jm_create_2__hSO__xString_BasicArrayList(c_ZipFileUtil__s_getInstance_0(), l_zipFile.contents, l_fileBasicArrayList.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

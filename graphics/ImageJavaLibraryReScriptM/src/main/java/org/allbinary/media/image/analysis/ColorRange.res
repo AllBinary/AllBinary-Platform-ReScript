@@ -135,7 +135,7 @@ and c_ColorRange__m_setMaxBlue_1__pI = (jp_this, jp_p_maxBlue) => {
     ignore(c_ColorRange__uset_maxBlue(this.contents, l_maxBlue.contents))
     0.0
 }
-and c_ColorRange__m_isInRange_1__pO = (jp_this, jp_p_color) => {
+and c_ColorRange__m_isInRange_1__pO__xColor = (jp_this, jp_p_color) => {
   let this = ref(jp_this)
   let p_color = ref(jp_p_color)
   let l_color = ref(0.0)

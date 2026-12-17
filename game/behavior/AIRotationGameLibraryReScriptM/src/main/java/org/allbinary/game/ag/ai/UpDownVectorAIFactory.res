@@ -55,7 +55,7 @@ and c_UpDownVectorAIFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_UpDownVectorAIFactory__m_getInstance_3__pOOO = (jp_this, jp_p_hashtable, jp_p_ownerLayerInterface, jp_p_gameInput) => {
+and c_UpDownVectorAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput = (jp_this, jp_p_hashtable, jp_p_ownerLayerInterface, jp_p_gameInput) => {
   let this = ref(jp_this)
   let p_hashtable = ref(jp_p_hashtable)
   let p_ownerLayerInterface = ref(jp_p_ownerLayerInterface)

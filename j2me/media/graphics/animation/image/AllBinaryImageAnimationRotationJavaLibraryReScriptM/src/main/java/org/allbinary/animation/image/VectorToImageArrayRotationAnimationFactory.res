@@ -117,7 +117,7 @@ and c_VectorToImageArrayRotationAnimationFactory__m_getAngleIncrement_0 = (jp_th
   let this = ref(jp_this)
     c_VectorToImageArrayRotationAnimationFactory__uget_angleIncrement(this.contents)
 }
-and c_VectorToImageArrayRotationAnimationFactory__m_setInitialScale_1__pO = (jp_this, jp_p_scaleProperties) => {
+and c_VectorToImageArrayRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties = (jp_this, jp_p_scaleProperties) => {
   let this = ref(jp_this)
   let p_scaleProperties = ref(jp_p_scaleProperties)
   let l_scaleProperties = ref(0.0)

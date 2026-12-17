@@ -98,7 +98,7 @@ and c_DirectoryOrIncludeFileExtensionBooleanFileVisitor__new_2 = (jp_p_filterStr
   | JReturn(jrv) => jrv
   }
 }
-and c_DirectoryOrIncludeFileExtensionBooleanFileVisitor__m_visit_1__pO = (jp_this, jp_p_file) => {
+and c_DirectoryOrIncludeFileExtensionBooleanFileVisitor__m_visit_1__pO__xAbFile = (jp_this, jp_p_file) => {
   let this = ref(jp_this)
   let p_file = ref(jp_p_file)
   let l_file = ref(0.0)
@@ -107,7 +107,7 @@ and c_DirectoryOrIncludeFileExtensionBooleanFileVisitor__m_visit_1__pO = (jp_thi
       1.0
     } else {
       if ((c_DirectoryOrIncludeFileExtensionBooleanFileVisitor__uget_includesString(this.contents) == 0.0) || (jm_indexOf_1__hS(jm_getAbsolutePath_0(l_file.contents), c_DirectoryOrIncludeFileExtensionBooleanFileVisitor__uget_includesString(this.contents)) >= 0.0)) {
-        c_IncludeFileExtensionsBooleanFileVisitor__m_visit_1__hO(this.contents, l_file.contents)
+        c_IncludeFileExtensionsBooleanFileVisitor__m_visit_1__hO__xAbFile(this.contents, l_file.contents)
       } else {
         0.0
       }

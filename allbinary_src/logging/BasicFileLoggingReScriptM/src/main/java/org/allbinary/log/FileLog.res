@@ -436,7 +436,7 @@ and c_FileLog__s_put_4__pSOSO = (jp_p_specialMessage, jp_p_anyType, jp_p_functio
               throw(JBreak)
             }
           }
-          l_message := jm_get_4__hSSSO(c_LogFormatUtil__s_getInstance_0(), l_className.contents, l_functionName.contents, l_specialMessage.contents, l_exception.contents)
+          l_message := jm_get_4__hSSSO__xString_String_String_Throwable(c_LogFormatUtil__s_getInstance_0(), l_className.contents, l_functionName.contents, l_specialMessage.contents, l_exception.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -535,7 +535,7 @@ and c_FileLog__s_put_4__pSSSO = (jp_p_specialMessage, jp_p_className, jp_p_funct
               throw(JBreak)
             }
           }
-          l_message := jm_get_4__hSSSO(c_LogFormatUtil__s_getInstance_0(), l_className.contents, l_functionName.contents, l_specialMessage.contents, l_exception.contents)
+          l_message := jm_get_4__hSSSO__xString_String_String_Exception(c_LogFormatUtil__s_getInstance_0(), l_className.contents, l_functionName.contents, l_specialMessage.contents, l_exception.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

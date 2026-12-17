@@ -53,7 +53,7 @@ and c_MultipartRequestParams__init_1 = (jp_this, jp_p_request) => {
       throw(JReturn(0.0))
     }
     ignore(c_MultipartRequestParams__initFields(this.contents))
-    ignore(jm_processMultipartRequest_1__hO(this.contents, l_request.contents))
+    ignore(jm_processMultipartRequest_1__hO__xHttpServletRequest(this.contents, l_request.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -88,7 +88,7 @@ and c_MultipartRequestParams__init_b_1 = (jp_this, jp_p_pageContext) => {
       throw(JReturn(0.0))
     }
     ignore(c_MultipartRequestParams__initFields(this.contents))
-    ignore(jm_processMultipartRequest_1__hO(this.contents, jm_getRequest_0(l_pageContext.contents)))
+    ignore(jm_processMultipartRequest_1__hO__xHttpServletRequest(this.contents, jm_getRequest_0(l_pageContext.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -117,7 +117,7 @@ and c_MultipartRequestParams__m_setSpecial_0 = (jp_this) => {
     ignore(c_MultipartRequestParams__uset_special(this.contents, 1.0))
     0.0
 }
-and c_MultipartRequestParams__m_processMultipartRequest_1__pO = (jp_this, jp_p_request) => {
+and c_MultipartRequestParams__m_processMultipartRequest_1__pO__xHttpServletRequest = (jp_this, jp_p_request) => {
   let this = ref(jp_this)
   let p_request = ref(jp_p_request)
   let l_request = ref(0.0)
@@ -126,7 +126,7 @@ and c_MultipartRequestParams__m_processMultipartRequest_1__pO = (jp_this, jp_p_r
   let l_fileItemArray = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N79135 = ref(0.0)
+  let jfirst_N79245 = ref(0.0)
   let l_fileItem = ref(0.0)
   let l_name = ref(0.0)
   let l_e = ref(0.0)
@@ -135,7 +135,7 @@ and c_MultipartRequestParams__m_processMultipartRequest_1__pO = (jp_this, jp_p_r
     l_specialRequest := jm_createHashMap_0(c_StdUtil__s_getInstance_0())
     try {
       while !((jexc.contents != 0.0)) {
-          l_multipartRequestList := jm_getFileItemStreamList_1__hO(c_AbFileUploadFactory__s_getInstance_0(), l_request.contents)
+          l_multipartRequestList := jm_getFileItemStreamList_1__hO__xHttpServletRequest(c_AbFileUploadFactory__s_getInstance_0(), l_request.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -152,11 +152,11 @@ and c_MultipartRequestParams__m_processMultipartRequest_1__pO = (jp_this, jp_p_r
             }
             l_size := jr_alen(l_fileItemArray.contents)
             l_index := 0.0
-            jfirst_N79135 := 1.0
-            if !((jfirst_N79135.contents != 0.0)) {
+            jfirst_N79245 := 1.0
+            if !((jfirst_N79245.contents != 0.0)) {
               l_index := ji((l_index.contents +. 1.0))
             }
-            jfirst_N79135 := 0.0
+            jfirst_N79245 := 0.0
             try {
               while !(!((l_index.contents < l_size.contents))) {
                   l_fileItem := jr_aget(l_fileItemArray.contents, l_index.contents)
@@ -178,10 +178,10 @@ and c_MultipartRequestParams__m_processMultipartRequest_1__pO = (jp_this, jp_p_r
                       throw(JBreak)
                     }
                   }
-                if !((jfirst_N79135.contents != 0.0)) {
+                if !((jfirst_N79245.contents != 0.0)) {
                   l_index := ji((l_index.contents +. 1.0))
                 }
-                jfirst_N79135 := 0.0
+                jfirst_N79245 := 0.0
               }
             } catch {
             | JBreak => ()
@@ -199,7 +199,7 @@ and c_MultipartRequestParams__m_processMultipartRequest_1__pO = (jp_this, jp_p_r
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_setMap_1__hO(this.contents, l_specialRequest.contents))
+            ignore(jm_setMap_1__hO__xHashMap(this.contents, l_specialRequest.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }

@@ -88,7 +88,7 @@ and c_DrawVerticalStringUtil__s_getInstance_0 = () => {
     ignore(c_DrawVerticalStringUtil__clinit())
     c_DrawVerticalStringUtil__sget_instance()
 }
-and c_DrawVerticalStringUtil__m_updateMeasurement_2__pOS = (jp_this, jp_p_graphics, jp_p_string) => {
+and c_DrawVerticalStringUtil__m_updateMeasurement_2__pOS__xGraphics_String = (jp_this, jp_p_graphics, jp_p_string) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_string = ref(jp_p_string)
@@ -171,7 +171,7 @@ and c_DrawVerticalStringUtil__m_updateMeasurement_2__pOS = (jp_this, jp_p_graphi
   | JReturn(jrv) => jrv
   }
 }
-and c_DrawVerticalStringUtil__m_paintVerticle_5__pOSIII = (jp_this, jp_p_graphics, jp_p_string, jp_p_x, jp_p_y, jp_p_anchor) => {
+and c_DrawVerticalStringUtil__m_paintVerticle_5__pOSIII__xGraphics_String_int_int_int = (jp_this, jp_p_graphics, jp_p_string, jp_p_x, jp_p_y, jp_p_anchor) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_string = ref(jp_p_string)
@@ -230,7 +230,7 @@ and c_DrawVerticalStringUtil__m_paintVerticle_5__pOSIII = (jp_this, jp_p_graphic
   | JReturn(jrv) => jrv
   }
 }
-and c_DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII = (jp_this, jp_p_graphics, jp_p_string, jp_p_offset, jp_p_length, jp_p_x, jp_p_y) => {
+and c_DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII__xGraphics_String_int_int_int_int = (jp_this, jp_p_graphics, jp_p_string, jp_p_offset, jp_p_length, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_string = ref(jp_p_string)
@@ -282,7 +282,7 @@ and c_DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII = (jp_this, jp_p_gra
   | JReturn(jrv) => jrv
   }
 }
-and c_DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII = (jp_this, jp_p_graphics, jp_p_stringArray, jp_p_maxWidth, jp_p_x, jp_p_y) => {
+and c_DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII__xGraphics_StringA_int_int_int = (jp_this, jp_p_graphics, jp_p_stringArray, jp_p_maxWidth, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_stringArray = ref(jp_p_stringArray)
@@ -358,7 +358,7 @@ and c_DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII = (jp_this, jp_p_gra
                       l_currentLength := l_linePortion.contents
                     }
                   }
-                  ignore(jm_drawCenterString_6__hOSIIII(this.contents, l_graphics.contents, l_string.contents, l_offset.contents, l_currentLength.contents, l_x.contents, ji((l_y.contents +. (ji(jr_imul((ji((l_index.contents +. jr_postinc(l_extraLines)))), c_DrawVerticalStringUtil__uget_charHeight(this.contents))))))))
+                  ignore(jm_drawCenterString_6__hOSIIII__xGraphics_String_int_int_int_int(this.contents, l_graphics.contents, l_string.contents, l_offset.contents, l_currentLength.contents, l_x.contents, ji((l_y.contents +. (ji(jr_imul((ji((l_index.contents +. jr_postinc(l_extraLines)))), c_DrawVerticalStringUtil__uget_charHeight(this.contents))))))))
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }

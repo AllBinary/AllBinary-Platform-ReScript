@@ -170,7 +170,7 @@ and c_BasicGeographicMapCellPositionFactory__m_init_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicGeographicMapCellPositionFactory__m_visit_1__pO = (jp_this, jp_p_geographicMapCelPositionFactoryInitVisitorInterface) => {
+and c_BasicGeographicMapCellPositionFactory__m_visit_1__pO__xGeographicMapCellPositionFactoryInitVisitorInterface = (jp_this, jp_p_geographicMapCelPositionFactoryInitVisitorInterface) => {
   let this = ref(jp_this)
   let p_geographicMapCelPositionFactoryInitVisitorInterface = ref(jp_p_geographicMapCelPositionFactoryInitVisitorInterface)
   let l_geographicMapCelPositionFactoryInitVisitorInterface = ref(0.0)
@@ -218,7 +218,7 @@ and c_BasicGeographicMapCellPositionFactory__m_visit_1__pO = (jp_this, jp_p_geog
                       if (jexc.contents != 0.0) {
                         throw(JBreak)
                       }
-                      ignore(jm_visit_2__hOO(l_geographicMapCelPositionFactoryInitVisitorInterface.contents, l_tiledLayer.contents, l_cellPosition.contents))
+                      ignore(jm_visit_2__hOO__xAllBinaryTiledLayer_GeographicMapCellPosition(l_geographicMapCelPositionFactoryInitVisitorInterface.contents, l_tiledLayer.contents, l_cellPosition.contents))
                       if (jexc.contents != 0.0) {
                         throw(JBreak)
                       }
@@ -283,7 +283,7 @@ and c_BasicGeographicMapCellPositionFactory__m_getAt_2__pII = (jp_this, jp_p_i_c
     l_i_row := p_i_row.contents
     jr_aget(jr_aget(c_BasicGeographicMapCellPositionFactory__uget_geographicMapCellPositionArray(this.contents), l_i_row.contents), l_i_column.contents)
 }
-and c_BasicGeographicMapCellPositionFactory__m_getInstance_1__pO = (jp_this, jp_p_anotherMapGeographicMapCellPosition) => {
+and c_BasicGeographicMapCellPositionFactory__m_getInstance_1__pO__xGeographicMapCellPosition = (jp_this, jp_p_anotherMapGeographicMapCellPosition) => {
   let this = ref(jp_this)
   let p_anotherMapGeographicMapCellPosition = ref(jp_p_anotherMapGeographicMapCellPosition)
   let l_anotherMapGeographicMapCellPosition = ref(0.0)

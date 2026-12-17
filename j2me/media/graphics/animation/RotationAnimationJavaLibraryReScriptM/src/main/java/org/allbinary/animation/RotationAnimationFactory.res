@@ -87,14 +87,14 @@ and c_RotationAnimationFactory__m_getInstance_1__pI = (jp_this, jp_p_instanceId)
     l_instanceId := p_instanceId.contents
     c_NullRotationAnimation__s_createTotalAngle_3__hUIU(c_AngleInfo__s_getInstance_1__hI(c_RotationAnimationFactory__uget_angleIncrement(this.contents)), c_RotationAnimationFactory__uget_totalAngle(this.contents), c_AnimationBehavior__s_getInstance_0())
 }
-and c_RotationAnimationFactory__m_getInstanceAnimation_1__pO = (jp_this, jp_p_animationInterface) => {
+and c_RotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation = (jp_this, jp_p_animationInterface) => {
   let this = ref(jp_this)
   let p_animationInterface = ref(jp_p_animationInterface)
   let l_animationInterface = ref(0.0)
     l_animationInterface := p_animationInterface.contents
     c_NullRotationAnimation__s_createTotalAngle_3__hUIU(c_AngleInfo__s_getInstance_1__hI(c_RotationAnimationFactory__uget_angleIncrement(this.contents)), c_RotationAnimationFactory__uget_totalAngle(this.contents), c_AnimationBehavior__s_getInstance_0())
 }
-and c_RotationAnimationFactory__m_setInitialScale_1__pO = (jp_this, jp_p_scaleProperties) => {
+and c_RotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties = (jp_this, jp_p_scaleProperties) => {
   let this = ref(jp_this)
   let p_scaleProperties = ref(jp_p_scaleProperties)
   let l_scaleProperties = ref(0.0)

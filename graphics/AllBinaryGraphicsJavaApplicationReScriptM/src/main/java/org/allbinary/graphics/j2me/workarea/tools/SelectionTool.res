@@ -102,7 +102,7 @@ and c_SelectionTool__new_1 = (jp_p_canvasJPanel) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_SelectionTool__m_setColor_1__pO = (jp_this, jp_p_color) => {
+and c_SelectionTool__m_setColor_1__pO__xColor = (jp_this, jp_p_color) => {
   let this = ref(jp_this)
   let p_color = ref(jp_p_color)
   let l_color = ref(0.0)
@@ -117,7 +117,7 @@ and c_SelectionTool__m_getPointsInterface_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_SelectionTool__m_setPointsInterface_1__pO = (jp_this, jp_p_points) => {
+and c_SelectionTool__m_setPointsInterface_1__pO__xPoints = (jp_this, jp_p_points) => {
   let this = ref(jp_this)
   let p_points = ref(jp_p_points)
   let l_points = ref(0.0)
@@ -140,7 +140,7 @@ and c_SelectionTool__m_activate_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_SelectionTool__m_setFulcrumPoint_1__pO = (jp_this, jp_p_point) => {
+and c_SelectionTool__m_setFulcrumPoint_1__pO__xGPoint = (jp_this, jp_p_point) => {
   let this = ref(jp_this)
   let p_point = ref(jp_p_point)
   let l_point = ref(0.0)
@@ -199,7 +199,7 @@ and c_SelectionTool__m_makeSelection_0 = (jp_this) => {
   let l_graphicItemArray = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N77172 = ref(0.0)
+  let jfirst_N78300 = ref(0.0)
   let l_item = ref(0.0)
   try {
     l_xRect := jm_getXRect_0(this.contents)
@@ -228,11 +228,11 @@ and c_SelectionTool__m_makeSelection_0 = (jp_this) => {
     }
     l_size := jr_alen(l_graphicItemArray.contents)
     l_index := 0.0
-    jfirst_N77172 := 1.0
-    if !((jfirst_N77172.contents != 0.0)) {
+    jfirst_N78300 := 1.0
+    if !((jfirst_N78300.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N77172 := 0.0
+    jfirst_N78300 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_item := jm_get_1__hO(l_hashMap.contents, jr_aget(l_graphicItemArray.contents, l_index.contents))
@@ -260,10 +260,10 @@ and c_SelectionTool__m_makeSelection_0 = (jp_this) => {
               }
             }
           }
-        if !((jfirst_N77172.contents != 0.0)) {
+        if !((jfirst_N78300.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N77172 := 0.0
+        jfirst_N78300 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -324,7 +324,7 @@ and c_SelectionTool__m_getYRect_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_SelectionTool__m_paint_5__pOOOII = (jp_this, jp_p_g, jp_p_canvasAngle, jp_p_dimension, jp_p_x, jp_p_y) => {
+and c_SelectionTool__m_paint_5__pOOOII__xGraphics_Double_IntegerDimension_int_int = (jp_this, jp_p_g, jp_p_canvasAngle, jp_p_dimension, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_g = ref(jp_p_g)
   let p_canvasAngle = ref(jp_p_canvasAngle)
@@ -375,7 +375,7 @@ and c_SelectionTool__m_paint_5__pOOOII = (jp_this, jp_p_g, jp_p_canvasAngle, jp_
   | JReturn(jrv) => jrv
   }
 }
-and c_SelectionTool__m_toDom_1__pO = (jp_this, jp_p_canvasDom) => {
+and c_SelectionTool__m_toDom_1__pO__xCanvasDom = (jp_this, jp_p_canvasDom) => {
   let this = ref(jp_this)
   let p_canvasDom = ref(jp_p_canvasDom)
   let l_canvasDom = ref(0.0)
@@ -386,7 +386,7 @@ and c_SelectionTool__m_removePoint_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_SelectionTool__m_addPoint_1__pO = (jp_this, jp_p_point) => {
+and c_SelectionTool__m_addPoint_1__pO__xGPoint = (jp_this, jp_p_point) => {
   let this = ref(jp_this)
   let p_point = ref(jp_p_point)
   let l_point = ref(0.0)
@@ -401,7 +401,7 @@ and c_SelectionTool__s_getStaticName_0 = () => {
     ignore(c_SelectionTool__clinit())
     c_SelectionTool__sget_NAME()
 }
-and c_SelectionTool__m_mouseClicked_3__pOII = (jp_this, jp_p_mouseEvent, jp_p_xPixelsPerCell, jp_p_yPixelsPerCell) => {
+and c_SelectionTool__m_mouseClicked_3__pOII__xMouseEvent_int_int = (jp_this, jp_p_mouseEvent, jp_p_xPixelsPerCell, jp_p_yPixelsPerCell) => {
   let this = ref(jp_this)
   let p_mouseEvent = ref(jp_p_mouseEvent)
   let p_xPixelsPerCell = ref(jp_p_xPixelsPerCell)
@@ -414,7 +414,7 @@ and c_SelectionTool__m_mouseClicked_3__pOII = (jp_this, jp_p_mouseEvent, jp_p_xP
     l_yPixelsPerCell := p_yPixelsPerCell.contents
     0.0
 }
-and c_SelectionTool__m_mouseMoved_3__pOII = (jp_this, jp_p_mouseEvent, jp_p_xPixelsPerCell, jp_p_yPixelsPerCell) => {
+and c_SelectionTool__m_mouseMoved_3__pOII__xMouseEvent_int_int = (jp_this, jp_p_mouseEvent, jp_p_xPixelsPerCell, jp_p_yPixelsPerCell) => {
   let this = ref(jp_this)
   let p_mouseEvent = ref(jp_p_mouseEvent)
   let p_xPixelsPerCell = ref(jp_p_xPixelsPerCell)
@@ -427,21 +427,21 @@ and c_SelectionTool__m_mouseMoved_3__pOII = (jp_this, jp_p_mouseEvent, jp_p_xPix
     l_yPixelsPerCell := p_yPixelsPerCell.contents
     0.0
 }
-and c_SelectionTool__m_mouseEntered_1__pO = (jp_this, jp_p_mouseEvent) => {
+and c_SelectionTool__m_mouseEntered_1__pO__xMouseEvent = (jp_this, jp_p_mouseEvent) => {
   let this = ref(jp_this)
   let p_mouseEvent = ref(jp_p_mouseEvent)
   let l_mouseEvent = ref(0.0)
     l_mouseEvent := p_mouseEvent.contents
     0.0
 }
-and c_SelectionTool__m_mouseExited_1__pO = (jp_this, jp_p_mouseEvent) => {
+and c_SelectionTool__m_mouseExited_1__pO__xMouseEvent = (jp_this, jp_p_mouseEvent) => {
   let this = ref(jp_this)
   let p_mouseEvent = ref(jp_p_mouseEvent)
   let l_mouseEvent = ref(0.0)
     l_mouseEvent := p_mouseEvent.contents
     0.0
 }
-and c_SelectionTool__m_mousePressed_3__pOII = (jp_this, jp_p_mouseEvent, jp_p_xPixelsPerCell, jp_p_yPixelsPerCell) => {
+and c_SelectionTool__m_mousePressed_3__pOII__xMouseEvent_int_int = (jp_this, jp_p_mouseEvent, jp_p_xPixelsPerCell, jp_p_yPixelsPerCell) => {
   let this = ref(jp_this)
   let p_mouseEvent = ref(jp_p_mouseEvent)
   let p_xPixelsPerCell = ref(jp_p_xPixelsPerCell)
@@ -467,7 +467,7 @@ and c_SelectionTool__m_mousePressed_3__pOII = (jp_this, jp_p_mouseEvent, jp_p_xP
   | JReturn(jrv) => jrv
   }
 }
-and c_SelectionTool__m_mouseReleased_3__pOII = (jp_this, jp_p_mouseEvent, jp_p_xPixelsPerCell, jp_p_yPixelsPerCell) => {
+and c_SelectionTool__m_mouseReleased_3__pOII__xMouseEvent_int_int = (jp_this, jp_p_mouseEvent, jp_p_xPixelsPerCell, jp_p_yPixelsPerCell) => {
   let this = ref(jp_this)
   let p_mouseEvent = ref(jp_p_mouseEvent)
   let p_xPixelsPerCell = ref(jp_p_xPixelsPerCell)
@@ -497,7 +497,7 @@ and c_SelectionTool__m_mouseReleased_3__pOII = (jp_this, jp_p_mouseEvent, jp_p_x
   | JReturn(jrv) => jrv
   }
 }
-and c_SelectionTool__m_mouseDragged_3__pOII = (jp_this, jp_p_mouseEvent, jp_p_xPixelsPerCell, jp_p_yPixelsPerCell) => {
+and c_SelectionTool__m_mouseDragged_3__pOII__xMouseEvent_int_int = (jp_this, jp_p_mouseEvent, jp_p_xPixelsPerCell, jp_p_yPixelsPerCell) => {
   let this = ref(jp_this)
   let p_mouseEvent = ref(jp_p_mouseEvent)
   let p_xPixelsPerCell = ref(jp_p_xPixelsPerCell)
@@ -518,7 +518,7 @@ and c_SelectionTool__m_mouseDragged_3__pOII = (jp_this, jp_p_mouseEvent, jp_p_xP
   | JReturn(jrv) => jrv
   }
 }
-and c_SelectionTool__m_keyPressed_1__pO = (jp_this, jp_p_keyEvent) => {
+and c_SelectionTool__m_keyPressed_1__pO__xAwtKeyEvent = (jp_this, jp_p_keyEvent) => {
   let this = ref(jp_this)
   let p_keyEvent = ref(jp_p_keyEvent)
   let l_keyEvent = ref(0.0)
@@ -528,7 +528,7 @@ and c_SelectionTool__m_keyPressed_1__pO = (jp_this, jp_p_keyEvent) => {
     }
     0.0
 }
-and c_SelectionTool__m_keyReleased_1__pO = (jp_this, jp_p_keyEvent) => {
+and c_SelectionTool__m_keyReleased_1__pO__xAwtKeyEvent = (jp_this, jp_p_keyEvent) => {
   let this = ref(jp_this)
   let p_keyEvent = ref(jp_p_keyEvent)
   let l_keyEvent = ref(0.0)
@@ -538,7 +538,7 @@ and c_SelectionTool__m_keyReleased_1__pO = (jp_this, jp_p_keyEvent) => {
     }
     0.0
 }
-and c_SelectionTool__m_keyTyped_1__pO = (jp_this, jp_p_keyEvent) => {
+and c_SelectionTool__m_keyTyped_1__pO__xAwtKeyEvent = (jp_this, jp_p_keyEvent) => {
   let this = ref(jp_this)
   let p_keyEvent = ref(jp_p_keyEvent)
   let l_keyEvent = ref(0.0)

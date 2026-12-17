@@ -67,7 +67,7 @@ and c_LineReader__init_1 = (jp_this, jp_p_fileName) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_read_1__hA(c_LineReader__uget_idFile(this.contents), l_bytes.contents))
+          ignore(jm_read_1__hA__xbyteA(c_LineReader__uget_idFile(this.contents), l_bytes.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

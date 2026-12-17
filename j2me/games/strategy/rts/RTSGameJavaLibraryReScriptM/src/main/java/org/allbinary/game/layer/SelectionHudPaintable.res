@@ -97,7 +97,7 @@ and c_SelectionHudPaintable__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_SelectionHudPaintable__m_updateMeasurement_1__pO = (jp_this, jp_p_graphics) => {
+and c_SelectionHudPaintable__m_updateMeasurement_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -178,7 +178,7 @@ and c_SelectionHudPaintable__m_getPrimitiveLongUtil_0 = (jp_this) => {
   let this = ref(jp_this)
     c_SelectionHudPaintable__uget_primitiveLongUtil(this.contents)
 }
-and c_SelectionHudPaintable__m_setAnimationInterface_1__pO = (jp_this, jp_p_animationInterface) => {
+and c_SelectionHudPaintable__m_setAnimationInterface_1__pO__xAnimation = (jp_this, jp_p_animationInterface) => {
   let this = ref(jp_this)
   let p_animationInterface = ref(jp_p_animationInterface)
   let l_animationInterface = ref(0.0)
@@ -202,7 +202,7 @@ and c_SelectionHudPaintable__m_getName_0 = (jp_this) => {
   let this = ref(jp_this)
     c_SelectionHudPaintable__uget_name(this.contents)
 }
-and c_SelectionHudPaintable__m_setBasicColorP_1__pO = (jp_this, jp_p_basicColor) => {
+and c_SelectionHudPaintable__m_setBasicColorP_1__pO__xBasicColor = (jp_this, jp_p_basicColor) => {
   let this = ref(jp_this)
   let p_basicColor = ref(jp_p_basicColor)
   let l_basicColor = ref(0.0)
@@ -254,13 +254,13 @@ and c_SelectionHudPaintable__m_getX_0 = (jp_this) => {
   let this = ref(jp_this)
     c_SelectionHudPaintable__uget_x(this.contents)
 }
-and c_SelectionHudPaintable__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_SelectionHudPaintable__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
   try {
     l_graphics := p_graphics.contents
-    ignore(jm_process_1__hO(c_SelectionHudPaintable__uget_myFontProcessor(this.contents), l_graphics.contents))
+    ignore(jm_process_1__hO__xGraphics(c_SelectionHudPaintable__uget_myFontProcessor(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

@@ -62,7 +62,7 @@ and c_InventoryRequestHelper__init_2 = (jp_this, jp_p_propertiesHashMap, jp_p_pa
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_itemView := jm_getInventoryItemView_1__hO(c_InventoryItemViewParentTagHelper__s_getInstance_0(), l_inventoryTag.contents)
+    l_itemView := jm_getInventoryItemView_1__hO__xHelperTag(c_InventoryItemViewParentTagHelper__s_getInstance_0(), l_inventoryTag.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -106,7 +106,7 @@ and c_InventoryRequestHelper__m_insert_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_insert_1__hO(jm_getInventoryEntityInstance_0(c_InventoryEntityFactory__s_getInstance_0()), l_values.contents))
+          ignore(jm_insert_1__hO__xBasicArrayList(jm_getInventoryEntityInstance_0(c_InventoryEntityFactory__s_getInstance_0()), l_values.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

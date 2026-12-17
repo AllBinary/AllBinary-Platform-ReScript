@@ -67,7 +67,7 @@ and c_NullEventListener__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_NullEventListener__m_onEvent_1__pO = (jp_this, jp_p_eventObject) => {
+and c_NullEventListener__m_onEvent_1__pO__xAllBinaryEventObject = (jp_this, jp_p_eventObject) => {
   let this = ref(jp_this)
   let p_eventObject = ref(jp_p_eventObject)
   let l_eventObject = ref(0.0)

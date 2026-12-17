@@ -42,10 +42,10 @@ and c_ImageHealthGraphic__init_4 = (jp_this, jp_p_animationInterface, jp_p_healt
   let l_direction = ref(0.0)
   let l_imageCacheFactory = ref(0.0)
   let l_numOfHealth = ref(0.0)
-  let jfirst_N71179 = ref(0.0)
-  let jfirst_N71337 = ref(0.0)
+  let jfirst_N71206 = ref(0.0)
+  let jfirst_N71364 = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N71345 = ref(0.0)
+  let jfirst_N71372 = ref(0.0)
   try {
     l_animationInterface := p_animationInterface.contents
     l_healthInterface := p_healthInterface.contents
@@ -65,21 +65,21 @@ and c_ImageHealthGraphic__init_4 = (jp_this, jp_p_animationInterface, jp_p_healt
       throw(JReturn(0.0))
     }
     l_numOfHealth := 0.0
-    jfirst_N71179 := 1.0
-    if !((jfirst_N71179.contents != 0.0)) {
+    jfirst_N71206 := 1.0
+    if !((jfirst_N71206.contents != 0.0)) {
       l_numOfHealth := ji((l_numOfHealth.contents +. 1.0))
     }
-    jfirst_N71179 := 0.0
+    jfirst_N71206 := 0.0
     try {
       while !(!((l_numOfHealth.contents <= c_ImageHealthGraphic__uget_max(this.contents)))) {
           ignore(jr_aset(c_ImageHealthGraphic__uget_image(this.contents), l_numOfHealth.contents, jm_get_3__hOII(l_imageCacheFactory.contents, this.contents, ji((l_numOfHealth.contents +. ji(jr_imul(1.0, 10.0)))), 10.0)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N71179.contents != 0.0)) {
+        if !((jfirst_N71206.contents != 0.0)) {
           l_numOfHealth := ji((l_numOfHealth.contents +. 1.0))
         }
-        jfirst_N71179 := 0.0
+        jfirst_N71206 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -88,29 +88,29 @@ and c_ImageHealthGraphic__init_4 = (jp_this, jp_p_animationInterface, jp_p_healt
       throw(JReturn(0.0))
     }
     l_numOfHealth := 0.0
-    jfirst_N71337 := 1.0
-    if !((jfirst_N71337.contents != 0.0)) {
+    jfirst_N71364 := 1.0
+    if !((jfirst_N71364.contents != 0.0)) {
       l_numOfHealth := ji((l_numOfHealth.contents +. 1.0))
     }
-    jfirst_N71337 := 0.0
+    jfirst_N71364 := 0.0
     try {
       while !(!((l_numOfHealth.contents <= c_ImageHealthGraphic__uget_max(this.contents)))) {
           l_index := 0.0
-          jfirst_N71345 := 1.0
-          if !((jfirst_N71345.contents != 0.0)) {
+          jfirst_N71372 := 1.0
+          if !((jfirst_N71372.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N71345 := 0.0
+          jfirst_N71372 := 0.0
           try {
             while !(!((l_index.contents < l_numOfHealth.contents))) {
                 ignore(jm_paint_3__hUII(c_ImageHealthGraphic__uget_animationInterface(this.contents), jm_getGraphics_0(jr_aget(c_ImageHealthGraphic__uget_image(this.contents), l_numOfHealth.contents)), ji(jr_imul(l_numOfHealth.contents, 10.0)), 0.0))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-              if !((jfirst_N71345.contents != 0.0)) {
+              if !((jfirst_N71372.contents != 0.0)) {
                 l_index := ji((l_index.contents +. 1.0))
               }
-              jfirst_N71345 := 0.0
+              jfirst_N71372 := 0.0
             }
           } catch {
           | JBreak => ()
@@ -118,10 +118,10 @@ and c_ImageHealthGraphic__init_4 = (jp_this, jp_p_animationInterface, jp_p_healt
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N71337.contents != 0.0)) {
+        if !((jfirst_N71364.contents != 0.0)) {
           l_numOfHealth := ji((l_numOfHealth.contents +. 1.0))
         }
-        jfirst_N71337 := 0.0
+        jfirst_N71364 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -152,7 +152,7 @@ and c_ImageHealthGraphic__new_4 = (jp_p_animationInterface, jp_p_healthInterface
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageHealthGraphic__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_ImageHealthGraphic__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)

@@ -108,7 +108,7 @@ and c_AbBasicCrypt__m_init_0 = (jp_this) => {
     l_sunJce := c_SunJCE__new_0()
     try {
       while !((jexc.contents != 0.0)) {
-          ignore(c_Security__s_addProvider_1__hO(l_sunJce.contents))
+          ignore(c_Security__s_addProvider_1__hO__xProvider(l_sunJce.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -120,7 +120,7 @@ and c_AbBasicCrypt__m_init_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(c_AbBasicCrypt__uset_secretKey(this.contents, jm_generateSecret_1__hO(l_keyFactory.contents, l_keySpec.contents)))
+          ignore(c_AbBasicCrypt__uset_secretKey(this.contents, jm_generateSecret_1__hO__xKeySpec(l_keyFactory.contents, l_keySpec.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -154,7 +154,7 @@ and c_AbBasicCrypt__m_init_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AbBasicCrypt__m_encrypt_1__pA = (jp_this, jp_p_array) => {
+and c_AbBasicCrypt__m_encrypt_1__pA__xbyteA = (jp_this, jp_p_array) => {
   let this = ref(jp_this)
   let p_array = ref(jp_p_array)
   let l_array = ref(0.0)
@@ -174,7 +174,7 @@ and c_AbBasicCrypt__m_encrypt_1__pA = (jp_this, jp_p_array) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_encrypted := jm_doFinal_1__hA(c_AbBasicCrypt__uget_cipher(this.contents), l_array.contents)
+          l_encrypted := jm_doFinal_1__hA__xbyteA(c_AbBasicCrypt__uget_cipher(this.contents), l_array.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -257,7 +257,7 @@ and c_AbBasicCrypt__m_encrypt_1__pA = (jp_this, jp_p_array) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AbBasicCrypt__m_decrypt_1__pA = (jp_this, jp_p_array) => {
+and c_AbBasicCrypt__m_decrypt_1__pA__xbyteA = (jp_this, jp_p_array) => {
   let this = ref(jp_this)
   let p_array = ref(jp_p_array)
   let l_array = ref(0.0)
@@ -331,7 +331,7 @@ and c_AbBasicCrypt__m_decrypt_1__pA = (jp_this, jp_p_array) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_decrypted := jm_doFinal_1__hA(c_AbBasicCrypt__uget_cipher(this.contents), l_result.contents)
+          l_decrypted := jm_doFinal_1__hA__xbyteA(c_AbBasicCrypt__uget_cipher(this.contents), l_result.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

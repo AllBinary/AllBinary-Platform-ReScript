@@ -142,7 +142,7 @@ and c_BaseImageAnimationFactory__m_getSequenceArray_0 = (jp_this) => {
   let this = ref(jp_this)
     c_BaseImageAnimationFactory__uget_sequenceArray(this.contents)
 }
-and c_BaseImageAnimationFactory__m_setInitialScale_1__pO = (jp_this, jp_p_scaleProperties) => {
+and c_BaseImageAnimationFactory__m_setInitialScale_1__pO__xScaleProperties = (jp_this, jp_p_scaleProperties) => {
   let this = ref(jp_this)
   let p_scaleProperties = ref(jp_p_scaleProperties)
   let l_scaleProperties = ref(0.0)

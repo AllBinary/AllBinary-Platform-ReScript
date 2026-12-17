@@ -67,7 +67,7 @@ and c_NullClip__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_NullClip__m_open_4__pOAII = (jp_this, jp_p_format, jp_p_data, jp_p_offset, jp_p_bufferSize) => {
+and c_NullClip__m_open_4__pOAII__xAudioFormat_byteA_int_int = (jp_this, jp_p_format, jp_p_data, jp_p_offset, jp_p_bufferSize) => {
   let this = ref(jp_this)
   let p_format = ref(jp_p_format)
   let p_data = ref(jp_p_data)
@@ -83,7 +83,7 @@ and c_NullClip__m_open_4__pOAII = (jp_this, jp_p_format, jp_p_data, jp_p_offset,
     l_bufferSize := p_bufferSize.contents
     0.0
 }
-and c_NullClip__m_open_1__pO = (jp_this, jp_p_stream) => {
+and c_NullClip__m_open_1__pO__xAudioInputStream = (jp_this, jp_p_stream) => {
   let this = ref(jp_this)
   let p_stream = ref(jp_p_stream)
   let l_stream = ref(0.0)
@@ -201,28 +201,28 @@ and c_NullClip__m_getControls_0 = (jp_this) => {
   let this = ref(jp_this)
     jr_newArray(0.0)
 }
-and c_NullClip__m_isControlSupported_1__pO = (jp_this, jp_p_control) => {
+and c_NullClip__m_isControlSupported_1__pO__xType = (jp_this, jp_p_control) => {
   let this = ref(jp_this)
   let p_control = ref(jp_p_control)
   let l_control = ref(0.0)
     l_control := p_control.contents
     0.0
 }
-and c_NullClip__m_getControl_1__pO = (jp_this, jp_p_control) => {
+and c_NullClip__m_getControl_1__pO__xType = (jp_this, jp_p_control) => {
   let this = ref(jp_this)
   let p_control = ref(jp_p_control)
   let l_control = ref(0.0)
     l_control := p_control.contents
     c_NullClip__sget_NULL_CONTROL()
 }
-and c_NullClip__m_addLineListener_1__pO = (jp_this, jp_p_listener) => {
+and c_NullClip__m_addLineListener_1__pO__xLineListener = (jp_this, jp_p_listener) => {
   let this = ref(jp_this)
   let p_listener = ref(jp_p_listener)
   let l_listener = ref(0.0)
     l_listener := p_listener.contents
     0.0
 }
-and c_NullClip__m_removeLineListener_1__pO = (jp_this, jp_p_listener) => {
+and c_NullClip__m_removeLineListener_1__pO__xLineListener = (jp_this, jp_p_listener) => {
   let this = ref(jp_this)
   let p_listener = ref(jp_p_listener)
   let l_listener = ref(0.0)

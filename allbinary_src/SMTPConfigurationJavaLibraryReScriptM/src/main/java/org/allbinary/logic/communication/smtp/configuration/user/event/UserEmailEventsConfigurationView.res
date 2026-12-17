@@ -50,7 +50,7 @@ and c_UserEmailEventsConfigurationView__init_1 = (jp_this, jp_p_node) => {
   let l_emailEventConfigurationNodeVector = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N69887 = ref(0.0)
+  let jfirst_N71015 = ref(0.0)
   let l_userEmailConfigurationNode = ref(0.0)
   let l_userEmailEventConfigurationView = ref(0.0)
   try {
@@ -68,7 +68,7 @@ and c_UserEmailEventsConfigurationView__init_1 = (jp_this, jp_p_node) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_emailEventConfigurationNodeVector := c_DomSearchHelper__s_getAllNodesNoThrow_2__hSO(c_UserEmailEventConfigurationData__sget_NAME(), l_childNodeList.contents)
+    l_emailEventConfigurationNodeVector := c_DomSearchHelper__s_getAllNodesNoThrow_2__hSO__xString_NodeList(c_UserEmailEventConfigurationData__sget_NAME(), l_childNodeList.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -77,11 +77,11 @@ and c_UserEmailEventsConfigurationView__init_1 = (jp_this, jp_p_node) => {
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N69887 := 1.0
-    if !((jfirst_N69887.contents != 0.0)) {
+    jfirst_N71015 := 1.0
+    if !((jfirst_N71015.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N69887 := 0.0
+    jfirst_N71015 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_userEmailConfigurationNode := jm_get_1__hI(l_emailEventConfigurationNodeVector.contents, l_index.contents)
@@ -96,10 +96,10 @@ and c_UserEmailEventsConfigurationView__init_1 = (jp_this, jp_p_node) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N69887.contents != 0.0)) {
+        if !((jfirst_N71015.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N69887 := 0.0
+        jfirst_N71015 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -163,7 +163,7 @@ and c_UserEmailEventsConfigurationView__m_getUserEmailEventsConfigurationInterfa
   let this = ref(jp_this)
     c_UserEmailEventsConfigurationView__uget_userEmailEventsConfigurationInterface(this.contents)
 }
-and c_UserEmailEventsConfigurationView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_UserEmailEventsConfigurationView__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -174,7 +174,7 @@ and c_UserEmailEventsConfigurationView__m_toXmlNode_1__pO = (jp_this, jp_p_docum
   let l_eventNameArray = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N70731 = ref(0.0)
+  let jfirst_N71859 = ref(0.0)
   let l_eventName = ref(0.0)
   let l_userEmailEventsConfigurationInterface = ref(0.0)
   let l_userEmailEventConfigurationView = ref(0.0)
@@ -208,11 +208,11 @@ and c_UserEmailEventsConfigurationView__m_toXmlNode_1__pO = (jp_this, jp_p_docum
     }
     l_size := jr_alen(l_eventNameArray.contents)
     l_index := 0.0
-    jfirst_N70731 := 1.0
-    if !((jfirst_N70731.contents != 0.0)) {
+    jfirst_N71859 := 1.0
+    if !((jfirst_N71859.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N70731 := 0.0
+    jfirst_N71859 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_eventName := jr_aget(l_eventNameArray.contents, l_index.contents)
@@ -227,14 +227,14 @@ and c_UserEmailEventsConfigurationView__m_toXmlNode_1__pO = (jp_this, jp_p_docum
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_appendChild_1__hU(l_node.contents, jm_toXmlNode_1__hO(l_userEmailEventConfigurationView.contents, l_document.contents)))
+          ignore(jm_appendChild_1__hU(l_node.contents, jm_toXmlNode_1__hO__xDocument(l_userEmailEventConfigurationView.contents, l_document.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N70731.contents != 0.0)) {
+        if !((jfirst_N71859.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N70731 := 0.0
+        jfirst_N71859 := 0.0
       }
     } catch {
     | JBreak => ()

@@ -71,14 +71,14 @@ and c_TsUtil__s_getInstance_0 = () => {
     ignore(c_TsUtil__clinit())
     c_TsUtil__sget_instance()
 }
-and c_TsUtil__m_hashCode_1__pO = (jp_this, jp_p_anyType) => {
+and c_TsUtil__m_hashCode_1__pO__xAny = (jp_this, jp_p_anyType) => {
   let this = ref(jp_this)
   let p_anyType = ref(jp_p_anyType)
   let l_anyType = ref(0.0)
     l_anyType := p_anyType.contents
     jm_hashCode_0(l_anyType.contents)
 }
-and c_TsUtil__m_waitFor_2__pOL = (jp_this, jp_p_any, jp_p_timeoutMillis) => {
+and c_TsUtil__m_waitFor_2__pOL__xAny_long = (jp_this, jp_p_any, jp_p_timeoutMillis) => {
   let this = ref(jp_this)
   let p_any = ref(jp_p_any)
   let p_timeoutMillis = ref(jp_p_timeoutMillis)
@@ -98,7 +98,7 @@ and c_TsUtil__m_waitFor_2__pOL = (jp_this, jp_p_any, jp_p_timeoutMillis) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_TsUtil__m_getRecord_2__pOI = (jp_this, jp_p_anyType, jp_p_recordId) => {
+and c_TsUtil__m_getRecord_2__pOI__xAny_int = (jp_this, jp_p_anyType, jp_p_recordId) => {
   let this = ref(jp_this)
   let p_anyType = ref(jp_p_anyType)
   let p_recordId = ref(jp_p_recordId)
@@ -128,7 +128,7 @@ and c_TsUtil__m_equalIgnoreCase_2__pSS = (jp_this, jp_p_a, jp_p_b) => {
     l_b := p_b.contents
     jm_equalsIgnoreCase_1__hS(l_a.contents, l_b.contents)
 }
-and c_TsUtil__m_equalsNotstring_2__pOO = (jp_this, jp_p_anyType, jp_p_object2) => {
+and c_TsUtil__m_equalsNotstring_2__pOO__xAny_Any = (jp_this, jp_p_anyType, jp_p_object2) => {
   let this = ref(jp_this)
   let p_anyType = ref(jp_p_anyType)
   let p_object2 = ref(jp_p_object2)
@@ -136,7 +136,7 @@ and c_TsUtil__m_equalsNotstring_2__pOO = (jp_this, jp_p_anyType, jp_p_object2) =
   let l_object2 = ref(0.0)
     l_anyType := p_anyType.contents
     l_object2 := p_object2.contents
-    jm_equals_1__hO(l_anyType.contents, l_object2.contents)
+    jm_equals_1__hO__xAny(l_anyType.contents, l_object2.contents)
 }
 and c_TsUtil__m_toNumberFromChar_1__pC = (jp_this, jp_p_value) => {
   let this = ref(jp_this)
@@ -159,14 +159,14 @@ and c_TsUtil__m_getByteArray_1__pS = (jp_this, jp_p_string) => {
     l_string := p_string.contents
     jm_getBytes_0(l_string.contents)
 }
-and c_TsUtil__m_isItemListener_1__pO = (jp_this, jp_p_owner) => {
+and c_TsUtil__m_isItemListener_1__pO__xAny = (jp_this, jp_p_owner) => {
   let this = ref(jp_this)
   let p_owner = ref(jp_p_owner)
   let l_owner = ref(0.0)
     l_owner := p_owner.contents
     0.0
 }
-and c_TsUtil__m_printAvailableMethods_1__pO = (jp_this, jp_p_anyType) => {
+and c_TsUtil__m_printAvailableMethods_1__pO__xAny = (jp_this, jp_p_anyType) => {
   let this = ref(jp_this)
   let p_anyType = ref(jp_p_anyType)
   let l_anyType = ref(0.0)

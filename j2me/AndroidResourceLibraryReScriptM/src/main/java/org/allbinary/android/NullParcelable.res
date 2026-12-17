@@ -79,7 +79,7 @@ and c_NullParcelable__m_describeContents_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_NullParcelable__m_writeToParcel_2__pOI = (jp_this, jp_p_dest, jp_p_flags) => {
+and c_NullParcelable__m_writeToParcel_2__pOI__xParcel_int = (jp_this, jp_p_dest, jp_p_flags) => {
   let this = ref(jp_this)
   let p_dest = ref(jp_p_dest)
   let p_flags = ref(jp_p_flags)

@@ -158,7 +158,7 @@ and c_ChangedPixelsUtil__s_generateBufferedImageChacheables_1__pO = (jp_p_imageC
     jfirst_N68472 := 0.0
     try {
       while !(!((l_index.contents < jr_alen(l_bufferedImageCacheables.contents)))) {
-          l_bufferedImageCacheable := jm_remove_1__hO(l_poolInterface.contents, l_bufferedImageInfo.contents)
+          l_bufferedImageCacheable := jm_remove_1__hO__xBufferedImageInfo(l_poolInterface.contents, l_bufferedImageInfo.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

@@ -62,7 +62,7 @@ and c_CategoriesView__new_1 = (jp_p_categoryInterface) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CategoriesView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_CategoriesView__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -70,12 +70,12 @@ and c_CategoriesView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
   let l_childArray = ref(0.0)
   let l_size = ref(0.0)
   let l_i = ref(0.0)
-  let jfirst_N67865 = ref(0.0)
+  let jfirst_N68993 = ref(0.0)
   let l_childCategoryInterface = ref(0.0)
   let l_childCategoryNode = ref(0.0)
   try {
     l_document := p_document.contents
-    l_node := jm_toXmlNode_1__hO(c_CategoryView__new_1(c_CategoriesView__uget_categoryInterface(this.contents)), l_document.contents)
+    l_node := jm_toXmlNode_1__hO__xDocument(c_CategoryView__new_1(c_CategoriesView__uget_categoryInterface(this.contents)), l_document.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -85,29 +85,29 @@ and c_CategoriesView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
     }
     l_size := jr_alen(l_childArray.contents)
     l_i := 0.0
-    jfirst_N67865 := 1.0
-    if !((jfirst_N67865.contents != 0.0)) {
+    jfirst_N68993 := 1.0
+    if !((jfirst_N68993.contents != 0.0)) {
       l_i := ji((l_i.contents +. 1.0))
     }
-    jfirst_N67865 := 0.0
+    jfirst_N68993 := 0.0
     try {
       while !(!((l_i.contents < l_size.contents))) {
           l_childCategoryInterface := jr_aget(l_childArray.contents, l_i.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_childCategoryNode := jm_toXmlNode_1__hO(c_CategoriesView__new_1(l_childCategoryInterface.contents), l_document.contents)
+          l_childCategoryNode := jm_toXmlNode_1__hO__xDocument(c_CategoriesView__new_1(l_childCategoryInterface.contents), l_document.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_appendChild_1__hO(l_node.contents, l_childCategoryNode.contents))
+          ignore(jm_appendChild_1__hO__xNode(l_node.contents, l_childCategoryNode.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N67865.contents != 0.0)) {
+        if !((jfirst_N68993.contents != 0.0)) {
           l_i := ji((l_i.contents +. 1.0))
         }
-        jfirst_N67865 := 0.0
+        jfirst_N68993 := 0.0
       }
     } catch {
     | JBreak => ()

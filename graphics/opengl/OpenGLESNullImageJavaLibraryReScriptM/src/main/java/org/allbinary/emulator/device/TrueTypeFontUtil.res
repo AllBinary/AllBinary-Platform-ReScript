@@ -111,7 +111,7 @@ and c_TrueTypeFontUtil__m_getCellSize_1__pI = (jp_this, jp_p_cellSize) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_TrueTypeFontUtil__m_getFontBitmap_4__pSIIO = (jp_this, jp_p_filename, jp_p_fontSize, jp_p_cellSize, jp_p_basicColor) => {
+and c_TrueTypeFontUtil__m_getFontBitmap_4__pSIIO__xString_int_int_BasicColor = (jp_this, jp_p_filename, jp_p_fontSize, jp_p_cellSize, jp_p_basicColor) => {
   let this = ref(jp_this)
   let p_filename = ref(jp_p_filename)
   let p_fontSize = ref(jp_p_fontSize)
@@ -139,7 +139,7 @@ and c_TrueTypeFontUtil__m_saveFontAtlasAsFile_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO = (jp_this, jp_p_gl, jp_p_filename, jp_p_cellSize, jp_p_basicColor) => {
+and c_TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor = (jp_this, jp_p_gl, jp_p_filename, jp_p_cellSize, jp_p_basicColor) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let p_filename = ref(jp_p_filename)

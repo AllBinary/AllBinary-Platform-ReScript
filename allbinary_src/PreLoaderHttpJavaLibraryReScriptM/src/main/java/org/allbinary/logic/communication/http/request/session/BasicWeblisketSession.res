@@ -71,13 +71,13 @@ and c_BasicWeblisketSession__new_1 = (jp_p_pageContext) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicWeblisketSession__m_setRole_1__pO = (jp_this, jp_p_aRole) => {
+and c_BasicWeblisketSession__m_setRole_1__pO__xBasicUserRole = (jp_this, jp_p_aRole) => {
   let this = ref(jp_this)
   let p_aRole = ref(jp_p_aRole)
   let l_aRole = ref(0.0)
   try {
     l_aRole := p_aRole.contents
-    ignore(jm_setAttribute_2__hSO(c_BasicWeblisketSession__uget_session(this.contents), jm_toString_0(c_BasicUserRoleData__sget_NAME()), l_aRole.contents))
+    ignore(jm_setAttribute_2__hSO__xString_BasicUserRole(c_BasicWeblisketSession__uget_session(this.contents), jm_toString_0(c_BasicUserRoleData__sget_NAME()), l_aRole.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -147,13 +147,13 @@ and c_BasicWeblisketSession__m_setAuthenticated_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicWeblisketSession__m_setAttempts_1__pO = (jp_this, jp_p_value) => {
+and c_BasicWeblisketSession__m_setAttempts_1__pO__xInteger = (jp_this, jp_p_value) => {
   let this = ref(jp_this)
   let p_value = ref(jp_p_value)
   let l_value = ref(0.0)
   try {
     l_value := p_value.contents
-    ignore(jm_setAttribute_2__hSO(c_BasicWeblisketSession__uget_session(this.contents), c_WeblisketSessionData__sget_ATTEMPTS(), l_value.contents))
+    ignore(jm_setAttribute_2__hSO__xString_Integer(c_BasicWeblisketSession__uget_session(this.contents), c_WeblisketSessionData__sget_ATTEMPTS(), l_value.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -183,7 +183,7 @@ and c_BasicWeblisketSession__m_setStoreName_1__pS = (jp_this, jp_p_value) => {
   let l_value = ref(0.0)
   try {
     l_value := p_value.contents
-    ignore(jm_setAttribute_2__hUS(c_BasicWeblisketSession__uget_session(this.contents), jgetf_NAME(c_StoreFrontData__s_getInstance_0()), l_value.contents))
+    ignore(jm_setAttribute_2__hSS(c_BasicWeblisketSession__uget_session(this.contents), jgetf_NAME(c_StoreFrontData__s_getInstance_0()), l_value.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -222,7 +222,7 @@ and c_BasicWeblisketSession__m_getTimeout_0 = (jp_this) => {
 }
 and c_BasicWeblisketSession__m_getStoreName_0 = (jp_this) => {
   let this = ref(jp_this)
-    jm_getAttribute_1__hU(c_BasicWeblisketSession__uget_session(this.contents), jgetf_NAME(c_StoreFrontData__s_getInstance_0()))
+    jm_getAttribute_1__hS(c_BasicWeblisketSession__uget_session(this.contents), jgetf_NAME(c_StoreFrontData__s_getInstance_0()))
 }
 and c_BasicWeblisketSession__m_setAuthenticated_1__pZ = (jp_this, jp_p_value) => {
   let this = ref(jp_this)

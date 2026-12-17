@@ -136,7 +136,7 @@ and c_RaceTrackData__new_7 = (jp_p_id, jp_p_cellWidth, jp_p_cellHeight, jp_p_min
   | JReturn(jrv) => jrv
   }
 }
-and c_RaceTrackData__m_setMapArray_1__pA = (jp_this, jp_p_mapArray) => {
+and c_RaceTrackData__m_setMapArray_1__pA__xintAA = (jp_this, jp_p_mapArray) => {
   let this = ref(jp_this)
   let p_mapArray = ref(jp_p_mapArray)
   let l_mapArray = ref(0.0)
@@ -148,7 +148,7 @@ and c_RaceTrackData__m_getMapArray_0 = (jp_this) => {
   let this = ref(jp_this)
     c_RaceTrackData__uget_mapArray(this.contents)
 }
-and c_RaceTrackData__m_setCellTypeIdToGeographicMapCellTypeArray_1__pA = (jp_this, jp_p_cellTypeIdToGeographicMapCellTypeArray) => {
+and c_RaceTrackData__m_setCellTypeIdToGeographicMapCellTypeArray_1__pA__xintA = (jp_this, jp_p_cellTypeIdToGeographicMapCellTypeArray) => {
   let this = ref(jp_this)
   let p_cellTypeIdToGeographicMapCellTypeArray = ref(jp_p_cellTypeIdToGeographicMapCellTypeArray)
   let l_cellTypeIdToGeographicMapCellTypeArray = ref(0.0)
@@ -188,7 +188,7 @@ and c_RaceTrackData__m_getOverPassGeographicMapCellPositionArray_0 = (jp_this) =
   let this = ref(jp_this)
     c_RaceTrackData__uget_overPassGeographicMapCellPositionArray(this.contents)
 }
-and c_RaceTrackData__m_setOverPassGeographicMapCellPositionArray_1__pA = (jp_this, jp_p_overPassGeographicMapCellPositionArray) => {
+and c_RaceTrackData__m_setOverPassGeographicMapCellPositionArray_1__pA__xCellPositionA = (jp_this, jp_p_overPassGeographicMapCellPositionArray) => {
   let this = ref(jp_this)
   let p_overPassGeographicMapCellPositionArray = ref(jp_p_overPassGeographicMapCellPositionArray)
   let l_overPassGeographicMapCellPositionArray = ref(0.0)
@@ -200,7 +200,7 @@ and c_RaceTrackData__m_getTileSetImage_0 = (jp_this) => {
   let this = ref(jp_this)
     c_RaceTrackData__uget_tileSetImage(this.contents)
 }
-and c_RaceTrackData__m_setTileSetImage_1__pO = (jp_this, jp_p_tileSetImage) => {
+and c_RaceTrackData__m_setTileSetImage_1__pO__xImage = (jp_this, jp_p_tileSetImage) => {
   let this = ref(jp_this)
   let p_tileSetImage = ref(jp_p_tileSetImage)
   let l_tileSetImage = ref(0.0)
@@ -212,7 +212,7 @@ and c_RaceTrackData__m_getMiniTileSetImage_0 = (jp_this) => {
   let this = ref(jp_this)
     c_RaceTrackData__uget_miniTileSetImage(this.contents)
 }
-and c_RaceTrackData__m_setMiniTileSetImage_1__pO = (jp_this, jp_p_miniTileSetImage) => {
+and c_RaceTrackData__m_setMiniTileSetImage_1__pO__xImage = (jp_this, jp_p_miniTileSetImage) => {
   let this = ref(jp_this)
   let p_miniTileSetImage = ref(jp_p_miniTileSetImage)
   let l_miniTileSetImage = ref(0.0)
@@ -244,7 +244,7 @@ and c_RaceTrackData__m_setMiniCellHeight_1__pI = (jp_this, jp_p_miniCellHeight) 
     ignore(c_RaceTrackData__uset_miniCellHeight(this.contents, l_miniCellHeight.contents))
     0.0
 }
-and c_RaceTrackData__m_setId_1__pO = (jp_this, jp_p_id) => {
+and c_RaceTrackData__m_setId_1__pO__xInteger = (jp_this, jp_p_id) => {
   let this = ref(jp_this)
   let p_id = ref(jp_p_id)
   let l_id = ref(0.0)

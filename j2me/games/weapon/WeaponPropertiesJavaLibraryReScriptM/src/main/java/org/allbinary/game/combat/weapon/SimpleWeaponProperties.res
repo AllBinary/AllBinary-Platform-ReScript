@@ -56,7 +56,7 @@ and c_SimpleWeaponProperties__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_SimpleWeaponProperties__m_set_1__pO = (jp_this, jp_p_simpleWeaponProperties) => {
+and c_SimpleWeaponProperties__m_set_1__pO__xSimpleWeaponProperties = (jp_this, jp_p_simpleWeaponProperties) => {
   let this = ref(jp_this)
   let p_simpleWeaponProperties = ref(jp_p_simpleWeaponProperties)
   let l_simpleWeaponProperties = ref(0.0)

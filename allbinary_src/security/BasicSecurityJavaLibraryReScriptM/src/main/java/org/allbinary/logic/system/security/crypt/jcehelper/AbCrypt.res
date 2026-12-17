@@ -93,11 +93,11 @@ and c_AbCrypt__m_init_1__pS = (jp_this, jp_p_keyAsString) => {
     }
     try {
       while true {
-          ignore(c_Security__s_addProvider_1__hO(c_BouncyCastleProvider__new_0()))
+          ignore(c_Security__s_addProvider_1__hO__xBouncyCastleProvider(c_BouncyCastleProvider__new_0()))
           try {
             while !((jexc.contents != 0.0)) {
                 throw(JBreak)
-              ignore(c_Security__s_addProvider_1__hO(c_BouncyCastleProvider__new_0()))
+              ignore(c_Security__s_addProvider_1__hO__xBouncyCastleProvider(c_BouncyCastleProvider__new_0()))
             }
           } catch {
           | JBreak => ()
@@ -117,7 +117,7 @@ and c_AbCrypt__m_init_1__pS = (jp_this, jp_p_keyAsString) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_keySpec := jm_getInstance_2__hSA(c_KeySpecFactory__s_getInstance_0(), c_AbCrypt__uget_algorithm(this.contents), l_key.contents)
+          l_keySpec := jm_getInstance_2__hSA__xString_byteA(c_KeySpecFactory__s_getInstance_0(), c_AbCrypt__uget_algorithm(this.contents), l_key.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -125,7 +125,7 @@ and c_AbCrypt__m_init_1__pS = (jp_this, jp_p_keyAsString) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_secretKey := jm_generateSecret_1__hO(l_keyFactory.contents, l_keySpec.contents)
+          l_secretKey := jm_generateSecret_1__hO__xKeySpec(l_keyFactory.contents, l_keySpec.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -158,7 +158,7 @@ and c_AbCrypt__m_init_1__pS = (jp_this, jp_p_keyAsString) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AbCrypt__m_encrypt_1__pA = (jp_this, jp_p_array) => {
+and c_AbCrypt__m_encrypt_1__pA__xbyteA = (jp_this, jp_p_array) => {
   let this = ref(jp_this)
   let p_array = ref(jp_p_array)
   let l_array = ref(0.0)
@@ -167,7 +167,7 @@ and c_AbCrypt__m_encrypt_1__pA = (jp_this, jp_p_array) => {
     l_array := p_array.contents
     try {
       while true {
-          throw(JReturn(jm_encrypt_1__hA(c_AbCrypt__uget_secretComposite(this.contents), l_array.contents)))
+          throw(JReturn(jm_encrypt_1__hA__xbyteA(c_AbCrypt__uget_secretComposite(this.contents), l_array.contents)))
           throw(JBreak)
       }
     } catch {
@@ -191,7 +191,7 @@ and c_AbCrypt__m_encrypt_1__pA = (jp_this, jp_p_array) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AbCrypt__m_decrypt_1__pA = (jp_this, jp_p_array) => {
+and c_AbCrypt__m_decrypt_1__pA__xbyteA = (jp_this, jp_p_array) => {
   let this = ref(jp_this)
   let p_array = ref(jp_p_array)
   let l_array = ref(0.0)
@@ -200,7 +200,7 @@ and c_AbCrypt__m_decrypt_1__pA = (jp_this, jp_p_array) => {
     l_array := p_array.contents
     try {
       while true {
-          throw(JReturn(jm_decrypt_1__hA(c_AbCrypt__uget_secretComposite(this.contents), l_array.contents)))
+          throw(JReturn(jm_decrypt_1__hA__xbyteA(c_AbCrypt__uget_secretComposite(this.contents), l_array.contents)))
           throw(JBreak)
       }
     } catch {

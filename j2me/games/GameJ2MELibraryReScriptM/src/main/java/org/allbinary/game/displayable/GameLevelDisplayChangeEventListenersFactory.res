@@ -80,17 +80,17 @@ and c_GameLevelDisplayChangeEventListenersFactory__s_getInstance_0 = () => {
     ignore(c_GameLevelDisplayChangeEventListenersFactory__clinit())
     c_GameLevelDisplayChangeEventListenersFactory__sget_instance()
 }
-and c_GameLevelDisplayChangeEventListenersFactory__m_add_1__pO = (jp_this, jp_p_displayChangeEventListener) => {
+and c_GameLevelDisplayChangeEventListenersFactory__m_add_1__pO__xDisplayChangeEventListener = (jp_this, jp_p_displayChangeEventListener) => {
   let this = ref(jp_this)
   let p_displayChangeEventListener = ref(jp_p_displayChangeEventListener)
   let l_displayChangeEventListener = ref(0.0)
   try {
     l_displayChangeEventListener := p_displayChangeEventListener.contents
-    ignore(jm_add_1__hO(c_GameLevelDisplayChangeEventListenersFactory__uget_list(this.contents), l_displayChangeEventListener.contents))
+    ignore(jm_add_1__hO__xDisplayChangeEventListener(c_GameLevelDisplayChangeEventListenersFactory__uget_list(this.contents), l_displayChangeEventListener.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addListenerInterface_1__hO(c_DisplayChangeEventHandler__s_getInstance_0(), l_displayChangeEventListener.contents))
+    ignore(jm_addListenerInterface_1__hO__xDisplayChangeEventListener(c_DisplayChangeEventHandler__s_getInstance_0(), l_displayChangeEventListener.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -120,7 +120,7 @@ and c_GameLevelDisplayChangeEventListenersFactory__m_clear_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_removeListener_1__hO(l_displayChangeEventHandler.contents, l_displayChangeEventListener.contents))
+          ignore(jm_removeListener_1__hO__xDisplayChangeEventListener(l_displayChangeEventHandler.contents, l_displayChangeEventListener.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

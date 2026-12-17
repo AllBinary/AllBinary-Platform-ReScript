@@ -166,7 +166,7 @@ and c_GenericStoreTransformInfoObjectConfig__new_4 = (jp_p_abeClientInformation,
   | JReturn(jrv) => jrv
   }
 }
-and c_GenericStoreTransformInfoObjectConfig__m_generate_1__pO = (jp_this, jp_p_objectConfigDocument) => {
+and c_GenericStoreTransformInfoObjectConfig__m_generate_1__pO__xDocument = (jp_this, jp_p_objectConfigDocument) => {
   let this = ref(jp_this)
   let p_objectConfigDocument = ref(jp_p_objectConfigDocument)
   let l_objectConfigDocument = ref(0.0)
@@ -205,20 +205,20 @@ and c_GenericStoreTransformInfoObjectConfig__m_generate_1__pO = (jp_this, jp_p_o
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_objectConfigDocumentString := c_XmlDocumentHelper__s_toString_1__hO(l_objectConfigDocument.contents)
+    l_objectConfigDocumentString := c_XmlDocumentHelper__s_toString_1__hO__xDocument(l_objectConfigDocument.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_replaceHashMap := jm_createReplaceHashMap_2__hOS(this.contents, l_transformInfoHttpStoreInterface.contents, l_objectConfigDocumentString.contents)
+    l_replaceHashMap := jm_createReplaceHashMap_2__hOS__xTransformInfoHttp_String(this.contents, l_transformInfoHttpStoreInterface.contents, l_objectConfigDocumentString.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    jm_generate_2__hSO(this.contents, l_objectConfigDocumentString.contents, l_replaceHashMap.contents)
+    jm_generate_2__hSO__xString_HashMap(this.contents, l_objectConfigDocumentString.contents, l_replaceHashMap.contents)
   } catch {
   | JReturn(jrv) => jrv
   }
 }
-and c_GenericStoreTransformInfoObjectConfig__m_createReplaceHashMap_2__pOS = (jp_this, jp_p_transformInfoHttpStoreInterface, jp_p_objectConfigDocumentString) => {
+and c_GenericStoreTransformInfoObjectConfig__m_createReplaceHashMap_2__pOS__xTransformInfoHttp_String = (jp_this, jp_p_transformInfoHttpStoreInterface, jp_p_objectConfigDocumentString) => {
   let this = ref(jp_this)
   let p_transformInfoHttpStoreInterface = ref(jp_p_transformInfoHttpStoreInterface)
   let p_objectConfigDocumentString = ref(jp_p_objectConfigDocumentString)
@@ -235,7 +235,7 @@ and c_GenericStoreTransformInfoObjectConfig__m_createReplaceHashMap_2__pOS = (jp
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_hashMap := jm_createHashMap_2__hOS(this.contents, l_transformInfoHttpStoreInterface.contents, l_objectConfigDocumentString.contents)
+    l_hashMap := jm_createHashMap_2__hOS__xTransformInfoHttp_String(this.contents, l_transformInfoHttpStoreInterface.contents, l_objectConfigDocumentString.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -260,7 +260,7 @@ and c_GenericStoreTransformInfoObjectConfig__m_createReplaceHashMap_2__pOS = (jp
   | JReturn(jrv) => jrv
   }
 }
-and c_GenericStoreTransformInfoObjectConfig__m_createHashMap_2__pOS = (jp_this, jp_p_transformInfoHttpStoreInterface, jp_p_objectConfigDocumentString) => {
+and c_GenericStoreTransformInfoObjectConfig__m_createHashMap_2__pOS__xTransformInfoHttp_String = (jp_this, jp_p_transformInfoHttpStoreInterface, jp_p_objectConfigDocumentString) => {
   let this = ref(jp_this)
   let p_transformInfoHttpStoreInterface = ref(jp_p_transformInfoHttpStoreInterface)
   let p_objectConfigDocumentString = ref(jp_p_objectConfigDocumentString)
@@ -289,7 +289,7 @@ and c_GenericStoreTransformInfoObjectConfig__m_createHashMap_2__pOS = (jp_this, 
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_templateNameOverride := jm_getNonNull_1__hO(c_StringUtil__s_getInstance_0(), jm_get_1__hS(l_propertiesHashMap.contents, jgetf_PARTIAL(c_TransformInfoData__s_getInstance_0())))
+    l_templateNameOverride := jm_getNonNull_1__hO__xString(c_StringUtil__s_getInstance_0(), jm_get_1__hS(l_propertiesHashMap.contents, jgetf_PARTIAL(c_TransformInfoData__s_getInstance_0())))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -342,7 +342,7 @@ and c_GenericStoreTransformInfoObjectConfig__m_createHashMap_2__pOS = (jp_this, 
   | JReturn(jrv) => jrv
   }
 }
-and c_GenericStoreTransformInfoObjectConfig__m_generate_2__pSO = (jp_this, jp_p_objectConfigDocumentString, jp_p_hashMap) => {
+and c_GenericStoreTransformInfoObjectConfig__m_generate_2__pSO__xString_HashMap = (jp_this, jp_p_objectConfigDocumentString, jp_p_hashMap) => {
   let this = ref(jp_this)
   let p_objectConfigDocumentString = ref(jp_p_objectConfigDocumentString)
   let p_hashMap = ref(jp_p_hashMap)
@@ -362,7 +362,7 @@ and c_GenericStoreTransformInfoObjectConfig__m_generate_2__pSO = (jp_this, jp_p_
       throw(JReturn(0.0))
     }
     if (jm_contains_1__hU(c_LogConfigTypes__sget_LOGGING(), jgetf_VIEW(c_LogConfigTypeFactory__s_getInstance_0())) != 0.0) {
-      ignore(jm_putF_3__hSOS(c_GenericStoreTransformInfoObjectConfig__uget_logUtil(this.contents), jr_concat(jr_str(jr_lit("jls_4f4b33a74005914e")), c_XmlDocumentHelper__s_toString_1__hO(l_newObjectConfigDocument.contents)), this.contents, jr_str(jr_lit("jls_9589b49b5825ffb9"))))
+      ignore(jm_putF_3__hSOS(c_GenericStoreTransformInfoObjectConfig__uget_logUtil(this.contents), jr_concat(jr_str(jr_lit("jls_4f4b33a74005914e")), c_XmlDocumentHelper__s_toString_1__hO__xDocument(l_newObjectConfigDocument.contents)), this.contents, jr_str(jr_lit("jls_9589b49b5825ffb9"))))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }

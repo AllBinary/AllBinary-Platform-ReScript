@@ -71,7 +71,7 @@ and c_AnimationFrameToImageUtil__s_getInstance_0 = () => {
     ignore(c_AnimationFrameToImageUtil__clinit())
     c_AnimationFrameToImageUtil__sget_instance()
 }
-and c_AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO = (jp_this, jp_p_width, jp_p_height, jp_p_animationInterface) => {
+and c_AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO__xint_int_Animation = (jp_this, jp_p_width, jp_p_height, jp_p_animationInterface) => {
   let this = ref(jp_this)
   let p_width = ref(jp_p_width)
   let p_height = ref(jp_p_height)
@@ -101,7 +101,7 @@ and c_AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO = (jp_this, jp_p
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_paintXY_3__hOII(l_animationInterface.contents, l_graphics.contents, 0.0, 0.0))
+    ignore(jm_paintXY_3__hOII__xGraphics_int_int(l_animationInterface.contents, l_graphics.contents, 0.0, 0.0))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -114,7 +114,7 @@ and c_AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO = (jp_this, jp_p
   | JReturn(jrv) => jrv
   }
 }
-and c_AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO = (jp_this, jp_p_width, jp_p_height, jp_p_animationInterface) => {
+and c_AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO__xint_int_Animation = (jp_this, jp_p_width, jp_p_height, jp_p_animationInterface) => {
   let this = ref(jp_this)
   let p_width = ref(jp_p_width)
   let p_height = ref(jp_p_height)
@@ -136,7 +136,7 @@ and c_AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO = (jp_this, jp_p_width,
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_paintXY_3__hOII(l_animationInterface.contents, l_graphics.contents, 0.0, 0.0))
+    ignore(jm_paintXY_3__hOII__xGraphics_int_int(l_animationInterface.contents, l_graphics.contents, 0.0, 0.0))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

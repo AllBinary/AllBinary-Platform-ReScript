@@ -80,7 +80,7 @@ and c_PaymentEntity__m_getLastId_1__pS = (jp_this, jp_p_userName) => {
     l_userName := p_userName.contents
     c_AbSqlBean__m_getLargestIntegerInColumnWhere_3__hSSS(this.contents, c_PaymentData__sget_ID(), c_UserData__sget_USERNAME(), l_userName.contents)
 }
-and c_PaymentEntity__m_setDefault_2__pSO = (jp_this, jp_p_userName, jp_p_index) => {
+and c_PaymentEntity__m_setDefault_2__pSO__xString_Integer = (jp_this, jp_p_userName, jp_p_index) => {
   let this = ref(jp_this)
   let p_userName = ref(jp_p_userName)
   let p_index = ref(jp_p_index)
@@ -117,7 +117,7 @@ and c_PaymentEntity__m_setDefault_2__pSO = (jp_this, jp_p_userName, jp_p_index) 
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(c_AbSqlBean__m_updateWhere_2__hOO(this.contents, l_whereKeyAndValue.contents, l_updateKeyAndValue.contents))
+            ignore(c_AbSqlBean__m_updateWhere_2__hOO__xHashMap_HashMap(this.contents, l_whereKeyAndValue.contents, l_updateKeyAndValue.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -130,7 +130,7 @@ and c_PaymentEntity__m_setDefault_2__pSO = (jp_this, jp_p_userName, jp_p_index) 
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(c_AbSqlBean__m_updateWhere_2__hOO(this.contents, l_whereKeyAndValue.contents, l_updateKeyAndValue.contents))
+          ignore(c_AbSqlBean__m_updateWhere_2__hOO__xHashMap_HashMap(this.contents, l_whereKeyAndValue.contents, l_updateKeyAndValue.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -173,7 +173,7 @@ and c_PaymentEntity__m_get_1__pS = (jp_this, jp_p_userName) => {
   let l_paymentList = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N76910 = ref(0.0)
+  let jfirst_N77012 = ref(0.0)
   let l_paymentHashMap = ref(0.0)
   let l_payment = ref(0.0)
   let l_e = ref(0.0)
@@ -190,7 +190,7 @@ and c_PaymentEntity__m_get_1__pS = (jp_this, jp_p_userName) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_paymentList := c_AbSqlBean__m_getRows_1__hO(this.contents, l_keyAndValue.contents)
+          l_paymentList := c_AbSqlBean__m_getRows_1__hO__xHashMap(this.contents, l_keyAndValue.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -199,11 +199,11 @@ and c_PaymentEntity__m_get_1__pS = (jp_this, jp_p_userName) => {
             throw(JBreak)
           }
           l_index := 0.0
-          jfirst_N76910 := 1.0
-          if !((jfirst_N76910.contents != 0.0)) {
+          jfirst_N77012 := 1.0
+          if !((jfirst_N77012.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N76910 := 0.0
+          jfirst_N77012 := 0.0
           try {
             while !(!((l_index.contents < l_size.contents))) {
                 l_paymentHashMap := jm_get_1__hI(l_paymentList.contents, l_index.contents)
@@ -215,15 +215,15 @@ and c_PaymentEntity__m_get_1__pS = (jp_this, jp_p_userName) => {
                   throw(JBreak)
                 }
                 if (l_payment.contents != 0.0) {
-                  ignore(jm_add_1__hO(l_paymentVector.contents, l_payment.contents))
+                  ignore(jm_add_1__hO__xPayment(l_paymentVector.contents, l_payment.contents))
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
                 }
-              if !((jfirst_N76910.contents != 0.0)) {
+              if !((jfirst_N77012.contents != 0.0)) {
                 l_index := ji((l_index.contents +. 1.0))
               }
-              jfirst_N76910 := 0.0
+              jfirst_N77012 := 0.0
             }
           } catch {
           | JBreak => ()
@@ -283,7 +283,7 @@ and c_PaymentEntity__m_getDefault_1__pS = (jp_this, jp_p_userName) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_paymentHashMap := c_AbSqlBean__m_getRow_1__hO(this.contents, l_updateKeyAndValue.contents)
+          l_paymentHashMap := c_AbSqlBean__m_getRow_1__hO__xHashMap(this.contents, l_updateKeyAndValue.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -328,7 +328,7 @@ and c_PaymentEntity__m_getDefault_1__pS = (jp_this, jp_p_userName) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_PaymentEntity__m_remove_2__pSO = (jp_this, jp_p_userName, jp_p_index) => {
+and c_PaymentEntity__m_remove_2__pSO__xString_Integer = (jp_this, jp_p_userName, jp_p_index) => {
   let this = ref(jp_this)
   let p_userName = ref(jp_p_userName)
   let p_index = ref(jp_p_index)
@@ -346,11 +346,11 @@ and c_PaymentEntity__m_remove_2__pSO = (jp_this, jp_p_userName, jp_p_index) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_put_2__hSO(l_whereHashMap.contents, c_PaymentData__sget_ID(), jm_toString_0(l_index.contents)))
+          ignore(jm_put_2__hSO__xString_String(l_whereHashMap.contents, c_PaymentData__sget_ID(), jm_toString_0(l_index.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(c_AbSqlBean__m_deleteWhere_1__hO(this.contents, l_whereHashMap.contents))
+          ignore(c_AbSqlBean__m_deleteWhere_1__hO__xHashMap(this.contents, l_whereHashMap.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -384,7 +384,7 @@ and c_PaymentEntity__m_remove_2__pSO = (jp_this, jp_p_userName, jp_p_index) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_PaymentEntity__m_add_2__pSO = (jp_this, jp_p_userName, jp_p_paymentInterface) => {
+and c_PaymentEntity__m_add_2__pSO__xString_PaymentInterface = (jp_this, jp_p_userName, jp_p_paymentInterface) => {
   let this = ref(jp_this)
   let p_userName = ref(jp_p_userName)
   let p_paymentInterface = ref(jp_p_paymentInterface)
@@ -449,7 +449,7 @@ and c_PaymentEntity__m_add_2__pSO = (jp_this, jp_p_userName, jp_p_paymentInterfa
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(c_AbSqlBean__m_insert_1__hO(this.contents, l_vector.contents))
+          ignore(c_AbSqlBean__m_insert_1__hO__xBasicArrayList(this.contents, l_vector.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -513,13 +513,13 @@ and c_PaymentEntity__m_drop_0 = (jp_this) => {
   let this = ref(jp_this)
     c_AbSqlBean__m_dropTable_0(this.contents)
 }
-and c_PaymentEntity__m_insert_1__pO = (jp_this, jp_p_values) => {
+and c_PaymentEntity__m_insert_1__pO__xBasicArrayList = (jp_this, jp_p_values) => {
   let this = ref(jp_this)
   let p_values = ref(jp_p_values)
   let l_values = ref(0.0)
   try {
     l_values := p_values.contents
-    ignore(c_AbSqlBean__m_insert_1__hO(this.contents, l_values.contents))
+    ignore(c_AbSqlBean__m_insert_1__hO__xBasicArrayList(this.contents, l_values.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

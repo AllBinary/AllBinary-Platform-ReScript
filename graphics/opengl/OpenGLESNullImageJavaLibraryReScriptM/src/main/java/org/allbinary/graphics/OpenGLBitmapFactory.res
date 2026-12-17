@@ -66,7 +66,7 @@ and c_OpenGLBitmapFactory__s_getInstance_0 = () => {
     ignore(c_OpenGLBitmapFactory__clinit())
     c_OpenGLBitmapFactory__sget_instance()
 }
-and c_OpenGLBitmapFactory__m_createBitmap_3__pIIO = (jp_this, jp_p_width, jp_p_height, jp_p_config) => {
+and c_OpenGLBitmapFactory__m_createBitmap_3__pIIO__xint_int_OpenGLBitmapConfig = (jp_this, jp_p_width, jp_p_height, jp_p_config) => {
   let this = ref(jp_this)
   let p_width = ref(jp_p_width)
   let p_height = ref(jp_p_height)
@@ -79,14 +79,14 @@ and c_OpenGLBitmapFactory__m_createBitmap_3__pIIO = (jp_this, jp_p_width, jp_p_h
     l_config := p_config.contents
     c_OpenGLBitmap__new_1(jgetf_NULL_OBJECT(c_NullUtil__s_getInstance_0()))
 }
-and c_OpenGLBitmapFactory__m_decodeStream_1__pO = (jp_this, jp_p_inputStream) => {
+and c_OpenGLBitmapFactory__m_decodeStream_1__pO__xInputStream = (jp_this, jp_p_inputStream) => {
   let this = ref(jp_this)
   let p_inputStream = ref(jp_p_inputStream)
   let l_inputStream = ref(0.0)
     l_inputStream := p_inputStream.contents
     c_OpenGLBitmap__new_1(jgetf_NULL_OBJECT(c_NullUtil__s_getInstance_0()))
 }
-and c_OpenGLBitmapFactory__m_createBitmap_1__pO = (jp_this, jp_p_image) => {
+and c_OpenGLBitmapFactory__m_createBitmap_1__pO__xImage = (jp_this, jp_p_image) => {
   let this = ref(jp_this)
   let p_image = ref(jp_p_image)
   let l_image = ref(0.0)

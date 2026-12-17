@@ -41,11 +41,11 @@ and c_MotionRectangle__init_1 = (jp_this, jp_p_rectangle) => {
       throw(JReturn(0.0))
     }
     ignore(c_MotionRectangle__initFields(this.contents))
-    ignore(jm_setRectangle_1__hO(this.contents, l_rectangle.contents))
+    ignore(jm_setRectangle_1__hO__xRectangle(this.contents, l_rectangle.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setPixelDeltaVector_1__hO(this.contents, c_BasicArrayListD__new_0()))
+    ignore(jm_setPixelDeltaVector_1__hO__xBasicArrayListD(this.contents, c_BasicArrayListD__new_0()))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -73,7 +73,7 @@ and c_MotionRectangle__m_getRectangle_0 = (jp_this) => {
   let this = ref(jp_this)
     c_MotionRectangle__uget_rectangle(this.contents)
 }
-and c_MotionRectangle__m_setRectangle_1__pO = (jp_this, jp_p_rectangle) => {
+and c_MotionRectangle__m_setRectangle_1__pO__xRectangle = (jp_this, jp_p_rectangle) => {
   let this = ref(jp_this)
   let p_rectangle = ref(jp_p_rectangle)
   let l_rectangle = ref(0.0)
@@ -85,7 +85,7 @@ and c_MotionRectangle__m_getPixelDeltaVector_0 = (jp_this) => {
   let this = ref(jp_this)
     c_MotionRectangle__uget_pixelDeltaVector(this.contents)
 }
-and c_MotionRectangle__m_setPixelDeltaVector_1__pO = (jp_this, jp_p_pixelDeltaVector) => {
+and c_MotionRectangle__m_setPixelDeltaVector_1__pO__xBasicArrayList = (jp_this, jp_p_pixelDeltaVector) => {
   let this = ref(jp_this)
   let p_pixelDeltaVector = ref(jp_p_pixelDeltaVector)
   let l_pixelDeltaVector = ref(0.0)
@@ -101,7 +101,7 @@ and c_MotionRectangle__m_clone_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setPixelDeltaVector_1__hO(l_motionRectangle.contents, jm_clone_0(jm_getPixelDeltaVector_0(this.contents))))
+    ignore(jm_setPixelDeltaVector_1__hO__xBasicArrayList(l_motionRectangle.contents, jm_clone_0(jm_getPixelDeltaVector_0(this.contents))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

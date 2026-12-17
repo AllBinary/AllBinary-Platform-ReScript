@@ -76,7 +76,7 @@ and c_BaseChangedGameFeatureListener__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BaseChangedGameFeatureListener__m_onEvent_1__pO = (jp_this, jp_p_eventObject) => {
+and c_BaseChangedGameFeatureListener__m_onEvent_1__pO__xAllBinaryEventObject = (jp_this, jp_p_eventObject) => {
   let this = ref(jp_this)
   let p_eventObject = ref(jp_p_eventObject)
   let l_eventObject = ref(0.0)
@@ -91,7 +91,7 @@ and c_BaseChangedGameFeatureListener__m_onEvent_1__pO = (jp_this, jp_p_eventObje
   | JReturn(jrv) => jrv
   }
 }
-and c_BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO = (jp_this, jp_p_gameFeatureEvent) => {
+and c_BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO__xGameFeatureEvent = (jp_this, jp_p_gameFeatureEvent) => {
   let this = ref(jp_this)
   let p_gameFeatureEvent = ref(jp_p_gameFeatureEvent)
   let l_gameFeatureEvent = ref(0.0)
@@ -114,13 +114,13 @@ and c_BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO = (jp_this, jp
   | JReturn(jrv) => jrv
   }
 }
-and c_BaseChangedGameFeatureListener__m_add_1__pO = (jp_this, jp_p_gameFeature) => {
+and c_BaseChangedGameFeatureListener__m_add_1__pO__xFeature = (jp_this, jp_p_gameFeature) => {
   let this = ref(jp_this)
   let p_gameFeature = ref(jp_p_gameFeature)
   let l_gameFeature = ref(0.0)
   try {
     l_gameFeature := p_gameFeature.contents
-    ignore(jm_add_1__hO(c_BaseChangedGameFeatureListener__uget_list(this.contents), l_gameFeature.contents))
+    ignore(jm_add_1__hO__xFeature(c_BaseChangedGameFeatureListener__uget_list(this.contents), l_gameFeature.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -129,13 +129,13 @@ and c_BaseChangedGameFeatureListener__m_add_1__pO = (jp_this, jp_p_gameFeature) 
   | JReturn(jrv) => jrv
   }
 }
-and c_BaseChangedGameFeatureListener__m_remove_1__pO = (jp_this, jp_p_gameFeature) => {
+and c_BaseChangedGameFeatureListener__m_remove_1__pO__xFeature = (jp_this, jp_p_gameFeature) => {
   let this = ref(jp_this)
   let p_gameFeature = ref(jp_p_gameFeature)
   let l_gameFeature = ref(0.0)
   try {
     l_gameFeature := p_gameFeature.contents
-    ignore(jm_remove_1__hO(c_BaseChangedGameFeatureListener__uget_list(this.contents), l_gameFeature.contents))
+    ignore(jm_remove_1__hO__xFeature(c_BaseChangedGameFeatureListener__uget_list(this.contents), l_gameFeature.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -162,7 +162,7 @@ and c_BaseChangedGameFeatureListener__m_setChanged_1__pZ = (jp_this, jp_p_initia
   | JReturn(jrv) => jrv
   }
 }
-and c_BaseChangedGameFeatureListener__m_isChangedFeature_1__pO = (jp_this, jp_p_gameFeature) => {
+and c_BaseChangedGameFeatureListener__m_isChangedFeature_1__pO__xFeature = (jp_this, jp_p_gameFeature) => {
   let this = ref(jp_this)
   let p_gameFeature = ref(jp_p_gameFeature)
   let l_gameFeature = ref(0.0)
@@ -170,7 +170,7 @@ and c_BaseChangedGameFeatureListener__m_isChangedFeature_1__pO = (jp_this, jp_p_
   let l_stringBuffer = ref(0.0)
   try {
     l_gameFeature := p_gameFeature.contents
-    l_isChanged := jm_contains_1__hO(c_BaseChangedGameFeatureListener__uget_list(this.contents), l_gameFeature.contents)
+    l_isChanged := jm_contains_1__hO__xFeature(c_BaseChangedGameFeatureListener__uget_list(this.contents), l_gameFeature.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -182,7 +182,7 @@ and c_BaseChangedGameFeatureListener__m_isChangedFeature_1__pO = (jp_this, jp_p_
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_append_1__hS(l_stringBuffer.contents, jm_toString_1__hO(c_StringUtil__s_getInstance_0(), l_gameFeature.contents)))
+    ignore(jm_append_1__hS(l_stringBuffer.contents, jm_toString_1__hO__xFeature(c_StringUtil__s_getInstance_0(), l_gameFeature.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -190,7 +190,7 @@ and c_BaseChangedGameFeatureListener__m_isChangedFeature_1__pO = (jp_this, jp_p_
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendboolean_1__hZ(l_stringBuffer.contents, jm_isFeature_1__hO(c_Features__s_getInstance_0(), l_gameFeature.contents)))
+    ignore(jm_appendboolean_1__hZ(l_stringBuffer.contents, jm_isFeature_1__hO__xFeature(c_Features__s_getInstance_0(), l_gameFeature.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

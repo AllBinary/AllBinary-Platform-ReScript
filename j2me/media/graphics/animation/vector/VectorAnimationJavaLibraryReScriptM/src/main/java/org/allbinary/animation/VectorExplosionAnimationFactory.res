@@ -57,7 +57,7 @@ and c_VectorExplosionAnimationFactory__init_2 = (jp_this, jp_p_basicColor, jp_p_
     }
     ignore(c_VectorExplosionAnimationFactory__initFields(this.contents))
     ignore(c_VectorExplosionAnimationFactory__uset_animationBehaviorFactory(this.contents, l_animationBehaviorFactory.contents))
-    ignore(jm_setBasicColorP_1__hO(this.contents, l_basicColor.contents))
+    ignore(jm_setBasicColorP_1__hO__xBasicColor(this.contents, l_basicColor.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -82,7 +82,7 @@ and c_VectorExplosionAnimationFactory__new_2 = (jp_p_basicColor, jp_p_animationB
   | JReturn(jrv) => jrv
   }
 }
-and c_VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO = (jp_this, jp_p_animationInterface) => {
+and c_VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation = (jp_this, jp_p_animationInterface) => {
   let this = ref(jp_this)
   let p_animationInterface = ref(jp_p_animationInterface)
   let l_animationInterface = ref(0.0)
@@ -110,7 +110,7 @@ and c_VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO = (jp_this, 
   | JReturn(jrv) => jrv
   }
 }
-and c_VectorExplosionAnimationFactory__m_setBasicColorP_1__pO = (jp_this, jp_p_basicColor) => {
+and c_VectorExplosionAnimationFactory__m_setBasicColorP_1__pO__xBasicColor = (jp_this, jp_p_basicColor) => {
   let this = ref(jp_this)
   let p_basicColor = ref(jp_p_basicColor)
   let l_basicColor = ref(0.0)

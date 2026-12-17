@@ -79,7 +79,7 @@ and c_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_init_1__pI
   | JReturn(jrv) => jrv
   }
 }
-and c_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI = (jp_this, jp_p_imageCache, jp_p_level) => {
+and c_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int = (jp_this, jp_p_imageCache, jp_p_level) => {
   let this = ref(jp_this)
   let p_imageCache = ref(jp_p_imageCache)
   let p_level = ref(jp_p_level)
@@ -224,7 +224,7 @@ and c_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageC
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_waitForImage_2__hOS(l_imageCompleteUtil.contents, l_touchButtonBlankResourceImage.contents, jgetf_RESOURCE(l_touchButtonBlankResource.contents)))
+      ignore(jm_waitForImage_2__hOS__xImage_String(l_imageCompleteUtil.contents, l_touchButtonBlankResourceImage.contents, jgetf_RESOURCE(l_touchButtonBlankResource.contents)))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -232,7 +232,7 @@ and c_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageC
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_add_2__hSO(this.contents, jgetf_HINT(l_touchButtonBlankResource.contents), l_nullAnimationFactory.contents))
+      ignore(jm_add_2__hSO__xString_NullAnimationFactory(this.contents, jgetf_HINT(l_touchButtonBlankResource.contents), l_nullAnimationFactory.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -240,7 +240,7 @@ and c_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageC
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_waitForImage_2__hOS(l_imageCompleteUtil.contents, l_touchButtonGenericActionResourceImage.contents, jgetf_RESOURCE(l_touchButtonGenericActionResource.contents)))
+      ignore(jm_waitForImage_2__hOS__xImage_String(l_imageCompleteUtil.contents, l_touchButtonGenericActionResourceImage.contents, jgetf_RESOURCE(l_touchButtonGenericActionResource.contents)))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -248,7 +248,7 @@ and c_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageC
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_add_2__hSO(this.contents, jgetf_HINT(l_touchButtonGenericActionResource.contents), l_nullAnimationFactory.contents))
+      ignore(jm_add_2__hSO__xString_NullAnimationFactory(this.contents, jgetf_HINT(l_touchButtonGenericActionResource.contents), l_nullAnimationFactory.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -256,7 +256,7 @@ and c_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageC
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_waitForImage_2__hOS(l_imageCompleteUtil.contents, l_touchButtonStartResourceImage.contents, jgetf_RESOURCE(l_touchButtonStartResource.contents)))
+      ignore(jm_waitForImage_2__hOS__xImage_String(l_imageCompleteUtil.contents, l_touchButtonStartResourceImage.contents, jgetf_RESOURCE(l_touchButtonStartResource.contents)))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -268,7 +268,7 @@ and c_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageC
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_waitForImage_2__hOS(l_imageCompleteUtil.contents, l_touchButtonUpResourceImage.contents, jgetf_RESOURCE(l_touchButtonUpResource.contents)))
+      ignore(jm_waitForImage_2__hOS__xImage_String(l_imageCompleteUtil.contents, l_touchButtonUpResourceImage.contents, jgetf_RESOURCE(l_touchButtonUpResource.contents)))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -276,7 +276,7 @@ and c_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageC
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_add_2__hSO(this.contents, jgetf_HINT(l_touchButtonUpResource.contents), l_nullAnimationFactory.contents))
+      ignore(jm_add_2__hSO__xString_NullAnimationFactory(this.contents, jgetf_HINT(l_touchButtonUpResource.contents), l_nullAnimationFactory.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -284,7 +284,7 @@ and c_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageC
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_waitForImage_2__hOS(l_imageCompleteUtil.contents, l_touchButtonDownResourceImage.contents, jgetf_RESOURCE(l_touchButtonDownResource.contents)))
+      ignore(jm_waitForImage_2__hOS__xImage_String(l_imageCompleteUtil.contents, l_touchButtonDownResourceImage.contents, jgetf_RESOURCE(l_touchButtonDownResource.contents)))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -292,7 +292,7 @@ and c_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageC
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_add_2__hSO(this.contents, jgetf_HINT(l_touchButtonDownResource.contents), l_nullAnimationFactory.contents))
+      ignore(jm_add_2__hSO__xString_NullAnimationFactory(this.contents, jgetf_HINT(l_touchButtonDownResource.contents), l_nullAnimationFactory.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -300,7 +300,7 @@ and c_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageC
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_waitForImage_2__hOS(l_imageCompleteUtil.contents, l_touchButtonTurnLeftResourceImage.contents, jgetf_RESOURCE(l_touchButtonTurnLeftResource.contents)))
+      ignore(jm_waitForImage_2__hOS__xImage_String(l_imageCompleteUtil.contents, l_touchButtonTurnLeftResourceImage.contents, jgetf_RESOURCE(l_touchButtonTurnLeftResource.contents)))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -308,7 +308,7 @@ and c_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageC
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_add_2__hSO(this.contents, jgetf_HINT(l_touchButtonTurnLeftResource.contents), l_nullAnimationFactory.contents))
+      ignore(jm_add_2__hSO__xString_NullAnimationFactory(this.contents, jgetf_HINT(l_touchButtonTurnLeftResource.contents), l_nullAnimationFactory.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -316,7 +316,7 @@ and c_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageC
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_waitForImage_2__hOS(l_imageCompleteUtil.contents, l_touchButtonTurnRightResourceImage.contents, jgetf_RESOURCE(l_touchButtonTurnRightResource.contents)))
+      ignore(jm_waitForImage_2__hOS__xImage_String(l_imageCompleteUtil.contents, l_touchButtonTurnRightResourceImage.contents, jgetf_RESOURCE(l_touchButtonTurnRightResource.contents)))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -324,7 +324,7 @@ and c_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageC
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_add_2__hSO(this.contents, jgetf_HINT(l_touchButtonTurnRightResource.contents), l_nullAnimationFactory.contents))
+      ignore(jm_add_2__hSO__xString_NullAnimationFactory(this.contents, jgetf_HINT(l_touchButtonTurnRightResource.contents), l_nullAnimationFactory.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -332,7 +332,7 @@ and c_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageC
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_waitForImage_2__hOS(l_imageCompleteUtil.contents, l_touchButtonStrafeLeftResourceImage.contents, jgetf_RESOURCE(l_touchButtonStrafeLeftResource.contents)))
+      ignore(jm_waitForImage_2__hOS__xImage_String(l_imageCompleteUtil.contents, l_touchButtonStrafeLeftResourceImage.contents, jgetf_RESOURCE(l_touchButtonStrafeLeftResource.contents)))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -340,7 +340,7 @@ and c_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageC
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_add_2__hSO(this.contents, jgetf_HINT(l_touchButtonStrafeLeftResource.contents), l_nullAnimationFactory.contents))
+      ignore(jm_add_2__hSO__xString_NullAnimationFactory(this.contents, jgetf_HINT(l_touchButtonStrafeLeftResource.contents), l_nullAnimationFactory.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -348,7 +348,7 @@ and c_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageC
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_waitForImage_2__hOS(l_imageCompleteUtil.contents, l_touchButtonStrafeRightResourceImage.contents, jgetf_RESOURCE(l_touchButtonStrafeRightResource.contents)))
+      ignore(jm_waitForImage_2__hOS__xImage_String(l_imageCompleteUtil.contents, l_touchButtonStrafeRightResourceImage.contents, jgetf_RESOURCE(l_touchButtonStrafeRightResource.contents)))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -356,7 +356,7 @@ and c_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageC
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_add_2__hSO(this.contents, jgetf_HINT(l_touchButtonStrafeRightResource.contents), l_nullAnimationFactory.contents))
+      ignore(jm_add_2__hSO__xString_NullAnimationFactory(this.contents, jgetf_HINT(l_touchButtonStrafeRightResource.contents), l_nullAnimationFactory.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -370,7 +370,7 @@ and c_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageC
           throw(JReturn(0.0))
         }
       } else {
-        ignore(jm_add_2__hSO(this.contents, jgetf_HINT(l_touchButtonStartResource.contents), l_nullAnimationFactory.contents))
+        ignore(jm_add_2__hSO__xString_NullAnimationFactory(this.contents, jgetf_HINT(l_touchButtonStartResource.contents), l_nullAnimationFactory.contents))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }

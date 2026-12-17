@@ -62,7 +62,7 @@ and c_TouchButtonAndroidResources__m_init_0 = (jp_this) => {
   let l_RESOURCE_STRING_ARRAY = ref(0.0)
   let l_RESOURCE_ARRAY = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N70302 = ref(0.0)
+  let jfirst_N70449 = ref(0.0)
   try {
     l_resourceUtil := c_ResourceUtil__s_getInstance_0()
     if (jexc.contents != 0.0) {
@@ -162,21 +162,21 @@ and c_TouchButtonAndroidResources__m_init_0 = (jp_this) => {
       }
     }
     l_index := 0.0
-    jfirst_N70302 := 1.0
-    if !((jfirst_N70302.contents != 0.0)) {
+    jfirst_N70449 := 1.0
+    if !((jfirst_N70449.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N70302 := 0.0
+    jfirst_N70449 := 0.0
     try {
       while !(!((l_index.contents < jr_alen(l_RESOURCE_ARRAY.contents)))) {
           ignore(jm_addResource_2__hSU(l_resourceUtil.contents, jgetf_RESOURCE(jr_aget(l_RESOURCE_STRING_ARRAY.contents, l_index.contents)), c_Integer__s_valueOf_1__hI(jr_aget(l_RESOURCE_ARRAY.contents, l_index.contents))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N70302.contents != 0.0)) {
+        if !((jfirst_N70449.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N70302 := 0.0
+        jfirst_N70449 := 0.0
       }
     } catch {
     | JBreak => ()

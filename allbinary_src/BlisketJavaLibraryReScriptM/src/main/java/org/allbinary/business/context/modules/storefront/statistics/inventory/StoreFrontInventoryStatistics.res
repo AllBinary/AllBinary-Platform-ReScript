@@ -57,7 +57,7 @@ and c_StoreFrontInventoryStatistics__init_1 = (jp_this, jp_p_storeFrontInterface
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_itemVector := jm_getItems_1__hO(l_inventoryEntityInterface.contents, l_storeFrontInterface.contents)
+    l_itemVector := jm_getItems_1__hO__xStoreFrontInterface(l_inventoryEntityInterface.contents, l_storeFrontInterface.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

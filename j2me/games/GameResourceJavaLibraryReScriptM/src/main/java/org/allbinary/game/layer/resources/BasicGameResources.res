@@ -85,7 +85,7 @@ and c_BasicGameResources__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicGameResources__m_init_2__pSA = (jp_this, jp_p_ROOT, jp_p_SIZE) => {
+and c_BasicGameResources__m_init_2__pSA__xString_StringA = (jp_this, jp_p_ROOT, jp_p_SIZE) => {
   let this = ref(jp_this)
   let p_ROOT = ref(jp_p_ROOT)
   let p_SIZE = ref(jp_p_SIZE)

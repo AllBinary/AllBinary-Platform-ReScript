@@ -43,7 +43,7 @@ and c_ContextTransformer__init_2 = (jp_this, jp_p_abeClientInformation, jp_p_tra
       throw(JReturn(0.0))
     }
     ignore(c_ContextTransformer__initFields(this.contents))
-    ignore(jm_setURIResolver_1__hO(this.contents, c_ContextUriResolver__new_1(jm_getURIResolver_0(this.contents))))
+    ignore(jm_setURIResolver_1__hO__xURIResolver(this.contents, c_ContextUriResolver__new_1(jm_getURIResolver_0(this.contents))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

@@ -41,7 +41,7 @@ and c_ImageAnimationSingletonInterfaceFactory__init_3 = (jp_this, jp_p_animation
     l_animationInterface := p_animationInterface.contents
     l_width := p_width.contents
     l_height := p_height.contents
-    ignore(c_SingletonAnimationInterfaceFactory__init_1(this.contents, c_ImageAnimation__new_2(jm_getInstanceWH_3__hIIO(c_AnimationFrameToImageUtil__s_getInstance_0(), l_width.contents, l_height.contents, l_animationInterface.contents), c_AnimationBehavior__s_getInstance_0())))
+    ignore(c_SingletonAnimationInterfaceFactory__init_1(this.contents, c_ImageAnimation__new_2(jm_getInstanceWH_3__hIIO__xint_int_Animation(c_AnimationFrameToImageUtil__s_getInstance_0(), l_width.contents, l_height.contents, l_animationInterface.contents), c_AnimationBehavior__s_getInstance_0())))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

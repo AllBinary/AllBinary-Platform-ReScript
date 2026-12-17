@@ -217,7 +217,7 @@ and c_PaymentTransactionResultHelper__m_backup_0 = (jp_this) => {
   let l_error = ref(0.0)
   try {
     l_success := jr_str(jr_lit("jls_ed952f0208971c4d"))
-    l_result := jm_backupTable_1__hO(c_AbSqlTableUtil__s_getInstance_0(), c_TransactionResultEntity__new_0())
+    l_result := jm_backupTable_1__hO__xTransactionResultEntity(c_AbSqlTableUtil__s_getInstance_0(), c_TransactionResultEntity__new_0())
     try {
       while !((jexc.contents != 0.0)) {
           if (jm_contains_1__hU(c_LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(c_LogConfigTypeFactory__s_getInstance_0())) != 0.0) {
@@ -229,7 +229,7 @@ and c_PaymentTransactionResultHelper__m_backup_0 = (jp_this) => {
           throw(JReturn(l_result.contents))
           throw(JBreak)
         l_success := jr_str(jr_lit("jls_ed952f0208971c4d"))
-        l_result := jm_backupTable_1__hO(c_AbSqlTableUtil__s_getInstance_0(), c_TransactionResultEntity__new_0())
+        l_result := jm_backupTable_1__hO__xTransactionResultEntity(c_AbSqlTableUtil__s_getInstance_0(), c_TransactionResultEntity__new_0())
       }
     } catch {
     | JBreak => ()

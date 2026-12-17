@@ -56,7 +56,7 @@ and c_FrictionProperties__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_FrictionProperties__m_friction_2__pOI = (jp_this, jp_p_velocityProperties, jp_p_nominator) => {
+and c_FrictionProperties__m_friction_2__pOI__xVelocityProperties_int = (jp_this, jp_p_velocityProperties, jp_p_nominator) => {
   let this = ref(jp_this)
   let p_velocityProperties = ref(jp_p_velocityProperties)
   let p_nominator = ref(jp_p_nominator)
@@ -65,7 +65,7 @@ and c_FrictionProperties__m_friction_2__pOI = (jp_this, jp_p_velocityProperties,
   try {
     l_velocityProperties := p_velocityProperties.contents
     l_nominator := p_nominator.contents
-    ignore(jm_reduce_3__hOII(c_DragVelocityBehavior__sget_instance(), l_velocityProperties.contents, l_nominator.contents, c_FrictionData__s_getFrictionDenominator_0()))
+    ignore(jm_reduce_3__hOII__xVelocityProperties_int_int(c_DragVelocityBehavior__sget_instance(), l_velocityProperties.contents, l_nominator.contents, c_FrictionData__s_getFrictionDenominator_0()))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

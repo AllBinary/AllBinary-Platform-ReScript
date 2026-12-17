@@ -92,7 +92,7 @@ and c_EndGameProcessor__m_process_0 = (jp_this) => {
             if (jexc.contents != 0.0) {
               throw(JReturn(0.0))
             }
-            ignore(jm_setHighScores_1__hO(jm_getRealHighScoresPaintable_0(c_EndGameProcessor__uget_gameCanvas(this.contents)), l_highScores.contents))
+            ignore(jm_setHighScores_1__hO__xHighScores(jm_getRealHighScoresPaintable_0(c_EndGameProcessor__uget_gameCanvas(this.contents)), l_highScores.contents))
             if (jexc.contents != 0.0) {
               throw(JReturn(0.0))
             }

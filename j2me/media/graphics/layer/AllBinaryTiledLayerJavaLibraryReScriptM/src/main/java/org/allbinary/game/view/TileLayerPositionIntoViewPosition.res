@@ -77,7 +77,7 @@ and c_TileLayerPositionIntoViewPosition__m_getZ_0 = (jp_this) => {
   let this = ref(jp_this)
     ji((c_ViewPosition__m_getZ_0(this.contents) -. jm_getZP_0(c_TileLayerPositionIntoViewPosition__uget_tiledLayer(this.contents))))
 }
-and c_TileLayerPositionIntoViewPosition__m_setTiledLayer_1__pO = (jp_this, jp_p_tiledLayer) => {
+and c_TileLayerPositionIntoViewPosition__m_setTiledLayer_1__pO__xAllBinaryTiledLayer = (jp_this, jp_p_tiledLayer) => {
   let this = ref(jp_this)
   let p_tiledLayer = ref(jp_p_tiledLayer)
   let l_tiledLayer = ref(0.0)

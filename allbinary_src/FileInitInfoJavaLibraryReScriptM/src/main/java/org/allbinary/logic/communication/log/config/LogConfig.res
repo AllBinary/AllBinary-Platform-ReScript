@@ -99,7 +99,7 @@ and c_LogConfig__init_1 = (jp_this, jp_p_node) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_isEnabledString := c_DomNodeHelper__s_getTextNodeValue_1__hO(l_enabledValueNode.contents)
+    l_isEnabledString := c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_enabledValueNode.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -115,7 +115,7 @@ and c_LogConfig__init_1 = (jp_this, jp_p_node) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_LogConfig__uset_name(this.contents, c_DomNodeHelper__s_getTextNodeValue_1__hO(l_nameValueNode.contents)))
+    ignore(c_LogConfig__uset_name(this.contents, c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_nameValueNode.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -123,7 +123,7 @@ and c_LogConfig__init_1 = (jp_this, jp_p_node) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_LogConfig__uset_description(this.contents, c_DomNodeHelper__s_getTextNodeValue_1__hO(l_descriptionValueNode.contents)))
+    ignore(c_LogConfig__uset_description(this.contents, c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_descriptionValueNode.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -131,7 +131,7 @@ and c_LogConfig__init_1 = (jp_this, jp_p_node) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_LogConfig__uset_fileName(this.contents, c_DomNodeHelper__s_getTextNodeValue_1__hO(l_fileValueNode.contents)))
+    ignore(c_LogConfig__uset_fileName(this.contents, c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_fileValueNode.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -239,7 +239,7 @@ and c_LogConfig__m_getDoc_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_document := c_DomDocumentHelper__s_create_1__hO(c_AbFileLocalInputStream__new_1(l_file.contents))
+    l_document := c_DomDocumentHelper__s_create_1__hO__xAbFileLocalInputStream(c_AbFileLocalInputStream__new_1(l_file.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -257,7 +257,7 @@ and c_LogConfig__m_getTypeVector_0 = (jp_this) => {
   let l_logConfigTypeNodeVector = ref(0.0)
   let l_size = ref(0.0)
   let l_i = ref(0.0)
-  let jfirst_N73083 = ref(0.0)
+  let jfirst_N74381 = ref(0.0)
   let l_node = ref(0.0)
   let l_logType = ref(0.0)
   try {
@@ -286,29 +286,29 @@ and c_LogConfig__m_getTypeVector_0 = (jp_this) => {
       throw(JReturn(0.0))
     }
     l_i := 0.0
-    jfirst_N73083 := 1.0
-    if !((jfirst_N73083.contents != 0.0)) {
+    jfirst_N74381 := 1.0
+    if !((jfirst_N74381.contents != 0.0)) {
       l_i := ji((l_i.contents +. 1.0))
     }
-    jfirst_N73083 := 0.0
+    jfirst_N74381 := 0.0
     try {
       while !(!((l_i.contents < l_size.contents))) {
           l_node := jm_get_1__hI(l_logConfigTypeNodeVector.contents, l_i.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_logType := c_LogConfigTypes__s_getInstance_1__hO(l_node.contents)
+          l_logType := c_LogConfigTypes__s_getInstance_1__hO__xNode(l_node.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_add_1__hO(l_logKeyVector.contents, l_logType.contents))
+          ignore(jm_add_1__hO__xLogConfigType(l_logKeyVector.contents, l_logType.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N73083.contents != 0.0)) {
+        if !((jfirst_N74381.contents != 0.0)) {
           l_i := ji((l_i.contents +. 1.0))
         }
-        jfirst_N73083 := 0.0
+        jfirst_N74381 := 0.0
       }
     } catch {
     | JBreak => ()

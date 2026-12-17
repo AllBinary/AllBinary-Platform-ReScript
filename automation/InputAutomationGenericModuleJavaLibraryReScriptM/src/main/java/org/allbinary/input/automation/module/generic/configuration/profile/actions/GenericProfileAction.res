@@ -58,7 +58,7 @@ and c_GenericProfileAction__init_2 = (jp_this, jp_p_genericProfileActionJPanel, 
       throw(JReturn(0.0))
     }
     if (l_actionNameNode.contents != 0.0) {
-      ignore(c_GenericProfileAction__uset_name(this.contents, c_DomNodeHelper__s_getTextNodeValue_1__hO(l_actionNameNode.contents)))
+      ignore(c_GenericProfileAction__uset_name(this.contents, c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_actionNameNode.contents)))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -68,7 +68,7 @@ and c_GenericProfileAction__init_2 = (jp_this, jp_p_genericProfileActionJPanel, 
         throw(JReturn(0.0))
       }
     }
-    ignore(jm_setGenericProfileActionScript_1__hO(this.contents, c_GenericProfileActionScript__new_2(c_GenericProfileAction__uget_genericProfileActionJPanel(this.contents), l_node.contents)))
+    ignore(jm_setGenericProfileActionScript_1__hO__xGenericProfileActionScript(this.contents, c_GenericProfileActionScript__new_2(c_GenericProfileAction__uget_genericProfileActionJPanel(this.contents), l_node.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -105,7 +105,7 @@ and c_GenericProfileAction__init_1 = (jp_this, jp_p_name) => {
     }
     ignore(c_GenericProfileAction__initFields(this.contents))
     ignore(c_GenericProfileAction__uset_name(this.contents, l_name.contents))
-    ignore(jm_setGenericProfileActionScript_1__hO(this.contents, c_GenericProfileActionScript__new_1(c_GenericProfileAction__uget_genericProfileActionJPanel(this.contents))))
+    ignore(jm_setGenericProfileActionScript_1__hO__xGenericProfileActionScript(this.contents, c_GenericProfileActionScript__new_1(c_GenericProfileAction__uget_genericProfileActionJPanel(this.contents))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -162,7 +162,7 @@ and c_GenericProfileAction__m_toHashMap_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GenericProfileAction__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_GenericProfileAction__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -173,7 +173,7 @@ and c_GenericProfileAction__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hU(l_node.contents, jm_toXmlNode_1__hO(c_GenericProfileAction__u_getGenericProfileActionScript_0(this.contents), l_document.contents)))
+    ignore(jm_appendChild_1__hU(l_node.contents, jm_toXmlNode_1__hO__xDocument(c_GenericProfileAction__u_getGenericProfileActionScript_0(this.contents), l_document.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -186,7 +186,7 @@ and c_GenericProfileAction__m_getGenericProfileActionScript_0 = (jp_this) => {
   let this = ref(jp_this)
     c_GenericProfileAction__uget_genericProfileActionScript(this.contents)
 }
-and c_GenericProfileAction__m_setGenericProfileActionScript_1__pO = (jp_this, jp_p_genericProfileActionScript) => {
+and c_GenericProfileAction__m_setGenericProfileActionScript_1__pO__xGenericProfileActionScript = (jp_this, jp_p_genericProfileActionScript) => {
   let this = ref(jp_this)
   let p_genericProfileActionScript = ref(jp_p_genericProfileActionScript)
   let l_genericProfileActionScript = ref(0.0)

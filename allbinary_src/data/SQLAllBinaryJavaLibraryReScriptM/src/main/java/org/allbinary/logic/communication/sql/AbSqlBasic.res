@@ -187,7 +187,7 @@ and c_AbSqlBasic__m_executeSQLStatement_1__pS = (jp_this, jp_p_statement) => {
           }
           l_tempConnection := c_AbSqlBasic__uget_conn(this.contents)
           ignore(c_AbSqlBasic__uset_conn(this.contents, 0.0))
-          ignore(jm_add_2__hSO(c_AbSqlBasic__uget_sqlConnectionPool(this.contents), jm_getUrl_0(jm_getDatabaseConnectionInfoInterface_0(this.contents)), l_tempConnection.contents))
+          ignore(jm_add_2__hSO__xString_Connection(c_AbSqlBasic__uget_sqlConnectionPool(this.contents), jm_getUrl_0(jm_getDatabaseConnectionInfoInterface_0(this.contents)), l_tempConnection.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -399,7 +399,7 @@ and c_AbSqlBasic__m_getDatabaseConnectionInfoInterface_0 = (jp_this) => {
   let this = ref(jp_this)
     c_AbSqlBasic__uget_databaseConnectionInfoInterface(this.contents)
 }
-and c_AbSqlBasic__m_setDatabaseConnectionInfoInterface_1__pO = (jp_this, jp_p_databaseConnectionInfoInterface) => {
+and c_AbSqlBasic__m_setDatabaseConnectionInfoInterface_1__pO__xDbConnectionInfo = (jp_this, jp_p_databaseConnectionInfoInterface) => {
   let this = ref(jp_this)
   let p_databaseConnectionInfoInterface = ref(jp_p_databaseConnectionInfoInterface)
   let l_databaseConnectionInfoInterface = ref(0.0)

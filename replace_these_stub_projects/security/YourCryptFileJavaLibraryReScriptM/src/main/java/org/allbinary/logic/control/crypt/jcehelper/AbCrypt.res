@@ -64,21 +64,21 @@ and c_AbCrypt__new_2 = (jp_p_algorithm, jp_p_key) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AbCrypt__m_encrypt_1__pA = (jp_this, jp_p_array) => {
+and c_AbCrypt__m_encrypt_1__pA__xbyteA = (jp_this, jp_p_array) => {
   let this = ref(jp_this)
   let p_array = ref(jp_p_array)
   let l_array = ref(0.0)
     l_array := p_array.contents
     0.0
 }
-and c_AbCrypt__m_decrypt_1__pA = (jp_this, jp_p_array) => {
+and c_AbCrypt__m_decrypt_1__pA__xbyteA = (jp_this, jp_p_array) => {
   let this = ref(jp_this)
   let p_array = ref(jp_p_array)
   let l_array = ref(0.0)
     l_array := p_array.contents
     0.0
 }
-and c_AbCrypt__m_mutilate_1__pA = (jp_this, jp_p_array) => {
+and c_AbCrypt__m_mutilate_1__pA__xbyteA = (jp_this, jp_p_array) => {
   let this = ref(jp_this)
   let p_array = ref(jp_p_array)
   let l_array = ref(0.0)

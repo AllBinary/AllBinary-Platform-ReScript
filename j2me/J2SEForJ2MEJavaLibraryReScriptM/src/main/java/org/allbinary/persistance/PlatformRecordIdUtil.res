@@ -80,7 +80,7 @@ and c_PlatformRecordIdUtil__s_getInstance_0 = () => {
     ignore(c_PlatformRecordIdUtil__clinit())
     c_PlatformRecordIdUtil__sget_instance()
 }
-and c_PlatformRecordIdUtil__m_getRecordId_2__pOS = (jp_this, jp_p_abeClientInformation, jp_p_baseRecordId) => {
+and c_PlatformRecordIdUtil__m_getRecordId_2__pOS__xAbeClientInformationInterface_String = (jp_this, jp_p_abeClientInformation, jp_p_baseRecordId) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let p_baseRecordId = ref(jp_p_baseRecordId)

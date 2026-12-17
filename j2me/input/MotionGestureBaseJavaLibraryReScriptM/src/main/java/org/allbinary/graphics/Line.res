@@ -49,11 +49,11 @@ and c_Line__init_2 = (jp_this, jp_p_p1, jp_p_p2) => {
       throw(JReturn(0.0))
     }
     ignore(c_Line__uset_p2(this.contents, c_Line__uget_p1(this.contents)))
-    ignore(jm_setP1_1__hO(this.contents, l_p1.contents))
+    ignore(jm_setP1_1__hO__xGPoint(this.contents, l_p1.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setP2_1__hO(this.contents, l_p2.contents))
+    ignore(jm_setP2_1__hO__xGPoint(this.contents, l_p2.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -114,7 +114,7 @@ and c_Line__m_getP2_0 = (jp_this) => {
   let this = ref(jp_this)
     c_Line__uget_p2(this.contents)
 }
-and c_Line__m_setP1_1__pO = (jp_this, jp_p_p1) => {
+and c_Line__m_setP1_1__pO__xGPoint = (jp_this, jp_p_p1) => {
   let this = ref(jp_this)
   let p_p1 = ref(jp_p_p1)
   let l_p1 = ref(0.0)
@@ -130,7 +130,7 @@ and c_Line__m_setP1_1__pO = (jp_this, jp_p_p1) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_Line__m_setP2_1__pO = (jp_this, jp_p_p2) => {
+and c_Line__m_setP2_1__pO__xGPoint = (jp_this, jp_p_p2) => {
   let this = ref(jp_this)
   let p_p2 = ref(jp_p_p2)
   let l_p2 = ref(0.0)

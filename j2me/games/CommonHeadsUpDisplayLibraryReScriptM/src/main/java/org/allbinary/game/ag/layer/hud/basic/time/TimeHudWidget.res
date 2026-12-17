@@ -119,7 +119,7 @@ and c_TimeHudWidget__new_5 = (jp_p_location, jp_p_direction, jp_p_bufferZone, jp
   | JReturn(jrv) => jrv
   }
 }
-and c_TimeHudWidget__m_updateMeasurement_1__pO = (jp_this, jp_p_graphics) => {
+and c_TimeHudWidget__m_updateMeasurement_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -134,11 +134,11 @@ and c_TimeHudWidget__m_updateMeasurement_1__pO = (jp_this, jp_p_graphics) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_TimeHudWidget__uset_offset(this.contents, ji((jm_stringWidth_1__hS(l_font.contents, c_TimeHudWidget__uget_TIME_STRING(this.contents)) +. c_MyFontProcessor__s_defaultStringWidth_2__hOI(l_font.contents, 3.0)))))
+    ignore(c_TimeHudWidget__uset_offset(this.contents, ji((jm_stringWidth_1__hS(l_font.contents, c_TimeHudWidget__uget_TIME_STRING(this.contents)) +. c_MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font.contents, 3.0)))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_BasicHud__m_updateMeasurement_1__hO(this.contents, l_graphics.contents))
+    ignore(c_BasicHud__m_updateMeasurement_1__hO__xGraphics(this.contents, l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -183,7 +183,7 @@ and c_TimeHudWidget__m_getTimer_0 = (jp_this) => {
   let this = ref(jp_this)
     c_TimeHudWidget__uget_timer(this.contents)
 }
-and c_TimeHudWidget__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_TimeHudWidget__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)

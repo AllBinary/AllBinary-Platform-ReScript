@@ -80,7 +80,7 @@ and c_AllBinaryVisualDebugVibration__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AllBinaryVisualDebugVibration__m_updateMeasurement_1__pO = (jp_this, jp_p_graphics) => {
+and c_AllBinaryVisualDebugVibration__m_updateMeasurement_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -118,7 +118,7 @@ and c_AllBinaryVisualDebugVibration__m_vibrate_3__pIII = (jp_this, jp_p_duration
     ignore(jsetf_delay(c_AllBinaryVisualDebugVibration__uget_timeDelayHelper(this.contents), l_duration.contents))
     0.0
 }
-and c_AllBinaryVisualDebugVibration__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_AllBinaryVisualDebugVibration__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -126,7 +126,7 @@ and c_AllBinaryVisualDebugVibration__m_paint_1__pO = (jp_this, jp_p_graphics) =>
     l_graphics := p_graphics.contents
     if (jm_isTimeTNT_0(c_AllBinaryVisualDebugVibration__uget_timeDelayHelper(this.contents)) != 0.0) {
       ignore(jsetf_delay(c_AllBinaryVisualDebugVibration__uget_timeDelayHelper(this.contents), c_Integer__sget_MAX_VALUE()))
-      ignore(jm_process_1__hO(c_AllBinaryVisualDebugVibration__uget_myFontProcessor(this.contents), l_graphics.contents))
+      ignore(jm_process_1__hO__xGraphics(c_AllBinaryVisualDebugVibration__uget_myFontProcessor(this.contents), l_graphics.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }

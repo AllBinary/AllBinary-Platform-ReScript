@@ -67,11 +67,11 @@ and c_InputAutomationServiceConsumer__init_3 = (jp_this, jp_p_registryName, jp_p
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setBundleContext_1__hO(this.contents, l_bundleContext.contents))
+    ignore(jm_setBundleContext_1__hO__xBundleContext(this.contents, l_bundleContext.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setOsgiServiceVisitorInterface_1__hO(this.contents, l_osgiServiceVisitorInterface.contents))
+    ignore(jm_setOsgiServiceVisitorInterface_1__hO__xOSGIServiceVisitorInterface(this.contents, l_osgiServiceVisitorInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -134,7 +134,7 @@ and c_InputAutomationServiceConsumer__m_process_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          if (jnot(jm_visit_1__hO(c_InputAutomationServiceConsumer__u_getOsgiServiceVisitorInterface_0(this.contents), l_osgiServiceInterface.contents)) != 0.0) {
+          if (jnot(jm_visit_1__hO__xOSGIServiceInterface(c_InputAutomationServiceConsumer__u_getOsgiServiceVisitorInterface_0(this.contents), l_osgiServiceInterface.contents)) != 0.0) {
             ignore(jthrow(c_Exception__new_1(jr_concat(jr_str(jr_lit("jls_b5ddcdf170d00a98")), jr_strOf(l_osgiServiceInterface.contents)))))
             if (jexc.contents != 0.0) {
               throw(JBreak)
@@ -164,7 +164,7 @@ and c_InputAutomationServiceConsumer__m_getBundleContext_0 = (jp_this) => {
   let this = ref(jp_this)
     c_InputAutomationServiceConsumer__uget_bundleContext(this.contents)
 }
-and c_InputAutomationServiceConsumer__m_setBundleContext_1__pO = (jp_this, jp_p_aBundleContext) => {
+and c_InputAutomationServiceConsumer__m_setBundleContext_1__pO__xBundleContext = (jp_this, jp_p_aBundleContext) => {
   let this = ref(jp_this)
   let p_aBundleContext = ref(jp_p_aBundleContext)
   let l_aBundleContext = ref(0.0)
@@ -188,7 +188,7 @@ and c_InputAutomationServiceConsumer__m_getOsgiServiceVisitorInterface_0 = (jp_t
   let this = ref(jp_this)
     c_InputAutomationServiceConsumer__uget_osgiServiceVisitorInterface(this.contents)
 }
-and c_InputAutomationServiceConsumer__m_setOsgiServiceVisitorInterface_1__pO = (jp_this, jp_p_osgiServiceVisitorInterface) => {
+and c_InputAutomationServiceConsumer__m_setOsgiServiceVisitorInterface_1__pO__xOSGIServiceVisitorInterface = (jp_this, jp_p_osgiServiceVisitorInterface) => {
   let this = ref(jp_this)
   let p_osgiServiceVisitorInterface = ref(jp_p_osgiServiceVisitorInterface)
   let l_osgiServiceVisitorInterface = ref(0.0)

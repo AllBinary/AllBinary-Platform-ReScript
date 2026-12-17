@@ -109,7 +109,7 @@ and c_FileUtil__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_FileUtil__m_write_2__pOO = (jp_this, jp_p_inputStream, jp_p_file) => {
+and c_FileUtil__m_write_2__pOO__xInputStream_AbFile = (jp_this, jp_p_inputStream, jp_p_file) => {
   let this = ref(jp_this)
   let p_inputStream = ref(jp_p_inputStream)
   let p_file = ref(jp_p_file)
@@ -119,11 +119,11 @@ and c_FileUtil__m_write_2__pOO = (jp_this, jp_p_inputStream, jp_p_file) => {
   try {
     l_inputStream := p_inputStream.contents
     l_file := p_file.contents
-    l_dataOutputStream := jm_getInstanceForAbFile_1__hO(c_DataOutputStreamFactory__s_getInstance_0(), l_file.contents)
+    l_dataOutputStream := jm_getInstanceForAbFile_1__hO__xAbFile(c_DataOutputStreamFactory__s_getInstance_0(), l_file.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_write_2__hOO(this.contents, l_inputStream.contents, l_dataOutputStream.contents))
+    ignore(jm_write_2__hOO__xInputStream_AbDataOutputStream(this.contents, l_inputStream.contents, l_dataOutputStream.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -132,17 +132,17 @@ and c_FileUtil__m_write_2__pOO = (jp_this, jp_p_inputStream, jp_p_file) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_FileUtil__m_write_2__pOO = (jp_this, jp_p_inputStream, jp_p_dataOutputStream) => {
+and c_FileUtil__m_write_2__pOO__xInputStream_AbDataOutputStream = (jp_this, jp_p_inputStream, jp_p_dataOutputStream) => {
   let this = ref(jp_this)
   let p_inputStream = ref(jp_p_inputStream)
   let p_dataOutputStream = ref(jp_p_dataOutputStream)
   let l_inputStream = ref(0.0)
   let l_dataOutputStream = ref(0.0)
-  let jsave_N73292 = ref(0.0)
+  let jsave_N73412 = ref(0.0)
   try {
     l_inputStream := p_inputStream.contents
     l_dataOutputStream := p_dataOutputStream.contents
-    l_dataOutputStream := jm_get_3__hOOA(c_StreamUtil__s_getInstance_0(), l_inputStream.contents, l_dataOutputStream.contents, jr_newArray(16384.0))
+    l_dataOutputStream := jm_get_3__hOOA__xInputStream_AbDataOutputStream_byteA(c_StreamUtil__s_getInstance_0(), l_inputStream.contents, l_dataOutputStream.contents, jr_newArray(16384.0))
     try {
       while !((jexc.contents != 0.0)) {
           ignore(jm_flush_0(l_dataOutputStream.contents))
@@ -150,19 +150,19 @@ and c_FileUtil__m_write_2__pOO = (jp_this, jp_p_inputStream, jp_p_dataOutputStre
             throw(JBreak)
           }
           throw(JBreak)
-        l_dataOutputStream := jm_get_3__hOOA(c_StreamUtil__s_getInstance_0(), l_inputStream.contents, l_dataOutputStream.contents, jr_newArray(16384.0))
+        l_dataOutputStream := jm_get_3__hOOA__xInputStream_AbDataOutputStream_byteA(c_StreamUtil__s_getInstance_0(), l_inputStream.contents, l_dataOutputStream.contents, jr_newArray(16384.0))
       }
     } catch {
     | JBreak => ()
     }
-    jsave_N73292 := jexc.contents
+    jsave_N73412 := jexc.contents
     jexc := 0.0
-    ignore(jm_close_1__hO(c_StreamUtil__s_getInstance_0(), l_dataOutputStream.contents))
+    ignore(jm_close_1__hO__xAbDataOutputStream(c_StreamUtil__s_getInstance_0(), l_dataOutputStream.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
     if (jexc.contents == 0.0) {
-      jexc := jsave_N73292.contents
+      jexc := jsave_N73412.contents
     }
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
@@ -172,7 +172,7 @@ and c_FileUtil__m_write_2__pOO = (jp_this, jp_p_inputStream, jp_p_dataOutputStre
   | JReturn(jrv) => jrv
   }
 }
-and c_FileUtil__m_write_3__pOOA = (jp_this, jp_p_inputStream, jp_p_dataOutputStream, jp_p_buffer) => {
+and c_FileUtil__m_write_3__pOOA__xInputStream_AbDataOutputStream_byteA = (jp_this, jp_p_inputStream, jp_p_dataOutputStream, jp_p_buffer) => {
   let this = ref(jp_this)
   let p_inputStream = ref(jp_p_inputStream)
   let p_dataOutputStream = ref(jp_p_dataOutputStream)
@@ -180,12 +180,12 @@ and c_FileUtil__m_write_3__pOOA = (jp_this, jp_p_inputStream, jp_p_dataOutputStr
   let l_inputStream = ref(0.0)
   let l_dataOutputStream = ref(0.0)
   let l_buffer = ref(0.0)
-  let jsave_N73533 = ref(0.0)
+  let jsave_N73653 = ref(0.0)
   try {
     l_inputStream := p_inputStream.contents
     l_dataOutputStream := p_dataOutputStream.contents
     l_buffer := p_buffer.contents
-    l_dataOutputStream := jm_get_3__hOOA(c_StreamUtil__s_getInstance_0(), l_inputStream.contents, l_dataOutputStream.contents, l_buffer.contents)
+    l_dataOutputStream := jm_get_3__hOOA__xInputStream_AbDataOutputStream_byteA(c_StreamUtil__s_getInstance_0(), l_inputStream.contents, l_dataOutputStream.contents, l_buffer.contents)
     try {
       while !((jexc.contents != 0.0)) {
           ignore(jm_flush_0(l_dataOutputStream.contents))
@@ -193,19 +193,19 @@ and c_FileUtil__m_write_3__pOOA = (jp_this, jp_p_inputStream, jp_p_dataOutputStr
             throw(JBreak)
           }
           throw(JBreak)
-        l_dataOutputStream := jm_get_3__hOOA(c_StreamUtil__s_getInstance_0(), l_inputStream.contents, l_dataOutputStream.contents, l_buffer.contents)
+        l_dataOutputStream := jm_get_3__hOOA__xInputStream_AbDataOutputStream_byteA(c_StreamUtil__s_getInstance_0(), l_inputStream.contents, l_dataOutputStream.contents, l_buffer.contents)
       }
     } catch {
     | JBreak => ()
     }
-    jsave_N73533 := jexc.contents
+    jsave_N73653 := jexc.contents
     jexc := 0.0
-    ignore(jm_close_1__hO(c_StreamUtil__s_getInstance_0(), l_dataOutputStream.contents))
+    ignore(jm_close_1__hO__xAbDataOutputStream(c_StreamUtil__s_getInstance_0(), l_dataOutputStream.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
     if (jexc.contents == 0.0) {
-      jexc := jsave_N73533.contents
+      jexc := jsave_N73653.contents
     }
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
@@ -215,17 +215,17 @@ and c_FileUtil__m_write_3__pOOA = (jp_this, jp_p_inputStream, jp_p_dataOutputStr
   | JReturn(jrv) => jrv
   }
 }
-and c_FileUtil__m_copy_2__pOO = (jp_this, jp_p_dataInputStream, jp_p_dataOutputStream) => {
+and c_FileUtil__m_copy_2__pOO__xAbFileInputStream_AbDataOutputStream = (jp_this, jp_p_dataInputStream, jp_p_dataOutputStream) => {
   let this = ref(jp_this)
   let p_dataInputStream = ref(jp_p_dataInputStream)
   let p_dataOutputStream = ref(jp_p_dataOutputStream)
   let l_dataInputStream = ref(0.0)
   let l_dataOutputStream = ref(0.0)
-  let jsave_N73781 = ref(0.0)
+  let jsave_N73901 = ref(0.0)
   try {
     l_dataInputStream := p_dataInputStream.contents
     l_dataOutputStream := p_dataOutputStream.contents
-    l_dataOutputStream := jm_get_3__hOOA(c_StreamUtil__s_getInstance_0(), l_dataInputStream.contents, l_dataOutputStream.contents, jr_newArray(16384.0))
+    l_dataOutputStream := jm_get_3__hOOA__xAbFileInputStream_AbDataOutputStream_byteA(c_StreamUtil__s_getInstance_0(), l_dataInputStream.contents, l_dataOutputStream.contents, jr_newArray(16384.0))
     try {
       while !((jexc.contents != 0.0)) {
           ignore(jm_flush_0(l_dataOutputStream.contents))
@@ -233,23 +233,23 @@ and c_FileUtil__m_copy_2__pOO = (jp_this, jp_p_dataInputStream, jp_p_dataOutputS
             throw(JBreak)
           }
           throw(JBreak)
-        l_dataOutputStream := jm_get_3__hOOA(c_StreamUtil__s_getInstance_0(), l_dataInputStream.contents, l_dataOutputStream.contents, jr_newArray(16384.0))
+        l_dataOutputStream := jm_get_3__hOOA__xAbFileInputStream_AbDataOutputStream_byteA(c_StreamUtil__s_getInstance_0(), l_dataInputStream.contents, l_dataOutputStream.contents, jr_newArray(16384.0))
       }
     } catch {
     | JBreak => ()
     }
-    jsave_N73781 := jexc.contents
+    jsave_N73901 := jexc.contents
     jexc := 0.0
-    ignore(jm_close_1__hO(c_StreamUtil__s_getInstance_0(), l_dataOutputStream.contents))
+    ignore(jm_close_1__hO__xAbDataOutputStream(c_StreamUtil__s_getInstance_0(), l_dataOutputStream.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_close_1__hO(c_StreamUtil__s_getInstance_0(), l_dataInputStream.contents))
+    ignore(jm_close_1__hO__xAbFileInputStream(c_StreamUtil__s_getInstance_0(), l_dataInputStream.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
     if (jexc.contents == 0.0) {
-      jexc := jsave_N73781.contents
+      jexc := jsave_N73901.contents
     }
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
@@ -259,7 +259,7 @@ and c_FileUtil__m_copy_2__pOO = (jp_this, jp_p_dataInputStream, jp_p_dataOutputS
   | JReturn(jrv) => jrv
   }
 }
-and c_FileUtil__m_fixPath_4__pOOOS = (jp_this, jp_p_file, jp_p_path, jp_p_realPath, jp_p_cloud) => {
+and c_FileUtil__m_fixPath_4__pOOOS__xAbFile_AbPath_AbPath_String = (jp_this, jp_p_file, jp_p_path, jp_p_realPath, jp_p_cloud) => {
   let this = ref(jp_this)
   let p_file = ref(jp_p_file)
   let p_path = ref(jp_p_path)
@@ -296,7 +296,7 @@ and c_FileUtil__m_fixPath_4__pOOOS = (jp_this, jp_p_file, jp_p_path, jp_p_realPa
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_create_1__hO(c_FileUtil__uget_directory(this.contents), l_fixedPath.contents))
+    ignore(jm_create_1__hO__xAbPath(c_FileUtil__uget_directory(this.contents), l_fixedPath.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -319,7 +319,7 @@ and c_FileUtil__m_fixPath_4__pOOOS = (jp_this, jp_p_file, jp_p_path, jp_p_realPa
   | JReturn(jrv) => jrv
   }
 }
-and c_FileUtil__m_copyToCloud_4__pOOOS = (jp_this, jp_p_file, jp_p_path, jp_p_realPath, jp_p_cloud) => {
+and c_FileUtil__m_copyToCloud_4__pOOOS__xAbFile_AbPath_AbPath_String = (jp_this, jp_p_file, jp_p_path, jp_p_realPath, jp_p_cloud) => {
   let this = ref(jp_this)
   let p_file = ref(jp_p_file)
   let p_path = ref(jp_p_path)
@@ -334,7 +334,7 @@ and c_FileUtil__m_copyToCloud_4__pOOOS = (jp_this, jp_p_file, jp_p_path, jp_p_re
     l_path := p_path.contents
     l_realPath := p_realPath.contents
     l_cloud := p_cloud.contents
-    ignore(jm_copyToCloud_6__hOOOSZZ(this.contents, l_file.contents, l_path.contents, l_realPath.contents, l_cloud.contents, 0.0, 0.0))
+    ignore(jm_copyToCloud_6__hOOOSZZ__xAbFile_AbPath_AbPath_String_boolean_boolean(this.contents, l_file.contents, l_path.contents, l_realPath.contents, l_cloud.contents, 0.0, 0.0))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -343,7 +343,7 @@ and c_FileUtil__m_copyToCloud_4__pOOOS = (jp_this, jp_p_file, jp_p_path, jp_p_re
   | JReturn(jrv) => jrv
   }
 }
-and c_FileUtil__m_copyToCloud_6__pOOOSZZ = (jp_this, jp_p_file, jp_p_path, jp_p_realPath, jp_p_cloud, jp_p_overwriteNewer, jp_p_overwriteAll) => {
+and c_FileUtil__m_copyToCloud_6__pOOOSZZ__xAbFile_AbPath_AbPath_String_boolean_boolean = (jp_this, jp_p_file, jp_p_path, jp_p_realPath, jp_p_cloud, jp_p_overwriteNewer, jp_p_overwriteAll) => {
   let this = ref(jp_this)
   let p_file = ref(jp_p_file)
   let p_path = ref(jp_p_path)
@@ -370,14 +370,14 @@ and c_FileUtil__m_copyToCloud_6__pOOOSZZ = (jp_this, jp_p_file, jp_p_path, jp_p_
     l_cloud := p_cloud.contents
     l_overwriteNewer := p_overwriteNewer.contents
     l_overwriteAll := p_overwriteAll.contents
-    l_outPath := jm_fixPath_4__hOOOS(this.contents, l_file.contents, l_path.contents, l_realPath.contents, l_cloud.contents)
+    l_outPath := jm_fixPath_4__hOOOS__xAbFile_AbPath_AbPath_String(this.contents, l_file.contents, l_path.contents, l_realPath.contents, l_cloud.contents)
     try {
       while !((jexc.contents != 0.0)) {
-          l_outFile := c_AbFile__s_createAbFileFromAbPath_1__hO(l_outPath.contents)
+          l_outFile := c_AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_outPath.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          if (jnot(jm_copyPrepare_4__hOOZZ(this.contents, l_file.contents, l_outFile.contents, l_overwriteNewer.contents, l_overwriteAll.contents)) != 0.0) {
+          if (jnot(jm_copyPrepare_4__hOOZZ__xAbFile_AbFile_boolean_boolean(this.contents, l_file.contents, l_outFile.contents, l_overwriteNewer.contents, l_overwriteAll.contents)) != 0.0) {
             throw(JReturn(0.0))
           } else if (jm_contains_1__hU(c_LogConfigTypes__sget_LOGGING(), jgetf_FILE(c_FileUtil__uget_logConfigTypeFactory(this.contents))) != 0.0) {
             l_stringBuffer := c_StringMaker__new_0()
@@ -409,7 +409,7 @@ and c_FileUtil__m_copyToCloud_6__pOOOSZZ = (jp_this, jp_p_file, jp_p_path, jp_p_
               throw(JBreak)
             }
           }
-          l_dataOutputStream := jm_getInstanceForAbFile_1__hO(c_DataOutputStreamFactory__s_getInstance_0(), l_outFile.contents)
+          l_dataOutputStream := jm_getInstanceForAbFile_1__hO__xAbFile(c_DataOutputStreamFactory__s_getInstance_0(), l_outFile.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -417,12 +417,12 @@ and c_FileUtil__m_copyToCloud_6__pOOOSZZ = (jp_this, jp_p_file, jp_p_path, jp_p_
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_copy_2__hOO(this.contents, l_fileInputStream.contents, l_dataOutputStream.contents))
+          ignore(jm_copy_2__hOO__xAbFileInputStream_AbDataOutputStream(this.contents, l_fileInputStream.contents, l_dataOutputStream.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
           throw(JBreak)
-        l_outPath := jm_fixPath_4__hOOOS(this.contents, l_file.contents, l_path.contents, l_realPath.contents, l_cloud.contents)
+        l_outPath := jm_fixPath_4__hOOOS__xAbFile_AbPath_AbPath_String(this.contents, l_file.contents, l_path.contents, l_realPath.contents, l_cloud.contents)
       }
     } catch {
     | JBreak => ()
@@ -465,7 +465,7 @@ and c_FileUtil__m_copyToCloud_6__pOOOSZZ = (jp_this, jp_p_file, jp_p_path, jp_p_
   | JReturn(jrv) => jrv
   }
 }
-and c_FileUtil__m_copyToCloud_2__pOO = (jp_this, jp_p_file, jp_p_outFile) => {
+and c_FileUtil__m_copyToCloud_2__pOO__xAbFile_AbFile = (jp_this, jp_p_file, jp_p_outFile) => {
   let this = ref(jp_this)
   let p_file = ref(jp_p_file)
   let p_outFile = ref(jp_p_outFile)
@@ -474,7 +474,7 @@ and c_FileUtil__m_copyToCloud_2__pOO = (jp_this, jp_p_file, jp_p_outFile) => {
   try {
     l_file := p_file.contents
     l_outFile := p_outFile.contents
-    ignore(jm_copyToCloud_4__hOOZZ(this.contents, l_file.contents, l_outFile.contents, 0.0, 0.0))
+    ignore(jm_copyToCloud_4__hOOZZ__xAbFile_AbFile_boolean_boolean(this.contents, l_file.contents, l_outFile.contents, 0.0, 0.0))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -483,7 +483,7 @@ and c_FileUtil__m_copyToCloud_2__pOO = (jp_this, jp_p_file, jp_p_outFile) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_FileUtil__m_copyToCloud_4__pOOZZ = (jp_this, jp_p_file, jp_p_outFile, jp_p_overwriteNewer, jp_p_overwriteAll) => {
+and c_FileUtil__m_copyToCloud_4__pOOZZ__xAbFile_AbFile_boolean_boolean = (jp_this, jp_p_file, jp_p_outFile, jp_p_overwriteNewer, jp_p_overwriteAll) => {
   let this = ref(jp_this)
   let p_file = ref(jp_p_file)
   let p_outFile = ref(jp_p_outFile)
@@ -505,7 +505,7 @@ and c_FileUtil__m_copyToCloud_4__pOOZZ = (jp_this, jp_p_file, jp_p_outFile, jp_p
     l_stringBuffer := c_StringMaker__new_0()
     try {
       while !((jexc.contents != 0.0)) {
-          if (jnot(jm_copyPrepare_4__hOOZZ(this.contents, l_file.contents, l_outFile.contents, l_overwriteNewer.contents, l_overwriteAll.contents)) != 0.0) {
+          if (jnot(jm_copyPrepare_4__hOOZZ__xAbFile_AbFile_boolean_boolean(this.contents, l_file.contents, l_outFile.contents, l_overwriteNewer.contents, l_overwriteAll.contents)) != 0.0) {
             throw(JReturn(0.0))
           } else if (jm_contains_1__hU(c_LogConfigTypes__sget_LOGGING(), jgetf_FILE(c_FileUtil__uget_logConfigTypeFactory(this.contents))) != 0.0) {
             ignore(jm_delete_2__hII(l_stringBuffer.contents, 0.0, jm_length_0(l_stringBuffer.contents)))
@@ -537,7 +537,7 @@ and c_FileUtil__m_copyToCloud_4__pOOZZ = (jp_this, jp_p_file, jp_p_outFile, jp_p
               throw(JBreak)
             }
           }
-          l_dataOutputStream := jm_getInstanceForAbFile_1__hO(c_DataOutputStreamFactory__s_getInstance_0(), l_outFile.contents)
+          l_dataOutputStream := jm_getInstanceForAbFile_1__hO__xAbFile(c_DataOutputStreamFactory__s_getInstance_0(), l_outFile.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -545,7 +545,7 @@ and c_FileUtil__m_copyToCloud_4__pOOZZ = (jp_this, jp_p_file, jp_p_outFile, jp_p
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_copy_2__hOO(this.contents, l_fileInputStream.contents, l_dataOutputStream.contents))
+          ignore(jm_copy_2__hOO__xAbFileInputStream_AbDataOutputStream(this.contents, l_fileInputStream.contents, l_dataOutputStream.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -593,7 +593,7 @@ and c_FileUtil__m_copyToCloud_4__pOOZZ = (jp_this, jp_p_file, jp_p_outFile, jp_p
   | JReturn(jrv) => jrv
   }
 }
-and c_FileUtil__m_copyPrepare_4__pOOZZ = (jp_this, jp_p_fromFile, jp_p_toFile, jp_p_overwriteNewer, jp_p_overwriteAll) => {
+and c_FileUtil__m_copyPrepare_4__pOOZZ__xAbFile_AbFile_boolean_boolean = (jp_this, jp_p_fromFile, jp_p_toFile, jp_p_overwriteNewer, jp_p_overwriteAll) => {
   let this = ref(jp_this)
   let p_fromFile = ref(jp_p_fromFile)
   let p_toFile = ref(jp_p_toFile)
@@ -727,7 +727,7 @@ and c_FileUtil__m_copyPrepare_4__pOOZZ = (jp_this, jp_p_fromFile, jp_p_toFile, j
   | JReturn(jrv) => jrv
   }
 }
-and c_FileUtil__m_copyFile_2__pOO = (jp_this, jp_p_fromFile, jp_p_toFile) => {
+and c_FileUtil__m_copyFile_2__pOO__xAbFile_AbFile = (jp_this, jp_p_fromFile, jp_p_toFile) => {
   let this = ref(jp_this)
   let p_fromFile = ref(jp_p_fromFile)
   let p_toFile = ref(jp_p_toFile)
@@ -736,7 +736,7 @@ and c_FileUtil__m_copyFile_2__pOO = (jp_this, jp_p_fromFile, jp_p_toFile) => {
   try {
     l_fromFile := p_fromFile.contents
     l_toFile := p_toFile.contents
-    ignore(jm_copyFile_4__hOOZZ(this.contents, l_fromFile.contents, l_toFile.contents, 0.0, 0.0))
+    ignore(jm_copyFile_4__hOOZZ__xAbFile_AbFile_boolean_boolean(this.contents, l_fromFile.contents, l_toFile.contents, 0.0, 0.0))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -745,7 +745,7 @@ and c_FileUtil__m_copyFile_2__pOO = (jp_this, jp_p_fromFile, jp_p_toFile) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_FileUtil__m_copyFile_4__pOOZZ = (jp_this, jp_p_fromFile, jp_p_toFile, jp_p_overwriteNewer, jp_p_overwriteAll) => {
+and c_FileUtil__m_copyFile_4__pOOZZ__xAbFile_AbFile_boolean_boolean = (jp_this, jp_p_fromFile, jp_p_toFile, jp_p_overwriteNewer, jp_p_overwriteAll) => {
   let this = ref(jp_this)
   let p_fromFile = ref(jp_p_fromFile)
   let p_toFile = ref(jp_p_toFile)
@@ -800,18 +800,18 @@ and c_FileUtil__m_copyFile_4__pOOZZ = (jp_this, jp_p_fromFile, jp_p_toFile, jp_p
               throw(JBreak)
             }
           }
-          if (jnot(jm_copyPrepare_4__hOOZZ(this.contents, l_fromFile.contents, l_toFile.contents, l_overwriteNewer.contents, l_overwriteAll.contents)) != 0.0) {
+          if (jnot(jm_copyPrepare_4__hOOZZ__xAbFile_AbFile_boolean_boolean(this.contents, l_fromFile.contents, l_toFile.contents, l_overwriteNewer.contents, l_overwriteAll.contents)) != 0.0) {
             throw(JReturn(0.0))
           }
-          l_dataOutputStream := jm_getInstanceForAbFile_1__hO(c_DataOutputStreamFactory__s_getInstance_0(), l_toFile.contents)
+          l_dataOutputStream := jm_getInstanceForAbFile_1__hO__xAbFile(c_DataOutputStreamFactory__s_getInstance_0(), l_toFile.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_fileInputStream := c_AbFileInputStream__s_createFromAbFile_1__hO(l_fromFile.contents)
+          l_fileInputStream := c_AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_fromFile.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_copy_2__hOO(this.contents, l_fileInputStream.contents, l_dataOutputStream.contents))
+          ignore(jm_copy_2__hOO__xAbFileInputStream_AbDataOutputStream(this.contents, l_fileInputStream.contents, l_dataOutputStream.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -904,7 +904,7 @@ and c_FileUtil__s_getNewDirectory_1__pO = (jp_p_fromFile) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_FileUtil__m_copyDirectoryPortion_6__pOOZZII = (jp_this, jp_p_fromDirectoryAbPath, jp_p_toDirectoryAbPath, jp_p_overwriteNewer, jp_p_overwriteAll, jp_p_current, jp_p_total) => {
+and c_FileUtil__m_copyDirectoryPortion_6__pOOZZII__xAbPath_AbPath_boolean_boolean_int_int = (jp_this, jp_p_fromDirectoryAbPath, jp_p_toDirectoryAbPath, jp_p_overwriteNewer, jp_p_overwriteAll, jp_p_current, jp_p_total) => {
   let this = ref(jp_this)
   let p_fromDirectoryAbPath = ref(jp_p_fromDirectoryAbPath)
   let p_toDirectoryAbPath = ref(jp_p_toDirectoryAbPath)
@@ -927,7 +927,7 @@ and c_FileUtil__m_copyDirectoryPortion_6__pOOZZII = (jp_this, jp_p_fromDirectory
   let l_end = ref(0.0)
   let l_nextFile = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N80906 = ref(0.0)
+  let jfirst_N81026 = ref(0.0)
   let l_path = ref(0.0)
   let l_beginIndex = ref(0.0)
   let l_newPath = ref(0.0)
@@ -939,7 +939,7 @@ and c_FileUtil__m_copyDirectoryPortion_6__pOOZZII = (jp_this, jp_p_fromDirectory
     l_overwriteAll := p_overwriteAll.contents
     l_current := p_current.contents
     l_total := p_total.contents
-    l_file := c_AbFile__s_createAbFileFromAbPath_1__hO(l_fromDirectoryAbPath.contents)
+    l_file := c_AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_fromDirectoryAbPath.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -949,7 +949,7 @@ and c_FileUtil__m_copyDirectoryPortion_6__pOOZZII = (jp_this, jp_p_fromDirectory
         throw(JReturn(0.0))
       }
     }
-    l_fileList := jm_search_2__hOZ(c_FileUtil__uget_directory(this.contents), l_file.contents, 1.0)
+    l_fileList := jm_search_2__hOZ__xAbFile_boolean(c_FileUtil__uget_directory(this.contents), l_file.contents, 1.0)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -1007,11 +1007,11 @@ and c_FileUtil__m_copyDirectoryPortion_6__pOOZZII = (jp_this, jp_p_fromDirectory
     }
     l_nextFile := 0.0
     l_index := l_start.contents
-    jfirst_N80906 := 1.0
-    if !((jfirst_N80906.contents != 0.0)) {
+    jfirst_N81026 := 1.0
+    if !((jfirst_N81026.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N80906 := 0.0
+    jfirst_N81026 := 0.0
     try {
       while !(!((l_index.contents < l_end.contents))) {
           l_nextFile := jm_get_1__hI(l_fileList.contents, l_index.contents)
@@ -1039,19 +1039,19 @@ and c_FileUtil__m_copyDirectoryPortion_6__pOOZZII = (jp_this, jp_p_fromDirectory
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            l_toFile := c_AbFile__s_createAbFileFromAbPath_1__hO(c_AbPath__new_2(l_newPath.contents, jgetf_EMPTY_STRING(c_StringUtil__s_getInstance_0())))
+            l_toFile := c_AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(c_AbPath__new_2(l_newPath.contents, jgetf_EMPTY_STRING(c_StringUtil__s_getInstance_0())))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_copyFile_4__hOOZZ(this.contents, l_nextFile.contents, l_toFile.contents, l_overwriteNewer.contents, l_overwriteAll.contents))
+            ignore(jm_copyFile_4__hOOZZ__xAbFile_AbFile_boolean_boolean(this.contents, l_nextFile.contents, l_toFile.contents, l_overwriteNewer.contents, l_overwriteAll.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
           }
-        if !((jfirst_N80906.contents != 0.0)) {
+        if !((jfirst_N81026.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N80906 := 0.0
+        jfirst_N81026 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -1064,7 +1064,7 @@ and c_FileUtil__m_copyDirectoryPortion_6__pOOZZII = (jp_this, jp_p_fromDirectory
   | JReturn(jrv) => jrv
   }
 }
-and c_FileUtil__m_copyDirectory_2__pOO = (jp_this, jp_p_fromFile, jp_p_to) => {
+and c_FileUtil__m_copyDirectory_2__pOO__xAbFile_AbFile = (jp_this, jp_p_fromFile, jp_p_to) => {
   let this = ref(jp_this)
   let p_fromFile = ref(jp_p_fromFile)
   let p_to = ref(jp_p_to)
@@ -1077,7 +1077,7 @@ and c_FileUtil__m_copyDirectory_2__pOO = (jp_this, jp_p_fromFile, jp_p_to) => {
   let l_size = ref(0.0)
   let l_file = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N82824 = ref(0.0)
+  let jfirst_N82944 = ref(0.0)
   let l_e = ref(0.0)
   try {
     l_fromFile := p_fromFile.contents
@@ -1110,7 +1110,7 @@ and c_FileUtil__m_copyDirectory_2__pOO = (jp_this, jp_p_fromFile, jp_p_to) => {
               throw(JBreak)
             }
           }
-          l_newDirectory := c_FileUtil__s_getNewDirectory_1__hO(l_fromFile.contents)
+          l_newDirectory := c_FileUtil__s_getNewDirectory_1__hO__xAbFile(l_fromFile.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -1118,7 +1118,7 @@ and c_FileUtil__m_copyDirectory_2__pOO = (jp_this, jp_p_fromFile, jp_p_to) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          if (jnot(jm_create_1__hO(c_FileUtil__uget_directory(this.contents), l_newDirectoryAbPath.contents)) != 0.0) {
+          if (jnot(jm_create_1__hO__xAbPath(c_FileUtil__uget_directory(this.contents), l_newDirectoryAbPath.contents)) != 0.0) {
             ignore(jthrow(c_Exception__new_1(jr_concat(jr_str(jr_lit("jls_6ab78281fde63b6b")), jr_strOf(l_newDirectoryAbPath.contents)))))
             if (jexc.contents != 0.0) {
               throw(JBreak)
@@ -1165,11 +1165,11 @@ and c_FileUtil__m_copyDirectory_2__pOO = (jp_this, jp_p_fromFile, jp_p_to) => {
           }
           l_file := 0.0
           l_index := 0.0
-          jfirst_N82824 := 1.0
-          if !((jfirst_N82824.contents != 0.0)) {
+          jfirst_N82944 := 1.0
+          if !((jfirst_N82944.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N82824 := 0.0
+          jfirst_N82944 := 0.0
           try {
             while !(!((l_index.contents < l_size.contents))) {
                 l_file := jr_aget(l_fileArray.contents, l_index.contents)
@@ -1182,7 +1182,7 @@ and c_FileUtil__m_copyDirectory_2__pOO = (jp_this, jp_p_fromFile, jp_p_to) => {
                     throw(JBreak)
                   }
                 } else if (jm_isDirectory_0(l_file.contents) != 0.0) {
-                  ignore(jm_copyDirectory_2__hOU(this.contents, l_file.contents, c_AbFile__s_createAbFileFromAbPath_1__hO(l_newDirectoryAbPath.contents)))
+                  ignore(jm_copyDirectory_2__hOU(this.contents, l_file.contents, c_AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_newDirectoryAbPath.contents)))
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
@@ -1192,10 +1192,10 @@ and c_FileUtil__m_copyDirectory_2__pOO = (jp_this, jp_p_fromFile, jp_p_to) => {
                     throw(JBreak)
                   }
                 }
-              if !((jfirst_N82824.contents != 0.0)) {
+              if !((jfirst_N82944.contents != 0.0)) {
                 l_index := ji((l_index.contents +. 1.0))
               }
-              jfirst_N82824 := 0.0
+              jfirst_N82944 := 0.0
             }
           } catch {
           | JBreak => ()
@@ -1250,7 +1250,7 @@ and c_FileUtil__m_copyDirectory_2__pOO = (jp_this, jp_p_fromFile, jp_p_to) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_FileUtil__m_copy_2__pOO = (jp_this, jp_p_fromAbPath, jp_p_to) => {
+and c_FileUtil__m_copy_2__pOO__xAbPath_AbPath = (jp_this, jp_p_fromAbPath, jp_p_to) => {
   let this = ref(jp_this)
   let p_fromAbPath = ref(jp_p_fromAbPath)
   let p_to = ref(jp_p_to)
@@ -1263,7 +1263,7 @@ and c_FileUtil__m_copy_2__pOO = (jp_this, jp_p_fromAbPath, jp_p_to) => {
   let l_file = ref(0.0)
   let l_fileArray = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N84714 = ref(0.0)
+  let jfirst_N84834 = ref(0.0)
   let l_aFile = ref(0.0)
   let l_e = ref(0.0)
   try {
@@ -1310,21 +1310,21 @@ and c_FileUtil__m_copy_2__pOO = (jp_this, jp_p_fromAbPath, jp_p_to) => {
               throw(JBreak)
             }
           }
-          l_fromLocationFile := c_AbFile__s_createAbFileFromAbPath_1__hO(l_fromAbPath.contents)
+          l_fromLocationFile := c_AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_fromAbPath.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_toLocationFile := c_AbFile__s_createAbFileFromAbPath_1__hO(l_to.contents)
+          l_toLocationFile := c_AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_to.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
           if (jm_isFile_0(l_fromLocationFile.contents) != 0.0) {
             if (jm_isDirectory_0(l_toLocationFile.contents) != 0.0) {
-              l_file := c_AbFile__s_createAbFileWithChild_2__hOS(l_toLocationFile.contents, jm_getName_0(l_fromLocationFile.contents))
+              l_file := c_AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String(l_toLocationFile.contents, jm_getName_0(l_fromLocationFile.contents))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
-              ignore(jm_copyFile_2__hOO(this.contents, l_fromLocationFile.contents, l_file.contents))
+              ignore(jm_copyFile_2__hOO__xAbFile_AbFile(this.contents, l_fromLocationFile.contents, l_file.contents))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
@@ -1363,7 +1363,7 @@ and c_FileUtil__m_copy_2__pOO = (jp_this, jp_p_fromAbPath, jp_p_to) => {
                 }
               }
             } else {
-              ignore(jm_copyFile_2__hOO(this.contents, l_fromLocationFile.contents, l_toLocationFile.contents))
+              ignore(jm_copyFile_2__hOO__xAbFile_AbFile(this.contents, l_fromLocationFile.contents, l_toLocationFile.contents))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
@@ -1411,11 +1411,11 @@ and c_FileUtil__m_copy_2__pOO = (jp_this, jp_p_fromAbPath, jp_p_to) => {
                 throw(JBreak)
               }
               l_index := 0.0
-              jfirst_N84714 := 1.0
-              if !((jfirst_N84714.contents != 0.0)) {
+              jfirst_N84834 := 1.0
+              if !((jfirst_N84834.contents != 0.0)) {
                 l_index := ji((l_index.contents +. 1.0))
               }
-              jfirst_N84714 := 0.0
+              jfirst_N84834 := 0.0
               try {
                 while !(!((l_index.contents < jr_alen(l_fileArray.contents)))) {
                     l_file := jr_aget(l_fileArray.contents, l_index.contents)
@@ -1423,16 +1423,16 @@ and c_FileUtil__m_copy_2__pOO = (jp_this, jp_p_fromAbPath, jp_p_to) => {
                       throw(JBreak)
                     }
                     if (jm_isFile_0(l_file.contents) != 0.0) {
-                      l_aFile := c_AbFile__s_createAbFileWithChild_2__hOS(l_toLocationFile.contents, jm_getName_0(l_file.contents))
+                      l_aFile := c_AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String(l_toLocationFile.contents, jm_getName_0(l_file.contents))
                       if (jexc.contents != 0.0) {
                         throw(JBreak)
                       }
-                      ignore(jm_copyFile_2__hOO(this.contents, l_file.contents, l_aFile.contents))
+                      ignore(jm_copyFile_2__hOO__xAbFile_AbFile(this.contents, l_file.contents, l_aFile.contents))
                       if (jexc.contents != 0.0) {
                         throw(JBreak)
                       }
                     } else if (jm_isDirectory_0(l_file.contents) != 0.0) {
-                      ignore(jm_copyDirectory_2__hOO(this.contents, l_file.contents, l_toLocationFile.contents))
+                      ignore(jm_copyDirectory_2__hOO__xAbFile_AbFile(this.contents, l_file.contents, l_toLocationFile.contents))
                       if (jexc.contents != 0.0) {
                         throw(JBreak)
                       }
@@ -1442,10 +1442,10 @@ and c_FileUtil__m_copy_2__pOO = (jp_this, jp_p_fromAbPath, jp_p_to) => {
                         throw(JBreak)
                       }
                     }
-                  if !((jfirst_N84714.contents != 0.0)) {
+                  if !((jfirst_N84834.contents != 0.0)) {
                     l_index := ji((l_index.contents +. 1.0))
                   }
-                  jfirst_N84714 := 0.0
+                  jfirst_N84834 := 0.0
                 }
               } catch {
               | JBreak => ()
@@ -1466,7 +1466,7 @@ and c_FileUtil__m_copy_2__pOO = (jp_this, jp_p_fromAbPath, jp_p_to) => {
                   throw(JBreak)
                 }
               }
-              ignore(jm_copyDirectory_2__hOO(this.contents, l_fromLocationFile.contents, l_toLocationFile.contents))
+              ignore(jm_copyDirectory_2__hOO__xAbFile_AbFile(this.contents, l_fromLocationFile.contents, l_toLocationFile.contents))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
@@ -1526,7 +1526,7 @@ and c_FileUtil__m_copy_2__pOO = (jp_this, jp_p_fromAbPath, jp_p_to) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_FileUtil__m_shouldSkip_2__pOA = (jp_this, jp_p_file, jp_p_skipFiles) => {
+and c_FileUtil__m_shouldSkip_2__pOA__xAbFile_StringA = (jp_this, jp_p_file, jp_p_skipFiles) => {
   let this = ref(jp_this)
   let p_file = ref(jp_p_file)
   let p_skipFiles = ref(jp_p_skipFiles)
@@ -1535,18 +1535,18 @@ and c_FileUtil__m_shouldSkip_2__pOA = (jp_this, jp_p_file, jp_p_skipFiles) => {
   let l_size = ref(0.0)
   let l_skipFile = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N86563 = ref(0.0)
+  let jfirst_N86683 = ref(0.0)
   try {
     l_file := p_file.contents
     l_skipFiles := p_skipFiles.contents
     l_size := jr_alen(l_skipFiles.contents)
     l_skipFile := 0.0
     l_index := 0.0
-    jfirst_N86563 := 1.0
-    if !((jfirst_N86563.contents != 0.0)) {
+    jfirst_N86683 := 1.0
+    if !((jfirst_N86683.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N86563 := 0.0
+    jfirst_N86683 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_skipFile := jr_aget(l_skipFiles.contents, l_index.contents)
@@ -1556,10 +1556,10 @@ and c_FileUtil__m_shouldSkip_2__pOA = (jp_this, jp_p_file, jp_p_skipFiles) => {
           if (jm_compareTo_1__hS(jm_getPath_0(l_file.contents), l_skipFile.contents) == 0.0) {
             throw(JReturn(1.0))
           }
-        if !((jfirst_N86563.contents != 0.0)) {
+        if !((jfirst_N86683.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N86563 := 0.0
+        jfirst_N86683 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -1581,7 +1581,7 @@ and c_FileUtil__m_write_2__pSS = (jp_this, jp_p_filePath, jp_p_string) => {
   let l_dataOutputStream = ref(0.0)
   let l_fileInputStreamFactory = ref(0.0)
   let l_fileOutputStream = ref(0.0)
-  let jsave_N86975 = ref(0.0)
+  let jsave_N87095 = ref(0.0)
   try {
     l_filePath := p_filePath.contents
     l_string := p_string.contents
@@ -1615,14 +1615,14 @@ and c_FileUtil__m_write_2__pSS = (jp_this, jp_p_filePath, jp_p_string) => {
     } catch {
     | JBreak => ()
     }
-    jsave_N86975 := jexc.contents
+    jsave_N87095 := jexc.contents
     jexc := 0.0
-    ignore(jm_close_1__hO(c_StreamUtil__s_getInstance_0(), l_dataOutputStream.contents))
+    ignore(jm_close_1__hO__xAbDataOutputStream(c_StreamUtil__s_getInstance_0(), l_dataOutputStream.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
     if (jexc.contents == 0.0) {
-      jexc := jsave_N86975.contents
+      jexc := jsave_N87095.contents
     }
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
@@ -1632,7 +1632,7 @@ and c_FileUtil__m_write_2__pSS = (jp_this, jp_p_filePath, jp_p_string) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_FileUtil__m_loadFileAsList_3__pOIA = (jp_this, jp_p_file, jp_p_max, jp_p_byteArray1) => {
+and c_FileUtil__m_loadFileAsList_3__pOIA__xAbFile_int_byteA = (jp_this, jp_p_file, jp_p_max, jp_p_byteArray1) => {
   let this = ref(jp_this)
   let p_file = ref(jp_p_file)
   let p_max = ref(jp_p_max)
@@ -1643,7 +1643,7 @@ and c_FileUtil__m_loadFileAsList_3__pOIA = (jp_this, jp_p_file, jp_p_max, jp_p_b
     l_file := p_file.contents
     l_max := p_max.contents
     l_byteArray1 := p_byteArray1.contents
-    jm_loadFileAsList_3__hOIA(c_FileUtil2__s_getInstance_0(), l_file.contents, l_max.contents, l_byteArray1.contents)
+    jm_loadFileAsList_3__hOIA__xAbFile_int_byteA(c_FileUtil2__s_getInstance_0(), l_file.contents, l_max.contents, l_byteArray1.contents)
 }
 // The String literals (UTF-16 code units) of this file
 jr_deflit("jls_78a3ef91796e15ea", [87, 114, 105, 116, 101, 32, 102, 105, 108, 101, 58, 32])

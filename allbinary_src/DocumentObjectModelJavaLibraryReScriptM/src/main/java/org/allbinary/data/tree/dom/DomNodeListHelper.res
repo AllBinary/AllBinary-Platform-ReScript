@@ -61,7 +61,7 @@ and c_DomNodeListHelper__s_getVector_1__pO = (jp_p_nodeList) => {
   let l_vector = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N67539 = ref(0.0)
+  let jfirst_N67641 = ref(0.0)
   try {
     ignore(c_DomNodeListHelper__clinit())
     l_nodeList := p_nodeList.contents
@@ -74,21 +74,21 @@ and c_DomNodeListHelper__s_getVector_1__pO = (jp_p_nodeList) => {
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N67539 := 1.0
-    if !((jfirst_N67539.contents != 0.0)) {
+    jfirst_N67641 := 1.0
+    if !((jfirst_N67641.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N67539 := 0.0
+    jfirst_N67641 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           ignore(jm_add_1__hS(l_vector.contents, c_DomNodeHelper__s_getTextNodeValue_1__hU(jm_item_1__hI(l_nodeList.contents, l_index.contents))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N67539.contents != 0.0)) {
+        if !((jfirst_N67641.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N67539 := 0.0
+        jfirst_N67641 := 0.0
       }
     } catch {
     | JBreak => ()

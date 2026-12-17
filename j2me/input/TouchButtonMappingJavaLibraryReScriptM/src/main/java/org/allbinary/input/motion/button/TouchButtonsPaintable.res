@@ -78,15 +78,15 @@ and c_TouchButtonsPaintable__new_1 = (jp_p_basicColor) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_TouchButtonsPaintable__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_TouchButtonsPaintable__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
   let l_list = ref(0.0)
   let l_touchButton = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N68955 = ref(0.0)
-  let jfirst_N69114 = ref(0.0)
+  let jfirst_N68982 = ref(0.0)
+  let jfirst_N69141 = ref(0.0)
   try {
     l_graphics := p_graphics.contents
     l_list := jm_getList_0(c_TouchButtonsPaintable__uget_touchButtonFactory(this.contents))
@@ -99,19 +99,19 @@ and c_TouchButtonsPaintable__m_paint_1__pO = (jp_this, jp_p_graphics) => {
     }
     l_touchButton := 0.0
     l_index := jm_size_0(l_list.contents)
-    jfirst_N68955 := 1.0
-    jfirst_N68955 := 0.0
+    jfirst_N68982 := 1.0
+    jfirst_N68982 := 0.0
     try {
       while !(!((jr_predec(l_index) >= 0.0))) {
           l_touchButton := jr_aget(jgetf_objectArray(l_list.contents), l_index.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_paint_1__hO(l_touchButton.contents, l_graphics.contents))
+          ignore(jm_paint_1__hO__xGraphics(l_touchButton.contents, l_graphics.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        jfirst_N68955 := 0.0
+        jfirst_N68982 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -120,19 +120,19 @@ and c_TouchButtonsPaintable__m_paint_1__pO = (jp_this, jp_p_graphics) => {
       throw(JReturn(0.0))
     }
     l_index := jm_size_0(l_list.contents)
-    jfirst_N69114 := 1.0
-    jfirst_N69114 := 0.0
+    jfirst_N69141 := 1.0
+    jfirst_N69141 := 0.0
     try {
       while !(!((jr_predec(l_index) >= 0.0))) {
           l_touchButton := jr_aget(jgetf_objectArray(l_list.contents), l_index.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_paintHint_1__hO(l_touchButton.contents, l_graphics.contents))
+          ignore(jm_paintHint_1__hO__xGraphics(l_touchButton.contents, l_graphics.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        jfirst_N69114 := 0.0
+        jfirst_N69141 := 0.0
       }
     } catch {
     | JBreak => ()

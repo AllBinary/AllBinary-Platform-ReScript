@@ -95,7 +95,7 @@ and c_LazyImageRotationAnimation__init_5 = (jp_this, jp_p_layoutIndex, jp_p_inst
       throw(JReturn(0.0))
     }
     // local class ActualRotationAnimation
-    ignore(c_LazyImageRotationAnimation__uset_animation(this.contents, c_ActualRotationAnimation__new_1(this.contents)))
+    ignore(c_LazyImageRotationAnimation__uset_animation(this.contents, c_ActualRotationAnimation__initCaptured(c_ActualRotationAnimation__new_1(this.contents), l_animationBehavior.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -136,7 +136,7 @@ and c_LazyImageRotationAnimation__m_setRealAnimation_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_setState_1__hO(c_LazyImageRotationAnimation__uget_animation(this.contents), l_animation.contents))
+          ignore(jm_setState_1__hO__xIndexedAnimation(c_LazyImageRotationAnimation__uget_animation(this.contents), l_animation.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -185,13 +185,13 @@ and c_LazyImageRotationAnimation__m_getAnimationBehavior_0 = (jp_this) => {
   let this = ref(jp_this)
     jm_getAnimationBehavior_0(c_LazyImageRotationAnimation__uget_animation(this.contents))
 }
-and c_LazyImageRotationAnimation__m_set_1__pO = (jp_this, jp_p_gl) => {
+and c_LazyImageRotationAnimation__m_set_1__pO__xGL = (jp_this, jp_p_gl) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let l_gl = ref(0.0)
   try {
     l_gl := p_gl.contents
-    ignore(jm_set_1__hO(c_LazyImageRotationAnimation__uget_animation(this.contents), l_gl.contents))
+    ignore(jm_set_1__hO__xGL(c_LazyImageRotationAnimation__uget_animation(this.contents), l_gl.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -347,13 +347,13 @@ and c_LazyImageRotationAnimation__m_previousRotationZ_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_LazyImageRotationAnimation__m_changeBasicColor_1__pO = (jp_this, jp_p_basicColor) => {
+and c_LazyImageRotationAnimation__m_changeBasicColor_1__pO__xBasicColor = (jp_this, jp_p_basicColor) => {
   let this = ref(jp_this)
   let p_basicColor = ref(jp_p_basicColor)
   let l_basicColor = ref(0.0)
   try {
     l_basicColor := p_basicColor.contents
-    ignore(jm_changeBasicColor_1__hO(c_LazyImageRotationAnimation__uget_animation(this.contents), l_basicColor.contents))
+    ignore(jm_changeBasicColor_1__hO__xBasicColor(c_LazyImageRotationAnimation__uget_animation(this.contents), l_basicColor.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -457,13 +457,13 @@ and c_LazyImageRotationAnimation__m_isLastFrame_0 = (jp_this) => {
   let this = ref(jp_this)
     jm_isLastFrame_0(c_LazyImageRotationAnimation__uget_animation(this.contents))
 }
-and c_LazyImageRotationAnimation__m_setSequence_1__pA = (jp_this, jp_p_sequence) => {
+and c_LazyImageRotationAnimation__m_setSequence_1__pA__xintA = (jp_this, jp_p_sequence) => {
   let this = ref(jp_this)
   let p_sequence = ref(jp_p_sequence)
   let l_sequence = ref(0.0)
   try {
     l_sequence := p_sequence.contents
-    ignore(jm_setSequence_1__hA(c_LazyImageRotationAnimation__uget_animation(this.contents), l_sequence.contents))
+    ignore(jm_setSequence_1__hA__xintA(c_LazyImageRotationAnimation__uget_animation(this.contents), l_sequence.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -480,7 +480,7 @@ and c_LazyImageRotationAnimation__m_getWidth_0 = (jp_this) => {
   let this = ref(jp_this)
     jm_getWidth_0(c_LazyImageRotationAnimation__uget_animation(this.contents))
 }
-and c_LazyImageRotationAnimation__m_paintXY_3__pOII = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
+and c_LazyImageRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_x = ref(jp_p_x)
@@ -493,11 +493,11 @@ and c_LazyImageRotationAnimation__m_paintXY_3__pOII = (jp_this, jp_p_graphics, j
     l_graphics := p_graphics.contents
     l_x := p_x.contents
     l_y := p_y.contents
-    ignore(jm_paintXY_3__hOII(c_LazyImageRotationAnimation__uget_animation(this.contents), l_graphics.contents, l_x.contents, l_y.contents))
+    ignore(jm_paintXY_3__hOII__xGraphics_int_int(c_LazyImageRotationAnimation__uget_animation(this.contents), l_graphics.contents, l_x.contents, l_y.contents))
     try {
       while !((jexc.contents != 0.0)) {
           throw(JBreak)
-        ignore(jm_paintXY_3__hOII(c_LazyImageRotationAnimation__uget_animation(this.contents), l_graphics.contents, l_x.contents, l_y.contents))
+        ignore(jm_paintXY_3__hOII__xGraphics_int_int(c_LazyImageRotationAnimation__uget_animation(this.contents), l_graphics.contents, l_x.contents, l_y.contents))
       }
     } catch {
     | JBreak => ()
@@ -518,7 +518,7 @@ and c_LazyImageRotationAnimation__m_paintXY_3__pOII = (jp_this, jp_p_graphics, j
   | JReturn(jrv) => jrv
   }
 }
-and c_LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII = (jp_this, jp_p_graphics, jp_p_x, jp_p_y, jp_p_z) => {
+and c_LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int = (jp_this, jp_p_graphics, jp_p_x, jp_p_y, jp_p_z) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_x = ref(jp_p_x)
@@ -534,11 +534,11 @@ and c_LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII = (jp_this, jp_p_gra
     l_x := p_x.contents
     l_y := p_y.contents
     l_z := p_z.contents
-    ignore(jm_paintThreedXYZ_4__hOIII(c_LazyImageRotationAnimation__uget_animation(this.contents), l_graphics.contents, l_x.contents, l_y.contents, l_z.contents))
+    ignore(jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(c_LazyImageRotationAnimation__uget_animation(this.contents), l_graphics.contents, l_x.contents, l_y.contents, l_z.contents))
     try {
       while !((jexc.contents != 0.0)) {
           throw(JBreak)
-        ignore(jm_paintThreedXYZ_4__hOIII(c_LazyImageRotationAnimation__uget_animation(this.contents), l_graphics.contents, l_x.contents, l_y.contents, l_z.contents))
+        ignore(jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(c_LazyImageRotationAnimation__uget_animation(this.contents), l_graphics.contents, l_x.contents, l_y.contents, l_z.contents))
       }
     } catch {
     | JBreak => ()
@@ -578,7 +578,17 @@ and c_LazyImageRotationAnimation__m_toString_0 = (jp_this) => {
   }
 }
 // jclass ActualRotationAnimation extends RotationAnimation
-// jfield ActualRotationAnimation lazyImageRotationAnimation index
+// jfield ActualRotationAnimation c_animationBehavior lazyImageRotationAnimation index
+and c_ActualRotationAnimation__initCaptured = (jp_this, jp_p_c_animationBehavior) => {
+  let this = ref(jp_this)
+  let p_c_animationBehavior = ref(jp_p_c_animationBehavior)
+    if (this.contents == 0.0) {
+      0.0
+    } else {
+      ignore(c_ActualRotationAnimation__uset_c_animationBehavior(this.contents, p_c_animationBehavior.contents))
+      this.contents
+    }
+}
 // jouter ActualRotationAnimation LazyImageRotationAnimation
 let c_ActualRotationAnimation__sinit = ref(0.0)
 and c_ActualRotationAnimation__clinit = () => {
@@ -594,30 +604,30 @@ and c_ActualRotationAnimation__initFields = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_LazyImageRotationAnimation__init_1 = (jp_this, jp_p_lazyImageRotationAnimation) => {
+and c_ActualRotationAnimation__init_1 = (jp_this, jp_p_lazyImageRotationAnimation) => {
   let this = ref(jp_this)
   let p_lazyImageRotationAnimation = ref(jp_p_lazyImageRotationAnimation)
   let l_lazyImageRotationAnimation = ref(0.0)
   try {
     l_lazyImageRotationAnimation := p_lazyImageRotationAnimation.contents
-    ignore(c_RotationAnimation__init_3(this.contents, c_AngleInfo__s_getInstance_1__hI(jgetf_QUARTER_TOTAL_ANGLE(c_AngleFactory__s_getInstance_0())), c_CircularIndexUtil__s_createInstance_1__hI(4.0), c_LazyImageRotationAnimation__uget_animationBehavior(this.contents)))
+    ignore(c_RotationAnimation__init_3(this.contents, c_AngleInfo__s_getInstance_1__hI(jgetf_QUARTER_TOTAL_ANGLE(c_AngleFactory__s_getInstance_0())), c_CircularIndexUtil__s_createInstance_1__hI(4.0), c_ActualRotationAnimation__uget_c_animationBehavior(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_LazyImageRotationAnimation__initFields(this.contents))
-    ignore(c_LazyImageRotationAnimation__uset_lazyImageRotationAnimation(this.contents, l_lazyImageRotationAnimation.contents))
+    ignore(c_ActualRotationAnimation__initFields(this.contents))
+    ignore(c_ActualRotationAnimation__uset_lazyImageRotationAnimation(this.contents, l_lazyImageRotationAnimation.contents))
     0.0
   } catch {
   | JReturn(jrv) => jrv
   }
 }
-and c_LazyImageRotationAnimation__new_1 = (jp_p_lazyImageRotationAnimation) => {
+and c_ActualRotationAnimation__new_1 = (jp_p_lazyImageRotationAnimation) => {
   let p_lazyImageRotationAnimation = ref(jp_p_lazyImageRotationAnimation)
   let this = ref(0.0)
   try {
-    ignore(c_LazyImageRotationAnimation__clinit())
-    this := jnew(jcid_LazyImageRotationAnimation, jsize_LazyImageRotationAnimation)
-    ignore(c_LazyImageRotationAnimation__init_1(this.contents, p_lazyImageRotationAnimation.contents))
+    ignore(c_ActualRotationAnimation__clinit())
+    this := jnew(jcid_ActualRotationAnimation, jsize_ActualRotationAnimation)
+    ignore(c_ActualRotationAnimation__init_1(this.contents, p_lazyImageRotationAnimation.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -626,19 +636,19 @@ and c_LazyImageRotationAnimation__new_1 = (jp_p_lazyImageRotationAnimation) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_LazyImageRotationAnimation__m_setFrame_1__pI = (jp_this, jp_p_index) => {
+and c_ActualRotationAnimation__m_setFrame_1__pI = (jp_this, jp_p_index) => {
   let this = ref(jp_this)
   let p_index = ref(jp_p_index)
   let l_index = ref(0.0)
     l_index := p_index.contents
-    ignore(c_LazyImageRotationAnimation__uset_index(this.contents, l_index.contents))
+    ignore(c_ActualRotationAnimation__uset_index(this.contents, l_index.contents))
     0.0
 }
-and c_LazyImageRotationAnimation__m_getFrame_0 = (jp_this) => {
+and c_ActualRotationAnimation__m_getFrame_0 = (jp_this) => {
   let this = ref(jp_this)
-    c_LazyImageRotationAnimation__uget_index(this.contents)
+    c_ActualRotationAnimation__uget_index(this.contents)
 }
-and c_LazyImageRotationAnimation__m_paintXY_3__pOII = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
+and c_ActualRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_x = ref(jp_p_x)
@@ -652,12 +662,12 @@ and c_LazyImageRotationAnimation__m_paintXY_3__pOII = (jp_this, jp_p_graphics, j
     l_graphics := p_graphics.contents
     l_x := p_x.contents
     l_y := p_y.contents
-    ignore(jm_insertFirst_1__hO(c_ImageCacheFactory__s_getInstance_0(), this.contents))
+    ignore(jm_insertFirst_1__hO(c_ImageCacheFactory__s_getInstance_0(), c_ActualRotationAnimation__uget_jouter(this.contents)))
     try {
       while !((jexc.contents != 0.0)) {
-          ignore(jsetf_animation(c_LazyImageRotationAnimation__uget_lazyImageRotationAnimation(this.contents), jgetf_NULL_INDEX_ANIMATION(c_LazyImageRotationAnimation__uget_lazyImageRotationAnimation(this.contents))))
+          ignore(jsetf_animation(c_ActualRotationAnimation__uget_lazyImageRotationAnimation(this.contents), jgetf_NULL_INDEX_ANIMATION(c_ActualRotationAnimation__uget_lazyImageRotationAnimation(this.contents))))
           throw(JBreak)
-        ignore(jm_insertFirst_1__hO(c_ImageCacheFactory__s_getInstance_0(), this.contents))
+        ignore(jm_insertFirst_1__hO(c_ImageCacheFactory__s_getInstance_0(), c_ActualRotationAnimation__uget_jouter(this.contents)))
       }
     } catch {
     | JBreak => ()
@@ -669,7 +679,7 @@ and c_LazyImageRotationAnimation__m_paintXY_3__pOII = (jp_this, jp_p_graphics, j
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_put_4__hSOSU(l_logUtil.contents, jgetf_EXCEPTION(c_LazyImageRotationAnimation__uget_commonStrings(this.contents)), this.contents, jgetf_PROCESS(c_LazyImageRotationAnimation__uget_commonStrings(this.contents)), l_e.contents))
+      ignore(jm_put_4__hSOSU(l_logUtil.contents, jgetf_EXCEPTION(c_ActualRotationAnimation__uget_commonStrings(this.contents)), this.contents, jgetf_PROCESS(c_ActualRotationAnimation__uget_commonStrings(this.contents)), l_e.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -682,7 +692,7 @@ and c_LazyImageRotationAnimation__m_paintXY_3__pOII = (jp_this, jp_p_graphics, j
   | JReturn(jrv) => jrv
   }
 }
-and c_LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII = (jp_this, jp_p_graphics, jp_p_x, jp_p_y, jp_p_z) => {
+and c_ActualRotationAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int = (jp_this, jp_p_graphics, jp_p_x, jp_p_y, jp_p_z) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_x = ref(jp_p_x)
@@ -699,12 +709,12 @@ and c_LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII = (jp_this, jp_p_gra
     l_x := p_x.contents
     l_y := p_y.contents
     l_z := p_z.contents
-    ignore(jm_insertFirst_1__hO(c_ImageCacheFactory__s_getInstance_0(), this.contents))
+    ignore(jm_insertFirst_1__hO(c_ImageCacheFactory__s_getInstance_0(), c_ActualRotationAnimation__uget_jouter(this.contents)))
     try {
       while !((jexc.contents != 0.0)) {
-          ignore(jsetf_animation(c_LazyImageRotationAnimation__uget_lazyImageRotationAnimation(this.contents), jgetf_NULL_INDEX_ANIMATION(c_LazyImageRotationAnimation__uget_lazyImageRotationAnimation(this.contents))))
+          ignore(jsetf_animation(c_ActualRotationAnimation__uget_lazyImageRotationAnimation(this.contents), jgetf_NULL_INDEX_ANIMATION(c_ActualRotationAnimation__uget_lazyImageRotationAnimation(this.contents))))
           throw(JBreak)
-        ignore(jm_insertFirst_1__hO(c_ImageCacheFactory__s_getInstance_0(), this.contents))
+        ignore(jm_insertFirst_1__hO(c_ImageCacheFactory__s_getInstance_0(), c_ActualRotationAnimation__uget_jouter(this.contents)))
       }
     } catch {
     | JBreak => ()
@@ -716,7 +726,7 @@ and c_LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII = (jp_this, jp_p_gra
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_put_4__hSOSU(l_logUtil.contents, jgetf_EXCEPTION(c_LazyImageRotationAnimation__uget_commonStrings(this.contents)), this.contents, jgetf_PROCESS(c_LazyImageRotationAnimation__uget_commonStrings(this.contents)), l_e.contents))
+      ignore(jm_put_4__hSOSU(l_logUtil.contents, jgetf_EXCEPTION(c_ActualRotationAnimation__uget_commonStrings(this.contents)), this.contents, jgetf_PROCESS(c_ActualRotationAnimation__uget_commonStrings(this.contents)), l_e.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }

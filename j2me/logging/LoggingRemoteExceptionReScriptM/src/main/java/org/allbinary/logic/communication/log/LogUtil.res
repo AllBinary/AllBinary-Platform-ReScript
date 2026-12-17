@@ -93,7 +93,7 @@ and c_LogUtil__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_LogUtil__m_putL_1__pO = (jp_this, jp_p_log) => {
+and c_LogUtil__m_putL_1__pO__xLog = (jp_this, jp_p_log) => {
   let this = ref(jp_this)
   let p_log = ref(jp_p_log)
   let l_log = ref(0.0)
@@ -122,7 +122,7 @@ and c_LogUtil__m_putL_1__pO = (jp_this, jp_p_log) => {
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_put_4__hSOSO(this.contents, l_specialMessage.contents, l_anyType.contents, l_functionName.contents, l_exception.contents))
+      ignore(jm_put_4__hSOSO__xString_Any_String_Any(this.contents, l_specialMessage.contents, l_anyType.contents, l_functionName.contents, l_exception.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -132,7 +132,7 @@ and c_LogUtil__m_putL_1__pO = (jp_this, jp_p_log) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_LogUtil__m_putF_3__pSOS = (jp_this, jp_p_specialMessage, jp_p_anyType, jp_p_functionName) => {
+and c_LogUtil__m_putF_3__pSOS__xString_Any_String = (jp_this, jp_p_specialMessage, jp_p_anyType, jp_p_functionName) => {
   let this = ref(jp_this)
   let p_specialMessage = ref(jp_p_specialMessage)
   let p_anyType = ref(jp_p_anyType)
@@ -158,7 +158,7 @@ and c_LogUtil__m_putFS_3__pSSS = (jp_this, jp_p_specialMessage, jp_p_className, 
     l_functionName := p_functionName.contents
     0.0
 }
-and c_LogUtil__m_put_4__pSOSO = (jp_this, jp_p_specialMessage, jp_p_anyType, jp_p_functionName, jp_p_exception) => {
+and c_LogUtil__m_put_4__pSOSO__xString_Any_String_Any = (jp_this, jp_p_specialMessage, jp_p_anyType, jp_p_functionName, jp_p_exception) => {
   let this = ref(jp_this)
   let p_specialMessage = ref(jp_p_specialMessage)
   let p_anyType = ref(jp_p_anyType)
@@ -196,7 +196,7 @@ and c_LogUtil__m_put_4__pSOSO = (jp_this, jp_p_specialMessage, jp_p_anyType, jp_
             throw(JReturn(0.0))
           }
         }
-        l_message := jm_get_4__hSSSO(c_LogFormatUtil__s_getInstance_0(), l_className.contents, l_functionName.contents, l_specialMessage.contents, l_exception.contents)
+        l_message := jm_get_4__hSSSO__xString_String_String_Any(c_LogFormatUtil__s_getInstance_0(), l_className.contents, l_functionName.contents, l_specialMessage.contents, l_exception.contents)
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
@@ -233,7 +233,7 @@ and c_LogUtil__m_put_4__pSOSO = (jp_this, jp_p_specialMessage, jp_p_anyType, jp_
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
-              ignore(jm_get_1__hO(c_XmlRpcRemoteLogClient__new_1(c_LogUtil__uget_abeClientInformation(this.contents)), l_hashtable.contents))
+              ignore(jm_get_1__hO__xABHashtable(c_XmlRpcRemoteLogClient__new_1(c_LogUtil__uget_abeClientInformation(this.contents)), l_hashtable.contents))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }

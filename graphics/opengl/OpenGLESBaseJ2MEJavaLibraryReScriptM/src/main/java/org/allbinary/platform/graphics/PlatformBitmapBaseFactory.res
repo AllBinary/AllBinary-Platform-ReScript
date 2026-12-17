@@ -67,7 +67,7 @@ and c_PlatformBitmapBaseFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_PlatformBitmapBaseFactory__m_createBitmap_1__pO = (jp_this, jp_p_image) => {
+and c_PlatformBitmapBaseFactory__m_createBitmap_1__pO__xImage = (jp_this, jp_p_image) => {
   let this = ref(jp_this)
   let p_image = ref(jp_p_image)
   let l_image = ref(0.0)

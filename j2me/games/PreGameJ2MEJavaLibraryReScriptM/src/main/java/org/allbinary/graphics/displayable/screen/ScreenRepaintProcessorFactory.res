@@ -72,7 +72,7 @@ and c_ScreenRepaintProcessorFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ScreenRepaintProcessorFactory__m_create_1__pO = (jp_this, jp_p_displayable) => {
+and c_ScreenRepaintProcessorFactory__m_create_1__pO__xDisplayable = (jp_this, jp_p_displayable) => {
   let this = ref(jp_this)
   let p_displayable = ref(jp_p_displayable)
   let l_displayable = ref(0.0)

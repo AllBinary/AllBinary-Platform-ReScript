@@ -80,7 +80,7 @@ and c_BasicTextEmailHelperFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicTextEmailHelperFactory__m_getInstance_2__pOO = (jp_this, jp_p_hashMap, jp_p_pageContext) => {
+and c_BasicTextEmailHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext = (jp_this, jp_p_hashMap, jp_p_pageContext) => {
   let this = ref(jp_this)
   let p_hashMap = ref(jp_p_hashMap)
   let p_pageContext = ref(jp_p_pageContext)
@@ -88,7 +88,7 @@ and c_BasicTextEmailHelperFactory__m_getInstance_2__pOO = (jp_this, jp_p_hashMap
   let l_pageContext = ref(0.0)
     l_hashMap := p_hashMap.contents
     l_pageContext := p_pageContext.contents
-    c_HelperFactory__s_getInstance_4__hSSOO(c_BasicTextEmailHelperFactory__uget_FACTORYNAME(this.contents), c_BasicTextEmailHelperFactory__uget_CLASSNAME(this.contents), l_hashMap.contents, l_pageContext.contents)
+    c_HelperFactory__s_getInstance_4__hSSOO__xString_String_HashMap_PageContext(c_BasicTextEmailHelperFactory__uget_FACTORYNAME(this.contents), c_BasicTextEmailHelperFactory__uget_CLASSNAME(this.contents), l_hashMap.contents, l_pageContext.contents)
 }
 // The String literals (UTF-16 code units) of this file
 jr_deflit("jls_5dcef0b8bf1836ad", [97, 100, 109, 105, 110, 46, 116, 97, 103, 104, 101, 108, 112, 101, 114, 115, 46, 66, 97, 115, 105, 99, 84, 101, 120, 116, 69, 109, 97, 105, 108, 72, 101, 108, 112, 101, 114])

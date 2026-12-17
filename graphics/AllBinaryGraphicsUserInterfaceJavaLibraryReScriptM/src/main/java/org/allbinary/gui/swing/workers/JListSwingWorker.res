@@ -44,11 +44,11 @@ and c_JListSwingWorker__init_2 = (jp_this, jp_p_jList, jp_p_listModel) => {
       throw(JReturn(0.0))
     }
     ignore(c_JListSwingWorker__initFields(this.contents))
-    ignore(jm_setJList_1__hO(this.contents, l_jList.contents))
+    ignore(jm_setJList_1__hO__xJList(this.contents, l_jList.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setListModel_1__hO(this.contents, l_listModel.contents))
+    ignore(jm_setListModel_1__hO__xListModel(this.contents, l_listModel.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -93,7 +93,7 @@ and c_JListSwingWorker__m_getJList_0 = (jp_this) => {
   let this = ref(jp_this)
     c_JListSwingWorker__uget_jList(this.contents)
 }
-and c_JListSwingWorker__m_setJList_1__pO = (jp_this, jp_p_jList) => {
+and c_JListSwingWorker__m_setJList_1__pO__xJList = (jp_this, jp_p_jList) => {
   let this = ref(jp_this)
   let p_jList = ref(jp_p_jList)
   let l_jList = ref(0.0)
@@ -105,7 +105,7 @@ and c_JListSwingWorker__m_getListModel_0 = (jp_this) => {
   let this = ref(jp_this)
     c_JListSwingWorker__uget_listModel(this.contents)
 }
-and c_JListSwingWorker__m_setListModel_1__pO = (jp_this, jp_p_listModel) => {
+and c_JListSwingWorker__m_setListModel_1__pO__xListModel = (jp_this, jp_p_listModel) => {
   let this = ref(jp_this)
   let p_listModel = ref(jp_p_listModel)
   let l_listModel = ref(0.0)

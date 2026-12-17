@@ -85,7 +85,7 @@ and c_ExceptionUtil__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ExceptionUtil__m_getStackTrace_1__pO = (jp_this, jp_p_e) => {
+and c_ExceptionUtil__m_getStackTrace_1__pO__xThrowable = (jp_this, jp_p_e) => {
   let this = ref(jp_this)
   let p_e = ref(jp_p_e)
   let l_e = ref(0.0)

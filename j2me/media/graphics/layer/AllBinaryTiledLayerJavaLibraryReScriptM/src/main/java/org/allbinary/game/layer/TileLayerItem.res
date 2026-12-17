@@ -82,7 +82,7 @@ and c_TileLayerItem__new_6 = (jp_p_label, jp_p_tiledLayer, jp_p_layout, jp_p_alt
   | JReturn(jrv) => jrv
   }
 }
-and c_TileLayerItem__m_setOwner_1__pO = (jp_this, jp_p_owner) => {
+and c_TileLayerItem__m_setOwner_1__pO__xScreen = (jp_this, jp_p_owner) => {
   let this = ref(jp_this)
   let p_owner = ref(jp_p_owner)
   let l_owner = ref(0.0)
@@ -119,7 +119,7 @@ and c_TileLayerItem__m_getPrefContentWidth_1__pI = (jp_this, jp_p_height) => {
     l_height := p_height.contents
     jm_getWidth_0(c_TileLayerItem__uget_tiledLayer(this.contents))
 }
-and c_TileLayerItem__m_paintXY_3__pOII = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
+and c_TileLayerItem__m_paintXY_3__pOII__xGraphics_int_int = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_x = ref(jp_p_x)
@@ -135,7 +135,7 @@ and c_TileLayerItem__m_paintXY_3__pOII = (jp_this, jp_p_graphics, jp_p_x, jp_p_y
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_paint_1__hO(c_TileLayerItem__uget_tiledLayer(this.contents), l_graphics.contents))
+    ignore(jm_paint_1__hO__xGraphics(c_TileLayerItem__uget_tiledLayer(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -144,7 +144,7 @@ and c_TileLayerItem__m_paintXY_3__pOII = (jp_this, jp_p_graphics, jp_p_x, jp_p_y
   | JReturn(jrv) => jrv
   }
 }
-and c_TileLayerItem__m_paintUnselected_3__pOII = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
+and c_TileLayerItem__m_paintUnselected_3__pOII__xGraphics_int_int = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_x = ref(jp_p_x)

@@ -90,7 +90,7 @@ and c_PopupMenuInputProcessor__new_4 = (jp_p_gameKeyEventList, jp_p_playerInputI
   | JReturn(jrv) => jrv
   }
 }
-and c_PopupMenuInputProcessor__m_init_1__pO = (jp_this, jp_p_rectangle) => {
+and c_PopupMenuInputProcessor__m_init_1__pO__xRectangle = (jp_this, jp_p_rectangle) => {
   let this = ref(jp_this)
   let p_rectangle = ref(jp_p_rectangle)
   let l_rectangle = ref(0.0)
@@ -130,7 +130,7 @@ and c_PopupMenuInputProcessor__m_processInputList_0 = (jp_this) => {
   let l_key = ref(0.0)
   let l_gameKeyEvent = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N82819 = ref(0.0)
+  let jfirst_N82909 = ref(0.0)
   let l_e = ref(0.0)
   try {
     l_motionInputsIndex := jm_processMotionInputs_0(this.contents)
@@ -147,11 +147,11 @@ and c_PopupMenuInputProcessor__m_processInputList_0 = (jp_this) => {
           l_key := 0.0
           l_gameKeyEvent := 0.0
           l_index := 0.0
-          jfirst_N82819 := 1.0
-          if !((jfirst_N82819.contents != 0.0)) {
+          jfirst_N82909 := 1.0
+          if !((jfirst_N82909.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N82819 := 0.0
+          jfirst_N82909 := 0.0
           try {
             while !(!((l_index.contents < l_size.contents))) {
                 l_gameKeyEvent := jr_aget(jgetf_objectArray(l_list.contents), l_index.contents)
@@ -167,10 +167,10 @@ and c_PopupMenuInputProcessor__m_processInputList_0 = (jp_this) => {
                     throw(JBreak)
                   }
                 }
-              if !((jfirst_N82819.contents != 0.0)) {
+              if !((jfirst_N82909.contents != 0.0)) {
                 l_index := ji((l_index.contents +. 1.0))
               }
-              jfirst_N82819 := 0.0
+              jfirst_N82909 := 0.0
             }
           } catch {
           | JBreak => ()
@@ -225,7 +225,7 @@ and c_PopupMenuInputProcessor__m_processMotionInputs_0 = (jp_this) => {
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_processMotionInput_1__hO(this.contents, l_motionGestureEvent.contents))
+      ignore(jm_processMotionInput_1__hO__xMotionGestureEvent(this.contents, l_motionGestureEvent.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -239,7 +239,7 @@ and c_PopupMenuInputProcessor__m_processMotionInputs_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_PopupMenuInputProcessor__m_processMotionInput_1__pO = (jp_this, jp_p_motionGestureEvent) => {
+and c_PopupMenuInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent = (jp_this, jp_p_motionGestureEvent) => {
   let this = ref(jp_this)
   let p_motionGestureEvent = ref(jp_p_motionGestureEvent)
   let l_motionGestureEvent = ref(0.0)

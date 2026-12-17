@@ -77,7 +77,7 @@ and c_TestInputForMotionRectanglesResultsWorker__m_getMotionRectanglesVector_0 =
   let this = ref(jp_this)
     c_TestInputForMotionRectanglesResultsWorker__uget_motionRectanglesVector(this.contents)
 }
-and c_TestInputForMotionRectanglesResultsWorker__m_onMotionRectanglesImageComparisonResultsEvent_1__pO = (jp_this, jp_p_motionRectanglesImageComparisonResultsEvent) => {
+and c_TestInputForMotionRectanglesResultsWorker__m_onMotionRectanglesImageComparisonResultsEvent_1__pO__xMotionRectanglesResultsEvent = (jp_this, jp_p_motionRectanglesImageComparisonResultsEvent) => {
   let this = ref(jp_this)
   let p_motionRectanglesImageComparisonResultsEvent = ref(jp_p_motionRectanglesImageComparisonResultsEvent)
   let l_motionRectanglesImageComparisonResultsEvent = ref(0.0)
@@ -96,13 +96,13 @@ and c_TestInputForMotionRectanglesResultsWorker__m_onMotionRectanglesImageCompar
   | JReturn(jrv) => jrv
   }
 }
-and c_TestInputForMotionRectanglesResultsWorker__m_onEvent_1__pO = (jp_this, jp_p_allBinaryEventObject) => {
+and c_TestInputForMotionRectanglesResultsWorker__m_onEvent_1__pO__xAllBinaryEventObject = (jp_this, jp_p_allBinaryEventObject) => {
   let this = ref(jp_this)
   let p_allBinaryEventObject = ref(jp_p_allBinaryEventObject)
   let l_allBinaryEventObject = ref(0.0)
   try {
     l_allBinaryEventObject := p_allBinaryEventObject.contents
-    ignore(jm_onMotionRectanglesImageComparisonResultsEvent_1__hO(this.contents, l_allBinaryEventObject.contents))
+    ignore(jm_onMotionRectanglesImageComparisonResultsEvent_1__hO__xMotionRectanglesResultsEvent(this.contents, l_allBinaryEventObject.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -133,7 +133,7 @@ and c_TestInputForMotionRectanglesResultsWorker__m_run_0 = (jp_this) => {
   let l_inputTypeNameArray = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N72789 = ref(0.0)
+  let jfirst_N72859 = ref(0.0)
   let l_inputTypeNameString = ref(0.0)
   let l_inputRobotInterface = ref(0.0)
   let l_e = ref(0.0)
@@ -176,11 +176,11 @@ and c_TestInputForMotionRectanglesResultsWorker__m_run_0 = (jp_this) => {
             }
             l_size := jr_alen(l_inputTypeNameArray.contents)
             l_index := 0.0
-            jfirst_N72789 := 1.0
-            if !((jfirst_N72789.contents != 0.0)) {
+            jfirst_N72859 := 1.0
+            if !((jfirst_N72859.contents != 0.0)) {
               l_index := ji((l_index.contents +. 1.0))
             }
-            jfirst_N72789 := 0.0
+            jfirst_N72859 := 0.0
             try {
               while !(!((l_index.contents < l_size.contents))) {
                   l_inputTypeNameString := jr_aget(l_inputTypeNameArray.contents, l_index.contents)
@@ -191,7 +191,7 @@ and c_TestInputForMotionRectanglesResultsWorker__m_run_0 = (jp_this) => {
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
-                  ignore(jm_mouseMoveToTarget_1__hO(l_inputRobotInterface.contents, l_rectangle.contents))
+                  ignore(jm_mouseMoveToTarget_1__hO__xRectangle(l_inputRobotInterface.contents, l_rectangle.contents))
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
@@ -293,10 +293,10 @@ and c_TestInputForMotionRectanglesResultsWorker__m_run_0 = (jp_this) => {
                       throw(JBreak)
                     }
                   }
-                if !((jfirst_N72789.contents != 0.0)) {
+                if !((jfirst_N72859.contents != 0.0)) {
                   l_index := ji((l_index.contents +. 1.0))
                 }
-                jfirst_N72789 := 0.0
+                jfirst_N72859 := 0.0
               }
             } catch {
             | JBreak => ()
@@ -306,7 +306,7 @@ and c_TestInputForMotionRectanglesResultsWorker__m_run_0 = (jp_this) => {
             }
           }
           ignore(c_TestInputForMotionRectanglesResultsWorker__uset_index(this.contents, jladd(c_TestInputForMotionRectanglesResultsWorker__uget_index(this.contents), 1.0)))
-          ignore(jm_remove_1__hO(jm_getMotionRectanglesVector_0(this.contents), l_motionRectangles.contents))
+          ignore(jm_remove_1__hO__xMotionRectangles(jm_getMotionRectanglesVector_0(this.contents), l_motionRectangles.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

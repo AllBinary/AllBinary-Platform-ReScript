@@ -136,7 +136,7 @@ and c_ChoiceGroupImageFactory__m_getImageArray_0 = (jp_this) => {
   let this = ref(jp_this)
     c_ChoiceGroupImageFactory__uget_imageArray(this.contents)
 }
-and c_ChoiceGroupImageFactory__m_init_1__pA = (jp_this, jp_p_imageArray) => {
+and c_ChoiceGroupImageFactory__m_init_1__pA__xImageA = (jp_this, jp_p_imageArray) => {
   let this = ref(jp_this)
   let p_imageArray = ref(jp_p_imageArray)
   let l_imageArray = ref(0.0)

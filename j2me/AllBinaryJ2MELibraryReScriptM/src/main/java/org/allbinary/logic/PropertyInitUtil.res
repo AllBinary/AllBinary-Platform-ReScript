@@ -83,7 +83,7 @@ and c_PropertyInitUtil__s_getInstance_1__pI = (jp_p_value) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_putF_3__hSOS(l_logUtil.contents, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(c_StringMaker__new_0(), jr_str(jr_lit("jls_f62e09e4168f1061"))), l_value.contents)), l_logUtil.contents, jgetf_CONSTRUCTOR(l_commonStrings.contents)))
+    ignore(jm_putF_3__hSOS__xString_LogUtil_String(l_logUtil.contents, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(c_StringMaker__new_0(), jr_str(jr_lit("jls_f62e09e4168f1061"))), l_value.contents)), l_logUtil.contents, jgetf_CONSTRUCTOR(l_commonStrings.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

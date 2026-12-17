@@ -157,7 +157,7 @@ and c_ShaderComposite__new_8 = (jp_p_requiresOpenGLVersion, jp_p_shaderArray, jp
   | JReturn(jrv) => jrv
   }
 }
-and c_ShaderComposite__m_init_1__pO = (jp_this, jp_p_gl) => {
+and c_ShaderComposite__m_init_1__pO__xGL10 = (jp_this, jp_p_gl) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let l_gl = ref(0.0)

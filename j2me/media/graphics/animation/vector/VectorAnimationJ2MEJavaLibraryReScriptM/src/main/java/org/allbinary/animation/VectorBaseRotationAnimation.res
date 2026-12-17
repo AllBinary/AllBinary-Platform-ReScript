@@ -58,11 +58,11 @@ and c_VectorBaseRotationAnimation__init_4 = (jp_this, jp_p_angleInfo, jp_p_curre
       throw(JReturn(0.0))
     }
     ignore(c_VectorBaseRotationAnimation__initFields(this.contents))
-    ignore(jm_setPoints_1__hA(this.contents, l_currentPoints.contents))
+    ignore(jm_setPoints_1__hA__xintAAA(this.contents, l_currentPoints.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setBasicColorP_1__hO(this.contents, l_basicColor.contents))
+    ignore(jm_setBasicColorP_1__hO__xBasicColor(this.contents, l_basicColor.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -140,7 +140,7 @@ and c_VectorBaseRotationAnimation__m_getSize_0 = (jp_this) => {
   let this = ref(jp_this)
     jr_alen(c_VectorBaseRotationAnimation__uget_currentPoints(this.contents))
 }
-and c_VectorBaseRotationAnimation__m_setSequence_1__pA = (jp_this, jp_p_sequence) => {
+and c_VectorBaseRotationAnimation__m_setSequence_1__pA__xintA = (jp_this, jp_p_sequence) => {
   let this = ref(jp_this)
   let p_sequence = ref(jp_p_sequence)
   let l_sequence = ref(0.0)
@@ -151,7 +151,7 @@ and c_VectorBaseRotationAnimation__m_getSequence_0 = (jp_this) => {
   let this = ref(jp_this)
     c_PrimitiveIntUtil__s_getArrayInstance_0()
 }
-and c_VectorBaseRotationAnimation__m_paintXY_3__pOII = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
+and c_VectorBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_x = ref(jp_p_x)
@@ -250,7 +250,7 @@ and c_VectorBaseRotationAnimation__m_getPoints_1__pI = (jp_this, jp_p_frame) => 
     l_frame := p_frame.contents
     jr_aget(c_VectorBaseRotationAnimation__uget_currentPoints(this.contents), l_frame.contents)
 }
-and c_VectorBaseRotationAnimation__m_setPoints_1__pA = (jp_this, jp_p_currentPoints) => {
+and c_VectorBaseRotationAnimation__m_setPoints_1__pA__xintAAA = (jp_this, jp_p_currentPoints) => {
   let this = ref(jp_this)
   let p_currentPoints = ref(jp_p_currentPoints)
   let l_currentPoints = ref(0.0)
@@ -270,13 +270,13 @@ and c_VectorBaseRotationAnimation__m_getBasicColorP_0 = (jp_this) => {
   let this = ref(jp_this)
     c_RotationAnimation__m_getBasicColorP_0(this.contents)
 }
-and c_VectorBaseRotationAnimation__m_setBasicColorP_1__pO = (jp_this, jp_p_basicColor) => {
+and c_VectorBaseRotationAnimation__m_setBasicColorP_1__pO__xBasicColor = (jp_this, jp_p_basicColor) => {
   let this = ref(jp_this)
   let p_basicColor = ref(jp_p_basicColor)
   let l_basicColor = ref(0.0)
   try {
     l_basicColor := p_basicColor.contents
-    ignore(c_RotationAnimation__m_setBasicColorP_1__hO(this.contents, l_basicColor.contents))
+    ignore(c_RotationAnimation__m_setBasicColorP_1__hO__xBasicColor(this.contents, l_basicColor.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

@@ -40,7 +40,7 @@ and c_DynamicInitDb__init_1 = (jp_this, jp_p_abeClientInformation) => {
       throw(JReturn(0.0))
     }
     ignore(c_DynamicInitDb__initFields(this.contents))
-    ignore(jm_setHelper_1__hU(this.contents, c_InitDbHelperFactory__s_getInstance_1__hO(l_abeClientInformation.contents)))
+    ignore(jm_setHelper_1__hU(this.contents, c_InitDbHelperFactory__s_getInstance_1__hO__xAbeClientInformationInterface(l_abeClientInformation.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -78,7 +78,7 @@ and c_DynamicInitDb__init_2 = (jp_this, jp_p_abeClientInformation, jp_p_database
       throw(JReturn(0.0))
     }
     ignore(c_DynamicInitDb__initFields(this.contents))
-    ignore(jm_setHelper_1__hU(this.contents, c_InitDbHelperFactory__s_getInstance_2__hOO(l_abeClientInformation.contents, l_databaseConnectionInfoInterface.contents)))
+    ignore(jm_setHelper_1__hU(this.contents, c_InitDbHelperFactory__s_getInstance_2__hOO__xAbeClientInformationInterface_DatabaseConnectionInfoInterface(l_abeClientInformation.contents, l_databaseConnectionInfoInterface.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

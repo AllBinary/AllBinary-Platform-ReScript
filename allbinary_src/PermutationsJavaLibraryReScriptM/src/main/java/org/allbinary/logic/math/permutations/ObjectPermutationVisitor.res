@@ -56,7 +56,7 @@ and c_ObjectPermutationVisitor__new_1 = (jp_p_data) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ObjectPermutationVisitor__m_visit_1__pO = (jp_this, jp_p_anyType) => {
+and c_ObjectPermutationVisitor__m_visit_1__pO__xAny = (jp_this, jp_p_anyType) => {
   let this = ref(jp_this)
   let p_anyType = ref(jp_p_anyType)
   let l_anyType = ref(0.0)
@@ -75,7 +75,7 @@ and c_ObjectPermutationVisitor__m_visit_1__pO = (jp_this, jp_p_anyType) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ObjectPermutationVisitor__m_print_1__pA = (jp_this, jp_p_data) => {
+and c_ObjectPermutationVisitor__m_print_1__pA__xAnyA = (jp_this, jp_p_data) => {
   let this = ref(jp_this)
   let p_data = ref(jp_p_data)
   let l_data = ref(0.0)
@@ -86,7 +86,7 @@ and c_ObjectPermutationVisitor__m_print_1__pA = (jp_this, jp_p_data) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_print_2__hAO(this.contents, l_data.contents, l_stringBuilder.contents))
+    ignore(jm_print_2__hAO__xAnyA_StringMaker(this.contents, l_data.contents, l_stringBuilder.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -95,7 +95,7 @@ and c_ObjectPermutationVisitor__m_print_1__pA = (jp_this, jp_p_data) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ObjectPermutationVisitor__m_print_2__pAO = (jp_this, jp_p_data, jp_p_stringBuilder) => {
+and c_ObjectPermutationVisitor__m_print_2__pAO__xAnyA_StringMaker = (jp_this, jp_p_data, jp_p_stringBuilder) => {
   let this = ref(jp_this)
   let p_data = ref(jp_p_data)
   let p_stringBuilder = ref(jp_p_stringBuilder)

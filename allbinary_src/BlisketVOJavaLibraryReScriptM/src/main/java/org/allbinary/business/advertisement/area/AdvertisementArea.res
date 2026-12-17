@@ -135,7 +135,7 @@ and c_AdvertisementArea__m_setDescription_1__pS = (jp_this, jp_p_description) =>
     ignore(c_AdvertisementArea__uset_description(this.contents, l_description.contents))
     0.0
 }
-and c_AdvertisementArea__m_setConstraints_1__pO = (jp_this, jp_p_advertisementConstraintsInterface) => {
+and c_AdvertisementArea__m_setConstraints_1__pO__xAdvertisementAreaConstraintsInterface = (jp_this, jp_p_advertisementConstraintsInterface) => {
   let this = ref(jp_this)
   let p_advertisementConstraintsInterface = ref(jp_p_advertisementConstraintsInterface)
   let l_advertisementConstraintsInterface = ref(0.0)

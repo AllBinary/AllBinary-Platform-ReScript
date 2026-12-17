@@ -185,7 +185,7 @@ and c_ValidationViewHelper__m_toValidationInfoDoc_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ValidationViewHelper__m_toValidationInfoNode_1__pO = (jp_this, jp_p_document) => {
+and c_ValidationViewHelper__m_toValidationInfoNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -194,7 +194,7 @@ and c_ValidationViewHelper__m_toValidationInfoNode_1__pO = (jp_this, jp_p_docume
     l_document := p_document.contents
     try {
       while true {
-          throw(JReturn(jm_toValidationInfoNode_1__hO(c_ValidationViewHelper__uget_viewInterface(this.contents), l_document.contents)))
+          throw(JReturn(jm_toValidationInfoNode_1__hO__xDocument(c_ValidationViewHelper__uget_viewInterface(this.contents), l_document.contents)))
           throw(JBreak)
       }
     } catch {

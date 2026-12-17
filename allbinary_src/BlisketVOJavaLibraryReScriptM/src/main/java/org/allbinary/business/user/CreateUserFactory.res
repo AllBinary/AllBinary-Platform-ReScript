@@ -74,7 +74,7 @@ and c_CreateUserFactory__s_getInstance_1__pO = (jp_p_hashMap) => {
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
-        throw(JReturn(jm_getInstance_1__hO(jm_getUserFactory_0(l_role.contents), l_hashMap.contents)))
+        throw(JReturn(jm_getInstance_1__hO__xHashMap(jm_getUserFactory_0(l_role.contents), l_hashMap.contents)))
       } else {
         ignore(jthrow(c_Exception__new_1(jr_str(jr_lit("jls_9ddce16040bea0ad")))))
         if (jexc.contents != 0.0) {

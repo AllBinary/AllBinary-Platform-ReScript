@@ -62,7 +62,7 @@ and c_CollisionHelper__new_1 = (jp_p_sourceLayerInterface) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CollisionHelper__m_isCollidable_1__pO = (jp_this, jp_p_layerInterface) => {
+and c_CollisionHelper__m_isCollidable_1__pO__xCollidableCompositeLayer = (jp_this, jp_p_layerInterface) => {
   let this = ref(jp_this)
   let p_layerInterface = ref(jp_p_layerInterface)
   let l_layerInterface = ref(0.0)
@@ -73,7 +73,7 @@ and c_CollisionHelper__m_getOwnerLayerInterface_0 = (jp_this) => {
   let this = ref(jp_this)
     c_CollisionHelper__uget_sourceLayerInterface(this.contents)
 }
-and c_CollisionHelper__m_setOwnerLayerInterface_1__pO = (jp_this, jp_p_sourceLayerInterface) => {
+and c_CollisionHelper__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer = (jp_this, jp_p_sourceLayerInterface) => {
   let this = ref(jp_this)
   let p_sourceLayerInterface = ref(jp_p_sourceLayerInterface)
   let l_sourceLayerInterface = ref(0.0)

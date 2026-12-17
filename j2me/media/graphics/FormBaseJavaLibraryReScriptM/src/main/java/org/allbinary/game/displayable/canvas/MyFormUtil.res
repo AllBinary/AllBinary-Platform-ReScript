@@ -88,7 +88,7 @@ and c_MyFormUtil__s_getInstance_0 = () => {
     ignore(c_MyFormUtil__clinit())
     c_MyFormUtil__sget_instance()
 }
-and c_MyFormUtil__m_updateMeasurement_1__pO = (jp_this, jp_p_graphics) => {
+and c_MyFormUtil__m_updateMeasurement_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -121,7 +121,7 @@ and c_MyFormUtil__m_updateMeasurement_1__pO = (jp_this, jp_p_graphics) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_width := c_MyFontProcessor__s_defaultStringWidth_2__hOI(l_font.contents, l_TOTAL_CHAR_WIDTH.contents)
+    l_width := c_MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font.contents, l_TOTAL_CHAR_WIDTH.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

@@ -54,7 +54,7 @@ and c_RaceTrackGeographicMap__init_7 = (jp_this, jp_p_raceTrackInfo, jp_p_raceTr
     l_geographicMapCellPositionBaseFactory := p_geographicMapCellPositionBaseFactory.contents
     l_geographicMapCellTypeFactory := p_geographicMapCellTypeFactory.contents
     l_customMapGeneratorBaseFactory := p_customMapGeneratorBaseFactory.contents
-    ignore(c_BaseRaceTrackGeographicMap__init_7(this.contents, l_raceTrackInfo.contents, l_raceTrackData.contents, jm_getInstance_2__hOO(l_tiledLayerFactoryInterface.contents, l_raceTrackInfo.contents, l_raceTrackData.contents), jm_getInstance_5__hOOOOO(c_BasicGeographicMapFactory__new_0(), l_raceTrackInfo.contents, l_raceTrackData.contents, l_tiledLayerFactoryInterface.contents, l_geographicMapCellPositionFactoryInterface.contents, l_geographicMapCellTypeFactory.contents), l_geographicMapCellPositionFactoryInterface.contents, l_geographicMapCellPositionBaseFactory.contents, l_geographicMapCellTypeFactory.contents))
+    ignore(c_BaseRaceTrackGeographicMap__init_7(this.contents, l_raceTrackInfo.contents, l_raceTrackData.contents, jm_getInstance_2__hOO__xRaceTrackInfo_RaceTrackData(l_tiledLayerFactoryInterface.contents, l_raceTrackInfo.contents, l_raceTrackData.contents), jm_getInstance_5__hOOOOO__xRaceTrackInfo_RaceTrackData_AllBinaryTiledLayerFactoryInterface_GeographicMapCellPositionFactoryInterface_GeographicMapCellTypeFactory(c_BasicGeographicMapFactory__new_0(), l_raceTrackInfo.contents, l_raceTrackData.contents, l_tiledLayerFactoryInterface.contents, l_geographicMapCellPositionFactoryInterface.contents, l_geographicMapCellTypeFactory.contents), l_geographicMapCellPositionFactoryInterface.contents, l_geographicMapCellPositionBaseFactory.contents, l_geographicMapCellTypeFactory.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -93,7 +93,7 @@ and c_RaceTrackGeographicMap__m_getCustomMapGenerator_0 = (jp_this) => {
   let this = ref(jp_this)
     c_RaceTrackGeographicMap__uget_customMapGenerator(this.contents)
 }
-and c_RaceTrackGeographicMap__m_isValid_1__pO = (jp_this, jp_p_geographicMapCellPosition) => {
+and c_RaceTrackGeographicMap__m_isValid_1__pO__xGeographicMapCellPosition = (jp_this, jp_p_geographicMapCellPosition) => {
   let this = ref(jp_this)
   let p_geographicMapCellPosition = ref(jp_p_geographicMapCellPosition)
   let l_geographicMapCellPosition = ref(0.0)

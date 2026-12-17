@@ -94,7 +94,7 @@ and c_InGameOptionsFormFactory__s_getInstance_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_InGameOptionsFormFactory__m_init_5__pOOSOO = (jp_this, jp_p_commandListener, jp_p_initInterface, jp_p_title, jp_p_backgrounBasicColor, jp_p_foregroundBasicColor) => {
+and c_InGameOptionsFormFactory__m_init_5__pOOSOO__xCommandListener_Init_String_BasicColor_BasicColor = (jp_this, jp_p_commandListener, jp_p_initInterface, jp_p_title, jp_p_backgrounBasicColor, jp_p_foregroundBasicColor) => {
   let this = ref(jp_this)
   let p_commandListener = ref(jp_p_commandListener)
   let p_initInterface = ref(jp_p_initInterface)

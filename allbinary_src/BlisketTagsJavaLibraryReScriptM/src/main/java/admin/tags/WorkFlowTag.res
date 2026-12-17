@@ -37,11 +37,11 @@ and c_WorkFlowTag__init_0 = (jp_this) => {
       throw(JReturn(0.0))
     }
     ignore(c_WorkFlowTag__initFields(this.contents))
-    ignore(jm_setTagHelperFactory_1__hO(this.contents, c_WorkFlowHelperFactory__new_0()))
+    ignore(jm_setTagHelperFactory_1__hO__xWorkFlowHelperFactory(this.contents, c_WorkFlowHelperFactory__new_0()))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setTagRequestHelperFactory_1__hO(this.contents, c_WorkFlowHelperFactory__new_0()))
+    ignore(jm_setTagRequestHelperFactory_1__hO__xWorkFlowHelperFactory(this.contents, c_WorkFlowHelperFactory__new_0()))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

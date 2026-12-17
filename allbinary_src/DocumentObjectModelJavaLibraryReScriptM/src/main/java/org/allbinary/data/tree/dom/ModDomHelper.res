@@ -78,7 +78,7 @@ and c_ModDomHelper__s_createTextNode_3__pOSS = (jp_p_document, jp_p_name, jp_p_t
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hO(l_newValueNode.contents, l_newValueTextNode.contents))
+    ignore(jm_appendChild_1__hO__xNode(l_newValueNode.contents, l_newValueTextNode.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -95,7 +95,7 @@ and c_ModDomHelper__s_createValueNode_2__pOS = (jp_p_document, jp_p_text) => {
     ignore(c_ModDomHelper__clinit())
     l_document := p_document.contents
     l_text := p_text.contents
-    c_ModDomHelper__s_createTextNode_3__hOSS(l_document.contents, c_DomData__sget_VALUE(), l_text.contents)
+    c_ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String(l_document.contents, c_DomData__sget_VALUE(), l_text.contents)
 }
 and c_ModDomHelper__s_createNameNode_2__pOS = (jp_p_document, jp_p_text) => {
   let p_document = ref(jp_p_document)
@@ -105,7 +105,7 @@ and c_ModDomHelper__s_createNameNode_2__pOS = (jp_p_document, jp_p_text) => {
     ignore(c_ModDomHelper__clinit())
     l_document := p_document.contents
     l_text := p_text.contents
-    c_ModDomHelper__s_createTextNode_3__hOSS(l_document.contents, c_DomData__sget_NAME(), l_text.contents)
+    c_ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String(l_document.contents, c_DomData__sget_NAME(), l_text.contents)
 }
 and c_ModDomHelper__s_createIndexNode_2__pOI = (jp_p_document, jp_p_index) => {
   let p_document = ref(jp_p_document)
@@ -115,7 +115,7 @@ and c_ModDomHelper__s_createIndexNode_2__pOI = (jp_p_document, jp_p_index) => {
     ignore(c_ModDomHelper__clinit())
     l_document := p_document.contents
     l_index := p_index.contents
-    c_ModDomHelper__s_createTextNode_3__hOSS(l_document.contents, c_DomData__sget_INDEX(), jm_toString_0(c_Integer__new_1(l_index.contents)))
+    c_ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String(l_document.contents, c_DomData__sget_INDEX(), jm_toString_0(c_Integer__new_1(l_index.contents)))
 }
 and c_ModDomHelper__s_createNameValueNodes_4__pOSSS = (jp_p_document, jp_p_elementName, jp_p_nameText, jp_p_valueText) => {
   let p_document = ref(jp_p_document)
@@ -137,11 +137,11 @@ and c_ModDomHelper__s_createNameValueNodes_4__pOSSS = (jp_p_document, jp_p_eleme
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hU(l_newNode.contents, c_ModDomHelper__s_createNameNode_2__hOS(l_document.contents, l_nameText.contents)))
+    ignore(jm_appendChild_1__hU(l_newNode.contents, c_ModDomHelper__s_createNameNode_2__hOS__xDocument_String(l_document.contents, l_nameText.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hU(l_newNode.contents, c_ModDomHelper__s_createValueNode_2__hOS(l_document.contents, l_valueText.contents)))
+    ignore(jm_appendChild_1__hU(l_newNode.contents, c_ModDomHelper__s_createValueNode_2__hOS__xDocument_String(l_document.contents, l_valueText.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -163,7 +163,7 @@ and c_ModDomHelper__s_createNameValueNodes_3__pOSS = (jp_p_document, jp_p_elemen
     l_document := p_document.contents
     l_elementNameAndNameText := p_elementNameAndNameText.contents
     l_valueText := p_valueText.contents
-    l_newNode := c_ModDomHelper__s_createNameValueNodes_4__hOSSS(l_document.contents, l_elementNameAndNameText.contents, l_elementNameAndNameText.contents, l_valueText.contents)
+    l_newNode := c_ModDomHelper__s_createNameValueNodes_4__hOSSS__xDocument_String_String_String(l_document.contents, l_elementNameAndNameText.contents, l_elementNameAndNameText.contents, l_valueText.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -188,11 +188,11 @@ and c_ModDomHelper__s_createNameValueIndexNodes_4__pOSIS = (jp_p_document, jp_p_
     l_elementNameAndNameText := p_elementNameAndNameText.contents
     l_index := p_index.contents
     l_valueText := p_valueText.contents
-    l_newNode := c_ModDomHelper__s_createNameValueNodes_3__hOSS(l_document.contents, l_elementNameAndNameText.contents, l_valueText.contents)
+    l_newNode := c_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document.contents, l_elementNameAndNameText.contents, l_valueText.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hU(l_newNode.contents, c_ModDomHelper__s_createIndexNode_2__hOI(l_document.contents, l_index.contents)))
+    ignore(jm_appendChild_1__hU(l_newNode.contents, c_ModDomHelper__s_createIndexNode_2__hOI__xDocument_int(l_document.contents, l_index.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -218,7 +218,7 @@ and c_ModDomHelper__s_createNameValueNodes_3__pOSO = (jp_p_document, jp_p_rootNo
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    c_ModDomHelper__s_createNameValueNodes_3__hOOO(l_document.contents, l_node.contents, l_hashMap.contents)
+    c_ModDomHelper__s_createNameValueNodes_3__hOOO__xDocument_Node_HashMap(l_document.contents, l_node.contents, l_hashMap.contents)
   } catch {
   | JReturn(jrv) => jrv
   }
@@ -235,7 +235,7 @@ and c_ModDomHelper__s_createNameValueNodes_3__pOOO = (jp_p_document, jp_p_node, 
   let l_keyArray = ref(0.0)
   let l_size = ref(0.0)
   let l_i = ref(0.0)
-  let jfirst_N69600 = ref(0.0)
+  let jfirst_N70728 = ref(0.0)
   let l_objectKey = ref(0.0)
   let l_name = ref(0.0)
   let l_anyType = ref(0.0)
@@ -259,11 +259,11 @@ and c_ModDomHelper__s_createNameValueNodes_3__pOOO = (jp_p_document, jp_p_node, 
     }
     l_size := jr_alen(l_keyArray.contents)
     l_i := 0.0
-    jfirst_N69600 := 1.0
-    if !((jfirst_N69600.contents != 0.0)) {
+    jfirst_N70728 := 1.0
+    if !((jfirst_N70728.contents != 0.0)) {
       l_i := ji((l_i.contents +. 1.0))
     }
-    jfirst_N69600 := 0.0
+    jfirst_N70728 := 0.0
     try {
       while !(!((l_i.contents < l_size.contents))) {
           l_objectKey := jr_aget(l_keyArray.contents, l_i.contents)
@@ -271,40 +271,40 @@ and c_ModDomHelper__s_createNameValueNodes_3__pOOO = (jp_p_document, jp_p_node, 
             throw(JBreak)
           }
           l_name := l_objectKey.contents
-          l_anyType := jm_get_1__hO(l_hashMap.contents, l_objectKey.contents)
+          l_anyType := jm_get_1__hO__xAny(l_hashMap.contents, l_objectKey.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
           if (l_anyType.contents == 0.0) {
             l_value := jgetf_EMPTY_STRING(l_stringUtil.contents)
-            ignore(jm_appendChild_1__hU(l_node.contents, c_ModDomHelper__s_createNameValueNodes_3__hOSS(l_document.contents, l_name.contents, l_value.contents)))
+            ignore(jm_appendChild_1__hU(l_node.contents, c_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document.contents, l_name.contents, l_value.contents)))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
           } else if (jisa(jclass(l_anyType.contents), jcid_String) != 0.0) {
-            l_value := jm_getNonNull_1__hO(l_stringUtil.contents, l_anyType.contents)
+            l_value := jm_getNonNull_1__hO__xString(l_stringUtil.contents, l_anyType.contents)
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_appendChild_1__hU(l_node.contents, c_ModDomHelper__s_createNameValueNodes_3__hOSS(l_document.contents, l_name.contents, l_value.contents)))
+            ignore(jm_appendChild_1__hU(l_node.contents, c_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document.contents, l_name.contents, l_value.contents)))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
           } else if (jisa(jclass(l_anyType.contents), jcid_HashMap) != 0.0) {
-            ignore(jm_appendChild_1__hU(l_node.contents, c_ModDomHelper__s_createNameValueNodes_3__hOSO(l_document.contents, l_name.contents, l_hashMap.contents)))
+            ignore(jm_appendChild_1__hU(l_node.contents, c_ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document.contents, l_name.contents, l_hashMap.contents)))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
           } else {
-            ignore(jthrow(c_Exception__new_1(jr_concat(jr_str(jr_lit("jls_e012f769eb0a05da")), c_ClassUtil__s_viewAll_2__hOS(l_anyType.contents, jgetf_NEW_LINE(c_CommonSeps__s_getInstance_0()))))))
+            ignore(jthrow(c_Exception__new_1(jr_concat(jr_str(jr_lit("jls_e012f769eb0a05da")), c_ClassUtil__s_viewAll_2__hOS__xAny_String(l_anyType.contents, jgetf_NEW_LINE(c_CommonSeps__s_getInstance_0()))))))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
           }
-        if !((jfirst_N69600.contents != 0.0)) {
+        if !((jfirst_N70728.contents != 0.0)) {
           l_i := ji((l_i.contents +. 1.0))
         }
-        jfirst_N69600 := 0.0
+        jfirst_N70728 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -330,7 +330,7 @@ and c_ModDomHelper__s_createNameValueNodes_4__pOSSO = (jp_p_document, jp_p_rootN
   let l_node = ref(0.0)
   let l_size = ref(0.0)
   let l_i = ref(0.0)
-  let jfirst_N70579 = ref(0.0)
+  let jfirst_N71707 = ref(0.0)
   let l_value = ref(0.0)
   try {
     ignore(c_ModDomHelper__clinit())
@@ -351,25 +351,25 @@ and c_ModDomHelper__s_createNameValueNodes_4__pOSSO = (jp_p_document, jp_p_rootN
       throw(JReturn(0.0))
     }
     l_i := 0.0
-    jfirst_N70579 := 1.0
-    if !((jfirst_N70579.contents != 0.0)) {
+    jfirst_N71707 := 1.0
+    if !((jfirst_N71707.contents != 0.0)) {
       l_i := ji((l_i.contents +. 1.0))
     }
-    jfirst_N70579 := 0.0
+    jfirst_N71707 := 0.0
     try {
       while !(!((l_i.contents < l_size.contents))) {
-          l_value := jm_getNonNull_1__hO(l_stringUtil.contents, jm_get_1__hI(l_valueVector.contents, l_i.contents))
+          l_value := jm_getNonNull_1__hO__xString(l_stringUtil.contents, jm_get_1__hI(l_valueVector.contents, l_i.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_appendChild_1__hU(l_node.contents, c_ModDomHelper__s_createNameValueNodes_3__hOSS(l_document.contents, l_duplicateNodeName.contents, l_value.contents)))
+          ignore(jm_appendChild_1__hU(l_node.contents, c_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document.contents, l_duplicateNodeName.contents, l_value.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N70579.contents != 0.0)) {
+        if !((jfirst_N71707.contents != 0.0)) {
           l_i := ji((l_i.contents +. 1.0))
         }
-        jfirst_N70579 := 0.0
+        jfirst_N71707 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -395,7 +395,7 @@ and c_ModDomHelper__s_createNameValueIndexNodes_4__pOSSO = (jp_p_document, jp_p_
   let l_node = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N71072 = ref(0.0)
+  let jfirst_N72200 = ref(0.0)
   let l_value = ref(0.0)
   try {
     ignore(c_ModDomHelper__clinit())
@@ -416,25 +416,25 @@ and c_ModDomHelper__s_createNameValueIndexNodes_4__pOSSO = (jp_p_document, jp_p_
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N71072 := 1.0
-    if !((jfirst_N71072.contents != 0.0)) {
+    jfirst_N72200 := 1.0
+    if !((jfirst_N72200.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N71072 := 0.0
+    jfirst_N72200 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
-          l_value := jm_getNonNull_1__hO(l_stringUtil.contents, jm_get_1__hI(l_valueVector.contents, l_index.contents))
+          l_value := jm_getNonNull_1__hO__xString(l_stringUtil.contents, jm_get_1__hI(l_valueVector.contents, l_index.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_appendChild_1__hU(l_node.contents, c_ModDomHelper__s_createNameValueIndexNodes_4__hOSIS(l_document.contents, l_duplicateNodeName.contents, l_index.contents, l_value.contents)))
+          ignore(jm_appendChild_1__hU(l_node.contents, c_ModDomHelper__s_createNameValueIndexNodes_4__hOSIS__xDocument_String_int_String(l_document.contents, l_duplicateNodeName.contents, l_index.contents, l_value.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N71072.contents != 0.0)) {
+        if !((jfirst_N72200.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N71072 := 0.0
+        jfirst_N72200 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -464,7 +464,7 @@ and c_ModDomHelper__s_createNodeWithValueNodes_3__pOSO = (jp_p_document, jp_p_ro
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    c_ModDomHelper__s_createNodeWithValueNodes_3__hOOO(l_document.contents, l_node.contents, l_hashMap.contents)
+    c_ModDomHelper__s_createNodeWithValueNodes_3__hOOO__xDocument_Node_HashMap(l_document.contents, l_node.contents, l_hashMap.contents)
   } catch {
   | JReturn(jrv) => jrv
   }
@@ -481,7 +481,7 @@ and c_ModDomHelper__s_createNodeWithValueNodes_3__pOOO = (jp_p_document, jp_p_no
   let l_keyArray = ref(0.0)
   let l_size = ref(0.0)
   let l_i = ref(0.0)
-  let jfirst_N71810 = ref(0.0)
+  let jfirst_N72938 = ref(0.0)
   let l_name = ref(0.0)
   let l_anyType = ref(0.0)
   let l_value = ref(0.0)
@@ -504,11 +504,11 @@ and c_ModDomHelper__s_createNodeWithValueNodes_3__pOOO = (jp_p_document, jp_p_no
     }
     l_size := jr_alen(l_keyArray.contents)
     l_i := 0.0
-    jfirst_N71810 := 1.0
-    if !((jfirst_N71810.contents != 0.0)) {
+    jfirst_N72938 := 1.0
+    if !((jfirst_N72938.contents != 0.0)) {
       l_i := ji((l_i.contents +. 1.0))
     }
-    jfirst_N71810 := 0.0
+    jfirst_N72938 := 0.0
     try {
       while !(!((l_i.contents < l_size.contents))) {
           l_name := jr_aget(l_keyArray.contents, l_i.contents)
@@ -519,18 +519,18 @@ and c_ModDomHelper__s_createNodeWithValueNodes_3__pOOO = (jp_p_document, jp_p_no
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_value := jm_getNonNull_1__hO(l_stringUtil.contents, l_anyType.contents)
+          l_value := jm_getNonNull_1__hO__xString(l_stringUtil.contents, l_anyType.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_appendChild_1__hU(l_node.contents, c_ModDomHelper__s_createTextNode_3__hOSS(l_document.contents, l_name.contents, l_value.contents)))
+          ignore(jm_appendChild_1__hU(l_node.contents, c_ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String(l_document.contents, l_name.contents, l_value.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N71810.contents != 0.0)) {
+        if !((jfirst_N72938.contents != 0.0)) {
           l_i := ji((l_i.contents +. 1.0))
         }
-        jfirst_N71810 := 0.0
+        jfirst_N72938 := 0.0
       }
     } catch {
     | JBreak => ()

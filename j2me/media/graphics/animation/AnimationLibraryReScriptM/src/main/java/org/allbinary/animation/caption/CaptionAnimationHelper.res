@@ -119,7 +119,7 @@ and c_CaptionAnimationHelper__m_tick_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CaptionAnimationHelper__m_update_2__pSO = (jp_this, jp_p_message, jp_p_basicColor) => {
+and c_CaptionAnimationHelper__m_update_2__pSO__xString_BasicColor = (jp_this, jp_p_message, jp_p_basicColor) => {
   let this = ref(jp_this)
   let p_message = ref(jp_p_message)
   let p_basicColor = ref(jp_p_basicColor)
@@ -128,7 +128,7 @@ and c_CaptionAnimationHelper__m_update_2__pSO = (jp_this, jp_p_message, jp_p_bas
   try {
     l_message := p_message.contents
     l_basicColor := p_basicColor.contents
-    ignore(jm_setBasicColorP_1__hO(c_CaptionAnimationHelper__uget_textAnimation(this.contents), l_basicColor.contents))
+    ignore(jm_setBasicColorP_1__hO__xBasicColor(c_CaptionAnimationHelper__uget_textAnimation(this.contents), l_basicColor.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -146,7 +146,7 @@ and c_CaptionAnimationHelper__m_update_2__pSO = (jp_this, jp_p_message, jp_p_bas
   | JReturn(jrv) => jrv
   }
 }
-and c_CaptionAnimationHelper__m_paintXY_3__pOII = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
+and c_CaptionAnimationHelper__m_paintXY_3__pOII__xGraphics_int_int = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_x = ref(jp_p_x)
@@ -158,7 +158,7 @@ and c_CaptionAnimationHelper__m_paintXY_3__pOII = (jp_this, jp_p_graphics, jp_p_
     l_graphics := p_graphics.contents
     l_x := p_x.contents
     l_y := p_y.contents
-    ignore(jm_paintXY_3__hOII(c_CaptionAnimationHelper__uget_animation(this.contents), l_graphics.contents, l_x.contents, l_y.contents))
+    ignore(jm_paintXY_3__hOII__xGraphics_int_int(c_CaptionAnimationHelper__uget_animation(this.contents), l_graphics.contents, l_x.contents, l_y.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

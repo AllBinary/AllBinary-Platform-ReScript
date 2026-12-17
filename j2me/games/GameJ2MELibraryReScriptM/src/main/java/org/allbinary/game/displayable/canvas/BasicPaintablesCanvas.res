@@ -78,15 +78,15 @@ and c_BasicPaintablesCanvas__new_4 = (jp_p_cmdListener, jp_p_name, jp_p_allBinar
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicPaintablesCanvas__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_BasicPaintablesCanvas__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N78999 = ref(0.0)
+  let jfirst_N79104 = ref(0.0)
   try {
     l_graphics := p_graphics.contents
-    ignore(jm_paint_1__hO(c_BasicPaintablesCanvas__uget_colorFillPaintable(this.contents), l_graphics.contents))
+    ignore(jm_paint_1__hO__xGraphics(c_BasicPaintablesCanvas__uget_colorFillPaintable(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -95,21 +95,21 @@ and c_BasicPaintablesCanvas__m_paint_1__pO = (jp_this, jp_p_graphics) => {
       throw(JReturn(0.0))
     }
     l_index := ji((jr_alen(c_BasicPaintablesCanvas__uget_paintableArray(this.contents)) -. 1.0))
-    jfirst_N78999 := 1.0
-    if !((jfirst_N78999.contents != 0.0)) {
+    jfirst_N79104 := 1.0
+    if !((jfirst_N79104.contents != 0.0)) {
       l_index := ji((l_index.contents -. 1.0))
     }
-    jfirst_N78999 := 0.0
+    jfirst_N79104 := 0.0
     try {
       while !(!((l_index.contents >= 0.0))) {
-          ignore(jm_paint_1__hO(jr_aget(c_BasicPaintablesCanvas__uget_paintableArray(this.contents), l_index.contents), l_graphics.contents))
+          ignore(jm_paint_1__hO__xGraphics(jr_aget(c_BasicPaintablesCanvas__uget_paintableArray(this.contents), l_index.contents), l_graphics.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N78999.contents != 0.0)) {
+        if !((jfirst_N79104.contents != 0.0)) {
           l_index := ji((l_index.contents -. 1.0))
         }
-        jfirst_N78999 := 0.0
+        jfirst_N79104 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -117,7 +117,7 @@ and c_BasicPaintablesCanvas__m_paint_1__pO = (jp_this, jp_p_graphics) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_GameCommandCanvas__m_paint_1__hO(this.contents, l_graphics.contents))
+    ignore(c_GameCommandCanvas__m_paint_1__hO__xGraphics(this.contents, l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

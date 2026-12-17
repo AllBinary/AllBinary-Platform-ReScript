@@ -200,7 +200,7 @@ and c_AbeClassLoader__m_loadClass_2__pSZ = (jp_this, jp_p_name, jp_p_resolve) =>
                 throw(JBreak)
               }
             }
-            l_myClass := c_AbeClassLoader__u_defineClass_4__hSAII(this.contents, l_name.contents, l_classBytes.contents, 0.0, jr_alen(l_classBytes.contents))
+            l_myClass := c_AbeClassLoader__u_defineClass_4__hSAII__xString_byteA_int_int(this.contents, l_name.contents, l_classBytes.contents, 0.0, jr_alen(l_classBytes.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -210,7 +210,7 @@ and c_AbeClassLoader__m_loadClass_2__pSZ = (jp_this, jp_p_name, jp_p_resolve) =>
                 throw(JBreak)
               }
             }
-            ignore(jm_put_2__hSO(c_AbeClassLoader__sget_classes(), l_name.contents, l_myClass.contents))
+            ignore(jm_put_2__hSO__xString_Class(c_AbeClassLoader__sget_classes(), l_name.contents, l_myClass.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -220,7 +220,7 @@ and c_AbeClassLoader__m_loadClass_2__pSZ = (jp_this, jp_p_name, jp_p_resolve) =>
               throw(JBreak)
             }
           }
-          ignore(c_AbeClassLoader__u_resolveClass_1__hO(this.contents, l_myClass.contents))
+          ignore(c_AbeClassLoader__u_resolveClass_1__hO__xClass(this.contents, l_myClass.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -278,7 +278,7 @@ and c_AbeClassLoader__m_loadClassBytesFromFile_1__pS = (jp_this, jp_p_name) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_decrypted := jm_decrypt_2__hOS(c_AbeClassLoader__uget_abCryptUtil(this.contents), l_in.contents, c_AbeClassLoader__uget_key(this.contents))
+          l_decrypted := jm_decrypt_2__hOS__xFileInputStream_String(c_AbeClassLoader__uget_abCryptUtil(this.contents), l_in.contents, c_AbeClassLoader__uget_key(this.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -298,7 +298,7 @@ and c_AbeClassLoader__m_loadClassBytesFromFile_1__pS = (jp_this, jp_p_name) => {
           throw(JReturn(0.0))
         }
       }
-      ignore(jm_close_1__hO(c_StreamUtil__s_getInstance_0(), l_in.contents))
+      ignore(jm_close_1__hO__xFileInputStream(c_StreamUtil__s_getInstance_0(), l_in.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -406,7 +406,7 @@ and c_AbeClassLoader__m_oldLoadClass_2__pSZ = (jp_this, jp_p_name, jp_p_resolve)
                 throw(JBreak)
               }
             }
-            l_myClass := c_AbeClassLoader__u_defineClass_4__hSAII(this.contents, l_name.contents, l_classBytes.contents, 0.0, jr_alen(l_classBytes.contents))
+            l_myClass := c_AbeClassLoader__u_defineClass_4__hSAII__xString_byteA_int_int(this.contents, l_name.contents, l_classBytes.contents, 0.0, jr_alen(l_classBytes.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -416,7 +416,7 @@ and c_AbeClassLoader__m_oldLoadClass_2__pSZ = (jp_this, jp_p_name, jp_p_resolve)
                 throw(JBreak)
               }
             }
-            ignore(jm_put_2__hSO(c_AbeClassLoader__sget_classes(), l_name.contents, l_myClass.contents))
+            ignore(jm_put_2__hSO__xString_Class(c_AbeClassLoader__sget_classes(), l_name.contents, l_myClass.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -426,7 +426,7 @@ and c_AbeClassLoader__m_oldLoadClass_2__pSZ = (jp_this, jp_p_name, jp_p_resolve)
               throw(JBreak)
             }
           }
-          ignore(c_AbeClassLoader__u_resolveClass_1__hO(this.contents, l_myClass.contents))
+          ignore(c_AbeClassLoader__u_resolveClass_1__hO__xClass(this.contents, l_myClass.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

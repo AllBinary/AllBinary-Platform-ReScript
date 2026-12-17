@@ -76,7 +76,7 @@ and c_GameInitializationUtil__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GameInitializationUtil__m_initDemo_3__pOOO = (jp_this, jp_p_abeClientInformation, jp_p_canvas, jp_p_gameInitializationInterfaceFactoryInterface) => {
+and c_GameInitializationUtil__m_initDemo_3__pOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory = (jp_this, jp_p_abeClientInformation, jp_p_canvas, jp_p_gameInitializationInterfaceFactoryInterface) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let p_canvas = ref(jp_p_canvas)
@@ -106,7 +106,7 @@ and c_GameInitializationUtil__m_initDemo_3__pOOO = (jp_this, jp_p_abeClientInfor
         throw(JReturn(0.0))
       }
       if (jm_isFeature_1__hU(l_features.contents, jgetf_LOAD_ALL(l_mainFeatureFactory.contents)) != 0.0) {
-        ignore(jm_initGame_3__hOOO(this.contents, l_abeClientInformation.contents, l_canvas.contents, l_gameInitializationInterfaceFactoryInterface.contents))
+        ignore(jm_initGame_3__hOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory(this.contents, l_abeClientInformation.contents, l_canvas.contents, l_gameInitializationInterfaceFactoryInterface.contents))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
@@ -139,7 +139,7 @@ and c_GameInitializationUtil__m_initDemo_3__pOOO = (jp_this, jp_p_abeClientInfor
   | JReturn(jrv) => jrv
   }
 }
-and c_GameInitializationUtil__m_initGame_3__pOOO = (jp_this, jp_p_abeClientInformation, jp_p_canvas, jp_p_gameInitializationInterfaceFactoryInterface) => {
+and c_GameInitializationUtil__m_initGame_3__pOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory = (jp_this, jp_p_abeClientInformation, jp_p_canvas, jp_p_gameInitializationInterfaceFactoryInterface) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let p_canvas = ref(jp_p_canvas)

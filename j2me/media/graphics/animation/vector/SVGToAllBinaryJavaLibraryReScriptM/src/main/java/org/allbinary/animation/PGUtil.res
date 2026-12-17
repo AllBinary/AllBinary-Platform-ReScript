@@ -57,7 +57,7 @@ and c_PGUtil__s_getInstance_0 = () => {
     ignore(c_PGUtil__clinit())
     c_PGUtil__sget_instance()
 }
-and c_PGUtil__m_flattenCubicBezier_12__pIIIIIIIIAAAI = (jp_this, jp_p_x0, jp_p_y0, jp_p_x1, jp_p_y1, jp_p_x2, jp_p_y2, jp_p_x3, jp_p_y3, jp_p_outX, jp_p_outY, jp_p_count, jp_p_maxPoints) => {
+and c_PGUtil__m_flattenCubicBezier_12__pIIIIIIIIAAAI__xint_int_int_int_int_int_int_int_intA_intA_intA_int = (jp_this, jp_p_x0, jp_p_y0, jp_p_x1, jp_p_y1, jp_p_x2, jp_p_y2, jp_p_x3, jp_p_y3, jp_p_outX, jp_p_outY, jp_p_count, jp_p_maxPoints) => {
   let this = ref(jp_this)
   let p_x0 = ref(jp_p_x0)
   let p_y0 = ref(jp_p_y0)

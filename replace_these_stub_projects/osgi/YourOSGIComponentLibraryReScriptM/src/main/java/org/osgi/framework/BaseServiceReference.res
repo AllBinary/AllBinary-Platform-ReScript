@@ -82,7 +82,7 @@ and c_BaseServiceReference__m_getPropertyKeys_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BaseServiceReference__m_compareTo_1__pO = (jp_this, jp_p_o) => {
+and c_BaseServiceReference__m_compareTo_1__pO__xAny = (jp_this, jp_p_o) => {
   let this = ref(jp_this)
   let p_o = ref(jp_p_o)
   let l_o = ref(0.0)

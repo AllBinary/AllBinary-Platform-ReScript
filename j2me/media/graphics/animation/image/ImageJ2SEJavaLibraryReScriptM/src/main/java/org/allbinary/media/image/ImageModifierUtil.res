@@ -84,14 +84,14 @@ and c_ImageModifierUtil__s_getInstanceOrCreate_0 = () => {
     ignore(c_ImageModifierUtil__clinit())
     c_ImageModifierUtil__sget_instance()
 }
-and c_ImageModifierUtil__m_setBasicColorP_1__pO = (jp_this, jp_p_basicColor) => {
+and c_ImageModifierUtil__m_setBasicColorP_1__pO__xBasicColor = (jp_this, jp_p_basicColor) => {
   let this = ref(jp_this)
   let p_basicColor = ref(jp_p_basicColor)
   let l_basicColor = ref(0.0)
     l_basicColor := p_basicColor.contents
     0.0
 }
-and c_ImageModifierUtil__m_setColor_4__pOOIO = (jp_this, jp_p_unusedOriginalImage, jp_p_image, jp_p_imageIndex, jp_p_basicColor) => {
+and c_ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor = (jp_this, jp_p_unusedOriginalImage, jp_p_image, jp_p_imageIndex, jp_p_basicColor) => {
   let this = ref(jp_this)
   let p_unusedOriginalImage = ref(jp_p_unusedOriginalImage)
   let p_image = ref(jp_p_image)
@@ -114,15 +114,15 @@ and c_ImageModifierUtil__m_setColor_4__pOOIO = (jp_this, jp_p_unusedOriginalImag
   let l_gx = ref(0.0)
   let l_bx = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N72282 = ref(0.0)
+  let jfirst_N72309 = ref(0.0)
   let l_index2 = ref(0.0)
-  let jfirst_N72290 = ref(0.0)
+  let jfirst_N72317 = ref(0.0)
   try {
     l_unusedOriginalImage := p_unusedOriginalImage.contents
     l_image := p_image.contents
     l_imageIndex := p_imageIndex.contents
     l_basicColor := p_basicColor.contents
-    l_newBufferedImage := jm_getBufferedImage_1__hO(c_ImageModifierUtil__uget_imageUtil(this.contents), l_image.contents)
+    l_newBufferedImage := jm_getBufferedImage_1__hO__xImage(c_ImageModifierUtil__uget_imageUtil(this.contents), l_image.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -144,19 +144,19 @@ and c_ImageModifierUtil__m_setColor_4__pOOIO = (jp_this, jp_p_unusedOriginalImag
     l_gx := 0.0
     l_bx := 0.0
     l_index := 0.0
-    jfirst_N72282 := 1.0
-    if !((jfirst_N72282.contents != 0.0)) {
+    jfirst_N72309 := 1.0
+    if !((jfirst_N72309.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N72282 := 0.0
+    jfirst_N72309 := 0.0
     try {
       while !(!((l_index.contents < l_width.contents))) {
           l_index2 := 0.0
-          jfirst_N72290 := 1.0
-          if !((jfirst_N72290.contents != 0.0)) {
+          jfirst_N72317 := 1.0
+          if !((jfirst_N72317.contents != 0.0)) {
             l_index2 := ji((l_index2.contents +. 1.0))
           }
-          jfirst_N72290 := 0.0
+          jfirst_N72317 := 0.0
           try {
             while !(!((l_index2.contents < l_height.contents))) {
                 l_colorModel := jm_getColorModel_0(l_newBufferedImage.contents)
@@ -167,19 +167,19 @@ and c_ImageModifierUtil__m_setColor_4__pOOIO = (jp_this, jp_p_unusedOriginalImag
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                l_ax := jm_getAlpha_1__hO(l_colorModel.contents, l_dataElements.contents)
+                l_ax := jm_getAlpha_1__hO__xAny(l_colorModel.contents, l_dataElements.contents)
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                l_rx := jm_getRed_1__hO(l_colorModel.contents, l_dataElements.contents)
+                l_rx := jm_getRed_1__hO__xAny(l_colorModel.contents, l_dataElements.contents)
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                l_gx := jm_getGreen_1__hO(l_colorModel.contents, l_dataElements.contents)
+                l_gx := jm_getGreen_1__hO__xAny(l_colorModel.contents, l_dataElements.contents)
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                l_bx := jm_getBlue_1__hO(l_colorModel.contents, l_dataElements.contents)
+                l_bx := jm_getBlue_1__hO__xAny(l_colorModel.contents, l_dataElements.contents)
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
@@ -189,10 +189,10 @@ and c_ImageModifierUtil__m_setColor_4__pOOIO = (jp_this, jp_p_unusedOriginalImag
                     throw(JBreak)
                   }
                 }
-              if !((jfirst_N72290.contents != 0.0)) {
+              if !((jfirst_N72317.contents != 0.0)) {
                 l_index2 := ji((l_index2.contents +. 1.0))
               }
-              jfirst_N72290 := 0.0
+              jfirst_N72317 := 0.0
             }
           } catch {
           | JBreak => ()
@@ -200,10 +200,10 @@ and c_ImageModifierUtil__m_setColor_4__pOOIO = (jp_this, jp_p_unusedOriginalImag
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N72282.contents != 0.0)) {
+        if !((jfirst_N72309.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N72282 := 0.0
+        jfirst_N72309 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -216,7 +216,7 @@ and c_ImageModifierUtil__m_setColor_4__pOOIO = (jp_this, jp_p_unusedOriginalImag
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageModifierUtil__m_changeColor_4__pOOIO = (jp_this, jp_p_unusedOriginalImage, jp_p_image, jp_p_imageIndex, jp_p_basicColor) => {
+and c_ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor = (jp_this, jp_p_unusedOriginalImage, jp_p_image, jp_p_imageIndex, jp_p_basicColor) => {
   let this = ref(jp_this)
   let p_unusedOriginalImage = ref(jp_p_unusedOriginalImage)
   let p_image = ref(jp_p_image)
@@ -240,15 +240,15 @@ and c_ImageModifierUtil__m_changeColor_4__pOOIO = (jp_this, jp_p_unusedOriginalI
   let l_gx = ref(0.0)
   let l_bx = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N73576 = ref(0.0)
+  let jfirst_N73603 = ref(0.0)
   let l_index2 = ref(0.0)
-  let jfirst_N73584 = ref(0.0)
+  let jfirst_N73611 = ref(0.0)
   try {
     l_unusedOriginalImage := p_unusedOriginalImage.contents
     l_image := p_image.contents
     l_imageIndex := p_imageIndex.contents
     l_basicColor := p_basicColor.contents
-    l_newBufferedImage := jm_getBufferedImage_1__hO(c_ImageModifierUtil__uget_imageUtil(this.contents), l_image.contents)
+    l_newBufferedImage := jm_getBufferedImage_1__hO__xImage(c_ImageModifierUtil__uget_imageUtil(this.contents), l_image.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -271,19 +271,19 @@ and c_ImageModifierUtil__m_changeColor_4__pOOIO = (jp_this, jp_p_unusedOriginalI
     l_gx := 0.0
     l_bx := 0.0
     l_index := 0.0
-    jfirst_N73576 := 1.0
-    if !((jfirst_N73576.contents != 0.0)) {
+    jfirst_N73603 := 1.0
+    if !((jfirst_N73603.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N73576 := 0.0
+    jfirst_N73603 := 0.0
     try {
       while !(!((l_index.contents < l_width.contents))) {
           l_index2 := 0.0
-          jfirst_N73584 := 1.0
-          if !((jfirst_N73584.contents != 0.0)) {
+          jfirst_N73611 := 1.0
+          if !((jfirst_N73611.contents != 0.0)) {
             l_index2 := ji((l_index2.contents +. 1.0))
           }
-          jfirst_N73584 := 0.0
+          jfirst_N73611 := 0.0
           try {
             while !(!((l_index2.contents < l_height.contents))) {
                 l_colorModel := jm_getColorModel_0(l_newBufferedImage.contents)
@@ -294,19 +294,19 @@ and c_ImageModifierUtil__m_changeColor_4__pOOIO = (jp_this, jp_p_unusedOriginalI
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                l_ax := jm_getAlpha_1__hO(l_colorModel.contents, l_dataElements.contents)
+                l_ax := jm_getAlpha_1__hO__xAny(l_colorModel.contents, l_dataElements.contents)
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                l_rx := jm_getRed_1__hO(l_colorModel.contents, l_dataElements.contents)
+                l_rx := jm_getRed_1__hO__xAny(l_colorModel.contents, l_dataElements.contents)
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                l_gx := jm_getGreen_1__hO(l_colorModel.contents, l_dataElements.contents)
+                l_gx := jm_getGreen_1__hO__xAny(l_colorModel.contents, l_dataElements.contents)
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                l_bx := jm_getBlue_1__hO(l_colorModel.contents, l_dataElements.contents)
+                l_bx := jm_getBlue_1__hO__xAny(l_colorModel.contents, l_dataElements.contents)
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
@@ -317,10 +317,10 @@ and c_ImageModifierUtil__m_changeColor_4__pOOIO = (jp_this, jp_p_unusedOriginalI
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-              if !((jfirst_N73584.contents != 0.0)) {
+              if !((jfirst_N73611.contents != 0.0)) {
                 l_index2 := ji((l_index2.contents +. 1.0))
               }
-              jfirst_N73584 := 0.0
+              jfirst_N73611 := 0.0
             }
           } catch {
           | JBreak => ()
@@ -328,10 +328,10 @@ and c_ImageModifierUtil__m_changeColor_4__pOOIO = (jp_this, jp_p_unusedOriginalI
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N73576.contents != 0.0)) {
+        if !((jfirst_N73603.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N73576 := 0.0
+        jfirst_N73603 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -344,7 +344,7 @@ and c_ImageModifierUtil__m_changeColor_4__pOOIO = (jp_this, jp_p_unusedOriginalI
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageModifierUtil__m_setAlpha_4__pOOII = (jp_this, jp_p_unusedOriginalImage, jp_p_image, jp_p_imageIndex, jp_p_alphaInt) => {
+and c_ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int = (jp_this, jp_p_unusedOriginalImage, jp_p_image, jp_p_imageIndex, jp_p_alphaInt) => {
   let this = ref(jp_this)
   let p_unusedOriginalImage = ref(jp_p_unusedOriginalImage)
   let p_image = ref(jp_p_image)
@@ -360,16 +360,16 @@ and c_ImageModifierUtil__m_setAlpha_4__pOOII = (jp_this, jp_p_unusedOriginalImag
   let l_height = ref(0.0)
   let l_raster = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N74573 = ref(0.0)
+  let jfirst_N74600 = ref(0.0)
   let l_index2 = ref(0.0)
-  let jfirst_N74581 = ref(0.0)
+  let jfirst_N74608 = ref(0.0)
   try {
     l_unusedOriginalImage := p_unusedOriginalImage.contents
     l_image := p_image.contents
     l_imageIndex := p_imageIndex.contents
     l_alphaInt := p_alphaInt.contents
     l_alpha := jr_i8(l_alphaInt.contents)
-    l_newBufferedImage := jm_getBufferedImage_1__hO(c_ImageModifierUtil__uget_imageUtil(this.contents), l_image.contents)
+    l_newBufferedImage := jm_getBufferedImage_1__hO__xImage(c_ImageModifierUtil__uget_imageUtil(this.contents), l_image.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -386,19 +386,19 @@ and c_ImageModifierUtil__m_setAlpha_4__pOOII = (jp_this, jp_p_unusedOriginalImag
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N74573 := 1.0
-    if !((jfirst_N74573.contents != 0.0)) {
+    jfirst_N74600 := 1.0
+    if !((jfirst_N74600.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N74573 := 0.0
+    jfirst_N74600 := 0.0
     try {
       while !(!((l_index.contents < l_width.contents))) {
           l_index2 := 0.0
-          jfirst_N74581 := 1.0
-          if !((jfirst_N74581.contents != 0.0)) {
+          jfirst_N74608 := 1.0
+          if !((jfirst_N74608.contents != 0.0)) {
             l_index2 := ji((l_index2.contents +. 1.0))
           }
-          jfirst_N74581 := 0.0
+          jfirst_N74608 := 0.0
           try {
             while !(!((l_index2.contents < l_height.contents))) {
                 ignore(jm_getPixel_3__hIIA(l_raster.contents, l_index.contents, l_index2.contents, c_ImageModifierUtil__uget_colorArray(this.contents)))
@@ -413,10 +413,10 @@ and c_ImageModifierUtil__m_setAlpha_4__pOOII = (jp_this, jp_p_unusedOriginalImag
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-              if !((jfirst_N74581.contents != 0.0)) {
+              if !((jfirst_N74608.contents != 0.0)) {
                 l_index2 := ji((l_index2.contents +. 1.0))
               }
-              jfirst_N74581 := 0.0
+              jfirst_N74608 := 0.0
             }
           } catch {
           | JBreak => ()
@@ -424,10 +424,10 @@ and c_ImageModifierUtil__m_setAlpha_4__pOOII = (jp_this, jp_p_unusedOriginalImag
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N74573.contents != 0.0)) {
+        if !((jfirst_N74600.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N74573 := 0.0
+        jfirst_N74600 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -440,7 +440,7 @@ and c_ImageModifierUtil__m_setAlpha_4__pOOII = (jp_this, jp_p_unusedOriginalImag
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageModifierUtil__m_getImageArray_1__pA = (jp_this, jp_p_originalImageArray) => {
+and c_ImageModifierUtil__m_getImageArray_1__pA__xImageA = (jp_this, jp_p_originalImageArray) => {
   let this = ref(jp_this)
   let p_originalImageArray = ref(jp_p_originalImageArray)
   let l_originalImageArray = ref(0.0)
@@ -448,7 +448,7 @@ and c_ImageModifierUtil__m_getImageArray_1__pA = (jp_this, jp_p_originalImageArr
   let l_size = ref(0.0)
   let l_originalImage = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N75156 = ref(0.0)
+  let jfirst_N75183 = ref(0.0)
   let l_image = ref(0.0)
   let l_e = ref(0.0)
   let l_commonStrings = ref(0.0)
@@ -460,11 +460,11 @@ and c_ImageModifierUtil__m_getImageArray_1__pA = (jp_this, jp_p_originalImageArr
           l_size := jr_alen(l_newImageArray.contents)
           l_originalImage := 0.0
           l_index := 0.0
-          jfirst_N75156 := 1.0
-          if !((jfirst_N75156.contents != 0.0)) {
+          jfirst_N75183 := 1.0
+          if !((jfirst_N75183.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N75156 := 0.0
+          jfirst_N75183 := 0.0
           try {
             while !(!((l_index.contents < l_size.contents))) {
                 l_originalImage := jr_aget(l_originalImageArray.contents, l_index.contents)
@@ -475,7 +475,7 @@ and c_ImageModifierUtil__m_getImageArray_1__pA = (jp_this, jp_p_originalImageArr
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                ignore(jm_drawImage_4__hOIII(jm_getGraphics_0(l_image.contents), l_originalImage.contents, 0.0, 0.0, c_Anchor__sget_TOP_LEFT()))
+                ignore(jm_drawImage_4__hOIII__xImage_int_int_int(jm_getGraphics_0(l_image.contents), l_originalImage.contents, 0.0, 0.0, c_Anchor__sget_TOP_LEFT()))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
@@ -483,10 +483,10 @@ and c_ImageModifierUtil__m_getImageArray_1__pA = (jp_this, jp_p_originalImageArr
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-              if !((jfirst_N75156.contents != 0.0)) {
+              if !((jfirst_N75183.contents != 0.0)) {
                 l_index := ji((l_index.contents +. 1.0))
               }
-              jfirst_N75156 := 0.0
+              jfirst_N75183 := 0.0
             }
           } catch {
           | JBreak => ()
@@ -523,7 +523,7 @@ and c_ImageModifierUtil__m_getImageArray_1__pA = (jp_this, jp_p_originalImageArr
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageModifierUtil__m_handleImage_3__pAIO = (jp_this, jp_p_imageArray, jp_p_index, jp_p_image) => {
+and c_ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image = (jp_this, jp_p_imageArray, jp_p_index, jp_p_image) => {
   let this = ref(jp_this)
   let p_imageArray = ref(jp_p_imageArray)
   let p_index = ref(jp_p_index)

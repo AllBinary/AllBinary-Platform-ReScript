@@ -85,7 +85,7 @@ and c_ImageRotationUtil__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageRotationUtil__m_rotateImage_3__pOOI = (jp_this, jp_p_originalImage, jp_p_image, jp_p_totalAngle) => {
+and c_ImageRotationUtil__m_rotateImage_3__pOOI__xImage_Image_int = (jp_this, jp_p_originalImage, jp_p_image, jp_p_totalAngle) => {
   let this = ref(jp_this)
   let p_originalImage = ref(jp_p_originalImage)
   let p_image = ref(jp_p_image)
@@ -106,7 +106,7 @@ and c_ImageRotationUtil__m_rotateImage_3__pOOI = (jp_this, jp_p_originalImage, j
     l_originalImage2 := l_originalImage.contents
     if (jm_isFeature_1__hU(c_ImageRotationUtil__uget_features(this.contents), jgetf_OPENGL(c_OpenGLFeatureFactory__s_getInstance_0())) != 0.0) {
       if (jm_getType_0(l_image.contents) >= c_OpenGLESImage__sget_TYPE()) {
-        l_openGLESImage := c_SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_image.contents)
+        l_openGLESImage := c_SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_image.contents)
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
@@ -135,7 +135,7 @@ and c_ImageRotationUtil__m_rotateImage_3__pOOI = (jp_this, jp_p_originalImage, j
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_rotateImage_4__hOOOI(c_ImageRotationUtil__uget_imageSwtRotationUtil(this.contents), l_originalSwtImage.contents, l_copySwtImage.contents, l_gc.contents, l_totalAngle.contents))
+      ignore(jm_rotateImage_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(c_ImageRotationUtil__uget_imageSwtRotationUtil(this.contents), l_originalSwtImage.contents, l_copySwtImage.contents, l_gc.contents, l_totalAngle.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -150,7 +150,7 @@ and c_ImageRotationUtil__m_rotateImage_3__pOOI = (jp_this, jp_p_originalImage, j
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageRotationUtil__m_createRotatedImage_2__pOI = (jp_this, jp_p_originalImage, jp_p_rotationInDegrees) => {
+and c_ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int = (jp_this, jp_p_originalImage, jp_p_rotationInDegrees) => {
   let this = ref(jp_this)
   let p_originalImage = ref(jp_p_originalImage)
   let p_rotationInDegrees = ref(jp_p_rotationInDegrees)

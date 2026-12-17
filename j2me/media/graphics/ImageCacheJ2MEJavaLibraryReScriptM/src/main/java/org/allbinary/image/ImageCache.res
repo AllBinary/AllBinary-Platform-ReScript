@@ -81,14 +81,14 @@ and c_ImageCache__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageCache__m_addListener_1__pO = (jp_this, jp_p_renderer) => {
+and c_ImageCache__m_addListener_1__pO__xAny = (jp_this, jp_p_renderer) => {
   let this = ref(jp_this)
   let p_renderer = ref(jp_p_renderer)
   let l_renderer = ref(0.0)
     l_renderer := p_renderer.contents
     0.0
 }
-and c_ImageCache__m_getIndex_1__pO = (jp_this, jp_p_key) => {
+and c_ImageCache__m_getIndex_1__pO__xAny = (jp_this, jp_p_key) => {
   let this = ref(jp_this)
   let p_key = ref(jp_p_key)
   let l_key = ref(0.0)
@@ -96,7 +96,7 @@ and c_ImageCache__m_getIndex_1__pO = (jp_this, jp_p_key) => {
   let l_resourceStringArray = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N75331 = ref(0.0)
+  let jfirst_N75556 = ref(0.0)
   try {
     l_key := p_key.contents
     l_gdResources := c_GDResources__s_getInstance_0()
@@ -106,24 +106,24 @@ and c_ImageCache__m_getIndex_1__pO = (jp_this, jp_p_key) => {
     l_resourceStringArray := jgetf_resourceStringArray(l_gdResources.contents)
     l_size := jr_alen(l_resourceStringArray.contents)
     l_index := 0.0
-    jfirst_N75331 := 1.0
-    if !((jfirst_N75331.contents != 0.0)) {
+    jfirst_N75556 := 1.0
+    if !((jfirst_N75556.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N75331 := 0.0
+    jfirst_N75556 := 0.0
     while !(!((l_index.contents < l_size.contents))) {
           if (jr_aget(l_resourceStringArray.contents, l_index.contents) == l_key.contents) {
             throw(JReturn(l_index.contents))
           }
-        if !((jfirst_N75331.contents != 0.0)) {
+        if !((jfirst_N75556.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N75331 := 0.0
+        jfirst_N75556 := 0.0
     }
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_putF_3__hSOS(c_ImageCache__uget_logUtil(this.contents), jm_toString_0(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jr_str(jr_lit("jls_1d069fa4ad133694"))), jm_toString_1__hO(c_StringUtil__s_getInstance_0(), l_key.contents))), this.contents, jgetf_RUN(c_ImageCache__uget_commonStrings(this.contents))))
+    ignore(jm_putF_3__hSOS(c_ImageCache__uget_logUtil(this.contents), jm_toString_0(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jr_str(jr_lit("jls_1d069fa4ad133694"))), jm_toString_1__hO__xAny(c_StringUtil__s_getInstance_0(), l_key.contents))), this.contents, jgetf_RUN(c_ImageCache__uget_commonStrings(this.contents))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -186,7 +186,7 @@ and c_ImageCache__m_get_3__pSII = (jp_this, jp_p_caller, jp_p_width, jp_p_height
           }
           ignore(c_ImageCache__uset_nextIndex(this.contents, ji((c_ImageCache__uget_nextIndex(this.contents) +. 1.0))))
         }
-        ignore(jm_add_1__hO(jr_aget(c_ImageCache__uget_listOfList(this.contents), l_foundIndex.contents), l_image.contents))
+        ignore(jm_add_1__hO__xImage(jr_aget(c_ImageCache__uget_listOfList(this.contents), l_foundIndex.contents), l_image.contents))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
@@ -197,7 +197,7 @@ and c_ImageCache__m_get_3__pSII = (jp_this, jp_p_caller, jp_p_width, jp_p_height
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageCache__m_getWithKey_1__pO = (jp_this, jp_p_key) => {
+and c_ImageCache__m_getWithKey_1__pO__xAny = (jp_this, jp_p_key) => {
   let this = ref(jp_this)
   let p_key = ref(jp_p_key)
   let l_key = ref(0.0)
@@ -207,7 +207,7 @@ and c_ImageCache__m_getWithKey_1__pO = (jp_this, jp_p_key) => {
   let l_e = ref(0.0)
   try {
     l_key := p_key.contents
-    l_image := jm_getImage_1__hO(this.contents, l_key.contents)
+    l_image := jm_getImage_1__hO__xAny(this.contents, l_key.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -216,21 +216,21 @@ and c_ImageCache__m_getWithKey_1__pO = (jp_this, jp_p_key) => {
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      l_resourceInputStream := jm_getResourceAsStream_1__hO(l_resourceUtil.contents, l_key.contents)
+      l_resourceInputStream := jm_getResourceAsStream_1__hO__xString(l_resourceUtil.contents, l_key.contents)
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
       if (l_resourceInputStream.contents == 0.0) {
-        ignore(jthrow(c_RuntimeException__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jr_str(jr_lit("jls_04e16b5a80285ce1"))), jm_toString_1__hO(c_StringUtil__s_getInstance_0(), l_key.contents))))))
+        ignore(jthrow(c_RuntimeException__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jr_str(jr_lit("jls_04e16b5a80285ce1"))), jm_toString_1__hO__xAny(c_StringUtil__s_getInstance_0(), l_key.contents))))))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
       }
-      l_image := jm_createImageFromInputStream_2__hOO(this.contents, l_key.contents, l_resourceInputStream.contents)
+      l_image := jm_createImageFromInputStream_2__hOO__xAny_InputStream(this.contents, l_key.contents, l_resourceInputStream.contents)
       try {
         while !((jexc.contents != 0.0)) {
             throw(JBreak)
-          l_image := jm_createImageFromInputStream_2__hOO(this.contents, l_key.contents, l_resourceInputStream.contents)
+          l_image := jm_createImageFromInputStream_2__hOO__xAny_InputStream(this.contents, l_key.contents, l_resourceInputStream.contents)
         }
       } catch {
       | JBreak => ()
@@ -242,7 +242,7 @@ and c_ImageCache__m_getWithKey_1__pO = (jp_this, jp_p_key) => {
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
-        ignore(jm_putF_3__hSOS(c_ImageCache__uget_logUtil(this.contents), jm_toString_0(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jr_str(jr_lit("jls_4ee0cde53ce6d175"))), jm_toString_1__hO(c_StringUtil__s_getInstance_0(), l_resourceInputStream.contents))), this.contents, jgetf_GET(c_ImageCache__uget_commonStrings(this.contents))))
+        ignore(jm_putF_3__hSOS(c_ImageCache__uget_logUtil(this.contents), jm_toString_0(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jr_str(jr_lit("jls_4ee0cde53ce6d175"))), jm_toString_1__hO__xInputStream(c_StringUtil__s_getInstance_0(), l_resourceInputStream.contents))), this.contents, jgetf_GET(c_ImageCache__uget_commonStrings(this.contents))))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
@@ -262,7 +262,7 @@ and c_ImageCache__m_getWithKey_1__pO = (jp_this, jp_p_key) => {
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
-        l_image := jm_createImageFromInputStream_2__hOO(this.contents, l_key.contents, l_resourceInputStream.contents)
+        l_image := jm_createImageFromInputStream_2__hOO__xAny_InputStream(this.contents, l_key.contents, l_resourceInputStream.contents)
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
@@ -278,7 +278,7 @@ and c_ImageCache__m_getWithKey_1__pO = (jp_this, jp_p_key) => {
           throw(JReturn(0.0))
         }
       }
-      ignore(jm_put_2__hOO(c_ImageCache__uget_hashtable(this.contents), l_key.contents, l_image.contents))
+      ignore(jm_put_2__hOO__xAny_Image(c_ImageCache__uget_hashtable(this.contents), l_key.contents, l_image.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }

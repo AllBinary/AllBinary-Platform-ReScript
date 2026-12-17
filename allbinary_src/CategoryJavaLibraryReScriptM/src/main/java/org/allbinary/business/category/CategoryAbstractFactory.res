@@ -81,7 +81,7 @@ and c_CategoryAbstractFactory__m_getRootInstance_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CategoryAbstractFactory__m_getRootInstance_1__pO = (jp_this, jp_p_categoryAbPath) => {
+and c_CategoryAbstractFactory__m_getRootInstance_1__pO__xAbPath = (jp_this, jp_p_categoryAbPath) => {
   let this = ref(jp_this)
   let p_categoryAbPath = ref(jp_p_categoryAbPath)
   let l_categoryAbPath = ref(0.0)
@@ -96,7 +96,7 @@ and c_CategoryAbstractFactory__m_getRootInstance_1__pO = (jp_this, jp_p_category
   | JReturn(jrv) => jrv
   }
 }
-and c_CategoryAbstractFactory__m_getRootInstanceFromNode_1__pO = (jp_this, jp_p_node) => {
+and c_CategoryAbstractFactory__m_getRootInstanceFromNode_1__pO__xNode = (jp_this, jp_p_node) => {
   let this = ref(jp_this)
   let p_node = ref(jp_p_node)
   let l_node = ref(0.0)
@@ -157,7 +157,7 @@ and c_CategoryAbstractFactory__m_getInstance_1__pS = (jp_this, jp_p_categoryName
   | JReturn(jrv) => jrv
   }
 }
-and c_CategoryAbstractFactory__m_getInstance_3__pOOS = (jp_this, jp_p_rootCategoryInterface, jp_p_parentCategoryInterface, jp_p_categoryName) => {
+and c_CategoryAbstractFactory__m_getInstance_3__pOOS__xCategoryInterface_CategoryInterface_String = (jp_this, jp_p_rootCategoryInterface, jp_p_parentCategoryInterface, jp_p_categoryName) => {
   let this = ref(jp_this)
   let p_rootCategoryInterface = ref(jp_p_rootCategoryInterface)
   let p_parentCategoryInterface = ref(jp_p_parentCategoryInterface)
@@ -209,7 +209,7 @@ and c_CategoryAbstractFactory__m_getInstance_3__pOOS = (jp_this, jp_p_rootCatego
   | JReturn(jrv) => jrv
   }
 }
-and c_CategoryAbstractFactory__m_getInstance_1__pO = (jp_this, jp_p_node) => {
+and c_CategoryAbstractFactory__m_getInstance_1__pO__xNode = (jp_this, jp_p_node) => {
   let this = ref(jp_this)
   let p_node = ref(jp_p_node)
   let l_node = ref(0.0)
@@ -255,7 +255,7 @@ and c_CategoryAbstractFactory__m_getInstance_1__pO = (jp_this, jp_p_node) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CategoryAbstractFactory__m_getInstance_3__pOOO = (jp_this, jp_p_rootCategoryInterface, jp_p_parentCategoryInterface, jp_p_node) => {
+and c_CategoryAbstractFactory__m_getInstance_3__pOOO__xCategoryInterface_CategoryInterface_Node = (jp_this, jp_p_rootCategoryInterface, jp_p_parentCategoryInterface, jp_p_node) => {
   let this = ref(jp_this)
   let p_rootCategoryInterface = ref(jp_p_rootCategoryInterface)
   let p_parentCategoryInterface = ref(jp_p_parentCategoryInterface)
@@ -307,7 +307,7 @@ and c_CategoryAbstractFactory__m_getInstance_3__pOOO = (jp_this, jp_p_rootCatego
   | JReturn(jrv) => jrv
   }
 }
-and c_CategoryAbstractFactory__m_getInstance_3__pOOO = (jp_this, jp_p_rootCategoryInterface, jp_p_parentCategoryInterface, jp_p_categoryPropertiesHashMap) => {
+and c_CategoryAbstractFactory__m_getInstance_3__pOOO__xCategoryInterface_CategoryInterface_HashMap = (jp_this, jp_p_rootCategoryInterface, jp_p_parentCategoryInterface, jp_p_categoryPropertiesHashMap) => {
   let this = ref(jp_this)
   let p_rootCategoryInterface = ref(jp_p_rootCategoryInterface)
   let p_parentCategoryInterface = ref(jp_p_parentCategoryInterface)

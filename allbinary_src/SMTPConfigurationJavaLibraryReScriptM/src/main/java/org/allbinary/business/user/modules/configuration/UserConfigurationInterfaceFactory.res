@@ -68,7 +68,7 @@ and c_UserConfigurationInterfaceFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_UserConfigurationInterfaceFactory__s_getInstance_1__pO = (jp_p_document) => {
+and c_UserConfigurationInterfaceFactory__s_getInstance_1__pO__xDocument = (jp_p_document) => {
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
   let l_configurationNode = ref(0.0)
@@ -84,7 +84,7 @@ and c_UserConfigurationInterfaceFactory__s_getInstance_1__pO = (jp_p_document) =
   | JReturn(jrv) => jrv
   }
 }
-and c_UserConfigurationInterfaceFactory__s_getInstance_1__pO = (jp_p_userRole) => {
+and c_UserConfigurationInterfaceFactory__s_getInstance_1__pO__xUserRole = (jp_p_userRole) => {
   let p_userRole = ref(jp_p_userRole)
   let l_userRole = ref(0.0)
   let l_abPath = ref(0.0)
@@ -97,7 +97,7 @@ and c_UserConfigurationInterfaceFactory__s_getInstance_1__pO = (jp_p_userRole) =
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_documentString := jm_get_1__hO(c_CryptFileReader__new_2(c_UserConfigurationData__sget_UNCRYPTED_EXTENSION(), c_UserConfigurationData__sget_ENCRYPTED_EXTENSION()), l_abPath.contents)
+    l_documentString := jm_get_1__hO__xAbPath(c_CryptFileReader__new_2(c_UserConfigurationData__sget_UNCRYPTED_EXTENSION(), c_UserConfigurationData__sget_ENCRYPTED_EXTENSION()), l_abPath.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -105,7 +105,7 @@ and c_UserConfigurationInterfaceFactory__s_getInstance_1__pO = (jp_p_userRole) =
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    c_UserConfigurationInterfaceFactory__s_getInstance_1__hO(l_document.contents)
+    c_UserConfigurationInterfaceFactory__s_getInstance_1__hO__xDocument(l_document.contents)
   } catch {
   | JReturn(jrv) => jrv
   }

@@ -49,11 +49,11 @@ and c_HtmlTextInput__init_4 = (jp_this, jp_p_before, jp_p_name, jp_p_value, jp_p
       throw(JReturn(0.0))
     }
     ignore(c_HtmlTextInput__initFields(this.contents))
-    ignore(c_HtmlTextInput__u_setSize_1__hO(this.contents, c_Integer__new_1(19.0)))
+    ignore(c_HtmlTextInput__u_setSize_1__hO__xInteger(this.contents, c_Integer__new_1(19.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_HtmlTextInput__u_setMaxLength_1__hO(this.contents, c_Integer__new_1(60.0)))
+    ignore(c_HtmlTextInput__u_setMaxLength_1__hO__xInteger(this.contents, c_Integer__new_1(60.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

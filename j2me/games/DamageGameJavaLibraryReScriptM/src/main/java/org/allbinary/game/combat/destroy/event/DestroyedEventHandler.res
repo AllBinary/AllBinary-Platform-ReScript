@@ -81,14 +81,14 @@ and c_DestroyedEventHandler__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_DestroyedEventHandler__m_addListener_1__pO = (jp_this, jp_p_collidableDestroyableDamageableLayer) => {
+and c_DestroyedEventHandler__m_addListener_1__pO__xCollidableDestroyableDamageableLayer = (jp_this, jp_p_collidableDestroyableDamageableLayer) => {
   let this = ref(jp_this)
   let p_collidableDestroyableDamageableLayer = ref(jp_p_collidableDestroyableDamageableLayer)
   let l_collidableDestroyableDamageableLayer = ref(0.0)
   try {
     l_collidableDestroyableDamageableLayer := p_collidableDestroyableDamageableLayer.contents
-    if (jnot(jm_contains_1__hO(c_DestroyedEventHandler__uget_list(this.contents), l_collidableDestroyableDamageableLayer.contents)) != 0.0) {
-      ignore(jm_add_1__hO(c_DestroyedEventHandler__uget_list(this.contents), l_collidableDestroyableDamageableLayer.contents))
+    if (jnot(jm_contains_1__hO__xCollidableDestroyableDamageableLayer(c_DestroyedEventHandler__uget_list(this.contents), l_collidableDestroyableDamageableLayer.contents)) != 0.0) {
+      ignore(jm_add_1__hO__xCollidableDestroyableDamageableLayer(c_DestroyedEventHandler__uget_list(this.contents), l_collidableDestroyableDamageableLayer.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -114,17 +114,17 @@ and c_DestroyedEventHandler__m_removeAllListeners_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_DestroyedEventHandler__m_removeListener_1__pO = (jp_this, jp_p_eventListenerInterface) => {
+and c_DestroyedEventHandler__m_removeListener_1__pO__xEventListenerInterface = (jp_this, jp_p_eventListenerInterface) => {
   let this = ref(jp_this)
   let p_eventListenerInterface = ref(jp_p_eventListenerInterface)
   let l_eventListenerInterface = ref(0.0)
   try {
     l_eventListenerInterface := p_eventListenerInterface.contents
-    ignore(jm_remove_1__hO(c_DestroyedEventHandler__uget_list(this.contents), l_eventListenerInterface.contents))
+    ignore(jm_remove_1__hO__xEventListenerInterface(c_DestroyedEventHandler__uget_list(this.contents), l_eventListenerInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_BasicEventHandler__m_removeListener_1__hO(this.contents, l_eventListenerInterface.contents))
+    ignore(c_BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this.contents, l_eventListenerInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -133,25 +133,25 @@ and c_DestroyedEventHandler__m_removeListener_1__pO = (jp_this, jp_p_eventListen
   | JReturn(jrv) => jrv
   }
 }
-and c_DestroyedEventHandler__m_fireEvent_1__pO = (jp_this, jp_p_eventObject) => {
+and c_DestroyedEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject = (jp_this, jp_p_eventObject) => {
   let this = ref(jp_this)
   let p_eventObject = ref(jp_p_eventObject)
   let l_eventObject = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N74330 = ref(0.0)
+  let jfirst_N74345 = ref(0.0)
   let l_collidableDestroyableDamageableLayer = ref(0.0)
   let l_e = ref(0.0)
   try {
     l_eventObject := p_eventObject.contents
     l_index := jm_size_0(c_DestroyedEventHandler__uget_list(this.contents))
-    jfirst_N74330 := 1.0
-    jfirst_N74330 := 0.0
+    jfirst_N74345 := 1.0
+    jfirst_N74345 := 0.0
     try {
       while !(!((jr_predec(l_index) >= 0.0))) {
           l_collidableDestroyableDamageableLayer := jr_aget(jgetf_objectArray(c_DestroyedEventHandler__uget_list(this.contents)), l_index.contents)
           try {
             while !((jexc.contents != 0.0)) {
-                ignore(jm_onDestroyed_1__hO(l_collidableDestroyableDamageableLayer.contents, l_eventObject.contents))
+                ignore(jm_onDestroyed_1__hO__xDestroyedEvent(l_collidableDestroyableDamageableLayer.contents, l_eventObject.contents))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
@@ -172,7 +172,7 @@ and c_DestroyedEventHandler__m_fireEvent_1__pO = (jp_this, jp_p_eventObject) => 
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        jfirst_N74330 := 0.0
+        jfirst_N74345 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -180,7 +180,7 @@ and c_DestroyedEventHandler__m_fireEvent_1__pO = (jp_this, jp_p_eventObject) => 
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_BasicEventHandler__m_fireEvent_1__hO(this.contents, l_eventObject.contents))
+    ignore(c_BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this.contents, l_eventObject.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -189,7 +189,7 @@ and c_DestroyedEventHandler__m_fireEvent_1__pO = (jp_this, jp_p_eventObject) => 
   | JReturn(jrv) => jrv
   }
 }
-and c_DestroyedEventHandler__m_process_2__pOO = (jp_this, jp_p_eventObject, jp_p_eventListenerInterface) => {
+and c_DestroyedEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface = (jp_this, jp_p_eventObject, jp_p_eventListenerInterface) => {
   let this = ref(jp_this)
   let p_eventObject = ref(jp_p_eventObject)
   let p_eventListenerInterface = ref(jp_p_eventListenerInterface)
@@ -200,7 +200,7 @@ and c_DestroyedEventHandler__m_process_2__pOO = (jp_this, jp_p_eventObject, jp_p
     l_eventObject := p_eventObject.contents
     l_eventListenerInterface := p_eventListenerInterface.contents
     l_destroyedEventListenerInterface := l_eventListenerInterface.contents
-    ignore(jm_onDestroyed_1__hO(l_destroyedEventListenerInterface.contents, l_eventObject.contents))
+    ignore(jm_onDestroyed_1__hO__xDestroyedEvent(l_destroyedEventListenerInterface.contents, l_eventObject.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

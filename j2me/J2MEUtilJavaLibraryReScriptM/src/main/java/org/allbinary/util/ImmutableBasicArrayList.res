@@ -66,7 +66,7 @@ and c_ImmutableBasicArrayList__new_2 = (jp_p_name, jp_p_size) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ImmutableBasicArrayList__m_add_1__pO = (jp_this, jp_p_e) => {
+and c_ImmutableBasicArrayList__m_add_1__pO__xAny = (jp_this, jp_p_e) => {
   let this = ref(jp_this)
   let p_e = ref(jp_p_e)
   let l_e = ref(0.0)
@@ -81,7 +81,7 @@ and c_ImmutableBasicArrayList__m_add_1__pO = (jp_this, jp_p_e) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ImmutableBasicArrayList__m_addAt_2__pIO = (jp_this, jp_p_index, jp_p_element) => {
+and c_ImmutableBasicArrayList__m_addAt_2__pIO__xint_Any = (jp_this, jp_p_index, jp_p_element) => {
   let this = ref(jp_this)
   let p_index = ref(jp_p_index)
   let p_element = ref(jp_p_element)

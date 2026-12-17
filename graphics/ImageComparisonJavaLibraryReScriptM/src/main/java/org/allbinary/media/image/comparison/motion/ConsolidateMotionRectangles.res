@@ -57,7 +57,7 @@ and c_ConsolidateMotionRectangles__init_1 = (jp_this, jp_p_motionRectangles) => 
   let l_vector = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N69119 = ref(0.0)
+  let jfirst_N69146 = ref(0.0)
   let l_motionRectangle = ref(0.0)
   try {
     l_motionRectangles := p_motionRectangles.contents
@@ -75,11 +75,11 @@ and c_ConsolidateMotionRectangles__init_1 = (jp_this, jp_p_motionRectangles) => 
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N69119 := 1.0
-    if !((jfirst_N69119.contents != 0.0)) {
+    jfirst_N69146 := 1.0
+    if !((jfirst_N69146.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N69119 := 0.0
+    jfirst_N69146 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_motionRectangle := jm_get_1__hI(l_vector.contents, l_index.contents)
@@ -90,10 +90,10 @@ and c_ConsolidateMotionRectangles__init_1 = (jp_this, jp_p_motionRectangles) => 
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N69119.contents != 0.0)) {
+        if !((jfirst_N69146.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N69119 := 0.0
+        jfirst_N69146 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -131,10 +131,10 @@ and c_ConsolidateMotionRectangles__m_consolidateMotionRectangles_0 = (jp_this) =
   let l_removeVector = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N69561 = ref(0.0)
+  let jfirst_N69588 = ref(0.0)
   let l_motionRectangle = ref(0.0)
   let l_i = ref(0.0)
-  let jfirst_N69635 = ref(0.0)
+  let jfirst_N69662 = ref(0.0)
   let l_motionRectangle2 = ref(0.0)
   let l_rectangle = ref(0.0)
   let l_rectangle2 = ref(0.0)
@@ -160,11 +160,11 @@ and c_ConsolidateMotionRectangles__m_consolidateMotionRectangles_0 = (jp_this) =
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N69561 := 1.0
-    if !((jfirst_N69561.contents != 0.0)) {
+    jfirst_N69588 := 1.0
+    if !((jfirst_N69588.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N69561 := 0.0
+    jfirst_N69588 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_motionRectangle := jm_get_1__hI(l_vector.contents, l_index.contents)
@@ -172,11 +172,11 @@ and c_ConsolidateMotionRectangles__m_consolidateMotionRectangles_0 = (jp_this) =
             throw(JBreak)
           }
           l_i := ji((l_index.contents +. 1.0))
-          jfirst_N69635 := 1.0
-          if !((jfirst_N69635.contents != 0.0)) {
+          jfirst_N69662 := 1.0
+          if !((jfirst_N69662.contents != 0.0)) {
             l_i := ji((l_i.contents +. 1.0))
           }
-          jfirst_N69635 := 0.0
+          jfirst_N69662 := 0.0
           try {
             while !(!((l_i.contents < jm_size_0(l_vector.contents)))) {
                 l_motionRectangle2 := jm_get_1__hI(l_vector.contents, l_i.contents)
@@ -196,15 +196,15 @@ and c_ConsolidateMotionRectangles__m_consolidateMotionRectangles_0 = (jp_this) =
                 l_rightX := ji((jgetf_x(l_rectangle2.contents) +. jgetf_width(l_rectangle2.contents)))
                 l_bottomY := ji((jgetf_y(l_rectangle2.contents) +. jgetf_height(l_rectangle2.contents)))
                 if ((((jgetf_x(l_rectangle.contents) <= jgetf_x(l_rectangle2.contents)) && (jgetf_y(l_rectangle.contents) <= jgetf_y(l_rectangle2.contents))) && (l_x2.contents >= l_rightX.contents)) && (l_y2.contents >= l_bottomY.contents)) {
-                  ignore(jm_add_1__hO(l_removeVector.contents, l_motionRectangle2.contents))
+                  ignore(jm_add_1__hO__xMotionRectangle(l_removeVector.contents, l_motionRectangle2.contents))
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
                 }
-              if !((jfirst_N69635.contents != 0.0)) {
+              if !((jfirst_N69662.contents != 0.0)) {
                 l_i := ji((l_i.contents +. 1.0))
               }
-              jfirst_N69635 := 0.0
+              jfirst_N69662 := 0.0
             }
           } catch {
           | JBreak => ()
@@ -212,10 +212,10 @@ and c_ConsolidateMotionRectangles__m_consolidateMotionRectangles_0 = (jp_this) =
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N69561.contents != 0.0)) {
+        if !((jfirst_N69588.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N69561 := 0.0
+        jfirst_N69588 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -223,7 +223,7 @@ and c_ConsolidateMotionRectangles__m_consolidateMotionRectangles_0 = (jp_this) =
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_remove_1__hO(this.contents, l_removeVector.contents))
+    ignore(jm_remove_1__hO__xBasicArrayList(this.contents, l_removeVector.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -232,14 +232,14 @@ and c_ConsolidateMotionRectangles__m_consolidateMotionRectangles_0 = (jp_this) =
   | JReturn(jrv) => jrv
   }
 }
-and c_ConsolidateMotionRectangles__m_remove_1__pO = (jp_this, jp_p_removeVector) => {
+and c_ConsolidateMotionRectangles__m_remove_1__pO__xBasicArrayList = (jp_this, jp_p_removeVector) => {
   let this = ref(jp_this)
   let p_removeVector = ref(jp_p_removeVector)
   let l_removeVector = ref(0.0)
   let l_vector = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N70515 = ref(0.0)
+  let jfirst_N70542 = ref(0.0)
   try {
     l_removeVector := p_removeVector.contents
     l_vector := jm_getVector_0(this.contents)
@@ -251,21 +251,21 @@ and c_ConsolidateMotionRectangles__m_remove_1__pO = (jp_this, jp_p_removeVector)
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N70515 := 1.0
-    if !((jfirst_N70515.contents != 0.0)) {
+    jfirst_N70542 := 1.0
+    if !((jfirst_N70542.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N70515 := 0.0
+    jfirst_N70542 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           ignore(jm_remove_1__hU(l_vector.contents, jm_get_1__hI(l_removeVector.contents, l_index.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N70515.contents != 0.0)) {
+        if !((jfirst_N70542.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N70515 := 0.0
+        jfirst_N70542 := 0.0
       }
     } catch {
     | JBreak => ()

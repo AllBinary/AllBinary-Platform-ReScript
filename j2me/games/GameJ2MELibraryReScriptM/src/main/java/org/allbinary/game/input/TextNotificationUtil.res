@@ -156,7 +156,7 @@ and c_TextNotificationUtil__m_fire_1__pS = (jp_this, jp_p_message) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_fireEvent_1__hO(c_TextNotificationUtil__uget_gameNotificationEventHandler(this.contents), l_gameNotificationEvent.contents))
+    ignore(jm_fireEvent_1__hO__xGameNotificationEvent(c_TextNotificationUtil__uget_gameNotificationEventHandler(this.contents), l_gameNotificationEvent.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

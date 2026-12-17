@@ -85,7 +85,7 @@ and c_OnDemandResources__m_init_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_OnDemandResources__m_initAt_5__pOOISI = (jp_this, jp_p_imageCache, jp_p_resourceAnimationInterfaceFactoryInterfaceFactory, jp_p_portion, jp_p_loadingString, jp_p_index) => {
+and c_OnDemandResources__m_initAt_5__pOOISI__xImageCache_BaseResourceAnimationInterfaceFactoryInterfaceFactory_int_String_int = (jp_this, jp_p_imageCache, jp_p_resourceAnimationInterfaceFactoryInterfaceFactory, jp_p_portion, jp_p_loadingString, jp_p_index) => {
   let this = ref(jp_this)
   let p_imageCache = ref(jp_p_imageCache)
   let p_resourceAnimationInterfaceFactoryInterfaceFactory = ref(jp_p_resourceAnimationInterfaceFactoryInterfaceFactory)

@@ -44,7 +44,7 @@ and c_GenericProfile__init_1 = (jp_this, jp_p_node) => {
   let l_node = ref(0.0)
   let l_nodeList = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N71119 = ref(0.0)
+  let jfirst_N72417 = ref(0.0)
   let l_profileNode = ref(0.0)
   let l_genericProfileDataWorkerType = ref(0.0)
   try {
@@ -54,7 +54,7 @@ and c_GenericProfile__init_1 = (jp_this, jp_p_node) => {
       throw(JReturn(0.0))
     }
     ignore(c_GenericProfile__initFields(this.contents))
-    ignore(jm_setName_1__hS(this.contents, c_DomNodeHelper__s_getTextNodeValue_1__hO(l_node.contents)))
+    ignore(jm_setName_1__hS(this.contents, c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_node.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -71,11 +71,11 @@ and c_GenericProfile__init_1 = (jp_this, jp_p_node) => {
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N71119 := 1.0
-    if !((jfirst_N71119.contents != 0.0)) {
+    jfirst_N72417 := 1.0
+    if !((jfirst_N72417.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N71119 := 0.0
+    jfirst_N72417 := 0.0
     try {
       while !(!((l_index.contents < jm_getLength_0(l_nodeList.contents)))) {
           l_profileNode := jm_item_1__hI(l_nodeList.contents, l_index.contents)
@@ -83,7 +83,7 @@ and c_GenericProfile__init_1 = (jp_this, jp_p_node) => {
             throw(JBreak)
           }
           if (jm_compareTo_1__hS(jm_getNodeName_0(l_profileNode.contents), c_GenericProfileDataWorkerData__sget_NAME()) == 0.0) {
-            l_genericProfileDataWorkerType := c_GenericProfileDataWorkerType__s_getInstance_1__hO(l_profileNode.contents)
+            l_genericProfileDataWorkerType := c_GenericProfileDataWorkerType__s_getInstance_1__hO__xNode(l_profileNode.contents)
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -91,15 +91,15 @@ and c_GenericProfile__init_1 = (jp_this, jp_p_node) => {
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_add_1__hO(c_GenericProfile__uget_vector(this.contents), l_genericProfileDataWorkerType.contents))
+            ignore(jm_add_1__hO__xGenericProfileDataWorkerType(c_GenericProfile__uget_vector(this.contents), l_genericProfileDataWorkerType.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
           }
-        if !((jfirst_N71119.contents != 0.0)) {
+        if !((jfirst_N72417.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N71119 := 0.0
+        jfirst_N72417 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -170,14 +170,14 @@ and c_GenericProfile__m_getGenericProfileDataWorkerTypeVector_0 = (jp_this) => {
   let this = ref(jp_this)
     c_GenericProfile__uget_vector(this.contents)
 }
-and c_GenericProfile__m_add_1__pO = (jp_this, jp_p_genericProfileDataWorkerType) => {
+and c_GenericProfile__m_add_1__pO__xGenericProfileDataWorkerType = (jp_this, jp_p_genericProfileDataWorkerType) => {
   let this = ref(jp_this)
   let p_genericProfileDataWorkerType = ref(jp_p_genericProfileDataWorkerType)
   let l_genericProfileDataWorkerType = ref(0.0)
   try {
     l_genericProfileDataWorkerType := p_genericProfileDataWorkerType.contents
-    if (jnot(jm_contains_1__hO(c_GenericProfile__uget_vector(this.contents), l_genericProfileDataWorkerType.contents)) != 0.0) {
-      ignore(jm_add_1__hO(c_GenericProfile__uget_vector(this.contents), l_genericProfileDataWorkerType.contents))
+    if (jnot(jm_contains_1__hO__xGenericProfileDataWorkerType(c_GenericProfile__uget_vector(this.contents), l_genericProfileDataWorkerType.contents)) != 0.0) {
+      ignore(jm_add_1__hO__xGenericProfileDataWorkerType(c_GenericProfile__uget_vector(this.contents), l_genericProfileDataWorkerType.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -187,13 +187,13 @@ and c_GenericProfile__m_add_1__pO = (jp_this, jp_p_genericProfileDataWorkerType)
   | JReturn(jrv) => jrv
   }
 }
-and c_GenericProfile__m_remove_1__pO = (jp_this, jp_p_genericProfileDataWorkerType) => {
+and c_GenericProfile__m_remove_1__pO__xGenericProfileDataWorkerType = (jp_this, jp_p_genericProfileDataWorkerType) => {
   let this = ref(jp_this)
   let p_genericProfileDataWorkerType = ref(jp_p_genericProfileDataWorkerType)
   let l_genericProfileDataWorkerType = ref(0.0)
   try {
     l_genericProfileDataWorkerType := p_genericProfileDataWorkerType.contents
-    ignore(jm_remove_1__hO(c_GenericProfile__uget_vector(this.contents), l_genericProfileDataWorkerType.contents))
+    ignore(jm_remove_1__hO__xGenericProfileDataWorkerType(c_GenericProfile__uget_vector(this.contents), l_genericProfileDataWorkerType.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -202,18 +202,18 @@ and c_GenericProfile__m_remove_1__pO = (jp_this, jp_p_genericProfileDataWorkerTy
   | JReturn(jrv) => jrv
   }
 }
-and c_GenericProfile__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_GenericProfile__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
   let l_node = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N71978 = ref(0.0)
+  let jfirst_N73276 = ref(0.0)
   let l_genericProfileDataWorkerType = ref(0.0)
   try {
     l_document := p_document.contents
-    l_node := c_ModDomHelper__s_createTextNode_3__hOSS(l_document.contents, c_GenericProfileData__sget_NAME(), c_GenericProfile__uget_name(this.contents))
+    l_node := c_ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String(l_document.contents, c_GenericProfileData__sget_NAME(), c_GenericProfile__uget_name(this.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -222,25 +222,25 @@ and c_GenericProfile__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N71978 := 1.0
-    if !((jfirst_N71978.contents != 0.0)) {
+    jfirst_N73276 := 1.0
+    if !((jfirst_N73276.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N71978 := 0.0
+    jfirst_N73276 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_genericProfileDataWorkerType := jm_get_1__hI(c_GenericProfile__uget_vector(this.contents), l_index.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_appendChild_1__hU(l_node.contents, jm_toXmlNode_1__hO(l_genericProfileDataWorkerType.contents, l_document.contents)))
+          ignore(jm_appendChild_1__hU(l_node.contents, jm_toXmlNode_1__hO__xDocument(l_genericProfileDataWorkerType.contents, l_document.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N71978.contents != 0.0)) {
+        if !((jfirst_N73276.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N71978 := 0.0
+        jfirst_N73276 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -269,7 +269,7 @@ and c_GenericProfile__m_getGenericProfileActions_0 = (jp_this) => {
   let this = ref(jp_this)
     c_GenericProfile__uget_genericProfileActions(this.contents)
 }
-and c_GenericProfile__m_setGenericProfileActions_1__pO = (jp_this, jp_p_genericProfileActions) => {
+and c_GenericProfile__m_setGenericProfileActions_1__pO__xGenericProfileActions = (jp_this, jp_p_genericProfileActions) => {
   let this = ref(jp_this)
   let p_genericProfileActions = ref(jp_p_genericProfileActions)
   let l_genericProfileActions = ref(0.0)

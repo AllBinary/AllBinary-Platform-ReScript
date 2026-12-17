@@ -69,7 +69,7 @@ and c_InputAutomationModuleServiceFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_InputAutomationModuleServiceFactory__m_getService_2__pOO = (jp_this, jp_p_bundle, jp_p_registration) => {
+and c_InputAutomationModuleServiceFactory__m_getService_2__pOO__xBundle_ServiceRegistration = (jp_this, jp_p_bundle, jp_p_registration) => {
   let this = ref(jp_this)
   let p_bundle = ref(jp_p_bundle)
   let p_registration = ref(jp_p_registration)
@@ -87,7 +87,7 @@ and c_InputAutomationModuleServiceFactory__m_getService_2__pOO = (jp_this, jp_p_
   | JReturn(jrv) => jrv
   }
 }
-and c_InputAutomationModuleServiceFactory__m_ungetService_3__pOOO = (jp_this, jp_p_bundle, jp_p_registration, jp_p_service) => {
+and c_InputAutomationModuleServiceFactory__m_ungetService_3__pOOO__xBundle_ServiceRegistration_Any = (jp_this, jp_p_bundle, jp_p_registration, jp_p_service) => {
   let this = ref(jp_this)
   let p_bundle = ref(jp_p_bundle)
   let p_registration = ref(jp_p_registration)
@@ -104,7 +104,7 @@ and c_InputAutomationModuleServiceFactory__m_getInputAutomationModuleInterfaceAr
   let this = ref(jp_this)
     c_InputAutomationModuleServiceFactory__uget_inputAutomationModuleInterfaceArray(this.contents)
 }
-and c_InputAutomationModuleServiceFactory__m_setInputAutomationModuleInterfaceArray_1__pA = (jp_this, jp_p_inputAutomationModuleInterfaceArray) => {
+and c_InputAutomationModuleServiceFactory__m_setInputAutomationModuleInterfaceArray_1__pA__xInputAutomationModuleFactoryInterfaceA = (jp_this, jp_p_inputAutomationModuleInterfaceArray) => {
   let this = ref(jp_this)
   let p_inputAutomationModuleInterfaceArray = ref(jp_p_inputAutomationModuleInterfaceArray)
   let l_inputAutomationModuleInterfaceArray = ref(0.0)

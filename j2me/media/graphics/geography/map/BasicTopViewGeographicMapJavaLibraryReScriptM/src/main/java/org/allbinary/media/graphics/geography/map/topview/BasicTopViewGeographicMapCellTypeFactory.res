@@ -54,7 +54,7 @@ and c_BasicTopViewGeographicMapCellTypeFactory__init_2 = (jp_this, jp_p_tileType
   let l_key = ref(0.0)
   let l_basicPlatormGeographicMapCellType = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N69310 = ref(0.0)
+  let jfirst_N69353 = ref(0.0)
   try {
     l_tileTypeToTileIdsMap := p_tileTypeToTileIdsMap.contents
     l_maxTileId := p_maxTileId.contents
@@ -103,7 +103,7 @@ and c_BasicTopViewGeographicMapCellTypeFactory__init_2 = (jp_this, jp_p_tileType
     l_STAIRS_UP_CELL_TYPE := l_BLOCK_CELL_TYPE.contents
     l_STAIRS_DOWN_CELL_TYPE := l_BLOCK_CELL_TYPE.contents
     l_OTHER_CELL_TYPE := l_BLOCK_CELL_TYPE.contents
-    l_keyArray := jm_getKeysAsArray_1__hO(c_HashtableUtil__s_getInstance_0(), l_tileTypeToTileIdsMap.contents)
+    l_keyArray := jm_getKeysAsArray_1__hO__xABHashtable(c_HashtableUtil__s_getInstance_0(), l_tileTypeToTileIdsMap.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -112,11 +112,11 @@ and c_BasicTopViewGeographicMapCellTypeFactory__init_2 = (jp_this, jp_p_tileType
     l_key := 0.0
     l_basicPlatormGeographicMapCellType := 0.0
     l_index := 0.0
-    jfirst_N69310 := 1.0
-    if !((jfirst_N69310.contents != 0.0)) {
+    jfirst_N69353 := 1.0
+    if !((jfirst_N69353.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N69310 := 0.0
+    jfirst_N69353 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_key := jr_aget(l_keyArray.contents, l_index.contents)
@@ -170,10 +170,10 @@ and c_BasicTopViewGeographicMapCellTypeFactory__init_2 = (jp_this, jp_p_tileType
             }
             l_OTHER_CELL_TYPE := l_basicPlatormGeographicMapCellType.contents
           }
-        if !((jfirst_N69310.contents != 0.0)) {
+        if !((jfirst_N69353.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N69310 := 0.0
+        jfirst_N69353 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -239,12 +239,12 @@ and c_BasicTopViewGeographicMapCellTypeFactory__m_getEmptyType_0 = (jp_this) => 
   let this = ref(jp_this)
     jr_aget(jm_getTypes_0(c_BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE(this.contents)), 0.0)
 }
-and c_BasicTopViewGeographicMapCellTypeFactory__m_isPath_1__pO = (jp_this, jp_p_cellType) => {
+and c_BasicTopViewGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType = (jp_this, jp_p_cellType) => {
   let this = ref(jp_this)
   let p_cellType = ref(jp_p_cellType)
   let l_cellType = ref(0.0)
     l_cellType := p_cellType.contents
-    if (jm_isType_1__hO(c_BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE(this.contents), l_cellType.contents) != 0.0) {
+    if (jm_isType_1__hO__xGeographicMapCellType(c_BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE(this.contents), l_cellType.contents) != 0.0) {
       1.0
     } else {
       0.0

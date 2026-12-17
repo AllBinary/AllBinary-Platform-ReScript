@@ -80,7 +80,7 @@ and c_ScreenListenerHandler__s_getInstance_0 = () => {
     ignore(c_ScreenListenerHandler__clinit())
     c_ScreenListenerHandler__sget_instance()
 }
-and c_ScreenListenerHandler__m_setListener_1__pO = (jp_this, jp_p_screenListenerInterface) => {
+and c_ScreenListenerHandler__m_setListener_1__pO__xScreenListenerInterface = (jp_this, jp_p_screenListenerInterface) => {
   let this = ref(jp_this)
   let p_screenListenerInterface = ref(jp_p_screenListenerInterface)
   let l_screenListenerInterface = ref(0.0)

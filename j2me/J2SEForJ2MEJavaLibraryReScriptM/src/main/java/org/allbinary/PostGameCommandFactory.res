@@ -71,13 +71,13 @@ and c_PostGameCommandFactory__s_getInstance_0 = () => {
     ignore(c_PostGameCommandFactory__clinit())
     c_PostGameCommandFactory__sget_instance()
 }
-and c_PostGameCommandFactory__m_addCommands_1__pO = (jp_this, jp_p_canvas) => {
+and c_PostGameCommandFactory__m_addCommands_1__pO__xCanvas = (jp_this, jp_p_canvas) => {
   let this = ref(jp_this)
   let p_canvas = ref(jp_p_canvas)
   let l_canvas = ref(0.0)
   try {
     l_canvas := p_canvas.contents
-    ignore(jm_addCommands_1__hO(c_MultiPlayerGameFeatureFactory__s_getInstance_0(), l_canvas.contents))
+    ignore(jm_addCommands_1__hO__xCanvas(c_MultiPlayerGameFeatureFactory__s_getInstance_0(), l_canvas.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

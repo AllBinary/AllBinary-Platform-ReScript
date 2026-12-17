@@ -83,7 +83,7 @@ and c_CompositeRTSFormInput__new_3 = (jp_p_groupInterface, jp_p_isPrimaryWaypoin
   | JReturn(jrv) => jrv
   }
 }
-and c_CompositeRTSFormInput__m_setAllBinaryGameLayerManager_1__pO = (jp_this, jp_p_allBinaryGameLayerManager) => {
+and c_CompositeRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager = (jp_this, jp_p_allBinaryGameLayerManager) => {
   let this = ref(jp_this)
   let p_allBinaryGameLayerManager = ref(jp_p_allBinaryGameLayerManager)
   let l_allBinaryGameLayerManager = ref(0.0)
@@ -91,10 +91,10 @@ and c_CompositeRTSFormInput__m_setAllBinaryGameLayerManager_1__pO = (jp_this, jp
   let l_geographicMapInterface = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N80912 = ref(0.0)
+  let jfirst_N81676 = ref(0.0)
   try {
     l_allBinaryGameLayerManager := p_allBinaryGameLayerManager.contents
-    ignore(c_RTSFormInput__m_setAllBinaryGameLayerManager_1__hO(this.contents, l_allBinaryGameLayerManager.contents))
+    ignore(c_RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this.contents, l_allBinaryGameLayerManager.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -105,21 +105,21 @@ and c_CompositeRTSFormInput__m_setAllBinaryGameLayerManager_1__pO = (jp_this, jp
     }
     l_size := jr_alen(c_CompositeRTSFormInput__uget_rtsFormInputArray(this.contents))
     l_index := 0.0
-    jfirst_N80912 := 1.0
-    if !((jfirst_N80912.contents != 0.0)) {
+    jfirst_N81676 := 1.0
+    if !((jfirst_N81676.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N80912 := 0.0
+    jfirst_N81676 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
-          ignore(jm_setAllBinaryGameLayerManager_1__hO(jr_aget(c_CompositeRTSFormInput__uget_rtsFormInputArray(this.contents), l_index.contents), l_allBinaryGameLayerManager.contents))
+          ignore(jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(jr_aget(c_CompositeRTSFormInput__uget_rtsFormInputArray(this.contents), l_index.contents), l_allBinaryGameLayerManager.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N80912.contents != 0.0)) {
+        if !((jfirst_N81676.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N80912 := 0.0
+        jfirst_N81676 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -132,7 +132,7 @@ and c_CompositeRTSFormInput__m_setAllBinaryGameLayerManager_1__pO = (jp_this, jp
   | JReturn(jrv) => jrv
   }
 }
-and c_CompositeRTSFormInput__m_processAtPoint_4__pOOOO = (jp_this, jp_p_associatedRtsLayer, jp_p_rtsPlayerLayerInterface, jp_p_layerManager, jp_p_point) => {
+and c_CompositeRTSFormInput__m_processAtPoint_4__pOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint = (jp_this, jp_p_associatedRtsLayer, jp_p_rtsPlayerLayerInterface, jp_p_layerManager, jp_p_point) => {
   let this = ref(jp_this)
   let p_associatedRtsLayer = ref(jp_p_associatedRtsLayer)
   let p_rtsPlayerLayerInterface = ref(jp_p_rtsPlayerLayerInterface)
@@ -153,19 +153,19 @@ and c_CompositeRTSFormInput__m_processAtPoint_4__pOOOO = (jp_this, jp_p_associat
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_index := jm_getSelectedIndexForPoint_1__hO(l_scrollSelectionForm.contents, l_point.contents)
+    l_index := jm_getSelectedIndexForPoint_1__hO__xGPoint(l_scrollSelectionForm.contents, l_point.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
     if ((jm_isStickyItemSelected_0(this.contents) != 0.0) && (l_associatedRtsLayer.contents == c_CollidableDestroyableDamageableLayer__s_getNullInstance_0())) {
       if (jm_getSelectedStickyItemIndex_0(this.contents) <= jr_aget(c_CompositeRTSFormInput__uget_itemIndex(this.contents), 0.0)) {
-        ignore(jm_processAtPoint_4__hOOOO(jr_aget(c_CompositeRTSFormInput__uget_rtsFormInputArray(this.contents), 0.0), l_associatedRtsLayer.contents, l_rtsPlayerLayerInterface.contents, l_layerManager.contents, l_point.contents))
+        ignore(jm_processAtPoint_4__hOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint(jr_aget(c_CompositeRTSFormInput__uget_rtsFormInputArray(this.contents), 0.0), l_associatedRtsLayer.contents, l_rtsPlayerLayerInterface.contents, l_layerManager.contents, l_point.contents))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
       }
     } else if (l_index.contents > jr_aget(c_CompositeRTSFormInput__uget_itemIndex(this.contents), 0.0)) {
-      ignore(jm_processAtPoint_4__hOOOO(jr_aget(c_CompositeRTSFormInput__uget_rtsFormInputArray(this.contents), 1.0), l_associatedRtsLayer.contents, l_rtsPlayerLayerInterface.contents, l_layerManager.contents, l_point.contents))
+      ignore(jm_processAtPoint_4__hOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint(jr_aget(c_CompositeRTSFormInput__uget_rtsFormInputArray(this.contents), 1.0), l_associatedRtsLayer.contents, l_rtsPlayerLayerInterface.contents, l_layerManager.contents, l_point.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -175,7 +175,7 @@ and c_CompositeRTSFormInput__m_processAtPoint_4__pOOOO = (jp_this, jp_p_associat
   | JReturn(jrv) => jrv
   }
 }
-and c_CompositeRTSFormInput__m_processGameSpecific_5__pOOOOI = (jp_this, jp_p_associatedRtsLayer, jp_p_rtsPlayerLayerInterface, jp_p_layerManager, jp_p_item, jp_p_index) => {
+and c_CompositeRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int = (jp_this, jp_p_associatedRtsLayer, jp_p_rtsPlayerLayerInterface, jp_p_layerManager, jp_p_item, jp_p_index) => {
   let this = ref(jp_this)
   let p_associatedRtsLayer = ref(jp_p_associatedRtsLayer)
   let p_rtsPlayerLayerInterface = ref(jp_p_rtsPlayerLayerInterface)
@@ -204,13 +204,13 @@ and c_CompositeRTSFormInput__m_processGameSpecific_5__pOOOOI = (jp_this, jp_p_as
     }
     if ((jm_isStickyItemSelected_0(this.contents) != 0.0) && (l_associatedRtsLayer.contents == c_CollidableDestroyableDamageableLayer__s_getNullInstance_0())) {
       if (jm_getSelectedStickyItemIndex_0(this.contents) <= jr_aget(c_CompositeRTSFormInput__uget_itemIndex(this.contents), 0.0)) {
-        ignore(jm_processGameSpecific_5__hOOOOI(jr_aget(c_CompositeRTSFormInput__uget_rtsFormInputArray(this.contents), 0.0), l_associatedRtsLayer.contents, l_rtsPlayerLayerInterface.contents, l_layerManager.contents, l_item.contents, l_index.contents))
+        ignore(jm_processGameSpecific_5__hOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(jr_aget(c_CompositeRTSFormInput__uget_rtsFormInputArray(this.contents), 0.0), l_associatedRtsLayer.contents, l_rtsPlayerLayerInterface.contents, l_layerManager.contents, l_item.contents, l_index.contents))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
       }
     } else if (l_index.contents > jr_aget(c_CompositeRTSFormInput__uget_itemIndex(this.contents), 0.0)) {
-      ignore(jm_processGameSpecific_5__hOOOOI(jr_aget(c_CompositeRTSFormInput__uget_rtsFormInputArray(this.contents), 1.0), l_associatedRtsLayer.contents, l_rtsPlayerLayerInterface.contents, l_layerManager.contents, l_item.contents, l_index.contents))
+      ignore(jm_processGameSpecific_5__hOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(jr_aget(c_CompositeRTSFormInput__uget_rtsFormInputArray(this.contents), 1.0), l_associatedRtsLayer.contents, l_rtsPlayerLayerInterface.contents, l_layerManager.contents, l_item.contents, l_index.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -220,7 +220,7 @@ and c_CompositeRTSFormInput__m_processGameSpecific_5__pOOOOI = (jp_this, jp_p_as
   | JReturn(jrv) => jrv
   }
 }
-and c_CompositeRTSFormInput__m_processSticky_4__pOOOO = (jp_this, jp_p_associatedRtsLayer, jp_p_rtsPlayerLayerInterface, jp_p_layerManager, jp_p_point) => {
+and c_CompositeRTSFormInput__m_processSticky_4__pOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint = (jp_this, jp_p_associatedRtsLayer, jp_p_rtsPlayerLayerInterface, jp_p_layerManager, jp_p_point) => {
   let this = ref(jp_this)
   let p_associatedRtsLayer = ref(jp_p_associatedRtsLayer)
   let p_rtsPlayerLayerInterface = ref(jp_p_rtsPlayerLayerInterface)
@@ -234,9 +234,9 @@ and c_CompositeRTSFormInput__m_processSticky_4__pOOOO = (jp_this, jp_p_associate
     l_rtsPlayerLayerInterface := p_rtsPlayerLayerInterface.contents
     l_layerManager := p_layerManager.contents
     l_point := p_point.contents
-    jm_processSticky_4__hOOOO(jr_aget(c_CompositeRTSFormInput__uget_rtsFormInputArray(this.contents), 0.0), l_associatedRtsLayer.contents, l_rtsPlayerLayerInterface.contents, l_layerManager.contents, l_point.contents)
+    jm_processSticky_4__hOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint(jr_aget(c_CompositeRTSFormInput__uget_rtsFormInputArray(this.contents), 0.0), l_associatedRtsLayer.contents, l_rtsPlayerLayerInterface.contents, l_layerManager.contents, l_point.contents)
 }
-and c_CompositeRTSFormInput__m_processStickyGameSpecific_5__pOOOOI = (jp_this, jp_p_associatedRtsLayer, jp_p_rtsPlayerLayerInterface, jp_p_layerManager, jp_p_item, jp_p_index) => {
+and c_CompositeRTSFormInput__m_processStickyGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int = (jp_this, jp_p_associatedRtsLayer, jp_p_rtsPlayerLayerInterface, jp_p_layerManager, jp_p_item, jp_p_index) => {
   let this = ref(jp_this)
   let p_associatedRtsLayer = ref(jp_p_associatedRtsLayer)
   let p_rtsPlayerLayerInterface = ref(jp_p_rtsPlayerLayerInterface)
@@ -254,7 +254,7 @@ and c_CompositeRTSFormInput__m_processStickyGameSpecific_5__pOOOOI = (jp_this, j
     l_layerManager := p_layerManager.contents
     l_item := p_item.contents
     l_index := p_index.contents
-    ignore(jm_processStickyGameSpecific_5__hOOOOI(jr_aget(c_CompositeRTSFormInput__uget_rtsFormInputArray(this.contents), 0.0), l_associatedRtsLayer.contents, l_rtsPlayerLayerInterface.contents, l_layerManager.contents, l_item.contents, l_index.contents))
+    ignore(jm_processStickyGameSpecific_5__hOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(jr_aget(c_CompositeRTSFormInput__uget_rtsFormInputArray(this.contents), 0.0), l_associatedRtsLayer.contents, l_rtsPlayerLayerInterface.contents, l_layerManager.contents, l_item.contents, l_index.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -290,13 +290,13 @@ and c_CompositeRTSFormInput__m_getSelectedStickyItem_0 = (jp_this) => {
   let this = ref(jp_this)
     jm_getSelectedStickyItem_0(jr_aget(c_CompositeRTSFormInput__uget_rtsFormInputArray(this.contents), 0.0))
 }
-and c_CompositeRTSFormInput__m_setSelectedStickyItem_1__pO = (jp_this, jp_p_selectedStickyItem) => {
+and c_CompositeRTSFormInput__m_setSelectedStickyItem_1__pO__xABCustomItem = (jp_this, jp_p_selectedStickyItem) => {
   let this = ref(jp_this)
   let p_selectedStickyItem = ref(jp_p_selectedStickyItem)
   let l_selectedStickyItem = ref(0.0)
   try {
     l_selectedStickyItem := p_selectedStickyItem.contents
-    ignore(jm_setSelectedStickyItem_1__hO(jr_aget(c_CompositeRTSFormInput__uget_rtsFormInputArray(this.contents), 0.0), l_selectedStickyItem.contents))
+    ignore(jm_setSelectedStickyItem_1__hO__xABCustomItem(jr_aget(c_CompositeRTSFormInput__uget_rtsFormInputArray(this.contents), 0.0), l_selectedStickyItem.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

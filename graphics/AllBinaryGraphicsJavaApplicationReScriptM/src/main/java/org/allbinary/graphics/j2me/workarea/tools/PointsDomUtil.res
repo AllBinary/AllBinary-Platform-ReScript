@@ -100,7 +100,7 @@ and c_PointsDomUtil__s_getInstance_0 = () => {
     ignore(c_PointsDomUtil__clinit())
     c_PointsDomUtil__sget_instance()
 }
-and c_PointsDomUtil__m_toDom_2__pOO = (jp_this, jp_p_canvasDom, jp_p_pointVector) => {
+and c_PointsDomUtil__m_toDom_2__pOO__xCanvasDom_BasicArrayList = (jp_this, jp_p_canvasDom, jp_p_pointVector) => {
   let this = ref(jp_this)
   let p_canvasDom = ref(jp_p_canvasDom)
   let p_pointVector = ref(jp_p_pointVector)
@@ -172,41 +172,41 @@ and c_PointsDomUtil__m_toDom_2__pOO = (jp_this, jp_p_canvasDom, jp_p_pointVector
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_pointOneNode := jm_getPointNode_2__hOS(this.contents, l_firstPoint.contents, c_PointsDomUtil__uget_POINTONE(this.contents))
+          l_pointOneNode := jm_getPointNode_2__hOS__xGPoint_String(this.contents, l_firstPoint.contents, c_PointsDomUtil__uget_POINTONE(this.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_pointTwoNode := jm_getPointNode_2__hOS(this.contents, l_secondPoint.contents, c_PointsDomUtil__uget_POINTTWO(this.contents))
+          l_pointTwoNode := jm_getPointNode_2__hOS__xGPoint_String(this.contents, l_secondPoint.contents, c_PointsDomUtil__uget_POINTTWO(this.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_rotatedPointOneNode := jm_getPointNode_2__hOS(this.contents, l_rotatedFirstPoint.contents, c_PointsDomUtil__uget_ROTATEDPOINTONE(this.contents))
+          l_rotatedPointOneNode := jm_getPointNode_2__hOS__xGPoint_String(this.contents, l_rotatedFirstPoint.contents, c_PointsDomUtil__uget_ROTATEDPOINTONE(this.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_rotatedPointTwoNode := jm_getPointNode_2__hOS(this.contents, l_rotatedSecondPoint.contents, c_PointsDomUtil__uget_ROTATEDPOINTTWO(this.contents))
+          l_rotatedPointTwoNode := jm_getPointNode_2__hOS__xGPoint_String(this.contents, l_rotatedSecondPoint.contents, c_PointsDomUtil__uget_ROTATEDPOINTTWO(this.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_appendChild_1__hO(l_lineNode.contents, l_pointOneNode.contents))
+          ignore(jm_appendChild_1__hO__xNode(l_lineNode.contents, l_pointOneNode.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_appendChild_1__hO(l_lineNode.contents, l_pointTwoNode.contents))
+          ignore(jm_appendChild_1__hO__xNode(l_lineNode.contents, l_pointTwoNode.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_appendChild_1__hO(l_lineNode.contents, l_rotatedPointOneNode.contents))
+          ignore(jm_appendChild_1__hO__xNode(l_lineNode.contents, l_rotatedPointOneNode.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_appendChild_1__hO(l_lineNode.contents, l_rotatedPointTwoNode.contents))
+          ignore(jm_appendChild_1__hO__xNode(l_lineNode.contents, l_rotatedPointTwoNode.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
           l_firstPoint := l_secondPoint.contents
           l_rotatedFirstPoint := l_rotatedSecondPoint.contents
-          ignore(jm_appendChild_1__hO(l_linesNode.contents, l_lineNode.contents))
+          ignore(jm_appendChild_1__hO__xNode(l_linesNode.contents, l_lineNode.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -223,7 +223,7 @@ and c_PointsDomUtil__m_toDom_2__pOO = (jp_this, jp_p_canvasDom, jp_p_pointVector
   | JReturn(jrv) => jrv
   }
 }
-and c_PointsDomUtil__m_getPointNode_2__pOS = (jp_this, jp_p_point, jp_p_pointName) => {
+and c_PointsDomUtil__m_getPointNode_2__pOS__xGPoint_String = (jp_this, jp_p_point, jp_p_pointName) => {
   let this = ref(jp_this)
   let p_point = ref(jp_p_point)
   let p_pointName = ref(jp_p_pointName)
@@ -254,7 +254,7 @@ and c_PointsDomUtil__m_getPointNode_2__pOS = (jp_this, jp_p_point, jp_p_pointNam
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hO(l_xNode.contents, l_xTextNode.contents))
+    ignore(jm_appendChild_1__hO__xNode(l_xNode.contents, l_xTextNode.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -266,15 +266,15 @@ and c_PointsDomUtil__m_getPointNode_2__pOS = (jp_this, jp_p_point, jp_p_pointNam
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hO(l_yNode.contents, l_yTextNode.contents))
+    ignore(jm_appendChild_1__hO__xNode(l_yNode.contents, l_yTextNode.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hO(l_pointNode.contents, l_xNode.contents))
+    ignore(jm_appendChild_1__hO__xNode(l_pointNode.contents, l_xNode.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hO(l_pointNode.contents, l_yNode.contents))
+    ignore(jm_appendChild_1__hO__xNode(l_pointNode.contents, l_yNode.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

@@ -105,7 +105,7 @@ and c_PaintableForm__new_4 = (jp_p_title, jp_p_items, jp_p_backgroundBasicColor,
   | JReturn(jrv) => jrv
   }
 }
-and c_PaintableForm__m_init_2__pOO = (jp_this, jp_p_rectangle, jp_p_formType) => {
+and c_PaintableForm__m_init_2__pOO__xRectangle_FormType = (jp_this, jp_p_rectangle, jp_p_formType) => {
   let this = ref(jp_this)
   let p_rectangle = ref(jp_p_rectangle)
   let p_formType = ref(jp_p_formType)

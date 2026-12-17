@@ -64,7 +64,7 @@ and c_MethodUtil__s_viewAll_2__pOS = (jp_p_myClass, jp_p_lineBreak) => {
   let l_stringBuffer = ref(0.0)
   let l_method = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N67152 = ref(0.0)
+  let jfirst_N67170 = ref(0.0)
   try {
     ignore(c_MethodUtil__clinit())
     l_myClass := p_myClass.contents
@@ -86,11 +86,11 @@ and c_MethodUtil__s_viewAll_2__pOS = (jp_p_myClass, jp_p_lineBreak) => {
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N67152 := 1.0
-    if !((jfirst_N67152.contents != 0.0)) {
+    jfirst_N67170 := 1.0
+    if !((jfirst_N67170.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N67152 := 0.0
+    jfirst_N67170 := 0.0
     try {
       while !(!((l_index.contents < jr_alen(l_method.contents)))) {
           ignore(jm_append_1__hS(l_stringBuffer.contents, jm_getName_0(jm_getReturnType_0(jr_aget(l_method.contents, l_index.contents)))))
@@ -121,10 +121,10 @@ and c_MethodUtil__s_viewAll_2__pOS = (jp_p_myClass, jp_p_lineBreak) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N67152.contents != 0.0)) {
+        if !((jfirst_N67170.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N67152 := 0.0
+        jfirst_N67170 := 0.0
       }
     } catch {
     | JBreak => ()

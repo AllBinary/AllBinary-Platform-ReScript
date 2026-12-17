@@ -72,7 +72,7 @@ and c_SimplePathFinderGraphVisitorFactory__new_3 = (jp_p_edgeMinimum, jp_p_minPa
   | JReturn(jrv) => jrv
   }
 }
-and c_SimplePathFinderGraphVisitorFactory__m_getInstance_1__pO = (jp_this, jp_p_geographicMapInterface) => {
+and c_SimplePathFinderGraphVisitorFactory__m_getInstance_1__pO__xBasicGeographicMap = (jp_this, jp_p_geographicMapInterface) => {
   let this = ref(jp_this)
   let p_geographicMapInterface = ref(jp_p_geographicMapInterface)
   let l_geographicMapInterface = ref(0.0)

@@ -102,11 +102,11 @@ and c_CustomLoaderTag__m_setCustomLoaderWebappPath_0 = (jp_this) => {
             throw(JBreak)
           }
           l_methodArgs := jr_arrayOfL([c_CustomLoaderTag__uget_webappPath(this.contents)])
-          l_setMethod := jm_getMethod_2__hSA(l_helperClass.contents, jr_str(jr_lit("jls_48ff17f8b9aa1a22")), l_methodParams.contents)
+          l_setMethod := jm_getMethod_2__hSA__xString_ClassA(l_helperClass.contents, jr_str(jr_lit("jls_48ff17f8b9aa1a22")), l_methodParams.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_invoke_2__hOA(l_setMethod.contents, l_anyType.contents, l_methodArgs.contents))
+          ignore(jm_invoke_2__hOA__xAny_AnyA(l_setMethod.contents, l_anyType.contents, l_methodArgs.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

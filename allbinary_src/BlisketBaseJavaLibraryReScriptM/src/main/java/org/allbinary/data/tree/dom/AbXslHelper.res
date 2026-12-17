@@ -71,7 +71,7 @@ and c_AbXslHelper__s_getInstance_0 = () => {
     ignore(c_AbXslHelper__clinit())
     c_AbXslHelper__sget_instance()
 }
-and c_AbXslHelper__m_translate_2__pOO = (jp_this, jp_p_xslFile, jp_p_xmlFile) => {
+and c_AbXslHelper__m_translate_2__pOO__xAbFile_AbFile = (jp_this, jp_p_xslFile, jp_p_xmlFile) => {
   let this = ref(jp_this)
   let p_xslFile = ref(jp_p_xslFile)
   let p_xmlFile = ref(jp_p_xmlFile)
@@ -81,7 +81,7 @@ and c_AbXslHelper__m_translate_2__pOO = (jp_this, jp_p_xslFile, jp_p_xmlFile) =>
     l_xmlFile := p_xmlFile.contents
     jm_translate_2__hSS(this.contents, jm_getAbsolutePath_0(l_xslFile.contents), jm_getAbsolutePath_0(l_xmlFile.contents))
 }
-and c_AbXslHelper__m_translate_2__pOO = (jp_this, jp_p_xslPath, jp_p_xmlPath) => {
+and c_AbXslHelper__m_translate_2__pOO__xAbPath_AbPath = (jp_this, jp_p_xslPath, jp_p_xmlPath) => {
   let this = ref(jp_this)
   let p_xslPath = ref(jp_p_xslPath)
   let p_xmlPath = ref(jp_p_xmlPath)
@@ -105,7 +105,7 @@ and c_AbXslHelper__m_translate_2__pSS = (jp_this, jp_p_xsltFilePath, jp_p_xmlFil
     l_outputStream := c_ByteArrayOutputStream__new_0()
     try {
       while !((jexc.contents != 0.0)) {
-          throw(JReturn(jm_toString_0(jm_translate_3__hOOO(c_XslHelper__s_getInstance_0(), c_StreamSource__new_1(l_xsltFilePath.contents), c_StreamSource__new_1(l_xmlFilePath.contents), c_StreamResult__new_1(l_outputStream.contents)))))
+          throw(JReturn(jm_toString_0(jm_translate_3__hOOO__xStreamSource_StreamSource_StreamResult(c_XslHelper__s_getInstance_0(), c_StreamSource__new_1(l_xsltFilePath.contents), c_StreamSource__new_1(l_xmlFilePath.contents), c_StreamResult__new_1(l_outputStream.contents)))))
           throw(JBreak)
         l_outputStream := c_ByteArrayOutputStream__new_0()
       }

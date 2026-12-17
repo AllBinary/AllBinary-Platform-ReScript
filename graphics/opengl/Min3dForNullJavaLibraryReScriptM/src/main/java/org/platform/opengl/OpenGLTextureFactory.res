@@ -67,7 +67,7 @@ and c_OpenGLTextureFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_OpenGLTextureFactory__m_load_6__pOIIOIZ = (jp_this, jp_p_gl, jp_p_target, jp_p_level, jp_p_image, jp_p_border, jp_p_flip) => {
+and c_OpenGLTextureFactory__m_load_6__pOIIOIZ__xGL10_int_int_Image_int_boolean = (jp_this, jp_p_gl, jp_p_target, jp_p_level, jp_p_image, jp_p_border, jp_p_flip) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let p_target = ref(jp_p_target)

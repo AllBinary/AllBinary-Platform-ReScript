@@ -78,7 +78,7 @@ and c_TestInputAutomationCaptureWorker__init_4 = (jp_this, jp_p_inputAutomationA
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setGenericProfileActions_1__hO(this.contents, l_genericProfileActions.contents))
+    ignore(jm_setGenericProfileActions_1__hO__xGenericProfileActions(this.contents, l_genericProfileActions.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -114,7 +114,7 @@ and c_TestInputAutomationCaptureWorker__m_processDataWorkerResults_0 = (jp_this)
   let l_actionNameArray = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N71987 = ref(0.0)
+  let jfirst_N72089 = ref(0.0)
   let l_actionNameString = ref(0.0)
   let l_genericProfileAction = ref(0.0)
   let l_genericProfileActionScript = ref(0.0)
@@ -147,11 +147,11 @@ and c_TestInputAutomationCaptureWorker__m_processDataWorkerResults_0 = (jp_this)
       }
       l_size := jr_alen(l_actionNameArray.contents)
       l_index := 0.0
-      jfirst_N71987 := 1.0
-      if !((jfirst_N71987.contents != 0.0)) {
+      jfirst_N72089 := 1.0
+      if !((jfirst_N72089.contents != 0.0)) {
         l_index := ji((l_index.contents +. 1.0))
       }
-      jfirst_N71987 := 0.0
+      jfirst_N72089 := 0.0
       try {
         while !(!((l_index.contents < l_size.contents))) {
             l_actionNameString := jr_aget(l_actionNameArray.contents, l_index.contents)
@@ -170,10 +170,10 @@ and c_TestInputAutomationCaptureWorker__m_processDataWorkerResults_0 = (jp_this)
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-          if !((jfirst_N71987.contents != 0.0)) {
+          if !((jfirst_N72089.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N71987 := 0.0
+          jfirst_N72089 := 0.0
         }
       } catch {
       | JBreak => ()
@@ -181,7 +181,7 @@ and c_TestInputAutomationCaptureWorker__m_processDataWorkerResults_0 = (jp_this)
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_get_1__hO(l_cacheInterface.contents, l_anyType.contents))
+      ignore(jm_get_1__hO__xAny(l_cacheInterface.contents, l_anyType.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -220,7 +220,7 @@ and c_TestInputAutomationCaptureWorker__m_getGenericProfileActions_0 = (jp_this)
   let this = ref(jp_this)
     c_TestInputAutomationCaptureWorker__uget_genericProfileActions(this.contents)
 }
-and c_TestInputAutomationCaptureWorker__m_setGenericProfileActions_1__pO = (jp_this, jp_p_genericProfileActions) => {
+and c_TestInputAutomationCaptureWorker__m_setGenericProfileActions_1__pO__xGenericProfileActions = (jp_this, jp_p_genericProfileActions) => {
   let this = ref(jp_this)
   let p_genericProfileActions = ref(jp_p_genericProfileActions)
   let l_genericProfileActions = ref(0.0)

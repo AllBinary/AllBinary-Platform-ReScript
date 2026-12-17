@@ -89,7 +89,7 @@ and c_GameInitializedEvent__m_getLevel_0 = (jp_this) => {
   let this = ref(jp_this)
     c_GameInitializedEvent__uget_level(this.contents)
 }
-and c_GameInitializedEvent__m_setResourceLoadingLevel_1__pO = (jp_this, jp_p_resourceLoadingLevel) => {
+and c_GameInitializedEvent__m_setResourceLoadingLevel_1__pO__xResourceLoadingLevel = (jp_this, jp_p_resourceLoadingLevel) => {
   let this = ref(jp_this)
   let p_resourceLoadingLevel = ref(jp_p_resourceLoadingLevel)
   let l_resourceLoadingLevel = ref(0.0)

@@ -70,7 +70,7 @@ and c_SpinnerAI__new_3 = (jp_p_direction, jp_p_ownerLayerInterface, jp_p_gameInp
   | JReturn(jrv) => jrv
   }
 }
-and c_SpinnerAI__m_processAI_1__pO = (jp_this, jp_p_allBinaryLayerManager) => {
+and c_SpinnerAI__m_processAI_1__pO__xAllBinaryLayerManager = (jp_this, jp_p_allBinaryLayerManager) => {
   let this = ref(jp_this)
   let p_allBinaryLayerManager = ref(jp_p_allBinaryLayerManager)
   let l_allBinaryLayerManager = ref(0.0)

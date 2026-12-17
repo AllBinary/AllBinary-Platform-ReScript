@@ -59,7 +59,7 @@ and c_TouchJ2ME__init_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addListenerInterface_1__hO(l_motionGesturesHandler.contents, c_GameMotionGestureListener__new_1(c_MotionGestureReceiveInterfaceFactory__s_getInstance_0())))
+    ignore(jm_addListenerInterface_1__hO__xGameMotionGestureListener(l_motionGesturesHandler.contents, c_GameMotionGestureListener__new_1(c_MotionGestureReceiveInterfaceFactory__s_getInstance_0())))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

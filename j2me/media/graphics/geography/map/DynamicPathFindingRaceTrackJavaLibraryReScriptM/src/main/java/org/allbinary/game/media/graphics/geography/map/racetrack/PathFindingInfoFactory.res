@@ -125,7 +125,7 @@ and c_PathFindingInfoFactory__new_2 = (jp_p_pathFinderGraphVisitorFactoryInterfa
   | JReturn(jrv) => jrv
   }
 }
-and c_PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA = (jp_this, jp_p_geographicMapInterface, jp_p_mapArray) => {
+and c_PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA__xBasicGeographicMap_intAA = (jp_this, jp_p_geographicMapInterface, jp_p_mapArray) => {
   let this = ref(jp_this)
   let p_geographicMapInterface = ref(jp_p_geographicMapInterface)
   let p_mapArray = ref(jp_p_mapArray)
@@ -143,11 +143,11 @@ and c_PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA = (jp_this, jp
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_init_3__hOOA(this.contents, l_geographicMapInterface.contents, l_pathFindingInfo.contents, l_mapArray.contents))
+    ignore(jm_init_3__hOOA__xBasicGeographicMap_PathFindingInfo_intAA(this.contents, l_geographicMapInterface.contents, l_pathFindingInfo.contents, l_mapArray.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_init_3__hOOU(c_PathFindingInfoFactory__uget_basicGeographicMapPathFinder(this.contents), l_geographicMapInterface.contents, c_PathFindingInfoFactory__uget_basicGeographicMapGraph(this.contents), jm_getInstance_1__hO(c_PathFindingInfoFactory__uget_pathFinderGraphVisitorFactoryInterface(this.contents), l_geographicMapInterface.contents)))
+    ignore(jm_init_3__hOOU(c_PathFindingInfoFactory__uget_basicGeographicMapPathFinder(this.contents), l_geographicMapInterface.contents, c_PathFindingInfoFactory__uget_basicGeographicMapGraph(this.contents), jm_getInstance_1__hO__xBasicGeographicMap(c_PathFindingInfoFactory__uget_pathFinderGraphVisitorFactoryInterface(this.contents), l_geographicMapInterface.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -160,7 +160,7 @@ and c_PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA = (jp_this, jp
   | JReturn(jrv) => jrv
   }
 }
-and c_PathFindingInfoFactory__m_init_3__pOOA = (jp_this, jp_p_geographicMapInterface, jp_p_pathFindingInfo, jp_p_mapArray) => {
+and c_PathFindingInfoFactory__m_init_3__pOOA__xBasicGeographicMap_PathFindingInfo_intAA = (jp_this, jp_p_geographicMapInterface, jp_p_pathFindingInfo, jp_p_mapArray) => {
   let this = ref(jp_this)
   let p_geographicMapInterface = ref(jp_p_geographicMapInterface)
   let p_pathFindingInfo = ref(jp_p_pathFindingInfo)
@@ -172,11 +172,11 @@ and c_PathFindingInfoFactory__m_init_3__pOOA = (jp_this, jp_p_geographicMapInter
     l_geographicMapInterface := p_geographicMapInterface.contents
     l_pathFindingInfo := p_pathFindingInfo.contents
     l_mapArray := p_mapArray.contents
-    ignore(c_BasePathFindingInfoFactory__m_init_3__hOOA(this.contents, l_geographicMapInterface.contents, l_pathFindingInfo.contents, l_mapArray.contents))
+    ignore(c_BasePathFindingInfoFactory__m_init_3__hOOA__xBasicGeographicMap_PathFindingInfo_intAA(this.contents, l_geographicMapInterface.contents, l_pathFindingInfo.contents, l_mapArray.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_buildPathFindingNodes_3__hOOA(this.contents, l_geographicMapInterface.contents, l_pathFindingInfo.contents, l_mapArray.contents))
+    ignore(jm_buildPathFindingNodes_3__hOOA__xBasicGeographicMap_PathFindingInfo_intAA(this.contents, l_geographicMapInterface.contents, l_pathFindingInfo.contents, l_mapArray.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -185,7 +185,7 @@ and c_PathFindingInfoFactory__m_init_3__pOOA = (jp_this, jp_p_geographicMapInter
   | JReturn(jrv) => jrv
   }
 }
-and c_PathFindingInfoFactory__m_buildPathFindingNodesForCellPosition_4__pOOAO = (jp_this, jp_p_geographicMapInterface, jp_p_pathFindingInfo, jp_p_mapArray, jp_p_cellPosition) => {
+and c_PathFindingInfoFactory__m_buildPathFindingNodesForCellPosition_4__pOOAO__xBasicGeographicMap_PathFindingInfo_intAA_GeographicMapCellPosition = (jp_this, jp_p_geographicMapInterface, jp_p_pathFindingInfo, jp_p_mapArray, jp_p_cellPosition) => {
   let this = ref(jp_this)
   let p_geographicMapInterface = ref(jp_p_geographicMapInterface)
   let p_pathFindingInfo = ref(jp_p_pathFindingInfo)
@@ -252,11 +252,11 @@ and c_PathFindingInfoFactory__m_buildPathFindingNodesForCellPosition_4__pOOAO = 
     jfirst_N72838 := 0.0
     try {
       while !(!((l_index.contents < c_PathFindingInfoFactory__uget_MAX_DIRECTIONS(this.contents)))) {
-          l_row := jm_getBorderingRow_2__hIO(l_basicGeographicMapUtil.contents, l_index.contents, l_cellPosition.contents)
+          l_row := jm_getBorderingRow_2__hIO__xint_GeographicMapCellPosition(l_basicGeographicMapUtil.contents, l_index.contents, l_cellPosition.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_column := jm_getBorderingColumn_2__hIO(l_basicGeographicMapUtil.contents, l_index.contents, l_cellPosition.contents)
+          l_column := jm_getBorderingColumn_2__hIO__xint_GeographicMapCellPosition(l_basicGeographicMapUtil.contents, l_index.contents, l_cellPosition.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -270,7 +270,7 @@ and c_PathFindingInfoFactory__m_buildPathFindingNodesForCellPosition_4__pOOAO = 
               throw(JBreak)
             }
             l_costToEnd := l_costFromStart.contents
-            ignore(jm_create_5__hOOOII(l_pathFindingNodeCostInfoFactoryInterface.contents, l_geographicMapInterface.contents, l_goingToGeographicMapCellPosition.contents, l_cellPosition.contents, l_costFromStart.contents, l_costToEnd.contents))
+            ignore(jm_create_5__hOOOII__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition_int_int(l_pathFindingNodeCostInfoFactoryInterface.contents, l_geographicMapInterface.contents, l_goingToGeographicMapCellPosition.contents, l_cellPosition.contents, l_costFromStart.contents, l_costToEnd.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -291,7 +291,7 @@ and c_PathFindingInfoFactory__m_buildPathFindingNodesForCellPosition_4__pOOAO = 
   | JReturn(jrv) => jrv
   }
 }
-and c_PathFindingInfoFactory__m_buildPathFindingNodes_3__pOOA = (jp_this, jp_p_geographicMapInterface, jp_p_pathFindingInfo, jp_p_mapArray) => {
+and c_PathFindingInfoFactory__m_buildPathFindingNodes_3__pOOA__xBasicGeographicMap_PathFindingInfo_intAA = (jp_this, jp_p_geographicMapInterface, jp_p_pathFindingInfo, jp_p_mapArray) => {
   let this = ref(jp_this)
   let p_geographicMapInterface = ref(jp_p_geographicMapInterface)
   let p_pathFindingInfo = ref(jp_p_pathFindingInfo)

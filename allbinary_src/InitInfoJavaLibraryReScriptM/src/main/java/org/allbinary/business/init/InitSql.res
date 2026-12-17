@@ -113,7 +113,7 @@ and c_InitSql__init_1 = (jp_this, jp_p_databaseConnectionInfoInterface) => {
       throw(JReturn(0.0))
     }
     ignore(c_InitSql__initFields(this.contents))
-    ignore(jm_setDatabaseConnectionInfoInterface_1__hO(this.contents, l_databaseConnectionInfoInterface.contents))
+    ignore(jm_setDatabaseConnectionInfoInterface_1__hO__xDbConnectionInfo(this.contents, l_databaseConnectionInfoInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -145,7 +145,7 @@ and c_InitSql__m_setTable_1__pS = (jp_this, jp_p_tableName) => {
     ignore(c_InitSql__uset_tableName(this.contents, l_tableName.contents))
     0.0
 }
-and c_InitSql__m_setDatabaseConnectionInfoInterface_1__pO = (jp_this, jp_p_databaseConnectionInfoInterface) => {
+and c_InitSql__m_setDatabaseConnectionInfoInterface_1__pO__xDbConnectionInfo = (jp_this, jp_p_databaseConnectionInfoInterface) => {
   let this = ref(jp_this)
   let p_databaseConnectionInfoInterface = ref(jp_p_databaseConnectionInfoInterface)
   let l_databaseConnectionInfoInterface = ref(0.0)
@@ -243,7 +243,7 @@ and c_InitSql__m_dropTable_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_InitSql__m_getRow_1__pO = (jp_this, jp_p_keysAndValues) => {
+and c_InitSql__m_getRow_1__pO__xHashMap = (jp_this, jp_p_keysAndValues) => {
   let this = ref(jp_this)
   let p_keysAndValues = ref(jp_p_keysAndValues)
   let l_keysAndValues = ref(0.0)
@@ -253,7 +253,7 @@ and c_InitSql__m_getRow_1__pO = (jp_this, jp_p_keysAndValues) => {
   let l_keyArray = ref(0.0)
   let l_size = ref(0.0)
   let l_i = ref(0.0)
-  let jfirst_N76551 = ref(0.0)
+  let jfirst_N76585 = ref(0.0)
   let l_key = ref(0.0)
   let l_value = ref(0.0)
   let l_sqlStatement = ref(0.0)
@@ -261,7 +261,7 @@ and c_InitSql__m_getRow_1__pO = (jp_this, jp_p_keysAndValues) => {
   let l_resultSetMetaData = ref(0.0)
   let l_columnCount = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N77366 = ref(0.0)
+  let jfirst_N77400 = ref(0.0)
   let l_columnName = ref(0.0)
   let l_field = ref(0.0)
   let l_e = ref(0.0)
@@ -293,11 +293,11 @@ and c_InitSql__m_getRow_1__pO = (jp_this, jp_p_keysAndValues) => {
           }
           l_size := jr_alen(l_keyArray.contents)
           l_i := 0.0
-          jfirst_N76551 := 1.0
-          if !((jfirst_N76551.contents != 0.0)) {
+          jfirst_N76585 := 1.0
+          if !((jfirst_N76585.contents != 0.0)) {
             l_i := ji((l_i.contents +. 1.0))
           }
-          jfirst_N76551 := 0.0
+          jfirst_N76585 := 0.0
           try {
             while !(!((l_i.contents < l_size.contents))) {
                 l_key := jr_aget(l_keyArray.contents, l_i.contents)
@@ -330,10 +330,10 @@ and c_InitSql__m_getRow_1__pO = (jp_this, jp_p_keysAndValues) => {
                     throw(JBreak)
                   }
                 }
-              if !((jfirst_N76551.contents != 0.0)) {
+              if !((jfirst_N76585.contents != 0.0)) {
                 l_i := ji((l_i.contents +. 1.0))
               }
-              jfirst_N76551 := 0.0
+              jfirst_N76585 := 0.0
             }
           } catch {
           | JBreak => ()
@@ -370,11 +370,11 @@ and c_InitSql__m_getRow_1__pO = (jp_this, jp_p_keysAndValues) => {
                   throw(JBreak)
                 }
                 l_index := 1.0
-                jfirst_N77366 := 1.0
-                if !((jfirst_N77366.contents != 0.0)) {
+                jfirst_N77400 := 1.0
+                if !((jfirst_N77400.contents != 0.0)) {
                   l_index := ji((l_index.contents +. 1.0))
                 }
-                jfirst_N77366 := 0.0
+                jfirst_N77400 := 0.0
                 try {
                   while !(!((l_index.contents <= l_columnCount.contents))) {
                       l_columnName := jm_getColumnName_1__hI(l_resultSetMetaData.contents, l_index.contents)
@@ -389,10 +389,10 @@ and c_InitSql__m_getRow_1__pO = (jp_this, jp_p_keysAndValues) => {
                       if (jexc.contents != 0.0) {
                         throw(JBreak)
                       }
-                    if !((jfirst_N77366.contents != 0.0)) {
+                    if !((jfirst_N77400.contents != 0.0)) {
                       l_index := ji((l_index.contents +. 1.0))
                     }
-                    jfirst_N77366 := 0.0
+                    jfirst_N77400 := 0.0
                   }
                 } catch {
                 | JBreak => ()
@@ -448,7 +448,7 @@ and c_InitSql__m_getRow_1__pO = (jp_this, jp_p_keysAndValues) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_InitSql__m_updateWhere_3__pSSO = (jp_this, jp_p_key, jp_p_value, jp_p_updatedKeyValuePairs) => {
+and c_InitSql__m_updateWhere_3__pSSO__xString_String_HashMap = (jp_this, jp_p_key, jp_p_value, jp_p_updatedKeyValuePairs) => {
   let this = ref(jp_this)
   let p_key = ref(jp_p_key)
   let p_value = ref(jp_p_value)
@@ -460,7 +460,7 @@ and c_InitSql__m_updateWhere_3__pSSO = (jp_this, jp_p_key, jp_p_value, jp_p_upda
   let l_columnArray = ref(0.0)
   let l_size = ref(0.0)
   let l_i = ref(0.0)
-  let jfirst_N78372 = ref(0.0)
+  let jfirst_N78406 = ref(0.0)
   let l_columnName = ref(0.0)
   let l_columnValue = ref(0.0)
   let l_sqlStatement = ref(0.0)
@@ -490,11 +490,11 @@ and c_InitSql__m_updateWhere_3__pSSO = (jp_this, jp_p_key, jp_p_value, jp_p_upda
       while !((jexc.contents != 0.0)) {
           l_size := jr_alen(l_columnArray.contents)
           l_i := 0.0
-          jfirst_N78372 := 1.0
-          if !((jfirst_N78372.contents != 0.0)) {
+          jfirst_N78406 := 1.0
+          if !((jfirst_N78406.contents != 0.0)) {
             l_i := ji((l_i.contents +. 1.0))
           }
-          jfirst_N78372 := 0.0
+          jfirst_N78406 := 0.0
           try {
             while !(!((l_i.contents < l_size.contents))) {
                 l_columnName := jm_toString_0(jr_aget(l_columnArray.contents, l_i.contents))
@@ -536,10 +536,10 @@ and c_InitSql__m_updateWhere_3__pSSO = (jp_this, jp_p_key, jp_p_value, jp_p_upda
                     throw(JBreak)
                   }
                 }
-              if !((jfirst_N78372.contents != 0.0)) {
+              if !((jfirst_N78406.contents != 0.0)) {
                 l_i := ji((l_i.contents +. 1.0))
               }
-              jfirst_N78372 := 0.0
+              jfirst_N78406 := 0.0
             }
           } catch {
           | JBreak => ()
@@ -605,14 +605,14 @@ and c_InitSql__m_updateWhere_3__pSSO = (jp_this, jp_p_key, jp_p_value, jp_p_upda
   | JReturn(jrv) => jrv
   }
 }
-and c_InitSql__m_insert_1__pO = (jp_this, jp_p_values) => {
+and c_InitSql__m_insert_1__pO__xBasicArrayList = (jp_this, jp_p_values) => {
   let this = ref(jp_this)
   let p_values = ref(jp_p_values)
   let l_values = ref(0.0)
   let l_stringBuffer = ref(0.0)
   let l_size = ref(0.0)
   let l_i = ref(0.0)
-  let jfirst_N79780 = ref(0.0)
+  let jfirst_N79814 = ref(0.0)
   let l_value = ref(0.0)
   let l_sqlStatement = ref(0.0)
   let l_e = ref(0.0)
@@ -638,14 +638,14 @@ and c_InitSql__m_insert_1__pO = (jp_this, jp_p_values) => {
     try {
       while !((jexc.contents != 0.0)) {
           l_i := 0.0
-          jfirst_N79780 := 1.0
-          if !((jfirst_N79780.contents != 0.0)) {
+          jfirst_N79814 := 1.0
+          if !((jfirst_N79814.contents != 0.0)) {
             l_i := ji((l_i.contents +. 1.0))
           }
-          jfirst_N79780 := 0.0
+          jfirst_N79814 := 0.0
           try {
             while !(!((l_i.contents < ji((l_size.contents -. 1.0))))) {
-                l_value := jm_getValue_1__hO(this.contents, jm_get_1__hI(l_values.contents, l_i.contents))
+                l_value := jm_getValue_1__hO__xString(this.contents, jm_get_1__hI(l_values.contents, l_i.contents))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
@@ -657,10 +657,10 @@ and c_InitSql__m_insert_1__pO = (jp_this, jp_p_values) => {
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-              if !((jfirst_N79780.contents != 0.0)) {
+              if !((jfirst_N79814.contents != 0.0)) {
                 l_i := ji((l_i.contents +. 1.0))
               }
-              jfirst_N79780 := 0.0
+              jfirst_N79814 := 0.0
             }
           } catch {
           | JBreak => ()
@@ -668,7 +668,7 @@ and c_InitSql__m_insert_1__pO = (jp_this, jp_p_values) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_value := jm_getValue_1__hO(this.contents, jm_get_1__hI(l_values.contents, ji((jm_size_0(l_values.contents) -. 1.0))))
+          l_value := jm_getValue_1__hO__xString(this.contents, jm_get_1__hI(l_values.contents, ji((jm_size_0(l_values.contents) -. 1.0))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

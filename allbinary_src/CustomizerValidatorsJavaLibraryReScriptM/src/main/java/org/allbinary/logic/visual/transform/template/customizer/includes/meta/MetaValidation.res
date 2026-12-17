@@ -196,7 +196,7 @@ and c_MetaValidation__m_toValidationInfoDoc_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_MetaValidation__m_toValidationInfoNode_1__pO = (jp_this, jp_p_document) => {
+and c_MetaValidation__m_toValidationInfoNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -237,7 +237,7 @@ and c_MetaValidation__m_toHashMap_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MetaValidation__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_MetaValidation__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)

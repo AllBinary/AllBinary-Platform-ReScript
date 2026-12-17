@@ -85,7 +85,7 @@ and c_VirtualKeyboardEventHandler__s_getInstance_0 = () => {
     ignore(c_VirtualKeyboardEventHandler__clinit())
     c_VirtualKeyboardEventHandler__sget_gameKeyEventHandler()
 }
-and c_VirtualKeyboardEventHandler__m_process_2__pOO = (jp_this, jp_p_eventObject, jp_p_eventListenerInterface) => {
+and c_VirtualKeyboardEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface = (jp_this, jp_p_eventObject, jp_p_eventListenerInterface) => {
   let this = ref(jp_this)
   let p_eventObject = ref(jp_p_eventObject)
   let p_eventListenerInterface = ref(jp_p_eventListenerInterface)
@@ -96,7 +96,7 @@ and c_VirtualKeyboardEventHandler__m_process_2__pOO = (jp_this, jp_p_eventObject
     l_eventObject := p_eventObject.contents
     l_eventListenerInterface := p_eventListenerInterface.contents
     l_virtualKeyboardEventListenerInterface := l_eventListenerInterface.contents
-    ignore(jm_onVirtualKeyboardEvent_1__hO(l_virtualKeyboardEventListenerInterface.contents, l_eventObject.contents))
+    ignore(jm_onVirtualKeyboardEvent_1__hO__xVirtualKeyboardEvent(l_virtualKeyboardEventListenerInterface.contents, l_eventObject.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

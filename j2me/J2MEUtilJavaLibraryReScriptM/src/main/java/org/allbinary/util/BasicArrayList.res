@@ -72,7 +72,7 @@ and c_BasicArrayList__new_1 = (jp_p_objectArray) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicArrayList__m_addAt_2__pIO = (jp_this, jp_p_index, jp_p_element) => {
+and c_BasicArrayList__m_addAt_2__pIO__xint_Any = (jp_this, jp_p_index, jp_p_element) => {
   let this = ref(jp_this)
   let p_index = ref(jp_p_index)
   let p_element = ref(jp_p_element)
@@ -126,7 +126,7 @@ and c_BasicArrayList__m_addAt_2__pIO = (jp_this, jp_p_index, jp_p_element) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicArrayList__m_add_1__pO = (jp_this, jp_p_anyType) => {
+and c_BasicArrayList__m_add_1__pO__xAny = (jp_this, jp_p_anyType) => {
   let this = ref(jp_this)
   let p_anyType = ref(jp_p_anyType)
   let l_anyType = ref(0.0)
@@ -200,7 +200,7 @@ and c_BasicArrayList__m_removeAt_1__pI = (jp_this, jp_p_index) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicArrayList__m_remove_1__pO = (jp_this, jp_p_anyType) => {
+and c_BasicArrayList__m_remove_1__pO__xAny = (jp_this, jp_p_anyType) => {
   let this = ref(jp_this)
   let p_anyType = ref(jp_p_anyType)
   let l_anyType = ref(0.0)
@@ -284,7 +284,7 @@ and c_BasicArrayList__m_remove_1__pO = (jp_this, jp_p_anyType) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicArrayList__m_removeAll2_1__pO = (jp_this, jp_p_list) => {
+and c_BasicArrayList__m_removeAll2_1__pO__xBasicArrayList = (jp_this, jp_p_list) => {
   let this = ref(jp_this)
   let p_list = ref(jp_p_list)
   let l_list = ref(0.0)
@@ -324,7 +324,7 @@ and c_BasicArrayList__m_removeAll2_1__pO = (jp_this, jp_p_list) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicArrayList__m_addAll2_1__pO = (jp_this, jp_p_list) => {
+and c_BasicArrayList__m_addAll2_1__pO__xBasicArrayList = (jp_this, jp_p_list) => {
   let this = ref(jp_this)
   let p_list = ref(jp_p_list)
   let l_list = ref(0.0)
@@ -366,7 +366,7 @@ and c_BasicArrayList__m_addAll2_1__pO = (jp_this, jp_p_list) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicArrayList__m_addAllList_1__pO = (jp_this, jp_p_list) => {
+and c_BasicArrayList__m_addAllList_1__pO__xBasicArrayList = (jp_this, jp_p_list) => {
   let this = ref(jp_this)
   let p_list = ref(jp_p_list)
   let l_list = ref(0.0)
@@ -377,12 +377,12 @@ and c_BasicArrayList__m_addAllList_1__pO = (jp_this, jp_p_list) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    jm_addAll_1__hA(this.contents, l_newObjectArray.contents)
+    jm_addAll_1__hA__xAnyA(this.contents, l_newObjectArray.contents)
   } catch {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicArrayList__m_addAll_1__pA = (jp_this, jp_p_newObjectArray) => {
+and c_BasicArrayList__m_addAll_1__pA__xAnyA = (jp_this, jp_p_newObjectArray) => {
   let this = ref(jp_this)
   let p_newObjectArray = ref(jp_p_newObjectArray)
   let l_newObjectArray = ref(0.0)
@@ -444,7 +444,7 @@ and c_BasicArrayList__m_trimToSize_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicArrayList__m_indexOf_1__pO = (jp_this, jp_p_anyType) => {
+and c_BasicArrayList__m_indexOf_1__pO__xAny = (jp_this, jp_p_anyType) => {
   let this = ref(jp_this)
   let p_anyType = ref(jp_p_anyType)
   let l_anyType = ref(0.0)
@@ -497,7 +497,7 @@ and c_BasicArrayList__m_indexOf_1__pO = (jp_this, jp_p_anyType) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicArrayList__m_lastIndexOf_1__pO = (jp_this, jp_p_anyType) => {
+and c_BasicArrayList__m_lastIndexOf_1__pO__xAny = (jp_this, jp_p_anyType) => {
   let this = ref(jp_this)
   let p_anyType = ref(jp_p_anyType)
   let l_anyType = ref(0.0)
@@ -588,7 +588,7 @@ and c_BasicArrayList__m_get_1__pI = (jp_this, jp_p_index) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicArrayList__m_set_2__pIO = (jp_this, jp_p_index, jp_p_element) => {
+and c_BasicArrayList__m_set_2__pIO__xint_Any = (jp_this, jp_p_index, jp_p_element) => {
   let this = ref(jp_this)
   let p_index = ref(jp_p_index)
   let p_element = ref(jp_p_element)
@@ -680,18 +680,18 @@ and c_BasicArrayList__m_isEmpty_0 = (jp_this) => {
   let this = ref(jp_this)
     ((c_BasicArrayList__uget_currentIndex(this.contents) == 0.0) ? 1.0 : 0.0)
 }
-and c_BasicArrayList__m_contains_1__pO = (jp_this, jp_p_anyType) => {
+and c_BasicArrayList__m_contains_1__pO__xAny = (jp_this, jp_p_anyType) => {
   let this = ref(jp_this)
   let p_anyType = ref(jp_p_anyType)
   let l_anyType = ref(0.0)
     l_anyType := p_anyType.contents
-    ((jm_indexOf_1__hO(this.contents, l_anyType.contents) >= 0.0) ? 1.0 : 0.0)
+    ((jm_indexOf_1__hO__xAny(this.contents, l_anyType.contents) >= 0.0) ? 1.0 : 0.0)
 }
 and c_BasicArrayList__m_toArray_0 = (jp_this) => {
   let this = ref(jp_this)
     jm_copyOf_2__hAI(c_BasicArrayList__uget_arrayUtil(this.contents), c_BasicArrayList__uget_objectArray(this.contents), c_BasicArrayList__uget_currentIndex(this.contents))
 }
-and c_BasicArrayList__m_toArrayType_1__pA = (jp_this, jp_p_objectArray) => {
+and c_BasicArrayList__m_toArrayType_1__pA__xAnyA = (jp_this, jp_p_objectArray) => {
   let this = ref(jp_this)
   let p_objectArray = ref(jp_p_objectArray)
   let l_objectArray = ref(0.0)
@@ -745,7 +745,7 @@ and c_BasicArrayList__m_clone_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_add_1__hO(l_list.contents, l_anyType.contents))
+          ignore(jm_add_1__hO__xAny(l_list.contents, l_anyType.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

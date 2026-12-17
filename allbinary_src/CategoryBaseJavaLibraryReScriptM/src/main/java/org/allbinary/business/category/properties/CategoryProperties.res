@@ -93,7 +93,7 @@ and c_CategoryProperties__init_b_1 = (jp_this, jp_p_node) => {
       throw(JReturn(0.0))
     }
     ignore(c_CategoryProperties__initFields(this.contents))
-    ignore(c_CategoryProperties__uset_category(this.contents, c_CategoryUtil__s_getNameFromNode_1__hO(l_node.contents)))
+    ignore(c_CategoryProperties__uset_category(this.contents, c_CategoryUtil__s_getNameFromNode_1__hO__xNode(l_node.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -168,7 +168,7 @@ and c_CategoryProperties__m_getValue_0 = (jp_this) => {
   let this = ref(jp_this)
     c_CategoryProperties__uget_category(this.contents)
 }
-and c_CategoryProperties__m_getPath_1__pO = (jp_this, jp_p_categoryHierarchyInterface) => {
+and c_CategoryProperties__m_getPath_1__pO__xCategoryHierarchyInterface = (jp_this, jp_p_categoryHierarchyInterface) => {
   let this = ref(jp_this)
   let p_categoryHierarchyInterface = ref(jp_p_categoryHierarchyInterface)
   let l_categoryHierarchyInterface = ref(0.0)
@@ -179,7 +179,7 @@ and c_CategoryProperties__m_getPath_1__pO = (jp_this, jp_p_categoryHierarchyInte
   let l_depthIndex = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N72457 = ref(0.0)
+  let jfirst_N73755 = ref(0.0)
   try {
     l_categoryHierarchyInterface := p_categoryHierarchyInterface.contents
     l_abPathData := c_AbPathData__s_getInstance_0()
@@ -255,21 +255,21 @@ and c_CategoryProperties__m_getPath_1__pO = (jp_this, jp_p_categoryHierarchyInte
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N72457 := 1.0
-    if !((jfirst_N72457.contents != 0.0)) {
+    jfirst_N73755 := 1.0
+    if !((jfirst_N73755.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N72457 := 0.0
+    jfirst_N73755 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           ignore(jm_append_1(l_pathStringBuffer.contents, jr_strOf(jm_get_1__hI(l_list.contents, l_index.contents))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N72457.contents != 0.0)) {
+        if !((jfirst_N73755.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N72457 := 0.0
+        jfirst_N73755 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -363,7 +363,7 @@ and c_CategoryProperties__m_toValidationInfoDoc_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_CategoryProperties__m_toValidationInfoNode_1__pO = (jp_this, jp_p_document) => {
+and c_CategoryProperties__m_toValidationInfoNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)

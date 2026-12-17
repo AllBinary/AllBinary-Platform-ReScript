@@ -55,7 +55,7 @@ and c_OpenGLVUtilBase__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_OpenGLVUtilBase__m_glTexEnvix_4__pOIII = (jp_this, jp_p_gl, jp_p_target, jp_p_pname, jp_p_param) => {
+and c_OpenGLVUtilBase__m_glTexEnvix_4__pOIII__xGL10_int_int_int = (jp_this, jp_p_gl, jp_p_target, jp_p_pname, jp_p_param) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let p_target = ref(jp_p_target)
@@ -71,7 +71,7 @@ and c_OpenGLVUtilBase__m_glTexEnvix_4__pOIII = (jp_this, jp_p_gl, jp_p_target, j
     l_param := p_param.contents
     0.0
 }
-and c_OpenGLVUtilBase__m_glTexParameterix_4__pOIII = (jp_this, jp_p_gl, jp_p_target, jp_p_pname, jp_p_param) => {
+and c_OpenGLVUtilBase__m_glTexParameterix_4__pOIII__xGL10_int_int_int = (jp_this, jp_p_gl, jp_p_target, jp_p_pname, jp_p_param) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let p_target = ref(jp_p_target)
@@ -87,7 +87,7 @@ and c_OpenGLVUtilBase__m_glTexParameterix_4__pOIII = (jp_this, jp_p_gl, jp_p_tar
     l_param := p_param.contents
     0.0
 }
-and c_OpenGLVUtilBase__m_glGenerateMipmap_4__pOIIZ = (jp_this, jp_p_gl, jp_p_textureId, jp_p_target, jp_p_generateMipMap) => {
+and c_OpenGLVUtilBase__m_glGenerateMipmap_4__pOIIZ__xGL10_int_int_boolean = (jp_this, jp_p_gl, jp_p_textureId, jp_p_target, jp_p_generateMipMap) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let p_textureId = ref(jp_p_textureId)

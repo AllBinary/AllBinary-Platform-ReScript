@@ -107,7 +107,7 @@ and c_HighScoreRunnable__m_run_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_onChangeRepaint_1__hO(jgetf_repaintBehavior(l_highScoresCanvas.contents), l_highScoresCanvas.contents))
+          ignore(jm_onChangeRepaint_1__hO__xHighScoresCanvas(jgetf_repaintBehavior(l_highScoresCanvas.contents), l_highScoresCanvas.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

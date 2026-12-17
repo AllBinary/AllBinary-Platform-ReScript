@@ -110,7 +110,7 @@ and c_TouchButtonsPaintableComposite__new_2 = (jp_p_inputMappingInterface, jp_p_
   | JReturn(jrv) => jrv
   }
 }
-and c_TouchButtonsPaintableComposite__m_onEvent_1__pO = (jp_this, jp_p_eventObject) => {
+and c_TouchButtonsPaintableComposite__m_onEvent_1__pO__xAllBinaryEventObject = (jp_this, jp_p_eventObject) => {
   let this = ref(jp_this)
   let p_eventObject = ref(jp_p_eventObject)
   let l_eventObject = ref(0.0)
@@ -125,7 +125,7 @@ and c_TouchButtonsPaintableComposite__m_onEvent_1__pO = (jp_this, jp_p_eventObje
   | JReturn(jrv) => jrv
   }
 }
-and c_TouchButtonsPaintableComposite__m_onCompleteMotionGestureInputEvent_1__pO = (jp_this, jp_p_completeMotionGestureInputEvent) => {
+and c_TouchButtonsPaintableComposite__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent = (jp_this, jp_p_completeMotionGestureInputEvent) => {
   let this = ref(jp_this)
   let p_completeMotionGestureInputEvent = ref(jp_p_completeMotionGestureInputEvent)
   let l_completeMotionGestureInputEvent = ref(0.0)
@@ -175,11 +175,11 @@ and c_TouchButtonsPaintableComposite__m_onCompleteMotionGestureInputEvent_1__pO 
             throw(JReturn(0.0))
           }
           ignore(c_TouchButtonsPaintableComposite__uset_released(this.contents, 0.0))
-          ignore(jm_putF_3__hSOS(c_TouchButtonsPaintableComposite__uget_logUtil(this.contents), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jr_str(jr_lit("jls_f0c9f17ade4d3e12"))), jm_toString_1__hO(c_StringUtil__s_getInstance_0(), l_gameKey.contents)), jr_str(jr_lit("jls_3361ce864a5b6163"))), jm_toString_1__hO(c_StringUtil__s_getInstance_0(), l_motionGestureInput.contents))), this.contents, c_TouchButtonsPaintableComposite__uget_METHOD_NAME(this.contents)))
+          ignore(jm_putF_3__hSOS(c_TouchButtonsPaintableComposite__uget_logUtil(this.contents), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jr_str(jr_lit("jls_f0c9f17ade4d3e12"))), jm_toString_1__hO__xGameKey(c_StringUtil__s_getInstance_0(), l_gameKey.contents)), jr_str(jr_lit("jls_3361ce864a5b6163"))), jm_toString_1__hO__xMotionGestureInput(c_StringUtil__s_getInstance_0(), l_motionGestureInput.contents))), this.contents, c_TouchButtonsPaintableComposite__uget_METHOD_NAME(this.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_processInputMapping_2__hOO(c_TouchButtonsPaintableComposite__uget_inputMappingInterface(this.contents), l_gameKey.contents, l_motionGestureInput.contents))
+          ignore(jm_processInputMapping_2__hOO__xGameKey_MotionGestureInput(c_TouchButtonsPaintableComposite__uget_inputMappingInterface(this.contents), l_gameKey.contents, l_motionGestureInput.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

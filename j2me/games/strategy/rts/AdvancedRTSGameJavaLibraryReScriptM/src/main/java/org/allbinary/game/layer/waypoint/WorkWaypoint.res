@@ -72,7 +72,7 @@ and c_WorkWaypoint__new_1 = (jp_p_ownerLayer) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_WorkWaypoint__m_visit_1__pO = (jp_this, jp_p_unitLayer) => {
+and c_WorkWaypoint__m_visit_1__pO__xUnitLayer = (jp_this, jp_p_unitLayer) => {
   let this = ref(jp_this)
   let p_unitLayer = ref(jp_p_unitLayer)
   let l_unitLayer = ref(0.0)
@@ -82,7 +82,7 @@ and c_WorkWaypoint__m_visit_1__pO = (jp_this, jp_p_unitLayer) => {
   let l_geologicalGeographicMapCellPosition = ref(0.0)
   let l_geologicalResource = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N79331 = ref(0.0)
+  let jfirst_N79346 = ref(0.0)
   let l_maxResourceLoad = ref(0.0)
   let l_waypointInfoHudPaintable = ref(0.0)
   let l_unitWaypointBehavior = ref(0.0)
@@ -105,8 +105,8 @@ and c_WorkWaypoint__m_visit_1__pO = (jp_this, jp_p_unitLayer) => {
         l_geologicalGeographicMapCellPosition := 0.0
         l_geologicalResource := 0.0
         l_index := jm_size_0(l_occupyList.contents)
-        jfirst_N79331 := 1.0
-        jfirst_N79331 := 0.0
+        jfirst_N79346 := 1.0
+        jfirst_N79346 := 0.0
         try {
           while !(!((jr_predec(l_index) >= 0.0))) {
               l_geologicalGeographicMapCellPosition := jm_get_1__hI(l_occupyList.contents, l_index.contents)
@@ -132,7 +132,7 @@ and c_WorkWaypoint__m_visit_1__pO = (jp_this, jp_p_unitLayer) => {
                   throw(JBreak)
                 }
               }
-            jfirst_N79331 := 0.0
+            jfirst_N79346 := 0.0
           }
         } catch {
         | JBreak => ()
@@ -163,12 +163,12 @@ and c_WorkWaypoint__m_visit_1__pO = (jp_this, jp_p_unitLayer) => {
                   throw(JBreak)
                 }
                 if (jm_isDestroyed_0(l_rtsLayer.contents) != 0.0) {
-                  ignore(jm_remove_1__hO(jm_getConnectedWaypointList_0(this.contents), l_rtsLayer.contents))
+                  ignore(jm_remove_1__hO__xRTSLayer(jm_getConnectedWaypointList_0(this.contents), l_rtsLayer.contents))
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
                 } else {
-                  ignore(jm_insertWaypoint_2__hIO(l_unitWaypointBehavior.contents, 0.0, l_rtsLayer.contents))
+                  ignore(jm_insertWaypoint_2__hIO__xint_RTSLayer(l_unitWaypointBehavior.contents, 0.0, l_rtsLayer.contents))
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }

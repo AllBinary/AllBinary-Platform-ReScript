@@ -55,7 +55,7 @@ and c_NotificationBuilderAPI23__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_NotificationBuilderAPI23__m_build_5__pOOSOO = (jp_this, jp_p_context, jp_p_command, jp_p_message, jp_p_integer, jp_p_pendingIntent) => {
+and c_NotificationBuilderAPI23__m_build_5__pOOSOO__xContext_Command_String_Integer_PendingIntent = (jp_this, jp_p_context, jp_p_command, jp_p_message, jp_p_integer, jp_p_pendingIntent) => {
   let this = ref(jp_this)
   let p_context = ref(jp_p_context)
   let p_command = ref(jp_p_command)
@@ -74,7 +74,7 @@ and c_NotificationBuilderAPI23__m_build_5__pOOSOO = (jp_this, jp_p_context, jp_p
     l_message := p_message.contents
     l_integer := p_integer.contents
     l_pendingIntent := p_pendingIntent.contents
-    l_notification := jm_build_0(jm_setContentIntent_1__hO(jm_setContentText_1__hS(jm_setContentTitle_1__hS(jm_setWhen_1__hL(jm_setTicker_1__hS(jm_setSmallIcon_1__hI(c_Builder__new_1(l_context.contents), jm_intValue_0(l_integer.contents)), l_message.contents), c_System__s_currentTimeMillis_0()), jm_getLabel_0(l_command.contents)), l_message.contents), l_pendingIntent.contents))
+    l_notification := jm_build_0(jm_setContentIntent_1__hO__xPendingIntent(jm_setContentText_1__hS(jm_setContentTitle_1__hS(jm_setWhen_1__hL(jm_setTicker_1__hS(jm_setSmallIcon_1__hI(c_Builder__new_1(l_context.contents), jm_intValue_0(l_integer.contents)), l_message.contents), c_System__s_currentTimeMillis_0()), jm_getLabel_0(l_command.contents)), l_message.contents), l_pendingIntent.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

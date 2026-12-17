@@ -230,30 +230,30 @@ and c_SearchParams__m_getEndPageInt_0 = (jp_this) => {
       c_Integer__new_1(0.0)
     }
 }
-and c_SearchParams__m_getParamsNode_1__pO = (jp_this, jp_p_document) => {
+and c_SearchParams__m_getParamsNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
   let l_paramsNode = ref(0.0)
   try {
     l_document := p_document.contents
-    l_paramsNode := c_ModDomHelper__s_createNameValueNodes_3__hOSS(l_document.contents, c_SearchData__sget_PARAMS(), c_SearchData__sget_PARAMS())
+    l_paramsNode := c_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document.contents, c_SearchData__sget_PARAMS(), c_SearchData__sget_PARAMS())
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hO(l_paramsNode.contents, jm_getFieldsNode_1__hO(this.contents, l_document.contents)))
+    ignore(jm_appendChild_1__hO(l_paramsNode.contents, jm_getFieldsNode_1__hO__xDocument(this.contents, l_document.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hO(l_paramsNode.contents, jm_getOrderNode_1__hO(this.contents, l_document.contents)))
+    ignore(jm_appendChild_1__hO(l_paramsNode.contents, jm_getOrderNode_1__hO__xDocument(this.contents, l_document.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hO(l_paramsNode.contents, jm_getSortByNode_1__hO(this.contents, l_document.contents)))
+    ignore(jm_appendChild_1__hO(l_paramsNode.contents, jm_getSortByNode_1__hO__xDocument(this.contents, l_document.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hO(l_paramsNode.contents, jm_getLengthNode_1__hO(this.contents, l_document.contents)))
+    ignore(jm_appendChild_1__hO(l_paramsNode.contents, jm_getLengthNode_1__hO__xDocument(this.contents, l_document.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -262,7 +262,7 @@ and c_SearchParams__m_getParamsNode_1__pO = (jp_this, jp_p_document) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_SearchParams__m_getFieldsNode_1__pO = (jp_this, jp_p_document) => {
+and c_SearchParams__m_getFieldsNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -271,12 +271,12 @@ and c_SearchParams__m_getFieldsNode_1__pO = (jp_this, jp_p_document) => {
   let l_searchValueArray = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N70871 = ref(0.0)
+  let jfirst_N72169 = ref(0.0)
   let l_key = ref(0.0)
   let l_searchValue = ref(0.0)
   try {
     l_document := p_document.contents
-    l_fieldsNode := c_ModDomHelper__s_createNameValueNodes_3__hOSS(l_document.contents, c_SearchData__sget_FIELDS(), jm_toString_0(c_Integer__new_1(jm_size_0(c_SearchParams__uget_columnsAndSearchValues(this.contents)))))
+    l_fieldsNode := c_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document.contents, c_SearchData__sget_FIELDS(), jm_toString_0(c_Integer__new_1(jm_size_0(c_SearchParams__uget_columnsAndSearchValues(this.contents)))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -290,11 +290,11 @@ and c_SearchParams__m_getFieldsNode_1__pO = (jp_this, jp_p_document) => {
     }
     l_size := jr_alen(l_searchValueArray.contents)
     l_index := 0.0
-    jfirst_N70871 := 1.0
-    if !((jfirst_N70871.contents != 0.0)) {
+    jfirst_N72169 := 1.0
+    if !((jfirst_N72169.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N70871 := 0.0
+    jfirst_N72169 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_key := jr_aget(l_searchValueArray.contents, l_index.contents)
@@ -305,14 +305,14 @@ and c_SearchParams__m_getFieldsNode_1__pO = (jp_this, jp_p_document) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_appendChild_1__hU(l_fieldsNode.contents, c_ModDomHelper__s_createNameValueNodes_4__hOSSS(l_document.contents, c_SearchData__sget_FIELD(), l_key.contents, c_ToDomHelper__s_convertNull_1__hS(l_searchValue.contents))))
+          ignore(jm_appendChild_1__hU(l_fieldsNode.contents, c_ModDomHelper__s_createNameValueNodes_4__hOSSS__xDocument_String_String_String(l_document.contents, c_SearchData__sget_FIELD(), l_key.contents, c_ToDomHelper__s_convertNull_1__hS(l_searchValue.contents))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N70871.contents != 0.0)) {
+        if !((jfirst_N72169.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N70871 := 0.0
+        jfirst_N72169 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -325,26 +325,26 @@ and c_SearchParams__m_getFieldsNode_1__pO = (jp_this, jp_p_document) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_SearchParams__m_getOrderNode_1__pO = (jp_this, jp_p_document) => {
+and c_SearchParams__m_getOrderNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
     l_document := p_document.contents
-    c_ModDomHelper__s_createNameValueNodes_3__hOSS(l_document.contents, c_SearchData__sget_ORDER(), c_ToDomHelper__s_convertNull_1__hO(jm_getOrder_0(this.contents)))
+    c_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document.contents, c_SearchData__sget_ORDER(), c_ToDomHelper__s_convertNull_1__hO(jm_getOrder_0(this.contents)))
 }
-and c_SearchParams__m_getSortByNode_1__pO = (jp_this, jp_p_document) => {
+and c_SearchParams__m_getSortByNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
     l_document := p_document.contents
-    c_ModDomHelper__s_createNameValueNodes_3__hOSS(l_document.contents, c_SearchData__sget_SORTBY(), c_ToDomHelper__s_convertNull_1__hO(jm_getSortBy_0(this.contents)))
+    c_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document.contents, c_SearchData__sget_SORTBY(), c_ToDomHelper__s_convertNull_1__hO(jm_getSortBy_0(this.contents)))
 }
-and c_SearchParams__m_getLengthNode_1__pO = (jp_this, jp_p_document) => {
+and c_SearchParams__m_getLengthNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
     l_document := p_document.contents
-    c_ModDomHelper__s_createNameValueNodes_3__hOSS(l_document.contents, c_SearchData__sget_LENGTH(), c_ToDomHelper__s_convertNull_1__hO(jm_getLength_0(this.contents)))
+    c_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document.contents, c_SearchData__sget_LENGTH(), c_ToDomHelper__s_convertNull_1__hO(jm_getLength_0(this.contents)))
 }
 // The String literals (UTF-16 code units) of this file
 jr_deflit("jls_9d7da5c980fcef16", [91, 48, 93])

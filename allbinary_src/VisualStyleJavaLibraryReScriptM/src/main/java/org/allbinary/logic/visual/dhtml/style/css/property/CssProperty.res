@@ -91,7 +91,7 @@ and c_CssProperty__init_b_1 = (jp_this, jp_p_node) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_CssProperty__uset_propertyName(this.contents, c_DomNodeHelper__s_getTextNodeValue_1__hO(l_propertyNode.contents)))
+    ignore(c_CssProperty__uset_propertyName(this.contents, c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_propertyNode.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -101,7 +101,7 @@ and c_CssProperty__init_b_1 = (jp_this, jp_p_node) => {
         throw(JReturn(0.0))
       }
     }
-    l_propertyValuesNode := c_DomSearchHelper__s_getNode_2__hUU(jgetf_VALUES(c_CssPropertyData__s_getInstance_0()), jm_getChildNodes_0(l_node.contents))
+    l_propertyValuesNode := c_DomSearchHelper__s_getNode_2__hSU(jgetf_VALUES(c_CssPropertyData__s_getInstance_0()), jm_getChildNodes_0(l_node.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -150,7 +150,7 @@ and c_CssProperty__m_toHashMap_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CssProperty__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_CssProperty__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -168,11 +168,11 @@ and c_CssProperty__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
         throw(JReturn(0.0))
       }
     }
-    l_node := c_ModDomHelper__s_createNameValueNodes_3__hOSS(l_document.contents, jgetf_NAME(c_CssPropertyData__s_getInstance_0()), c_CssProperty__uget_propertyName(this.contents))
+    l_node := c_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document.contents, jgetf_NAME(c_CssPropertyData__s_getInstance_0()), c_CssProperty__uget_propertyName(this.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hU(l_node.contents, jm_toXmlNode_1__hO(c_CssProperty__uget_cssPropertyValues(this.contents), l_document.contents)))
+    ignore(jm_appendChild_1__hU(l_node.contents, jm_toXmlNode_1__hO__xDocument(c_CssProperty__uget_cssPropertyValues(this.contents), l_document.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

@@ -92,13 +92,13 @@ and c_GameConfigurationSingleton__m_getOptionsBasicArrayList_0 = (jp_this) => {
   let this = ref(jp_this)
     c_GameConfigurationSingleton__uget_list(this.contents)
 }
-and c_GameConfigurationSingleton__m_add_1__pO = (jp_this, jp_p_gameConfiguration) => {
+and c_GameConfigurationSingleton__m_add_1__pO__xGameConfiguration = (jp_this, jp_p_gameConfiguration) => {
   let this = ref(jp_this)
   let p_gameConfiguration = ref(jp_p_gameConfiguration)
   let l_gameConfiguration = ref(0.0)
   try {
     l_gameConfiguration := p_gameConfiguration.contents
-    ignore(jm_add_1__hO(c_GameConfigurationSingleton__uget_list(this.contents), l_gameConfiguration.contents))
+    ignore(jm_add_1__hO__xGameConfiguration(c_GameConfigurationSingleton__uget_list(this.contents), l_gameConfiguration.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

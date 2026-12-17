@@ -134,7 +134,7 @@ and c_Advertisement__m_getListPrice_0 = (jp_this) => {
   let this = ref(jp_this)
     c_Advertisement__uget_listPrice(this.contents)
 }
-and c_Advertisement__m_setListPrice_1__pO = (jp_this, jp_p_listPrice) => {
+and c_Advertisement__m_setListPrice_1__pO__xMoney = (jp_this, jp_p_listPrice) => {
   let this = ref(jp_this)
   let p_listPrice = ref(jp_p_listPrice)
   let l_listPrice = ref(0.0)
@@ -146,7 +146,7 @@ and c_Advertisement__m_getOurPrice_0 = (jp_this) => {
   let this = ref(jp_this)
     c_Advertisement__uget_ourPrice(this.contents)
 }
-and c_Advertisement__m_setOurPrice_1__pO = (jp_this, jp_p_ourPrice) => {
+and c_Advertisement__m_setOurPrice_1__pO__xMoney = (jp_this, jp_p_ourPrice) => {
   let this = ref(jp_this)
   let p_ourPrice = ref(jp_p_ourPrice)
   let l_ourPrice = ref(0.0)
@@ -170,7 +170,7 @@ and c_Advertisement__m_getImage_0 = (jp_this) => {
   let this = ref(jp_this)
     c_Advertisement__uget_image(this.contents)
 }
-and c_Advertisement__m_setImage_1__pO = (jp_this, jp_p_image) => {
+and c_Advertisement__m_setImage_1__pO__xAdvertisementImageInterface = (jp_this, jp_p_image) => {
   let this = ref(jp_this)
   let p_image = ref(jp_p_image)
   let l_image = ref(0.0)
@@ -182,7 +182,7 @@ and c_Advertisement__m_getProduct_0 = (jp_this) => {
   let this = ref(jp_this)
     c_Advertisement__uget_product(this.contents)
 }
-and c_Advertisement__m_setProduct_1__pO = (jp_this, jp_p_product) => {
+and c_Advertisement__m_setProduct_1__pO__xAdvertisementProductInterface = (jp_this, jp_p_product) => {
   let this = ref(jp_this)
   let p_product = ref(jp_p_product)
   let l_product = ref(0.0)
@@ -194,7 +194,7 @@ and c_Advertisement__m_getThumbnail_0 = (jp_this) => {
   let this = ref(jp_this)
     c_Advertisement__uget_thumbnail(this.contents)
 }
-and c_Advertisement__m_setThumbnail_1__pO = (jp_this, jp_p_thumbnail) => {
+and c_Advertisement__m_setThumbnail_1__pO__xAdvertisementThumbnailInterface = (jp_this, jp_p_thumbnail) => {
   let this = ref(jp_this)
   let p_thumbnail = ref(jp_p_thumbnail)
   let l_thumbnail = ref(0.0)

@@ -81,14 +81,14 @@ and c_BasicLayerProcessor__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicLayerProcessor__m_add_1__pO = (jp_this, jp_p_layerInterface) => {
+and c_BasicLayerProcessor__m_add_1__pO__xAllBinaryLayer = (jp_this, jp_p_layerInterface) => {
   let this = ref(jp_this)
   let p_layerInterface = ref(jp_p_layerInterface)
   let l_layerInterface = ref(0.0)
   try {
     l_layerInterface := p_layerInterface.contents
-    if (jnot(jm_contains_1__hO(c_BasicLayerProcessor__uget_list(this.contents), l_layerInterface.contents)) != 0.0) {
-      ignore(jm_add_1__hO(c_BasicLayerProcessor__uget_list(this.contents), l_layerInterface.contents))
+    if (jnot(jm_contains_1__hO__xAllBinaryLayer(c_BasicLayerProcessor__uget_list(this.contents), l_layerInterface.contents)) != 0.0) {
+      ignore(jm_add_1__hO__xAllBinaryLayer(c_BasicLayerProcessor__uget_list(this.contents), l_layerInterface.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -98,7 +98,7 @@ and c_BasicLayerProcessor__m_add_1__pO = (jp_this, jp_p_layerInterface) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicLayerProcessor__m_process_1__pO = (jp_this, jp_p_allBinaryLayerManager) => {
+and c_BasicLayerProcessor__m_process_1__pO__xAllBinaryLayerManager = (jp_this, jp_p_allBinaryLayerManager) => {
   let this = ref(jp_this)
   let p_allBinaryLayerManager = ref(jp_p_allBinaryLayerManager)
   let l_allBinaryLayerManager = ref(0.0)

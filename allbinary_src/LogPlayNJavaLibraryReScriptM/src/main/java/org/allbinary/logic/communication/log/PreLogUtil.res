@@ -83,7 +83,7 @@ and c_PreLogUtil__s_put_3__pSOS = (jp_p_specialMessage, jp_p_anyType, jp_p_funct
     l_specialMessage := p_specialMessage.contents
     l_anyType := p_anyType.contents
     l_functionName := p_functionName.contents
-    l_className := c_PreLogUtil__s_getClassName_1__hO(l_anyType.contents)
+    l_className := c_PreLogUtil__s_getClassName_1__hO__xAny(l_anyType.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -93,7 +93,7 @@ and c_PreLogUtil__s_put_3__pSOS = (jp_p_specialMessage, jp_p_anyType, jp_p_funct
         throw(JReturn(0.0))
       }
     }
-    l_className := jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), l_className.contents), jgetf_FORWARD_SLASH(c_CommonSeps__s_getInstance_0())), jm_toString_1__hO(c_StringUtil__s_getInstance_0(), l_anyType.contents)))
+    l_className := jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), l_className.contents), jgetf_FORWARD_SLASH(c_CommonSeps__s_getInstance_0())), jm_toString_1__hO__xAny(c_StringUtil__s_getInstance_0(), l_anyType.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -127,7 +127,7 @@ and c_PreLogUtil__s_putOE_4__pSOSO = (jp_p_specialMessage, jp_p_anyType, jp_p_fu
     l_anyType := p_anyType.contents
     l_functionName := p_functionName.contents
     l_exception := p_exception.contents
-    l_className := c_PreLogUtil__s_getClassName_1__hO(l_anyType.contents)
+    l_className := c_PreLogUtil__s_getClassName_1__hO__xAny(l_anyType.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -137,15 +137,15 @@ and c_PreLogUtil__s_putOE_4__pSOSO = (jp_p_specialMessage, jp_p_anyType, jp_p_fu
         throw(JReturn(0.0))
       }
     }
-    l_className := jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), l_className.contents), jgetf_FORWARD_SLASH(c_CommonSeps__s_getInstance_0())), jm_toString_1__hO(c_StringUtil__s_getInstance_0(), l_anyType.contents)))
+    l_className := jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), l_className.contents), jgetf_FORWARD_SLASH(c_CommonSeps__s_getInstance_0())), jm_toString_1__hO__xAny(c_StringUtil__s_getInstance_0(), l_anyType.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_message := jm_get_4__hSSSO(c_LogFormatUtil__s_getInstance_0(), l_className.contents, l_functionName.contents, l_specialMessage.contents, l_exception.contents)
+    l_message := jm_get_4__hSSSO__xString_String_String_Any(c_LogFormatUtil__s_getInstance_0(), l_className.contents, l_functionName.contents, l_specialMessage.contents, l_exception.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_error_2__hSO(c_PlayN__s_log_0(), jr_concat(c_PreLogUtil__sget_LOG_SUCCESS(), l_message.contents), l_exception.contents))
+    ignore(jm_error_2__hSO__xString_Throwable(c_PlayN__s_log_0(), jr_concat(c_PreLogUtil__sget_LOG_SUCCESS(), l_message.contents), l_exception.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -196,11 +196,11 @@ and c_PreLogUtil__s_putSE_4__pSSSO = (jp_p_specialMessage, jp_p_className, jp_p_
     l_className := p_className.contents
     l_functionName := p_functionName.contents
     l_exception := p_exception.contents
-    l_message := jm_get_4__hSSSO(c_LogFormatUtil__s_getInstance_0(), l_className.contents, l_functionName.contents, l_specialMessage.contents, l_exception.contents)
+    l_message := jm_get_4__hSSSO__xString_String_String_Any(c_LogFormatUtil__s_getInstance_0(), l_className.contents, l_functionName.contents, l_specialMessage.contents, l_exception.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_error_2__hSO(c_PlayN__s_log_0(), jr_concat(c_PreLogUtil__sget_LOG_SUCCESS(), l_message.contents), l_exception.contents))
+    ignore(jm_error_2__hSO__xString_Throwable(c_PlayN__s_log_0(), jr_concat(c_PreLogUtil__sget_LOG_SUCCESS(), l_message.contents), l_exception.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

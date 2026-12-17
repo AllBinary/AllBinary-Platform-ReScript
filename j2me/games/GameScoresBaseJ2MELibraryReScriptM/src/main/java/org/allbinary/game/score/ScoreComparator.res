@@ -74,7 +74,7 @@ and c_ScoreComparator__m_getBestScore_0 = (jp_this) => {
   let this = ref(jp_this)
     ((c_ScoreComparator__uget_isHighestBest(this.contents) != 0.0) ? c_Long__sget_MAX_VALUE() : 0.0)
 }
-and c_ScoreComparator__m_compare_2__pAA = (jp_this, jp_p_recordOne, jp_p_recordTwo) => {
+and c_ScoreComparator__m_compare_2__pAA__xbyteA_byteA = (jp_this, jp_p_recordOne, jp_p_recordTwo) => {
   let this = ref(jp_this)
   let p_recordOne = ref(jp_p_recordOne)
   let p_recordTwo = ref(jp_p_recordTwo)

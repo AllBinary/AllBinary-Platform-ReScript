@@ -89,7 +89,7 @@ and c_LivesHudWidget__new_4 = (jp_p_animationInterface, jp_p_lifeInterface, jp_p
   | JReturn(jrv) => jrv
   }
 }
-and c_LivesHudWidget__m_updateMeasurement_1__pO = (jp_this, jp_p_graphics) => {
+and c_LivesHudWidget__m_updateMeasurement_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -98,7 +98,7 @@ and c_LivesHudWidget__m_updateMeasurement_1__pO = (jp_this, jp_p_graphics) => {
   let jfirst_N69809 = ref(0.0)
   try {
     l_graphics := p_graphics.contents
-    ignore(c_BasicHud__m_updateMeasurement_1__hO(this.contents, l_graphics.contents))
+    ignore(c_BasicHud__m_updateMeasurement_1__hO__xGraphics(this.contents, l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -134,13 +134,13 @@ and c_LivesHudWidget__m_updateMeasurement_1__pO = (jp_this, jp_p_graphics) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_LivesHudWidget__m_onDisplayChangeEvent_1__pO = (jp_this, jp_p_displayChangeEvent) => {
+and c_LivesHudWidget__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent = (jp_this, jp_p_displayChangeEvent) => {
   let this = ref(jp_this)
   let p_displayChangeEvent = ref(jp_p_displayChangeEvent)
   let l_displayChangeEvent = ref(0.0)
   try {
     l_displayChangeEvent := p_displayChangeEvent.contents
-    ignore(c_BasicHud__m_onDisplayChangeEvent_1__hO(this.contents, l_displayChangeEvent.contents))
+    ignore(c_BasicHud__m_onDisplayChangeEvent_1__hO__xDisplayChangeEvent(this.contents, l_displayChangeEvent.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -166,7 +166,7 @@ and c_LivesHudWidget__m_setX_1__pI = (jp_this, jp_p_x) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_LivesHudWidget__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_LivesHudWidget__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -174,7 +174,7 @@ and c_LivesHudWidget__m_paint_1__pO = (jp_this, jp_p_graphics) => {
   let jfirst_N70275 = ref(0.0)
   try {
     l_graphics := p_graphics.contents
-    ignore(jm_process_1__hO(c_LivesHudWidget__uget_myFontProcessor(this.contents), l_graphics.contents))
+    ignore(jm_process_1__hO__xGraphics(c_LivesHudWidget__uget_myFontProcessor(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -183,7 +183,7 @@ and c_LivesHudWidget__m_paint_1__pO = (jp_this, jp_p_graphics) => {
     jfirst_N70275 := 0.0
     try {
       while !(!((jr_predec(l_index) >= 0.0))) {
-          ignore(jm_paintXY_3__hOII(c_LivesHudWidget__uget_animationInterface(this.contents), l_graphics.contents, jr_aget(c_LivesHudWidget__uget_xArray(this.contents), l_index.contents), jm_getY_0(this.contents)))
+          ignore(jm_paintXY_3__hOII__xGraphics_int_int(c_LivesHudWidget__uget_animationInterface(this.contents), l_graphics.contents, jr_aget(c_LivesHudWidget__uget_xArray(this.contents), l_index.contents), jm_getY_0(this.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -200,7 +200,7 @@ and c_LivesHudWidget__m_paint_1__pO = (jp_this, jp_p_graphics) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_LivesHudWidget__m_paintThreed_1__pO = (jp_this, jp_p_graphics) => {
+and c_LivesHudWidget__m_paintThreed_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)

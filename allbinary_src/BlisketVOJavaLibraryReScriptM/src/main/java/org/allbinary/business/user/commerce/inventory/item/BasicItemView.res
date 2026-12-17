@@ -83,7 +83,7 @@ and c_BasicItemView__new_2 = (jp_p_itemInterface, jp_p_vector) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicItemView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_BasicItemView__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -95,12 +95,12 @@ and c_BasicItemView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
   let l_nameArray = ref(0.0)
   let l_size2 = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N70931 = ref(0.0)
+  let jfirst_N72059 = ref(0.0)
   let l_name = ref(0.0)
   let l_value = ref(0.0)
   let l_totalNode = ref(0.0)
   let l_size = ref(0.0)
-  let jfirst_N71420 = ref(0.0)
+  let jfirst_N72548 = ref(0.0)
   let l_domNodeInterface = ref(0.0)
   let l_customNode = ref(0.0)
   try {
@@ -141,11 +141,11 @@ and c_BasicItemView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
     }
     l_size2 := jr_alen(l_nameArray.contents)
     l_index := 0.0
-    jfirst_N70931 := 1.0
-    if !((jfirst_N70931.contents != 0.0)) {
+    jfirst_N72059 := 1.0
+    if !((jfirst_N72059.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N70931 := 0.0
+    jfirst_N72059 := 0.0
     try {
       while !(!((l_index.contents < l_size2.contents))) {
           l_name := jr_aget(l_nameArray.contents, l_index.contents)
@@ -160,14 +160,14 @@ and c_BasicItemView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_appendChild_1__hU(l_node.contents, c_ModDomHelper__s_createNameValueNodes_3__hOSS(l_document.contents, l_name.contents, l_value.contents)))
+          ignore(jm_appendChild_1__hU(l_node.contents, c_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document.contents, l_name.contents, l_value.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N70931.contents != 0.0)) {
+        if !((jfirst_N72059.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N70931 := 0.0
+        jfirst_N72059 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -175,11 +175,11 @@ and c_BasicItemView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_totalNode := c_ModDomHelper__s_createNameValueNodes_3__hOSS(l_document.contents, jgetf_TOTAL(c_BasicItemView__uget_basicItemData(this.contents)), jm_toString_0(jm_getTotal_0(c_BasicItemView__uget_itemInterface(this.contents))))
+    l_totalNode := c_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document.contents, jgetf_TOTAL(c_BasicItemView__uget_basicItemData(this.contents)), jm_toString_0(jm_getTotal_0(c_BasicItemView__uget_itemInterface(this.contents))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hO(l_node.contents, l_totalNode.contents))
+    ignore(jm_appendChild_1__hO__xNode(l_node.contents, l_totalNode.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -188,29 +188,29 @@ and c_BasicItemView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N71420 := 1.0
-    if !((jfirst_N71420.contents != 0.0)) {
+    jfirst_N72548 := 1.0
+    if !((jfirst_N72548.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N71420 := 0.0
+    jfirst_N72548 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_domNodeInterface := jm_get_1__hI(c_BasicItemView__uget_vector(this.contents), l_index.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_customNode := jm_toXmlNode_1__hO(l_domNodeInterface.contents, l_document.contents)
+          l_customNode := jm_toXmlNode_1__hO__xDocument(l_domNodeInterface.contents, l_document.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_appendChild_1__hO(l_node.contents, l_customNode.contents))
+          ignore(jm_appendChild_1__hO__xNode(l_node.contents, l_customNode.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N71420.contents != 0.0)) {
+        if !((jfirst_N72548.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N71420 := 0.0
+        jfirst_N72548 := 0.0
       }
     } catch {
     | JBreak => ()

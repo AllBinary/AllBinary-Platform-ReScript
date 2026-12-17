@@ -84,7 +84,7 @@ and c_AssignWaypointsUtil__s_getInstance_0 = () => {
     ignore(c_AssignWaypointsUtil__clinit())
     c_AssignWaypointsUtil__sget_instance()
 }
-and c_AssignWaypointsUtil__m_set_2__pOO = (jp_this, jp_p_unitLayer, jp_p_ownerAdvancedRTSGameLayer) => {
+and c_AssignWaypointsUtil__m_set_2__pOO__xUnitLayer_AdvancedRTSGameLayer = (jp_this, jp_p_unitLayer, jp_p_ownerAdvancedRTSGameLayer) => {
   let this = ref(jp_this)
   let p_unitLayer = ref(jp_p_unitLayer)
   let p_ownerAdvancedRTSGameLayer = ref(jp_p_ownerAdvancedRTSGameLayer)
@@ -93,7 +93,7 @@ and c_AssignWaypointsUtil__m_set_2__pOO = (jp_this, jp_p_unitLayer, jp_p_ownerAd
   let l_list = ref(0.0)
   let l_unitWaypointBehavior = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N79143 = ref(0.0)
+  let jfirst_N79158 = ref(0.0)
   let l_ownedWaypointLayer = ref(0.0)
   let l_waypointLayer = ref(0.0)
   let l_e = ref(0.0)
@@ -109,18 +109,18 @@ and c_AssignWaypointsUtil__m_set_2__pOO = (jp_this, jp_p_unitLayer, jp_p_ownerAd
             throw(JBreak)
           }
           l_index := ji((jm_size_0(l_list.contents) -. 1.0))
-          jfirst_N79143 := 1.0
-          if !((jfirst_N79143.contents != 0.0)) {
+          jfirst_N79158 := 1.0
+          if !((jfirst_N79158.contents != 0.0)) {
             l_index := ji((l_index.contents -. 1.0))
           }
-          jfirst_N79143 := 0.0
+          jfirst_N79158 := 0.0
           try {
             while !(!((l_index.contents >= 0.0))) {
                 l_ownedWaypointLayer := jm_get_1__hI(l_list.contents, l_index.contents)
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                ignore(jm_setRtsLayer_1__hO(c_AssignWaypointsUtil__uget_WAYPOINT_EVENT(this.contents), l_ownedWaypointLayer.contents))
+                ignore(jm_setRtsLayer_1__hO__xRTSLayer(c_AssignWaypointsUtil__uget_WAYPOINT_EVENT(this.contents), l_ownedWaypointLayer.contents))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
@@ -128,10 +128,10 @@ and c_AssignWaypointsUtil__m_set_2__pOO = (jp_this, jp_p_unitLayer, jp_p_ownerAd
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-              if !((jfirst_N79143.contents != 0.0)) {
+              if !((jfirst_N79158.contents != 0.0)) {
                 l_index := ji((l_index.contents -. 1.0))
               }
-              jfirst_N79143 := 0.0
+              jfirst_N79158 := 0.0
             }
           } catch {
           | JBreak => ()
@@ -144,7 +144,7 @@ and c_AssignWaypointsUtil__m_set_2__pOO = (jp_this, jp_p_unitLayer, jp_p_ownerAd
             throw(JBreak)
           }
           if (l_waypointLayer.contents != c_NullPathFindingLayer__sget_NULL_PATH_FINDING_LAYER()) {
-            ignore(jm_setRtsLayer_1__hO(c_AssignWaypointsUtil__uget_WAYPOINT_EVENT(this.contents), l_waypointLayer.contents))
+            ignore(jm_setRtsLayer_1__hO__xPathFindingLayerInterface(c_AssignWaypointsUtil__uget_WAYPOINT_EVENT(this.contents), l_waypointLayer.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }

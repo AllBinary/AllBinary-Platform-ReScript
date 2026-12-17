@@ -53,7 +53,7 @@ and c_UserEmailEventConfigurationView__init_1 = (jp_this, jp_p_node) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_name := c_DomNodeHelper__s_getTextNodeValue_2__hSO(c_UserEmailEventConfigurationData__sget_NAME(), l_childNodeList.contents)
+    l_name := c_DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList(c_UserEmailEventConfigurationData__sget_NAME(), l_childNodeList.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -61,7 +61,7 @@ and c_UserEmailEventConfigurationView__init_1 = (jp_this, jp_p_node) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_eventListenerClassPath := c_DomNodeHelper__s_getTextNodeValue_2__hSO(c_UserEmailEventConfigurationData__sget_LISTENER_CLASSPATH(), l_childNodeList.contents)
+    l_eventListenerClassPath := c_DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList(c_UserEmailEventConfigurationData__sget_LISTENER_CLASSPATH(), l_childNodeList.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -69,7 +69,7 @@ and c_UserEmailEventConfigurationView__init_1 = (jp_this, jp_p_node) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setUserEmailEventConfigurationInterface_1__hO(this.contents, c_UserEmailEventConfiguration__new_1(l_hashMap.contents)))
+    ignore(jm_setUserEmailEventConfigurationInterface_1__hO__xUserEmailEventConfigurationInterface(this.contents, c_UserEmailEventConfiguration__new_1(l_hashMap.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -104,7 +104,7 @@ and c_UserEmailEventConfigurationView__init_b_1 = (jp_this, jp_p_userEmailEventC
       throw(JReturn(0.0))
     }
     ignore(c_UserEmailEventConfigurationView__initFields(this.contents))
-    ignore(jm_setUserEmailEventConfigurationInterface_1__hO(this.contents, l_userEmailEventConfigurationInterface.contents))
+    ignore(jm_setUserEmailEventConfigurationInterface_1__hO__xUserEmailEventConfigurationInterface(this.contents, l_userEmailEventConfigurationInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -128,7 +128,7 @@ and c_UserEmailEventConfigurationView__new_b_1 = (jp_p_userEmailEventConfigurati
   | JReturn(jrv) => jrv
   }
 }
-and c_UserEmailEventConfigurationView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_UserEmailEventConfigurationView__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -145,7 +145,7 @@ and c_UserEmailEventConfigurationView__m_toXmlNode_1__pO = (jp_this, jp_p_docume
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_node := c_ModDomHelper__s_createNameValueNodes_3__hOSO(l_document.contents, c_UserEmailEventConfigurationData__sget_NAME(), l_hashMap.contents)
+    l_node := c_ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document.contents, c_UserEmailEventConfigurationData__sget_NAME(), l_hashMap.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -158,7 +158,7 @@ and c_UserEmailEventConfigurationView__m_getUserEmailEventConfigurationInterface
   let this = ref(jp_this)
     c_UserEmailEventConfigurationView__uget_userEmailEventConfigurationInterface(this.contents)
 }
-and c_UserEmailEventConfigurationView__m_setUserEmailEventConfigurationInterface_1__pO = (jp_this, jp_p_userEmailEventConfigurationInterface) => {
+and c_UserEmailEventConfigurationView__m_setUserEmailEventConfigurationInterface_1__pO__xUserEmailEventConfigurationInterface = (jp_this, jp_p_userEmailEventConfigurationInterface) => {
   let this = ref(jp_this)
   let p_userEmailEventConfigurationInterface = ref(jp_p_userEmailEventConfigurationInterface)
   let l_userEmailEventConfigurationInterface = ref(0.0)

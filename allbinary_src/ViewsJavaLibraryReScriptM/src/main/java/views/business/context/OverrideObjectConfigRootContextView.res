@@ -137,7 +137,7 @@ and c_OverrideObjectConfigRootContextView__m_view_0 = (jp_this) => {
             throw(JBreak)
           }
           if (jm_contains_1__hU(c_LogConfigTypes__sget_LOGGING(), jgetf_VIEW(c_LogConfigTypeFactory__s_getInstance_0())) != 0.0) {
-            ignore(jm_putF_3__hSOS(c_OverrideObjectConfigRootContextView__uget_logUtil(this.contents), jr_concat(jr_str(jr_lit("jls_e91aac7c8607b101")), c_XmlDocumentHelper__s_toString_1__hO(l_overrideObjectConfigDocument.contents)), this.contents, jr_str(jr_lit("jls_6080306ba09febb0"))))
+            ignore(jm_putF_3__hSOS(c_OverrideObjectConfigRootContextView__uget_logUtil(this.contents), jr_concat(jr_str(jr_lit("jls_e91aac7c8607b101")), c_XmlDocumentHelper__s_toString_1__hO__xDocument(l_overrideObjectConfigDocument.contents)), this.contents, jr_str(jr_lit("jls_6080306ba09febb0"))))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -159,7 +159,7 @@ and c_OverrideObjectConfigRootContextView__m_view_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_setObjectConfigInterface_1__hO(jm_getTransformInfoInterface_0(l_componentInterface.contents), l_transformInfoObjectConfigInterface.contents))
+          ignore(jm_setObjectConfigInterface_1__hO__xTransformInfoObjectConfigInterface(jm_getTransformInfoInterface_0(l_componentInterface.contents), l_transformInfoObjectConfigInterface.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

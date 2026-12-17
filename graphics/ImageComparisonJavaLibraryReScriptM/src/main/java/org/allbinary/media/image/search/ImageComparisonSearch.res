@@ -68,7 +68,7 @@ and c_ImageComparisonSearch__init_3 = (jp_this, jp_p_bufferedImage, jp_p_buffere
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setBufferedImages_1__hA(this.contents, jr_newArray(2.0)))
+    ignore(jm_setBufferedImages_1__hA__xBufferedImageA(this.contents, jr_newArray(2.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -119,11 +119,11 @@ and c_ImageComparisonSearch__init_3 = (jp_this, jp_p_bufferedImage, jp_p_buffere
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_putF_3__hSOS(c_ImageComparisonSearch__uget_logUtil(this.contents), jr_concat(jr_str(jr_lit("jls_ff0b9da417c2a626")), jm_toString_1__hO(l_imageUtil.contents, l_bufferedImage.contents)), this.contents, jgetf_CONSTRUCTOR(c_ImageComparisonSearch__uget_commonStrings(this.contents))))
+      ignore(jm_putF_3__hSOS(c_ImageComparisonSearch__uget_logUtil(this.contents), jr_concat(jr_str(jr_lit("jls_ff0b9da417c2a626")), jm_toString_1__hO__xBufferedImage(l_imageUtil.contents, l_bufferedImage.contents)), this.contents, jgetf_CONSTRUCTOR(c_ImageComparisonSearch__uget_commonStrings(this.contents))))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_putF_3__hSOS(c_ImageComparisonSearch__uget_logUtil(this.contents), jr_concat(jr_str(jr_lit("jls_ffef5143d1b0528b")), jm_toString_1__hO(l_imageUtil.contents, l_bufferedImage2.contents)), this.contents, jgetf_CONSTRUCTOR(c_ImageComparisonSearch__uget_commonStrings(this.contents))))
+      ignore(jm_putF_3__hSOS(c_ImageComparisonSearch__uget_logUtil(this.contents), jr_concat(jr_str(jr_lit("jls_ffef5143d1b0528b")), jm_toString_1__hO__xBufferedImage(l_imageUtil.contents, l_bufferedImage2.contents)), this.contents, jgetf_CONSTRUCTOR(c_ImageComparisonSearch__uget_commonStrings(this.contents))))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -157,13 +157,13 @@ and c_ImageComparisonSearch__m_getMatchingPercent_0 = (jp_this) => {
     }
     c_ImageComparisonSearch__uget_matchingPercent(this.contents)
 }
-and c_ImageComparisonSearch__m_add_1__pO = (jp_this, jp_p_pixel) => {
+and c_ImageComparisonSearch__m_add_1__pO__xPixelDelta = (jp_this, jp_p_pixel) => {
   let this = ref(jp_this)
   let p_pixel = ref(jp_p_pixel)
   let l_pixel = ref(0.0)
   try {
     l_pixel := p_pixel.contents
-    ignore(jm_add_1__hO(c_ImageComparisonSearch__uget_nonMatchingPixelVector(this.contents), l_pixel.contents))
+    ignore(jm_add_1__hO__xPixelDelta(c_ImageComparisonSearch__uget_nonMatchingPixelVector(this.contents), l_pixel.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -184,7 +184,7 @@ and c_ImageComparisonSearch__m_getBufferedImages_0 = (jp_this) => {
   let this = ref(jp_this)
     c_ImageComparisonSearch__uget_bufferedImages(this.contents)
 }
-and c_ImageComparisonSearch__m_setBufferedImages_1__pA = (jp_this, jp_p_bufferedImages) => {
+and c_ImageComparisonSearch__m_setBufferedImages_1__pA__xBufferedImageA = (jp_this, jp_p_bufferedImages) => {
   let this = ref(jp_this)
   let p_bufferedImages = ref(jp_p_bufferedImages)
   let l_bufferedImages = ref(0.0)

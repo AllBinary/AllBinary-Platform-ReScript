@@ -105,7 +105,7 @@ and c_MineCountedPickedUpLayerInterfaceFactory__m_getTotal_0 = (jp_this) => {
   let this = ref(jp_this)
     3.0
 }
-and c_MineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII = (jp_this, jp_p_hashtable, jp_p_x, jp_p_y, jp_p_z) => {
+and c_MineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII__xABHashtable_int_int_int = (jp_this, jp_p_hashtable, jp_p_x, jp_p_y, jp_p_z) => {
   let this = ref(jp_this)
   let p_hashtable = ref(jp_p_hashtable)
   let p_x = ref(jp_p_x)
@@ -123,11 +123,11 @@ and c_MineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII = (jp
     l_x := p_x.contents
     l_y := p_y.contents
     l_z := p_z.contents
-    l_sourceLayerInterface := jm_get_1__hO(l_hashtable.contents, jm_getAt_1__hI(c_MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory(this.contents), 0.0))
+    l_sourceLayerInterface := jm_get_1__hO__xAny(l_hashtable.contents, jm_getAt_1__hI(c_MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory(this.contents), 0.0))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_angle := jm_get_1__hO(l_hashtable.contents, jm_getAt_1__hI(c_MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory(this.contents), 1.0))
+    l_angle := jm_get_1__hO__xAny(l_hashtable.contents, jm_getAt_1__hI(c_MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory(this.contents), 1.0))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

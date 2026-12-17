@@ -98,14 +98,14 @@ and c_CollidableBaseBehavior__m_setCollidable_1__pZ = (jp_this, jp_p_collidable)
     ignore(c_CollidableBaseBehavior__uset_collidable(this.contents, l_collidable.contents))
     0.0
 }
-and c_CollidableBaseBehavior__m_isCollidable_1__pO = (jp_this, jp_p_ownerLayer) => {
+and c_CollidableBaseBehavior__m_isCollidable_1__pO__xCollidableCompositeLayer = (jp_this, jp_p_ownerLayer) => {
   let this = ref(jp_this)
   let p_ownerLayer = ref(jp_p_ownerLayer)
   let l_ownerLayer = ref(0.0)
     l_ownerLayer := p_ownerLayer.contents
     c_CollidableBaseBehavior__uget_collidable(this.contents)
 }
-and c_CollidableBaseBehavior__m_collide_2__pOO = (jp_this, jp_p_ownerLayer, jp_p_allbinaryCollidableLayer) => {
+and c_CollidableBaseBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer = (jp_this, jp_p_ownerLayer, jp_p_allbinaryCollidableLayer) => {
   let this = ref(jp_this)
   let p_ownerLayer = ref(jp_p_ownerLayer)
   let p_allbinaryCollidableLayer = ref(jp_p_allbinaryCollidableLayer)
@@ -123,7 +123,7 @@ and c_CollidableBaseBehavior__m_collide_2__pOO = (jp_this, jp_p_ownerLayer, jp_p
   | JReturn(jrv) => jrv
   }
 }
-and c_CollidableBaseBehavior__m_isCollision_2__pOO = (jp_this, jp_p_ownerLayer, jp_p_collisionLayer) => {
+and c_CollidableBaseBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer = (jp_this, jp_p_ownerLayer, jp_p_collisionLayer) => {
   let this = ref(jp_this)
   let p_ownerLayer = ref(jp_p_ownerLayer)
   let p_collisionLayer = ref(jp_p_collisionLayer)
@@ -131,9 +131,9 @@ and c_CollidableBaseBehavior__m_isCollision_2__pOO = (jp_this, jp_p_ownerLayer, 
   let l_collisionLayer = ref(0.0)
     l_ownerLayer := p_ownerLayer.contents
     l_collisionLayer := p_collisionLayer.contents
-    jm_isCollision_2__hOO(c_CollidableBaseBehavior__uget_layerCollisionUtil(this.contents), l_ownerLayer.contents, l_collisionLayer.contents)
+    jm_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(c_CollidableBaseBehavior__uget_layerCollisionUtil(this.contents), l_ownerLayer.contents, l_collisionLayer.contents)
 }
-and c_CollidableBaseBehavior__m_isCollisionInterface_2__pOO = (jp_this, jp_p_ownerLayer, jp_p_collidableInterfaceCompositeInterface) => {
+and c_CollidableBaseBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface = (jp_this, jp_p_ownerLayer, jp_p_collidableInterfaceCompositeInterface) => {
   let this = ref(jp_this)
   let p_ownerLayer = ref(jp_p_ownerLayer)
   let p_collidableInterfaceCompositeInterface = ref(jp_p_collidableInterfaceCompositeInterface)
@@ -141,9 +141,9 @@ and c_CollidableBaseBehavior__m_isCollisionInterface_2__pOO = (jp_this, jp_p_own
   let l_collidableInterfaceCompositeInterface = ref(0.0)
     l_ownerLayer := p_ownerLayer.contents
     l_collidableInterfaceCompositeInterface := p_collidableInterfaceCompositeInterface.contents
-    jm_isCollision_2__hOO(c_CollidableBaseBehavior__uget_layerCollisionUtil(this.contents), l_ownerLayer.contents, l_collidableInterfaceCompositeInterface.contents)
+    jm_isCollision_2__hOO__xCollidableCompositeLayer_AllBinaryLayer(c_CollidableBaseBehavior__uget_layerCollisionUtil(this.contents), l_ownerLayer.contents, l_collidableInterfaceCompositeInterface.contents)
 }
-and c_CollidableBaseBehavior__m_collideInterface_2__pOO = (jp_this, jp_p_ownerLayer, jp_p_collidableInterfaceCompositeInterface) => {
+and c_CollidableBaseBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface = (jp_this, jp_p_ownerLayer, jp_p_collidableInterfaceCompositeInterface) => {
   let this = ref(jp_this)
   let p_ownerLayer = ref(jp_p_ownerLayer)
   let p_collidableInterfaceCompositeInterface = ref(jp_p_collidableInterfaceCompositeInterface)
@@ -161,7 +161,7 @@ and c_CollidableBaseBehavior__m_collideInterface_2__pOO = (jp_this, jp_p_ownerLa
   | JReturn(jrv) => jrv
   }
 }
-and c_CollidableBaseBehavior__m_paint_2__pOO = (jp_this, jp_p_ownerLayer, jp_p_graphics) => {
+and c_CollidableBaseBehavior__m_paint_2__pOO__xCollidableCompositeLayer_Graphics = (jp_this, jp_p_ownerLayer, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_ownerLayer = ref(jp_p_ownerLayer)
   let p_graphics = ref(jp_p_graphics)
@@ -171,7 +171,7 @@ and c_CollidableBaseBehavior__m_paint_2__pOO = (jp_this, jp_p_ownerLayer, jp_p_g
     l_graphics := p_graphics.contents
     0.0
 }
-and c_CollidableBaseBehavior__m_getCollisionTypeWith_1__pO = (jp_this, jp_p_layerInterface) => {
+and c_CollidableBaseBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer = (jp_this, jp_p_layerInterface) => {
   let this = ref(jp_this)
   let p_layerInterface = ref(jp_p_layerInterface)
   let l_layerInterface = ref(0.0)

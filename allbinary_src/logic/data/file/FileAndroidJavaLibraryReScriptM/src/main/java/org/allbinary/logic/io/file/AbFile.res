@@ -215,30 +215,30 @@ and c_AbFile__m_list_0 = (jp_this) => {
   let this = ref(jp_this)
     jm_list_0(c_AbFile__uget_file(this.contents))
 }
-and c_AbFile__m_listWithFilter_1__pO = (jp_this, jp_p_filter) => {
+and c_AbFile__m_listWithFilter_1__pO__xFilenameFilter = (jp_this, jp_p_filter) => {
   let this = ref(jp_this)
   let p_filter = ref(jp_p_filter)
   let l_filter = ref(0.0)
     l_filter := p_filter.contents
-    jm_list_1__hO(c_AbFile__uget_file(this.contents), l_filter.contents)
+    jm_list_1__hO__xFilenameFilter(c_AbFile__uget_file(this.contents), l_filter.contents)
 }
 and c_AbFile__m_listFiles_0 = (jp_this) => {
   let this = ref(jp_this)
     jm_listFiles_0(c_AbFile__uget_file(this.contents))
 }
-and c_AbFile__m_listFilesFileNameFilter_1__pO = (jp_this, jp_p_filter) => {
+and c_AbFile__m_listFilesFileNameFilter_1__pO__xFilenameFilter = (jp_this, jp_p_filter) => {
   let this = ref(jp_this)
   let p_filter = ref(jp_p_filter)
   let l_filter = ref(0.0)
     l_filter := p_filter.contents
-    jm_listFiles_1__hO(c_AbFile__uget_file(this.contents), l_filter.contents)
+    jm_listFiles_1__hO__xFilenameFilter(c_AbFile__uget_file(this.contents), l_filter.contents)
 }
-and c_AbFile__m_listFilesFileFilter_1__pO = (jp_this, jp_p_filter) => {
+and c_AbFile__m_listFilesFileFilter_1__pO__xFileFilter = (jp_this, jp_p_filter) => {
   let this = ref(jp_this)
   let p_filter = ref(jp_p_filter)
   let l_filter = ref(0.0)
     l_filter := p_filter.contents
-    jm_listFiles_1__hO(c_AbFile__uget_file(this.contents), l_filter.contents)
+    jm_listFiles_1__hO__xFileFilter(c_AbFile__uget_file(this.contents), l_filter.contents)
 }
 and c_AbFile__m_mkdir_0 = (jp_this) => {
   let this = ref(jp_this)
@@ -248,7 +248,7 @@ and c_AbFile__m_mkdirs_0 = (jp_this) => {
   let this = ref(jp_this)
     jm_mkdirs_0(c_AbFile__uget_file(this.contents))
 }
-and c_AbFile__m_renameTo_1__pO = (jp_this, jp_p_dest) => {
+and c_AbFile__m_renameTo_1__pO__xAbFile = (jp_this, jp_p_dest) => {
   let this = ref(jp_this)
   let p_dest = ref(jp_p_dest)
   let l_dest = ref(0.0)
@@ -266,14 +266,14 @@ and c_AbFile__m_setReadOnly_0 = (jp_this) => {
   let this = ref(jp_this)
     jm_setReadOnly_0(c_AbFile__uget_file(this.contents))
 }
-and c_AbFile__m_compareTo_1__pO = (jp_this, jp_p_pathname) => {
+and c_AbFile__m_compareTo_1__pO__xFile = (jp_this, jp_p_pathname) => {
   let this = ref(jp_this)
   let p_pathname = ref(jp_p_pathname)
   let l_pathname = ref(0.0)
     l_pathname := p_pathname.contents
-    jm_compareTo_1__hO(c_AbFile__uget_file(this.contents), l_pathname.contents)
+    jm_compareTo_1__hO__xFile(c_AbFile__uget_file(this.contents), l_pathname.contents)
 }
-and c_AbFile__m_equals_1__pO = (jp_this, jp_p_obj) => {
+and c_AbFile__m_equals_1__pO__xAny = (jp_this, jp_p_obj) => {
   let this = ref(jp_this)
   let p_obj = ref(jp_p_obj)
   let l_obj = ref(0.0)

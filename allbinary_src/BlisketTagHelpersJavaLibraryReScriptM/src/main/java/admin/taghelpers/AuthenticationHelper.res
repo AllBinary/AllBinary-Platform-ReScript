@@ -422,7 +422,7 @@ and c_AuthenticationHelper__m_isAuthenticated_0 = (jp_this) => {
       0.0
     }
 }
-and c_AuthenticationHelper__m_isAuthenticationSessionValid_1__pO = (jp_this, jp_p_roles) => {
+and c_AuthenticationHelper__m_isAuthenticationSessionValid_1__pO__xBasicArrayList = (jp_this, jp_p_roles) => {
   let this = ref(jp_this)
   let p_roles = ref(jp_p_roles)
   let l_roles = ref(0.0)
@@ -430,7 +430,7 @@ and c_AuthenticationHelper__m_isAuthenticationSessionValid_1__pO = (jp_this, jp_
   let l_basicUserRoleArray = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N76171 = ref(0.0)
+  let jfirst_N76273 = ref(0.0)
   let l_mustBeOfRole = ref(0.0)
   let l_userEntityInterface = ref(0.0)
   let l_userInterface = ref(0.0)
@@ -452,18 +452,18 @@ and c_AuthenticationHelper__m_isAuthenticationSessionValid_1__pO = (jp_this, jp_
                 }
                 l_size := jr_alen(l_basicUserRoleArray.contents)
                 l_index := 0.0
-                jfirst_N76171 := 1.0
-                if !((jfirst_N76171.contents != 0.0)) {
+                jfirst_N76273 := 1.0
+                if !((jfirst_N76273.contents != 0.0)) {
                   l_index := ji((l_index.contents +. 1.0))
                 }
-                jfirst_N76171 := 0.0
+                jfirst_N76273 := 0.0
                 try {
                   while !(!((l_index.contents < l_size.contents))) {
                       l_mustBeOfRole := jr_aget(l_basicUserRoleArray.contents, l_index.contents)
                       if (jexc.contents != 0.0) {
                         throw(JBreak)
                       }
-                      if (jm_equals_1__hO(l_basicUserRole.contents, l_mustBeOfRole.contents) != 0.0) {
+                      if (jm_equals_1__hO__xBasicUserRole(l_basicUserRole.contents, l_mustBeOfRole.contents) != 0.0) {
                         if (jm_equals_1__hU(l_basicUserRole.contents, jgetf_CUSTOMER(c_UserRoleFactory__s_getInstance_0())) != 0.0) {
                           l_userEntityInterface := c_UserEntityFactory__s_getInstance_0()
                           if (jexc.contents != 0.0) {
@@ -479,10 +479,10 @@ and c_AuthenticationHelper__m_isAuthenticationSessionValid_1__pO = (jp_this, jp_
                         }
                         throw(JReturn(1.0))
                       }
-                    if !((jfirst_N76171.contents != 0.0)) {
+                    if !((jfirst_N76273.contents != 0.0)) {
                       l_index := ji((l_index.contents +. 1.0))
                     }
-                    jfirst_N76171 := 0.0
+                    jfirst_N76273 := 0.0
                   }
                 } catch {
                 | JBreak => ()
@@ -529,12 +529,12 @@ and c_AuthenticationHelper__m_nextAttempt_0 = (jp_this) => {
   let this = ref(jp_this)
   try {
     if ((c_AuthenticationHelper__uget_attemptsInteger(this.contents) != 0.0) && (jm_intValue_0(c_AuthenticationHelper__uget_attemptsInteger(this.contents)) > 0.0)) {
-      ignore(jm_setAttempts_1__hO(c_AuthenticationHelper__uget_weblisketSession(this.contents), c_Integer__new_1(ji((jm_intValue_0(c_AuthenticationHelper__uget_attemptsInteger(this.contents)) +. 1.0)))))
+      ignore(jm_setAttempts_1__hO__xInteger(c_AuthenticationHelper__uget_weblisketSession(this.contents), c_Integer__new_1(ji((jm_intValue_0(c_AuthenticationHelper__uget_attemptsInteger(this.contents)) +. 1.0)))))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
     } else {
-      ignore(jm_setAttempts_1__hO(c_AuthenticationHelper__uget_weblisketSession(this.contents), c_Integer__new_1(1.0)))
+      ignore(jm_setAttempts_1__hO__xInteger(c_AuthenticationHelper__uget_weblisketSession(this.contents), c_Integer__new_1(1.0)))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -581,7 +581,7 @@ and c_AuthenticationHelper__m_processIfNewLogin_2__pSS = (jp_this, jp_p_userName
                 throw(JBreak)
               }
               if (jm_booleanValue_0(jm_isSessionValid_0(l_userInterface.contents)) != 0.0) {
-                ignore(jm_setAttempts_1__hO(c_AuthenticationHelper__uget_weblisketSession(this.contents), c_Integer__new_1(0.0)))
+                ignore(jm_setAttempts_1__hO__xInteger(c_AuthenticationHelper__uget_weblisketSession(this.contents), c_Integer__new_1(0.0)))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }

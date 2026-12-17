@@ -73,7 +73,7 @@ and c_MirrorMotionGestureEventUtil__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI = (jp_this, jp_p_motionGestureEvent, jp_p_halfWidth) => {
+and c_MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI__xMotionGestureEvent_int = (jp_this, jp_p_motionGestureEvent, jp_p_halfWidth) => {
   let this = ref(jp_this)
   let p_motionGestureEvent = ref(jp_p_motionGestureEvent)
   let p_halfWidth = ref(jp_p_halfWidth)
@@ -112,11 +112,11 @@ and c_MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI = (jp_this, jp_p_mot
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setPreviousPoint_1__hO(l_event.contents, l_mirroredPreviousPoint.contents))
+    ignore(jm_setPreviousPoint_1__hO__xGPoint(l_event.contents, l_mirroredPreviousPoint.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setCurrentPoint_1__hO(l_event.contents, l_mirroredCurrentPoint.contents))
+    ignore(jm_setCurrentPoint_1__hO__xGPoint(l_event.contents, l_mirroredCurrentPoint.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

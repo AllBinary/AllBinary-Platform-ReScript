@@ -55,15 +55,15 @@ and c_ComparableObject__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ComparableObject__m_compareTo_1__pO = (jp_this, jp_p_anyType) => {
+and c_ComparableObject__m_compareTo_1__pO__xAny = (jp_this, jp_p_anyType) => {
   let this = ref(jp_this)
   let p_anyType = ref(jp_p_anyType)
   let l_anyType = ref(0.0)
     l_anyType := p_anyType.contents
-    if (jm_hashCode_1__hO(c_TsUtil__s_getInstance_0(), this.contents) < jm_hashCode_1__hO(c_TsUtil__s_getInstance_0(), l_anyType.contents)) {
+    if (jm_hashCode_1__hO(c_TsUtil__s_getInstance_0(), this.contents) < jm_hashCode_1__hO__xAny(c_TsUtil__s_getInstance_0(), l_anyType.contents)) {
       ((0.0 -. 1.0))
     } else {
-      if (jm_hashCode_1__hO(c_TsUtil__s_getInstance_0(), this.contents) > jm_hashCode_1__hO(c_TsUtil__s_getInstance_0(), l_anyType.contents)) {
+      if (jm_hashCode_1__hO(c_TsUtil__s_getInstance_0(), this.contents) > jm_hashCode_1__hO__xAny(c_TsUtil__s_getInstance_0(), l_anyType.contents)) {
         1.0
       } else {
         0.0

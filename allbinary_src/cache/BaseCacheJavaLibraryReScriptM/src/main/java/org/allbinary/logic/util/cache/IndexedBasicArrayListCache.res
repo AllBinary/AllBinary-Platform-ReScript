@@ -147,13 +147,13 @@ and c_IndexedBasicArrayListCache__m_addDefault_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_IndexedBasicArrayListCache__m_addObject_1__pO = (jp_this, jp_p_anyType) => {
+and c_IndexedBasicArrayListCache__m_addObject_1__pO__xAny = (jp_this, jp_p_anyType) => {
   let this = ref(jp_this)
   let p_anyType = ref(jp_p_anyType)
   let l_anyType = ref(0.0)
   try {
     l_anyType := p_anyType.contents
-    ignore(jm_add_1__hO(c_IndexedBasicArrayListCache__uget_list(this.contents), l_anyType.contents))
+    ignore(jm_add_1__hO__xAny(c_IndexedBasicArrayListCache__uget_list(this.contents), l_anyType.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -162,13 +162,13 @@ and c_IndexedBasicArrayListCache__m_addObject_1__pO = (jp_this, jp_p_anyType) =>
   | JReturn(jrv) => jrv
   }
 }
-and c_IndexedBasicArrayListCache__m_add_1__pO = (jp_this, jp_p_cacheableInterface) => {
+and c_IndexedBasicArrayListCache__m_add_1__pO__xCacheableInterface = (jp_this, jp_p_cacheableInterface) => {
   let this = ref(jp_this)
   let p_cacheableInterface = ref(jp_p_cacheableInterface)
   let l_cacheableInterface = ref(0.0)
   try {
     l_cacheableInterface := p_cacheableInterface.contents
-    ignore(jm_add_1__hO(c_IndexedBasicArrayListCache__uget_list(this.contents), l_cacheableInterface.contents))
+    ignore(jm_add_1__hO__xCacheableInterface(c_IndexedBasicArrayListCache__uget_list(this.contents), l_cacheableInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -177,7 +177,7 @@ and c_IndexedBasicArrayListCache__m_add_1__pO = (jp_this, jp_p_cacheableInterfac
   | JReturn(jrv) => jrv
   }
 }
-and c_IndexedBasicArrayListCache__m_addArray_1__pA = (jp_this, jp_p_cacheableInterfaces) => {
+and c_IndexedBasicArrayListCache__m_addArray_1__pA__xCacheableInterfaceA = (jp_this, jp_p_cacheableInterfaces) => {
   let this = ref(jp_this)
   let p_cacheableInterfaces = ref(jp_p_cacheableInterfaces)
   let l_cacheableInterfaces = ref(0.0)

@@ -260,17 +260,17 @@ and c_FeaturedResourceFactory__m_clear_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_FeaturedResourceFactory__m_add_1__pO = (jp_this, jp_p_featureInterface) => {
+and c_FeaturedResourceFactory__m_add_1__pO__xGameFeatureControlledInterface = (jp_this, jp_p_featureInterface) => {
   let this = ref(jp_this)
   let p_featureInterface = ref(jp_p_featureInterface)
   let l_featureInterface = ref(0.0)
   try {
     l_featureInterface := p_featureInterface.contents
-    ignore(jm_putF_3__hSOS(c_FeaturedResourceFactory__uget_logUtil(this.contents), jm_toString_0(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jgetf_START_LABEL(c_CommonLabels__s_getInstance_0())), jm_toString_1__hO(c_StringUtil__s_getInstance_0(), l_featureInterface.contents))), this.contents, jgetf_ADD(c_FeaturedResourceFactory__uget_commonStrings(this.contents))))
+    ignore(jm_putF_3__hSOS(c_FeaturedResourceFactory__uget_logUtil(this.contents), jm_toString_0(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jgetf_START_LABEL(c_CommonLabels__s_getInstance_0())), jm_toString_1__hO__xGameFeatureControlledInterface(c_StringUtil__s_getInstance_0(), l_featureInterface.contents))), this.contents, jgetf_ADD(c_FeaturedResourceFactory__uget_commonStrings(this.contents))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_add_1__hO(c_FeaturedResourceFactory__uget_list(this.contents), l_featureInterface.contents))
+    ignore(jm_add_1__hO__xGameFeatureControlledInterface(c_FeaturedResourceFactory__uget_list(this.contents), l_featureInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

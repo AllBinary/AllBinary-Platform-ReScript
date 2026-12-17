@@ -129,7 +129,7 @@ and c_GameInputMappingInstructionsCanvas__new_2 = (jp_p_commandListener, jp_p_al
   | JReturn(jrv) => jrv
   }
 }
-and c_GameInputMappingInstructionsCanvas__m_initCommands_1__pO = (jp_this, jp_p_cmdListener) => {
+and c_GameInputMappingInstructionsCanvas__m_initCommands_1__pO__xCommandListener = (jp_this, jp_p_cmdListener) => {
   let this = ref(jp_this)
   let p_cmdListener = ref(jp_p_cmdListener)
   let l_cmdListener = ref(0.0)
@@ -143,7 +143,7 @@ and c_GameInputMappingInstructionsCanvas__m_initCommands_1__pO = (jp_this, jp_p_
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setCommandListener_1__hO(this.contents, l_cmdListener.contents))
+    ignore(jm_setCommandListener_1__hO__xCommandListener(this.contents, l_cmdListener.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -152,7 +152,7 @@ and c_GameInputMappingInstructionsCanvas__m_initCommands_1__pO = (jp_this, jp_p_
   | JReturn(jrv) => jrv
   }
 }
-and c_GameInputMappingInstructionsCanvas__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_GameInputMappingInstructionsCanvas__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -160,11 +160,11 @@ and c_GameInputMappingInstructionsCanvas__m_paint_1__pO = (jp_this, jp_p_graphic
   let l_beginWidth = ref(0.0)
   try {
     l_graphics := p_graphics.contents
-    ignore(jm_process_1__hO(c_GameInputMappingInstructionsCanvas__uget_myFontProcessor(this.contents), l_graphics.contents))
+    ignore(jm_process_1__hO__xGraphics(c_GameInputMappingInstructionsCanvas__uget_myFontProcessor(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_paint_1__hO(c_GameInputMappingInstructionsCanvas__uget_colorFillPaintable(this.contents), l_graphics.contents))
+    ignore(jm_paint_1__hO__xGraphics(c_GameInputMappingInstructionsCanvas__uget_colorFillPaintable(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -188,7 +188,7 @@ and c_GameInputMappingInstructionsCanvas__m_paint_1__pO = (jp_this, jp_p_graphic
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_GameCommandCanvas__m_paint_1__hO(this.contents, l_graphics.contents))
+    ignore(c_GameCommandCanvas__m_paint_1__hO__xGraphics(this.contents, l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

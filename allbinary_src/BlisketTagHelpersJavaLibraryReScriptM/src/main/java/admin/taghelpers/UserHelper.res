@@ -195,7 +195,7 @@ and c_UserHelper__m_insert_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_insert_1__hO(c_UserEntityFactory__s_getInstance_0(), l_values.contents))
+          ignore(jm_insert_1__hO__xBasicArrayList(c_UserEntityFactory__s_getInstance_0(), l_values.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -249,7 +249,7 @@ and c_UserHelper__m_update_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_update_2__hSO(c_UserEntityFactory__s_getInstance_0(), jm_getUserName_0(l_user.contents), l_values.contents))
+          ignore(jm_update_2__hSO__xString_HashMap(c_UserEntityFactory__s_getInstance_0(), jm_getUserName_0(l_user.contents), l_values.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

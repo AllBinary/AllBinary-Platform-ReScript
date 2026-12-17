@@ -106,7 +106,7 @@ and c_PathFindingNodeCost__m_getPathFindingNodeCostInfo_0 = (jp_this) => {
   let this = ref(jp_this)
     c_PathFindingNodeCost__uget_pathFindingNodeCostInfoP(this.contents)
 }
-and c_PathFindingNodeCost__m_setPathFindingNodeCostInfo_1__pO = (jp_this, jp_p_pathFindingNodeCostInfo) => {
+and c_PathFindingNodeCost__m_setPathFindingNodeCostInfo_1__pO__xPathFindingNodeCostInfo = (jp_this, jp_p_pathFindingNodeCostInfo) => {
   let this = ref(jp_this)
   let p_pathFindingNodeCostInfo = ref(jp_p_pathFindingNodeCostInfo)
   let l_pathFindingNodeCostInfo = ref(0.0)
@@ -114,7 +114,7 @@ and c_PathFindingNodeCost__m_setPathFindingNodeCostInfo_1__pO = (jp_this, jp_p_p
     ignore(c_PathFindingNodeCost__uset_pathFindingNodeCostInfoP(this.contents, l_pathFindingNodeCostInfo.contents))
     0.0
 }
-and c_PathFindingNodeCost__m_compareTo_1__pO = (jp_this, jp_p_pathFindingNodeCost) => {
+and c_PathFindingNodeCost__m_compareTo_1__pO__xPathFindingNodeCost = (jp_this, jp_p_pathFindingNodeCost) => {
   let this = ref(jp_this)
   let p_pathFindingNodeCost = ref(jp_p_pathFindingNodeCost)
   let l_pathFindingNodeCost = ref(0.0)

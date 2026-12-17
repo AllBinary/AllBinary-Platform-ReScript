@@ -82,7 +82,7 @@ and c_BasicTransformer__new_2 = (jp_p_abeClientInformation, jp_p_transformInfoIn
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicTransformer__m_setEncryptedTemplateFileAsInputStream_1__pO = (jp_this, jp_p_file) => {
+and c_BasicTransformer__m_setEncryptedTemplateFileAsInputStream_1__pO__xAbFile = (jp_this, jp_p_file) => {
   let this = ref(jp_this)
   let p_file = ref(jp_p_file)
   let l_file = ref(0.0)
@@ -92,7 +92,7 @@ and c_BasicTransformer__m_setEncryptedTemplateFileAsInputStream_1__pO = (jp_this
   let l_decrypted = ref(0.0)
   let l_e = ref(0.0)
   let l_stringBuffer = ref(0.0)
-  let jsave_N73428 = ref(0.0)
+  let jsave_N73565 = ref(0.0)
   try {
     l_file := p_file.contents
     l_outputStream := 0.0
@@ -100,11 +100,11 @@ and c_BasicTransformer__m_setEncryptedTemplateFileAsInputStream_1__pO = (jp_this
     l_outputStream := c_ByteArrayOutputStream__new_0()
     try {
       while !((jexc.contents != 0.0)) {
-          l_inputStream := c_AbFileInputStream__s_createFromAbFile_1__hO(l_file.contents)
+          l_inputStream := c_AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_file.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_outputStream := jm_get_3__hOOA(c_BasicTransformer__uget_streamUtil(this.contents), l_inputStream.contents, l_outputStream.contents, jr_newArray(16384.0))
+          l_outputStream := jm_get_3__hOOA__xAbFileInputStream_ByteArrayOutputStream_byteA(c_BasicTransformer__uget_streamUtil(this.contents), l_inputStream.contents, l_outputStream.contents, jr_newArray(16384.0))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -122,11 +122,11 @@ and c_BasicTransformer__m_setEncryptedTemplateFileAsInputStream_1__pO = (jp_this
               throw(JBreak)
             }
           }
-          ignore(jm_setInputStream_1__hO(this.contents, c_ByteArrayInputStream__new_1(l_decrypted.contents)))
+          ignore(jm_setInputStream_1__hO__xInputStream(this.contents, c_ByteArrayInputStream__new_1(l_decrypted.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_setURIResolver_1__hO(this.contents, c_BasicUriResolver__new_1(jgetf_ENCRYPTED_EXTENSION(c_TransformInfoTemplateData__s_getInstance_0()))))
+          ignore(jm_setURIResolver_1__hO__xURIResolver(this.contents, c_BasicUriResolver__new_1(jgetf_ENCRYPTED_EXTENSION(c_TransformInfoTemplateData__s_getInstance_0()))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -170,18 +170,18 @@ and c_BasicTransformer__m_setEncryptedTemplateFileAsInputStream_1__pO = (jp_this
         throw(JReturn(0.0))
       }
     }
-    jsave_N73428 := jexc.contents
+    jsave_N73565 := jexc.contents
     jexc := 0.0
-    ignore(jm_close_1__hO(c_BasicTransformer__uget_streamUtil(this.contents), l_outputStream.contents))
+    ignore(jm_close_1__hO__xByteArrayOutputStream(c_BasicTransformer__uget_streamUtil(this.contents), l_outputStream.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_close_1__hO(c_BasicTransformer__uget_streamUtil(this.contents), l_inputStream.contents))
+    ignore(jm_close_1__hO__xAbFileInputStream(c_BasicTransformer__uget_streamUtil(this.contents), l_inputStream.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
     if (jexc.contents == 0.0) {
-      jexc := jsave_N73428.contents
+      jexc := jsave_N73565.contents
     }
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
@@ -198,7 +198,7 @@ and c_BasicTransformer__m_setEncryptedTemplateAsInputStream_0 = (jp_this) => {
   let l_abCrypt = ref(0.0)
   let l_decrypted = ref(0.0)
   let l_e = ref(0.0)
-  let jsave_N74571 = ref(0.0)
+  let jsave_N74708 = ref(0.0)
   try {
     l_outputStream := 0.0
     l_inputStream := 0.0
@@ -209,7 +209,7 @@ and c_BasicTransformer__m_setEncryptedTemplateAsInputStream_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_outputStream := jm_get_3__hOOA(c_BasicTransformer__uget_streamUtil(this.contents), l_inputStream.contents, l_outputStream.contents, jr_newArray(16384.0))
+          l_outputStream := jm_get_3__hOOA__xByteArrayInputStream_ByteArrayOutputStream_byteA(c_BasicTransformer__uget_streamUtil(this.contents), l_inputStream.contents, l_outputStream.contents, jr_newArray(16384.0))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -227,11 +227,11 @@ and c_BasicTransformer__m_setEncryptedTemplateAsInputStream_0 = (jp_this) => {
               throw(JBreak)
             }
           }
-          ignore(jm_setInputStream_1__hO(this.contents, c_ByteArrayInputStream__new_1(l_decrypted.contents)))
+          ignore(jm_setInputStream_1__hO__xInputStream(this.contents, c_ByteArrayInputStream__new_1(l_decrypted.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_setURIResolver_1__hO(this.contents, c_BasicUriResolver__new_1(jgetf_ENCRYPTED_EXTENSION(c_TransformInfoTemplateData__s_getInstance_0()))))
+          ignore(jm_setURIResolver_1__hO__xURIResolver(this.contents, c_BasicUriResolver__new_1(jgetf_ENCRYPTED_EXTENSION(c_TransformInfoTemplateData__s_getInstance_0()))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -255,18 +255,18 @@ and c_BasicTransformer__m_setEncryptedTemplateAsInputStream_0 = (jp_this) => {
         throw(JReturn(0.0))
       }
     }
-    jsave_N74571 := jexc.contents
+    jsave_N74708 := jexc.contents
     jexc := 0.0
-    ignore(jm_close_1__hO(c_BasicTransformer__uget_streamUtil(this.contents), l_outputStream.contents))
+    ignore(jm_close_1__hO__xByteArrayOutputStream(c_BasicTransformer__uget_streamUtil(this.contents), l_outputStream.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_close_1__hO(c_BasicTransformer__uget_streamUtil(this.contents), l_inputStream.contents))
+    ignore(jm_close_1__hO__xByteArrayInputStream(c_BasicTransformer__uget_streamUtil(this.contents), l_inputStream.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
     if (jexc.contents == 0.0) {
-      jexc := jsave_N74571.contents
+      jexc := jsave_N74708.contents
     }
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
@@ -288,7 +288,7 @@ and c_BasicTransformer__m_setTemplateAsInputStream_0 = (jp_this) => {
   let l_encFile = ref(0.0)
   let l_file = ref(0.0)
   let l_e = ref(0.0)
-  let jsave_N75535 = ref(0.0)
+  let jsave_N75672 = ref(0.0)
   try {
     l_inputStream := 0.0
     l_outputStream := 0.0
@@ -377,7 +377,7 @@ and c_BasicTransformer__m_setTemplateAsInputStream_0 = (jp_this) => {
                 }
               }
               if (jm_isFile_0(l_encFile.contents) != 0.0) {
-                ignore(jm_setEncryptedTemplateFileAsInputStream_1__hO(this.contents, l_encFile.contents))
+                ignore(jm_setEncryptedTemplateFileAsInputStream_1__hO__xAbFile(this.contents, l_encFile.contents))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
@@ -400,7 +400,7 @@ and c_BasicTransformer__m_setTemplateAsInputStream_0 = (jp_this) => {
                   }
                 }
                 if (jm_isFile_0(l_file.contents) != 0.0) {
-                  l_inputStream := c_AbFileInputStream__s_createFromAbFile_1__hO(l_file.contents)
+                  l_inputStream := c_AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_file.contents)
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
@@ -408,7 +408,7 @@ and c_BasicTransformer__m_setTemplateAsInputStream_0 = (jp_this) => {
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
-                  l_outputStream := jm_get_3__hOOA(c_BasicTransformer__uget_streamUtil(this.contents), l_inputStream.contents, l_outputStream.contents, jr_newArray(16384.0))
+                  l_outputStream := jm_get_3__hOOA__xAbFileInputStream_ByteArrayOutputStream_byteA(c_BasicTransformer__uget_streamUtil(this.contents), l_inputStream.contents, l_outputStream.contents, jr_newArray(16384.0))
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
@@ -418,11 +418,11 @@ and c_BasicTransformer__m_setTemplateAsInputStream_0 = (jp_this) => {
                       throw(JBreak)
                     }
                   }
-                  ignore(jm_setInputStream_1__hO(this.contents, c_ByteArrayInputStream__new_1(jm_toByteArray_0(l_outputStream.contents))))
+                  ignore(jm_setInputStream_1__hO__xInputStream(this.contents, c_ByteArrayInputStream__new_1(jm_toByteArray_0(l_outputStream.contents))))
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
-                  ignore(jm_setURIResolver_1__hO(this.contents, c_BasicUriResolver__new_1(jgetf_UNCRYPTED_EXTENSION(l_transformInfoTemplateData.contents))))
+                  ignore(jm_setURIResolver_1__hO__xURIResolver(this.contents, c_BasicUriResolver__new_1(jgetf_UNCRYPTED_EXTENSION(l_transformInfoTemplateData.contents))))
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
@@ -451,7 +451,7 @@ and c_BasicTransformer__m_setTemplateAsInputStream_0 = (jp_this) => {
                 throw(JBreak)
               }
               if (jm_isFile_0(l_file.contents) != 0.0) {
-                ignore(jm_setEncryptedTemplateFileAsInputStream_1__hO(this.contents, l_file.contents))
+                ignore(jm_setEncryptedTemplateFileAsInputStream_1__hO__xAbFile(this.contents, l_file.contents))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
@@ -487,18 +487,18 @@ and c_BasicTransformer__m_setTemplateAsInputStream_0 = (jp_this) => {
         throw(JReturn(0.0))
       }
     }
-    jsave_N75535 := jexc.contents
+    jsave_N75672 := jexc.contents
     jexc := 0.0
-    ignore(jm_close_1__hO(c_BasicTransformer__uget_streamUtil(this.contents), l_outputStream.contents))
+    ignore(jm_close_1__hO__xByteArrayOutputStream(c_BasicTransformer__uget_streamUtil(this.contents), l_outputStream.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_close_1__hO(c_BasicTransformer__uget_streamUtil(this.contents), l_inputStream.contents))
+    ignore(jm_close_1__hO__xAbFileInputStream(c_BasicTransformer__uget_streamUtil(this.contents), l_inputStream.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
     if (jexc.contents == 0.0) {
-      jexc := jsave_N75535.contents
+      jexc := jsave_N75672.contents
     }
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))

@@ -71,38 +71,28 @@ and c_RTSLayer2LogHelper__s_getInstance_0 = () => {
     ignore(c_RTSLayer2LogHelper__clinit())
     c_RTSLayer2LogHelper__sget_instance()
 }
-and c_RTSLayer2LogHelper__m_steeringUp_1__pO = (jp_this, jp_p_pathFindingLayerInterface) => {
+and c_RTSLayer2LogHelper__m_steeringUp_1__pO__xPathFindingLayerInterface = (jp_this, jp_p_pathFindingLayerInterface) => {
   let this = ref(jp_this)
   let p_pathFindingLayerInterface = ref(jp_p_pathFindingLayerInterface)
   let l_pathFindingLayerInterface = ref(0.0)
     l_pathFindingLayerInterface := p_pathFindingLayerInterface.contents
     0.0
 }
-and c_RTSLayer2LogHelper__m_steeringFireOrStop_1__pO = (jp_this, jp_p_pathFindingLayerInterface) => {
+and c_RTSLayer2LogHelper__m_steeringFireOrStop_1__pO__xPathFindingLayerInterface = (jp_this, jp_p_pathFindingLayerInterface) => {
   let this = ref(jp_this)
   let p_pathFindingLayerInterface = ref(jp_p_pathFindingLayerInterface)
   let l_pathFindingLayerInterface = ref(0.0)
     l_pathFindingLayerInterface := p_pathFindingLayerInterface.contents
     0.0
 }
-and c_RTSLayer2LogHelper__m_buildingAbove_1__pO = (jp_this, jp_p_pathFindingLayerInterface) => {
+and c_RTSLayer2LogHelper__m_buildingAbove_1__pO__xPathFindingLayerInterface = (jp_this, jp_p_pathFindingLayerInterface) => {
   let this = ref(jp_this)
   let p_pathFindingLayerInterface = ref(jp_p_pathFindingLayerInterface)
   let l_pathFindingLayerInterface = ref(0.0)
     l_pathFindingLayerInterface := p_pathFindingLayerInterface.contents
     0.0
 }
-and c_RTSLayer2LogHelper__m_buildingChaseLeft_2__pOI = (jp_this, jp_p_pathFindingLayerInterface, jp_p_angle) => {
-  let this = ref(jp_this)
-  let p_pathFindingLayerInterface = ref(jp_p_pathFindingLayerInterface)
-  let p_angle = ref(jp_p_angle)
-  let l_pathFindingLayerInterface = ref(0.0)
-  let l_angle = ref(0.0)
-    l_pathFindingLayerInterface := p_pathFindingLayerInterface.contents
-    l_angle := p_angle.contents
-    0.0
-}
-and c_RTSLayer2LogHelper__m_buildingChaseRight_2__pOI = (jp_this, jp_p_pathFindingLayerInterface, jp_p_angle) => {
+and c_RTSLayer2LogHelper__m_buildingChaseLeft_2__pOI__xPathFindingLayerInterface_int = (jp_this, jp_p_pathFindingLayerInterface, jp_p_angle) => {
   let this = ref(jp_this)
   let p_pathFindingLayerInterface = ref(jp_p_pathFindingLayerInterface)
   let p_angle = ref(jp_p_angle)
@@ -112,14 +102,7 @@ and c_RTSLayer2LogHelper__m_buildingChaseRight_2__pOI = (jp_this, jp_p_pathFindi
     l_angle := p_angle.contents
     0.0
 }
-and c_RTSLayer2LogHelper__m_buildingDown_1__pO = (jp_this, jp_p_pathFindingLayerInterface) => {
-  let this = ref(jp_this)
-  let p_pathFindingLayerInterface = ref(jp_p_pathFindingLayerInterface)
-  let l_pathFindingLayerInterface = ref(0.0)
-    l_pathFindingLayerInterface := p_pathFindingLayerInterface.contents
-    0.0
-}
-and c_RTSLayer2LogHelper__m_buildingChaseDown_2__pOI = (jp_this, jp_p_pathFindingLayerInterface, jp_p_angle) => {
+and c_RTSLayer2LogHelper__m_buildingChaseRight_2__pOI__xPathFindingLayerInterface_int = (jp_this, jp_p_pathFindingLayerInterface, jp_p_angle) => {
   let this = ref(jp_this)
   let p_pathFindingLayerInterface = ref(jp_p_pathFindingLayerInterface)
   let p_angle = ref(jp_p_angle)
@@ -129,7 +112,24 @@ and c_RTSLayer2LogHelper__m_buildingChaseDown_2__pOI = (jp_this, jp_p_pathFindin
     l_angle := p_angle.contents
     0.0
 }
-and c_RTSLayer2LogHelper__m_buildingChaseUp_2__pOI = (jp_this, jp_p_pathFindingLayerInterface, jp_p_angle) => {
+and c_RTSLayer2LogHelper__m_buildingDown_1__pO__xPathFindingLayerInterface = (jp_this, jp_p_pathFindingLayerInterface) => {
+  let this = ref(jp_this)
+  let p_pathFindingLayerInterface = ref(jp_p_pathFindingLayerInterface)
+  let l_pathFindingLayerInterface = ref(0.0)
+    l_pathFindingLayerInterface := p_pathFindingLayerInterface.contents
+    0.0
+}
+and c_RTSLayer2LogHelper__m_buildingChaseDown_2__pOI__xPathFindingLayerInterface_int = (jp_this, jp_p_pathFindingLayerInterface, jp_p_angle) => {
+  let this = ref(jp_this)
+  let p_pathFindingLayerInterface = ref(jp_p_pathFindingLayerInterface)
+  let p_angle = ref(jp_p_angle)
+  let l_pathFindingLayerInterface = ref(0.0)
+  let l_angle = ref(0.0)
+    l_pathFindingLayerInterface := p_pathFindingLayerInterface.contents
+    l_angle := p_angle.contents
+    0.0
+}
+and c_RTSLayer2LogHelper__m_buildingChaseUp_2__pOI__xPathFindingLayerInterface_int = (jp_this, jp_p_pathFindingLayerInterface, jp_p_angle) => {
   let this = ref(jp_this)
   let p_pathFindingLayerInterface = ref(jp_p_pathFindingLayerInterface)
   let p_angle = ref(jp_p_angle)

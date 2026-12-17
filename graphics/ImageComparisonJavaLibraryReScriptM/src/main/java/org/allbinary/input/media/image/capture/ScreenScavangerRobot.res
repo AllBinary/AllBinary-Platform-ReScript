@@ -103,7 +103,7 @@ and c_ScreenScavangerRobot__m_getScreenAsBufferedImages_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jr_aset(l_bufferedImageArray.contents, l_index.contents, jm_createScreenCapture_1__hO(l_inputRobotInterface.contents, l_rectScreenSize.contents)))
+    ignore(jr_aset(l_bufferedImageArray.contents, l_index.contents, jm_createScreenCapture_1__hO__xRectangle(l_inputRobotInterface.contents, l_rectScreenSize.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

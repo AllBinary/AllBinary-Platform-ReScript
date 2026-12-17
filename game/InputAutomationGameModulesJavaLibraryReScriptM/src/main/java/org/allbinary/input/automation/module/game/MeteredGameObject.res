@@ -77,19 +77,19 @@ and c_MeteredGameObject__init_4 = (jp_this, jp_p_bufferedImage, jp_p_minX, jp_p_
       throw(JReturn(0.0))
     }
     ignore(c_MeteredGameObject__initFields(this.contents))
-    ignore(jm_setRatios_1__hA(this.contents, jr_newArray(jr_alen(l_bufferedImage.contents))))
+    ignore(jm_setRatios_1__hA__xDoubleA(this.contents, jr_newArray(jr_alen(l_bufferedImage.contents))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setMinX_1__hO(this.contents, l_minX.contents))
+    ignore(jm_setMinX_1__hO__xInteger(this.contents, l_minX.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setMaxX_1__hO(this.contents, l_maxX.contents))
+    ignore(jm_setMaxX_1__hO__xInteger(this.contents, l_maxX.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setY_1__hO(this.contents, l_y.contents))
+    ignore(jm_setY_1__hO__xInteger(this.contents, l_y.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -278,7 +278,7 @@ and c_MeteredGameObject__m_toString_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MeteredGameObject__m_setRatios_1__pA = (jp_this, jp_p_ratios) => {
+and c_MeteredGameObject__m_setRatios_1__pA__xDoubleA = (jp_this, jp_p_ratios) => {
   let this = ref(jp_this)
   let p_ratios = ref(jp_p_ratios)
   let l_ratios = ref(0.0)
@@ -290,7 +290,7 @@ and c_MeteredGameObject__m_getMinX_0 = (jp_this) => {
   let this = ref(jp_this)
     c_MeteredGameObject__uget_minX(this.contents)
 }
-and c_MeteredGameObject__m_setMinX_1__pO = (jp_this, jp_p_minX) => {
+and c_MeteredGameObject__m_setMinX_1__pO__xInteger = (jp_this, jp_p_minX) => {
   let this = ref(jp_this)
   let p_minX = ref(jp_p_minX)
   let l_minX = ref(0.0)
@@ -302,7 +302,7 @@ and c_MeteredGameObject__m_getMaxX_0 = (jp_this) => {
   let this = ref(jp_this)
     c_MeteredGameObject__uget_maxX(this.contents)
 }
-and c_MeteredGameObject__m_setMaxX_1__pO = (jp_this, jp_p_maxX) => {
+and c_MeteredGameObject__m_setMaxX_1__pO__xInteger = (jp_this, jp_p_maxX) => {
   let this = ref(jp_this)
   let p_maxX = ref(jp_p_maxX)
   let l_maxX = ref(0.0)
@@ -314,7 +314,7 @@ and c_MeteredGameObject__m_getY_0 = (jp_this) => {
   let this = ref(jp_this)
     c_MeteredGameObject__uget_y(this.contents)
 }
-and c_MeteredGameObject__m_setY_1__pO = (jp_this, jp_p_y) => {
+and c_MeteredGameObject__m_setY_1__pO__xInteger = (jp_this, jp_p_y) => {
   let this = ref(jp_this)
   let p_y = ref(jp_p_y)
   let l_y = ref(0.0)
@@ -326,7 +326,7 @@ and c_MeteredGameObject__m_getSize_0 = (jp_this) => {
   let this = ref(jp_this)
     c_MeteredGameObject__uget_size(this.contents)
 }
-and c_MeteredGameObject__m_setSize_1__pO = (jp_this, jp_p_size) => {
+and c_MeteredGameObject__m_setSize_1__pO__xInteger = (jp_this, jp_p_size) => {
   let this = ref(jp_this)
   let p_size = ref(jp_p_size)
   let l_size = ref(0.0)

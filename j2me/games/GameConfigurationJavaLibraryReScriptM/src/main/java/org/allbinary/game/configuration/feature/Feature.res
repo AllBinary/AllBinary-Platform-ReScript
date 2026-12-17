@@ -98,7 +98,7 @@ and c_Feature__s_add_2__pSO = (jp_p_name, jp_p_gameFeature) => {
     ignore(c_Feature__clinit())
     l_name := p_name.contents
     l_gameFeature := p_gameFeature.contents
-    ignore(jm_put_2__hSO(c_Feature__sget_hashtable(), l_name.contents, l_gameFeature.contents))
+    ignore(jm_put_2__hSO__xString_Feature(c_Feature__sget_hashtable(), l_name.contents, l_gameFeature.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

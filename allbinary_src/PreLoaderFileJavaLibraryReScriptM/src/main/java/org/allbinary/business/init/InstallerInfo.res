@@ -150,14 +150,14 @@ and c_InstallerInfo__m_write_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_newFile := c_AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH.contents)
+    l_newFile := c_AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH.contents)
     try {
       while !((jexc.contents != 0.0)) {
           ignore(jm_createNewFile_0(l_newFile.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_dataOutputStream := jm_getInstanceForAbFile_1__hO(c_DataOutputStreamFactory__s_getInstance_0(), l_newFile.contents)
+          l_dataOutputStream := jm_getInstanceForAbFile_1__hO__xAbFile(c_DataOutputStreamFactory__s_getInstance_0(), l_newFile.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -169,17 +169,17 @@ and c_InstallerInfo__m_write_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_writeUTF_1__hS(l_dataOutputStream.contents, c_DatabaseEncoder__s_encode_1__hA(l_cryptedUserName.contents)))
+          ignore(jm_writeUTF_1__hS(l_dataOutputStream.contents, c_DatabaseEncoder__s_encode_1__hA__xbyteA(l_cryptedUserName.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_writeUTF_1__hS(l_dataOutputStream.contents, c_DatabaseEncoder__s_encode_1__hA(l_cryptedPassword.contents)))
+          ignore(jm_writeUTF_1__hS(l_dataOutputStream.contents, c_DatabaseEncoder__s_encode_1__hA__xbyteA(l_cryptedPassword.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
           ignore(c_InstallerInfo__sset_hasRead(0.0))
           throw(JBreak)
-        l_newFile := c_AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH.contents)
+        l_newFile := c_AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH.contents)
       }
     } catch {
     | JBreak => ()
@@ -220,7 +220,7 @@ and c_InstallerInfo__m_read_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_file := c_AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH.contents)
+    l_file := c_AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH.contents)
     try {
       while !((jexc.contents != 0.0)) {
           if (jm_isFile_0(l_file.contents) != 0.0) {
@@ -255,7 +255,7 @@ and c_InstallerInfo__m_read_0 = (jp_this) => {
             }
           }
           throw(JBreak)
-        l_file := c_AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH.contents)
+        l_file := c_AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH.contents)
       }
     } catch {
     | JBreak => ()

@@ -70,7 +70,7 @@ and c_LockablePaintable__new_1 = (jp_p_lockedIndex) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_LockablePaintable__m_paint_4__pOIII = (jp_this, jp_p_graphics, jp_p_currentIndex, jp_p_x, jp_p_y) => {
+and c_LockablePaintable__m_paint_4__pOIII__xGraphics_int_int_int = (jp_this, jp_p_graphics, jp_p_currentIndex, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_currentIndex = ref(jp_p_currentIndex)
@@ -86,7 +86,7 @@ and c_LockablePaintable__m_paint_4__pOIII = (jp_this, jp_p_graphics, jp_p_curren
     l_x := p_x.contents
     l_y := p_y.contents
     if ((jm_isLocked_0(c_LockedUtil__s_getInstance_0()) != 0.0) && (l_currentIndex.contents >= jm_getLockedIndex_0(this.contents))) {
-      ignore(jm_paintXY_3__hOII(jm_getAnimation_0(this.contents), l_graphics.contents, l_x.contents, l_y.contents))
+      ignore(jm_paintXY_3__hOII__xGraphics_int_int(jm_getAnimation_0(this.contents), l_graphics.contents, l_x.contents, l_y.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }

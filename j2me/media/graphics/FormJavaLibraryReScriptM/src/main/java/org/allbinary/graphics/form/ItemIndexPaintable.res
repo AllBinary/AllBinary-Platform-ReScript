@@ -71,7 +71,7 @@ and c_ItemIndexPaintable__s_getInstance_0 = () => {
     ignore(c_ItemIndexPaintable__clinit())
     c_ItemIndexPaintable__sget_instance()
 }
-and c_ItemIndexPaintable__m_paint_5__pOIOII = (jp_this, jp_p_graphics, jp_p_index, jp_p_item, jp_p_dx, jp_p_dy) => {
+and c_ItemIndexPaintable__m_paint_5__pOIOII__xGraphics_int_ABCustomItem_int_int = (jp_this, jp_p_graphics, jp_p_index, jp_p_item, jp_p_dx, jp_p_dy) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_index = ref(jp_p_index)

@@ -99,7 +99,7 @@ and c_ProgressMidlet__m_exitProgress_1__pZ = (jp_this, jp_p_isProgress) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_runTask_1__hO(l_primaryThreadPool.contents, l_runnable.contents))
+          ignore(jm_runTask_1__hO__xRunnable(l_primaryThreadPool.contents, l_runnable.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

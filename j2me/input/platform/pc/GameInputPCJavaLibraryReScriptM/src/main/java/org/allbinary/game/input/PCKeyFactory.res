@@ -400,7 +400,7 @@ and c_PCKeyFactory__s_getInstance_0 = () => {
     ignore(c_PCKeyFactory__clinit())
     c_PCKeyFactory__sget_SINGLETON()
 }
-and c_PCKeyFactory__m_isSubmission_1__pO = (jp_this, jp_p_input) => {
+and c_PCKeyFactory__m_isSubmission_1__pO__xInput = (jp_this, jp_p_input) => {
   let this = ref(jp_this)
   let p_input = ref(jp_p_input)
   let l_input = ref(0.0)
@@ -411,7 +411,7 @@ and c_PCKeyFactory__m_isSubmission_1__pO = (jp_this, jp_p_input) => {
       0.0
     }
 }
-and c_PCKeyFactory__m_isDelete_1__pO = (jp_this, jp_p_input) => {
+and c_PCKeyFactory__m_isDelete_1__pO__xInput = (jp_this, jp_p_input) => {
   let this = ref(jp_this)
   let p_input = ref(jp_p_input)
   let l_input = ref(0.0)
@@ -422,7 +422,7 @@ and c_PCKeyFactory__m_isDelete_1__pO = (jp_this, jp_p_input) => {
       0.0
     }
 }
-and c_PCKeyFactory__m_isBackSpace_1__pO = (jp_this, jp_p_input) => {
+and c_PCKeyFactory__m_isBackSpace_1__pO__xInput = (jp_this, jp_p_input) => {
   let this = ref(jp_this)
   let p_input = ref(jp_p_input)
   let l_input = ref(0.0)
@@ -433,7 +433,7 @@ and c_PCKeyFactory__m_isBackSpace_1__pO = (jp_this, jp_p_input) => {
       0.0
     }
 }
-and c_PCKeyFactory__m_isUp_1__pO = (jp_this, jp_p_input) => {
+and c_PCKeyFactory__m_isUp_1__pO__xInput = (jp_this, jp_p_input) => {
   let this = ref(jp_this)
   let p_input = ref(jp_p_input)
   let l_input = ref(0.0)
@@ -444,7 +444,7 @@ and c_PCKeyFactory__m_isUp_1__pO = (jp_this, jp_p_input) => {
       0.0
     }
 }
-and c_PCKeyFactory__m_isDown_1__pO = (jp_this, jp_p_input) => {
+and c_PCKeyFactory__m_isDown_1__pO__xInput = (jp_this, jp_p_input) => {
   let this = ref(jp_this)
   let p_input = ref(jp_p_input)
   let l_input = ref(0.0)
@@ -455,7 +455,7 @@ and c_PCKeyFactory__m_isDown_1__pO = (jp_this, jp_p_input) => {
       0.0
     }
 }
-and c_PCKeyFactory__m_isLeft_1__pO = (jp_this, jp_p_input) => {
+and c_PCKeyFactory__m_isLeft_1__pO__xInput = (jp_this, jp_p_input) => {
   let this = ref(jp_this)
   let p_input = ref(jp_p_input)
   let l_input = ref(0.0)
@@ -466,7 +466,7 @@ and c_PCKeyFactory__m_isLeft_1__pO = (jp_this, jp_p_input) => {
       0.0
     }
 }
-and c_PCKeyFactory__m_isRight_1__pO = (jp_this, jp_p_input) => {
+and c_PCKeyFactory__m_isRight_1__pO__xInput = (jp_this, jp_p_input) => {
   let this = ref(jp_this)
   let p_input = ref(jp_p_input)
   let l_input = ref(0.0)
@@ -477,7 +477,7 @@ and c_PCKeyFactory__m_isRight_1__pO = (jp_this, jp_p_input) => {
       0.0
     }
 }
-and c_PCKeyFactory__m_isEnter_1__pO = (jp_this, jp_p_input) => {
+and c_PCKeyFactory__m_isEnter_1__pO__xInput = (jp_this, jp_p_input) => {
   let this = ref(jp_this)
   let p_input = ref(jp_p_input)
   let l_input = ref(0.0)

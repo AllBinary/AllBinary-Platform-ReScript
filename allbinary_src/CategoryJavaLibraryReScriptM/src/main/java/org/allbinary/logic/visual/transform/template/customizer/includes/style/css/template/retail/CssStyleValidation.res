@@ -80,7 +80,7 @@ and c_CssStyleValidation__init_1 = (jp_this, jp_p_document) => {
       throw(JReturn(0.0))
     }
     ignore(c_CssStyleValidation__initFields(this.contents))
-    ignore(c_CssStyleValidation__uset_cssStyleElementVector(this.contents, jm_getInstance_1__hO(c_StylesValidationFactory__s_getInstance_0(), l_document.contents)))
+    ignore(c_CssStyleValidation__uset_cssStyleElementVector(this.contents, jm_getInstance_1__hO__xDocument(c_StylesValidationFactory__s_getInstance_0(), l_document.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -115,7 +115,7 @@ and c_CssStyleValidation__init_b_1 = (jp_this, jp_p_hashMap) => {
       throw(JReturn(0.0))
     }
     ignore(c_CssStyleValidation__initFields(this.contents))
-    ignore(c_CssStyleValidation__uset_cssStyleElementVector(this.contents, c_StylesValidationFactory__s_getInstance_1__hO(l_hashMap.contents)))
+    ignore(c_CssStyleValidation__uset_cssStyleElementVector(this.contents, c_StylesValidationFactory__s_getInstance_1__hO__xHashMap(l_hashMap.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -144,7 +144,7 @@ and c_CssStyleValidation__m_isValid_0 = (jp_this) => {
   let l_isValid = ref(0.0)
   let l_size = ref(0.0)
   let l_i = ref(0.0)
-  let jfirst_N70899 = ref(0.0)
+  let jfirst_N72197 = ref(0.0)
   let l_styleValidationInterface = ref(0.0)
   let l_e = ref(0.0)
   try {
@@ -162,11 +162,11 @@ and c_CssStyleValidation__m_isValid_0 = (jp_this) => {
             throw(JBreak)
           }
           l_i := 0.0
-          jfirst_N70899 := 1.0
-          if !((jfirst_N70899.contents != 0.0)) {
+          jfirst_N72197 := 1.0
+          if !((jfirst_N72197.contents != 0.0)) {
             l_i := ji((l_i.contents +. 1.0))
           }
-          jfirst_N70899 := 0.0
+          jfirst_N72197 := 0.0
           try {
             while !(!((l_i.contents < l_size.contents))) {
                 l_styleValidationInterface := jm_get_1__hI(c_CssStyleValidation__uget_cssStyleElementVector(this.contents), l_i.contents)
@@ -176,10 +176,10 @@ and c_CssStyleValidation__m_isValid_0 = (jp_this) => {
                 if (jnot(jm_booleanValue_0(jm_isValid_0(l_styleValidationInterface.contents))) != 0.0) {
                   l_isValid := 0.0
                 }
-              if !((jfirst_N70899.contents != 0.0)) {
+              if !((jfirst_N72197.contents != 0.0)) {
                 l_i := ji((l_i.contents +. 1.0))
               }
-              jfirst_N70899 := 0.0
+              jfirst_N72197 := 0.0
             }
           } catch {
           | JBreak => ()
@@ -258,14 +258,14 @@ and c_CssStyleValidation__m_toValidationInfoDoc_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_CssStyleValidation__m_toValidationInfoNode_1__pO = (jp_this, jp_p_document) => {
+and c_CssStyleValidation__m_toValidationInfoNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
     l_document := p_document.contents
     0.0
 }
-and c_CssStyleValidation__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_CssStyleValidation__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -273,7 +273,7 @@ and c_CssStyleValidation__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
   let l_styleNode = ref(0.0)
   let l_size = ref(0.0)
   let l_i = ref(0.0)
-  let jfirst_N72013 = ref(0.0)
+  let jfirst_N73311 = ref(0.0)
   let l_styleDomNodeInterface = ref(0.0)
   try {
     l_document := p_document.contents
@@ -285,7 +285,7 @@ and c_CssStyleValidation__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hO(l_node.contents, l_styleNode.contents))
+    ignore(jm_appendChild_1__hO__xNode(l_node.contents, l_styleNode.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -294,25 +294,25 @@ and c_CssStyleValidation__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
       throw(JReturn(0.0))
     }
     l_i := 0.0
-    jfirst_N72013 := 1.0
-    if !((jfirst_N72013.contents != 0.0)) {
+    jfirst_N73311 := 1.0
+    if !((jfirst_N73311.contents != 0.0)) {
       l_i := ji((l_i.contents +. 1.0))
     }
-    jfirst_N72013 := 0.0
+    jfirst_N73311 := 0.0
     try {
       while !(!((l_i.contents < l_size.contents))) {
           l_styleDomNodeInterface := jm_get_1__hI(c_CssStyleValidation__uget_cssStyleElementVector(this.contents), l_i.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_appendChild_1__hU(l_styleNode.contents, jm_toXmlNode_1__hO(l_styleDomNodeInterface.contents, l_document.contents)))
+          ignore(jm_appendChild_1__hU(l_styleNode.contents, jm_toXmlNode_1__hO__xDocument(l_styleDomNodeInterface.contents, l_document.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N72013.contents != 0.0)) {
+        if !((jfirst_N73311.contents != 0.0)) {
           l_i := ji((l_i.contents +. 1.0))
         }
-        jfirst_N72013 := 0.0
+        jfirst_N73311 := 0.0
       }
     } catch {
     | JBreak => ()

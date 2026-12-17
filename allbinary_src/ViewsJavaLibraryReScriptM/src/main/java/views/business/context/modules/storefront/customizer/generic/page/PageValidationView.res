@@ -83,7 +83,7 @@ and c_PageValidationView__m_isValid_0 = (jp_this) => {
   let l_allViewsToBeModifiedVector = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N75764 = ref(0.0)
+  let jfirst_N77062 = ref(0.0)
   let l_transformInfoInterface = ref(0.0)
   let l_viewNameOfViewToBeModified = ref(0.0)
   let l_stringBuffer = ref(0.0)
@@ -128,11 +128,11 @@ and c_PageValidationView__m_isValid_0 = (jp_this) => {
             throw(JBreak)
           }
           l_index := 0.0
-          jfirst_N75764 := 1.0
-          if !((jfirst_N75764.contents != 0.0)) {
+          jfirst_N77062 := 1.0
+          if !((jfirst_N77062.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N75764 := 0.0
+          jfirst_N77062 := 0.0
           try {
             while !(!((l_index.contents < l_size.contents))) {
                 l_transformInfoInterface := jm_get_1__hI(l_allViewsToBeModifiedVector.contents, l_index.contents)
@@ -226,11 +226,11 @@ and c_PageValidationView__m_isValid_0 = (jp_this) => {
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
-                  ignore(jm_appendChild_1__hU(l_document.contents, jm_toXmlNode_1__hO(l_pageValidation.contents, l_document.contents)))
+                  ignore(jm_appendChild_1__hU(l_document.contents, jm_toXmlNode_1__hO__xDocument(l_pageValidation.contents, l_document.contents)))
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
-                  l_documentString := c_XmlDocumentHelper__s_toString_1__hO(l_document.contents)
+                  l_documentString := c_XmlDocumentHelper__s_toString_1__hO__xDocument(l_document.contents)
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
@@ -264,15 +264,15 @@ and c_PageValidationView__m_isValid_0 = (jp_this) => {
                       throw(JBreak)
                     }
                   }
-                  ignore(jm_write_2__hOS(c_CustomizerUtil__s_getInstance_0(), l_specifiedTransformInfoInterface.contents, l_documentString.contents))
+                  ignore(jm_write_2__hOS__xTransformInfoInterface_String(c_CustomizerUtil__s_getInstance_0(), l_specifiedTransformInfoInterface.contents, l_documentString.contents))
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
                 }
-              if !((jfirst_N75764.contents != 0.0)) {
+              if !((jfirst_N77062.contents != 0.0)) {
                 l_index := ji((l_index.contents +. 1.0))
               }
-              jfirst_N75764 := 0.0
+              jfirst_N77062 := 0.0
             }
           } catch {
           | JBreak => ()
@@ -315,7 +315,7 @@ and c_PageValidationView__m_validationInfo_0 = (jp_this) => {
   let l_allViewsToBeModifiedVector = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N78122 = ref(0.0)
+  let jfirst_N79420 = ref(0.0)
   let l_transformInfoInterface = ref(0.0)
   let l_viewNameOfViewToBeModified = ref(0.0)
   let l_specifiedTransformInfoInterface = ref(0.0)
@@ -348,11 +348,11 @@ and c_PageValidationView__m_validationInfo_0 = (jp_this) => {
             throw(JBreak)
           }
           l_index := 0.0
-          jfirst_N78122 := 1.0
-          if !((jfirst_N78122.contents != 0.0)) {
+          jfirst_N79420 := 1.0
+          if !((jfirst_N79420.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N78122 := 0.0
+          jfirst_N79420 := 0.0
           try {
             while !(!((l_index.contents < l_size.contents))) {
                 l_transformInfoInterface := jm_get_1__hI(l_allViewsToBeModifiedVector.contents, l_index.contents)
@@ -404,10 +404,10 @@ and c_PageValidationView__m_validationInfo_0 = (jp_this) => {
                     throw(JBreak)
                   }
                 }
-              if !((jfirst_N78122.contents != 0.0)) {
+              if !((jfirst_N79420.contents != 0.0)) {
                 l_index := ji((l_index.contents +. 1.0))
               }
-              jfirst_N78122 := 0.0
+              jfirst_N79420 := 0.0
             }
           } catch {
           | JBreak => ()
@@ -446,7 +446,7 @@ and c_PageValidationView__m_toValidationInfoDoc_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_PageValidationView__m_toValidationInfoNode_1__pO = (jp_this, jp_p_document) => {
+and c_PageValidationView__m_toValidationInfoNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)

@@ -140,7 +140,7 @@ and c_BaseRaceTrackGeographicMap__m_getRaceTrackInfo_0 = (jp_this) => {
   let this = ref(jp_this)
     c_BaseRaceTrackGeographicMap__uget_raceTrackInfo(this.contents)
 }
-and c_BaseRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO = (jp_this, jp_p_aRaceTrackInfo) => {
+and c_BaseRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO__xRaceTrackInfo = (jp_this, jp_p_aRaceTrackInfo) => {
   let this = ref(jp_this)
   let p_aRaceTrackInfo = ref(jp_p_aRaceTrackInfo)
   let l_aRaceTrackInfo = ref(0.0)
@@ -148,7 +148,7 @@ and c_BaseRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO = (jp_this, jp_p_aRac
     ignore(c_BaseRaceTrackGeographicMap__uset_raceTrackInfo(this.contents, l_aRaceTrackInfo.contents))
     0.0
 }
-and c_BaseRaceTrackGeographicMap__m_setMiniBasicGeographicMap_1__pO = (jp_this, jp_p_miniBasicGeographicMap) => {
+and c_BaseRaceTrackGeographicMap__m_setMiniBasicGeographicMap_1__pO__xBasicGeographicMap = (jp_this, jp_p_miniBasicGeographicMap) => {
   let this = ref(jp_this)
   let p_miniBasicGeographicMap = ref(jp_p_miniBasicGeographicMap)
   let l_miniBasicGeographicMap = ref(0.0)
@@ -164,7 +164,7 @@ and c_BaseRaceTrackGeographicMap__m_getRaceTrackData_0 = (jp_this) => {
   let this = ref(jp_this)
     c_BaseRaceTrackGeographicMap__uget_raceTrackData(this.contents)
 }
-and c_BaseRaceTrackGeographicMap__m_setRaceTrackData_1__pO = (jp_this, jp_p_raceTrackData) => {
+and c_BaseRaceTrackGeographicMap__m_setRaceTrackData_1__pO__xRaceTrackData = (jp_this, jp_p_raceTrackData) => {
   let this = ref(jp_this)
   let p_raceTrackData = ref(jp_p_raceTrackData)
   let l_raceTrackData = ref(0.0)
@@ -203,12 +203,12 @@ and c_BaseRaceTrackGeographicMap__m_getCellTypeFromMapCellTypeInt_1__pI = (jp_th
     l_cellTypeId := p_cellTypeId.contents
     c_BasicGeographicMap__m_getCellTypeFromMapCellTypeInt_1__hI(this.contents, l_cellTypeId.contents)
 }
-and c_BaseRaceTrackGeographicMap__m_getCellTypeAt_1__pO = (jp_this, jp_p_cellPosition) => {
+and c_BaseRaceTrackGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition = (jp_this, jp_p_cellPosition) => {
   let this = ref(jp_this)
   let p_cellPosition = ref(jp_p_cellPosition)
   let l_cellPosition = ref(0.0)
     l_cellPosition := p_cellPosition.contents
-    c_BasicGeographicMap__m_getCellTypeAt_1__hO(this.contents, l_cellPosition.contents)
+    c_BasicGeographicMap__m_getCellTypeAt_1__hO__xGeographicMapCellPosition(this.contents, l_cellPosition.contents)
 }
 and c_BaseRaceTrackGeographicMap__m_getForegroundBasicColor_0 = (jp_this) => {
   let this = ref(jp_this)

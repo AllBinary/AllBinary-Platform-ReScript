@@ -101,14 +101,14 @@ and c_UserEntity__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_UserEntity__m_insert_1__pO = (jp_this, jp_p_values) => {
+and c_UserEntity__m_insert_1__pO__xBasicArrayList = (jp_this, jp_p_values) => {
   let this = ref(jp_this)
   let p_values = ref(jp_p_values)
   let l_values = ref(0.0)
   let l_e = ref(0.0)
   try {
     l_values := p_values.contents
-    ignore(c_AbSqlBean__m_insert_1__hO(this.contents, l_values.contents))
+    ignore(c_AbSqlBean__m_insert_1__hO__xBasicArrayList(this.contents, l_values.contents))
     try {
       while !((jexc.contents != 0.0)) {
           if (jm_contains_1__hU(c_LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(c_LogConfigTypeFactory__s_getInstance_0())) != 0.0) {
@@ -118,7 +118,7 @@ and c_UserEntity__m_insert_1__pO = (jp_this, jp_p_values) => {
             }
           }
           throw(JBreak)
-        ignore(c_AbSqlBean__m_insert_1__hO(this.contents, l_values.contents))
+        ignore(c_AbSqlBean__m_insert_1__hO__xBasicArrayList(this.contents, l_values.contents))
       }
     } catch {
     | JBreak => ()
@@ -145,7 +145,7 @@ and c_UserEntity__m_getAdministrators_0 = (jp_this) => {
   let this = ref(jp_this)
     jm_getUsersWithRole_1__hU(this.contents, jgetf_ADMINISTRATOR(c_UserRoleFactory__s_getInstance_0()))
 }
-and c_UserEntity__m_getStoreManagers_1__pO = (jp_this, jp_p_storeFrontInterface) => {
+and c_UserEntity__m_getStoreManagers_1__pO__xStoreFrontInterface = (jp_this, jp_p_storeFrontInterface) => {
   let this = ref(jp_this)
   let p_storeFrontInterface = ref(jp_p_storeFrontInterface)
   let l_storeFrontInterface = ref(0.0)
@@ -154,7 +154,7 @@ and c_UserEntity__m_getStoreManagers_1__pO = (jp_this, jp_p_storeFrontInterface)
   let l_usersHashMapVector = ref(0.0)
   let l_size = ref(0.0)
   let l_i = ref(0.0)
-  let jfirst_N79182 = ref(0.0)
+  let jfirst_N79284 = ref(0.0)
   let l_userHashMap = ref(0.0)
   try {
     l_storeFrontInterface := p_storeFrontInterface.contents
@@ -174,7 +174,7 @@ and c_UserEntity__m_getStoreManagers_1__pO = (jp_this, jp_p_storeFrontInterface)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_usersHashMapVector := c_AbSqlBean__m_getRows_1__hO(this.contents, l_keysAndValues.contents)
+    l_usersHashMapVector := c_AbSqlBean__m_getRows_1__hO__xHashMap(this.contents, l_keysAndValues.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -183,11 +183,11 @@ and c_UserEntity__m_getStoreManagers_1__pO = (jp_this, jp_p_storeFrontInterface)
       throw(JReturn(0.0))
     }
     l_i := 0.0
-    jfirst_N79182 := 1.0
-    if !((jfirst_N79182.contents != 0.0)) {
+    jfirst_N79284 := 1.0
+    if !((jfirst_N79284.contents != 0.0)) {
       l_i := ji((l_i.contents +. 1.0))
     }
-    jfirst_N79182 := 0.0
+    jfirst_N79284 := 0.0
     try {
       while !(!((l_i.contents < l_size.contents))) {
           l_userHashMap := jm_get_1__hI(l_usersHashMapVector.contents, l_i.contents)
@@ -195,15 +195,15 @@ and c_UserEntity__m_getStoreManagers_1__pO = (jp_this, jp_p_storeFrontInterface)
             throw(JBreak)
           }
           if (l_userHashMap.contents != 0.0) {
-            ignore(jm_add_1__hO(l_usersVector.contents, c_User__new_1(l_userHashMap.contents)))
+            ignore(jm_add_1__hO__xUser(l_usersVector.contents, c_User__new_1(l_userHashMap.contents)))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
           }
-        if !((jfirst_N79182.contents != 0.0)) {
+        if !((jfirst_N79284.contents != 0.0)) {
           l_i := ji((l_i.contents +. 1.0))
         }
-        jfirst_N79182 := 0.0
+        jfirst_N79284 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -220,7 +220,7 @@ and c_UserEntity__m_getCustomers_0 = (jp_this) => {
   let this = ref(jp_this)
     jm_getUsersWithRole_1__hU(this.contents, jgetf_CUSTOMER(c_UserRoleFactory__s_getInstance_0()))
 }
-and c_UserEntity__m_getUsersWithRole_1__pO = (jp_this, jp_p_userRole) => {
+and c_UserEntity__m_getUsersWithRole_1__pO__xUserRole = (jp_this, jp_p_userRole) => {
   let this = ref(jp_this)
   let p_userRole = ref(jp_p_userRole)
   let l_userRole = ref(0.0)
@@ -229,7 +229,7 @@ and c_UserEntity__m_getUsersWithRole_1__pO = (jp_this, jp_p_userRole) => {
   let l_usersHashMapVector = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N79792 = ref(0.0)
+  let jfirst_N79894 = ref(0.0)
   let l_userHashMap = ref(0.0)
   try {
     l_userRole := p_userRole.contents
@@ -245,7 +245,7 @@ and c_UserEntity__m_getUsersWithRole_1__pO = (jp_this, jp_p_userRole) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_usersHashMapVector := c_AbSqlBean__m_getRows_1__hO(this.contents, l_keysAndValues.contents)
+    l_usersHashMapVector := c_AbSqlBean__m_getRows_1__hO__xHashMap(this.contents, l_keysAndValues.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -254,11 +254,11 @@ and c_UserEntity__m_getUsersWithRole_1__pO = (jp_this, jp_p_userRole) => {
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N79792 := 1.0
-    if !((jfirst_N79792.contents != 0.0)) {
+    jfirst_N79894 := 1.0
+    if !((jfirst_N79894.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N79792 := 0.0
+    jfirst_N79894 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_userHashMap := jm_get_1__hI(l_usersHashMapVector.contents, l_index.contents)
@@ -266,15 +266,15 @@ and c_UserEntity__m_getUsersWithRole_1__pO = (jp_this, jp_p_userRole) => {
             throw(JBreak)
           }
           if (l_userHashMap.contents != 0.0) {
-            ignore(jm_add_1__hO(l_usersVector.contents, c_User__new_1(l_userHashMap.contents)))
+            ignore(jm_add_1__hO__xUser(l_usersVector.contents, c_User__new_1(l_userHashMap.contents)))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
           }
-        if !((jfirst_N79792.contents != 0.0)) {
+        if !((jfirst_N79894.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N79792 := 0.0
+        jfirst_N79894 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -287,7 +287,7 @@ and c_UserEntity__m_getUsersWithRole_1__pO = (jp_this, jp_p_userRole) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_UserEntity__m_getUsers_1__pO = (jp_this, jp_p_storeFrontInterface) => {
+and c_UserEntity__m_getUsers_1__pO__xStoreFrontInterface = (jp_this, jp_p_storeFrontInterface) => {
   let this = ref(jp_this)
   let p_storeFrontInterface = ref(jp_p_storeFrontInterface)
   let l_storeFrontInterface = ref(0.0)
@@ -296,7 +296,7 @@ and c_UserEntity__m_getUsers_1__pO = (jp_this, jp_p_storeFrontInterface) => {
   let l_usersHashMapVector = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N80319 = ref(0.0)
+  let jfirst_N80421 = ref(0.0)
   let l_userHashMap = ref(0.0)
   try {
     l_storeFrontInterface := p_storeFrontInterface.contents
@@ -312,7 +312,7 @@ and c_UserEntity__m_getUsers_1__pO = (jp_this, jp_p_storeFrontInterface) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_usersHashMapVector := c_AbSqlBean__m_getRows_1__hO(this.contents, l_keysAndValues.contents)
+    l_usersHashMapVector := c_AbSqlBean__m_getRows_1__hO__xHashMap(this.contents, l_keysAndValues.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -321,11 +321,11 @@ and c_UserEntity__m_getUsers_1__pO = (jp_this, jp_p_storeFrontInterface) => {
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N80319 := 1.0
-    if !((jfirst_N80319.contents != 0.0)) {
+    jfirst_N80421 := 1.0
+    if !((jfirst_N80421.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N80319 := 0.0
+    jfirst_N80421 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_userHashMap := jm_get_1__hI(l_usersHashMapVector.contents, l_index.contents)
@@ -333,15 +333,15 @@ and c_UserEntity__m_getUsers_1__pO = (jp_this, jp_p_storeFrontInterface) => {
             throw(JBreak)
           }
           if (l_userHashMap.contents != 0.0) {
-            ignore(jm_add_1__hO(l_usersVector.contents, c_User__new_1(l_userHashMap.contents)))
+            ignore(jm_add_1__hO__xUser(l_usersVector.contents, c_User__new_1(l_userHashMap.contents)))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
           }
-        if !((jfirst_N80319.contents != 0.0)) {
+        if !((jfirst_N80421.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N80319 := 0.0
+        jfirst_N80421 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -370,12 +370,12 @@ and c_UserEntity__m_getUser_1__pS = (jp_this, jp_p_userName) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_userHashMap := c_AbSqlBean__m_getRow_1__hO(this.contents, l_row.contents)
+    l_userHashMap := c_AbSqlBean__m_getRow_1__hO__xHashMap(this.contents, l_row.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
     if (l_userHashMap.contents != 0.0) {
-      c_CreateUserFactory__s_getInstance_1__hO(l_userHashMap.contents)
+      c_CreateUserFactory__s_getInstance_1__hO__xHashMap(l_userHashMap.contents)
     } else {
       0.0
     }
@@ -566,7 +566,7 @@ and c_UserEntity__m_login_2__pSS = (jp_this, jp_p_userName, jp_p_password) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_UserEntity__m_update_2__pSO = (jp_this, jp_p_userName, jp_p_updatedValues) => {
+and c_UserEntity__m_update_2__pSO__xString_HashMap = (jp_this, jp_p_userName, jp_p_updatedValues) => {
   let this = ref(jp_this)
   let p_userName = ref(jp_p_userName)
   let p_updatedValues = ref(jp_p_updatedValues)
@@ -575,7 +575,7 @@ and c_UserEntity__m_update_2__pSO = (jp_this, jp_p_userName, jp_p_updatedValues)
   try {
     l_userName := p_userName.contents
     l_updatedValues := p_updatedValues.contents
-    ignore(c_AbSqlBean__m_updateWhere_3__hSSO(this.contents, c_UserData__sget_USERNAME(), l_userName.contents, l_updatedValues.contents))
+    ignore(c_AbSqlBean__m_updateWhere_3__hSSO__xString_String_HashMap(this.contents, c_UserData__sget_USERNAME(), l_userName.contents, l_updatedValues.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

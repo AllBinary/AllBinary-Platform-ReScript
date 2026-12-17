@@ -87,7 +87,7 @@ and c_TitleBodyValidation__init_1 = (jp_this, jp_p_document) => {
   let l_document = ref(0.0)
   let l_nodeList = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N70790 = ref(0.0)
+  let jfirst_N71918 = ref(0.0)
   let l_aBodyNode = ref(0.0)
   let l_aBodyValueNode = ref(0.0)
   let l_titleNode = ref(0.0)
@@ -109,11 +109,11 @@ and c_TitleBodyValidation__init_1 = (jp_this, jp_p_document) => {
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N70790 := 1.0
-    if !((jfirst_N70790.contents != 0.0)) {
+    jfirst_N71918 := 1.0
+    if !((jfirst_N71918.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N70790 := 0.0
+    jfirst_N71918 := 0.0
     try {
       while !(!((l_index.contents < jm_getLength_0(l_nodeList.contents)))) {
           l_aBodyNode := jm_item_1__hI(l_nodeList.contents, l_index.contents)
@@ -124,7 +124,7 @@ and c_TitleBodyValidation__init_1 = (jp_this, jp_p_document) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(c_TitleBodyValidation__uset_body(this.contents, c_DomNodeHelper__s_getTextNodeValue_1__hO(l_aBodyValueNode.contents)))
+          ignore(c_TitleBodyValidation__uset_body(this.contents, c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_aBodyValueNode.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -144,10 +144,10 @@ and c_TitleBodyValidation__init_1 = (jp_this, jp_p_document) => {
               }
             }
           }
-        if !((jfirst_N70790.contents != 0.0)) {
+        if !((jfirst_N71918.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N70790 := 0.0
+        jfirst_N71918 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -192,7 +192,7 @@ and c_TitleBodyValidation__init_b_1 = (jp_this, jp_p_hashMap) => {
         throw(JReturn(0.0))
       }
     }
-    ignore(jm_getFormData_1__hO(this.contents, l_hashMap.contents))
+    ignore(jm_getFormData_1__hO__xHashMap(this.contents, l_hashMap.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -216,7 +216,7 @@ and c_TitleBodyValidation__new_b_1 = (jp_p_hashMap) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_TitleBodyValidation__m_getFormData_1__pO = (jp_this, jp_p_hashMap) => {
+and c_TitleBodyValidation__m_getFormData_1__pO__xHashMap = (jp_this, jp_p_hashMap) => {
   let this = ref(jp_this)
   let p_hashMap = ref(jp_p_hashMap)
   let l_hashMap = ref(0.0)
@@ -342,14 +342,14 @@ and c_TitleBodyValidation__m_toValidationInfoDoc_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_TitleBodyValidation__m_toValidationInfoNode_1__pO = (jp_this, jp_p_document) => {
+and c_TitleBodyValidation__m_toValidationInfoNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
     l_document := p_document.contents
     0.0
 }
-and c_TitleBodyValidation__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_TitleBodyValidation__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -362,11 +362,11 @@ and c_TitleBodyValidation__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
         throw(JReturn(0.0))
       }
     }
-    l_node := c_ModDomHelper__s_createNameValueNodes_3__hOSS(l_document.contents, jgetf_NAME(c_BodyData__s_getInstance_0()), c_TitleBodyValidation__uget_body(this.contents))
+    l_node := c_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document.contents, jgetf_NAME(c_BodyData__s_getInstance_0()), c_TitleBodyValidation__uget_body(this.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hU(l_node.contents, jm_toXmlNode_1__hO(c_TitleBodyValidation__uget_titleValidation(this.contents), l_document.contents)))
+    ignore(jm_appendChild_1__hU(l_node.contents, jm_toXmlNode_1__hO__xDocument(c_TitleBodyValidation__uget_titleValidation(this.contents), l_document.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

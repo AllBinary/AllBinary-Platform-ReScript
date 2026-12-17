@@ -106,7 +106,7 @@ and c_CountedLayersHudPaintable__new_5 = (jp_p_partInterfaceArray, jp_p_dropSize
   | JReturn(jrv) => jrv
   }
 }
-and c_CountedLayersHudPaintable__m_updateMeasurement_1__pO = (jp_this, jp_p_graphics) => {
+and c_CountedLayersHudPaintable__m_updateMeasurement_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -141,7 +141,7 @@ and c_CountedLayersHudPaintable__m_updateMeasurement_1__pO = (jp_this, jp_p_grap
   | JReturn(jrv) => jrv
   }
 }
-and c_CountedLayersHudPaintable__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_CountedLayersHudPaintable__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -155,10 +155,10 @@ and c_CountedLayersHudPaintable__m_paint_1__pO = (jp_this, jp_p_graphics) => {
   let l_layerInterface = ref(0.0)
   let l_charArray = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N73070 = ref(0.0)
+  let jfirst_N73085 = ref(0.0)
   try {
     l_graphics := p_graphics.contents
-    ignore(jm_process_1__hO(c_CountedLayersHudPaintable__uget_myFontProcessor(this.contents), l_graphics.contents))
+    ignore(jm_process_1__hO__xGraphics(c_CountedLayersHudPaintable__uget_myFontProcessor(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -175,11 +175,11 @@ and c_CountedLayersHudPaintable__m_paint_1__pO = (jp_this, jp_p_graphics) => {
     l_layerInterface := 0.0
     l_charArray := 0.0
     l_index := c_CountedLayersHudPaintable__uget_startIndex(this.contents)
-    jfirst_N73070 := 1.0
-    if !((jfirst_N73070.contents != 0.0)) {
+    jfirst_N73085 := 1.0
+    if !((jfirst_N73085.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N73070 := 0.0
+    jfirst_N73085 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_countedLayerInterfaceFactory := jr_aget(c_CountedLayersHudPaintable__uget_partInterfaceArray(this.contents), l_index.contents)
@@ -200,7 +200,7 @@ and c_CountedLayersHudPaintable__m_paint_1__pO = (jp_this, jp_p_graphics) => {
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_paint_1__hO(l_layerInterface.contents, l_graphics.contents))
+            ignore(jm_paint_1__hO__xGraphics(l_layerInterface.contents, l_graphics.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -208,7 +208,7 @@ and c_CountedLayersHudPaintable__m_paint_1__pO = (jp_this, jp_p_graphics) => {
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_paint_1__hO(l_countedLayerInterfaceFactory.contents, l_graphics.contents))
+            ignore(jm_paint_1__hO__xGraphics(l_countedLayerInterfaceFactory.contents, l_graphics.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -216,16 +216,16 @@ and c_CountedLayersHudPaintable__m_paint_1__pO = (jp_this, jp_p_graphics) => {
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_drawChars_6__hAIIIII(l_graphics.contents, l_charArray.contents, 0.0, jr_alen(l_charArray.contents), ji((l_widthEdge.contents -. jm_getXOffset_0(l_countedLayerInterfaceFactory.contents))), l_y.contents, 0.0))
+            ignore(jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics.contents, l_charArray.contents, 0.0, jr_alen(l_charArray.contents), ji((l_widthEdge.contents -. jm_getXOffset_0(l_countedLayerInterfaceFactory.contents))), l_y.contents, 0.0))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
             l_count := ji((l_count.contents +. 1.0))
           }
-        if !((jfirst_N73070.contents != 0.0)) {
+        if !((jfirst_N73085.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N73070 := 0.0
+        jfirst_N73085 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -248,7 +248,7 @@ and c_CountedLayersHudPaintable__m_paint_1__pO = (jp_this, jp_p_graphics) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CountedLayersHudPaintable__m_paintThreed_1__pO = (jp_this, jp_p_graphics) => {
+and c_CountedLayersHudPaintable__m_paintThreed_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)

@@ -69,7 +69,7 @@ and c_ImageUnifierProperties__m_getRows_0 = (jp_this) => {
   let this = ref(jp_this)
     c_ImageUnifierProperties__uget_rows(this.contents)
 }
-and c_ImageUnifierProperties__m_setRows_1__pO = (jp_this, jp_p_rows) => {
+and c_ImageUnifierProperties__m_setRows_1__pO__xInteger = (jp_this, jp_p_rows) => {
   let this = ref(jp_this)
   let p_rows = ref(jp_p_rows)
   let l_rows = ref(0.0)
@@ -81,7 +81,7 @@ and c_ImageUnifierProperties__m_getColumns_0 = (jp_this) => {
   let this = ref(jp_this)
     c_ImageUnifierProperties__uget_columns(this.contents)
 }
-and c_ImageUnifierProperties__m_setColumns_1__pO = (jp_this, jp_p_columns) => {
+and c_ImageUnifierProperties__m_setColumns_1__pO__xInteger = (jp_this, jp_p_columns) => {
   let this = ref(jp_this)
   let p_columns = ref(jp_p_columns)
   let l_columns = ref(0.0)
@@ -93,7 +93,7 @@ and c_ImageUnifierProperties__m_getImageUnifierCell_0 = (jp_this) => {
   let this = ref(jp_this)
     c_ImageUnifierProperties__uget_imageUnifierCell(this.contents)
 }
-and c_ImageUnifierProperties__m_setImageUnifierCell_1__pO = (jp_this, jp_p_imageUnifierCell) => {
+and c_ImageUnifierProperties__m_setImageUnifierCell_1__pO__xImageUnifierCell = (jp_this, jp_p_imageUnifierCell) => {
   let this = ref(jp_this)
   let p_imageUnifierCell = ref(jp_p_imageUnifierCell)
   let l_imageUnifierCell = ref(0.0)

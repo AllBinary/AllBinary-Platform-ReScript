@@ -92,7 +92,7 @@ and c_PaymentGatewayComponent__m_addDomNodeInterfaces_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addDomNodeInterface_1__hO(this.contents, l_domNodeInterface.contents))
+    ignore(jm_addDomNodeInterface_1__hO__xDomNodeInterface(this.contents, l_domNodeInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

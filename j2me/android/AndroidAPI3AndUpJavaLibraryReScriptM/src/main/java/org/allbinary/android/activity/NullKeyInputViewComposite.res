@@ -67,7 +67,7 @@ and c_NullKeyInputViewComposite__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_NullKeyInputViewComposite__m_setKeyInputView_1__pO = (jp_this, jp_p_keyInputView) => {
+and c_NullKeyInputViewComposite__m_setKeyInputView_1__pO__xView = (jp_this, jp_p_keyInputView) => {
   let this = ref(jp_this)
   let p_keyInputView = ref(jp_p_keyInputView)
   let l_keyInputView = ref(0.0)
@@ -98,7 +98,7 @@ and c_NullKeyInputViewComposite__m_getView_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_NullKeyInputViewComposite__m_runOnUiThread_1__pO = (jp_this, jp_p_action) => {
+and c_NullKeyInputViewComposite__m_runOnUiThread_1__pO__xRunnable = (jp_this, jp_p_action) => {
   let this = ref(jp_this)
   let p_action = ref(jp_p_action)
   let l_action = ref(0.0)

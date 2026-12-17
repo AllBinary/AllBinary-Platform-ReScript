@@ -81,7 +81,7 @@ and c_StreamUtil__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_StreamUtil__m_get_3__pOOA = (jp_this, jp_p_inputStream, jp_p_outputStream, jp_p_buffer) => {
+and c_StreamUtil__m_get_3__pOOA__xInputStream_OutputStream_byteA = (jp_this, jp_p_inputStream, jp_p_outputStream, jp_p_buffer) => {
   let this = ref(jp_this)
   let p_inputStream = ref(jp_p_inputStream)
   let p_outputStream = ref(jp_p_outputStream)
@@ -97,7 +97,7 @@ and c_StreamUtil__m_get_3__pOOA = (jp_this, jp_p_inputStream, jp_p_outputStream,
     l_len := 0.0
     try {
       while (1.0 != 0.0) {
-          l_len := jm_read_3__hAII(l_inputStream.contents, l_buffer.contents, 0.0, jr_alen(l_buffer.contents))
+          l_len := jm_read_3__hAII__xbyteA_int_int(l_inputStream.contents, l_buffer.contents, 0.0, jr_alen(l_buffer.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -106,7 +106,7 @@ and c_StreamUtil__m_get_3__pOOA = (jp_this, jp_p_inputStream, jp_p_outputStream,
           } else {
             throw(JBreak)
           }
-          ignore(jm_write_3__hAII(l_outputStream.contents, l_buffer.contents, 0.0, l_len.contents))
+          ignore(jm_write_3__hAII__xbyteA_int_int(l_outputStream.contents, l_buffer.contents, 0.0, l_len.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -122,7 +122,7 @@ and c_StreamUtil__m_get_3__pOOA = (jp_this, jp_p_inputStream, jp_p_outputStream,
   | JReturn(jrv) => jrv
   }
 }
-and c_StreamUtil__m_getByteArray_3__pOOA = (jp_this, jp_p_inputStream, jp_p_outputStream2, jp_p_byteArray) => {
+and c_StreamUtil__m_getByteArray_3__pOOA__xInputStream_ByteArrayOutputStream_byteA = (jp_this, jp_p_inputStream, jp_p_outputStream2, jp_p_byteArray) => {
   let this = ref(jp_this)
   let p_inputStream = ref(jp_p_inputStream)
   let p_outputStream2 = ref(jp_p_outputStream2)
@@ -138,12 +138,12 @@ and c_StreamUtil__m_getByteArray_3__pOOA = (jp_this, jp_p_inputStream, jp_p_outp
     l_outputStream2 := p_outputStream2.contents
     l_byteArray := p_byteArray.contents
     l_outputStream := l_outputStream2.contents
-    ignore(jm_get_3__hOOA(this.contents, l_inputStream.contents, l_outputStream.contents, l_byteArray.contents))
+    ignore(jm_get_3__hOOA__xInputStream_ByteArrayOutputStream_byteA(this.contents, l_inputStream.contents, l_outputStream.contents, l_byteArray.contents))
     try {
       while !((jexc.contents != 0.0)) {
           throw(JReturn(jm_toByteArray_0(l_outputStream.contents)))
           throw(JBreak)
-        ignore(jm_get_3__hOOA(this.contents, l_inputStream.contents, l_outputStream.contents, l_byteArray.contents))
+        ignore(jm_get_3__hOOA__xInputStream_ByteArrayOutputStream_byteA(this.contents, l_inputStream.contents, l_outputStream.contents, l_byteArray.contents))
       }
     } catch {
     | JBreak => ()
@@ -158,7 +158,7 @@ and c_StreamUtil__m_getByteArray_3__pOOA = (jp_this, jp_p_inputStream, jp_p_outp
     }
     jsave_N69233 := jexc.contents
     jexc := 0.0
-    ignore(jm_close_1__hO(this.contents, l_outputStream.contents))
+    ignore(jm_close_1__hO__xByteArrayOutputStream(this.contents, l_outputStream.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -173,7 +173,7 @@ and c_StreamUtil__m_getByteArray_3__pOOA = (jp_this, jp_p_inputStream, jp_p_outp
   | JReturn(jrv) => jrv
   }
 }
-and c_StreamUtil__m_close_1__pO = (jp_this, jp_p_closeable) => {
+and c_StreamUtil__m_close_1__pO__xCloseable = (jp_this, jp_p_closeable) => {
   let this = ref(jp_this)
   let p_closeable = ref(jp_p_closeable)
   let l_closeable = ref(0.0)

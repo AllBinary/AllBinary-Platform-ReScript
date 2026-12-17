@@ -72,14 +72,14 @@ and c_NoPlayerGameInput__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_NoPlayerGameInput__m_onDownGameKeyEvent_1__pO = (jp_this, jp_p_gameKeyEvent) => {
+and c_NoPlayerGameInput__m_onDownGameKeyEvent_1__pO__xGameKeyEvent = (jp_this, jp_p_gameKeyEvent) => {
   let this = ref(jp_this)
   let p_gameKeyEvent = ref(jp_p_gameKeyEvent)
   let l_gameKeyEvent = ref(0.0)
     l_gameKeyEvent := p_gameKeyEvent.contents
     0.0
 }
-and c_NoPlayerGameInput__m_onUpGameKeyEvent_1__pO = (jp_this, jp_p_gameKeyEvent) => {
+and c_NoPlayerGameInput__m_onUpGameKeyEvent_1__pO__xGameKeyEvent = (jp_this, jp_p_gameKeyEvent) => {
   let this = ref(jp_this)
   let p_gameKeyEvent = ref(jp_p_gameKeyEvent)
   let l_gameKeyEvent = ref(0.0)

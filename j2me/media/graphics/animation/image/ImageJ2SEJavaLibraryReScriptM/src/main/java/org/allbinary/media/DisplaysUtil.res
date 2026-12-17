@@ -94,7 +94,7 @@ and c_DisplaysUtil__m_getScreenSizesAsRectangleArray_0 = (jp_this) => {
   let l_size = ref(0.0)
   let l_rectangleArray = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N67116 = ref(0.0)
+  let jfirst_N67128 = ref(0.0)
   try {
     l_graphicsEnvironment := c_GraphicsEnvironment__s_getLocalGraphicsEnvironment_0()
     if (jexc.contents != 0.0) {
@@ -113,11 +113,11 @@ and c_DisplaysUtil__m_getScreenSizesAsRectangleArray_0 = (jp_this) => {
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N67116 := 1.0
-    if !((jfirst_N67116.contents != 0.0)) {
+    jfirst_N67128 := 1.0
+    if !((jfirst_N67128.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N67116 := 0.0
+    jfirst_N67128 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_graphicsDevice := jr_aget(l_graphicsDeviceArray.contents, l_index.contents)
@@ -136,10 +136,10 @@ and c_DisplaysUtil__m_getScreenSizesAsRectangleArray_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N67116.contents != 0.0)) {
+        if !((jfirst_N67128.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N67116 := 0.0
+        jfirst_N67128 := 0.0
       }
     } catch {
     | JBreak => ()

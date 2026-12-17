@@ -106,7 +106,7 @@ and c_GraphicsPipeline__m_rotateTheta_1__pD = (jp_this, jp_p_aTheta) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_add_1__hO(l_newVector.contents, l_point.contents))
+          ignore(jm_add_1__hO__xGPoint(l_newVector.contents, l_point.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

@@ -75,7 +75,7 @@ and c_CaptionAnimationHelperBase__m_tick_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_CaptionAnimationHelperBase__m_update_2__pSO = (jp_this, jp_p_message, jp_p_basicColor) => {
+and c_CaptionAnimationHelperBase__m_update_2__pSO__xString_BasicColor = (jp_this, jp_p_message, jp_p_basicColor) => {
   let this = ref(jp_this)
   let p_message = ref(jp_p_message)
   let p_basicColor = ref(jp_p_basicColor)
@@ -85,7 +85,7 @@ and c_CaptionAnimationHelperBase__m_update_2__pSO = (jp_this, jp_p_message, jp_p
     l_basicColor := p_basicColor.contents
     0.0
 }
-and c_CaptionAnimationHelperBase__m_paintXY_3__pOII = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
+and c_CaptionAnimationHelperBase__m_paintXY_3__pOII__xGraphics_int_int = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_x = ref(jp_p_x)

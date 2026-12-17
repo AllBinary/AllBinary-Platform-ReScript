@@ -127,19 +127,19 @@ and c_OrderHistory__init_2 = (jp_this, jp_p_basketInterface, jp_p_orderHistory) 
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_Order__m_setUserComments_1__hO(this.contents, jm_getUserComments_0(l_orderHistory.contents)))
+    ignore(c_Order__m_setUserComments_1__hO__xString(this.contents, jm_getUserComments_0(l_orderHistory.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_Order__m_setUserCancelComments_1__hO(this.contents, jm_getUserCancelComments_0(l_orderHistory.contents)))
+    ignore(c_Order__m_setUserCancelComments_1__hO__xString(this.contents, jm_getUserCancelComments_0(l_orderHistory.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_Order__m_setStoreComments_1__hO(this.contents, jm_getStoreComments_0(l_orderHistory.contents)))
+    ignore(c_Order__m_setStoreComments_1__hO__xString(this.contents, jm_getStoreComments_0(l_orderHistory.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_Order__m_setStoreCancelComments_1__hO(this.contents, jm_getStoreCancelComments_0(l_orderHistory.contents)))
+    ignore(c_Order__m_setStoreCancelComments_1__hO__xString(this.contents, jm_getStoreCancelComments_0(l_orderHistory.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -230,19 +230,19 @@ and c_OrderHistory__init_b_2 = (jp_this, jp_p_basketInterface, jp_p_orderHistory
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_Order__m_setUserComments_1__hO(this.contents, jm_get_1__hS(l_orderHistoryHashMap.contents, c_OrderData__sget_CUSTOMERCOMMENT())))
+    ignore(c_Order__m_setUserComments_1__hO__xString(this.contents, jm_get_1__hS(l_orderHistoryHashMap.contents, c_OrderData__sget_CUSTOMERCOMMENT())))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_Order__m_setUserCancelComments_1__hO(this.contents, jm_get_1__hS(l_orderHistoryHashMap.contents, c_OrderData__sget_CUSTOMERCANCELCOMMENT())))
+    ignore(c_Order__m_setUserCancelComments_1__hO__xString(this.contents, jm_get_1__hS(l_orderHistoryHashMap.contents, c_OrderData__sget_CUSTOMERCANCELCOMMENT())))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_Order__m_setStoreComments_1__hO(this.contents, jm_get_1__hS(l_orderHistoryHashMap.contents, c_OrderData__sget_STORECOMMENT())))
+    ignore(c_Order__m_setStoreComments_1__hO__xString(this.contents, jm_get_1__hS(l_orderHistoryHashMap.contents, c_OrderData__sget_STORECOMMENT())))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_Order__m_setStoreCancelComments_1__hO(this.contents, jm_get_1__hS(l_orderHistoryHashMap.contents, c_OrderData__sget_STORECANCELCOMMENT())))
+    ignore(c_Order__m_setStoreCancelComments_1__hO__xString(this.contents, jm_get_1__hS(l_orderHistoryHashMap.contents, c_OrderData__sget_STORECANCELCOMMENT())))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -275,7 +275,7 @@ and c_OrderHistory__m_setUserName_1__pS = (jp_this, jp_p_value) => {
     ignore(c_OrderHistory__uset_userName(this.contents, l_value.contents))
     0.0
 }
-and c_OrderHistory__m_setDefaultShippingAddress_1__pO = (jp_this, jp_p_shippingAddress) => {
+and c_OrderHistory__m_setDefaultShippingAddress_1__pO__xStreetAddress = (jp_this, jp_p_shippingAddress) => {
   let this = ref(jp_this)
   let p_shippingAddress = ref(jp_p_shippingAddress)
   let l_shippingAddress = ref(0.0)
@@ -283,7 +283,7 @@ and c_OrderHistory__m_setDefaultShippingAddress_1__pO = (jp_this, jp_p_shippingA
     ignore(c_OrderHistory__uset_shippingAddress(this.contents, l_shippingAddress.contents))
     0.0
 }
-and c_OrderHistory__m_setBillingAddress_1__pO = (jp_this, jp_p_billingAddress) => {
+and c_OrderHistory__m_setBillingAddress_1__pO__xStreetAddress = (jp_this, jp_p_billingAddress) => {
   let this = ref(jp_this)
   let p_billingAddress = ref(jp_p_billingAddress)
   let l_billingAddress = ref(0.0)
@@ -291,7 +291,7 @@ and c_OrderHistory__m_setBillingAddress_1__pO = (jp_this, jp_p_billingAddress) =
     ignore(c_OrderHistory__uset_billingAddress(this.contents, l_billingAddress.contents))
     0.0
 }
-and c_OrderHistory__m_setPaymentInfo_1__pO = (jp_this, jp_p_payment) => {
+and c_OrderHistory__m_setPaymentInfo_1__pO__xPayment = (jp_this, jp_p_payment) => {
   let this = ref(jp_this)
   let p_payment = ref(jp_p_payment)
   let l_payment = ref(0.0)
@@ -339,7 +339,7 @@ and c_OrderHistory__m_setStatus_1__pS = (jp_this, jp_p_value) => {
     ignore(c_OrderHistory__uset_status(this.contents, l_value.contents))
     0.0
 }
-and c_OrderHistory__m_setSubTotal_1__pO = (jp_this, jp_p_value) => {
+and c_OrderHistory__m_setSubTotal_1__pO__xMoney = (jp_this, jp_p_value) => {
   let this = ref(jp_this)
   let p_value = ref(jp_p_value)
   let l_value = ref(0.0)
@@ -347,7 +347,7 @@ and c_OrderHistory__m_setSubTotal_1__pO = (jp_this, jp_p_value) => {
     ignore(c_OrderHistory__uset_subTotal(this.contents, l_value.contents))
     0.0
 }
-and c_OrderHistory__m_setShippingCost_1__pO = (jp_this, jp_p_value) => {
+and c_OrderHistory__m_setShippingCost_1__pO__xMoney = (jp_this, jp_p_value) => {
   let this = ref(jp_this)
   let p_value = ref(jp_p_value)
   let l_value = ref(0.0)
@@ -355,7 +355,7 @@ and c_OrderHistory__m_setShippingCost_1__pO = (jp_this, jp_p_value) => {
     ignore(c_OrderHistory__uset_shippingCost(this.contents, l_value.contents))
     0.0
 }
-and c_OrderHistory__m_setTaxes_1__pO = (jp_this, jp_p_value) => {
+and c_OrderHistory__m_setTaxes_1__pO__xMoney = (jp_this, jp_p_value) => {
   let this = ref(jp_this)
   let p_value = ref(jp_p_value)
   let l_value = ref(0.0)
@@ -363,7 +363,7 @@ and c_OrderHistory__m_setTaxes_1__pO = (jp_this, jp_p_value) => {
     ignore(c_OrderHistory__uset_taxes(this.contents, l_value.contents))
     0.0
 }
-and c_OrderHistory__m_setTotal_1__pO = (jp_this, jp_p_value) => {
+and c_OrderHistory__m_setTotal_1__pO__xMoney = (jp_this, jp_p_value) => {
   let this = ref(jp_this)
   let p_value = ref(jp_p_value)
   let l_value = ref(0.0)
@@ -492,7 +492,7 @@ and c_OrderHistory__m_toHashMap_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_OrderHistory__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_OrderHistory__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -504,7 +504,7 @@ and c_OrderHistory__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
   let l_billingAddressNode = ref(0.0)
   let l_shippingAddressNode = ref(0.0)
   let l_i = ref(0.0)
-  let jfirst_N77759 = ref(0.0)
+  let jfirst_N79057 = ref(0.0)
   let l_name = ref(0.0)
   let l_value = ref(0.0)
   try {
@@ -526,7 +526,7 @@ and c_OrderHistory__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hU(l_node.contents, c_Order__m_toXmlNode_1__hO(this.contents, l_document.contents)))
+    ignore(jm_appendChild_1__hU(l_node.contents, c_Order__m_toXmlNode_1__hO__xDocument(this.contents, l_document.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -534,7 +534,7 @@ and c_OrderHistory__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hU(l_billingAddressNode.contents, jm_toXmlNode_1__hO(c_OrderHistory__uget_billingAddress(this.contents), l_document.contents)))
+    ignore(jm_appendChild_1__hU(l_billingAddressNode.contents, jm_toXmlNode_1__hO__xDocument(c_OrderHistory__uget_billingAddress(this.contents), l_document.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -542,28 +542,28 @@ and c_OrderHistory__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hU(l_shippingAddressNode.contents, jm_toXmlNode_1__hO(c_OrderHistory__uget_shippingAddress(this.contents), l_document.contents)))
+    ignore(jm_appendChild_1__hU(l_shippingAddressNode.contents, jm_toXmlNode_1__hO__xDocument(c_OrderHistory__uget_shippingAddress(this.contents), l_document.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hO(l_node.contents, l_billingAddressNode.contents))
+    ignore(jm_appendChild_1__hO__xNode(l_node.contents, l_billingAddressNode.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hO(l_node.contents, l_shippingAddressNode.contents))
+    ignore(jm_appendChild_1__hO__xNode(l_node.contents, l_shippingAddressNode.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hU(l_node.contents, jm_toXmlNode_1__hO(c_OrderHistory__uget_payment(this.contents), l_document.contents)))
+    ignore(jm_appendChild_1__hU(l_node.contents, jm_toXmlNode_1__hO__xDocument(c_OrderHistory__uget_payment(this.contents), l_document.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
     l_i := 0.0
-    jfirst_N77759 := 1.0
-    if !((jfirst_N77759.contents != 0.0)) {
+    jfirst_N79057 := 1.0
+    if !((jfirst_N79057.contents != 0.0)) {
       l_i := ji((l_i.contents +. 1.0))
     }
-    jfirst_N77759 := 0.0
+    jfirst_N79057 := 0.0
     try {
       while !(!((l_i.contents < l_size.contents))) {
           l_name := jr_aget(l_keyArray.contents, l_i.contents)
@@ -578,14 +578,14 @@ and c_OrderHistory__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_appendChild_1__hU(l_node.contents, c_ModDomHelper__s_createNameValueNodes_3__hOSS(l_document.contents, l_name.contents, l_value.contents)))
+          ignore(jm_appendChild_1__hU(l_node.contents, c_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document.contents, l_name.contents, l_value.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N77759.contents != 0.0)) {
+        if !((jfirst_N79057.contents != 0.0)) {
           l_i := ji((l_i.contents +. 1.0))
         }
-        jfirst_N77759 := 0.0
+        jfirst_N79057 := 0.0
       }
     } catch {
     | JBreak => ()

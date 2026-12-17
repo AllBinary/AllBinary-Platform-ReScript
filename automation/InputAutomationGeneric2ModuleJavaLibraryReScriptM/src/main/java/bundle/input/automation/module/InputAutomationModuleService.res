@@ -41,7 +41,7 @@ and c_InputAutomationModuleService__init_1 = (jp_this, jp_p_inputAutomationModul
       throw(JReturn(0.0))
     }
     ignore(c_InputAutomationModuleService__initFields(this.contents))
-    ignore(jm_setInputAutomationModuleInterfaceArray_1__hA(this.contents, l_inputAutomationModuleInterfaceArray.contents))
+    ignore(jm_setInputAutomationModuleInterfaceArray_1__hA__xInputAutomationModuleFactoryInterfaceA(this.contents, l_inputAutomationModuleInterfaceArray.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -69,7 +69,7 @@ and c_InputAutomationModuleService__m_getInputAutomationModuleInterfaceArray_0 =
   let this = ref(jp_this)
     c_InputAutomationModuleService__uget_inputAutomationModuleInterfaceArray(this.contents)
 }
-and c_InputAutomationModuleService__m_setInputAutomationModuleInterfaceArray_1__pA = (jp_this, jp_p_inputAutomationModuleInterfaceArray) => {
+and c_InputAutomationModuleService__m_setInputAutomationModuleInterfaceArray_1__pA__xInputAutomationModuleFactoryInterfaceA = (jp_this, jp_p_inputAutomationModuleInterfaceArray) => {
   let this = ref(jp_this)
   let p_inputAutomationModuleInterfaceArray = ref(jp_p_inputAutomationModuleInterfaceArray)
   let l_inputAutomationModuleInterfaceArray = ref(0.0)

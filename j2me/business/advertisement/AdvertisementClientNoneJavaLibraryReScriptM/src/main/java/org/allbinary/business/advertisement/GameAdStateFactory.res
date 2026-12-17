@@ -74,7 +74,7 @@ and c_GameAdStateFactory__m_getCurrentInstance_0 = (jp_this) => {
   let this = ref(jp_this)
     c_GameAdStateFactory__uget_gameAdState(this.contents)
 }
-and c_GameAdStateFactory__m_getInstanceForApp_1__pO = (jp_this, jp_p_softwareInformation) => {
+and c_GameAdStateFactory__m_getInstanceForApp_1__pO__xSoftwareInformation = (jp_this, jp_p_softwareInformation) => {
   let this = ref(jp_this)
   let p_softwareInformation = ref(jp_p_softwareInformation)
   let l_softwareInformation = ref(0.0)

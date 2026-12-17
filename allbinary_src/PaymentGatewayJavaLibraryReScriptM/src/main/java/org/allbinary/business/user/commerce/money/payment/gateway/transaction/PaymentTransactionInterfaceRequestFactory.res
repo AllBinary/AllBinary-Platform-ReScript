@@ -85,7 +85,7 @@ and c_PaymentTransactionInterfaceRequestFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_PaymentTransactionInterfaceRequestFactory__m_getInstance_1__pO = (jp_this, jp_p_transformInfoInterface) => {
+and c_PaymentTransactionInterfaceRequestFactory__m_getInstance_1__pO__xTransformInfoInterface = (jp_this, jp_p_transformInfoInterface) => {
   let this = ref(jp_this)
   let p_transformInfoInterface = ref(jp_p_transformInfoInterface)
   let l_transformInfoInterface = ref(0.0)
@@ -118,7 +118,7 @@ and c_PaymentTransactionInterfaceRequestFactory__m_getInstance_1__pO = (jp_this,
             throw(JBreak)
           }
           if ((l_command.contents != 0.0) && (jm_compareTo_1__hS(l_command.contents, c_GLOBALS2__sget_AUTHORIZEFORMEVALBODYONERROR()) == 0.0)) {
-            throw(JReturn(jm_generateFromTestData_1__hO(this.contents, l_transformInfoInterface.contents)))
+            throw(JReturn(jm_generateFromTestData_1__hO__xTransformInfoInterface(this.contents, l_transformInfoInterface.contents)))
           } else {
             l_propertiesHashMap := jm_getPropertiesHashMap_0(l_httpTransformInfoInterface.contents)
             if (jexc.contents != 0.0) {
@@ -160,7 +160,7 @@ and c_PaymentTransactionInterfaceRequestFactory__m_getInstance_1__pO = (jp_this,
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_setPaymentInfo_1__hO(l_orderReview.contents, l_orderPaymentInfo.contents))
+            ignore(jm_setPaymentInfo_1__hO__xPayment(l_orderReview.contents, l_orderPaymentInfo.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -170,7 +170,7 @@ and c_PaymentTransactionInterfaceRequestFactory__m_getInstance_1__pO = (jp_this,
                 throw(JBreak)
               }
             }
-            l_paymentTransactionInterface := jm_getInstance_1__hO(c_PaymentTransactionInterfaceFactory__s_getInstance_0(), l_orderReview.contents)
+            l_paymentTransactionInterface := jm_getInstance_1__hO__xOrderHistory(c_PaymentTransactionInterfaceFactory__s_getInstance_0(), l_orderReview.contents)
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -205,7 +205,7 @@ and c_PaymentTransactionInterfaceRequestFactory__m_getInstance_1__pO = (jp_this,
   | JReturn(jrv) => jrv
   }
 }
-and c_PaymentTransactionInterfaceRequestFactory__m_generateFromTestData_1__pO = (jp_this, jp_p_transformInfoInterface) => {
+and c_PaymentTransactionInterfaceRequestFactory__m_generateFromTestData_1__pO__xTransformInfoInterface = (jp_this, jp_p_transformInfoInterface) => {
   let this = ref(jp_this)
   let p_transformInfoInterface = ref(jp_p_transformInfoInterface)
   let l_transformInfoInterface = ref(0.0)
@@ -431,11 +431,11 @@ and c_PaymentTransactionInterfaceRequestFactory__m_generateFromTestData_1__pO = 
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_setTotal_1__hO(l_orderReview.contents, c_Money__new_1(l_amount.contents)))
+            ignore(jm_setTotal_1__hO__xMoney(l_orderReview.contents, c_Money__new_1(l_amount.contents)))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_setBillingAddress_1__hO(l_orderReview.contents, l_streetAddress.contents))
+            ignore(jm_setBillingAddress_1__hO__xStreetAddress(l_orderReview.contents, l_streetAddress.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -445,11 +445,11 @@ and c_PaymentTransactionInterfaceRequestFactory__m_generateFromTestData_1__pO = 
               throw(JBreak)
             }
           }
-          ignore(jm_setPaymentInfo_1__hO(l_orderReview.contents, l_payment.contents))
+          ignore(jm_setPaymentInfo_1__hO__xPayment(l_orderReview.contents, l_payment.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_paymentTransactionInterface := jm_getInstance_1__hO(c_PaymentTransactionInterfaceFactory__s_getInstance_0(), l_orderReview.contents)
+          l_paymentTransactionInterface := jm_getInstance_1__hO__xOrderHistory(c_PaymentTransactionInterfaceFactory__s_getInstance_0(), l_orderReview.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

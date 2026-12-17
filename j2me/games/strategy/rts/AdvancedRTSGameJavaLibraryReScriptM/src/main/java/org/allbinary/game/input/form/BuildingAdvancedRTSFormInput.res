@@ -81,7 +81,7 @@ and c_BuildingAdvancedRTSFormInput__new_2 = (jp_p_groupInterface, jp_p_isUnitPro
   | JReturn(jrv) => jrv
   }
 }
-and c_BuildingAdvancedRTSFormInput__m_setAllBinaryGameLayerManager_1__pO = (jp_this, jp_p_allBinaryGameLayerManager) => {
+and c_BuildingAdvancedRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager = (jp_this, jp_p_allBinaryGameLayerManager) => {
   let this = ref(jp_this)
   let p_allBinaryGameLayerManager = ref(jp_p_allBinaryGameLayerManager)
   let l_allBinaryGameLayerManager = ref(0.0)
@@ -89,7 +89,7 @@ and c_BuildingAdvancedRTSFormInput__m_setAllBinaryGameLayerManager_1__pO = (jp_t
   let l_geographicMapInterface = ref(0.0)
   try {
     l_allBinaryGameLayerManager := p_allBinaryGameLayerManager.contents
-    ignore(c_BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__hO(this.contents, l_allBinaryGameLayerManager.contents))
+    ignore(c_BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this.contents, l_allBinaryGameLayerManager.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -115,7 +115,7 @@ and c_BuildingAdvancedRTSFormInput__m_isPositionBlocked_0 = (jp_this) => {
       0.0
     }
 }
-and c_BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO = (jp_this, jp_p_rtsPlayerLayerInterface, jp_p_layerInterface) => {
+and c_BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO__xRTSPlayerLayerInterface_RTSLayer = (jp_this, jp_p_rtsPlayerLayerInterface, jp_p_layerInterface) => {
   let this = ref(jp_this)
   let p_rtsPlayerLayerInterface = ref(jp_p_rtsPlayerLayerInterface)
   let p_layerInterface = ref(jp_p_layerInterface)
@@ -149,13 +149,13 @@ and c_BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO = (jp_this, jp_
       }
       0.0
     } else {
-      c_BuildingRTSFormInput__m_isBuildAttemptValid_2__hOO(this.contents, l_rtsPlayerLayerInterface.contents, l_layerInterface.contents)
+      c_BuildingRTSFormInput__m_isBuildAttemptValid_2__hOO__xRTSPlayerLayerInterface_RTSLayer(this.contents, l_rtsPlayerLayerInterface.contents, l_layerInterface.contents)
     }
   } catch {
   | JReturn(jrv) => jrv
   }
 }
-and c_BuildingAdvancedRTSFormInput__m_add_3__pOOO = (jp_this, jp_p_rtsPlayerLayerInterface, jp_p_layerManager, jp_p_layerInterface) => {
+and c_BuildingAdvancedRTSFormInput__m_add_3__pOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer = (jp_this, jp_p_rtsPlayerLayerInterface, jp_p_layerManager, jp_p_layerInterface) => {
   let this = ref(jp_this)
   let p_rtsPlayerLayerInterface = ref(jp_p_rtsPlayerLayerInterface)
   let p_layerManager = ref(jp_p_layerManager)
@@ -167,7 +167,7 @@ and c_BuildingAdvancedRTSFormInput__m_add_3__pOOO = (jp_this, jp_p_rtsPlayerLaye
     l_rtsPlayerLayerInterface := p_rtsPlayerLayerInterface.contents
     l_layerManager := p_layerManager.contents
     l_layerInterface := p_layerInterface.contents
-    ignore(jm_setRtsLayer_1__hO(c_BuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT(this.contents), l_layerInterface.contents))
+    ignore(jm_setRtsLayer_1__hO__xRTSLayer(c_BuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT(this.contents), l_layerInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -181,7 +181,7 @@ and c_BuildingAdvancedRTSFormInput__m_add_3__pOOO = (jp_this, jp_p_rtsPlayerLaye
         throw(JReturn(0.0))
       }
     }
-    ignore(c_BuildingRTSFormInput__m_add_3__hOOO(this.contents, l_rtsPlayerLayerInterface.contents, l_layerManager.contents, l_layerInterface.contents))
+    ignore(c_BuildingRTSFormInput__m_add_3__hOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer(this.contents, l_rtsPlayerLayerInterface.contents, l_layerManager.contents, l_layerInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

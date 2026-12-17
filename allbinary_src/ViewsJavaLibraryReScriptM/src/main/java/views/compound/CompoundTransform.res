@@ -55,7 +55,7 @@ and c_CompoundTransform__init_1 = (jp_this, jp_p_transformInfoInterface) => {
       throw(JReturn(0.0))
     }
     ignore(c_CompoundTransform__initFields(this.contents))
-    ignore(jm_setURIResolver_1__hO(this.contents, c_StoreUriResolver__new_2(jm_getTransformInfoInterface_0(this.contents), jm_getURIResolver_0(this.contents))))
+    ignore(jm_setURIResolver_1__hO__xURIResolver(this.contents, c_StoreUriResolver__new_2(jm_getTransformInfoInterface_0(this.contents), jm_getURIResolver_0(this.contents))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -73,7 +73,7 @@ and c_CompoundTransform__init_1 = (jp_this, jp_p_transformInfoInterface) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setInputStream_1__hO(this.contents, l_templateInputStream.contents))
+    ignore(jm_setInputStream_1__hO__xInputStream(this.contents, l_templateInputStream.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

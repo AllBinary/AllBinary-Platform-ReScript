@@ -71,21 +71,21 @@ and c_EnumerationUtil__s_getInstance_0 = () => {
     ignore(c_EnumerationUtil__clinit())
     c_EnumerationUtil__sget_instance()
 }
-and c_EnumerationUtil__m_hasMoreElements_1__pO = (jp_this, jp_p_enumeration) => {
+and c_EnumerationUtil__m_hasMoreElements_1__pO__xEnumeration = (jp_this, jp_p_enumeration) => {
   let this = ref(jp_this)
   let p_enumeration = ref(jp_p_enumeration)
   let l_enumeration = ref(0.0)
     l_enumeration := p_enumeration.contents
     jm_hasMoreElements_0(l_enumeration.contents)
 }
-and c_EnumerationUtil__m_nextElement_1__pO = (jp_this, jp_p_enumeration) => {
+and c_EnumerationUtil__m_nextElement_1__pO__xEnumeration = (jp_this, jp_p_enumeration) => {
   let this = ref(jp_this)
   let p_enumeration = ref(jp_p_enumeration)
   let l_enumeration = ref(0.0)
     l_enumeration := p_enumeration.contents
     jm_nextElement_0(l_enumeration.contents)
 }
-and c_EnumerationUtil__m_getAsArray_1__pO = (jp_this, jp_p_enumeration) => {
+and c_EnumerationUtil__m_getAsArray_1__pO__xEnumeration = (jp_this, jp_p_enumeration) => {
   let this = ref(jp_this)
   let p_enumeration = ref(jp_p_enumeration)
   let l_enumeration = ref(0.0)
@@ -97,8 +97,8 @@ and c_EnumerationUtil__m_getAsArray_1__pO = (jp_this, jp_p_enumeration) => {
       throw(JReturn(0.0))
     }
     try {
-      while (jm_hasMoreElements_1__hO(this.contents, l_enumeration.contents) != 0.0) {
-          ignore(jm_add_1__hO(l_basicArrayList.contents, jm_nextElement_1__hO(this.contents, l_enumeration.contents)))
+      while (jm_hasMoreElements_1__hO__xEnumeration(this.contents, l_enumeration.contents) != 0.0) {
+          ignore(jm_add_1__hO(l_basicArrayList.contents, jm_nextElement_1__hO__xEnumeration(this.contents, l_enumeration.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

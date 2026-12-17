@@ -77,7 +77,7 @@ and c_OrderItemsEntity__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_OrderItemsEntity__m_insert_2__pSO = (jp_this, jp_p_userName, jp_p_order) => {
+and c_OrderItemsEntity__m_insert_2__pSO__xString_OrderInterface = (jp_this, jp_p_userName, jp_p_order) => {
   let this = ref(jp_this)
   let p_userName = ref(jp_p_userName)
   let p_order = ref(jp_p_order)
@@ -92,7 +92,7 @@ and c_OrderItemsEntity__m_insert_2__pSO = (jp_this, jp_p_userName, jp_p_order) =
   let l_itemsArray = ref(0.0)
   let l_itemsSize = ref(0.0)
   let l_i = ref(0.0)
-  let jfirst_N79454 = ref(0.0)
+  let jfirst_N79556 = ref(0.0)
   let l_item = ref(0.0)
   let l_itemInterface = ref(0.0)
   let l_e = ref(0.0)
@@ -128,11 +128,11 @@ and c_OrderItemsEntity__m_insert_2__pSO = (jp_this, jp_p_userName, jp_p_order) =
           }
           l_itemsSize := jr_alen(l_itemsArray.contents)
           l_i := 0.0
-          jfirst_N79454 := 1.0
-          if !((jfirst_N79454.contents != 0.0)) {
+          jfirst_N79556 := 1.0
+          if !((jfirst_N79556.contents != 0.0)) {
             l_i := ji((l_i.contents +. 1.0))
           }
-          jfirst_N79454 := 0.0
+          jfirst_N79556 := 0.0
           try {
             while !(!((l_i.contents < l_itemsSize.contents))) {
                 l_item := jr_aget(l_itemsArray.contents, l_i.contents)
@@ -319,14 +319,14 @@ and c_OrderItemsEntity__m_insert_2__pSO = (jp_this, jp_p_userName, jp_p_order) =
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                ignore(jm_insert_1__hO(this.contents, l_vector.contents))
+                ignore(jm_insert_1__hO__xBasicArrayList(this.contents, l_vector.contents))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-              if !((jfirst_N79454.contents != 0.0)) {
+              if !((jfirst_N79556.contents != 0.0)) {
                 l_i := ji((l_i.contents +. 1.0))
               }
-              jfirst_N79454 := 0.0
+              jfirst_N79556 := 0.0
             }
           } catch {
           | JBreak => ()
@@ -398,7 +398,7 @@ and c_OrderItemsEntity__m_setStatus_3__pSSS = (jp_this, jp_p_orderId, jp_p_group
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(c_AbSqlBean__m_updateWhere_2__hOO(this.contents, l_whereHashMap.contents, l_updateHashMap.contents))
+          ignore(c_AbSqlBean__m_updateWhere_2__hOO__xHashMap_HashMap(this.contents, l_whereHashMap.contents, l_updateHashMap.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -433,7 +433,7 @@ and c_OrderItemsEntity__m_isEverythingShipped_1__pS = (jp_this, jp_p_orderId) =>
   let l_itemStatusVector = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N82294 = ref(0.0)
+  let jfirst_N82396 = ref(0.0)
   let l_status = ref(0.0)
   let l_e = ref(0.0)
   try {
@@ -446,11 +446,11 @@ and c_OrderItemsEntity__m_isEverythingShipped_1__pS = (jp_this, jp_p_orderId) =>
             throw(JBreak)
           }
           l_index := 0.0
-          jfirst_N82294 := 1.0
-          if !((jfirst_N82294.contents != 0.0)) {
+          jfirst_N82396 := 1.0
+          if !((jfirst_N82396.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N82294 := 0.0
+          jfirst_N82396 := 0.0
           try {
             while !(!((l_index.contents < l_size.contents))) {
                 l_status := jm_get_1__hI(l_itemStatusVector.contents, l_index.contents)
@@ -460,10 +460,10 @@ and c_OrderItemsEntity__m_isEverythingShipped_1__pS = (jp_this, jp_p_orderId) =>
                 if (jm_compareTo_1__hS(l_status.contents, c_OrderHistoryData__sget_SHIPPED()) != 0.0) {
                   throw(JReturn(0.0))
                 }
-              if !((jfirst_N82294.contents != 0.0)) {
+              if !((jfirst_N82396.contents != 0.0)) {
                 l_index := ji((l_index.contents +. 1.0))
               }
-              jfirst_N82294 := 0.0
+              jfirst_N82396 := 0.0
             }
           } catch {
           | JBreak => ()
@@ -510,7 +510,7 @@ and c_OrderItemsEntity__m_getBasketReview_1__pS = (jp_this, jp_p_orderId) => {
   let l_itemsArray = ref(0.0)
   let l_itemsSize = ref(0.0)
   let l_i = ref(0.0)
-  let jfirst_N83165 = ref(0.0)
+  let jfirst_N83267 = ref(0.0)
   let l_itemHashMap = ref(0.0)
   let l_item = ref(0.0)
   let l_e = ref(0.0)
@@ -527,7 +527,7 @@ and c_OrderItemsEntity__m_getBasketReview_1__pS = (jp_this, jp_p_orderId) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_items := c_AbSqlBean__m_getRows_1__hO(this.contents, l_keyValues.contents)
+          l_items := c_AbSqlBean__m_getRows_1__hO__xHashMap(this.contents, l_keyValues.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -546,11 +546,11 @@ and c_OrderItemsEntity__m_getBasketReview_1__pS = (jp_this, jp_p_orderId) => {
             }
             l_itemsSize := jr_alen(l_itemsArray.contents)
             l_i := 0.0
-            jfirst_N83165 := 1.0
-            if !((jfirst_N83165.contents != 0.0)) {
+            jfirst_N83267 := 1.0
+            if !((jfirst_N83267.contents != 0.0)) {
               l_i := ji((l_i.contents +. 1.0))
             }
-            jfirst_N83165 := 0.0
+            jfirst_N83267 := 0.0
             try {
               while !(!((l_i.contents < l_itemsSize.contents))) {
                   l_itemHashMap := jr_aget(l_itemsArray.contents, l_i.contents)
@@ -593,14 +593,14 @@ and c_OrderItemsEntity__m_getBasketReview_1__pS = (jp_this, jp_p_orderId) => {
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
-                  ignore(jm_addItem_1__hO(l_basketReview.contents, l_item.contents))
+                  ignore(jm_addItem_1__hO__xItem(l_basketReview.contents, l_item.contents))
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
-                if !((jfirst_N83165.contents != 0.0)) {
+                if !((jfirst_N83267.contents != 0.0)) {
                   l_i := ji((l_i.contents +. 1.0))
                 }
-                jfirst_N83165 := 0.0
+                jfirst_N83267 := 0.0
               }
             } catch {
             | JBreak => ()
@@ -1032,13 +1032,13 @@ and c_OrderItemsEntity__m_dropTable_0 = (jp_this) => {
   let this = ref(jp_this)
     c_AbSqlBean__m_dropTable_0(this.contents)
 }
-and c_OrderItemsEntity__m_insert_1__pO = (jp_this, jp_p_values) => {
+and c_OrderItemsEntity__m_insert_1__pO__xBasicArrayList = (jp_this, jp_p_values) => {
   let this = ref(jp_this)
   let p_values = ref(jp_p_values)
   let l_values = ref(0.0)
   try {
     l_values := p_values.contents
-    ignore(c_AbSqlBean__m_insert_1__hO(this.contents, l_values.contents))
+    ignore(c_AbSqlBean__m_insert_1__hO__xBasicArrayList(this.contents, l_values.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

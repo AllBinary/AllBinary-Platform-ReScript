@@ -87,7 +87,7 @@ and c_ConcurrentImageLoadingProcessor__m_runTask_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-// jclass ImageCacheRunnable extends BaseImageLoadingProcessor
+// jclass ImageCacheRunnable extends ABRunnable
 // jfield ImageCacheRunnable jouter imageCache
 // jouter ImageCacheRunnable ConcurrentImageLoadingProcessor
 let c_ImageCacheRunnable__sinit = ref(0.0)
@@ -96,7 +96,7 @@ and c_ImageCacheRunnable__clinit = () => {
       0.0
     } else {
       c_ImageCacheRunnable__sinit := 1.0
-      ignore(c_BaseImageLoadingProcessor__clinit())
+      ignore(c_ABRunnable__clinit())
       0.0
     }
 }
@@ -104,30 +104,33 @@ and c_ImageCacheRunnable__initFields = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_ConcurrentImageLoadingProcessor__init_1 = (jp_this, jp_p_imageCache) => {
+and c_ImageCacheRunnable__init_2 = (jp_this, jp_p_jouter, jp_p_imageCache) => {
   let this = ref(jp_this)
+  let p_jouter = ref(jp_p_jouter)
   let p_imageCache = ref(jp_p_imageCache)
   let l_imageCache = ref(0.0)
   try {
+    ignore(c_ImageCacheRunnable__uset_jouter(this.contents, p_jouter.contents))
     l_imageCache := p_imageCache.contents
-    ignore(c_BaseImageLoadingProcessor__init_0(this.contents))
+    ignore(c_ABRunnable__init_0(this.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_ConcurrentImageLoadingProcessor__initFields(this.contents))
-    ignore(c_ConcurrentImageLoadingProcessor__uset_imageCache(this.contents, l_imageCache.contents))
+    ignore(c_ImageCacheRunnable__initFields(this.contents))
+    ignore(c_ImageCacheRunnable__uset_imageCache(this.contents, l_imageCache.contents))
     0.0
   } catch {
   | JReturn(jrv) => jrv
   }
 }
-and c_ConcurrentImageLoadingProcessor__new_1 = (jp_p_imageCache) => {
+and c_ImageCacheRunnable__new_2 = (jp_p_jouter, jp_p_imageCache) => {
+  let p_jouter = ref(jp_p_jouter)
   let p_imageCache = ref(jp_p_imageCache)
   let this = ref(0.0)
   try {
-    ignore(c_ConcurrentImageLoadingProcessor__clinit())
-    this := jnew(jcid_ConcurrentImageLoadingProcessor, jsize_ConcurrentImageLoadingProcessor)
-    ignore(c_ConcurrentImageLoadingProcessor__init_1(this.contents, p_imageCache.contents))
+    ignore(c_ImageCacheRunnable__clinit())
+    this := jnew(jcid_ImageCacheRunnable, jsize_ImageCacheRunnable)
+    ignore(c_ImageCacheRunnable__init_2(this.contents, p_jouter.contents, p_imageCache.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -136,7 +139,7 @@ and c_ConcurrentImageLoadingProcessor__new_1 = (jp_p_imageCache) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ConcurrentImageLoadingProcessor__m_run_0 = (jp_this) => {
+and c_ImageCacheRunnable__m_run_0 = (jp_this) => {
   let this = ref(jp_this)
   let l_logUtil = ref(0.0)
   let l_progressCanvas = ref(0.0)
@@ -150,15 +153,15 @@ and c_ConcurrentImageLoadingProcessor__m_run_0 = (jp_this) => {
     ignore(jm_setRunning_1__hZ(this.contents, 1.0))
     try {
       while !((jexc.contents != 0.0)) {
-          ignore(jm_waitForLoadNow_0(c_ConcurrentImageLoadingProcessor__uget_imageCache(this.contents)))
+          ignore(jm_waitForLoadNow_0(c_ImageCacheRunnable__uget_imageCache(this.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_loadImages_0(c_ConcurrentImageLoadingProcessor__uget_imageCache(this.contents)))
+          ignore(jm_loadImages_0(c_ImageCacheRunnable__uget_imageCache(this.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_loadRemainingAnimations_0(c_ConcurrentImageLoadingProcessor__uget_imageCache(this.contents)))
+          ignore(jm_loadRemainingAnimations_0(c_ImageCacheRunnable__uget_imageCache(this.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

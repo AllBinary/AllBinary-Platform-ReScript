@@ -72,7 +72,7 @@ and c_PickupLayerCircularStaticPool__s_getInstance_0 = () => {
     ignore(c_PickupLayerCircularStaticPool__clinit())
     c_PickupLayerCircularStaticPool__sget_SINGLETON()
 }
-and c_PickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII = (jp_this, jp_p_pickedUpLayerInterfaceFactoryInterface, jp_p_x, jp_p_y, jp_p_z) => {
+and c_PickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII__xPickedUpLayerInterfaceFactoryInterface_int_int_int = (jp_this, jp_p_pickedUpLayerInterfaceFactoryInterface, jp_p_x, jp_p_y, jp_p_z) => {
   let this = ref(jp_this)
   let p_pickedUpLayerInterfaceFactoryInterface = ref(jp_p_pickedUpLayerInterfaceFactoryInterface)
   let p_x = ref(jp_p_x)

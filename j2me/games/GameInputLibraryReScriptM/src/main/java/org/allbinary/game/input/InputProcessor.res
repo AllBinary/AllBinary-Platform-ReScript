@@ -74,7 +74,7 @@ and c_InputProcessor__m_keyPressedByDevice_2__pII = (jp_this, jp_p_keyCode, jp_p
     l_deviceId := p_deviceId.contents
     0.0
 }
-and c_InputProcessor__m_keyReleasedByDevice_3__pOII = (jp_this, jp_p_canvas, jp_p_keyCode, jp_p_deviceId) => {
+and c_InputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int = (jp_this, jp_p_canvas, jp_p_keyCode, jp_p_deviceId) => {
   let this = ref(jp_this)
   let p_canvas = ref(jp_p_canvas)
   let p_keyCode = ref(jp_p_keyCode)

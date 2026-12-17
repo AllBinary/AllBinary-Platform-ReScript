@@ -89,7 +89,7 @@ and c_ImageJ2SERotationUtil__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageJ2SERotationUtil__m_getRotatedImage_2__pOI = (jp_this, jp_p_bufferedImage, jp_p_totalAngle) => {
+and c_ImageJ2SERotationUtil__m_getRotatedImage_2__pOI__xImage_int = (jp_this, jp_p_bufferedImage, jp_p_totalAngle) => {
   let this = ref(jp_this)
   let p_bufferedImage = ref(jp_p_bufferedImage)
   let p_totalAngle = ref(jp_p_totalAngle)
@@ -97,9 +97,9 @@ and c_ImageJ2SERotationUtil__m_getRotatedImage_2__pOI = (jp_this, jp_p_bufferedI
   let l_totalAngle = ref(0.0)
     l_bufferedImage := p_bufferedImage.contents
     l_totalAngle := p_totalAngle.contents
-    jm_getRotatedImageRadians_2__hOD(this.contents, l_bufferedImage.contents, ((c_ImageJ2SERotationUtil__uget_TWO_PIE(this.contents) *. l_totalAngle.contents) /. 360.0))
+    jm_getRotatedImageRadians_2__hOD__xImage_double(this.contents, l_bufferedImage.contents, ((c_ImageJ2SERotationUtil__uget_TWO_PIE(this.contents) *. l_totalAngle.contents) /. 360.0))
 }
-and c_ImageJ2SERotationUtil__m_getRotatedImageRadians_2__pOD = (jp_this, jp_p_bufferedImage, jp_p_radians) => {
+and c_ImageJ2SERotationUtil__m_getRotatedImageRadians_2__pOD__xImage_double = (jp_this, jp_p_bufferedImage, jp_p_radians) => {
   let this = ref(jp_this)
   let p_bufferedImage = ref(jp_p_bufferedImage)
   let p_radians = ref(jp_p_radians)
@@ -118,7 +118,7 @@ and c_ImageJ2SERotationUtil__m_getRotatedImageRadians_2__pOD = (jp_this, jp_p_bu
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageJ2SERotationUtil__m_drawRotatedImageRadians_4__pOOOD = (jp_this, jp_p_bufferedImage, jp_p_newBufferedImage, jp_p_g, jp_p_radians) => {
+and c_ImageJ2SERotationUtil__m_drawRotatedImageRadians_4__pOOOD__xImage_BufferedImage_Graphics2D_double = (jp_this, jp_p_bufferedImage, jp_p_newBufferedImage, jp_p_g, jp_p_radians) => {
   let this = ref(jp_this)
   let p_bufferedImage = ref(jp_p_bufferedImage)
   let p_newBufferedImage = ref(jp_p_newBufferedImage)
@@ -150,7 +150,7 @@ and c_ImageJ2SERotationUtil__m_drawRotatedImageRadians_4__pOOOD = (jp_this, jp_p
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageJ2SERotationUtil__m_rotateImage_3__pOOI = (jp_this, jp_p_bufferedImage, jp_p_newBufferedImage, jp_p_totalAngle) => {
+and c_ImageJ2SERotationUtil__m_rotateImage_3__pOOI__xImage_BufferedImage_int = (jp_this, jp_p_bufferedImage, jp_p_newBufferedImage, jp_p_totalAngle) => {
   let this = ref(jp_this)
   let p_bufferedImage = ref(jp_p_bufferedImage)
   let p_newBufferedImage = ref(jp_p_newBufferedImage)
@@ -175,12 +175,12 @@ and c_ImageJ2SERotationUtil__m_rotateImage_3__pOOI = (jp_this, jp_p_bufferedImag
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    jm_drawRotatedImageRadians_4__hOOOD(this.contents, l_bufferedImage.contents, l_newBufferedImage.contents, l_g.contents, ((c_ImageJ2SERotationUtil__uget_TWO_PIE(this.contents) *. l_totalAngle.contents) /. 360.0))
+    jm_drawRotatedImageRadians_4__hOOOD__xImage_BufferedImage_Graphics2D_double(this.contents, l_bufferedImage.contents, l_newBufferedImage.contents, l_g.contents, ((c_ImageJ2SERotationUtil__uget_TWO_PIE(this.contents) *. l_totalAngle.contents) /. 360.0))
   } catch {
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageJ2SERotationUtil__m_createRotatedImage_3__pOOI = (jp_this, jp_p_bufferedImage, jp_p_newBufferedImage, jp_p_totalAngle) => {
+and c_ImageJ2SERotationUtil__m_createRotatedImage_3__pOOI__xImage_BufferedImage_int = (jp_this, jp_p_bufferedImage, jp_p_newBufferedImage, jp_p_totalAngle) => {
   let this = ref(jp_this)
   let p_bufferedImage = ref(jp_p_bufferedImage)
   let p_newBufferedImage = ref(jp_p_newBufferedImage)
@@ -197,12 +197,12 @@ and c_ImageJ2SERotationUtil__m_createRotatedImage_3__pOOI = (jp_this, jp_p_buffe
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    jm_drawRotatedImageRadians_4__hOOOD(this.contents, l_bufferedImage.contents, l_newBufferedImage.contents, l_g.contents, ((c_ImageJ2SERotationUtil__uget_TWO_PIE(this.contents) *. l_totalAngle.contents) /. 360.0))
+    jm_drawRotatedImageRadians_4__hOOOD__xImage_BufferedImage_Graphics2D_double(this.contents, l_bufferedImage.contents, l_newBufferedImage.contents, l_g.contents, ((c_ImageJ2SERotationUtil__uget_TWO_PIE(this.contents) *. l_totalAngle.contents) /. 360.0))
   } catch {
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageJ2SERotationUtil__m_getRotatedImages_3__pOII = (jp_this, jp_p_bufferedImage, jp_p_numberOfFrames, jp_p_totalAngle) => {
+and c_ImageJ2SERotationUtil__m_getRotatedImages_3__pOII__xImage_int_int = (jp_this, jp_p_bufferedImage, jp_p_numberOfFrames, jp_p_totalAngle) => {
   let this = ref(jp_this)
   let p_bufferedImage = ref(jp_p_bufferedImage)
   let p_numberOfFrames = ref(jp_p_numberOfFrames)
@@ -214,7 +214,7 @@ and c_ImageJ2SERotationUtil__m_getRotatedImages_3__pOII = (jp_this, jp_p_buffere
   let l_arc = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N72905 = ref(0.0)
+  let jfirst_N72932 = ref(0.0)
   let l_radians = ref(0.0)
   try {
     l_bufferedImage := p_bufferedImage.contents
@@ -227,22 +227,22 @@ and c_ImageJ2SERotationUtil__m_getRotatedImages_3__pOII = (jp_this, jp_p_buffere
     l_arc := (((c_ImageJ2SERotationUtil__uget_TWO_PIE(this.contents)) *. l_totalAngle.contents) /. 360.0)
     l_size := jr_alen(l_bufferedImageArray.contents)
     l_index := 0.0
-    jfirst_N72905 := 1.0
-    if !((jfirst_N72905.contents != 0.0)) {
+    jfirst_N72932 := 1.0
+    if !((jfirst_N72932.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N72905 := 0.0
+    jfirst_N72932 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_radians := (((l_arc.contents /. l_size.contents)) *. l_index.contents)
-          ignore(jr_aset(l_bufferedImageArray.contents, l_index.contents, jm_getRotatedImageRadians_2__hOD(this.contents, l_bufferedImage.contents, l_radians.contents)))
+          ignore(jr_aset(l_bufferedImageArray.contents, l_index.contents, jm_getRotatedImageRadians_2__hOD__xImage_double(this.contents, l_bufferedImage.contents, l_radians.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N72905.contents != 0.0)) {
+        if !((jfirst_N72932.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N72905 := 0.0
+        jfirst_N72932 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -255,7 +255,7 @@ and c_ImageJ2SERotationUtil__m_getRotatedImages_3__pOII = (jp_this, jp_p_buffere
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageJ2SERotationUtil__m_createSpriteImage_1__pA = (jp_this, jp_p_bufferedImageArray) => {
+and c_ImageJ2SERotationUtil__m_createSpriteImage_1__pA__xBufferedImageA = (jp_this, jp_p_bufferedImageArray) => {
   let this = ref(jp_this)
   let p_bufferedImageArray = ref(jp_p_bufferedImageArray)
   let l_bufferedImageArray = ref(0.0)
@@ -269,7 +269,7 @@ and c_ImageJ2SERotationUtil__m_createSpriteImage_1__pA = (jp_this, jp_p_buffered
   let l_rowIndex = ref(0.0)
   let l_nextBufferedImage = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N73792 = ref(0.0)
+  let jfirst_N73819 = ref(0.0)
   try {
     l_bufferedImageArray := p_bufferedImageArray.contents
     l_columns := 9.0
@@ -298,11 +298,11 @@ and c_ImageJ2SERotationUtil__m_createSpriteImage_1__pA = (jp_this, jp_p_buffered
     l_rowIndex := 0.0
     l_nextBufferedImage := 0.0
     l_index := 0.0
-    jfirst_N73792 := 1.0
-    if !((jfirst_N73792.contents != 0.0)) {
+    jfirst_N73819 := 1.0
+    if !((jfirst_N73819.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N73792 := 0.0
+    jfirst_N73819 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           if ((jidiv(l_index.contents, 9.0) != 0.0) && (jirem(l_index.contents, 9.0) == 0.0)) {
@@ -318,10 +318,10 @@ and c_ImageJ2SERotationUtil__m_createSpriteImage_1__pA = (jp_this, jp_p_buffered
             throw(JBreak)
           }
           l_columnIndex := ji((l_columnIndex.contents +. 1.0))
-        if !((jfirst_N73792.contents != 0.0)) {
+        if !((jfirst_N73819.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N73792 := 0.0
+        jfirst_N73819 := 0.0
       }
     } catch {
     | JBreak => ()

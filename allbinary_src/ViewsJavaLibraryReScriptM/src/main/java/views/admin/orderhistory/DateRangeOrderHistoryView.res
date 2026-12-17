@@ -176,7 +176,7 @@ and c_DateRangeOrderHistoryView__m_getFormData_0 = (jp_this) => {
 and c_DateRangeOrderHistoryView__m_addDomNodeInterfaces_0 = (jp_this) => {
   let this = ref(jp_this)
   try {
-    ignore(jm_addDomNodeInterface_1__hO(this.contents, this.contents))
+    ignore(jm_addDomNodeInterface_1__hO__xDomNodeInterface(this.contents, this.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -221,7 +221,7 @@ and c_DateRangeOrderHistoryView__m_view_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_DateRangeOrderHistoryView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_DateRangeOrderHistoryView__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -230,12 +230,12 @@ and c_DateRangeOrderHistoryView__m_toXmlNode_1__pO = (jp_this, jp_p_document) =>
   let l_orderHistoryVector = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N77399 = ref(0.0)
+  let jfirst_N78527 = ref(0.0)
   let l_orderHistory = ref(0.0)
-  let jfirst_N77901 = ref(0.0)
-  let jfirst_N78399 = ref(0.0)
-  let jfirst_N78897 = ref(0.0)
-  let jfirst_N79395 = ref(0.0)
+  let jfirst_N79029 = ref(0.0)
+  let jfirst_N79527 = ref(0.0)
+  let jfirst_N80025 = ref(0.0)
+  let jfirst_N80523 = ref(0.0)
   let l_e = ref(0.0)
   try {
     l_document := p_document.contents
@@ -291,25 +291,25 @@ and c_DateRangeOrderHistoryView__m_toXmlNode_1__pO = (jp_this, jp_p_document) =>
               throw(JBreak)
             }
             l_index := 0.0
-            jfirst_N77399 := 1.0
-            if !((jfirst_N77399.contents != 0.0)) {
+            jfirst_N78527 := 1.0
+            if !((jfirst_N78527.contents != 0.0)) {
               l_index := ji((l_index.contents +. 1.0))
             }
-            jfirst_N77399 := 0.0
+            jfirst_N78527 := 0.0
             try {
               while !(!((l_index.contents < l_size.contents))) {
                   l_orderHistory := jm_get_1__hI(l_orderHistoryVector.contents, l_index.contents)
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
-                  ignore(jm_appendChild_1__hU(l_node.contents, jm_toXmlNode_1__hO(l_orderHistory.contents, l_document.contents)))
+                  ignore(jm_appendChild_1__hU(l_node.contents, jm_toXmlNode_1__hO__xDocument(l_orderHistory.contents, l_document.contents)))
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
-                if !((jfirst_N77399.contents != 0.0)) {
+                if !((jfirst_N78527.contents != 0.0)) {
                   l_index := ji((l_index.contents +. 1.0))
                 }
-                jfirst_N77399 := 0.0
+                jfirst_N78527 := 0.0
               }
             } catch {
             | JBreak => ()
@@ -334,25 +334,25 @@ and c_DateRangeOrderHistoryView__m_toXmlNode_1__pO = (jp_this, jp_p_document) =>
               throw(JBreak)
             }
             l_index := 0.0
-            jfirst_N77901 := 1.0
-            if !((jfirst_N77901.contents != 0.0)) {
+            jfirst_N79029 := 1.0
+            if !((jfirst_N79029.contents != 0.0)) {
               l_index := ji((l_index.contents +. 1.0))
             }
-            jfirst_N77901 := 0.0
+            jfirst_N79029 := 0.0
             try {
               while !(!((l_index.contents < l_size.contents))) {
                   l_orderHistory := jm_get_1__hI(l_orderHistoryVector.contents, l_index.contents)
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
-                  ignore(jm_appendChild_1__hU(l_node.contents, jm_toXmlNode_1__hO(l_orderHistory.contents, l_document.contents)))
+                  ignore(jm_appendChild_1__hU(l_node.contents, jm_toXmlNode_1__hO__xDocument(l_orderHistory.contents, l_document.contents)))
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
-                if !((jfirst_N77901.contents != 0.0)) {
+                if !((jfirst_N79029.contents != 0.0)) {
                   l_index := ji((l_index.contents +. 1.0))
                 }
-                jfirst_N77901 := 0.0
+                jfirst_N79029 := 0.0
               }
             } catch {
             | JBreak => ()
@@ -377,25 +377,25 @@ and c_DateRangeOrderHistoryView__m_toXmlNode_1__pO = (jp_this, jp_p_document) =>
               throw(JBreak)
             }
             l_index := 0.0
-            jfirst_N78399 := 1.0
-            if !((jfirst_N78399.contents != 0.0)) {
+            jfirst_N79527 := 1.0
+            if !((jfirst_N79527.contents != 0.0)) {
               l_index := ji((l_index.contents +. 1.0))
             }
-            jfirst_N78399 := 0.0
+            jfirst_N79527 := 0.0
             try {
               while !(!((l_index.contents < l_size.contents))) {
                   l_orderHistory := jm_get_1__hI(l_orderHistoryVector.contents, l_index.contents)
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
-                  ignore(jm_appendChild_1__hU(l_node.contents, jm_toXmlNode_1__hO(l_orderHistory.contents, l_document.contents)))
+                  ignore(jm_appendChild_1__hU(l_node.contents, jm_toXmlNode_1__hO__xDocument(l_orderHistory.contents, l_document.contents)))
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
-                if !((jfirst_N78399.contents != 0.0)) {
+                if !((jfirst_N79527.contents != 0.0)) {
                   l_index := ji((l_index.contents +. 1.0))
                 }
-                jfirst_N78399 := 0.0
+                jfirst_N79527 := 0.0
               }
             } catch {
             | JBreak => ()
@@ -420,25 +420,25 @@ and c_DateRangeOrderHistoryView__m_toXmlNode_1__pO = (jp_this, jp_p_document) =>
               throw(JBreak)
             }
             l_index := 0.0
-            jfirst_N78897 := 1.0
-            if !((jfirst_N78897.contents != 0.0)) {
+            jfirst_N80025 := 1.0
+            if !((jfirst_N80025.contents != 0.0)) {
               l_index := ji((l_index.contents +. 1.0))
             }
-            jfirst_N78897 := 0.0
+            jfirst_N80025 := 0.0
             try {
               while !(!((l_index.contents < l_size.contents))) {
                   l_orderHistory := jm_get_1__hI(l_orderHistoryVector.contents, l_index.contents)
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
-                  ignore(jm_appendChild_1__hU(l_node.contents, jm_toXmlNode_1__hO(l_orderHistory.contents, l_document.contents)))
+                  ignore(jm_appendChild_1__hU(l_node.contents, jm_toXmlNode_1__hO__xDocument(l_orderHistory.contents, l_document.contents)))
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
-                if !((jfirst_N78897.contents != 0.0)) {
+                if !((jfirst_N80025.contents != 0.0)) {
                   l_index := ji((l_index.contents +. 1.0))
                 }
-                jfirst_N78897 := 0.0
+                jfirst_N80025 := 0.0
               }
             } catch {
             | JBreak => ()
@@ -463,25 +463,25 @@ and c_DateRangeOrderHistoryView__m_toXmlNode_1__pO = (jp_this, jp_p_document) =>
               throw(JBreak)
             }
             l_index := 0.0
-            jfirst_N79395 := 1.0
-            if !((jfirst_N79395.contents != 0.0)) {
+            jfirst_N80523 := 1.0
+            if !((jfirst_N80523.contents != 0.0)) {
               l_index := ji((l_index.contents +. 1.0))
             }
-            jfirst_N79395 := 0.0
+            jfirst_N80523 := 0.0
             try {
               while !(!((l_index.contents < l_size.contents))) {
                   l_orderHistory := jm_get_1__hI(l_orderHistoryVector.contents, l_index.contents)
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
-                  ignore(jm_appendChild_1__hU(l_node.contents, jm_toXmlNode_1__hO(l_orderHistory.contents, l_document.contents)))
+                  ignore(jm_appendChild_1__hU(l_node.contents, jm_toXmlNode_1__hO__xDocument(l_orderHistory.contents, l_document.contents)))
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
-                if !((jfirst_N79395.contents != 0.0)) {
+                if !((jfirst_N80523.contents != 0.0)) {
                   l_index := ji((l_index.contents +. 1.0))
                 }
-                jfirst_N79395 := 0.0
+                jfirst_N80523 := 0.0
               }
             } catch {
             | JBreak => ()
@@ -490,23 +490,23 @@ and c_DateRangeOrderHistoryView__m_toXmlNode_1__pO = (jp_this, jp_p_document) =>
               throw(JBreak)
             }
           }
-          ignore(jm_appendChild_1__hU(l_node.contents, c_ModDomHelper__s_createNameValueNodes_3__hOSS(l_document.contents, c_OrderHistoryData__sget_PREPROCESSINGNAME(), c_OrderHistoryData__sget_PREPROCESSING())))
+          ignore(jm_appendChild_1__hU(l_node.contents, c_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document.contents, c_OrderHistoryData__sget_PREPROCESSINGNAME(), c_OrderHistoryData__sget_PREPROCESSING())))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_appendChild_1__hU(l_node.contents, c_ModDomHelper__s_createNameValueNodes_3__hOSS(l_document.contents, c_OrderHistoryData__sget_PROCESSINGNAME(), c_OrderHistoryData__sget_PROCESSING())))
+          ignore(jm_appendChild_1__hU(l_node.contents, c_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document.contents, c_OrderHistoryData__sget_PROCESSINGNAME(), c_OrderHistoryData__sget_PROCESSING())))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_appendChild_1__hU(l_node.contents, c_ModDomHelper__s_createNameValueNodes_3__hOSS(l_document.contents, c_OrderHistoryData__sget_CANCELLEDNAME(), c_OrderHistoryData__sget_CANCELLED())))
+          ignore(jm_appendChild_1__hU(l_node.contents, c_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document.contents, c_OrderHistoryData__sget_CANCELLEDNAME(), c_OrderHistoryData__sget_CANCELLED())))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_appendChild_1__hU(l_node.contents, c_ModDomHelper__s_createNameValueNodes_3__hOSS(l_document.contents, c_OrderHistoryData__sget_PARTIALLYSHIPPEDNAME(), c_OrderHistoryData__sget_PARTIALLYSHIPPED())))
+          ignore(jm_appendChild_1__hU(l_node.contents, c_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document.contents, c_OrderHistoryData__sget_PARTIALLYSHIPPEDNAME(), c_OrderHistoryData__sget_PARTIALLYSHIPPED())))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_appendChild_1__hU(l_node.contents, c_ModDomHelper__s_createNameValueNodes_3__hOSS(l_document.contents, c_OrderHistoryData__sget_SHIPPEDNAME(), c_OrderHistoryData__sget_SHIPPED())))
+          ignore(jm_appendChild_1__hU(l_node.contents, c_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document.contents, c_OrderHistoryData__sget_SHIPPEDNAME(), c_OrderHistoryData__sget_SHIPPED())))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -623,7 +623,7 @@ and c_DateRangeOrderHistoryView__m_isValid_0 = (jp_this) => {
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
-              ignore(jm_setCalendar_5__hOSSSS(c_TimeUtil__s_getInstance_0(), l_calendar.contents, c_DateRangeOrderHistoryView__uget_fromYear(this.contents), c_DateRangeOrderHistoryView__uget_fromMonth(this.contents), c_DateRangeOrderHistoryView__uget_fromDay(this.contents), c_DateRangeOrderHistoryView__uget_fromHour(this.contents)))
+              ignore(jm_setCalendar_5__hOSSSS__xCalendar_String_String_String_String(c_TimeUtil__s_getInstance_0(), l_calendar.contents, c_DateRangeOrderHistoryView__uget_fromYear(this.contents), c_DateRangeOrderHistoryView__uget_fromMonth(this.contents), c_DateRangeOrderHistoryView__uget_fromDay(this.contents), c_DateRangeOrderHistoryView__uget_fromHour(this.contents)))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
@@ -631,7 +631,7 @@ and c_DateRangeOrderHistoryView__m_isValid_0 = (jp_this) => {
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
-              ignore(jm_setCalendar_5__hOSSSS(c_TimeUtil__s_getInstance_0(), l_calendar.contents, c_DateRangeOrderHistoryView__uget_toYear(this.contents), c_DateRangeOrderHistoryView__uget_toMonth(this.contents), c_DateRangeOrderHistoryView__uget_toDay(this.contents), c_DateRangeOrderHistoryView__uget_toHour(this.contents)))
+              ignore(jm_setCalendar_5__hOSSSS__xCalendar_String_String_String_String(c_TimeUtil__s_getInstance_0(), l_calendar.contents, c_DateRangeOrderHistoryView__uget_toYear(this.contents), c_DateRangeOrderHistoryView__uget_toMonth(this.contents), c_DateRangeOrderHistoryView__uget_toDay(this.contents), c_DateRangeOrderHistoryView__uget_toHour(this.contents)))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
@@ -707,7 +707,7 @@ and c_DateRangeOrderHistoryView__m_toValidationInfoDoc_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_DateRangeOrderHistoryView__m_toValidationInfoNode_1__pO = (jp_this, jp_p_document) => {
+and c_DateRangeOrderHistoryView__m_toValidationInfoNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)

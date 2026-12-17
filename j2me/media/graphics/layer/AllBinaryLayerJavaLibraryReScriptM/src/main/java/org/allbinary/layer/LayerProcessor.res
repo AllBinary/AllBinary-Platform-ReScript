@@ -70,7 +70,7 @@ and c_LayerProcessor__new_1 = (jp_p_layerManager) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_LayerProcessor__m_processAt_3__pOOI = (jp_this, jp_p_allBinaryLayerManager, jp_p_layerInterface, jp_p_index) => {
+and c_LayerProcessor__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int = (jp_this, jp_p_allBinaryLayerManager, jp_p_layerInterface, jp_p_index) => {
   let this = ref(jp_this)
   let p_allBinaryLayerManager = ref(jp_p_allBinaryLayerManager)
   let p_layerInterface = ref(jp_p_layerInterface)
@@ -91,7 +91,7 @@ and c_LayerProcessor__m_processAt_3__pOOI = (jp_this, jp_p_allBinaryLayerManager
   | JReturn(jrv) => jrv
   }
 }
-and c_LayerProcessor__m_isProcessorLayer_1__pO = (jp_this, jp_p_layerInterface) => {
+and c_LayerProcessor__m_isProcessorLayer_1__pO__xAllBinaryLayer = (jp_this, jp_p_layerInterface) => {
   let this = ref(jp_this)
   let p_layerInterface = ref(jp_p_layerInterface)
   let l_layerInterface = ref(0.0)
@@ -110,14 +110,14 @@ and c_LayerProcessor__m_getLayerManager_0 = (jp_this) => {
   let this = ref(jp_this)
     c_LayerProcessor__uget_layerManager(this.contents)
 }
-and c_LayerProcessor__m_process_1__pO = (jp_this, jp_p_allBinaryLayerManager) => {
+and c_LayerProcessor__m_process_1__pO__xAllBinaryLayerManager = (jp_this, jp_p_allBinaryLayerManager) => {
   let this = ref(jp_this)
   let p_allBinaryLayerManager = ref(jp_p_allBinaryLayerManager)
   let l_allBinaryLayerManager = ref(0.0)
   let l_layerManager = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N69925 = ref(0.0)
+  let jfirst_N69940 = ref(0.0)
   try {
     l_allBinaryLayerManager := p_allBinaryLayerManager.contents
     l_layerManager := jm_getLayerManager_0(this.contents)
@@ -129,21 +129,21 @@ and c_LayerProcessor__m_process_1__pO = (jp_this, jp_p_allBinaryLayerManager) =>
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N69925 := 1.0
-    if !((jfirst_N69925.contents != 0.0)) {
+    jfirst_N69940 := 1.0
+    if !((jfirst_N69940.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N69925 := 0.0
+    jfirst_N69940 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
-          ignore(jm_processAt_3__hOOI(this.contents, l_allBinaryLayerManager.contents, jm_getLayerAt_1__hI(l_layerManager.contents, l_index.contents), l_index.contents))
+          ignore(jm_processAt_3__hOOI__xAllBinaryLayerManager_AllBinaryLayer_int(this.contents, l_allBinaryLayerManager.contents, jm_getLayerAt_1__hI(l_layerManager.contents, l_index.contents), l_index.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N69925.contents != 0.0)) {
+        if !((jfirst_N69940.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N69925 := 0.0
+        jfirst_N69940 := 0.0
       }
     } catch {
     | JBreak => ()

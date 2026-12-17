@@ -88,7 +88,7 @@ and c_BasicCryptUtil__s_getInstance_0 = () => {
     ignore(c_BasicCryptUtil__clinit())
     c_BasicCryptUtil__sget_instance()
 }
-and c_BasicCryptUtil__m_getDecryptedInputStream_2__pOO = (jp_this, jp_p_inputStream, jp_p_cryptInterface) => {
+and c_BasicCryptUtil__m_getDecryptedInputStream_2__pOO__xInputStream_CryptInterface = (jp_this, jp_p_inputStream, jp_p_cryptInterface) => {
   let this = ref(jp_this)
   let p_inputStream = ref(jp_p_inputStream)
   let p_cryptInterface = ref(jp_p_cryptInterface)

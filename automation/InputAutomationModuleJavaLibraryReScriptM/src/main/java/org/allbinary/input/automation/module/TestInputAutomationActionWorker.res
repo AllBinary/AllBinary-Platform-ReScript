@@ -105,7 +105,7 @@ and c_TestInputAutomationActionWorker__m_process_0 = (jp_this) => {
   let l_inputTypeNameArray = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N71549 = ref(0.0)
+  let jfirst_N71592 = ref(0.0)
   let l_inputTypeNameString = ref(0.0)
   let l_robot = ref(0.0)
   try {
@@ -127,11 +127,11 @@ and c_TestInputAutomationActionWorker__m_process_0 = (jp_this) => {
     }
     l_size := jr_alen(l_inputTypeNameArray.contents)
     l_index := 0.0
-    jfirst_N71549 := 1.0
-    if !((jfirst_N71549.contents != 0.0)) {
+    jfirst_N71592 := 1.0
+    if !((jfirst_N71592.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N71549 := 0.0
+    jfirst_N71592 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_inputTypeNameString := jr_aget(l_inputTypeNameArray.contents, l_index.contents)
@@ -148,10 +148,10 @@ and c_TestInputAutomationActionWorker__m_process_0 = (jp_this) => {
               throw(JBreak)
             }
           }
-        if !((jfirst_N71549.contents != 0.0)) {
+        if !((jfirst_N71592.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N71549 := 0.0
+        jfirst_N71592 := 0.0
       }
     } catch {
     | JBreak => ()

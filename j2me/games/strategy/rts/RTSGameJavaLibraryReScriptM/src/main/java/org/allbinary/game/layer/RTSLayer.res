@@ -312,7 +312,7 @@ and c_RTSLayer__new_16 = (jp_p_remoteInfo, jp_p_groupInterface, jp_p_rootName, j
   | JReturn(jrv) => jrv
   }
 }
-and c_RTSLayer__m_setAllBinaryGameLayerManager_1__pO = (jp_this, jp_p_allBinaryGameLayerManager) => {
+and c_RTSLayer__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager = (jp_this, jp_p_allBinaryGameLayerManager) => {
   let this = ref(jp_this)
   let p_allBinaryGameLayerManager = ref(jp_p_allBinaryGameLayerManager)
   let l_allBinaryGameLayerManager = ref(0.0)
@@ -322,7 +322,7 @@ and c_RTSLayer__m_setAllBinaryGameLayerManager_1__pO = (jp_this, jp_p_allBinaryG
   let l_viewPosition2 = ref(0.0)
   try {
     l_allBinaryGameLayerManager := p_allBinaryGameLayerManager.contents
-    ignore(c_MultiPlayerGameLayer__m_setAllBinaryGameLayerManager_1__hO(this.contents, l_allBinaryGameLayerManager.contents))
+    ignore(c_MultiPlayerGameLayer__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this.contents, l_allBinaryGameLayerManager.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -339,11 +339,11 @@ and c_RTSLayer__m_setAllBinaryGameLayerManager_1__pO = (jp_this, jp_p_allBinaryG
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setTiledLayer_1__hO(l_viewPosition2.contents, l_tiledLayer.contents))
+    ignore(jm_setTiledLayer_1__hO__xAllBinaryTiledLayer(l_viewPosition2.contents, l_tiledLayer.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_updateWaypointBehavior_1__hO(this.contents, l_geographicMapInterface.contents))
+    ignore(jm_updateWaypointBehavior_1__hO__xBasicGeographicMap(this.contents, l_geographicMapInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -352,13 +352,13 @@ and c_RTSLayer__m_setAllBinaryGameLayerManager_1__pO = (jp_this, jp_p_allBinaryG
   | JReturn(jrv) => jrv
   }
 }
-and c_RTSLayer__m_updateWaypointBehavior_1__pO = (jp_this, jp_p_geographicMapInterface) => {
+and c_RTSLayer__m_updateWaypointBehavior_1__pO__xBasicGeographicMap = (jp_this, jp_p_geographicMapInterface) => {
   let this = ref(jp_this)
   let p_geographicMapInterface = ref(jp_p_geographicMapInterface)
   let l_geographicMapInterface = ref(0.0)
   try {
     l_geographicMapInterface := p_geographicMapInterface.contents
-    ignore(jm_update_1__hO(c_RTSLayer__uget_geographicMapCellPositionAreaBase(this.contents), l_geographicMapInterface.contents))
+    ignore(jm_update_1__hO__xBasicGeographicMap(c_RTSLayer__uget_geographicMapCellPositionAreaBase(this.contents), l_geographicMapInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -367,13 +367,13 @@ and c_RTSLayer__m_updateWaypointBehavior_1__pO = (jp_this, jp_p_geographicMapInt
   | JReturn(jrv) => jrv
   }
 }
-and c_RTSLayer__m_construct_1__pO = (jp_this, jp_p_rtsPlayerLayerInterface) => {
+and c_RTSLayer__m_construct_1__pO__xRTSPlayerLayerInterface = (jp_this, jp_p_rtsPlayerLayerInterface) => {
   let this = ref(jp_this)
   let p_rtsPlayerLayerInterface = ref(jp_p_rtsPlayerLayerInterface)
   let l_rtsPlayerLayerInterface = ref(0.0)
   try {
     l_rtsPlayerLayerInterface := p_rtsPlayerLayerInterface.contents
-    ignore(jm_addListener_1__hO(c_ViewPositionEventHandler__s_getInstance_0(), this.contents))
+    ignore(jm_addListener_1__hO__xAllBinaryLayer(c_ViewPositionEventHandler__s_getInstance_0(), this.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -449,7 +449,7 @@ and c_RTSLayer__m_initInputProcessors_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_RTSLayer__m_processBuiltTick_1__pO = (jp_this, jp_p_allBinaryLayerManager) => {
+and c_RTSLayer__m_processBuiltTick_1__pO__xAllBinaryLayerManager = (jp_this, jp_p_allBinaryLayerManager) => {
   let this = ref(jp_this)
   let p_allBinaryLayerManager = ref(jp_p_allBinaryLayerManager)
   let l_allBinaryLayerManager = ref(0.0)
@@ -457,7 +457,7 @@ and c_RTSLayer__m_processBuiltTick_1__pO = (jp_this, jp_p_allBinaryLayerManager)
     ignore(c_RTSLayer__uset_animationInterface(this.contents, c_RTSLayer__uget_indexedButShouldBeRotationAnimationInterface(this.contents)))
     0.0
 }
-and c_RTSLayer__m_processTick_1__pO = (jp_this, jp_p_allBinaryLayerManager) => {
+and c_RTSLayer__m_processTick_1__pO__xAllBinaryLayerManager = (jp_this, jp_p_allBinaryLayerManager) => {
   let this = ref(jp_this)
   let p_allBinaryLayerManager = ref(jp_p_allBinaryLayerManager)
   let l_allBinaryLayerManager = ref(0.0)
@@ -467,7 +467,7 @@ and c_RTSLayer__m_processTick_1__pO = (jp_this, jp_p_allBinaryLayerManager) => {
     try {
       while true {
           if (jm_isCompleted_0(this.contents) != 0.0) {
-            ignore(jm_processBuiltTick_1__hO(this.contents, l_allBinaryLayerManager.contents))
+            ignore(jm_processBuiltTick_1__hO__xAllBinaryLayerManager(this.contents, l_allBinaryLayerManager.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -498,7 +498,7 @@ and c_RTSLayer__m_processTick_1__pO = (jp_this, jp_p_allBinaryLayerManager) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_RTSLayer__m_processInput_1__pO = (jp_this, jp_p_layerManager) => {
+and c_RTSLayer__m_processInput_1__pO__xAllBinaryLayerManager = (jp_this, jp_p_layerManager) => {
   let this = ref(jp_this)
   let p_layerManager = ref(jp_p_layerManager)
   let l_layerManager = ref(0.0)
@@ -509,21 +509,21 @@ and c_RTSLayer__m_reload_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_RTSLayer__m_onMovement_1__pO = (jp_this, jp_p_trackingEvent) => {
+and c_RTSLayer__m_onMovement_1__pO__xTrackingEvent = (jp_this, jp_p_trackingEvent) => {
   let this = ref(jp_this)
   let p_trackingEvent = ref(jp_p_trackingEvent)
   let l_trackingEvent = ref(0.0)
     l_trackingEvent := p_trackingEvent.contents
     0.0
 }
-and c_RTSLayer__m_onMovementFound_1__pO = (jp_this, jp_p_trackingEvent) => {
+and c_RTSLayer__m_onMovementFound_1__pO__xTrackingEvent = (jp_this, jp_p_trackingEvent) => {
   let this = ref(jp_this)
   let p_trackingEvent = ref(jp_p_trackingEvent)
   let l_trackingEvent = ref(0.0)
     l_trackingEvent := p_trackingEvent.contents
     0.0
 }
-and c_RTSLayer__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_RTSLayer__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -532,7 +532,7 @@ and c_RTSLayer__m_paint_1__pO = (jp_this, jp_p_graphics) => {
   let l_viewY = ref(0.0)
   try {
     l_graphics := p_graphics.contents
-    ignore(c_MultiPlayerGameLayer__m_paintFirst_1__hO(this.contents, l_graphics.contents))
+    ignore(c_MultiPlayerGameLayer__m_paintFirst_1__hO__xGraphics(this.contents, l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -548,7 +548,7 @@ and c_RTSLayer__m_paint_1__pO = (jp_this, jp_p_graphics) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_paintXY_3__hOII(jm_getAnimationInterface_0(this.contents), l_graphics.contents, l_viewX.contents, l_viewY.contents))
+    ignore(jm_paintXY_3__hOII__xGraphics_int_int(jm_getAnimationInterface_0(this.contents), l_graphics.contents, l_viewX.contents, l_viewY.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -676,7 +676,7 @@ and c_RTSLayer__m_getAnimationInterface_0 = (jp_this) => {
   let this = ref(jp_this)
     c_RTSLayer__uget_animationInterface(this.contents)
 }
-and c_RTSLayer__m_setAnimationInterface_1__pO = (jp_this, jp_p_animationInterface) => {
+and c_RTSLayer__m_setAnimationInterface_1__pO__xAnimation = (jp_this, jp_p_animationInterface) => {
   let this = ref(jp_this)
   let p_animationInterface = ref(jp_p_animationInterface)
   let l_animationInterface = ref(0.0)
@@ -684,7 +684,7 @@ and c_RTSLayer__m_setAnimationInterface_1__pO = (jp_this, jp_p_animationInterfac
     ignore(c_RTSLayer__uset_animationInterface(this.contents, l_animationInterface.contents))
     0.0
 }
-and c_RTSLayer__m_setTarget_1__pO = (jp_this, jp_p_targetGameLayer) => {
+and c_RTSLayer__m_setTarget_1__pO__xPathFindingLayerInterface = (jp_this, jp_p_targetGameLayer) => {
   let this = ref(jp_this)
   let p_targetGameLayer = ref(jp_p_targetGameLayer)
   let l_targetGameLayer = ref(0.0)
@@ -692,7 +692,7 @@ and c_RTSLayer__m_setTarget_1__pO = (jp_this, jp_p_targetGameLayer) => {
   let l_waypointBehaviorBase = ref(0.0)
   try {
     l_targetGameLayer := p_targetGameLayer.contents
-    l_anotherTargetDistance := jm_getDistance_2__hOO(c_RTSLayer__uget_layerDistanceUtil(this.contents), this.contents, l_targetGameLayer.contents)
+    l_anotherTargetDistance := jm_getDistance_2__hOO__xAllBinaryLayer_AllBinaryLayer(c_RTSLayer__uget_layerDistanceUtil(this.contents), this.contents, l_targetGameLayer.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -700,7 +700,7 @@ and c_RTSLayer__m_setTarget_1__pO = (jp_this, jp_p_targetGameLayer) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setTargetWithDistance_2__hOI(l_waypointBehaviorBase.contents, l_targetGameLayer.contents, l_anotherTargetDistance.contents))
+    ignore(jm_setTargetWithDistance_2__hOI__xPathFindingLayerInterface_int(l_waypointBehaviorBase.contents, l_targetGameLayer.contents, l_anotherTargetDistance.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -749,7 +749,7 @@ and c_RTSLayer__m_getHealthInterface_0 = (jp_this) => {
   let this = ref(jp_this)
     c_RTSLayer__uget_healthInterface(this.contents)
 }
-and c_RTSLayer__m_setHealthInterface_1__pO = (jp_this, jp_p_healthInterface) => {
+and c_RTSLayer__m_setHealthInterface_1__pO__xHealth = (jp_this, jp_p_healthInterface) => {
   let this = ref(jp_this)
   let p_healthInterface = ref(jp_p_healthInterface)
   let l_healthInterface = ref(0.0)
@@ -799,7 +799,7 @@ and c_RTSLayer__m_shouldHandleStartSameAsEnd_0 = (jp_this) => {
   let this = ref(jp_this)
     1.0
 }
-and c_RTSLayer__m_handleCost_1__pO = (jp_this, jp_p_ownerLayer) => {
+and c_RTSLayer__m_handleCost_1__pO__xPathFindingLayerInterface = (jp_this, jp_p_ownerLayer) => {
   let this = ref(jp_this)
   let p_ownerLayer = ref(jp_p_ownerLayer)
   let l_ownerLayer = ref(0.0)
@@ -866,7 +866,7 @@ and c_RTSLayer__m_isShowMoreCaptionStates_0 = (jp_this) => {
   let this = ref(jp_this)
     c_RTSLayer__uget_showMoreCaptionStates(this.contents)
 }
-and c_RTSLayer__m_init_2__pOO = (jp_this, jp_p_geographicMapCellHistory, jp_p_geographicMapCellPositionBasicArrayList) => {
+and c_RTSLayer__m_init_2__pOO__xGeographicMapCellHistory_BasicArrayList = (jp_this, jp_p_geographicMapCellHistory, jp_p_geographicMapCellPositionBasicArrayList) => {
   let this = ref(jp_this)
   let p_geographicMapCellHistory = ref(jp_p_geographicMapCellHistory)
   let p_geographicMapCellPositionBasicArrayList = ref(jp_p_geographicMapCellPositionBasicArrayList)
@@ -900,7 +900,7 @@ and c_RTSLayer__m_getTopLeftGeographicMapCellPosition_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_RTSLayer__m_getMoveOutOfBuildAreaPath_1__pO = (jp_this, jp_p_geographicMapCellPosition) => {
+and c_RTSLayer__m_getMoveOutOfBuildAreaPath_1__pO__xGeographicMapCellPosition = (jp_this, jp_p_geographicMapCellPosition) => {
   let this = ref(jp_this)
   let p_geographicMapCellPosition = ref(jp_p_geographicMapCellPosition)
   let l_geographicMapCellPosition = ref(0.0)
@@ -915,14 +915,14 @@ and c_RTSLayer__m_getMoveOutOfBuildAreaPath_1__pO = (jp_this, jp_p_geographicMap
   | JReturn(jrv) => jrv
   }
 }
-and c_RTSLayer__m_setClosestGeographicMapCellHistory_1__pO = (jp_this, jp_p_pathsList) => {
+and c_RTSLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList = (jp_this, jp_p_pathsList) => {
   let this = ref(jp_this)
   let p_pathsList = ref(jp_p_pathsList)
   let l_pathsList = ref(0.0)
     l_pathsList := p_pathsList.contents
     0.0
 }
-and c_RTSLayer__m_teleportTo_1__pO = (jp_this, jp_p_geographicMapCellPosition) => {
+and c_RTSLayer__m_teleportTo_1__pO__xGeographicMapCellPosition = (jp_this, jp_p_geographicMapCellPosition) => {
   let this = ref(jp_this)
   let p_geographicMapCellPosition = ref(jp_p_geographicMapCellPosition)
   let l_geographicMapCellPosition = ref(0.0)
@@ -981,7 +981,7 @@ and c_RTSLayer__m_getTrackingEvent_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_RTSLayer__m_buildingChase_2__pOO = (jp_this, jp_p_allbinaryLayer, jp_p_cellPosition) => {
+and c_RTSLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition = (jp_this, jp_p_allbinaryLayer, jp_p_cellPosition) => {
   let this = ref(jp_this)
   let p_allbinaryLayer = ref(jp_p_allbinaryLayer)
   let p_cellPosition = ref(jp_p_cellPosition)
@@ -1045,7 +1045,7 @@ and c_RTSLayer__m_setFrame_1__pI = (jp_this, jp_p_index) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_RTSLayer__m_setRotationAnimationInterface_1__pO = (jp_this, jp_p_rotationAnimationInterface) => {
+and c_RTSLayer__m_setRotationAnimationInterface_1__pO__xRotationAnimation = (jp_this, jp_p_rotationAnimationInterface) => {
   let this = ref(jp_this)
   let p_rotationAnimationInterface = ref(jp_p_rotationAnimationInterface)
   let l_rotationAnimationInterface = ref(0.0)

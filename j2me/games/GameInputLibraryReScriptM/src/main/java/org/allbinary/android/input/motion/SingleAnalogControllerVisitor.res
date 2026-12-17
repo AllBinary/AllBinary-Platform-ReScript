@@ -62,7 +62,7 @@ and c_SingleAnalogControllerVisitor__new_1 = (jp_p_playerInputId) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_SingleAnalogControllerVisitor__m_process_2__pOO = (jp_this, jp_p_allbinaryLayerManager, jp_p_analogLocationInputProcessor) => {
+and c_SingleAnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor = (jp_this, jp_p_allbinaryLayerManager, jp_p_analogLocationInputProcessor) => {
   let this = ref(jp_this)
   let p_allbinaryLayerManager = ref(jp_p_allbinaryLayerManager)
   let p_analogLocationInputProcessor = ref(jp_p_analogLocationInputProcessor)
@@ -76,7 +76,7 @@ and c_SingleAnalogControllerVisitor__m_process_2__pOO = (jp_this, jp_p_allbinary
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_process_2__hOO(l_analogLocationInputProcessor.contents, l_allbinaryLayerManager.contents, l_analogLocationInput.contents))
+    ignore(jm_process_2__hOO__xAllBinaryLayerManager_AnalogLocationInput(l_analogLocationInputProcessor.contents, l_allbinaryLayerManager.contents, l_analogLocationInput.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

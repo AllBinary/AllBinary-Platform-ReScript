@@ -112,7 +112,7 @@ and c_GeographicMapCellPosition__m_getMidPoint_0 = (jp_this) => {
   let this = ref(jp_this)
     c_GeographicMapCellPosition__uget_midPoint(this.contents)
 }
-and c_GeographicMapCellPosition__m_setMidPoint_1__pO = (jp_this, jp_p_midPoint) => {
+and c_GeographicMapCellPosition__m_setMidPoint_1__pO__xGPoint = (jp_this, jp_p_midPoint) => {
   let this = ref(jp_this)
   let p_midPoint = ref(jp_p_midPoint)
   let l_midPoint = ref(0.0)

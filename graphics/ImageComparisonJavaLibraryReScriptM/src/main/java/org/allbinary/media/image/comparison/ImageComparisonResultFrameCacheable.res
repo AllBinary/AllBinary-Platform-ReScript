@@ -44,7 +44,7 @@ and c_ImageComparisonResultFrameCacheable__init_2 = (jp_this, jp_p_imageComparis
       throw(JReturn(0.0))
     }
     ignore(c_ImageComparisonResultFrameCacheable__initFields(this.contents))
-    ignore(jm_setImageComparisonResult_1__hO(this.contents, l_imageComparisonResult.contents))
+    ignore(jm_setImageComparisonResult_1__hO__xImageComparisonResult(this.contents, l_imageComparisonResult.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -78,7 +78,7 @@ and c_ImageComparisonResultFrameCacheable__m_getFrame_0 = (jp_this) => {
   let this = ref(jp_this)
     c_ImageComparisonResultFrameCacheable__uget_frame(this.contents)
 }
-and c_ImageComparisonResultFrameCacheable__m_setFrame_1__pO = (jp_this, jp_p_frame) => {
+and c_ImageComparisonResultFrameCacheable__m_setFrame_1__pO__xLong = (jp_this, jp_p_frame) => {
   let this = ref(jp_this)
   let p_frame = ref(jp_p_frame)
   let l_frame = ref(0.0)
@@ -90,7 +90,7 @@ and c_ImageComparisonResultFrameCacheable__m_getImageComparisonResult_0 = (jp_th
   let this = ref(jp_this)
     c_ImageComparisonResultFrameCacheable__uget_imageComparisonResult(this.contents)
 }
-and c_ImageComparisonResultFrameCacheable__m_setImageComparisonResult_1__pO = (jp_this, jp_p_imageComparisonResult) => {
+and c_ImageComparisonResultFrameCacheable__m_setImageComparisonResult_1__pO__xImageComparisonResult = (jp_this, jp_p_imageComparisonResult) => {
   let this = ref(jp_this)
   let p_imageComparisonResult = ref(jp_p_imageComparisonResult)
   let l_imageComparisonResult = ref(0.0)

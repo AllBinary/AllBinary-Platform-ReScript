@@ -55,7 +55,7 @@ and c_AllBinaryTiledLayerFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AllBinaryTiledLayerFactory__m_getInstance_2__pOO = (jp_this, jp_p_raceTrackInfo, jp_p_raceTrackData) => {
+and c_AllBinaryTiledLayerFactory__m_getInstance_2__pOO__xRaceTrackInfo_RaceTrackData = (jp_this, jp_p_raceTrackInfo, jp_p_raceTrackData) => {
   let this = ref(jp_this)
   let p_raceTrackInfo = ref(jp_p_raceTrackInfo)
   let p_raceTrackData = ref(jp_p_raceTrackData)
@@ -67,7 +67,7 @@ and c_AllBinaryTiledLayerFactory__m_getInstance_2__pOO = (jp_this, jp_p_raceTrac
     l_raceTrackInfo := p_raceTrackInfo.contents
     l_raceTrackData := p_raceTrackData.contents
     l_allbinaryTiledLayer := 0.0
-    l_tiledLayer := jm_getInstance_1__hO(c_TiledLayerFactory__new_0(), l_raceTrackData.contents)
+    l_tiledLayer := jm_getInstance_1__hO__xRaceTrackData(c_TiledLayerFactory__new_0(), l_raceTrackData.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -84,7 +84,7 @@ and c_AllBinaryTiledLayerFactory__m_getInstance_2__pOO = (jp_this, jp_p_raceTrac
   | JReturn(jrv) => jrv
   }
 }
-and c_AllBinaryTiledLayerFactory__m_getMiniInstance_1__pO = (jp_this, jp_p_raceTrackData) => {
+and c_AllBinaryTiledLayerFactory__m_getMiniInstance_1__pO__xRaceTrackData = (jp_this, jp_p_raceTrackData) => {
   let this = ref(jp_this)
   let p_raceTrackData = ref(jp_p_raceTrackData)
   let l_raceTrackData = ref(0.0)
@@ -97,7 +97,7 @@ and c_AllBinaryTiledLayerFactory__m_getMiniInstance_1__pO = (jp_this, jp_p_raceT
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_tiledLayer := jm_getMiniInstance_1__hO(c_TiledLayerFactory__new_0(), l_raceTrackData.contents)
+    l_tiledLayer := jm_getMiniInstance_1__hO__xRaceTrackData(c_TiledLayerFactory__new_0(), l_raceTrackData.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

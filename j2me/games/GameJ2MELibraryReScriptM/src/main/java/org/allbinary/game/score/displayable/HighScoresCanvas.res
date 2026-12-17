@@ -138,7 +138,7 @@ and c_HighScoresCanvas__init_6 = (jp_this, jp_p_commandListener, jp_p_allBinaryG
         throw(JReturn(0.0))
       }
     }
-    ignore(jm_runTask_1__hO(c_SecondaryThreadPool__s_getInstance_0(), c_HighScoreRunnable__new_1(this.contents)))
+    ignore(jm_runTask_1__hO__xHighScoreRunnable(c_SecondaryThreadPool__s_getInstance_0(), c_HighScoreRunnable__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -167,7 +167,7 @@ and c_HighScoresCanvas__new_6 = (jp_p_commandListener, jp_p_allBinaryGameLayerMa
   | JReturn(jrv) => jrv
   }
 }
-and c_HighScoresCanvas__m_initCommands_1__pO = (jp_this, jp_p_cmdListener) => {
+and c_HighScoresCanvas__m_initCommands_1__pO__xCommandListener = (jp_this, jp_p_cmdListener) => {
   let this = ref(jp_this)
   let p_cmdListener = ref(jp_p_cmdListener)
   let l_cmdListener = ref(0.0)
@@ -181,7 +181,7 @@ and c_HighScoresCanvas__m_initCommands_1__pO = (jp_this, jp_p_cmdListener) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setCommandListener_1__hO(this.contents, l_cmdListener.contents))
+    ignore(jm_setCommandListener_1__hO__xCommandListener(this.contents, l_cmdListener.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -222,27 +222,27 @@ and c_HighScoresCanvas__m_close_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_HighScoresCanvas__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_HighScoresCanvas__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
   try {
     l_graphics := p_graphics.contents
-    ignore(jm_paint_1__hO(c_HighScoresCanvas__uget_colorFillPaintable(this.contents), l_graphics.contents))
+    ignore(jm_paint_1__hO__xGraphics(c_HighScoresCanvas__uget_colorFillPaintable(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_paint_1__hO(c_HighScoresCanvas__uget_paintable(this.contents), l_graphics.contents))
+    ignore(jm_paint_1__hO__xGraphics(c_HighScoresCanvas__uget_paintable(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
     if (c_HighScoresCanvas__uget_waitPaintable(this.contents) != c_HighScoresCanvas__uget_paintable(this.contents)) {
-      ignore(jm_paint_1__hO(c_HighScoresCanvas__uget_highScoresCanvasInputProcessor(this.contents), l_graphics.contents))
+      ignore(jm_paint_1__hO__xGraphics(c_HighScoresCanvas__uget_highScoresCanvasInputProcessor(this.contents), l_graphics.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
     }
-    ignore(c_GameCommandCanvas__m_paint_1__hO(this.contents, l_graphics.contents))
+    ignore(c_GameCommandCanvas__m_paint_1__hO__xGraphics(this.contents, l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -285,7 +285,7 @@ and c_HighScoresCanvas__m_getHighScoresPaintable_0 = (jp_this) => {
   let this = ref(jp_this)
     c_HighScoresCanvas__uget_highScoresPaintable(this.contents)
 }
-and c_HighScoresCanvas__m_setHighScoresArray_1__pA = (jp_this, jp_p_highScoresArray) => {
+and c_HighScoresCanvas__m_setHighScoresArray_1__pA__xHighScoresA = (jp_this, jp_p_highScoresArray) => {
   let this = ref(jp_this)
   let p_highScoresArray = ref(jp_p_highScoresArray)
   let l_highScoresArray = ref(0.0)
@@ -305,7 +305,7 @@ and c_HighScoresCanvas__m_setHighScoresArray_1__pA = (jp_this, jp_p_highScoresAr
               throw(JBreak)
             }
           }
-          ignore(jm_setHighScoresArray_1__hA(c_HighScoresCanvas__uget_highScoresHelper(this.contents), l_highScoresArray.contents))
+          ignore(jm_setHighScoresArray_1__hA__xHighScoresA(c_HighScoresCanvas__uget_highScoresHelper(this.contents), l_highScoresArray.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -338,7 +338,7 @@ and c_HighScoresCanvas__m_setHighScoresArray_1__pA = (jp_this, jp_p_highScoresAr
   | JReturn(jrv) => jrv
   }
 }
-and c_HighScoresCanvas__m_updateCommand_1__pO = (jp_this, jp_p_command) => {
+and c_HighScoresCanvas__m_updateCommand_1__pO__xCommand = (jp_this, jp_p_command) => {
   let this = ref(jp_this)
   let p_command = ref(jp_p_command)
   let l_command = ref(0.0)
@@ -348,7 +348,7 @@ and c_HighScoresCanvas__m_updateCommand_1__pO = (jp_this, jp_p_command) => {
   let l_highScoresArray = ref(0.0)
   try {
     l_command := p_command.contents
-    ignore(jm_putF_3__hSOS(c_HighScoresCanvas__uget_logUtil(this.contents), jm_toString_0(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jgetf_START(c_HighScoresCanvas__uget_commonStrings(this.contents))), jm_toString_1__hO(c_HighScoresCanvas__uget_stringUtil(this.contents), l_command.contents))), this.contents, jgetf_UPDATE(c_HighScoresCanvas__uget_commonStrings(this.contents))))
+    ignore(jm_putF_3__hSOS(c_HighScoresCanvas__uget_logUtil(this.contents), jm_toString_0(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jgetf_START(c_HighScoresCanvas__uget_commonStrings(this.contents))), jm_toString_1__hO__xCommand(c_HighScoresCanvas__uget_stringUtil(this.contents), l_command.contents))), this.contents, jgetf_UPDATE(c_HighScoresCanvas__uget_commonStrings(this.contents))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -356,8 +356,8 @@ and c_HighScoresCanvas__m_updateCommand_1__pO = (jp_this, jp_p_command) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    if (jm_isHighScoreCommand_1__hO(c_HighScoresCanvas__uget_highScoreCommandsFactory(this.contents), l_command.contents) != 0.0) {
-      l_index := jm_getIndex_1__hO(c_HighScoresCanvas__uget_highScoreCommandsFactory(this.contents), l_command.contents)
+    if (jm_isHighScoreCommand_1__hO__xCommand(c_HighScoresCanvas__uget_highScoreCommandsFactory(this.contents), l_command.contents) != 0.0) {
+      l_index := jm_getIndex_1__hO__xCommand(c_HighScoresCanvas__uget_highScoreCommandsFactory(this.contents), l_command.contents)
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -421,7 +421,7 @@ and c_HighScoresCanvas__m_getGameInfo_0 = (jp_this) => {
   let this = ref(jp_this)
     c_HighScoresCanvas__uget_gameInfo(this.contents)
 }
-and c_HighScoresCanvas__m_setPaintable_1__pO = (jp_this, jp_p_paintable) => {
+and c_HighScoresCanvas__m_setPaintable_1__pO__xPaintable = (jp_this, jp_p_paintable) => {
   let this = ref(jp_this)
   let p_paintable = ref(jp_p_paintable)
   let l_paintable = ref(0.0)

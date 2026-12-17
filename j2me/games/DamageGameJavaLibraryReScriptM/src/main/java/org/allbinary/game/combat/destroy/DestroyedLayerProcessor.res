@@ -84,7 +84,7 @@ and c_DestroyedLayerProcessor__s_getInstance_0 = () => {
     ignore(c_DestroyedLayerProcessor__clinit())
     c_DestroyedLayerProcessor__sget_DESTROYED_LAYER_PROCESSOR()
 }
-and c_DestroyedLayerProcessor__m_process_1__pO = (jp_this, jp_p_allBinaryLayerManager) => {
+and c_DestroyedLayerProcessor__m_process_1__pO__xAllBinaryLayerManager = (jp_this, jp_p_allBinaryLayerManager) => {
   let this = ref(jp_this)
   let p_allBinaryLayerManager = ref(jp_p_allBinaryLayerManager)
   let l_allBinaryLayerManager = ref(0.0)
@@ -95,7 +95,7 @@ and c_DestroyedLayerProcessor__m_process_1__pO = (jp_this, jp_p_allBinaryLayerMa
   let l_destroyedEvent = ref(0.0)
   let l_layerInterface = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N74046 = ref(0.0)
+  let jfirst_N74061 = ref(0.0)
   let l_layerInterfaceCanBeNull = ref(0.0)
   let l_commonStrings = ref(0.0)
   try {
@@ -119,11 +119,11 @@ and c_DestroyedLayerProcessor__m_process_1__pO = (jp_this, jp_p_allBinaryLayerMa
     l_destroyedEvent := 0.0
     l_layerInterface := 0.0
     l_index := 0.0
-    jfirst_N74046 := 1.0
-    if !((jfirst_N74046.contents != 0.0)) {
+    jfirst_N74061 := 1.0
+    if !((jfirst_N74061.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N74046 := 0.0
+    jfirst_N74061 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_layerInterfaceCanBeNull := jr_aget(jgetf_objectArray(l_list.contents), l_index.contents)
@@ -132,15 +132,15 @@ and c_DestroyedLayerProcessor__m_process_1__pO = (jp_this, jp_p_allBinaryLayerMa
           }
           if (l_layerInterfaceCanBeNull.contents != 0.0) {
             l_layerInterface := l_layerInterfaceCanBeNull.contents
-            ignore(jm_remove_1__hO(l_allBinaryLayerManager.contents, l_layerInterface.contents))
+            ignore(jm_remove_1__hO__xAllBinaryLayer(l_allBinaryLayerManager.contents, l_layerInterface.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            l_destroyedEvent := jm_getInstanceForLayer_1__hO(l_destroyEventCircularStaticPool.contents, l_layerInterface.contents)
+            l_destroyedEvent := jm_getInstanceForLayer_1__hO__xAllBinaryLayer(l_destroyEventCircularStaticPool.contents, l_layerInterface.contents)
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_fireEvent_1__hO(l_destroyedEventHandler.contents, l_destroyedEvent.contents))
+            ignore(jm_fireEvent_1__hO__xDestroyedEvent(l_destroyedEventHandler.contents, l_destroyedEvent.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -150,10 +150,10 @@ and c_DestroyedLayerProcessor__m_process_1__pO = (jp_this, jp_p_allBinaryLayerMa
               throw(JBreak)
             }
           }
-        if !((jfirst_N74046.contents != 0.0)) {
+        if !((jfirst_N74061.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N74046 := 0.0
+        jfirst_N74061 := 0.0
       }
     } catch {
     | JBreak => ()

@@ -93,13 +93,13 @@ and c_WorkAreaJTreeJPanel__new_1 = (jp_p_workAreaName) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_WorkAreaJTreeJPanel__m_add_1__pO = (jp_this, jp_p_treeNode) => {
+and c_WorkAreaJTreeJPanel__m_add_1__pO__xMutableTreeNode = (jp_this, jp_p_treeNode) => {
   let this = ref(jp_this)
   let p_treeNode = ref(jp_p_treeNode)
   let l_treeNode = ref(0.0)
   try {
     l_treeNode := p_treeNode.contents
-    ignore(jm_add_1__hO(c_WorkAreaJTreeJPanel__uget_rootTreeNode(this.contents), l_treeNode.contents))
+    ignore(jm_add_1__hO__xMutableTreeNode(c_WorkAreaJTreeJPanel__uget_rootTreeNode(this.contents), l_treeNode.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -115,7 +115,7 @@ and c_WorkAreaJTreeJPanel__m_updateTree_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addMouseListener_1__hO(c_WorkAreaJTreeJPanel__uget_workAreaJTree(this.contents), c_WorkAreaJTreeJPanel_1__new_1(this.contents)))
+    ignore(jm_addMouseListener_1__hO__xMouseAdapter(c_WorkAreaJTreeJPanel__uget_workAreaJTree(this.contents), c_WorkAreaJTreeJPanel_1__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -132,7 +132,7 @@ and c_WorkAreaJTreeJPanel__m_updateTree_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_WorkAreaJTreeJPanel__m_getNode_1__pA = (jp_this, jp_p_treePathArray) => {
+and c_WorkAreaJTreeJPanel__m_getNode_1__pA__xTreePathA = (jp_this, jp_p_treePathArray) => {
   let this = ref(jp_this)
   let p_treePathArray = ref(jp_p_treePathArray)
   let l_treePathArray = ref(0.0)
@@ -175,7 +175,7 @@ and c_WorkAreaJTreeJPanel__m_getNode_1__pA = (jp_this, jp_p_treePathArray) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_WorkAreaJTreeJPanel__m_getNode_1__pO = (jp_this, jp_p_treePath) => {
+and c_WorkAreaJTreeJPanel__m_getNode_1__pO__xTreePath = (jp_this, jp_p_treePath) => {
   let this = ref(jp_this)
   let p_treePath = ref(jp_p_treePath)
   let l_treePath = ref(0.0)
@@ -228,7 +228,7 @@ and c_WorkAreaJTreeJPanel__m_deselectAll_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(c_MyGraphicItemEventService__s_fire_1__hO(c_MyGraphicItemEvent__new_1(c_MyGraphicItemEventSource__new_2(c_MyGraphicItemEventService__sget_DESELECT(), l_node.contents))))
+          ignore(c_MyGraphicItemEventService__s_fire_1__hO__xMyGraphicItemEvent(c_MyGraphicItemEvent__new_1(c_MyGraphicItemEventSource__new_2(c_MyGraphicItemEventService__sget_DESELECT(), l_node.contents))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -252,17 +252,17 @@ and c_WorkAreaJTreeJPanel__m_deselectAll_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_WorkAreaJTreeJPanel__m_selectGraphicItem_1__pO = (jp_this, jp_p_node) => {
+and c_WorkAreaJTreeJPanel__m_selectGraphicItem_1__pO__xDefaultMutableTreeNode = (jp_this, jp_p_node) => {
   let this = ref(jp_this)
   let p_node = ref(jp_p_node)
   let l_node = ref(0.0)
   try {
     l_node := p_node.contents
-    ignore(jm_add_1__hO(c_WorkAreaJTreeJPanel__uget_highlightedBasicArrayList(this.contents), l_node.contents))
+    ignore(jm_add_1__hO__xDefaultMutableTreeNode(c_WorkAreaJTreeJPanel__uget_highlightedBasicArrayList(this.contents), l_node.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_MyGraphicItemEventService__s_fire_1__hO(c_MyGraphicItemEvent__new_1(c_MyGraphicItemEventSource__new_2(c_MyGraphicItemEventService__sget_SELECT(), l_node.contents))))
+    ignore(c_MyGraphicItemEventService__s_fire_1__hO__xMyGraphicItemEvent(c_MyGraphicItemEvent__new_1(c_MyGraphicItemEventSource__new_2(c_MyGraphicItemEventService__sget_SELECT(), l_node.contents))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -271,13 +271,13 @@ and c_WorkAreaJTreeJPanel__m_selectGraphicItem_1__pO = (jp_this, jp_p_node) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_WorkAreaJTreeJPanel__m_removeGraphicItem_1__pO = (jp_this, jp_p_node) => {
+and c_WorkAreaJTreeJPanel__m_removeGraphicItem_1__pO__xDefaultMutableTreeNode = (jp_this, jp_p_node) => {
   let this = ref(jp_this)
   let p_node = ref(jp_p_node)
   let l_node = ref(0.0)
   try {
     l_node := p_node.contents
-    ignore(c_MyGraphicItemEventService__s_fire_1__hO(c_MyGraphicItemEvent__new_1(c_MyGraphicItemEventSource__new_2(c_MyGraphicItemEventService__sget_DELETE(), l_node.contents))))
+    ignore(c_MyGraphicItemEventService__s_fire_1__hO__xMyGraphicItemEvent(c_MyGraphicItemEvent__new_1(c_MyGraphicItemEventSource__new_2(c_MyGraphicItemEventService__sget_DELETE(), l_node.contents))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -286,13 +286,13 @@ and c_WorkAreaJTreeJPanel__m_removeGraphicItem_1__pO = (jp_this, jp_p_node) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_WorkAreaJTreeJPanel__m_removeCanvas_1__pO = (jp_this, jp_p_node) => {
+and c_WorkAreaJTreeJPanel__m_removeCanvas_1__pO__xDefaultMutableTreeNode = (jp_this, jp_p_node) => {
   let this = ref(jp_this)
   let p_node = ref(jp_p_node)
   let l_node = ref(0.0)
   try {
     l_node := p_node.contents
-    ignore(c_MyCanvasEventService__s_fire_1__hO(c_MyCanvasEvent__new_1(c_MyCanvasEventSource__new_2(c_MyCanvasEventService__sget_DELETE(), l_node.contents))))
+    ignore(c_MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent(c_MyCanvasEvent__new_1(c_MyCanvasEventSource__new_2(c_MyCanvasEventService__sget_DELETE(), l_node.contents))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -301,7 +301,7 @@ and c_WorkAreaJTreeJPanel__m_removeCanvas_1__pO = (jp_this, jp_p_node) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_WorkAreaJTreeJPanel__m_remove_1__pO = (jp_this, jp_p_treePath) => {
+and c_WorkAreaJTreeJPanel__m_remove_1__pO__xTreePath = (jp_this, jp_p_treePath) => {
   let this = ref(jp_this)
   let p_treePath = ref(jp_p_treePath)
   let l_treePath = ref(0.0)
@@ -309,18 +309,18 @@ and c_WorkAreaJTreeJPanel__m_remove_1__pO = (jp_this, jp_p_treePath) => {
   let l_parent = ref(0.0)
   try {
     l_treePath := p_treePath.contents
-    l_node := jm_getNode_1__hO(this.contents, l_treePath.contents)
+    l_node := jm_getNode_1__hO__xTreePath(this.contents, l_treePath.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
     if (l_node.contents != 0.0) {
       if (jisa(jclass(jm_getUserObject_0(l_node.contents)), jcid_CanvasTreeLabel) != 0.0) {
-        ignore(jm_removeCanvas_1__hO(this.contents, l_node.contents))
+        ignore(jm_removeCanvas_1__hO__xDefaultMutableTreeNode(this.contents, l_node.contents))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
       } else {
-        ignore(jm_removeGraphicItem_1__hO(this.contents, l_node.contents))
+        ignore(jm_removeGraphicItem_1__hO__xDefaultMutableTreeNode(this.contents, l_node.contents))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
@@ -330,7 +330,7 @@ and c_WorkAreaJTreeJPanel__m_remove_1__pO = (jp_this, jp_p_treePath) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_remove_1__hO(l_parent.contents, l_node.contents))
+    ignore(jm_remove_1__hO__xDefaultMutableTreeNode(l_parent.contents, l_node.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -347,7 +347,7 @@ and c_WorkAreaJTreeJPanel__m_copy_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_copy_1__hO(this.contents, l_treePath.contents))
+    ignore(jm_copy_1__hO__xTreePath(this.contents, l_treePath.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -368,25 +368,25 @@ and c_WorkAreaJTreeJPanel__m_copy_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_WorkAreaJTreeJPanel__m_copy_1__pO = (jp_this, jp_p_treePath) => {
+and c_WorkAreaJTreeJPanel__m_copy_1__pO__xTreePath = (jp_this, jp_p_treePath) => {
   let this = ref(jp_this)
   let p_treePath = ref(jp_p_treePath)
   let l_treePath = ref(0.0)
   let l_node = ref(0.0)
   try {
     l_treePath := p_treePath.contents
-    l_node := jm_getNode_1__hO(this.contents, l_treePath.contents)
+    l_node := jm_getNode_1__hO__xTreePath(this.contents, l_treePath.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
     if (l_node.contents != 0.0) {
       if (jisa(jclass(jm_getUserObject_0(l_node.contents)), jcid_CanvasTreeLabel) != 0.0) {
-        ignore(c_MyCanvasEventService__s_fire_1__hO(c_MyCanvasEvent__new_1(c_MyCanvasEventSource__new_2(c_MyCanvasEventService__sget_DUPLICATE(), l_node.contents))))
+        ignore(c_MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent(c_MyCanvasEvent__new_1(c_MyCanvasEventSource__new_2(c_MyCanvasEventService__sget_DUPLICATE(), l_node.contents))))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
       } else {
-        ignore(c_MyGraphicItemEventService__s_fire_1__hO(c_MyGraphicItemEvent__new_1(c_MyGraphicItemEventSource__new_2(c_MyGraphicItemEventService__sget_DUPLICATE(), l_node.contents))))
+        ignore(c_MyGraphicItemEventService__s_fire_1__hO__xMyGraphicItemEvent(c_MyGraphicItemEvent__new_1(c_MyGraphicItemEventSource__new_2(c_MyGraphicItemEventService__sget_DUPLICATE(), l_node.contents))))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
@@ -397,7 +397,7 @@ and c_WorkAreaJTreeJPanel__m_copy_1__pO = (jp_this, jp_p_treePath) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_WorkAreaJTreeJPanel__m_rotate_2__pOD = (jp_this, jp_p_treePath, jp_p_angle) => {
+and c_WorkAreaJTreeJPanel__m_rotate_2__pOD__xTreePath_double = (jp_this, jp_p_treePath, jp_p_angle) => {
   let this = ref(jp_this)
   let p_treePath = ref(jp_p_treePath)
   let p_angle = ref(jp_p_angle)
@@ -407,18 +407,18 @@ and c_WorkAreaJTreeJPanel__m_rotate_2__pOD = (jp_this, jp_p_treePath, jp_p_angle
   try {
     l_treePath := p_treePath.contents
     l_angle := p_angle.contents
-    l_node := jm_getNode_1__hO(this.contents, l_treePath.contents)
+    l_node := jm_getNode_1__hO__xTreePath(this.contents, l_treePath.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
     if (l_node.contents != 0.0) {
       if (jisa(jclass(jm_getUserObject_0(l_node.contents)), jcid_CanvasTreeLabel) != 0.0) {
-        ignore(c_MyCanvasEventService__s_fire_1__hO(c_MyCanvasEvent__new_1(c_MyCanvasEventSource__new_3(c_MyCanvasEventService__sget_ROTATE(), l_angle.contents, l_node.contents))))
+        ignore(c_MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent(c_MyCanvasEvent__new_1(c_MyCanvasEventSource__new_3(c_MyCanvasEventService__sget_ROTATE(), l_angle.contents, l_node.contents))))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
       } else {
-        ignore(c_MyGraphicItemEventService__s_fire_1__hO(c_MyGraphicItemEvent__new_1(c_MyGraphicItemEventSource__new_3(c_MyGraphicItemEventService__sget_ROTATE(), l_angle.contents, l_node.contents))))
+        ignore(c_MyGraphicItemEventService__s_fire_1__hO__xMyGraphicItemEvent(c_MyGraphicItemEvent__new_1(c_MyGraphicItemEventSource__new_3(c_MyGraphicItemEventService__sget_ROTATE(), l_angle.contents, l_node.contents))))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
@@ -449,13 +449,13 @@ and c_WorkAreaJTreeJPanel__m_expand_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_WorkAreaJTreeJPanel__m_expand_1__pO = (jp_this, jp_p_treePath) => {
+and c_WorkAreaJTreeJPanel__m_expand_1__pO__xTreePath = (jp_this, jp_p_treePath) => {
   let this = ref(jp_this)
   let p_treePath = ref(jp_p_treePath)
   let l_treePath = ref(0.0)
   try {
     l_treePath := p_treePath.contents
-    ignore(jm_expandPath_1__hO(c_WorkAreaJTreeJPanel__uget_workAreaJTree(this.contents), l_treePath.contents))
+    ignore(jm_expandPath_1__hO__xTreePath(c_WorkAreaJTreeJPanel__uget_workAreaJTree(this.contents), l_treePath.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -491,7 +491,7 @@ and c_WorkAreaJTreeJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addPopupMenuListener_1__hO(c_WorkAreaJTreeJPanel__uget_itemJPopupMenu(this.contents), c_WorkAreaJTreeJPanel_2__new_1(this.contents)))
+    ignore(jm_addPopupMenuListener_1__hO__xPopupMenuListener(c_WorkAreaJTreeJPanel__uget_itemJPopupMenu(this.contents), c_WorkAreaJTreeJPanel_2__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -499,7 +499,7 @@ and c_WorkAreaJTreeJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addMouseListener_1__hO(c_WorkAreaJTreeJPanel__uget_deleteJMenuItem(this.contents), c_WorkAreaJTreeJPanel_3__new_1(this.contents)))
+    ignore(jm_addMouseListener_1__hO__xMouseAdapter(c_WorkAreaJTreeJPanel__uget_deleteJMenuItem(this.contents), c_WorkAreaJTreeJPanel_3__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -511,7 +511,7 @@ and c_WorkAreaJTreeJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addMouseListener_1__hO(c_WorkAreaJTreeJPanel__uget_copyJMenuItem(this.contents), c_WorkAreaJTreeJPanel_4__new_1(this.contents)))
+    ignore(jm_addMouseListener_1__hO__xMouseAdapter(c_WorkAreaJTreeJPanel__uget_copyJMenuItem(this.contents), c_WorkAreaJTreeJPanel_4__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -523,7 +523,7 @@ and c_WorkAreaJTreeJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addMouseListener_1__hO(c_WorkAreaJTreeJPanel__uget_rotateJMenuItem(this.contents), c_WorkAreaJTreeJPanel_5__new_1(this.contents)))
+    ignore(jm_addMouseListener_1__hO__xMouseAdapter(c_WorkAreaJTreeJPanel__uget_rotateJMenuItem(this.contents), c_WorkAreaJTreeJPanel_5__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -531,15 +531,15 @@ and c_WorkAreaJTreeJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_WorkAreaJTreeJPanel__u_setLayout_1__hO(this.contents, c_GridLayout__new_2(1.0, 1.0)))
+    ignore(c_WorkAreaJTreeJPanel__u_setLayout_1__hO__xGridLayout(this.contents, c_GridLayout__new_2(1.0, 1.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addMouseListener_1__hO(c_WorkAreaJTreeJPanel__uget_workAreaPropertiesJPanel(this.contents), c_WorkAreaJTreeJPanel_6__new_1(this.contents)))
+    ignore(jm_addMouseListener_1__hO__xMouseAdapter(c_WorkAreaJTreeJPanel__uget_workAreaPropertiesJPanel(this.contents), c_WorkAreaJTreeJPanel_6__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setLayout_1__hO(c_WorkAreaJTreeJPanel__uget_workAreaPropertiesJPanel(this.contents), c_GridLayout__new_2(1.0, 0.0)))
+    ignore(jm_setLayout_1__hO__xGridLayout(c_WorkAreaJTreeJPanel__uget_workAreaPropertiesJPanel(this.contents), c_GridLayout__new_2(1.0, 0.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -556,7 +556,7 @@ and c_WorkAreaJTreeJPanel__m_initComponents_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_WorkAreaJTreeJPanel__m_rotateJMenuItemMousePressed_1__pO = (jp_this, jp_p_evt) => {
+and c_WorkAreaJTreeJPanel__m_rotateJMenuItemMousePressed_1__pO__xMouseEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -567,7 +567,7 @@ and c_WorkAreaJTreeJPanel__m_rotateJMenuItemMousePressed_1__pO = (jp_this, jp_p_
     l_treePath := jm_getSelectionPath_0(c_WorkAreaJTreeJPanel__uget_workAreaJTree(this.contents))
     try {
       while !((jexc.contents != 0.0)) {
-          ignore(jm_rotate_2__hOI(this.contents, l_treePath.contents, 45.0))
+          ignore(jm_rotate_2__hOI__xTreePath_int(this.contents, l_treePath.contents, 45.0))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -605,7 +605,7 @@ and c_WorkAreaJTreeJPanel__m_rotateJMenuItemMousePressed_1__pO = (jp_this, jp_p_
   | JReturn(jrv) => jrv
   }
 }
-and c_WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO = (jp_this, jp_p_evt) => {
+and c_WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO__xMouseEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -621,7 +621,7 @@ and c_WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO = (jp_this, jp_p_ev
     l_selectedTreePathArray := jm_getSelectionPaths_0(c_WorkAreaJTreeJPanel__uget_workAreaJTree(this.contents))
     try {
       while !((jexc.contents != 0.0)) {
-          l_list := jm_getNode_1__hA(this.contents, l_selectedTreePathArray.contents)
+          l_list := jm_getNode_1__hA__xTreePathA(this.contents, l_selectedTreePathArray.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -680,12 +680,12 @@ and c_WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO = (jp_this, jp_p_ev
                       throw(JBreak)
                     }
                     if (jisa(jclass(jm_getUserObject_0(l_defaultMutableTreeNode.contents)), jcid_CanvasTreeLabel) != 0.0) {
-                      ignore(c_MyCanvasEventService__s_fire_1__hO(c_MyCanvasEvent__new_1(c_MyCanvasEventSource__new_2(c_MyCanvasEventService__sget_SELECT(), l_defaultMutableTreeNode.contents))))
+                      ignore(c_MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent(c_MyCanvasEvent__new_1(c_MyCanvasEventSource__new_2(c_MyCanvasEventService__sget_SELECT(), l_defaultMutableTreeNode.contents))))
                       if (jexc.contents != 0.0) {
                         throw(JBreak)
                       }
                     } else {
-                      ignore(jm_selectGraphicItem_1__hO(this.contents, l_defaultMutableTreeNode.contents))
+                      ignore(jm_selectGraphicItem_1__hO__xDefaultMutableTreeNode(this.contents, l_defaultMutableTreeNode.contents))
                       if (jexc.contents != 0.0) {
                         throw(JBreak)
                       }
@@ -725,21 +725,21 @@ and c_WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO = (jp_this, jp_p_ev
   | JReturn(jrv) => jrv
   }
 }
-and c_WorkAreaJTreeJPanel__m_itemJPopupMenuPopupMenuWillBecomeInvisible_1__pO = (jp_this, jp_p_evt) => {
+and c_WorkAreaJTreeJPanel__m_itemJPopupMenuPopupMenuWillBecomeInvisible_1__pO__xPopupMenuEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
     l_evt := p_evt.contents
     0.0
 }
-and c_WorkAreaJTreeJPanel__m_itemJPopupMenuPopupMenuWillBecomeVisible_1__pO = (jp_this, jp_p_evt) => {
+and c_WorkAreaJTreeJPanel__m_itemJPopupMenuPopupMenuWillBecomeVisible_1__pO__xPopupMenuEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
     l_evt := p_evt.contents
     0.0
 }
-and c_WorkAreaJTreeJPanel__m_copyJMenuItemMousePressed_1__pO = (jp_this, jp_p_evt) => {
+and c_WorkAreaJTreeJPanel__m_copyJMenuItemMousePressed_1__pO__xMouseEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -771,7 +771,7 @@ and c_WorkAreaJTreeJPanel__m_copyJMenuItemMousePressed_1__pO = (jp_this, jp_p_ev
   | JReturn(jrv) => jrv
   }
 }
-and c_WorkAreaJTreeJPanel__m_deleteJMenuItemMousePressed_1__pO = (jp_this, jp_p_evt) => {
+and c_WorkAreaJTreeJPanel__m_deleteJMenuItemMousePressed_1__pO__xMouseEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -797,7 +797,7 @@ and c_WorkAreaJTreeJPanel__m_deleteJMenuItemMousePressed_1__pO = (jp_this, jp_p_
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                ignore(jm_remove_1__hO(this.contents, l_treePath.contents))
+                ignore(jm_remove_1__hO__xTreePath(this.contents, l_treePath.contents))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
@@ -846,7 +846,7 @@ and c_WorkAreaJTreeJPanel__m_deleteJMenuItemMousePressed_1__pO = (jp_this, jp_p_
   | JReturn(jrv) => jrv
   }
 }
-and c_WorkAreaJTreeJPanel__m_workAreaPropertiesJPanelMousePressed_1__pO = (jp_this, jp_p_evt) => {
+and c_WorkAreaJTreeJPanel__m_workAreaPropertiesJPanelMousePressed_1__pO__xMouseEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -882,13 +882,13 @@ and c_WorkAreaJTreeJPanel_1__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_WorkAreaJTreeJPanel_1__m_mousePressed_1__pO = (jp_this, jp_p_evt) => {
+and c_WorkAreaJTreeJPanel_1__m_mousePressed_1__pO__xMouseEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_WorkAreaJTreeJPanel_1__u_workAreaJTreeMousePressed_1__hU(this.contents, l_evt.contents))
+    ignore(c_WorkAreaJTreeJPanel_1__u_workAreaJTreeMousePressed_1__hU__xMouseEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -926,20 +926,20 @@ and c_WorkAreaJTreeJPanel_2__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_WorkAreaJTreeJPanel_2__m_popupMenuCanceled_1__pO = (jp_this, jp_p_evt) => {
+and c_WorkAreaJTreeJPanel_2__m_popupMenuCanceled_1__pO__xPopupMenuEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
     l_evt := p_evt.contents
     0.0
 }
-and c_WorkAreaJTreeJPanel_2__m_popupMenuWillBecomeInvisible_1__pO = (jp_this, jp_p_evt) => {
+and c_WorkAreaJTreeJPanel_2__m_popupMenuWillBecomeInvisible_1__pO__xPopupMenuEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_WorkAreaJTreeJPanel_2__u_itemJPopupMenuPopupMenuWillBecomeInvisible_1__hU(this.contents, l_evt.contents))
+    ignore(c_WorkAreaJTreeJPanel_2__u_itemJPopupMenuPopupMenuWillBecomeInvisible_1__hU__xMouseEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -948,13 +948,13 @@ and c_WorkAreaJTreeJPanel_2__m_popupMenuWillBecomeInvisible_1__pO = (jp_this, jp
   | JReturn(jrv) => jrv
   }
 }
-and c_WorkAreaJTreeJPanel_2__m_popupMenuWillBecomeVisible_1__pO = (jp_this, jp_p_evt) => {
+and c_WorkAreaJTreeJPanel_2__m_popupMenuWillBecomeVisible_1__pO__xPopupMenuEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_WorkAreaJTreeJPanel_2__u_itemJPopupMenuPopupMenuWillBecomeVisible_1__hU(this.contents, l_evt.contents))
+    ignore(c_WorkAreaJTreeJPanel_2__u_itemJPopupMenuPopupMenuWillBecomeVisible_1__hU__xMouseEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -992,13 +992,13 @@ and c_WorkAreaJTreeJPanel_3__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_WorkAreaJTreeJPanel_3__m_mousePressed_1__pO = (jp_this, jp_p_evt) => {
+and c_WorkAreaJTreeJPanel_3__m_mousePressed_1__pO__xMouseEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_WorkAreaJTreeJPanel_3__u_deleteJMenuItemMousePressed_1__hU(this.contents, l_evt.contents))
+    ignore(c_WorkAreaJTreeJPanel_3__u_deleteJMenuItemMousePressed_1__hU__xMouseEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -1036,13 +1036,13 @@ and c_WorkAreaJTreeJPanel_4__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_WorkAreaJTreeJPanel_4__m_mousePressed_1__pO = (jp_this, jp_p_evt) => {
+and c_WorkAreaJTreeJPanel_4__m_mousePressed_1__pO__xMouseEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_WorkAreaJTreeJPanel_4__u_copyJMenuItemMousePressed_1__hU(this.contents, l_evt.contents))
+    ignore(c_WorkAreaJTreeJPanel_4__u_copyJMenuItemMousePressed_1__hU__xMouseEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -1080,13 +1080,13 @@ and c_WorkAreaJTreeJPanel_5__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_WorkAreaJTreeJPanel_5__m_mousePressed_1__pO = (jp_this, jp_p_evt) => {
+and c_WorkAreaJTreeJPanel_5__m_mousePressed_1__pO__xMouseEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_WorkAreaJTreeJPanel_5__u_rotateJMenuItemMousePressed_1__hU(this.contents, l_evt.contents))
+    ignore(c_WorkAreaJTreeJPanel_5__u_rotateJMenuItemMousePressed_1__hU__xMouseEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -1124,13 +1124,13 @@ and c_WorkAreaJTreeJPanel_6__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_WorkAreaJTreeJPanel_6__m_mousePressed_1__pO = (jp_this, jp_p_evt) => {
+and c_WorkAreaJTreeJPanel_6__m_mousePressed_1__pO__xMouseEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_WorkAreaJTreeJPanel_6__u_workAreaPropertiesJPanelMousePressed_1__hU(this.contents, l_evt.contents))
+    ignore(c_WorkAreaJTreeJPanel_6__u_workAreaPropertiesJPanelMousePressed_1__hU__xMouseEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

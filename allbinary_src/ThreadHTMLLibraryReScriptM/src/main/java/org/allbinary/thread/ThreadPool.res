@@ -181,7 +181,7 @@ and c_ThreadPool__m_init_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ThreadPool__m_runTaskWithPriority_1__pO = (jp_this, jp_p_task) => {
+and c_ThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable = (jp_this, jp_p_task) => {
   let this = ref(jp_this)
   let p_task = ref(jp_p_task)
   let l_task = ref(0.0)
@@ -233,16 +233,16 @@ and c_ThreadPool__m_runTaskWithPriority_1__pO = (jp_this, jp_p_task) => {
         throw(JReturn(0.0))
       }
       if (l_lowerPriorityRunnable.contents == jgetf_NULL_PRIORITY_RUNNABLE(c_ThreadPool__uget_threadObjectUtil(this.contents))) {
-        ignore(jm_add_1__hO(c_ThreadPool__uget_taskQueue(this.contents), l_task.contents))
+        ignore(jm_add_1__hO__xPriorityRunnable(c_ThreadPool__uget_taskQueue(this.contents), l_task.contents))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
       } else {
-        l_index := jm_indexOf_1__hO(c_ThreadPool__uget_taskQueue(this.contents), l_lowerPriorityRunnable.contents)
+        l_index := jm_indexOf_1__hO__xPriorityRunnable(c_ThreadPool__uget_taskQueue(this.contents), l_lowerPriorityRunnable.contents)
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
-        ignore(jm_addAt_2__hIO(c_ThreadPool__uget_taskQueue(this.contents), l_index.contents, l_task.contents))
+        ignore(jm_addAt_2__hIO__xint_PriorityRunnable(c_ThreadPool__uget_taskQueue(this.contents), l_index.contents, l_task.contents))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
@@ -253,7 +253,7 @@ and c_ThreadPool__m_runTaskWithPriority_1__pO = (jp_this, jp_p_task) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ThreadPool__m_runTask_1__pO = (jp_this, jp_p_task) => {
+and c_ThreadPool__m_runTask_1__pO__xRunnable = (jp_this, jp_p_task) => {
   let this = ref(jp_this)
   let p_task = ref(jp_p_task)
   let l_task = ref(0.0)
@@ -266,7 +266,7 @@ and c_ThreadPool__m_runTask_1__pO = (jp_this, jp_p_task) => {
       }
     }
     if (l_task.contents != 0.0) {
-      ignore(jm_add_1__hO(c_ThreadPool__uget_taskQueue(this.contents), l_task.contents))
+      ignore(jm_add_1__hO__xRunnable(c_ThreadPool__uget_taskQueue(this.contents), l_task.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -362,14 +362,14 @@ and c_ThreadPool__m_threadStopped_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ThreadPool__m_startTask_1__pO = (jp_this, jp_p_task) => {
+and c_ThreadPool__m_startTask_1__pO__xRunnable = (jp_this, jp_p_task) => {
   let this = ref(jp_this)
   let p_task = ref(jp_p_task)
   let l_task = ref(0.0)
     l_task := p_task.contents
     0.0
 }
-and c_ThreadPool__m_completedTask_1__pO = (jp_this, jp_p_task) => {
+and c_ThreadPool__m_completedTask_1__pO__xRunnable = (jp_this, jp_p_task) => {
   let this = ref(jp_this)
   let p_task = ref(jp_p_task)
   let l_task = ref(0.0)

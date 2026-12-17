@@ -49,7 +49,7 @@ and c_AnimationDamageFloaters__init_4 = (jp_this, jp_p_layerInterface, jp_p_anim
   let l_dx = ref(0.0)
   let l_dy = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N71420 = ref(0.0)
+  let jfirst_N71435 = ref(0.0)
   try {
     l_layerInterface := p_layerInterface.contents
     l_animationInterfaceArray := p_animationInterfaceArray.contents
@@ -62,21 +62,21 @@ and c_AnimationDamageFloaters__init_4 = (jp_this, jp_p_layerInterface, jp_p_anim
     ignore(c_AnimationDamageFloaters__initFields(this.contents))
     ignore(c_AnimationDamageFloaters__uset_animationInterfaceArray(this.contents, l_animationInterfaceArray.contents))
     l_index := ji((jr_alen(c_AnimationDamageFloaters__uget_animationInterfaceArray(this.contents)) -. 1.0))
-    jfirst_N71420 := 1.0
-    if !((jfirst_N71420.contents != 0.0)) {
+    jfirst_N71435 := 1.0
+    if !((jfirst_N71435.contents != 0.0)) {
       l_index := ji((l_index.contents -. 1.0))
     }
-    jfirst_N71420 := 0.0
+    jfirst_N71435 := 0.0
     try {
       while !(!((l_index.contents >= 0.0))) {
           ignore(jm_setFrame_1__hI(jr_aget(c_AnimationDamageFloaters__uget_animationInterfaceArray(this.contents), l_index.contents), ji((jm_getSize_0(jr_aget(c_AnimationDamageFloaters__uget_animationInterfaceArray(this.contents), l_index.contents)) -. 1.0))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N71420.contents != 0.0)) {
+        if !((jfirst_N71435.contents != 0.0)) {
           l_index := ji((l_index.contents -. 1.0))
         }
-        jfirst_N71420 := 0.0
+        jfirst_N71435 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -138,7 +138,7 @@ and c_AnimationDamageFloaters__m_add_1__pI = (jp_this, jp_p_damage) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AnimationDamageFloaters__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_AnimationDamageFloaters__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -146,7 +146,7 @@ and c_AnimationDamageFloaters__m_paint_1__pO = (jp_this, jp_p_graphics) => {
   let l_x = ref(0.0)
   let l_y = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N72148 = ref(0.0)
+  let jfirst_N72163 = ref(0.0)
   let l_animationInterface = ref(0.0)
   let l_delta = ref(0.0)
   let l_e = ref(0.0)
@@ -166,11 +166,11 @@ and c_AnimationDamageFloaters__m_paint_1__pO = (jp_this, jp_p_graphics) => {
             throw(JBreak)
           }
           l_index := 0.0
-          jfirst_N72148 := 1.0
-          if !((jfirst_N72148.contents != 0.0)) {
+          jfirst_N72163 := 1.0
+          if !((jfirst_N72163.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N72148 := 0.0
+          jfirst_N72163 := 0.0
           try {
             while !(!((l_index.contents < jr_alen(c_AnimationDamageFloaters__uget_animationInterfaceArray(this.contents))))) {
                 l_animationInterface := jr_aget(c_AnimationDamageFloaters__uget_animationInterfaceArray(this.contents), l_index.contents)
@@ -182,7 +182,7 @@ and c_AnimationDamageFloaters__m_paint_1__pO = (jp_this, jp_p_graphics) => {
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
-                  ignore(jm_paintXY_3__hOII(l_animationInterface.contents, l_graphics.contents, ji((l_x.contents +. c_AnimationDamageFloaters__uget_dx(this.contents))), ji((ji((l_y.contents -. l_delta.contents)) +. c_AnimationDamageFloaters__uget_dy(this.contents)))))
+                  ignore(jm_paintXY_3__hOII__xGraphics_int_int(l_animationInterface.contents, l_graphics.contents, ji((l_x.contents +. c_AnimationDamageFloaters__uget_dx(this.contents))), ji((ji((l_y.contents -. l_delta.contents)) +. c_AnimationDamageFloaters__uget_dy(this.contents)))))
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
@@ -191,10 +191,10 @@ and c_AnimationDamageFloaters__m_paint_1__pO = (jp_this, jp_p_graphics) => {
                     throw(JBreak)
                   }
                 }
-              if !((jfirst_N72148.contents != 0.0)) {
+              if !((jfirst_N72163.contents != 0.0)) {
                 l_index := ji((l_index.contents +. 1.0))
               }
-              jfirst_N72148 := 0.0
+              jfirst_N72163 := 0.0
             }
           } catch {
           | JBreak => ()

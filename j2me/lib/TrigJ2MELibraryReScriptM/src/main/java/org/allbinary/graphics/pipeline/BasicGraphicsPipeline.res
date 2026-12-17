@@ -70,7 +70,7 @@ and c_BasicGraphicsPipeline__new_1 = (jp_p_points) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicGraphicsPipeline__m_setInitMatrix_1__pO = (jp_this, jp_p_points) => {
+and c_BasicGraphicsPipeline__m_setInitMatrix_1__pO__xBasicArrayList = (jp_this, jp_p_points) => {
   let this = ref(jp_this)
   let p_points = ref(jp_p_points)
   let l_points = ref(0.0)
@@ -128,7 +128,7 @@ and c_BasicGraphicsPipeline__m_translate_2__pII = (jp_this, jp_p_x, jp_p_y) => {
               throw(JBreak)
             }
           } else {
-            ignore(jm_add_1__hO(l_newBasicArrayList.contents, l_secondPoint.contents))
+            ignore(jm_add_1__hO__xGPoint(l_newBasicArrayList.contents, l_secondPoint.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -150,7 +150,7 @@ and c_BasicGraphicsPipeline__m_translate_2__pII = (jp_this, jp_p_x, jp_p_y) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicGraphicsPipeline__m_rotateToAngle_1__pO = (jp_this, jp_p_angle) => {
+and c_BasicGraphicsPipeline__m_rotateToAngle_1__pO__xAngle = (jp_this, jp_p_angle) => {
   let this = ref(jp_this)
   let p_angle = ref(jp_p_angle)
   let l_angle = ref(0.0)
@@ -239,12 +239,12 @@ and c_BasicGraphicsPipeline__m_rotate_1__pI = (jp_this, jp_p_angle) => {
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_add_1__hO(l_newBasicArrayList.contents, l_point.contents))
+            ignore(jm_add_1__hO__xGPoint(l_newBasicArrayList.contents, l_point.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
           } else {
-            ignore(jm_add_1__hO(l_newBasicArrayList.contents, l_secondPoint.contents))
+            ignore(jm_add_1__hO__xGPoint(l_newBasicArrayList.contents, l_secondPoint.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -326,12 +326,12 @@ and c_BasicGraphicsPipeline__m_mirror_1__pI = (jp_this, jp_p_width) => {
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_add_1__hO(l_newBasicArrayList.contents, l_point.contents))
+            ignore(jm_add_1__hO__xGPoint(l_newBasicArrayList.contents, l_point.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
           } else {
-            ignore(jm_add_1__hO(l_newBasicArrayList.contents, l_secondPoint.contents))
+            ignore(jm_add_1__hO__xGPoint(l_newBasicArrayList.contents, l_secondPoint.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }

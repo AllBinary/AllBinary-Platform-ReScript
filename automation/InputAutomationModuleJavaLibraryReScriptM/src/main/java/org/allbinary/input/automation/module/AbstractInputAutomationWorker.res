@@ -73,7 +73,7 @@ and c_AbstractInputAutomationWorker__new_1 = (jp_p_inputAutomationActionInterfac
   | JReturn(jrv) => jrv
   }
 }
-and c_AbstractInputAutomationWorker__m_setThread_1__pO = (jp_this, jp_p_thread) => {
+and c_AbstractInputAutomationWorker__m_setThread_1__pO__xThread = (jp_this, jp_p_thread) => {
   let this = ref(jp_this)
   let p_thread = ref(jp_p_thread)
   let l_thread = ref(0.0)
@@ -247,7 +247,7 @@ and c_AbstractInputAutomationWorker__m_getInputAutomationActionInterface_0 = (jp
   let this = ref(jp_this)
     c_AbstractInputAutomationWorker__uget_inputAutomationActionInterface(this.contents)
 }
-and c_AbstractInputAutomationWorker__m_setInputAutomationActionInterface_1__pO = (jp_this, jp_p_inputAutomationActionInterface) => {
+and c_AbstractInputAutomationWorker__m_setInputAutomationActionInterface_1__pO__xInputAutomationActionInterface = (jp_this, jp_p_inputAutomationActionInterface) => {
   let this = ref(jp_this)
   let p_inputAutomationActionInterface = ref(jp_p_inputAutomationActionInterface)
   let l_inputAutomationActionInterface = ref(0.0)
@@ -259,7 +259,7 @@ and c_AbstractInputAutomationWorker__m_getCaptureWorker_0 = (jp_this) => {
   let this = ref(jp_this)
     c_AbstractInputAutomationWorker__uget_captureWorkerInterface(this.contents)
 }
-and c_AbstractInputAutomationWorker__m_setCaptureWorker_1__pO = (jp_this, jp_p_captureWorkerInterface) => {
+and c_AbstractInputAutomationWorker__m_setCaptureWorker_1__pO__xCaptureWorkerInterface = (jp_this, jp_p_captureWorkerInterface) => {
   let this = ref(jp_this)
   let p_captureWorkerInterface = ref(jp_p_captureWorkerInterface)
   let l_captureWorkerInterface = ref(0.0)
@@ -271,7 +271,7 @@ and c_AbstractInputAutomationWorker__m_getImageComparisonWorker_0 = (jp_this) =>
   let this = ref(jp_this)
     c_AbstractInputAutomationWorker__uget_imageComparisonWorker(this.contents)
 }
-and c_AbstractInputAutomationWorker__m_setImageComparisonWorker_1__pO = (jp_this, jp_p_imageComparisonWorker) => {
+and c_AbstractInputAutomationWorker__m_setImageComparisonWorker_1__pO__xImageComparisonWorker = (jp_this, jp_p_imageComparisonWorker) => {
   let this = ref(jp_this)
   let p_imageComparisonWorker = ref(jp_p_imageComparisonWorker)
   let l_imageComparisonWorker = ref(0.0)
@@ -283,7 +283,7 @@ and c_AbstractInputAutomationWorker__m_getMotionRectanglesWorker_0 = (jp_this) =
   let this = ref(jp_this)
     c_AbstractInputAutomationWorker__uget_motionRectanglesWorker(this.contents)
 }
-and c_AbstractInputAutomationWorker__m_setMotionRectanglesWorker_1__pO = (jp_this, jp_p_motionRectanglesWorker) => {
+and c_AbstractInputAutomationWorker__m_setMotionRectanglesWorker_1__pO__xMotionRectanglesWorker = (jp_this, jp_p_motionRectanglesWorker) => {
   let this = ref(jp_this)
   let p_motionRectanglesWorker = ref(jp_p_motionRectanglesWorker)
   let l_motionRectanglesWorker = ref(0.0)

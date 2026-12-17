@@ -81,14 +81,14 @@ and c_CompleteMotionGestureInputEventHandler__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CompleteMotionGestureInputEventHandler__m_addListener_1__pO = (jp_this, jp_p_completeMotionGestureInputEventListener) => {
+and c_CompleteMotionGestureInputEventHandler__m_addListener_1__pO__xCompleteMotionGestureInputEventListener = (jp_this, jp_p_completeMotionGestureInputEventListener) => {
   let this = ref(jp_this)
   let p_completeMotionGestureInputEventListener = ref(jp_p_completeMotionGestureInputEventListener)
   let l_completeMotionGestureInputEventListener = ref(0.0)
   try {
     l_completeMotionGestureInputEventListener := p_completeMotionGestureInputEventListener.contents
-    if (jnot(jm_contains_1__hO(c_CompleteMotionGestureInputEventHandler__uget_list(this.contents), l_completeMotionGestureInputEventListener.contents)) != 0.0) {
-      ignore(jm_add_1__hO(c_CompleteMotionGestureInputEventHandler__uget_list(this.contents), l_completeMotionGestureInputEventListener.contents))
+    if (jnot(jm_contains_1__hO__xCompleteMotionGestureInputEventListener(c_CompleteMotionGestureInputEventHandler__uget_list(this.contents), l_completeMotionGestureInputEventListener.contents)) != 0.0) {
+      ignore(jm_add_1__hO__xCompleteMotionGestureInputEventListener(c_CompleteMotionGestureInputEventHandler__uget_list(this.contents), l_completeMotionGestureInputEventListener.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -114,17 +114,17 @@ and c_CompleteMotionGestureInputEventHandler__m_removeAllListeners_0 = (jp_this)
   | JReturn(jrv) => jrv
   }
 }
-and c_CompleteMotionGestureInputEventHandler__m_removeListener_1__pO = (jp_this, jp_p_eventListenerInterface) => {
+and c_CompleteMotionGestureInputEventHandler__m_removeListener_1__pO__xEventListenerInterface = (jp_this, jp_p_eventListenerInterface) => {
   let this = ref(jp_this)
   let p_eventListenerInterface = ref(jp_p_eventListenerInterface)
   let l_eventListenerInterface = ref(0.0)
   try {
     l_eventListenerInterface := p_eventListenerInterface.contents
-    ignore(jm_remove_1__hO(c_CompleteMotionGestureInputEventHandler__uget_list(this.contents), l_eventListenerInterface.contents))
+    ignore(jm_remove_1__hO__xEventListenerInterface(c_CompleteMotionGestureInputEventHandler__uget_list(this.contents), l_eventListenerInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_BasicEventHandler__m_removeListener_1__hO(this.contents, l_eventListenerInterface.contents))
+    ignore(c_BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this.contents, l_eventListenerInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -133,7 +133,7 @@ and c_CompleteMotionGestureInputEventHandler__m_removeListener_1__pO = (jp_this,
   | JReturn(jrv) => jrv
   }
 }
-and c_CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO = (jp_this, jp_p_eventObject) => {
+and c_CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject = (jp_this, jp_p_eventObject) => {
   let this = ref(jp_this)
   let p_eventObject = ref(jp_p_eventObject)
   let l_eventObject = ref(0.0)
@@ -151,7 +151,7 @@ and c_CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO = (jp_this, jp_p
           l_completeMotionGestureInputEventListener := jr_aget(jgetf_objectArray(c_CompleteMotionGestureInputEventHandler__uget_list(this.contents)), l_index.contents)
           try {
             while !((jexc.contents != 0.0)) {
-                ignore(jm_onCompleteMotionGestureInputEvent_1__hO(l_completeMotionGestureInputEventListener.contents, l_eventObject.contents))
+                ignore(jm_onCompleteMotionGestureInputEvent_1__hO__xCompleteMotionGestureInputEvent(l_completeMotionGestureInputEventListener.contents, l_eventObject.contents))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
@@ -180,7 +180,7 @@ and c_CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO = (jp_this, jp_p
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_BasicEventHandler__m_fireEvent_1__hO(this.contents, l_eventObject.contents))
+    ignore(c_BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this.contents, l_eventObject.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -189,7 +189,7 @@ and c_CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO = (jp_this, jp_p
   | JReturn(jrv) => jrv
   }
 }
-and c_CompleteMotionGestureInputEventHandler__m_process_2__pOO = (jp_this, jp_p_eventObject, jp_p_eventListenerInterface) => {
+and c_CompleteMotionGestureInputEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface = (jp_this, jp_p_eventObject, jp_p_eventListenerInterface) => {
   let this = ref(jp_this)
   let p_eventObject = ref(jp_p_eventObject)
   let p_eventListenerInterface = ref(jp_p_eventListenerInterface)
@@ -200,7 +200,7 @@ and c_CompleteMotionGestureInputEventHandler__m_process_2__pOO = (jp_this, jp_p_
     l_eventObject := p_eventObject.contents
     l_eventListenerInterface := p_eventListenerInterface.contents
     l_completeMotionGestureInputEventListenerInterface := l_eventListenerInterface.contents
-    ignore(jm_onCompleteMotionGestureInputEvent_1__hO(l_completeMotionGestureInputEventListenerInterface.contents, l_eventObject.contents))
+    ignore(jm_onCompleteMotionGestureInputEvent_1__hO__xCompleteMotionGestureInputEvent(l_completeMotionGestureInputEventListenerInterface.contents, l_eventObject.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

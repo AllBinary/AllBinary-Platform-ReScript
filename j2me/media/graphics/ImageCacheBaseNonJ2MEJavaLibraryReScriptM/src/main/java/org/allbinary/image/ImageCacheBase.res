@@ -77,8 +77,8 @@ and c_ImageCacheBase__initFields = (jp_this) => {
 and c_ImageCacheBase__init_0 = (jp_this) => {
   let this = ref(jp_this)
   let l_index = ref(0.0)
-  let jfirst_N74824 = ref(0.0)
-  let jfirst_N74966 = ref(0.0)
+  let jfirst_N74894 = ref(0.0)
+  let jfirst_N75036 = ref(0.0)
   try {
     ignore(c_Object__init_0(this.contents))
     if (jexc.contents != 0.0) {
@@ -86,21 +86,21 @@ and c_ImageCacheBase__init_0 = (jp_this) => {
     }
     ignore(c_ImageCacheBase__initFields(this.contents))
     l_index := ji((jr_alen(c_ImageCacheBase__uget_listOfList(this.contents)) -. 1.0))
-    jfirst_N74824 := 1.0
-    if !((jfirst_N74824.contents != 0.0)) {
+    jfirst_N74894 := 1.0
+    if !((jfirst_N74894.contents != 0.0)) {
       l_index := ji((l_index.contents -. 1.0))
     }
-    jfirst_N74824 := 0.0
+    jfirst_N74894 := 0.0
     try {
       while !(!((l_index.contents >= 0.0))) {
           ignore(jr_aset(c_ImageCacheBase__uget_listOfList(this.contents), l_index.contents, c_BasicArrayListD__new_0()))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N74824.contents != 0.0)) {
+        if !((jfirst_N74894.contents != 0.0)) {
           l_index := ji((l_index.contents -. 1.0))
         }
-        jfirst_N74824 := 0.0
+        jfirst_N74894 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -109,21 +109,21 @@ and c_ImageCacheBase__init_0 = (jp_this) => {
       throw(JReturn(0.0))
     }
     l_index := ji((jr_alen(c_ImageCacheBase__uget_availableListOfList(this.contents)) -. 1.0))
-    jfirst_N74966 := 1.0
-    if !((jfirst_N74966.contents != 0.0)) {
+    jfirst_N75036 := 1.0
+    if !((jfirst_N75036.contents != 0.0)) {
       l_index := ji((l_index.contents -. 1.0))
     }
-    jfirst_N74966 := 0.0
+    jfirst_N75036 := 0.0
     try {
       while !(!((l_index.contents >= 0.0))) {
           ignore(jr_aset(c_ImageCacheBase__uget_availableListOfList(this.contents), l_index.contents, c_BasicArrayListD__new_0()))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N74966.contents != 0.0)) {
+        if !((jfirst_N75036.contents != 0.0)) {
           l_index := ji((l_index.contents -. 1.0))
         }
-        jfirst_N74966 := 0.0
+        jfirst_N75036 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -150,14 +150,14 @@ and c_ImageCacheBase__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageCacheBase__m_getImage_1__pO = (jp_this, jp_p_resourceId) => {
+and c_ImageCacheBase__m_getImage_1__pO__xAny = (jp_this, jp_p_resourceId) => {
   let this = ref(jp_this)
   let p_resourceId = ref(jp_p_resourceId)
   let l_resourceId = ref(0.0)
   let l_imageCanBeNull = ref(0.0)
   try {
     l_resourceId := p_resourceId.contents
-    l_imageCanBeNull := jm_get_1__hO(c_ImageCacheBase__uget_hashtable(this.contents), l_resourceId.contents)
+    l_imageCanBeNull := jm_get_1__hO__xAny(c_ImageCacheBase__uget_hashtable(this.contents), l_resourceId.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -173,14 +173,14 @@ and c_ImageCacheBase__m_getImage_1__pO = (jp_this, jp_p_resourceId) => {
 and c_ImageCacheBase__m_releaseAll_0 = (jp_this) => {
   let this = ref(jp_this)
   let l_index = ref(0.0)
-  let jfirst_N75322 = ref(0.0)
+  let jfirst_N75392 = ref(0.0)
   try {
     l_index := ji((jr_alen(c_ImageCacheBase__uget_listOfList(this.contents)) -. 1.0))
-    jfirst_N75322 := 1.0
-    if !((jfirst_N75322.contents != 0.0)) {
+    jfirst_N75392 := 1.0
+    if !((jfirst_N75392.contents != 0.0)) {
       l_index := ji((l_index.contents -. 1.0))
     }
-    jfirst_N75322 := 0.0
+    jfirst_N75392 := 0.0
     try {
       while !(!((l_index.contents >= 0.0))) {
           ignore(jm_clear_0(jr_aget(c_ImageCacheBase__uget_availableListOfList(this.contents), l_index.contents)))
@@ -191,10 +191,10 @@ and c_ImageCacheBase__m_releaseAll_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N75322.contents != 0.0)) {
+        if !((jfirst_N75392.contents != 0.0)) {
           l_index := ji((l_index.contents -. 1.0))
         }
-        jfirst_N75322 := 0.0
+        jfirst_N75392 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -220,27 +220,27 @@ and c_ImageCacheBase__m_getIndexWH_2__pII = (jp_this, jp_p_width, jp_p_height) =
   let l_foundIndex = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N75701 = ref(0.0)
+  let jfirst_N75771 = ref(0.0)
   try {
     l_width := p_width.contents
     l_height := p_height.contents
     l_foundIndex := ((0.0 -. 1.0))
     l_size := jr_alen(c_ImageCacheBase__uget_widths(this.contents))
     l_index := 0.0
-    jfirst_N75701 := 1.0
-    if !((jfirst_N75701.contents != 0.0)) {
+    jfirst_N75771 := 1.0
+    if !((jfirst_N75771.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N75701 := 0.0
+    jfirst_N75771 := 0.0
     while !(!((l_index.contents < l_size.contents))) {
           if ((jr_aget(c_ImageCacheBase__uget_widths(this.contents), l_index.contents) == l_width.contents) && (jr_aget(c_ImageCacheBase__uget_heights(this.contents), l_index.contents) == l_height.contents)) {
             l_foundIndex := l_index.contents
             throw(JReturn(l_foundIndex.contents))
           }
-        if !((jfirst_N75701.contents != 0.0)) {
+        if !((jfirst_N75771.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N75701 := 0.0
+        jfirst_N75771 := 0.0
     }
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
@@ -298,7 +298,7 @@ and c_ImageCacheBase__m_get_3__pSII = (jp_this, jp_p_caller, jp_p_width, jp_p_he
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageCacheBase__m_getWithKey_1__pO = (jp_this, jp_p_key) => {
+and c_ImageCacheBase__m_getWithKey_1__pO__xAny = (jp_this, jp_p_key) => {
   let this = ref(jp_this)
   let p_key = ref(jp_p_key)
   let l_key = ref(0.0)
@@ -326,7 +326,7 @@ and c_ImageCacheBase__m_createImage_3__pSII = (jp_this, jp_p_caller, jp_p_width,
     l_height := p_height.contents
     jm_createImage_3__hSII(c_ImageCacheBase__uget_imageFactory(this.contents), l_caller.contents, l_width.contents, l_height.contents)
 }
-and c_ImageCacheBase__m_createImageFromInputStream_2__pOO = (jp_this, jp_p_key, jp_p_inputStream) => {
+and c_ImageCacheBase__m_createImageFromInputStream_2__pOO__xAny_InputStream = (jp_this, jp_p_key, jp_p_inputStream) => {
   let this = ref(jp_this)
   let p_key = ref(jp_p_key)
   let p_inputStream = ref(jp_p_inputStream)
@@ -334,13 +334,13 @@ and c_ImageCacheBase__m_createImageFromInputStream_2__pOO = (jp_this, jp_p_key, 
   let l_inputStream = ref(0.0)
     l_key := p_key.contents
     l_inputStream := p_inputStream.contents
-    jm_createImageFromInputStream_2__hOO(c_ImageCacheBase__uget_imageFactory(this.contents), l_key.contents, l_inputStream.contents)
+    jm_createImageFromInputStream_2__hOO__xAny_InputStream(c_ImageCacheBase__uget_imageFactory(this.contents), l_key.contents, l_inputStream.contents)
 }
 and c_ImageCacheBase__m_toString_0 = (jp_this) => {
   let this = ref(jp_this)
   let l_stringBuffer = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N76842 = ref(0.0)
+  let jfirst_N76912 = ref(0.0)
   let l_width = ref(0.0)
   let l_height = ref(0.0)
   let l_total = ref(0.0)
@@ -351,11 +351,11 @@ and c_ImageCacheBase__m_toString_0 = (jp_this) => {
       throw(JReturn(0.0))
     }
     l_index := ji((c_ImageCacheBase__uget_nextIndex(this.contents) -. 1.0))
-    jfirst_N76842 := 1.0
-    if !((jfirst_N76842.contents != 0.0)) {
+    jfirst_N76912 := 1.0
+    if !((jfirst_N76912.contents != 0.0)) {
       l_index := ji((l_index.contents -. 1.0))
     }
-    jfirst_N76842 := 0.0
+    jfirst_N76912 := 0.0
     try {
       while !(!((l_index.contents >= 0.0))) {
           l_width := jr_aget(c_ImageCacheBase__uget_widths(this.contents), l_index.contents)
@@ -410,10 +410,10 @@ and c_ImageCacheBase__m_toString_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N76842.contents != 0.0)) {
+        if !((jfirst_N76912.contents != 0.0)) {
           l_index := ji((l_index.contents -. 1.0))
         }
-        jfirst_N76842 := 0.0
+        jfirst_N76912 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -430,7 +430,7 @@ and c_ImageCacheBase__m_getHashtableP_0 = (jp_this) => {
   let this = ref(jp_this)
     c_ImageCacheBase__uget_hashtable(this.contents)
 }
-and c_ImageCacheBase__m_init_1__pO = (jp_this, jp_p_image) => {
+and c_ImageCacheBase__m_init_1__pO__xImage = (jp_this, jp_p_image) => {
   let this = ref(jp_this)
   let p_image = ref(jp_p_image)
   let l_image = ref(0.0)

@@ -85,7 +85,7 @@ and c_OrderedIntArrayPermutationUtil__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_OrderedIntArrayPermutationUtil__m_getNext_1__pA = (jp_this, jp_p_data) => {
+and c_OrderedIntArrayPermutationUtil__m_getNext_1__pA__xintA = (jp_this, jp_p_data) => {
   let this = ref(jp_this)
   let p_data = ref(jp_p_data)
   let l_data = ref(0.0)
@@ -109,7 +109,7 @@ and c_OrderedIntArrayPermutationUtil__m_getNext_1__pA = (jp_this, jp_p_data) => 
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_swap_3__hAII(this.contents, l_data.contents, ji((l_i.contents -. 1.0)), ji((l_j.contents -. 1.0))))
+    ignore(jm_swap_3__hAII__xintA_int_int(this.contents, l_data.contents, ji((l_i.contents -. 1.0)), ji((l_j.contents -. 1.0))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -117,7 +117,7 @@ and c_OrderedIntArrayPermutationUtil__m_getNext_1__pA = (jp_this, jp_p_data) => 
     l_j := l_length.contents
     try {
       while (l_i.contents < l_j.contents) {
-          ignore(jm_swap_3__hAII(this.contents, l_data.contents, ji((l_i.contents -. 1.0)), ji((l_j.contents -. 1.0))))
+          ignore(jm_swap_3__hAII__xintA_int_int(this.contents, l_data.contents, ji((l_i.contents -. 1.0)), ji((l_j.contents -. 1.0))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -135,7 +135,7 @@ and c_OrderedIntArrayPermutationUtil__m_getNext_1__pA = (jp_this, jp_p_data) => 
   | JReturn(jrv) => jrv
   }
 }
-and c_OrderedIntArrayPermutationUtil__m_swap_3__pAII = (jp_this, jp_p_data, jp_p_a, jp_p_b) => {
+and c_OrderedIntArrayPermutationUtil__m_swap_3__pAII__xintA_int_int = (jp_this, jp_p_data, jp_p_a, jp_p_b) => {
   let this = ref(jp_this)
   let p_data = ref(jp_p_data)
   let p_a = ref(jp_p_a)
@@ -191,7 +191,7 @@ and c_OrderedIntArrayPermutationUtil__m_factorial_1__pI = (jp_this, jp_p_dataLen
     }
     l_temp.contents
 }
-and c_OrderedIntArrayPermutationUtil__m_generate_2__pAO = (jp_this, jp_p_data, jp_p_visitor) => {
+and c_OrderedIntArrayPermutationUtil__m_generate_2__pAO__xintA_Visitor = (jp_this, jp_p_data, jp_p_visitor) => {
   let this = ref(jp_this)
   let p_data = ref(jp_p_data)
   let p_visitor = ref(jp_p_visitor)
@@ -223,7 +223,7 @@ and c_OrderedIntArrayPermutationUtil__m_generate_2__pAO = (jp_this, jp_p_data, j
     jfirst_N67980 := 0.0
     try {
       while !(!((l_count.contents < jlsub(l_iterations.contents, 1.0)))) {
-          ignore(jm_getNext_1__hA(this.contents, l_data.contents))
+          ignore(jm_getNext_1__hA__xintA(this.contents, l_data.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -300,11 +300,11 @@ and c_OrderedIntArrayPermutationUtil__s_main_1__pA = (jp_p_args) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_print_2__hAO(l_permutationVisitor.contents, l_data.contents, c_StringMaker__new_0()))
+    ignore(jm_print_2__hAO__xintA_StringMaker(l_permutationVisitor.contents, l_data.contents, c_StringMaker__new_0()))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_generate_2__hAO(c_OrderedIntArrayPermutationUtil__s_getInstance_0(), l_data.contents, l_permutationVisitor.contents))
+    ignore(jm_generate_2__hAO__xintA_IntPermutationVisitor(c_OrderedIntArrayPermutationUtil__s_getInstance_0(), l_data.contents, l_permutationVisitor.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

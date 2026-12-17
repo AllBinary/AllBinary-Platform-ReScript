@@ -73,7 +73,7 @@ and c_NewWorkAreaJDialog__init_4 = (jp_this, jp_p_parent, jp_p_modal, jp_p_dimen
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_addActionListener_1__hO(l_submitButton.contents, c_NewWorkAreaJDialog_1__new_1(this.contents)))
+          ignore(jm_addActionListener_1__hO__xActionListener(l_submitButton.contents, c_NewWorkAreaJDialog_1__new_1(this.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -81,19 +81,19 @@ and c_NewWorkAreaJDialog__init_4 = (jp_this, jp_p_parent, jp_p_modal, jp_p_dimen
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_setLayout_1__hO(jm_getContentPane_0(this.contents), c_GridLayout__new_2(5.0, 2.0)))
+          ignore(jm_setLayout_1__hO__xGridLayout(jm_getContentPane_0(this.contents), c_GridLayout__new_2(5.0, 2.0)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_add_1__hO(jm_getContentPane_0(this.contents), c_JLabel__new_1(jr_str(jr_lit("jls_8e61fe090df5fb3c")))))
+          ignore(jm_add_1__hO__xJLabel(jm_getContentPane_0(this.contents), c_JLabel__new_1(jr_str(jr_lit("jls_8e61fe090df5fb3c")))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_add_1__hO(jm_getContentPane_0(this.contents), c_JLabel__new_1(jr_str(jr_lit("jls_4fd2605ab4febfae")))))
+          ignore(jm_add_1__hO__xJLabel(jm_getContentPane_0(this.contents), c_JLabel__new_1(jr_str(jr_lit("jls_4fd2605ab4febfae")))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_add_1__hO(jm_getContentPane_0(this.contents), c_JLabel__new_1(jr_str(jr_lit("jls_d9aceb7d02a14b61")))))
+          ignore(jm_add_1__hO__xJLabel(jm_getContentPane_0(this.contents), c_JLabel__new_1(jr_str(jr_lit("jls_d9aceb7d02a14b61")))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -101,7 +101,7 @@ and c_NewWorkAreaJDialog__init_4 = (jp_this, jp_p_parent, jp_p_modal, jp_p_dimen
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_add_1__hO(jm_getContentPane_0(this.contents), c_JLabel__new_1(jr_str(jr_lit("jls_48e1207d20ba9317")))))
+          ignore(jm_add_1__hO__xJLabel(jm_getContentPane_0(this.contents), c_JLabel__new_1(jr_str(jr_lit("jls_48e1207d20ba9317")))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -109,7 +109,7 @@ and c_NewWorkAreaJDialog__init_4 = (jp_this, jp_p_parent, jp_p_modal, jp_p_dimen
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_add_1__hO(jm_getContentPane_0(this.contents), c_JLabel__new_1(jr_str(jr_lit("jls_dd5a19c51bdd02fd")))))
+          ignore(jm_add_1__hO__xJLabel(jm_getContentPane_0(this.contents), c_JLabel__new_1(jr_str(jr_lit("jls_dd5a19c51bdd02fd")))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -117,7 +117,7 @@ and c_NewWorkAreaJDialog__init_4 = (jp_this, jp_p_parent, jp_p_modal, jp_p_dimen
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_add_1__hO(jm_getContentPane_0(this.contents), l_submitButton.contents))
+          ignore(jm_add_1__hO__xJButton(jm_getContentPane_0(this.contents), l_submitButton.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -194,11 +194,11 @@ and c_NewWorkAreaJDialog__m_disposeNewDialog_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_setLayout_1__hO(l_workAreaJPanel.contents, c_GridLayout__new_2(1.0, 1.0)))
+          ignore(jm_setLayout_1__hO__xGridLayout(l_workAreaJPanel.contents, c_GridLayout__new_2(1.0, 1.0)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_add_1__hO(c_NewWorkAreaJDialog__uget_parent(this.contents), l_workAreaJPanel.contents))
+          ignore(jm_add_1__hO__xWorkAreaJPanelInterface(c_NewWorkAreaJDialog__uget_parent(this.contents), l_workAreaJPanel.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -231,7 +231,7 @@ and c_NewWorkAreaJDialog__m_disposeNewDialog_0 = (jp_this) => {
 and c_NewWorkAreaJDialog__m_initComponents_0 = (jp_this) => {
   let this = ref(jp_this)
   try {
-    ignore(c_NewWorkAreaJDialog__u_addWindowListener_1__hO(this.contents, c_NewWorkAreaJDialog_2__new_1(this.contents)))
+    ignore(c_NewWorkAreaJDialog__u_addWindowListener_1__hO__xWindowAdapter(this.contents, c_NewWorkAreaJDialog_2__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -244,7 +244,7 @@ and c_NewWorkAreaJDialog__m_initComponents_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_NewWorkAreaJDialog__m_closeDialog_1__pO = (jp_this, jp_p_evt) => {
+and c_NewWorkAreaJDialog__m_closeDialog_1__pO__xAwtWindowEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -320,7 +320,7 @@ and c_NewWorkAreaJDialog_1__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_NewWorkAreaJDialog_1__m_actionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_NewWorkAreaJDialog_1__m_actionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -377,13 +377,13 @@ and c_NewWorkAreaJDialog_2__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_NewWorkAreaJDialog_2__m_windowClosing_1__pO = (jp_this, jp_p_evt) => {
+and c_NewWorkAreaJDialog_2__m_windowClosing_1__pO__xAwtWindowEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_NewWorkAreaJDialog_2__u_closeDialog_1__hU(this.contents, l_evt.contents))
+    ignore(c_NewWorkAreaJDialog_2__u_closeDialog_1__hU__xActionEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

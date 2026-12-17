@@ -137,7 +137,7 @@ and c_MusicManager__m_startNewSong_0 = (jp_this) => {
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_nextSong_3__hOII(this.contents, l_randomSongSound.contents, 0.0, 0.0))
+      ignore(jm_nextSong_3__hOII__xSound_int_int(this.contents, l_randomSongSound.contents, 0.0, 0.0))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -151,7 +151,7 @@ and c_MusicManager__m_startNewSong_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MusicManager__m_nextSong_3__pOII = (jp_this, jp_p_nextSongSound, jp_p_leftVolume, jp_p_rightVolume) => {
+and c_MusicManager__m_nextSong_3__pOII__xSound_int_int = (jp_this, jp_p_nextSongSound, jp_p_leftVolume, jp_p_rightVolume) => {
   let this = ref(jp_this)
   let p_nextSongSound = ref(jp_p_nextSongSound)
   let p_leftVolume = ref(jp_p_leftVolume)
@@ -230,7 +230,7 @@ and c_MusicManager__m_process_0 = (jp_this) => {
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
-              ignore(jm_addPlayerListener_1__hO(jm_getPlayerP_0(c_MusicManager__uget_currentSongSound(this.contents)), c_MusicManager__uget_playerListener(this.contents)))
+              ignore(jm_addPlayerListener_1__hO__xPlayerListener(jm_getPlayerP_0(c_MusicManager__uget_currentSongSound(this.contents)), c_MusicManager__uget_playerListener(this.contents)))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
@@ -250,7 +250,7 @@ and c_MusicManager__m_process_0 = (jp_this) => {
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                ignore(jm_waitForStateChange_2__hOO(this.contents, l_endingCurrentSongSound.contents, l_startingCurrentSongSound.contents))
+                ignore(jm_waitForStateChange_2__hOO__xSound_Sound(this.contents, l_endingCurrentSongSound.contents, l_startingCurrentSongSound.contents))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
@@ -263,7 +263,7 @@ and c_MusicManager__m_process_0 = (jp_this) => {
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                ignore(jm_waitForStateChange_2__hOO(this.contents, l_endingCurrentSongSound.contents, l_startingCurrentSongSound.contents))
+                ignore(jm_waitForStateChange_2__hOO__xSound_Sound(this.contents, l_endingCurrentSongSound.contents, l_startingCurrentSongSound.contents))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
@@ -329,7 +329,7 @@ and c_MusicManager__m_process_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MusicManager__m_waitForStateChange_2__pOO = (jp_this, jp_p_endingCurrentSongSound, jp_p_startingCurrentSongSound) => {
+and c_MusicManager__m_waitForStateChange_2__pOO__xSound_Sound = (jp_this, jp_p_endingCurrentSongSound, jp_p_startingCurrentSongSound) => {
   let this = ref(jp_this)
   let p_endingCurrentSongSound = ref(jp_p_endingCurrentSongSound)
   let p_startingCurrentSongSound = ref(jp_p_startingCurrentSongSound)
@@ -392,7 +392,7 @@ and c_MusicManager__m_stop_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(c_PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jgetf_END(c_MusicManager__uget_commonStrings(this.contents))), jm_toString_1__hO(c_StringUtil__s_getInstance_0(), l_currentSongSound.contents))), this.contents, jgetf_END(c_MusicManager__uget_commonStrings(this.contents))))
+          ignore(c_PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jgetf_END(c_MusicManager__uget_commonStrings(this.contents))), jm_toString_1__hO__xSound(c_StringUtil__s_getInstance_0(), l_currentSongSound.contents))), this.contents, jgetf_END(c_MusicManager__uget_commonStrings(this.contents))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -408,8 +408,8 @@ and c_MusicManager__m_stop_0 = (jp_this) => {
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      if (l_currentSongSound.contents != c_NoSound__s_getInstance_0()) {
-        l_resource := jm_getResource_0(l_currentSongSound.contents)
+      if (c_MusicManager__uget_currentSongSound(this.contents) != c_NoSound__s_getInstance_0()) {
+        l_resource := jm_getResource_0(c_MusicManager__uget_currentSongSound(this.contents))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
@@ -444,30 +444,33 @@ and c_MusicManagerPlayerListener__initFields = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_MusicManager__init_1 = (jp_this, jp_p_musicManager) => {
+and c_MusicManagerPlayerListener__init_2 = (jp_this, jp_p_jouter, jp_p_musicManager) => {
   let this = ref(jp_this)
+  let p_jouter = ref(jp_p_jouter)
   let p_musicManager = ref(jp_p_musicManager)
   let l_musicManager = ref(0.0)
   try {
+    ignore(c_MusicManagerPlayerListener__uset_jouter(this.contents, p_jouter.contents))
     l_musicManager := p_musicManager.contents
     ignore(c_Object__init_0(this.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_MusicManager__initFields(this.contents))
-    ignore(c_MusicManager__uset_musicManager(this.contents, l_musicManager.contents))
+    ignore(c_MusicManagerPlayerListener__initFields(this.contents))
+    ignore(c_MusicManagerPlayerListener__uset_musicManager(this.contents, l_musicManager.contents))
     0.0
   } catch {
   | JReturn(jrv) => jrv
   }
 }
-and c_MusicManager__new_1 = (jp_p_musicManager) => {
+and c_MusicManagerPlayerListener__new_2 = (jp_p_jouter, jp_p_musicManager) => {
+  let p_jouter = ref(jp_p_jouter)
   let p_musicManager = ref(jp_p_musicManager)
   let this = ref(0.0)
   try {
-    ignore(c_MusicManager__clinit())
-    this := jnew(jcid_MusicManager, jsize_MusicManager)
-    ignore(c_MusicManager__init_1(this.contents, p_musicManager.contents))
+    ignore(c_MusicManagerPlayerListener__clinit())
+    this := jnew(jcid_MusicManagerPlayerListener, jsize_MusicManagerPlayerListener)
+    ignore(c_MusicManagerPlayerListener__init_2(this.contents, p_jouter.contents, p_musicManager.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -476,7 +479,7 @@ and c_MusicManager__new_1 = (jp_p_musicManager) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MusicManager__m_playerUpdate_3__pOSO = (jp_this, jp_p_player, jp_p_event, jp_p_eventData) => {
+and c_MusicManagerPlayerListener__m_playerUpdate_3__pOSO__xPlayer_String_Any = (jp_this, jp_p_player, jp_p_event, jp_p_eventData) => {
   let this = ref(jp_this)
   let p_player = ref(jp_p_player)
   let p_event = ref(jp_p_event)
@@ -488,12 +491,12 @@ and c_MusicManager__m_playerUpdate_3__pOSO = (jp_this, jp_p_player, jp_p_event, 
     l_player := p_player.contents
     l_event := p_event.contents
     l_eventData := p_eventData.contents
-    ignore(c_PreLogUtil__s_put_3__hSOS(l_event.contents, this.contents, jgetf_PROCESS(jgetf_commonStrings(c_MusicManager__uget_musicManager(this.contents)))))
+    ignore(c_PreLogUtil__s_put_3__hSOS(l_event.contents, this.contents, jgetf_PROCESS(jgetf_commonStrings(c_MusicManagerPlayerListener__uget_musicManager(this.contents)))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
     if (((l_event.contents == c_PlayerListener__sget_END_OF_MEDIA()) || (l_event.contents == c_PlayerListener__sget_STOPPED())) || (l_event.contents == c_PlayerListener__sget_CLOSED())) {
-      ignore(jm_reset_0(c_MusicManager__uget_musicManager(this.contents)))
+      ignore(jm_reset_0(c_MusicManagerPlayerListener__uget_musicManager(this.contents)))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }

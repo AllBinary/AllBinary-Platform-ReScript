@@ -93,7 +93,7 @@ and c_SavedCaptureImagesWorker__new_1 = (jp_p_savedCaptureGenericProfileDataWork
   | JReturn(jrv) => jrv
   }
 }
-and c_SavedCaptureImagesWorker__m_setThread_1__pO = (jp_this, jp_p_thread) => {
+and c_SavedCaptureImagesWorker__m_setThread_1__pO__xThread = (jp_this, jp_p_thread) => {
   let this = ref(jp_this)
   let p_thread = ref(jp_p_thread)
   let l_thread = ref(0.0)
@@ -173,12 +173,12 @@ and c_SavedCaptureImagesWorker__m_run_0 = (jp_this) => {
                   throw(JBreak)
                 }
                 if (jm_isFile_0(l_file.contents) != 0.0) {
-                  l_bufferedImage := c_ImageIO__s_read_1__hO(l_file.contents)
+                  l_bufferedImage := c_ImageIO__s_read_1__hO__xFile(l_file.contents)
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
                   ignore(c_SavedCaptureImagesWorker__sset_index(jladd(c_SavedCaptureImagesWorker__sget_index(), 1.0)))
-                  ignore(jm_add_1__hO(c_CapturedBufferedImagesCacheSingleton__s_getInstance_0(), c_BufferedImageFrameCacheable__new_2(l_bufferedImage.contents, l_frame.contents)))
+                  ignore(jm_add_1__hO__xBufferedImageFrameCacheable(c_CapturedBufferedImagesCacheSingleton__s_getInstance_0(), c_BufferedImageFrameCacheable__new_2(l_bufferedImage.contents, l_frame.contents)))
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
@@ -186,7 +186,7 @@ and c_SavedCaptureImagesWorker__m_run_0 = (jp_this) => {
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
-                  ignore(jm_fireEvent_1__hO(this.contents, l_capturedImageEvent.contents))
+                  ignore(jm_fireEvent_1__hO__xCapturedImageWorkerResultsEvent(this.contents, l_capturedImageEvent.contents))
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }

@@ -92,17 +92,17 @@ and c_AdvancedPlayerOwnedRTSLayers__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AdvancedPlayerOwnedRTSLayers__m_addUnit_1__pO = (jp_this, jp_p_rtsLayer) => {
+and c_AdvancedPlayerOwnedRTSLayers__m_addUnit_1__pO__xRTSLayer = (jp_this, jp_p_rtsLayer) => {
   let this = ref(jp_this)
   let p_rtsLayer = ref(jp_p_rtsLayer)
   let l_rtsLayer = ref(0.0)
   try {
     l_rtsLayer := p_rtsLayer.contents
-    ignore(jm_add_1__hO(c_AdvancedPlayerOwnedRTSLayers__uget_unitsList(this.contents), l_rtsLayer.contents))
+    ignore(jm_add_1__hO__xRTSLayer(c_AdvancedPlayerOwnedRTSLayers__uget_unitsList(this.contents), l_rtsLayer.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_add_1__hO(c_AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this.contents), l_rtsLayer.contents))
+    ignore(jm_add_1__hO__xRTSLayer(c_AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this.contents), l_rtsLayer.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -111,17 +111,17 @@ and c_AdvancedPlayerOwnedRTSLayers__m_addUnit_1__pO = (jp_this, jp_p_rtsLayer) =
   | JReturn(jrv) => jrv
   }
 }
-and c_AdvancedPlayerOwnedRTSLayers__m_addWaypoint_1__pO = (jp_this, jp_p_rtsLayer) => {
+and c_AdvancedPlayerOwnedRTSLayers__m_addWaypoint_1__pO__xRTSLayer = (jp_this, jp_p_rtsLayer) => {
   let this = ref(jp_this)
   let p_rtsLayer = ref(jp_p_rtsLayer)
   let l_rtsLayer = ref(0.0)
   try {
     l_rtsLayer := p_rtsLayer.contents
-    ignore(jm_add_1__hO(c_AdvancedPlayerOwnedRTSLayers__uget_waypointsList(this.contents), l_rtsLayer.contents))
+    ignore(jm_add_1__hO__xRTSLayer(c_AdvancedPlayerOwnedRTSLayers__uget_waypointsList(this.contents), l_rtsLayer.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_add_1__hO(c_AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this.contents), l_rtsLayer.contents))
+    ignore(jm_add_1__hO__xRTSLayer(c_AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this.contents), l_rtsLayer.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -130,21 +130,21 @@ and c_AdvancedPlayerOwnedRTSLayers__m_addWaypoint_1__pO = (jp_this, jp_p_rtsLaye
   | JReturn(jrv) => jrv
   }
 }
-and c_AdvancedPlayerOwnedRTSLayers__m_addBase_1__pO = (jp_this, jp_p_rtsLayer) => {
+and c_AdvancedPlayerOwnedRTSLayers__m_addBase_1__pO__xRTSLayer = (jp_this, jp_p_rtsLayer) => {
   let this = ref(jp_this)
   let p_rtsLayer = ref(jp_p_rtsLayer)
   let l_rtsLayer = ref(0.0)
   try {
     l_rtsLayer := p_rtsLayer.contents
-    ignore(jm_add_1__hO(c_AdvancedPlayerOwnedRTSLayers__uget_baseList(this.contents), l_rtsLayer.contents))
+    ignore(jm_add_1__hO__xRTSLayer(c_AdvancedPlayerOwnedRTSLayers__uget_baseList(this.contents), l_rtsLayer.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_add_1__hO(c_AdvancedPlayerOwnedRTSLayers__uget_buildingList(this.contents), l_rtsLayer.contents))
+    ignore(jm_add_1__hO__xRTSLayer(c_AdvancedPlayerOwnedRTSLayers__uget_buildingList(this.contents), l_rtsLayer.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_add_1__hO(c_AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this.contents), l_rtsLayer.contents))
+    ignore(jm_add_1__hO__xRTSLayer(c_AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this.contents), l_rtsLayer.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -153,21 +153,21 @@ and c_AdvancedPlayerOwnedRTSLayers__m_addBase_1__pO = (jp_this, jp_p_rtsLayer) =
   | JReturn(jrv) => jrv
   }
 }
-and c_AdvancedPlayerOwnedRTSLayers__m_addGarrison_1__pO = (jp_this, jp_p_rtsLayer) => {
+and c_AdvancedPlayerOwnedRTSLayers__m_addGarrison_1__pO__xRTSLayer = (jp_this, jp_p_rtsLayer) => {
   let this = ref(jp_this)
   let p_rtsLayer = ref(jp_p_rtsLayer)
   let l_rtsLayer = ref(0.0)
   try {
     l_rtsLayer := p_rtsLayer.contents
-    ignore(jm_add_1__hO(c_AdvancedPlayerOwnedRTSLayers__uget_garrisonList(this.contents), l_rtsLayer.contents))
+    ignore(jm_add_1__hO__xRTSLayer(c_AdvancedPlayerOwnedRTSLayers__uget_garrisonList(this.contents), l_rtsLayer.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_add_1__hO(c_AdvancedPlayerOwnedRTSLayers__uget_buildingList(this.contents), l_rtsLayer.contents))
+    ignore(jm_add_1__hO__xRTSLayer(c_AdvancedPlayerOwnedRTSLayers__uget_buildingList(this.contents), l_rtsLayer.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_add_1__hO(c_AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this.contents), l_rtsLayer.contents))
+    ignore(jm_add_1__hO__xRTSLayer(c_AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this.contents), l_rtsLayer.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -176,21 +176,21 @@ and c_AdvancedPlayerOwnedRTSLayers__m_addGarrison_1__pO = (jp_this, jp_p_rtsLaye
   | JReturn(jrv) => jrv
   }
 }
-and c_AdvancedPlayerOwnedRTSLayers__m_addHouse_1__pO = (jp_this, jp_p_rtsLayer) => {
+and c_AdvancedPlayerOwnedRTSLayers__m_addHouse_1__pO__xRTSLayer = (jp_this, jp_p_rtsLayer) => {
   let this = ref(jp_this)
   let p_rtsLayer = ref(jp_p_rtsLayer)
   let l_rtsLayer = ref(0.0)
   try {
     l_rtsLayer := p_rtsLayer.contents
-    ignore(jm_add_1__hO(c_AdvancedPlayerOwnedRTSLayers__uget_houseList(this.contents), l_rtsLayer.contents))
+    ignore(jm_add_1__hO__xRTSLayer(c_AdvancedPlayerOwnedRTSLayers__uget_houseList(this.contents), l_rtsLayer.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_add_1__hO(c_AdvancedPlayerOwnedRTSLayers__uget_buildingList(this.contents), l_rtsLayer.contents))
+    ignore(jm_add_1__hO__xRTSLayer(c_AdvancedPlayerOwnedRTSLayers__uget_buildingList(this.contents), l_rtsLayer.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_add_1__hO(c_AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this.contents), l_rtsLayer.contents))
+    ignore(jm_add_1__hO__xRTSLayer(c_AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this.contents), l_rtsLayer.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -199,21 +199,21 @@ and c_AdvancedPlayerOwnedRTSLayers__m_addHouse_1__pO = (jp_this, jp_p_rtsLayer) 
   | JReturn(jrv) => jrv
   }
 }
-and c_AdvancedPlayerOwnedRTSLayers__m_addLab_1__pO = (jp_this, jp_p_rtsLayer) => {
+and c_AdvancedPlayerOwnedRTSLayers__m_addLab_1__pO__xRTSLayer = (jp_this, jp_p_rtsLayer) => {
   let this = ref(jp_this)
   let p_rtsLayer = ref(jp_p_rtsLayer)
   let l_rtsLayer = ref(0.0)
   try {
     l_rtsLayer := p_rtsLayer.contents
-    ignore(jm_add_1__hO(c_AdvancedPlayerOwnedRTSLayers__uget_labList(this.contents), l_rtsLayer.contents))
+    ignore(jm_add_1__hO__xRTSLayer(c_AdvancedPlayerOwnedRTSLayers__uget_labList(this.contents), l_rtsLayer.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_add_1__hO(c_AdvancedPlayerOwnedRTSLayers__uget_buildingList(this.contents), l_rtsLayer.contents))
+    ignore(jm_add_1__hO__xRTSLayer(c_AdvancedPlayerOwnedRTSLayers__uget_buildingList(this.contents), l_rtsLayer.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_add_1__hO(c_AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this.contents), l_rtsLayer.contents))
+    ignore(jm_add_1__hO__xRTSLayer(c_AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this.contents), l_rtsLayer.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -222,21 +222,21 @@ and c_AdvancedPlayerOwnedRTSLayers__m_addLab_1__pO = (jp_this, jp_p_rtsLayer) =>
   | JReturn(jrv) => jrv
   }
 }
-and c_AdvancedPlayerOwnedRTSLayers__m_addFactory_1__pO = (jp_this, jp_p_rtsLayer) => {
+and c_AdvancedPlayerOwnedRTSLayers__m_addFactory_1__pO__xRTSLayer = (jp_this, jp_p_rtsLayer) => {
   let this = ref(jp_this)
   let p_rtsLayer = ref(jp_p_rtsLayer)
   let l_rtsLayer = ref(0.0)
   try {
     l_rtsLayer := p_rtsLayer.contents
-    ignore(jm_add_1__hO(c_AdvancedPlayerOwnedRTSLayers__uget_factoryList(this.contents), l_rtsLayer.contents))
+    ignore(jm_add_1__hO__xRTSLayer(c_AdvancedPlayerOwnedRTSLayers__uget_factoryList(this.contents), l_rtsLayer.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_add_1__hO(c_AdvancedPlayerOwnedRTSLayers__uget_buildingList(this.contents), l_rtsLayer.contents))
+    ignore(jm_add_1__hO__xRTSLayer(c_AdvancedPlayerOwnedRTSLayers__uget_buildingList(this.contents), l_rtsLayer.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_add_1__hO(c_AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this.contents), l_rtsLayer.contents))
+    ignore(jm_add_1__hO__xRTSLayer(c_AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this.contents), l_rtsLayer.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -245,17 +245,17 @@ and c_AdvancedPlayerOwnedRTSLayers__m_addFactory_1__pO = (jp_this, jp_p_rtsLayer
   | JReturn(jrv) => jrv
   }
 }
-and c_AdvancedPlayerOwnedRTSLayers__m_removeUnit_1__pO = (jp_this, jp_p_gameLayer) => {
+and c_AdvancedPlayerOwnedRTSLayers__m_removeUnit_1__pO__xAllBinaryGameLayer = (jp_this, jp_p_gameLayer) => {
   let this = ref(jp_this)
   let p_gameLayer = ref(jp_p_gameLayer)
   let l_gameLayer = ref(0.0)
   try {
     l_gameLayer := p_gameLayer.contents
-    ignore(jm_remove_1__hO(c_AdvancedPlayerOwnedRTSLayers__uget_unitsList(this.contents), l_gameLayer.contents))
+    ignore(jm_remove_1__hO__xAllBinaryGameLayer(c_AdvancedPlayerOwnedRTSLayers__uget_unitsList(this.contents), l_gameLayer.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_remove_1__hO(c_AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this.contents), l_gameLayer.contents))
+    ignore(jm_remove_1__hO__xAllBinaryGameLayer(c_AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this.contents), l_gameLayer.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -264,17 +264,17 @@ and c_AdvancedPlayerOwnedRTSLayers__m_removeUnit_1__pO = (jp_this, jp_p_gameLaye
   | JReturn(jrv) => jrv
   }
 }
-and c_AdvancedPlayerOwnedRTSLayers__m_removeWaypoint_1__pO = (jp_this, jp_p_gameLayer) => {
+and c_AdvancedPlayerOwnedRTSLayers__m_removeWaypoint_1__pO__xAllBinaryGameLayer = (jp_this, jp_p_gameLayer) => {
   let this = ref(jp_this)
   let p_gameLayer = ref(jp_p_gameLayer)
   let l_gameLayer = ref(0.0)
   try {
     l_gameLayer := p_gameLayer.contents
-    ignore(jm_remove_1__hO(c_AdvancedPlayerOwnedRTSLayers__uget_waypointsList(this.contents), l_gameLayer.contents))
+    ignore(jm_remove_1__hO__xAllBinaryGameLayer(c_AdvancedPlayerOwnedRTSLayers__uget_waypointsList(this.contents), l_gameLayer.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_remove_1__hO(c_AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this.contents), l_gameLayer.contents))
+    ignore(jm_remove_1__hO__xAllBinaryGameLayer(c_AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this.contents), l_gameLayer.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -315,38 +315,38 @@ and c_AdvancedPlayerOwnedRTSLayers__m_getTotalBuildings_0 = (jp_this) => {
   let this = ref(jp_this)
     ji((ji((ji((ji((jm_size_0(c_AdvancedPlayerOwnedRTSLayers__uget_baseList(this.contents)) +. jm_size_0(c_AdvancedPlayerOwnedRTSLayers__uget_garrisonList(this.contents)))) +. jm_size_0(c_AdvancedPlayerOwnedRTSLayers__uget_houseList(this.contents)))) +. jm_size_0(c_AdvancedPlayerOwnedRTSLayers__uget_labList(this.contents)))) +. jm_size_0(c_AdvancedPlayerOwnedRTSLayers__uget_factoryList(this.contents))))
 }
-and c_AdvancedPlayerOwnedRTSLayers__m_removeBuilding_1__pO = (jp_this, jp_p_layerInterface) => {
+and c_AdvancedPlayerOwnedRTSLayers__m_removeBuilding_1__pO__xAllBinaryGameLayer = (jp_this, jp_p_layerInterface) => {
   let this = ref(jp_this)
   let p_layerInterface = ref(jp_p_layerInterface)
   let l_layerInterface = ref(0.0)
   try {
     l_layerInterface := p_layerInterface.contents
-    ignore(jm_add_1__hO(c_AdvancedPlayerOwnedRTSLayers__uget_buildingList(this.contents), l_layerInterface.contents))
+    ignore(jm_add_1__hO__xAllBinaryGameLayer(c_AdvancedPlayerOwnedRTSLayers__uget_buildingList(this.contents), l_layerInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    if (jm_remove_1__hO(jm_getBaseList_0(this.contents), l_layerInterface.contents) != 0.0) {
-      ignore(jm_remove_1__hO(c_AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this.contents), l_layerInterface.contents))
+    if (jm_remove_1__hO__xAllBinaryGameLayer(jm_getBaseList_0(this.contents), l_layerInterface.contents) != 0.0) {
+      ignore(jm_remove_1__hO__xAllBinaryGameLayer(c_AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this.contents), l_layerInterface.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-    } else if (jm_remove_1__hO(jm_getFactoryList_0(this.contents), l_layerInterface.contents) != 0.0) {
-      ignore(jm_remove_1__hO(c_AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this.contents), l_layerInterface.contents))
+    } else if (jm_remove_1__hO__xAllBinaryGameLayer(jm_getFactoryList_0(this.contents), l_layerInterface.contents) != 0.0) {
+      ignore(jm_remove_1__hO__xAllBinaryGameLayer(c_AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this.contents), l_layerInterface.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-    } else if (jm_remove_1__hO(jm_getGarrisonList_0(this.contents), l_layerInterface.contents) != 0.0) {
-      ignore(jm_remove_1__hO(c_AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this.contents), l_layerInterface.contents))
+    } else if (jm_remove_1__hO__xAllBinaryGameLayer(jm_getGarrisonList_0(this.contents), l_layerInterface.contents) != 0.0) {
+      ignore(jm_remove_1__hO__xAllBinaryGameLayer(c_AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this.contents), l_layerInterface.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-    } else if (jm_remove_1__hO(jm_getLabList_0(this.contents), l_layerInterface.contents) != 0.0) {
-      ignore(jm_remove_1__hO(c_AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this.contents), l_layerInterface.contents))
+    } else if (jm_remove_1__hO__xAllBinaryGameLayer(jm_getLabList_0(this.contents), l_layerInterface.contents) != 0.0) {
+      ignore(jm_remove_1__hO__xAllBinaryGameLayer(c_AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this.contents), l_layerInterface.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-    } else if (jm_remove_1__hO(jm_getHouseList_0(this.contents), l_layerInterface.contents) != 0.0) {
-      ignore(jm_remove_1__hO(c_AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this.contents), l_layerInterface.contents))
+    } else if (jm_remove_1__hO__xAllBinaryGameLayer(jm_getHouseList_0(this.contents), l_layerInterface.contents) != 0.0) {
+      ignore(jm_remove_1__hO__xAllBinaryGameLayer(c_AdvancedPlayerOwnedRTSLayers__uget_rtsLayerList(this.contents), l_layerInterface.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }

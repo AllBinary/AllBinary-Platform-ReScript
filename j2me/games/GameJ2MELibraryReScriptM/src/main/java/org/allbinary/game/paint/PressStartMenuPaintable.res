@@ -100,7 +100,7 @@ and c_PressStartMenuPaintable__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_PressStartMenuPaintable__m_updateMeasurement_1__pO = (jp_this, jp_p_graphics) => {
+and c_PressStartMenuPaintable__m_updateMeasurement_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -115,7 +115,7 @@ and c_PressStartMenuPaintable__m_updateMeasurement_1__pO = (jp_this, jp_p_graphi
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_PressStartMenuPaintable__uset_line(this.contents, ji(((ji(jr_imul(4.0, c_MyFontProcessor__s_defaultCharWidth_1__hO(l_font.contents)))) +. (jishr(jm_getHeight_0(l_font.contents), 1.0))))))
+    ignore(c_PressStartMenuPaintable__uset_line(this.contents, ji(((ji(jr_imul(4.0, c_MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font.contents)))) +. (jishr(jm_getHeight_0(l_font.contents), 1.0))))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -128,7 +128,7 @@ and c_PressStartMenuPaintable__m_updateMeasurement_1__pO = (jp_this, jp_p_graphi
   | JReturn(jrv) => jrv
   }
 }
-and c_PressStartMenuPaintable__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_PressStartMenuPaintable__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -148,7 +148,7 @@ and c_PressStartMenuPaintable__m_paint_1__pO = (jp_this, jp_p_graphics) => {
       }
     }
     if (jm_isFlash_0(this.contents) != 0.0) {
-      ignore(jm_process_1__hO(c_PressStartMenuPaintable__uget_myFontProcessor(this.contents), l_graphics.contents))
+      ignore(jm_process_1__hO__xGraphics(c_PressStartMenuPaintable__uget_myFontProcessor(this.contents), l_graphics.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }

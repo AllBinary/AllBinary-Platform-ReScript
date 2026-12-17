@@ -57,7 +57,7 @@ and c_MouseActionScriptInput__init_1 = (jp_this, jp_p_node) => {
   let l_actionNode = ref(0.0)
   let l_nodeList = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N70923 = ref(0.0)
+  let jfirst_N72221 = ref(0.0)
   let l_childNode = ref(0.0)
   let l_buttons = ref(0.0)
   let l_mouseXNode = ref(0.0)
@@ -92,11 +92,11 @@ and c_MouseActionScriptInput__init_1 = (jp_this, jp_p_node) => {
         throw(JReturn(0.0))
       }
       l_index := 0.0
-      jfirst_N70923 := 1.0
-      if !((jfirst_N70923.contents != 0.0)) {
+      jfirst_N72221 := 1.0
+      if !((jfirst_N72221.contents != 0.0)) {
         l_index := ji((l_index.contents +. 1.0))
       }
-      jfirst_N70923 := 0.0
+      jfirst_N72221 := 0.0
       try {
         while !(!((l_index.contents < jm_getLength_0(l_nodeList.contents)))) {
             l_childNode := jm_item_1__hI(l_nodeList.contents, l_index.contents)
@@ -104,7 +104,7 @@ and c_MouseActionScriptInput__init_1 = (jp_this, jp_p_node) => {
               throw(JBreak)
             }
             if (jm_compareTo_1__hS(jm_getNodeName_0(l_childNode.contents), c_MouseActionScriptInputData__sget_BUTTONS()) == 0.0) {
-              l_buttons := c_DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode.contents)
+              l_buttons := c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode.contents)
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
@@ -117,7 +117,7 @@ and c_MouseActionScriptInput__init_1 = (jp_this, jp_p_node) => {
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
-              l_mouseXString := c_DomNodeHelper__s_getTextNodeValue_1__hO(l_mouseXNode.contents)
+              l_mouseXString := c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_mouseXNode.contents)
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
@@ -129,7 +129,7 @@ and c_MouseActionScriptInput__init_1 = (jp_this, jp_p_node) => {
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
-              l_mouseYString := c_DomNodeHelper__s_getTextNodeValue_1__hO(l_mouseYNode.contents)
+              l_mouseYString := c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_mouseYNode.contents)
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
@@ -141,7 +141,7 @@ and c_MouseActionScriptInput__init_1 = (jp_this, jp_p_node) => {
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
-              ignore(jm_setPoint_1__hO(this.contents, l_newPoint.contents))
+              ignore(jm_setPoint_1__hO__xPoint(this.contents, l_newPoint.contents))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
@@ -151,10 +151,10 @@ and c_MouseActionScriptInput__init_1 = (jp_this, jp_p_node) => {
                 throw(JBreak)
               }
             }
-          if !((jfirst_N70923.contents != 0.0)) {
+          if !((jfirst_N72221.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N70923 := 0.0
+          jfirst_N72221 := 0.0
         }
       } catch {
       | JBreak => ()
@@ -235,7 +235,7 @@ and c_MouseActionScriptInput__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MouseActionScriptInput__m_setPoint_1__pO = (jp_this, jp_p_point) => {
+and c_MouseActionScriptInput__m_setPoint_1__pO__xPoint = (jp_this, jp_p_point) => {
   let this = ref(jp_this)
   let p_point = ref(jp_p_point)
   let l_point = ref(0.0)
@@ -292,7 +292,7 @@ and c_MouseActionScriptInput__m_toHashMap_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MouseActionScriptInput__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_MouseActionScriptInput__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -301,7 +301,7 @@ and c_MouseActionScriptInput__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
   let l_hashMap = ref(0.0)
   try {
     l_document := p_document.contents
-    l_node := c_BasicProfileActionScriptInput__m_toXmlNode_1__hO(this.contents, l_document.contents)
+    l_node := c_BasicProfileActionScriptInput__m_toXmlNode_1__hO__xDocument(this.contents, l_document.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -309,7 +309,7 @@ and c_MouseActionScriptInput__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hO(l_node.contents, l_mouseNode.contents))
+    ignore(jm_appendChild_1__hO__xNode(l_node.contents, l_mouseNode.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -325,7 +325,7 @@ and c_MouseActionScriptInput__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hU(l_mouseNode.contents, c_ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document.contents, c_MouseActionScriptInputData__sget_MOVE(), l_hashMap.contents)))
+    ignore(jm_appendChild_1__hU(l_mouseNode.contents, c_ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap(l_document.contents, c_MouseActionScriptInputData__sget_MOVE(), l_hashMap.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -334,7 +334,7 @@ and c_MouseActionScriptInput__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MouseActionScriptInput__m_process_1__pO = (jp_this, jp_p_frame) => {
+and c_MouseActionScriptInput__m_process_1__pO__xLong = (jp_this, jp_p_frame) => {
   let this = ref(jp_this)
   let p_frame = ref(jp_p_frame)
   let l_frame = ref(0.0)

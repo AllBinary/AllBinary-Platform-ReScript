@@ -80,7 +80,7 @@ and c_StoreFrontsRequestHelperFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_StoreFrontsRequestHelperFactory__m_getInstance_2__pOO = (jp_this, jp_p_hashMap, jp_p_pageContext) => {
+and c_StoreFrontsRequestHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext = (jp_this, jp_p_hashMap, jp_p_pageContext) => {
   let this = ref(jp_this)
   let p_hashMap = ref(jp_p_hashMap)
   let p_pageContext = ref(jp_p_pageContext)
@@ -88,7 +88,7 @@ and c_StoreFrontsRequestHelperFactory__m_getInstance_2__pOO = (jp_this, jp_p_has
   let l_pageContext = ref(0.0)
     l_hashMap := p_hashMap.contents
     l_pageContext := p_pageContext.contents
-    c_HelperFactory__s_getInstance_4__hSSOO(c_StoreFrontsRequestHelperFactory__uget_FACTORYNAME(this.contents), c_StoreFrontsRequestHelperFactory__uget_CLASSNAME(this.contents), l_hashMap.contents, l_pageContext.contents)
+    c_HelperFactory__s_getInstance_4__hSSOO__xString_String_HashMap_PageContext(c_StoreFrontsRequestHelperFactory__uget_FACTORYNAME(this.contents), c_StoreFrontsRequestHelperFactory__uget_CLASSNAME(this.contents), l_hashMap.contents, l_pageContext.contents)
 }
 // The String literals (UTF-16 code units) of this file
 jr_deflit("jls_7e8455123fedd53f", [97, 100, 109, 105, 110, 46, 116, 97, 103, 104, 101, 108, 112, 101, 114, 115, 46, 83, 116, 111, 114, 101, 70, 114, 111, 110, 116, 115, 82, 101, 113, 117, 101, 115, 116, 72, 101, 108, 112, 101, 114])

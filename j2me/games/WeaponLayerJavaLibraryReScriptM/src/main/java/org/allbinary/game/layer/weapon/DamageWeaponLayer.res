@@ -70,7 +70,7 @@ and c_DamageWeaponLayer__init_11 = (jp_this, jp_p_name, jp_p_remoteInfo, jp_p_mo
       throw(JReturn(0.0))
     }
     ignore(c_DamageWeaponLayer__initFields(this.contents))
-    ignore(jm_setCollidableInferface_1__hO(this.contents, c_CollidableDamageWeaponBehavior__new_1(1.0)))
+    ignore(jm_setCollidableInferface_1__hO__xCollidableDamageWeaponBehavior(this.contents, c_CollidableDamageWeaponBehavior__new_1(1.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

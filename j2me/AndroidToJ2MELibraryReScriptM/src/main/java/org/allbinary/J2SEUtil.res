@@ -71,7 +71,7 @@ and c_J2SEUtil__s_getInstance_0 = () => {
     ignore(c_J2SEUtil__clinit())
     c_J2SEUtil__sget_instance()
 }
-and c_J2SEUtil__m_getHashMapAsArray_1__pO = (jp_this, jp_p_hashMap) => {
+and c_J2SEUtil__m_getHashMapAsArray_1__pO__xHashMap = (jp_this, jp_p_hashMap) => {
   let this = ref(jp_this)
   let p_hashMap = ref(jp_p_hashMap)
   let l_hashMap = ref(0.0)
@@ -87,7 +87,7 @@ and c_J2SEUtil__m_getHashMapAsArray_1__pO = (jp_this, jp_p_hashMap) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_J2SEUtil__m_getMapAsArray_1__pO = (jp_this, jp_p_map) => {
+and c_J2SEUtil__m_getMapAsArray_1__pO__xMap = (jp_this, jp_p_map) => {
   let this = ref(jp_this)
   let p_map = ref(jp_p_map)
   let l_map = ref(0.0)
@@ -103,7 +103,7 @@ and c_J2SEUtil__m_getMapAsArray_1__pO = (jp_this, jp_p_map) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_J2SEUtil__m_getSetAsArray_1__pO = (jp_this, jp_p_set) => {
+and c_J2SEUtil__m_getSetAsArray_1__pO__xSet = (jp_this, jp_p_set) => {
   let this = ref(jp_this)
   let p_set = ref(jp_p_set)
   let l_set = ref(0.0)

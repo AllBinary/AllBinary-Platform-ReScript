@@ -71,7 +71,7 @@ and c_AlphaBaseProcessor__s_getInstance_0 = () => {
     ignore(c_AlphaBaseProcessor__clinit())
     c_AlphaBaseProcessor__sget_instance()
 }
-and c_AlphaBaseProcessor__m_setAlpha_4__pOOOI = (jp_this, jp_p_imageModifierUtil, jp_p_originalImage, jp_p_imageToShow, jp_p_alpha) => {
+and c_AlphaBaseProcessor__m_setAlpha_4__pOOOI__xImageModifierUtil_Image_Image_int = (jp_this, jp_p_imageModifierUtil, jp_p_originalImage, jp_p_imageToShow, jp_p_alpha) => {
   let this = ref(jp_this)
   let p_imageModifierUtil = ref(jp_p_imageModifierUtil)
   let p_originalImage = ref(jp_p_originalImage)

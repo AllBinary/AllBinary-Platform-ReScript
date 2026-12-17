@@ -188,7 +188,7 @@ and c_LicenseClientAndServerTest__m_test_0 = (jp_this) => {
                       if (jexc.contents != 0.0) {
                         throw(JBreak)
                       }
-                      ignore(jm_write_1__hO(c_LicenseInitInfoUtil__s_getInstance_0(), l_licenseInitInfo.contents))
+                      ignore(jm_write_1__hO__xLicenseInitInfo(c_LicenseInitInfoUtil__s_getInstance_0(), l_licenseInitInfo.contents))
                       if (jexc.contents != 0.0) {
                         throw(JBreak)
                       }

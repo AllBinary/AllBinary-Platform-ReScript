@@ -87,17 +87,17 @@ and c_WebStoreAdminUser__new_1 = (jp_p_userHashMap) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_WebStoreAdminUser__m_validateSession_1__pO = (jp_this, jp_p_weblisketSession) => {
+and c_WebStoreAdminUser__m_validateSession_1__pO__xWeblisketSessionInterface = (jp_this, jp_p_weblisketSession) => {
   let this = ref(jp_this)
   let p_weblisketSession = ref(jp_p_weblisketSession)
   let l_weblisketSession = ref(0.0)
   try {
     l_weblisketSession := p_weblisketSession.contents
-    ignore(c_User__m_validateSession_1__hO(this.contents, l_weblisketSession.contents))
+    ignore(c_User__m_validateSession_1__hO__xWeblisketSessionInterface(this.contents, l_weblisketSession.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_updateSession_1__hO(this.contents, l_weblisketSession.contents))
+    ignore(jm_updateSession_1__hO__xWeblisketSessionInterface(this.contents, l_weblisketSession.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -106,7 +106,7 @@ and c_WebStoreAdminUser__m_validateSession_1__pO = (jp_this, jp_p_weblisketSessi
   | JReturn(jrv) => jrv
   }
 }
-and c_WebStoreAdminUser__m_updateSession_1__pO = (jp_this, jp_p_weblisketSession) => {
+and c_WebStoreAdminUser__m_updateSession_1__pO__xWeblisketSessionInterface = (jp_this, jp_p_weblisketSession) => {
   let this = ref(jp_this)
   let p_weblisketSession = ref(jp_p_weblisketSession)
   let l_weblisketSession = ref(0.0)

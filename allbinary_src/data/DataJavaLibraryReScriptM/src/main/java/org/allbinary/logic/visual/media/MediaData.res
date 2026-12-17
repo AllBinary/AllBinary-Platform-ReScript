@@ -95,7 +95,7 @@ and c_MediaData__m_getExtension_0 = (jp_this) => {
   let this = ref(jp_this)
     c_MediaData__uget_extension(this.contents)
 }
-and c_MediaData__m_isConvertableTo_1__pO = (jp_this, jp_p_mediaData) => {
+and c_MediaData__m_isConvertableTo_1__pO__xMediaData = (jp_this, jp_p_mediaData) => {
   let this = ref(jp_this)
   let p_mediaData = ref(jp_p_mediaData)
   let l_mediaData = ref(0.0)

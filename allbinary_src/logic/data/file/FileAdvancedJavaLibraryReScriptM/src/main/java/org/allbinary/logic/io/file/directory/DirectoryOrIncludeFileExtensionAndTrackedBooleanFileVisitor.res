@@ -110,7 +110,7 @@ and c_DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__new_2 = (jp_p
   | JReturn(jrv) => jrv
   }
 }
-and c_DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_1__pO = (jp_this, jp_p_file) => {
+and c_DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_1__pO__xAbFile = (jp_this, jp_p_file) => {
   let this = ref(jp_this)
   let p_file = ref(jp_p_file)
   let l_file = ref(0.0)
@@ -119,13 +119,13 @@ and c_DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_1__pO
       1.0
     } else {
       if ((c_DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_includesString(this.contents) == 0.0) || (jm_indexOf_1__hS(jm_getAbsolutePath_0(l_file.contents), c_DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_includesString(this.contents)) >= 0.0)) {
-        c_IncludeFileExtensionsBooleanFileVisitor__m_visit_1__hO(this.contents, l_file.contents)
+        c_IncludeFileExtensionsBooleanFileVisitor__m_visit_1__hO__xAbFile(this.contents, l_file.contents)
       } else {
         0.0
       }
     }
 }
-and c_DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_2__pOS = (jp_this, jp_p_file, jp_p_fileNameString) => {
+and c_DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_2__pOS__xAbFile_String = (jp_this, jp_p_file, jp_p_fileNameString) => {
   let this = ref(jp_this)
   let p_file = ref(jp_p_file)
   let p_fileNameString = ref(jp_p_fileNameString)
@@ -139,10 +139,10 @@ and c_DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_2__pO
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    if (c_IncludeFileExtensionsBooleanFileVisitor__m_visit_2__hOS(this.contents, l_file.contents, l_fileNameString.contents) != 0.0) {
+    if (c_IncludeFileExtensionsBooleanFileVisitor__m_visit_2__hOS__xAbFile_String(this.contents, l_file.contents, l_fileNameString.contents) != 0.0) {
       if (jnot((((((jm_contains_1__hS(l_filePath.contents, jgetf_APPLICATION(c_DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings(this.contents))) != 0.0) || (jm_contains_1__hS(l_filePath.contents, jgetf_APP(c_DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings(this.contents))) != 0.0)) || (jm_contains_1__hS(l_filePath.contents, jgetf_HTML_TEMP(c_DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings(this.contents))) != 0.0)) ? 1.0 : 0.0))) != 0.0) {
         if (jnot(((((jm_contains_1__hS(l_filePath.contents, jgetf_TARGET_PATH_WINDOWS(c_DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings(this.contents))) != 0.0) || (jm_contains_1__hS(l_filePath.contents, jgetf_TARGET_PATH_UNIX(c_DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings(this.contents))) != 0.0)) ? 1.0 : 0.0))) != 0.0) {
-          if (jm_isTracked_1__hO(c_DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_gitProcessHelper(this.contents), l_file.contents) != 0.0) {
+          if (jm_isTracked_1__hO__xAbFile(c_DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_gitProcessHelper(this.contents), l_file.contents) != 0.0) {
             throw(JReturn(1.0))
           } else {
             ()

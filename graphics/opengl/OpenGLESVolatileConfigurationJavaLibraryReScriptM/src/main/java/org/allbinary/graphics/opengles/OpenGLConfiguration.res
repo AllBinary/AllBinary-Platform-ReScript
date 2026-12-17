@@ -192,7 +192,7 @@ and c_OpenGLConfiguration__m_init_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_OpenGLConfiguration__m_update_2__pOZ = (jp_this, jp_p_gameFeature, jp_p_colorLocked) => {
+and c_OpenGLConfiguration__m_update_2__pOZ__xFeature_boolean = (jp_this, jp_p_gameFeature, jp_p_colorLocked) => {
   let this = ref(jp_this)
   let p_gameFeature = ref(jp_p_gameFeature)
   let p_colorLocked = ref(jp_p_colorLocked)
@@ -214,7 +214,7 @@ and c_OpenGLConfiguration__m_update_2__pOZ = (jp_this, jp_p_gameFeature, jp_p_co
     }
     l_modified := 0.0
     if (l_gameFeature.contents == jgetf_OPENGL(l_openGLFeatureFactory.contents)) {
-      if (jm_isFeature_1__hO(l_features.contents, l_gameFeature.contents) != 0.0) {
+      if (jm_isFeature_1__hO__xFeature(l_features.contents, l_gameFeature.contents) != 0.0) {
         if (jnot(jm_isOpenGL_0(this.contents)) != 0.0) {
           ignore(jm_setOpenGL_1__hZ(this.contents, 1.0))
           if (jexc.contents != 0.0) {
@@ -231,9 +231,9 @@ and c_OpenGLConfiguration__m_update_2__pOZ = (jp_this, jp_p_gameFeature, jp_p_co
       }
     }
     if ((l_gameFeature.contents == jgetf_OPENGL_AND_GAME_HAVE_DIFFERENT_THREADS(l_openGLFeatureFactory.contents)) || (l_gameFeature.contents == jgetf_OPENGL_AS_GAME_THREAD(l_openGLFeatureFactory.contents))) {
-      if (jm_isFeature_1__hO(l_features.contents, l_gameFeature.contents) != 0.0) {
+      if (jm_isFeature_1__hO__xFeature(l_features.contents, l_gameFeature.contents) != 0.0) {
         if (l_gameFeature.contents != jm_getType_0(this.contents)) {
-          ignore(jm_setType_1__hO(this.contents, l_gameFeature.contents))
+          ignore(jm_setType_1__hO__xOpenGLFeature(this.contents, l_gameFeature.contents))
           if (jexc.contents != 0.0) {
             throw(JReturn(0.0))
           }
@@ -242,9 +242,9 @@ and c_OpenGLConfiguration__m_update_2__pOZ = (jp_this, jp_p_gameFeature, jp_p_co
       }
     }
     if (((l_gameFeature.contents == jgetf_IMAGE_COLOR_DEPTH_4444(l_openGLFeatureFactory.contents)) || (l_gameFeature.contents == jgetf_IMAGE_COLOR_DEPTH_565(l_openGLFeatureFactory.contents))) || (l_gameFeature.contents == jgetf_IMAGE_COLOR_DEPTH_8888(l_openGLFeatureFactory.contents))) {
-      if (jm_isFeature_1__hO(l_features.contents, l_gameFeature.contents) != 0.0) {
+      if (jm_isFeature_1__hO__xFeature(l_features.contents, l_gameFeature.contents) != 0.0) {
         if (jm_getImageColor_0(this.contents) != l_gameFeature.contents) {
-          ignore(jm_setImageColor_1__hO(this.contents, l_gameFeature.contents))
+          ignore(jm_setImageColor_1__hO__xOpenGLFeature(this.contents, l_gameFeature.contents))
           if (jexc.contents != 0.0) {
             throw(JReturn(0.0))
           }
@@ -271,9 +271,9 @@ and c_OpenGLConfiguration__m_update_2__pOZ = (jp_this, jp_p_gameFeature, jp_p_co
       }
     }
     if (((l_gameFeature.contents == jgetf_OPENGL_COLOR_DEPTH_4444(l_openGLFeatureFactory.contents)) || (l_gameFeature.contents == jgetf_OPENGL_COLOR_DEPTH_565(l_openGLFeatureFactory.contents))) || (l_gameFeature.contents == jgetf_OPENGL_COLOR_DEPTH_8888(l_openGLFeatureFactory.contents))) {
-      if (jm_isFeature_1__hO(l_features.contents, l_gameFeature.contents) != 0.0) {
+      if (jm_isFeature_1__hO__xFeature(l_features.contents, l_gameFeature.contents) != 0.0) {
         if (jm_getColor_0(this.contents) != l_gameFeature.contents) {
-          ignore(jm_setColor_1__hO(this.contents, l_gameFeature.contents))
+          ignore(jm_setColor_1__hO__xOpenGLFeature(this.contents, l_gameFeature.contents))
           if (jexc.contents != 0.0) {
             throw(JReturn(0.0))
           }
@@ -282,8 +282,8 @@ and c_OpenGLConfiguration__m_update_2__pOZ = (jp_this, jp_p_gameFeature, jp_p_co
       }
     }
     if ((l_gameFeature.contents == jgetf_OPENGL_AUTO_SELECT(l_openGLFeatureFactory.contents)) || (l_gameFeature.contents == jgetf_OPENGL_MINIMUM(l_openGLFeatureFactory.contents))) {
-      if (jm_isFeature_1__hO(l_features.contents, l_gameFeature.contents) != 0.0) {
-        ignore(jm_setVersionSelector_1__hO(this.contents, l_gameFeature.contents))
+      if (jm_isFeature_1__hO__xFeature(l_features.contents, l_gameFeature.contents) != 0.0) {
+        ignore(jm_setVersionSelector_1__hO__xOpenGLFeature(this.contents, l_gameFeature.contents))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
@@ -307,7 +307,7 @@ and c_OpenGLConfiguration__m_isOpenGL_0 = (jp_this) => {
   let this = ref(jp_this)
     c_OpenGLConfiguration__uget_opengl(this.contents)
 }
-and c_OpenGLConfiguration__m_setImageColor_1__pO = (jp_this, jp_p_imageColor) => {
+and c_OpenGLConfiguration__m_setImageColor_1__pO__xOpenGLFeature = (jp_this, jp_p_imageColor) => {
   let this = ref(jp_this)
   let p_imageColor = ref(jp_p_imageColor)
   let l_imageColor = ref(0.0)
@@ -319,7 +319,7 @@ and c_OpenGLConfiguration__m_getImageColor_0 = (jp_this) => {
   let this = ref(jp_this)
     c_OpenGLConfiguration__uget_imageColor(this.contents)
 }
-and c_OpenGLConfiguration__m_setColor_1__pO = (jp_this, jp_p_color) => {
+and c_OpenGLConfiguration__m_setColor_1__pO__xOpenGLFeature = (jp_this, jp_p_color) => {
   let this = ref(jp_this)
   let p_color = ref(jp_p_color)
   let l_color = ref(0.0)
@@ -331,7 +331,7 @@ and c_OpenGLConfiguration__m_getColor_0 = (jp_this) => {
   let this = ref(jp_this)
     c_OpenGLConfiguration__uget_color(this.contents)
 }
-and c_OpenGLConfiguration__m_setVersionSelector_1__pO = (jp_this, jp_p_versionSelector) => {
+and c_OpenGLConfiguration__m_setVersionSelector_1__pO__xOpenGLFeature = (jp_this, jp_p_versionSelector) => {
   let this = ref(jp_this)
   let p_versionSelector = ref(jp_p_versionSelector)
   let l_versionSelector = ref(0.0)
@@ -343,7 +343,7 @@ and c_OpenGLConfiguration__m_getVersionSelector_0 = (jp_this) => {
   let this = ref(jp_this)
     c_OpenGLConfiguration__uget_versionSelector(this.contents)
 }
-and c_OpenGLConfiguration__m_setType_1__pO = (jp_this, jp_p_type) => {
+and c_OpenGLConfiguration__m_setType_1__pO__xOpenGLFeature = (jp_this, jp_p_type) => {
   let this = ref(jp_this)
   let p_type = ref(jp_p_type)
   let l_type = ref(0.0)

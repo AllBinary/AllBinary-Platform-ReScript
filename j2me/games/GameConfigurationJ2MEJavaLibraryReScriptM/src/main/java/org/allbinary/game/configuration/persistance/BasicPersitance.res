@@ -90,13 +90,13 @@ and c_BasicPersitance__new_1 = (jp_p_recordId) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicPersitance__m_deleteRecoreStore_1__pO = (jp_this, jp_p_abeClientInformation) => {
+and c_BasicPersitance__m_deleteRecoreStore_1__pO__xAbeClientInformationInterface = (jp_this, jp_p_abeClientInformation) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let l_abeClientInformation = ref(0.0)
   try {
     l_abeClientInformation := p_abeClientInformation.contents
-    ignore(c_RecordStore__s_deleteRecordStore_1__hO(jm_getRecordId_1__hO(this.contents, l_abeClientInformation.contents)))
+    ignore(c_RecordStore__s_deleteRecordStore_1__hO(jm_getRecordId_1__hO__xAbeClientInformationInterface(this.contents, l_abeClientInformation.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -105,7 +105,7 @@ and c_BasicPersitance__m_deleteRecoreStore_1__pO = (jp_this, jp_p_abeClientInfor
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicPersitance__m_deleteAll_1__pO = (jp_this, jp_p_abeClientInformation) => {
+and c_BasicPersitance__m_deleteAll_1__pO__xAbeClientInformationInterface = (jp_this, jp_p_abeClientInformation) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let l_abeClientInformation = ref(0.0)
@@ -131,7 +131,7 @@ and c_BasicPersitance__m_deleteAll_1__pO = (jp_this, jp_p_abeClientInformation) 
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_delete_2__hOI(this.contents, l_abeClientInformation.contents, jm_intValue_0(l_integer.contents)))
+          ignore(jm_delete_2__hOI__xAbeClientInformationInterface_int(this.contents, l_abeClientInformation.contents, jm_intValue_0(l_integer.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -155,7 +155,7 @@ and c_BasicPersitance__m_deleteAll_1__pO = (jp_this, jp_p_abeClientInformation) 
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicPersitance__m_delete_2__pOI = (jp_this, jp_p_abeClientInformation, jp_p_deleteId) => {
+and c_BasicPersitance__m_delete_2__pOI__xAbeClientInformationInterface_int = (jp_this, jp_p_abeClientInformation, jp_p_deleteId) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let p_deleteId = ref(jp_p_deleteId)
@@ -171,7 +171,7 @@ and c_BasicPersitance__m_delete_2__pOI = (jp_this, jp_p_abeClientInformation, jp
     ignore(jm_putF_3__hSOS(c_BasicPersitance__uget_logUtil(this.contents), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(c_StringMaker__new_0(), jgetf_DELETING_WITH_ID(c_BasicPersitance__uget_persistanceStrings(this.contents))), l_deleteId.contents)), this.contents, jgetf_delete(c_BasicPersitance__uget_commonStrings(this.contents))))
     try {
       while !((jexc.contents != 0.0)) {
-          l_recordStore := c_RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(this.contents, l_abeClientInformation.contents), 1.0)
+          l_recordStore := c_RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this.contents, l_abeClientInformation.contents), 1.0)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -216,12 +216,12 @@ and c_BasicPersitance__m_delete_2__pOI = (jp_this, jp_p_abeClientInformation, jp
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicPersitance__m_getRecordId_1__pO = (jp_this, jp_p_abeClientInformation) => {
+and c_BasicPersitance__m_getRecordId_1__pO__xAbeClientInformationInterface = (jp_this, jp_p_abeClientInformation) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let l_abeClientInformation = ref(0.0)
     l_abeClientInformation := p_abeClientInformation.contents
-    jm_getRecordId_2__hOS(c_BasicPersitance__uget_platformRecordIdUtil(this.contents), l_abeClientInformation.contents, c_BasicPersitance__uget_recordId(this.contents))
+    jm_getRecordId_2__hOS__xAbeClientInformationInterface_String(c_BasicPersitance__uget_platformRecordIdUtil(this.contents), l_abeClientInformation.contents, c_BasicPersitance__uget_recordId(this.contents))
 }
 and c_BasicPersitance__m_getList_0 = (jp_this) => {
   let this = ref(jp_this)

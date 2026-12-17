@@ -62,7 +62,7 @@ and c_GenericProfileCaptureWorkerFactory__s_getInstance_1__pO = (jp_p_genericPro
   let l_vector = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N68048 = ref(0.0)
+  let jfirst_N68150 = ref(0.0)
   let l_genericProfileDataWorkerType = ref(0.0)
   try {
     ignore(c_GenericProfileCaptureWorkerFactory__clinit())
@@ -76,11 +76,11 @@ and c_GenericProfileCaptureWorkerFactory__s_getInstance_1__pO = (jp_p_genericPro
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N68048 := 1.0
-    if !((jfirst_N68048.contents != 0.0)) {
+    jfirst_N68150 := 1.0
+    if !((jfirst_N68150.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N68048 := 0.0
+    jfirst_N68150 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_genericProfileDataWorkerType := jm_get_1__hI(l_vector.contents, l_index.contents)
@@ -92,10 +92,10 @@ and c_GenericProfileCaptureWorkerFactory__s_getInstance_1__pO = (jp_p_genericPro
           } else if (l_genericProfileDataWorkerType.contents == c_GenericProfileDataWorkerType__sget_SAVED_CAPTURE()) {
             throw(JReturn(c_SavedCaptureImagesWorker__new_1(l_genericProfileDataWorkerType.contents)))
           }
-        if !((jfirst_N68048.contents != 0.0)) {
+        if !((jfirst_N68150.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N68048 := 0.0
+        jfirst_N68150 := 0.0
       }
     } catch {
     | JBreak => ()

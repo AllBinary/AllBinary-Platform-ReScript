@@ -134,7 +134,7 @@ and c_AllMotionRecognizer__m_processStartMotionEvent_4__pIIII = (jp_this, jp_p_x
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_processPressedMotionEvent_3__hOII(c_AllMotionRecognizer__uget_motionGestureRecognizer(this.contents), l_point.contents, l_deviceId.contents, l_modifiers.contents))
+      ignore(jm_processPressedMotionEvent_3__hOII__xCustomGPoint_int_int(c_AllMotionRecognizer__uget_motionGestureRecognizer(this.contents), l_point.contents, l_deviceId.contents, l_modifiers.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -176,7 +176,7 @@ and c_AllMotionRecognizer__m_processEndMotionEvent_4__pIIII = (jp_this, jp_p_x, 
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_processReleasedMotionEvent_3__hOII(c_AllMotionRecognizer__uget_motionGestureRecognizer(this.contents), l_point.contents, l_deviceId.contents, l_modifiers.contents))
+      ignore(jm_processReleasedMotionEvent_3__hOII__xCustomGPoint_int_int(c_AllMotionRecognizer__uget_motionGestureRecognizer(this.contents), l_point.contents, l_deviceId.contents, l_modifiers.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -224,7 +224,7 @@ and c_AllMotionRecognizer__m_processDraggedMotionEvent_4__pIIII = (jp_this, jp_p
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_processDraggedMotionEvent_3__hOII(c_AllMotionRecognizer__uget_motionGestureRecognizer(this.contents), l_point.contents, l_deviceId.contents, l_modifiers.contents))
+      ignore(jm_processDraggedMotionEvent_3__hOII__xCustomGPoint_int_int(c_AllMotionRecognizer__uget_motionGestureRecognizer(this.contents), l_point.contents, l_deviceId.contents, l_modifiers.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -265,7 +265,7 @@ and c_AllMotionRecognizer__m_processMovedMotionEvent_4__pIIII = (jp_this, jp_p_x
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_processMovedMotionEvent_3__hOII(c_AllMotionRecognizer__uget_motionGestureRecognizer(this.contents), l_point.contents, l_deviceId.contents, l_modifiers.contents))
+      ignore(jm_processMovedMotionEvent_3__hOII__xCustomGPoint_int_int(c_AllMotionRecognizer__uget_motionGestureRecognizer(this.contents), l_point.contents, l_deviceId.contents, l_modifiers.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -303,7 +303,7 @@ and c_AllMotionRecognizer__m_processScrolledMotionEvent_4__pIIII = (jp_this, jp_
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_processScrolledMotionEvent_3__hOII(c_AllMotionRecognizer__uget_motionGestureRecognizer(this.contents), l_point.contents, l_deviceId.contents, l_modifiers.contents))
+    ignore(jm_processScrolledMotionEvent_3__hOII__xCustomGPoint_int_int(c_AllMotionRecognizer__uget_motionGestureRecognizer(this.contents), l_point.contents, l_deviceId.contents, l_modifiers.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

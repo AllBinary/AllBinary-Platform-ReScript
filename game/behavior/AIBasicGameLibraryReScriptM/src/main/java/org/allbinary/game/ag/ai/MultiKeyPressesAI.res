@@ -85,7 +85,7 @@ and c_MultiKeyPressesAI__new_3 = (jp_p_hashtable, jp_p_ownerLayerInterface, jp_p
   | JReturn(jrv) => jrv
   }
 }
-and c_MultiKeyPressesAI__m_processAI_1__pO = (jp_this, jp_p_allBinaryLayerManager) => {
+and c_MultiKeyPressesAI__m_processAI_1__pO__xAllBinaryLayerManager = (jp_this, jp_p_allBinaryLayerManager) => {
   let this = ref(jp_this)
   let p_allBinaryLayerManager = ref(jp_p_allBinaryLayerManager)
   let l_allBinaryLayerManager = ref(0.0)
@@ -98,9 +98,9 @@ and c_MultiKeyPressesAI__m_update_0 = (jp_this) => {
   let l_keys = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N71785 = ref(0.0)
+  let jfirst_N71843 = ref(0.0)
   let l_key = ref(0.0)
-  let jfirst_N71564 = ref(0.0)
+  let jfirst_N71622 = ref(0.0)
   try {
     l_gameInput := jm_getGameInput_0(this.contents)
     if (jexc.contents != 0.0) {
@@ -110,11 +110,11 @@ and c_MultiKeyPressesAI__m_update_0 = (jp_this) => {
     l_size := jr_alen(l_keys.contents)
     if (jm_isOn_0(this.contents) != 0.0) {
       l_index := 0.0
-      jfirst_N71785 := 1.0
-      if !((jfirst_N71785.contents != 0.0)) {
+      jfirst_N71843 := 1.0
+      if !((jfirst_N71843.contents != 0.0)) {
         l_index := ji((l_index.contents +. 1.0))
       }
-      jfirst_N71785 := 0.0
+      jfirst_N71843 := 0.0
       try {
         while !(!((l_index.contents < l_size.contents))) {
             l_key := jm_intValue_0(jr_aget(l_keys.contents, l_index.contents))
@@ -127,10 +127,10 @@ and c_MultiKeyPressesAI__m_update_0 = (jp_this) => {
                 throw(JBreak)
               }
             }
-          if !((jfirst_N71785.contents != 0.0)) {
+          if !((jfirst_N71843.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N71785 := 0.0
+          jfirst_N71843 := 0.0
         }
       } catch {
       | JBreak => ()
@@ -140,11 +140,11 @@ and c_MultiKeyPressesAI__m_update_0 = (jp_this) => {
       }
     } else {
       l_index := 0.0
-      jfirst_N71564 := 1.0
-      if !((jfirst_N71564.contents != 0.0)) {
+      jfirst_N71622 := 1.0
+      if !((jfirst_N71622.contents != 0.0)) {
         l_index := ji((l_index.contents +. 1.0))
       }
-      jfirst_N71564 := 0.0
+      jfirst_N71622 := 0.0
       try {
         while !(!((l_index.contents < l_size.contents))) {
             l_key := jm_intValue_0(jr_aget(l_keys.contents, l_index.contents))
@@ -157,10 +157,10 @@ and c_MultiKeyPressesAI__m_update_0 = (jp_this) => {
                 throw(JBreak)
               }
             }
-          if !((jfirst_N71564.contents != 0.0)) {
+          if !((jfirst_N71622.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N71564 := 0.0
+          jfirst_N71622 := 0.0
         }
       } catch {
       | JBreak => ()

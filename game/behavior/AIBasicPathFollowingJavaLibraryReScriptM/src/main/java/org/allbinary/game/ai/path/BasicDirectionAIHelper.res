@@ -106,7 +106,7 @@ and c_BasicDirectionAIHelper__m_turnAI_1__pI = (jp_this, jp_p_frame) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicDirectionAIHelper__m_getAIKeyPressed_1__pO = (jp_this, jp_p_frame) => {
+and c_BasicDirectionAIHelper__m_getAIKeyPressed_1__pO__xInteger = (jp_this, jp_p_frame) => {
   let this = ref(jp_this)
   let p_frame = ref(jp_p_frame)
   let l_frame = ref(0.0)
@@ -126,7 +126,7 @@ and c_BasicDirectionAIHelper__m_getAIKeyPressed_1__pO = (jp_this, jp_p_frame) =>
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicDirectionAIHelper__m_getAIKeyPressedFromDirection_1__pO = (jp_this, jp_p_geographicMapDirectionData) => {
+and c_BasicDirectionAIHelper__m_getAIKeyPressedFromDirection_1__pO__xDirection = (jp_this, jp_p_geographicMapDirectionData) => {
   let this = ref(jp_this)
   let p_geographicMapDirectionData = ref(jp_p_geographicMapDirectionData)
   let l_geographicMapDirectionData = ref(0.0)

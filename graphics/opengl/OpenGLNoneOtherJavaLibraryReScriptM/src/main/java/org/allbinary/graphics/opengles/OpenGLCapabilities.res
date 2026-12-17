@@ -129,7 +129,7 @@ and c_OpenGLCapabilities__m_isInitialized_0 = (jp_this) => {
   let this = ref(jp_this)
     1.0
 }
-and c_OpenGLCapabilities__m_initCapabilities_1__pO = (jp_this, jp_p_gl) => {
+and c_OpenGLCapabilities__m_initCapabilities_1__pO__xAny = (jp_this, jp_p_gl) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let l_gl = ref(0.0)

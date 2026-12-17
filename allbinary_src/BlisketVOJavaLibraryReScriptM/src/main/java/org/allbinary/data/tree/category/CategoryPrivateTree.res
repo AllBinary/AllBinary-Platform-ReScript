@@ -81,7 +81,7 @@ and c_CategoryPrivateTree__new_1 = (jp_p_categoryFactoryInterface) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CategoryPrivateTree__m_save_1__pO = (jp_this, jp_p_categoryInterface) => {
+and c_CategoryPrivateTree__m_save_1__pO__xCategoryInterface = (jp_this, jp_p_categoryInterface) => {
   let this = ref(jp_this)
   let p_categoryInterface = ref(jp_p_categoryInterface)
   let l_categoryInterface = ref(0.0)
@@ -118,7 +118,7 @@ and c_CategoryPrivateTree__m_save_1__pO = (jp_this, jp_p_categoryInterface) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CategoryPrivateTree__m_delete_1__pO = (jp_this, jp_p_categoryInterface) => {
+and c_CategoryPrivateTree__m_delete_1__pO__xCategoryInterface = (jp_this, jp_p_categoryInterface) => {
   let this = ref(jp_this)
   let p_categoryInterface = ref(jp_p_categoryInterface)
   let l_categoryInterface = ref(0.0)

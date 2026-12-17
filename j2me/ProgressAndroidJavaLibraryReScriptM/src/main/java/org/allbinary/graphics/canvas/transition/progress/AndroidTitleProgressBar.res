@@ -29,19 +29,19 @@ and c_AndroidTitleProgressBar__clinit = () => {
 and c_AndroidTitleProgressBar__initFields = (jp_this) => {
   let this = ref(jp_this)
   try {
-    ignore(c_AndroidTitleProgressBar__uset_showTitleProgressBarRunnable(this.contents, c_ShowTitleProgressBarRunnable__new_2(this.contents, this.contents)))
+    ignore(c_AndroidTitleProgressBar__uset_showTitleProgressBarRunnable(this.contents, c_AndroidTitleProgressBar_ShowTitleProgressBarRunnable__new_2(this.contents, this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_AndroidTitleProgressBar__uset_dismissTitleProgressBarRunnable(this.contents, c_DismissTitleProgressBarRunnable__new_2(this.contents, this.contents)))
+    ignore(c_AndroidTitleProgressBar__uset_dismissTitleProgressBarRunnable(this.contents, c_AndroidTitleProgressBar_DismissTitleProgressBarRunnable__new_2(this.contents, this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_AndroidTitleProgressBar__uset_progressDialogPortionSetProgressRunnable(this.contents, c_TitleProgressBarPortionSetProgressRunnable__new_2(this.contents, this.contents)))
+    ignore(c_AndroidTitleProgressBar__uset_progressDialogPortionSetProgressRunnable(this.contents, c_AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__new_2(this.contents, this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_AndroidTitleProgressBar__uset_progressDialogSetProgressRunnable(this.contents, c_TitleProgressBarSetProgressRunnable__new_2(this.contents, this.contents)))
+    ignore(c_AndroidTitleProgressBar__uset_progressDialogSetProgressRunnable(this.contents, c_AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__new_2(this.contents, this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -97,7 +97,7 @@ and c_AndroidTitleProgressBar__new_3 = (jp_p_title, jp_p_backgroundBasicColor, j
   | JReturn(jrv) => jrv
   }
 }
-and c_AndroidTitleProgressBar__m_init_1__pO = (jp_this, jp_p_activity) => {
+and c_AndroidTitleProgressBar__m_init_1__pO__xProgressActivityInterface = (jp_this, jp_p_activity) => {
   let this = ref(jp_this)
   let p_activity = ref(jp_p_activity)
   let l_activity = ref(0.0)
@@ -310,54 +310,57 @@ and c_AndroidTitleProgressBar__m_waitUntilDisplayed_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_AndroidTitleProgressBar__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_AndroidTitleProgressBar__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
     l_graphics := p_graphics.contents
     0.0
 }
-// jclass TitleProgressBarSetProgressRunnable extends ProgressCanvas implements Runnable
-// jfield TitleProgressBarSetProgressRunnable jouter androidTitleProgressBar
-// jouter TitleProgressBarSetProgressRunnable AndroidTitleProgressBar
-let c_TitleProgressBarSetProgressRunnable__sinit = ref(0.0)
-and c_TitleProgressBarSetProgressRunnable__clinit = () => {
-    if (c_TitleProgressBarSetProgressRunnable__sinit.contents != 0.0) {
+// jclass AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable extends Object implements Runnable
+// jfield AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable jouter androidTitleProgressBar
+// jouter AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable AndroidTitleProgressBar
+let c_AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__sinit = ref(0.0)
+and c_AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__clinit = () => {
+    if (c_AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__sinit.contents != 0.0) {
       0.0
     } else {
-      c_TitleProgressBarSetProgressRunnable__sinit := 1.0
-      ignore(c_ProgressCanvas__clinit())
+      c_AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__sinit := 1.0
+      ignore(c_Object__clinit())
       0.0
     }
 }
-and c_TitleProgressBarSetProgressRunnable__initFields = (jp_this) => {
+and c_AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__initFields = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_AndroidTitleProgressBar__init_1 = (jp_this, jp_p_androidTitleProgressBar) => {
+and c_AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__init_2 = (jp_this, jp_p_jouter, jp_p_androidTitleProgressBar) => {
   let this = ref(jp_this)
+  let p_jouter = ref(jp_p_jouter)
   let p_androidTitleProgressBar = ref(jp_p_androidTitleProgressBar)
   let l_androidTitleProgressBar = ref(0.0)
   try {
+    ignore(c_AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__uset_jouter(this.contents, p_jouter.contents))
     l_androidTitleProgressBar := p_androidTitleProgressBar.contents
-    ignore(c_ProgressCanvas__init_0(this.contents))
+    ignore(c_Object__init_0(this.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_AndroidTitleProgressBar__initFields(this.contents))
-    ignore(c_AndroidTitleProgressBar__uset_androidTitleProgressBar(this.contents, l_androidTitleProgressBar.contents))
+    ignore(c_AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__initFields(this.contents))
+    ignore(c_AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__uset_androidTitleProgressBar(this.contents, l_androidTitleProgressBar.contents))
     0.0
   } catch {
   | JReturn(jrv) => jrv
   }
 }
-and c_AndroidTitleProgressBar__new_1 = (jp_p_androidTitleProgressBar) => {
+and c_AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__new_2 = (jp_p_jouter, jp_p_androidTitleProgressBar) => {
+  let p_jouter = ref(jp_p_jouter)
   let p_androidTitleProgressBar = ref(jp_p_androidTitleProgressBar)
   let this = ref(0.0)
   try {
-    ignore(c_AndroidTitleProgressBar__clinit())
-    this := jnew(jcid_AndroidTitleProgressBar, jsize_AndroidTitleProgressBar)
-    ignore(c_AndroidTitleProgressBar__init_1(this.contents, p_androidTitleProgressBar.contents))
+    ignore(c_AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__clinit())
+    this := jnew(jcid_AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable, jsize_AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable)
+    ignore(c_AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__init_2(this.contents, p_jouter.contents, p_androidTitleProgressBar.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -366,7 +369,7 @@ and c_AndroidTitleProgressBar__new_1 = (jp_p_androidTitleProgressBar) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AndroidTitleProgressBar__m_run_0 = (jp_this) => {
+and c_AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__m_run_0 = (jp_this) => {
   let this = ref(jp_this)
   let l_logUtil = ref(0.0)
   let l_commonStrings = ref(0.0)
@@ -381,15 +384,15 @@ and c_AndroidTitleProgressBar__m_run_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_value := jr_d2i(jm_getValue_0(c_AndroidTitleProgressBar__uget_androidTitleProgressBar(this.contents)))
+    l_value := jr_d2i(jm_getValue_0(c_AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__uget_androidTitleProgressBar(this.contents)))
     try {
       while !((jexc.contents != 0.0)) {
-          ignore(jm_onTitleProgressBarSetProgress_1__hI(jgetf_progressActivity(c_AndroidTitleProgressBar__uget_androidTitleProgressBar(this.contents)), l_value.contents))
+          ignore(jm_onTitleProgressBarSetProgress_1__hI(jgetf_progressActivity(c_AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__uget_androidTitleProgressBar(this.contents)), l_value.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
           throw(JBreak)
-        l_value := jr_d2i(jm_getValue_0(c_AndroidTitleProgressBar__uget_androidTitleProgressBar(this.contents)))
+        l_value := jr_d2i(jm_getValue_0(c_AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__uget_androidTitleProgressBar(this.contents)))
       }
     } catch {
     | JBreak => ()
@@ -410,47 +413,50 @@ and c_AndroidTitleProgressBar__m_run_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-// jclass TitleProgressBarPortionSetProgressRunnable extends ProgressCanvas implements Runnable
-// jfield TitleProgressBarPortionSetProgressRunnable jouter androidTitleProgressBar
-// jouter TitleProgressBarPortionSetProgressRunnable AndroidTitleProgressBar
-let c_TitleProgressBarPortionSetProgressRunnable__sinit = ref(0.0)
-and c_TitleProgressBarPortionSetProgressRunnable__clinit = () => {
-    if (c_TitleProgressBarPortionSetProgressRunnable__sinit.contents != 0.0) {
+// jclass AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable extends Object implements Runnable
+// jfield AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable jouter androidTitleProgressBar
+// jouter AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable AndroidTitleProgressBar
+let c_AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__sinit = ref(0.0)
+and c_AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__clinit = () => {
+    if (c_AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__sinit.contents != 0.0) {
       0.0
     } else {
-      c_TitleProgressBarPortionSetProgressRunnable__sinit := 1.0
-      ignore(c_ProgressCanvas__clinit())
+      c_AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__sinit := 1.0
+      ignore(c_Object__clinit())
       0.0
     }
 }
-and c_TitleProgressBarPortionSetProgressRunnable__initFields = (jp_this) => {
+and c_AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__initFields = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_AndroidTitleProgressBar__init_1 = (jp_this, jp_p_androidTitleProgressBar) => {
+and c_AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__init_2 = (jp_this, jp_p_jouter, jp_p_androidTitleProgressBar) => {
   let this = ref(jp_this)
+  let p_jouter = ref(jp_p_jouter)
   let p_androidTitleProgressBar = ref(jp_p_androidTitleProgressBar)
   let l_androidTitleProgressBar = ref(0.0)
   try {
+    ignore(c_AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__uset_jouter(this.contents, p_jouter.contents))
     l_androidTitleProgressBar := p_androidTitleProgressBar.contents
-    ignore(c_ProgressCanvas__init_0(this.contents))
+    ignore(c_Object__init_0(this.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_AndroidTitleProgressBar__initFields(this.contents))
-    ignore(c_AndroidTitleProgressBar__uset_androidTitleProgressBar(this.contents, l_androidTitleProgressBar.contents))
+    ignore(c_AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__initFields(this.contents))
+    ignore(c_AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__uset_androidTitleProgressBar(this.contents, l_androidTitleProgressBar.contents))
     0.0
   } catch {
   | JReturn(jrv) => jrv
   }
 }
-and c_AndroidTitleProgressBar__new_1 = (jp_p_androidTitleProgressBar) => {
+and c_AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__new_2 = (jp_p_jouter, jp_p_androidTitleProgressBar) => {
+  let p_jouter = ref(jp_p_jouter)
   let p_androidTitleProgressBar = ref(jp_p_androidTitleProgressBar)
   let this = ref(0.0)
   try {
-    ignore(c_AndroidTitleProgressBar__clinit())
-    this := jnew(jcid_AndroidTitleProgressBar, jsize_AndroidTitleProgressBar)
-    ignore(c_AndroidTitleProgressBar__init_1(this.contents, p_androidTitleProgressBar.contents))
+    ignore(c_AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__clinit())
+    this := jnew(jcid_AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable, jsize_AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable)
+    ignore(c_AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__init_2(this.contents, p_jouter.contents, p_androidTitleProgressBar.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -459,7 +465,7 @@ and c_AndroidTitleProgressBar__new_1 = (jp_p_androidTitleProgressBar) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AndroidTitleProgressBar__m_run_0 = (jp_this) => {
+and c_AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__m_run_0 = (jp_this) => {
   let this = ref(jp_this)
   let l_logUtil = ref(0.0)
   let l_commonStrings = ref(0.0)
@@ -474,15 +480,15 @@ and c_AndroidTitleProgressBar__m_run_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_value := ji((jr_f32((jm_getValue_0(c_AndroidTitleProgressBar__uget_androidTitleProgressBar(this.contents)) +. jr_f32((jm_getMaxValue_0(c_AndroidTitleProgressBar__uget_androidTitleProgressBar(this.contents)) /. jgetf_portion(c_AndroidTitleProgressBar__uget_androidTitleProgressBar(this.contents))))))))
+    l_value := ji((jr_f32((jm_getValue_0(c_AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__uget_androidTitleProgressBar(this.contents)) +. jr_f32((jm_getMaxValue_0(c_AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__uget_androidTitleProgressBar(this.contents)) /. jgetf_portion(c_AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__uget_androidTitleProgressBar(this.contents))))))))
     try {
       while !((jexc.contents != 0.0)) {
-          ignore(jm_onTitleProgressBarSetProgress_1__hI(jgetf_progressActivity(c_AndroidTitleProgressBar__uget_androidTitleProgressBar(this.contents)), l_value.contents))
+          ignore(jm_onTitleProgressBarSetProgress_1__hI(jgetf_progressActivity(c_AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__uget_androidTitleProgressBar(this.contents)), l_value.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
           throw(JBreak)
-        l_value := ji((jr_f32((jm_getValue_0(c_AndroidTitleProgressBar__uget_androidTitleProgressBar(this.contents)) +. jr_f32((jm_getMaxValue_0(c_AndroidTitleProgressBar__uget_androidTitleProgressBar(this.contents)) /. jgetf_portion(c_AndroidTitleProgressBar__uget_androidTitleProgressBar(this.contents))))))))
+        l_value := ji((jr_f32((jm_getValue_0(c_AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__uget_androidTitleProgressBar(this.contents)) +. jr_f32((jm_getMaxValue_0(c_AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__uget_androidTitleProgressBar(this.contents)) /. jgetf_portion(c_AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__uget_androidTitleProgressBar(this.contents))))))))
       }
     } catch {
     | JBreak => ()
@@ -503,47 +509,50 @@ and c_AndroidTitleProgressBar__m_run_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-// jclass ShowTitleProgressBarRunnable extends ProgressCanvas implements Runnable
-// jfield ShowTitleProgressBarRunnable jouter androidTitleProgressBar
-// jouter ShowTitleProgressBarRunnable AndroidTitleProgressBar
-let c_ShowTitleProgressBarRunnable__sinit = ref(0.0)
-and c_ShowTitleProgressBarRunnable__clinit = () => {
-    if (c_ShowTitleProgressBarRunnable__sinit.contents != 0.0) {
+// jclass AndroidTitleProgressBar_ShowTitleProgressBarRunnable extends Object implements Runnable
+// jfield AndroidTitleProgressBar_ShowTitleProgressBarRunnable jouter androidTitleProgressBar
+// jouter AndroidTitleProgressBar_ShowTitleProgressBarRunnable AndroidTitleProgressBar
+let c_AndroidTitleProgressBar_ShowTitleProgressBarRunnable__sinit = ref(0.0)
+and c_AndroidTitleProgressBar_ShowTitleProgressBarRunnable__clinit = () => {
+    if (c_AndroidTitleProgressBar_ShowTitleProgressBarRunnable__sinit.contents != 0.0) {
       0.0
     } else {
-      c_ShowTitleProgressBarRunnable__sinit := 1.0
-      ignore(c_ProgressCanvas__clinit())
+      c_AndroidTitleProgressBar_ShowTitleProgressBarRunnable__sinit := 1.0
+      ignore(c_Object__clinit())
       0.0
     }
 }
-and c_ShowTitleProgressBarRunnable__initFields = (jp_this) => {
+and c_AndroidTitleProgressBar_ShowTitleProgressBarRunnable__initFields = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_AndroidTitleProgressBar__init_1 = (jp_this, jp_p_androidTitleProgressBar) => {
+and c_AndroidTitleProgressBar_ShowTitleProgressBarRunnable__init_2 = (jp_this, jp_p_jouter, jp_p_androidTitleProgressBar) => {
   let this = ref(jp_this)
+  let p_jouter = ref(jp_p_jouter)
   let p_androidTitleProgressBar = ref(jp_p_androidTitleProgressBar)
   let l_androidTitleProgressBar = ref(0.0)
   try {
+    ignore(c_AndroidTitleProgressBar_ShowTitleProgressBarRunnable__uset_jouter(this.contents, p_jouter.contents))
     l_androidTitleProgressBar := p_androidTitleProgressBar.contents
-    ignore(c_ProgressCanvas__init_0(this.contents))
+    ignore(c_Object__init_0(this.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_AndroidTitleProgressBar__initFields(this.contents))
-    ignore(c_AndroidTitleProgressBar__uset_androidTitleProgressBar(this.contents, l_androidTitleProgressBar.contents))
+    ignore(c_AndroidTitleProgressBar_ShowTitleProgressBarRunnable__initFields(this.contents))
+    ignore(c_AndroidTitleProgressBar_ShowTitleProgressBarRunnable__uset_androidTitleProgressBar(this.contents, l_androidTitleProgressBar.contents))
     0.0
   } catch {
   | JReturn(jrv) => jrv
   }
 }
-and c_AndroidTitleProgressBar__new_1 = (jp_p_androidTitleProgressBar) => {
+and c_AndroidTitleProgressBar_ShowTitleProgressBarRunnable__new_2 = (jp_p_jouter, jp_p_androidTitleProgressBar) => {
+  let p_jouter = ref(jp_p_jouter)
   let p_androidTitleProgressBar = ref(jp_p_androidTitleProgressBar)
   let this = ref(0.0)
   try {
-    ignore(c_AndroidTitleProgressBar__clinit())
-    this := jnew(jcid_AndroidTitleProgressBar, jsize_AndroidTitleProgressBar)
-    ignore(c_AndroidTitleProgressBar__init_1(this.contents, p_androidTitleProgressBar.contents))
+    ignore(c_AndroidTitleProgressBar_ShowTitleProgressBarRunnable__clinit())
+    this := jnew(jcid_AndroidTitleProgressBar_ShowTitleProgressBarRunnable, jsize_AndroidTitleProgressBar_ShowTitleProgressBarRunnable)
+    ignore(c_AndroidTitleProgressBar_ShowTitleProgressBarRunnable__init_2(this.contents, p_jouter.contents, p_androidTitleProgressBar.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -552,7 +561,7 @@ and c_AndroidTitleProgressBar__new_1 = (jp_p_androidTitleProgressBar) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AndroidTitleProgressBar__m_run_0 = (jp_this) => {
+and c_AndroidTitleProgressBar_ShowTitleProgressBarRunnable__m_run_0 = (jp_this) => {
   let this = ref(jp_this)
   let l_logUtil = ref(0.0)
   let l_commonStrings = ref(0.0)
@@ -567,15 +576,15 @@ and c_AndroidTitleProgressBar__m_run_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_maxValue := jr_d2i(jm_getMaxValue_0(c_AndroidTitleProgressBar__uget_androidTitleProgressBar(this.contents)))
+    l_maxValue := jr_d2i(jm_getMaxValue_0(c_AndroidTitleProgressBar_ShowTitleProgressBarRunnable__uget_androidTitleProgressBar(this.contents)))
     try {
       while !((jexc.contents != 0.0)) {
-          ignore(jm_onShowTitleProgressBar_2__hIZ(jgetf_progressActivity(c_AndroidTitleProgressBar__uget_androidTitleProgressBar(this.contents)), l_maxValue.contents, 0.0))
+          ignore(jm_onShowTitleProgressBar_2__hIZ(jgetf_progressActivity(c_AndroidTitleProgressBar_ShowTitleProgressBarRunnable__uget_androidTitleProgressBar(this.contents)), l_maxValue.contents, 0.0))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
           throw(JBreak)
-        l_maxValue := jr_d2i(jm_getMaxValue_0(c_AndroidTitleProgressBar__uget_androidTitleProgressBar(this.contents)))
+        l_maxValue := jr_d2i(jm_getMaxValue_0(c_AndroidTitleProgressBar_ShowTitleProgressBarRunnable__uget_androidTitleProgressBar(this.contents)))
       }
     } catch {
     | JBreak => ()
@@ -596,47 +605,50 @@ and c_AndroidTitleProgressBar__m_run_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-// jclass DismissTitleProgressBarRunnable extends ProgressCanvas implements Runnable
-// jfield DismissTitleProgressBarRunnable jouter androidTitleProgressBar
-// jouter DismissTitleProgressBarRunnable AndroidTitleProgressBar
-let c_DismissTitleProgressBarRunnable__sinit = ref(0.0)
-and c_DismissTitleProgressBarRunnable__clinit = () => {
-    if (c_DismissTitleProgressBarRunnable__sinit.contents != 0.0) {
+// jclass AndroidTitleProgressBar_DismissTitleProgressBarRunnable extends Object implements Runnable
+// jfield AndroidTitleProgressBar_DismissTitleProgressBarRunnable jouter androidTitleProgressBar
+// jouter AndroidTitleProgressBar_DismissTitleProgressBarRunnable AndroidTitleProgressBar
+let c_AndroidTitleProgressBar_DismissTitleProgressBarRunnable__sinit = ref(0.0)
+and c_AndroidTitleProgressBar_DismissTitleProgressBarRunnable__clinit = () => {
+    if (c_AndroidTitleProgressBar_DismissTitleProgressBarRunnable__sinit.contents != 0.0) {
       0.0
     } else {
-      c_DismissTitleProgressBarRunnable__sinit := 1.0
-      ignore(c_ProgressCanvas__clinit())
+      c_AndroidTitleProgressBar_DismissTitleProgressBarRunnable__sinit := 1.0
+      ignore(c_Object__clinit())
       0.0
     }
 }
-and c_DismissTitleProgressBarRunnable__initFields = (jp_this) => {
+and c_AndroidTitleProgressBar_DismissTitleProgressBarRunnable__initFields = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_AndroidTitleProgressBar__init_1 = (jp_this, jp_p_androidTitleProgressBar) => {
+and c_AndroidTitleProgressBar_DismissTitleProgressBarRunnable__init_2 = (jp_this, jp_p_jouter, jp_p_androidTitleProgressBar) => {
   let this = ref(jp_this)
+  let p_jouter = ref(jp_p_jouter)
   let p_androidTitleProgressBar = ref(jp_p_androidTitleProgressBar)
   let l_androidTitleProgressBar = ref(0.0)
   try {
+    ignore(c_AndroidTitleProgressBar_DismissTitleProgressBarRunnable__uset_jouter(this.contents, p_jouter.contents))
     l_androidTitleProgressBar := p_androidTitleProgressBar.contents
-    ignore(c_ProgressCanvas__init_0(this.contents))
+    ignore(c_Object__init_0(this.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_AndroidTitleProgressBar__initFields(this.contents))
-    ignore(c_AndroidTitleProgressBar__uset_androidTitleProgressBar(this.contents, l_androidTitleProgressBar.contents))
+    ignore(c_AndroidTitleProgressBar_DismissTitleProgressBarRunnable__initFields(this.contents))
+    ignore(c_AndroidTitleProgressBar_DismissTitleProgressBarRunnable__uset_androidTitleProgressBar(this.contents, l_androidTitleProgressBar.contents))
     0.0
   } catch {
   | JReturn(jrv) => jrv
   }
 }
-and c_AndroidTitleProgressBar__new_1 = (jp_p_androidTitleProgressBar) => {
+and c_AndroidTitleProgressBar_DismissTitleProgressBarRunnable__new_2 = (jp_p_jouter, jp_p_androidTitleProgressBar) => {
+  let p_jouter = ref(jp_p_jouter)
   let p_androidTitleProgressBar = ref(jp_p_androidTitleProgressBar)
   let this = ref(0.0)
   try {
-    ignore(c_AndroidTitleProgressBar__clinit())
-    this := jnew(jcid_AndroidTitleProgressBar, jsize_AndroidTitleProgressBar)
-    ignore(c_AndroidTitleProgressBar__init_1(this.contents, p_androidTitleProgressBar.contents))
+    ignore(c_AndroidTitleProgressBar_DismissTitleProgressBarRunnable__clinit())
+    this := jnew(jcid_AndroidTitleProgressBar_DismissTitleProgressBarRunnable, jsize_AndroidTitleProgressBar_DismissTitleProgressBarRunnable)
+    ignore(c_AndroidTitleProgressBar_DismissTitleProgressBarRunnable__init_2(this.contents, p_jouter.contents, p_androidTitleProgressBar.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -645,7 +657,7 @@ and c_AndroidTitleProgressBar__new_1 = (jp_p_androidTitleProgressBar) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AndroidTitleProgressBar__m_run_0 = (jp_this) => {
+and c_AndroidTitleProgressBar_DismissTitleProgressBarRunnable__m_run_0 = (jp_this) => {
   let this = ref(jp_this)
   let l_logUtil = ref(0.0)
   let l_commonStrings = ref(0.0)
@@ -659,11 +671,11 @@ and c_AndroidTitleProgressBar__m_run_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_onDismissTitleProgressBar_0(jgetf_progressActivity(c_AndroidTitleProgressBar__uget_androidTitleProgressBar(this.contents))))
+    ignore(jm_onDismissTitleProgressBar_0(jgetf_progressActivity(c_AndroidTitleProgressBar_DismissTitleProgressBarRunnable__uget_androidTitleProgressBar(this.contents))))
     try {
       while !((jexc.contents != 0.0)) {
           throw(JBreak)
-        ignore(jm_onDismissTitleProgressBar_0(jgetf_progressActivity(c_AndroidTitleProgressBar__uget_androidTitleProgressBar(this.contents))))
+        ignore(jm_onDismissTitleProgressBar_0(jgetf_progressActivity(c_AndroidTitleProgressBar_DismissTitleProgressBarRunnable__uget_androidTitleProgressBar(this.contents))))
       }
     } catch {
     | JBreak => ()

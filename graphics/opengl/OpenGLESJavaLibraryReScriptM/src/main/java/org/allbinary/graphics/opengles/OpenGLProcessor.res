@@ -54,7 +54,7 @@ and c_OpenGLProcessor__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_OpenGLProcessor__m_process_1__pO = (jp_this, jp_p_gl) => {
+and c_OpenGLProcessor__m_process_1__pO__xGL10 = (jp_this, jp_p_gl) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let l_gl = ref(0.0)

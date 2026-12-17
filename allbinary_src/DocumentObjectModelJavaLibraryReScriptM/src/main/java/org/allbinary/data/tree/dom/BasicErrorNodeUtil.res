@@ -70,7 +70,7 @@ and c_BasicErrorNodeUtil__s_get_2__pOS = (jp_p_document, jp_p_errorText) => {
     l_node := jm_createElement_1__hS(l_document.contents, jgetf_NAME(c_ErrorData__s_getInstance_0()))
     try {
       while !((jexc.contents != 0.0)) {
-          ignore(jm_appendChild_1__hU(l_node.contents, c_ModDomHelper__s_createNameValueNodes_3__hOSS(l_document.contents, jgetf_TEXT(c_ErrorData__s_getInstance_0()), l_errorText.contents)))
+          ignore(jm_appendChild_1__hU(l_node.contents, c_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document.contents, jgetf_TEXT(c_ErrorData__s_getInstance_0()), l_errorText.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

@@ -92,7 +92,7 @@ and c_MotionGestureEvent__init_3 = (jp_this, jp_p_source, jp_p_id, jp_p_motionGe
     }
     ignore(c_MotionGestureEvent__initFields(this.contents))
     ignore(c_MotionGestureEvent__uset_id(this.contents, l_id.contents))
-    ignore(jm_setMotionGesture_1__hO(this.contents, l_motionGesture.contents))
+    ignore(jm_setMotionGesture_1__hO__xMotionGestureInput(this.contents, l_motionGesture.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -122,7 +122,7 @@ and c_MotionGestureEvent__m_getMotionGesture_0 = (jp_this) => {
   let this = ref(jp_this)
     c_MotionGestureEvent__uget_motionGesture(this.contents)
 }
-and c_MotionGestureEvent__m_setMotionGesture_1__pO = (jp_this, jp_p_motionGesture) => {
+and c_MotionGestureEvent__m_setMotionGesture_1__pO__xMotionGestureInput = (jp_this, jp_p_motionGesture) => {
   let this = ref(jp_this)
   let p_motionGesture = ref(jp_p_motionGesture)
   let l_motionGesture = ref(0.0)
@@ -134,7 +134,7 @@ and c_MotionGestureEvent__m_getPreviousPoint_0 = (jp_this) => {
   let this = ref(jp_this)
     c_MotionGestureEvent__uget_previousPoint(this.contents)
 }
-and c_MotionGestureEvent__m_setPreviousPoint_1__pO = (jp_this, jp_p_previousPoint) => {
+and c_MotionGestureEvent__m_setPreviousPoint_1__pO__xGPoint = (jp_this, jp_p_previousPoint) => {
   let this = ref(jp_this)
   let p_previousPoint = ref(jp_p_previousPoint)
   let l_previousPoint = ref(0.0)
@@ -146,7 +146,7 @@ and c_MotionGestureEvent__m_getCurrentPoint_0 = (jp_this) => {
   let this = ref(jp_this)
     c_MotionGestureEvent__uget_currentPoint(this.contents)
 }
-and c_MotionGestureEvent__m_setCurrentPoint_1__pO = (jp_this, jp_p_currentPoint) => {
+and c_MotionGestureEvent__m_setCurrentPoint_1__pO__xGPoint = (jp_this, jp_p_currentPoint) => {
   let this = ref(jp_this)
   let p_currentPoint = ref(jp_p_currentPoint)
   let l_currentPoint = ref(0.0)

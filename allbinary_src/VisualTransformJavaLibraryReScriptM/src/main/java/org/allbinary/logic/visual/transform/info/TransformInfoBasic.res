@@ -78,7 +78,7 @@ and c_TransformInfoBasic__m_log_0 = (jp_this) => {
   let this = ref(jp_this)
     jgetf_NOT_IMPLEMENTED(c_TransformInfoBasic__uget_commonStrings(this.contents))
 }
-and c_TransformInfoBasic__m_override_1__pO = (jp_this, jp_p_hashMap) => {
+and c_TransformInfoBasic__m_override_1__pO__xHashMap = (jp_this, jp_p_hashMap) => {
   let this = ref(jp_this)
   let p_hashMap = ref(jp_p_hashMap)
   let l_hashMap = ref(0.0)
@@ -101,7 +101,7 @@ and c_TransformInfoBasic__m_getObjectConfigInterface_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_TransformInfoBasic__m_setObjectConfigInterface_1__pO = (jp_this, jp_p_transformInfoObjectConfigInterface) => {
+and c_TransformInfoBasic__m_setObjectConfigInterface_1__pO__xTransformInfoObjectConfigInterface = (jp_this, jp_p_transformInfoObjectConfigInterface) => {
   let this = ref(jp_this)
   let p_transformInfoObjectConfigInterface = ref(jp_p_transformInfoObjectConfigInterface)
   let l_transformInfoObjectConfigInterface = ref(0.0)
@@ -161,7 +161,7 @@ and c_TransformInfoBasic__m_setObjectFile_1__pS = (jp_this, jp_p_value) => {
     l_value := p_value.contents
     0.0
 }
-and c_TransformInfoBasic__m_setObject_1__pO = (jp_this, jp_p_anyType) => {
+and c_TransformInfoBasic__m_setObject_1__pO__xAny = (jp_this, jp_p_anyType) => {
   let this = ref(jp_this)
   let p_anyType = ref(jp_p_anyType)
   let l_anyType = ref(0.0)

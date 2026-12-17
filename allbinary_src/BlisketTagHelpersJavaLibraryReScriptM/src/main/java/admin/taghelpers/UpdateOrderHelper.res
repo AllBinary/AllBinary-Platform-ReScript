@@ -397,7 +397,7 @@ and c_UpdateOrderHelper__m_update_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_update_2__hOO(c_OrderHistoryEntityFactory__s_getInstance_0(), l_whereHashMap.contents, l_orderHashMap.contents))
+          ignore(jm_update_2__hOO__xHashMap_HashMap(c_OrderHistoryEntityFactory__s_getInstance_0(), l_whereHashMap.contents, l_orderHashMap.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

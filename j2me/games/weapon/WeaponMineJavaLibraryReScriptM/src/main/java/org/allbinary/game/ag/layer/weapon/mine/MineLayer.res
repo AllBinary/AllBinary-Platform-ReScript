@@ -97,7 +97,7 @@ and c_MineLayer__m_initXYZ_3__pIII = (jp_this, jp_p_x, jp_p_y, jp_p_z) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addListener_1__hO(c_MineLayer__uget_viewPositionEventHandler(this.contents), this.contents))
+    ignore(jm_addListener_1__hO__xAllBinaryLayer(c_MineLayer__uget_viewPositionEventHandler(this.contents), this.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

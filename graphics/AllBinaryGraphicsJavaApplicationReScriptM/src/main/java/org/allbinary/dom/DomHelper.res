@@ -120,7 +120,7 @@ and c_DomHelper__m_createDocument_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_DomHelper__m_createDocument_1__pO = (jp_this, jp_p_xmlFile) => {
+and c_DomHelper__m_createDocument_1__pO__xFile = (jp_this, jp_p_xmlFile) => {
   let this = ref(jp_this)
   let p_xmlFile = ref(jp_p_xmlFile)
   let l_xmlFile = ref(0.0)
@@ -137,7 +137,7 @@ and c_DomHelper__m_createDocument_1__pO = (jp_this, jp_p_xmlFile) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_document := jm_parse_1__hO(l_builder.contents, l_xmlFile.contents)
+          l_document := jm_parse_1__hO__xFile(l_builder.contents, l_xmlFile.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -164,7 +164,7 @@ and c_DomHelper__m_createDocument_1__pO = (jp_this, jp_p_xmlFile) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_DomHelper__m_toString_1__pO = (jp_this, jp_p_document) => {
+and c_DomHelper__m_toString_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -195,7 +195,7 @@ and c_DomHelper__m_toString_1__pO = (jp_this, jp_p_document) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_transform_2__hOO(l_copyTransformer.contents, l_domSource.contents, l_streamResult.contents))
+          ignore(jm_transform_2__hOO__xDOMSource_StreamResult(l_copyTransformer.contents, l_domSource.contents, l_streamResult.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -222,7 +222,7 @@ and c_DomHelper__m_toString_1__pO = (jp_this, jp_p_document) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_DomHelper__m_save_2__pOO = (jp_this, jp_p_file, jp_p_document) => {
+and c_DomHelper__m_save_2__pOO__xFile_Document = (jp_this, jp_p_file, jp_p_document) => {
   let this = ref(jp_this)
   let p_file = ref(jp_p_file)
   let p_document = ref(jp_p_document)
@@ -255,7 +255,7 @@ and c_DomHelper__m_save_2__pOO = (jp_this, jp_p_file, jp_p_document) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_transform_2__hOO(l_copyTransformer.contents, l_domSource.contents, l_streamResult.contents))
+          ignore(jm_transform_2__hOO__xDOMSource_StreamResult(l_copyTransformer.contents, l_domSource.contents, l_streamResult.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -281,7 +281,7 @@ and c_DomHelper__m_save_2__pOO = (jp_this, jp_p_file, jp_p_document) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_DomHelper__m_getChildNodeList_2__pSO = (jp_this, jp_p_nodeName, jp_p_nodeList) => {
+and c_DomHelper__m_getChildNodeList_2__pSO__xString_NodeList = (jp_this, jp_p_nodeName, jp_p_nodeList) => {
   let this = ref(jp_this)
   let p_nodeName = ref(jp_p_nodeName)
   let p_nodeList = ref(jp_p_nodeList)
@@ -289,7 +289,7 @@ and c_DomHelper__m_getChildNodeList_2__pSO = (jp_this, jp_p_nodeName, jp_p_nodeL
   let l_nodeList = ref(0.0)
   let l_numberOfNodes = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N70216 = ref(0.0)
+  let jfirst_N71514 = ref(0.0)
   let l_node = ref(0.0)
   try {
     l_nodeName := p_nodeName.contents
@@ -299,11 +299,11 @@ and c_DomHelper__m_getChildNodeList_2__pSO = (jp_this, jp_p_nodeName, jp_p_nodeL
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N70216 := 1.0
-    if !((jfirst_N70216.contents != 0.0)) {
+    jfirst_N71514 := 1.0
+    if !((jfirst_N71514.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N70216 := 0.0
+    jfirst_N71514 := 0.0
     try {
       while !(!((l_index.contents < l_numberOfNodes.contents))) {
           l_node := jm_item_1__hI(l_nodeList.contents, l_index.contents)
@@ -313,10 +313,10 @@ and c_DomHelper__m_getChildNodeList_2__pSO = (jp_this, jp_p_nodeName, jp_p_nodeL
           if (jm_compareTo_1__hS(jm_getNodeName_0(l_node.contents), l_nodeName.contents) == 0.0) {
             throw(JReturn(jm_getChildNodes_0(l_node.contents)))
           }
-        if !((jfirst_N70216.contents != 0.0)) {
+        if !((jfirst_N71514.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N70216 := 0.0
+        jfirst_N71514 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -333,7 +333,7 @@ and c_DomHelper__m_getChildNodeList_2__pSO = (jp_this, jp_p_nodeName, jp_p_nodeL
   | JReturn(jrv) => jrv
   }
 }
-and c_DomHelper__m_getChildrenWithoutTextNodes_2__pSO = (jp_this, jp_p_nodeName, jp_p_nodeList) => {
+and c_DomHelper__m_getChildrenWithoutTextNodes_2__pSO__xString_NodeList = (jp_this, jp_p_nodeName, jp_p_nodeList) => {
   let this = ref(jp_this)
   let p_nodeName = ref(jp_p_nodeName)
   let p_nodeList = ref(jp_p_nodeList)
@@ -343,7 +343,7 @@ and c_DomHelper__m_getChildrenWithoutTextNodes_2__pSO = (jp_this, jp_p_nodeName,
   let l_childNodeList = ref(0.0)
   let l_numberOfChildren = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N70668 = ref(0.0)
+  let jfirst_N71966 = ref(0.0)
   let l_node = ref(0.0)
   try {
     l_nodeName := p_nodeName.contents
@@ -352,7 +352,7 @@ and c_DomHelper__m_getChildrenWithoutTextNodes_2__pSO = (jp_this, jp_p_nodeName,
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_childNodeList := jm_getChildNodeList_2__hSO(this.contents, l_nodeName.contents, l_nodeList.contents)
+    l_childNodeList := jm_getChildNodeList_2__hSO__xString_NodeList(this.contents, l_nodeName.contents, l_nodeList.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -361,11 +361,11 @@ and c_DomHelper__m_getChildrenWithoutTextNodes_2__pSO = (jp_this, jp_p_nodeName,
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N70668 := 1.0
-    if !((jfirst_N70668.contents != 0.0)) {
+    jfirst_N71966 := 1.0
+    if !((jfirst_N71966.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N70668 := 0.0
+    jfirst_N71966 := 0.0
     try {
       while !(!((l_index.contents < l_numberOfChildren.contents))) {
           l_node := jm_item_1__hI(l_childNodeList.contents, l_index.contents)
@@ -373,15 +373,15 @@ and c_DomHelper__m_getChildrenWithoutTextNodes_2__pSO = (jp_this, jp_p_nodeName,
             throw(JBreak)
           }
           if (jm_getNodeType_0(l_node.contents) != c_Node__sget_TEXT_NODE()) {
-            ignore(jm_add_1__hO(l_list.contents, l_node.contents))
+            ignore(jm_add_1__hO__xNode(l_list.contents, l_node.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
           }
-        if !((jfirst_N70668.contents != 0.0)) {
+        if !((jfirst_N71966.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N70668 := 0.0
+        jfirst_N71966 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -394,14 +394,14 @@ and c_DomHelper__m_getChildrenWithoutTextNodes_2__pSO = (jp_this, jp_p_nodeName,
   | JReturn(jrv) => jrv
   }
 }
-and c_DomHelper__m_getWithoutTextNodes_1__pO = (jp_this, jp_p_nodeList) => {
+and c_DomHelper__m_getWithoutTextNodes_1__pO__xNodeList = (jp_this, jp_p_nodeList) => {
   let this = ref(jp_this)
   let p_nodeList = ref(jp_p_nodeList)
   let l_nodeList = ref(0.0)
   let l_list = ref(0.0)
   let l_numberOfChildren = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N71043 = ref(0.0)
+  let jfirst_N72341 = ref(0.0)
   let l_node = ref(0.0)
   try {
     l_nodeList := p_nodeList.contents
@@ -414,11 +414,11 @@ and c_DomHelper__m_getWithoutTextNodes_1__pO = (jp_this, jp_p_nodeList) => {
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N71043 := 1.0
-    if !((jfirst_N71043.contents != 0.0)) {
+    jfirst_N72341 := 1.0
+    if !((jfirst_N72341.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N71043 := 0.0
+    jfirst_N72341 := 0.0
     try {
       while !(!((l_index.contents < l_numberOfChildren.contents))) {
           l_node := jm_item_1__hI(l_nodeList.contents, l_index.contents)
@@ -426,15 +426,15 @@ and c_DomHelper__m_getWithoutTextNodes_1__pO = (jp_this, jp_p_nodeList) => {
             throw(JBreak)
           }
           if (jm_getNodeType_0(l_node.contents) != c_Node__sget_TEXT_NODE()) {
-            ignore(jm_add_1__hO(l_list.contents, l_node.contents))
+            ignore(jm_add_1__hO__xNode(l_list.contents, l_node.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
           }
-        if !((jfirst_N71043.contents != 0.0)) {
+        if !((jfirst_N72341.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N71043 := 0.0
+        jfirst_N72341 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -447,7 +447,7 @@ and c_DomHelper__m_getWithoutTextNodes_1__pO = (jp_this, jp_p_nodeList) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_DomHelper__m_searchNodeList_2__pSO = (jp_this, jp_p_nodeName, jp_p_nodeList) => {
+and c_DomHelper__m_searchNodeList_2__pSO__xString_NodeList = (jp_this, jp_p_nodeName, jp_p_nodeList) => {
   let this = ref(jp_this)
   let p_nodeName = ref(jp_p_nodeName)
   let p_nodeList = ref(jp_p_nodeList)
@@ -455,7 +455,7 @@ and c_DomHelper__m_searchNodeList_2__pSO = (jp_this, jp_p_nodeName, jp_p_nodeLis
   let l_nodeList = ref(0.0)
   let l_numberOfNodes = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N71362 = ref(0.0)
+  let jfirst_N72660 = ref(0.0)
   let l_node = ref(0.0)
   try {
     l_nodeName := p_nodeName.contents
@@ -465,11 +465,11 @@ and c_DomHelper__m_searchNodeList_2__pSO = (jp_this, jp_p_nodeName, jp_p_nodeLis
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N71362 := 1.0
-    if !((jfirst_N71362.contents != 0.0)) {
+    jfirst_N72660 := 1.0
+    if !((jfirst_N72660.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N71362 := 0.0
+    jfirst_N72660 := 0.0
     try {
       while !(!((l_index.contents < l_numberOfNodes.contents))) {
           l_node := jm_item_1__hI(l_nodeList.contents, l_index.contents)
@@ -483,10 +483,10 @@ and c_DomHelper__m_searchNodeList_2__pSO = (jp_this, jp_p_nodeName, jp_p_nodeLis
           if (jm_compareTo_1__hS(jm_getNodeName_0(l_node.contents), l_nodeName.contents) == 0.0) {
             throw(JReturn(l_node.contents))
           }
-        if !((jfirst_N71362.contents != 0.0)) {
+        if !((jfirst_N72660.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N71362 := 0.0
+        jfirst_N72660 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -503,7 +503,7 @@ and c_DomHelper__m_searchNodeList_2__pSO = (jp_this, jp_p_nodeName, jp_p_nodeLis
   | JReturn(jrv) => jrv
   }
 }
-and c_DomHelper__m_searchNodeList_2__pSO = (jp_this, jp_p_nodeName, jp_p_nodeList) => {
+and c_DomHelper__m_searchNodeList_2__pSO__xString_BasicArrayList = (jp_this, jp_p_nodeName, jp_p_nodeList) => {
   let this = ref(jp_this)
   let p_nodeName = ref(jp_p_nodeName)
   let p_nodeList = ref(jp_p_nodeList)
@@ -511,7 +511,7 @@ and c_DomHelper__m_searchNodeList_2__pSO = (jp_this, jp_p_nodeName, jp_p_nodeLis
   let l_nodeList = ref(0.0)
   let l_numberOfNodes = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N71768 = ref(0.0)
+  let jfirst_N73066 = ref(0.0)
   let l_node = ref(0.0)
   try {
     l_nodeName := p_nodeName.contents
@@ -521,11 +521,11 @@ and c_DomHelper__m_searchNodeList_2__pSO = (jp_this, jp_p_nodeName, jp_p_nodeLis
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N71768 := 1.0
-    if !((jfirst_N71768.contents != 0.0)) {
+    jfirst_N73066 := 1.0
+    if !((jfirst_N73066.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N71768 := 0.0
+    jfirst_N73066 := 0.0
     try {
       while !(!((l_index.contents < l_numberOfNodes.contents))) {
           l_node := jm_get_1__hI(l_nodeList.contents, l_index.contents)
@@ -539,10 +539,10 @@ and c_DomHelper__m_searchNodeList_2__pSO = (jp_this, jp_p_nodeName, jp_p_nodeLis
           if (jm_compareTo_1__hS(jm_getNodeName_0(l_node.contents), l_nodeName.contents) == 0.0) {
             throw(JReturn(l_node.contents))
           }
-        if !((jfirst_N71768.contents != 0.0)) {
+        if !((jfirst_N73066.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N71768 := 0.0
+        jfirst_N73066 := 0.0
       }
     } catch {
     | JBreak => ()

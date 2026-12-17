@@ -81,7 +81,7 @@ and c_CustomizerUtil__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CustomizerUtil__m_getTransformInfoInterfaceToCustomize_2__pOO = (jp_this, jp_p_customizerTransformInfoInterface, jp_p_transformInfoInterface) => {
+and c_CustomizerUtil__m_getTransformInfoInterfaceToCustomize_2__pOO__xTransformInfoInterface_TransformInfoInterface = (jp_this, jp_p_customizerTransformInfoInterface, jp_p_transformInfoInterface) => {
   let this = ref(jp_this)
   let p_customizerTransformInfoInterface = ref(jp_p_customizerTransformInfoInterface)
   let p_transformInfoInterface = ref(jp_p_transformInfoInterface)
@@ -118,7 +118,7 @@ and c_CustomizerUtil__m_getTransformInfoInterfaceToCustomize_2__pOO = (jp_this, 
   | JReturn(jrv) => jrv
   }
 }
-and c_CustomizerUtil__m_getTransformInfoObjectConfigComponentNodesToCustomize_2__pOO = (jp_this, jp_p_customizerTransformInfoInterface, jp_p_transformInfoInterface) => {
+and c_CustomizerUtil__m_getTransformInfoObjectConfigComponentNodesToCustomize_2__pOO__xTransformInfoInterface_TransformInfoInterface = (jp_this, jp_p_customizerTransformInfoInterface, jp_p_transformInfoInterface) => {
   let this = ref(jp_this)
   let p_customizerTransformInfoInterface = ref(jp_p_customizerTransformInfoInterface)
   let p_transformInfoInterface = ref(jp_p_transformInfoInterface)
@@ -150,12 +150,12 @@ and c_CustomizerUtil__m_getTransformInfoObjectConfigComponentNodesToCustomize_2_
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    jm_getTransformInfoObjectConfigComponentNodes_1__hO(this.contents, l_customizedTransformInfoInterface.contents)
+    jm_getTransformInfoObjectConfigComponentNodes_1__hO__xTransformInfoInterface(this.contents, l_customizedTransformInfoInterface.contents)
   } catch {
   | JReturn(jrv) => jrv
   }
 }
-and c_CustomizerUtil__m_getTransformInfoObjectConfigComponentNodes_1__pO = (jp_this, jp_p_transformInfoInterface) => {
+and c_CustomizerUtil__m_getTransformInfoObjectConfigComponentNodes_1__pO__xTransformInfoInterface = (jp_this, jp_p_transformInfoInterface) => {
   let this = ref(jp_this)
   let p_transformInfoInterface = ref(jp_p_transformInfoInterface)
   let l_transformInfoInterface = ref(0.0)
@@ -177,7 +177,7 @@ and c_CustomizerUtil__m_getTransformInfoObjectConfigComponentNodes_1__pO = (jp_t
   | JReturn(jrv) => jrv
   }
 }
-and c_CustomizerUtil__m_getTransformInfoObjectConfigGroupComponentNodes_1__pO = (jp_this, jp_p_transformInfoInterface) => {
+and c_CustomizerUtil__m_getTransformInfoObjectConfigGroupComponentNodes_1__pO__xTransformInfoInterface = (jp_this, jp_p_transformInfoInterface) => {
   let this = ref(jp_this)
   let p_transformInfoInterface = ref(jp_p_transformInfoInterface)
   let l_transformInfoInterface = ref(0.0)
@@ -199,7 +199,7 @@ and c_CustomizerUtil__m_getTransformInfoObjectConfigGroupComponentNodes_1__pO = 
   | JReturn(jrv) => jrv
   }
 }
-and c_CustomizerUtil__m_insert_2__pOO = (jp_this, jp_p_transformInfoInterface, jp_p_domNodeInterface) => {
+and c_CustomizerUtil__m_insert_2__pOO__xTransformInfoInterface_DomNodeInterface = (jp_this, jp_p_transformInfoInterface, jp_p_domNodeInterface) => {
   let this = ref(jp_this)
   let p_transformInfoInterface = ref(jp_p_transformInfoInterface)
   let p_domNodeInterface = ref(jp_p_domNodeInterface)
@@ -212,7 +212,7 @@ and c_CustomizerUtil__m_insert_2__pOO = (jp_this, jp_p_transformInfoInterface, j
   let l_stringBuffer = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N75553 = ref(0.0)
+  let jfirst_N76681 = ref(0.0)
   let l_transformInfo = ref(0.0)
   let l_viewNameOfViewToBeModified = ref(0.0)
   let l_httpTransformInfoInterface = ref(0.0)
@@ -230,7 +230,7 @@ and c_CustomizerUtil__m_insert_2__pOO = (jp_this, jp_p_transformInfoInterface, j
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_allViewsToBeModified := jm_getTransformInfoObjectConfigGroupComponentNodes_1__hO(this.contents, l_transformInfoInterface.contents)
+    l_allViewsToBeModified := jm_getTransformInfoObjectConfigGroupComponentNodes_1__hO__xTransformInfoInterface(this.contents, l_transformInfoInterface.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -238,11 +238,11 @@ and c_CustomizerUtil__m_insert_2__pOO = (jp_this, jp_p_transformInfoInterface, j
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hU(l_document.contents, jm_toXmlNode_1__hO(l_domNodeInterface.contents, l_document.contents)))
+    ignore(jm_appendChild_1__hU(l_document.contents, jm_toXmlNode_1__hO__xDocument(l_domNodeInterface.contents, l_document.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_documentString := c_XmlDocumentHelper__s_toString_1__hO(l_document.contents)
+    l_documentString := c_XmlDocumentHelper__s_toString_1__hO__xDocument(l_document.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -281,11 +281,11 @@ and c_CustomizerUtil__m_insert_2__pOO = (jp_this, jp_p_transformInfoInterface, j
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N75553 := 1.0
-    if !((jfirst_N75553.contents != 0.0)) {
+    jfirst_N76681 := 1.0
+    if !((jfirst_N76681.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N75553 := 0.0
+    jfirst_N76681 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_transformInfo := jm_get_1__hI(l_allViewsToBeModified.contents, l_index.contents)
@@ -387,15 +387,15 @@ and c_CustomizerUtil__m_insert_2__pOO = (jp_this, jp_p_transformInfoInterface, j
                 throw(JBreak)
               }
             }
-            ignore(jm_write_2__hOS(this.contents, l_specifiedTransformInfoInterface.contents, l_documentString.contents))
+            ignore(jm_write_2__hOS__xTransformInfoInterface_String(this.contents, l_specifiedTransformInfoInterface.contents, l_documentString.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
           }
-        if !((jfirst_N75553.contents != 0.0)) {
+        if !((jfirst_N76681.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N75553 := 0.0
+        jfirst_N76681 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -408,7 +408,7 @@ and c_CustomizerUtil__m_insert_2__pOO = (jp_this, jp_p_transformInfoInterface, j
   | JReturn(jrv) => jrv
   }
 }
-and c_CustomizerUtil__m_write_2__pOS = (jp_this, jp_p_specifiedTransformInfoInterface, jp_p_documentString) => {
+and c_CustomizerUtil__m_write_2__pOS__xTransformInfoInterface_String = (jp_this, jp_p_specifiedTransformInfoInterface, jp_p_documentString) => {
   let this = ref(jp_this)
   let p_specifiedTransformInfoInterface = ref(jp_p_specifiedTransformInfoInterface)
   let p_documentString = ref(jp_p_documentString)
@@ -441,7 +441,7 @@ and c_CustomizerUtil__m_write_2__pOS = (jp_this, jp_p_specifiedTransformInfoInte
   | JReturn(jrv) => jrv
   }
 }
-and c_CustomizerUtil__m_getViewDataForComponentsInObjectConfig_1__pO = (jp_this, jp_p_transformInfoInterface) => {
+and c_CustomizerUtil__m_getViewDataForComponentsInObjectConfig_1__pO__xTransformInfoInterface = (jp_this, jp_p_transformInfoInterface) => {
   let this = ref(jp_this)
   let p_transformInfoInterface = ref(jp_p_transformInfoInterface)
   let l_transformInfoInterface = ref(0.0)
@@ -450,7 +450,7 @@ and c_CustomizerUtil__m_getViewDataForComponentsInObjectConfig_1__pO = (jp_this,
   let l_transformInfoEntityInterface = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N77610 = ref(0.0)
+  let jfirst_N78738 = ref(0.0)
   let l_nextTransformInfoInterface = ref(0.0)
   let l_viewNameOfViewToBeModified = ref(0.0)
   let l_httpTransformInfoInterface = ref(0.0)
@@ -480,11 +480,11 @@ and c_CustomizerUtil__m_getViewDataForComponentsInObjectConfig_1__pO = (jp_this,
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N77610 := 1.0
-    if !((jfirst_N77610.contents != 0.0)) {
+    jfirst_N78738 := 1.0
+    if !((jfirst_N78738.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N77610 := 0.0
+    jfirst_N78738 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_nextTransformInfoInterface := jm_get_1__hI(l_allViewsToBeModified.contents, l_index.contents)
@@ -501,10 +501,10 @@ and c_CustomizerUtil__m_getViewDataForComponentsInObjectConfig_1__pO = (jp_this,
             throw(JBreak)
           }
           throw(JReturn(jm_getDataDocument_0(l_specifiedTransformInfoInterface.contents)))
-        if !((jfirst_N77610.contents != 0.0)) {
+        if !((jfirst_N78738.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N77610 := 0.0
+        jfirst_N78738 := 0.0
       }
     } catch {
     | JBreak => ()

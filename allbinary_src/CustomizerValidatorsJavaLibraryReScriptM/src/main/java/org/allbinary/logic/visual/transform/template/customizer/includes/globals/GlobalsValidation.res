@@ -181,14 +181,14 @@ and c_GlobalsValidation__m_toValidationInfoDoc_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_GlobalsValidation__m_toValidationInfoNode_1__pO = (jp_this, jp_p_document) => {
+and c_GlobalsValidation__m_toValidationInfoNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
     l_document := p_document.contents
     0.0
 }
-and c_GlobalsValidation__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_GlobalsValidation__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -199,7 +199,7 @@ and c_GlobalsValidation__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hU(l_node.contents, jm_toXmlNode_1__hO(c_StoreFrontView__new_1(c_GlobalsValidation__uget_storeFrontInterface(this.contents)), l_document.contents)))
+    ignore(jm_appendChild_1__hU(l_node.contents, jm_toXmlNode_1__hO__xDocument(c_StoreFrontView__new_1(c_GlobalsValidation__uget_storeFrontInterface(this.contents)), l_document.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

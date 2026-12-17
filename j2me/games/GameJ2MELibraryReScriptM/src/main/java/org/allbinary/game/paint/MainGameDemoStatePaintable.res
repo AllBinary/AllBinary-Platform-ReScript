@@ -67,17 +67,17 @@ and c_MainGameDemoStatePaintable__new_2 = (jp_p_ownershipPaintableInterface, jp_
   | JReturn(jrv) => jrv
   }
 }
-and c_MainGameDemoStatePaintable__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_MainGameDemoStatePaintable__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
   try {
     l_graphics := p_graphics.contents
-    ignore(jm_paint_1__hO(c_MainGameDemoStatePaintable__uget_menuPaintableInterface(this.contents), l_graphics.contents))
+    ignore(jm_paint_1__hO__xGraphics(c_MainGameDemoStatePaintable__uget_menuPaintableInterface(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_paint_1__hO(c_MainGameDemoStatePaintable__uget_ownershipPaintableInterface(this.contents), l_graphics.contents))
+    ignore(jm_paint_1__hO__xGraphics(c_MainGameDemoStatePaintable__uget_ownershipPaintableInterface(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

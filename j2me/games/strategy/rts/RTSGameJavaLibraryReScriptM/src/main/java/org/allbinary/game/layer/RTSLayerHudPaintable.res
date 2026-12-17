@@ -85,14 +85,14 @@ and c_RTSLayerHudPaintable__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_RTSLayerHudPaintable__m_updateMeasurement_1__pO = (jp_this, jp_p_graphics) => {
+and c_RTSLayerHudPaintable__m_updateMeasurement_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
   let l_font = ref(0.0)
   try {
     l_graphics := p_graphics.contents
-    ignore(c_SelectionHudPaintable__m_updateMeasurement_1__hO(this.contents, l_graphics.contents))
+    ignore(c_SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(this.contents, l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -137,36 +137,36 @@ and c_RTSLayerHudPaintable__m_updateSelectionInfo_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_RTSLayerHudPaintable__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_RTSLayerHudPaintable__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N77858 = ref(0.0)
+  let jfirst_N77873 = ref(0.0)
   try {
     l_graphics := p_graphics.contents
-    ignore(c_SelectionHudPaintable__m_paint_1__hO(this.contents, l_graphics.contents))
+    ignore(c_SelectionHudPaintable__m_paint_1__hO__xGraphics(this.contents, l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
     l_size := jr_alen(c_RTSLayerHudPaintable__uget_weaponProperties(this.contents))
     l_index := 0.0
-    jfirst_N77858 := 1.0
-    if !((jfirst_N77858.contents != 0.0)) {
+    jfirst_N77873 := 1.0
+    if !((jfirst_N77873.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N77858 := 0.0
+    jfirst_N77873 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           ignore(jm_drawString_4__hSUUI(l_graphics.contents, jr_aget(c_RTSLayerHudPaintable__uget_weaponProperties(this.contents), l_index.contents), c_RTSLayerHudPaintable__uget_textX(this.contents), ji((c_RTSLayerHudPaintable__uget_y(this.contents) +. (ji(jr_imul((ji((l_index.contents +. 1.0))), c_RTSLayerHudPaintable__uget_fontHeight(this.contents)))))), 0.0))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N77858.contents != 0.0)) {
+        if !((jfirst_N77873.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N77858 := 0.0
+        jfirst_N77873 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -179,7 +179,7 @@ and c_RTSLayerHudPaintable__m_paint_1__pO = (jp_this, jp_p_graphics) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_RTSLayerHudPaintable__m_setRtsLayer_1__pO = (jp_this, jp_p_rtsLayer) => {
+and c_RTSLayerHudPaintable__m_setRtsLayer_1__pO__xRTSLayer = (jp_this, jp_p_rtsLayer) => {
   let this = ref(jp_this)
   let p_rtsLayer = ref(jp_p_rtsLayer)
   let l_rtsLayer = ref(0.0)

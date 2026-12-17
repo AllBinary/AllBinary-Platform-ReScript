@@ -57,7 +57,7 @@ and c_HttpFilePermissions__init_1 = (jp_this, jp_p_fullPath) => {
       throw(JReturn(0.0))
     }
     ignore(c_HttpFilePermissions__initFields(this.contents))
-    ignore(c_HttpFilePermissions__uset_file(this.contents, c_AbFile__s_createAbFileFromAbPath_1__hO(c_AbPath__new_2(jm_toFileSystemString_0(l_fullPath.contents), jgetf_FILE(c_FileUploadData__s_getInstance_0())))))
+    ignore(c_HttpFilePermissions__uset_file(this.contents, c_AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(c_AbPath__new_2(jm_toFileSystemString_0(l_fullPath.contents), jgetf_FILE(c_FileUploadData__s_getInstance_0())))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

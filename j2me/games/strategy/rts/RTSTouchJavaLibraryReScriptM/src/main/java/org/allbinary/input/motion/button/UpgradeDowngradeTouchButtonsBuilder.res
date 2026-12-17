@@ -107,11 +107,11 @@ and c_UpgradeDowngradeTouchButtonsBuilder__m_getList_0 = (jp_this) => {
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_add_1__hO(l_list.contents, l_UP.contents))
+            ignore(jm_add_1__hO__xTouchButton(l_list.contents, l_UP.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_add_1__hO(l_list.contents, l_DOWN.contents))
+            ignore(jm_add_1__hO__xTouchButton(l_list.contents, l_DOWN.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }

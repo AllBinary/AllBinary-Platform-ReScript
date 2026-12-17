@@ -73,7 +73,7 @@ and c_OrderHistoryEntity__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_OrderHistoryEntity__m_insert_2__pSO = (jp_this, jp_p_userName, jp_p_order) => {
+and c_OrderHistoryEntity__m_insert_2__pSO__xString_Order = (jp_this, jp_p_userName, jp_p_order) => {
   let this = ref(jp_this)
   let p_userName = ref(jp_p_userName)
   let p_order = ref(jp_p_order)
@@ -128,7 +128,7 @@ and c_OrderHistoryEntity__m_insert_2__pSO = (jp_this, jp_p_userName, jp_p_order)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_shippingCost := jm_getCost_1__hO(l_shippingInterface.contents, l_order.contents)
+          l_shippingCost := jm_getCost_1__hO__xOrder(l_shippingInterface.contents, l_order.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -140,7 +140,7 @@ and c_OrderHistoryEntity__m_insert_2__pSO = (jp_this, jp_p_userName, jp_p_order)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_taxRate := jm_getTaxRate_2__hOO(jm_getInstance_2__hOO(c_TaxFactory__s_getInstance_0(), l_abeClientInformation.contents, l_storeFrontInterface.contents), l_shippingAddress.contents, l_storeFrontInterface.contents)
+          l_taxRate := jm_getTaxRate_2__hOO__xStreetAddress_StoreFrontInterface(jm_getInstance_2__hOO__xAbeClientInformationInterface_StoreFrontInterface(c_TaxFactory__s_getInstance_0(), l_abeClientInformation.contents, l_storeFrontInterface.contents), l_shippingAddress.contents, l_storeFrontInterface.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -164,7 +164,7 @@ and c_OrderHistoryEntity__m_insert_2__pSO = (jp_this, jp_p_userName, jp_p_order)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_multiply_1__hO(l_tax.contents, l_taxRate.contents))
+          ignore(jm_multiply_1__hO__xFloat(l_tax.contents, l_taxRate.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -417,7 +417,7 @@ and c_OrderHistoryEntity__m_insert_2__pSO = (jp_this, jp_p_userName, jp_p_order)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_insert_1__hO(this.contents, l_vector.contents))
+          ignore(jm_insert_1__hO__xBasicArrayList(this.contents, l_vector.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -451,14 +451,14 @@ and c_OrderHistoryEntity__m_insert_2__pSO = (jp_this, jp_p_userName, jp_p_order)
   | JReturn(jrv) => jrv
   }
 }
-and c_OrderHistoryEntity__m_insert_1__pO = (jp_this, jp_p_values) => {
+and c_OrderHistoryEntity__m_insert_1__pO__xBasicArrayList = (jp_this, jp_p_values) => {
   let this = ref(jp_this)
   let p_values = ref(jp_p_values)
   let l_values = ref(0.0)
   let l_e = ref(0.0)
   try {
     l_values := p_values.contents
-    ignore(c_AbSqlBean__m_insert_1__hO(this.contents, l_values.contents))
+    ignore(c_AbSqlBean__m_insert_1__hO__xBasicArrayList(this.contents, l_values.contents))
     try {
       while !((jexc.contents != 0.0)) {
           if (jm_contains_1__hU(c_LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(c_LogConfigTypeFactory__s_getInstance_0())) != 0.0) {
@@ -468,7 +468,7 @@ and c_OrderHistoryEntity__m_insert_1__pO = (jp_this, jp_p_values) => {
             }
           }
           throw(JBreak)
-        ignore(c_AbSqlBean__m_insert_1__hO(this.contents, l_values.contents))
+        ignore(c_AbSqlBean__m_insert_1__hO__xBasicArrayList(this.contents, l_values.contents))
       }
     } catch {
     | JBreak => ()
@@ -530,7 +530,7 @@ and c_OrderHistoryEntity__m_setStatus_2__pSS = (jp_this, jp_p_orderId, jp_p_stat
               throw(JBreak)
             }
           }
-          ignore(c_AbSqlBean__m_updateWhere_3__hSSO(this.contents, c_OrderData__sget_ID(), l_orderId.contents, l_updateHashMap.contents))
+          ignore(c_AbSqlBean__m_updateWhere_3__hSSO__xString_String_HashMap(this.contents, c_OrderData__sget_ID(), l_orderId.contents, l_updateHashMap.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -590,7 +590,7 @@ and c_OrderHistoryEntity__m_setPaymentMethod_2__pSS = (jp_this, jp_p_orderId, jp
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(c_AbSqlBean__m_updateWhere_3__hSSO(this.contents, c_OrderData__sget_ID(), l_orderId.contents, l_updateHashMap.contents))
+          ignore(c_AbSqlBean__m_updateWhere_3__hSSO__xString_String_HashMap(this.contents, c_OrderData__sget_ID(), l_orderId.contents, l_updateHashMap.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -618,7 +618,7 @@ and c_OrderHistoryEntity__m_setPaymentMethod_2__pSS = (jp_this, jp_p_orderId, jp
   | JReturn(jrv) => jrv
   }
 }
-and c_OrderHistoryEntity__m_getStoreOrders_1__pO = (jp_this, jp_p_storeFrontInterface) => {
+and c_OrderHistoryEntity__m_getStoreOrders_1__pO__xStoreFrontInterface = (jp_this, jp_p_storeFrontInterface) => {
   let this = ref(jp_this)
   let p_storeFrontInterface = ref(jp_p_storeFrontInterface)
   let l_storeFrontInterface = ref(0.0)
@@ -627,7 +627,7 @@ and c_OrderHistoryEntity__m_getStoreOrders_1__pO = (jp_this, jp_p_storeFrontInte
   let l_orderHashMapVector = ref(0.0)
   let l_size = ref(0.0)
   let l_i = ref(0.0)
-  let jfirst_N86272 = ref(0.0)
+  let jfirst_N86374 = ref(0.0)
   let l_orderReviewHashMap = ref(0.0)
   let l_orderReview = ref(0.0)
   try {
@@ -644,7 +644,7 @@ and c_OrderHistoryEntity__m_getStoreOrders_1__pO = (jp_this, jp_p_storeFrontInte
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_orderHashMapVector := c_AbSqlBean__m_getRows_1__hO(this.contents, l_whereHashMap.contents)
+    l_orderHashMapVector := c_AbSqlBean__m_getRows_1__hO__xHashMap(this.contents, l_whereHashMap.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -653,11 +653,11 @@ and c_OrderHistoryEntity__m_getStoreOrders_1__pO = (jp_this, jp_p_storeFrontInte
       throw(JReturn(0.0))
     }
     l_i := 0.0
-    jfirst_N86272 := 1.0
-    if !((jfirst_N86272.contents != 0.0)) {
+    jfirst_N86374 := 1.0
+    if !((jfirst_N86374.contents != 0.0)) {
       l_i := ji((l_i.contents +. 1.0))
     }
-    jfirst_N86272 := 0.0
+    jfirst_N86374 := 0.0
     try {
       while !(!((l_i.contents < l_size.contents))) {
           l_orderReviewHashMap := jm_get_1__hI(l_orderHashMapVector.contents, l_i.contents)
@@ -668,14 +668,14 @@ and c_OrderHistoryEntity__m_getStoreOrders_1__pO = (jp_this, jp_p_storeFrontInte
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_add_1__hO(l_orderReviewVector.contents, l_orderReview.contents))
+          ignore(jm_add_1__hO__xOrderHistory(l_orderReviewVector.contents, l_orderReview.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N86272.contents != 0.0)) {
+        if !((jfirst_N86374.contents != 0.0)) {
           l_i := ji((l_i.contents +. 1.0))
         }
-        jfirst_N86272 := 0.0
+        jfirst_N86374 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -697,7 +697,7 @@ and c_OrderHistoryEntity__m_getOrders_1__pS = (jp_this, jp_p_userName) => {
   let l_orderHashMapVector = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N86814 = ref(0.0)
+  let jfirst_N86916 = ref(0.0)
   let l_orderReviewHashMap = ref(0.0)
   let l_orderReview = ref(0.0)
   try {
@@ -714,7 +714,7 @@ and c_OrderHistoryEntity__m_getOrders_1__pS = (jp_this, jp_p_userName) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_orderHashMapVector := c_AbSqlBean__m_getRows_1__hO(this.contents, l_whereHashMap.contents)
+    l_orderHashMapVector := c_AbSqlBean__m_getRows_1__hO__xHashMap(this.contents, l_whereHashMap.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -723,11 +723,11 @@ and c_OrderHistoryEntity__m_getOrders_1__pS = (jp_this, jp_p_userName) => {
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N86814 := 1.0
-    if !((jfirst_N86814.contents != 0.0)) {
+    jfirst_N86916 := 1.0
+    if !((jfirst_N86916.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N86814 := 0.0
+    jfirst_N86916 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_orderReviewHashMap := jm_get_1__hI(l_orderHashMapVector.contents, l_index.contents)
@@ -738,14 +738,14 @@ and c_OrderHistoryEntity__m_getOrders_1__pS = (jp_this, jp_p_userName) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_add_1__hO(l_orderReviewVector.contents, l_orderReview.contents))
+          ignore(jm_add_1__hO__xOrderHistory(l_orderReviewVector.contents, l_orderReview.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N86814.contents != 0.0)) {
+        if !((jfirst_N86916.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N86814 := 0.0
+        jfirst_N86916 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -771,7 +771,7 @@ and c_OrderHistoryEntity__m_getOrders_3__pSSS = (jp_this, jp_p_status, jp_p_from
   let l_orderHashMapVector = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N87384 = ref(0.0)
+  let jfirst_N87486 = ref(0.0)
   let l_orderReviewHashMap = ref(0.0)
   let l_orderReview = ref(0.0)
   try {
@@ -790,7 +790,7 @@ and c_OrderHistoryEntity__m_getOrders_3__pSSS = (jp_this, jp_p_status, jp_p_from
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_orderHashMapVector := c_AbSqlBean__m_getRowsWhereBetween_4__hOSSS(this.contents, l_whereHashMap.contents, c_OrderHistoryData__sget_ORDERDATE(), l_fromDate.contents, l_toDate.contents)
+    l_orderHashMapVector := c_AbSqlBean__m_getRowsWhereBetween_4__hOSSS__xHashMap_String_String_String(this.contents, l_whereHashMap.contents, c_OrderHistoryData__sget_ORDERDATE(), l_fromDate.contents, l_toDate.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -799,11 +799,11 @@ and c_OrderHistoryEntity__m_getOrders_3__pSSS = (jp_this, jp_p_status, jp_p_from
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N87384 := 1.0
-    if !((jfirst_N87384.contents != 0.0)) {
+    jfirst_N87486 := 1.0
+    if !((jfirst_N87486.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N87384 := 0.0
+    jfirst_N87486 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_orderReviewHashMap := jm_get_1__hI(l_orderHashMapVector.contents, l_index.contents)
@@ -814,14 +814,14 @@ and c_OrderHistoryEntity__m_getOrders_3__pSSS = (jp_this, jp_p_status, jp_p_from
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_add_1__hO(l_orderReviewVector.contents, l_orderReview.contents))
+          ignore(jm_add_1__hO__xOrderHistory(l_orderReviewVector.contents, l_orderReview.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N87384.contents != 0.0)) {
+        if !((jfirst_N87486.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N87384 := 0.0
+        jfirst_N87486 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -844,7 +844,7 @@ and c_OrderHistoryEntity__m_getOrders_2__pSS = (jp_this, jp_p_fromDate, jp_p_toD
   let l_orderHashMapVector = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N87882 = ref(0.0)
+  let jfirst_N87984 = ref(0.0)
   let l_orderReviewHashMap = ref(0.0)
   let l_orderReview = ref(0.0)
   try {
@@ -863,11 +863,11 @@ and c_OrderHistoryEntity__m_getOrders_2__pSS = (jp_this, jp_p_fromDate, jp_p_toD
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N87882 := 1.0
-    if !((jfirst_N87882.contents != 0.0)) {
+    jfirst_N87984 := 1.0
+    if !((jfirst_N87984.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N87882 := 0.0
+    jfirst_N87984 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_orderReviewHashMap := jm_get_1__hI(l_orderHashMapVector.contents, l_index.contents)
@@ -878,14 +878,14 @@ and c_OrderHistoryEntity__m_getOrders_2__pSS = (jp_this, jp_p_fromDate, jp_p_toD
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_add_1__hO(l_orderReviewVector.contents, l_orderReview.contents))
+          ignore(jm_add_1__hO__xOrderHistory(l_orderReviewVector.contents, l_orderReview.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N87882.contents != 0.0)) {
+        if !((jfirst_N87984.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N87882 := 0.0
+        jfirst_N87984 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -915,7 +915,7 @@ and c_OrderHistoryEntity__m_getOrder_1__pS = (jp_this, jp_p_id) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_orderReviewHashMap := c_AbSqlBean__m_getRow_1__hO(this.contents, l_whereHashMap.contents)
+    l_orderReviewHashMap := c_AbSqlBean__m_getRow_1__hO__xHashMap(this.contents, l_whereHashMap.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -1278,7 +1278,7 @@ and c_OrderHistoryEntity__m_dropTable_0 = (jp_this) => {
   let this = ref(jp_this)
     c_AbSqlBean__m_dropTable_0(this.contents)
 }
-and c_OrderHistoryEntity__m_update_2__pOO = (jp_this, jp_p_whereHashMap, jp_p_orderHashMap) => {
+and c_OrderHistoryEntity__m_update_2__pOO__xHashMap_HashMap = (jp_this, jp_p_whereHashMap, jp_p_orderHashMap) => {
   let this = ref(jp_this)
   let p_whereHashMap = ref(jp_p_whereHashMap)
   let p_orderHashMap = ref(jp_p_orderHashMap)
@@ -1288,11 +1288,11 @@ and c_OrderHistoryEntity__m_update_2__pOO = (jp_this, jp_p_whereHashMap, jp_p_or
   try {
     l_whereHashMap := p_whereHashMap.contents
     l_orderHashMap := p_orderHashMap.contents
-    ignore(c_OrderHistoryEntity__u_updateWhere_2__hOO(this.contents, l_whereHashMap.contents, l_orderHashMap.contents))
+    ignore(c_OrderHistoryEntity__u_updateWhere_2__hOO__xHashMap_HashMap(this.contents, l_whereHashMap.contents, l_orderHashMap.contents))
     try {
       while !((jexc.contents != 0.0)) {
           throw(JBreak)
-        ignore(c_OrderHistoryEntity__u_updateWhere_2__hOO(this.contents, l_whereHashMap.contents, l_orderHashMap.contents))
+        ignore(c_OrderHistoryEntity__u_updateWhere_2__hOO__xHashMap_HashMap(this.contents, l_whereHashMap.contents, l_orderHashMap.contents))
       }
     } catch {
     | JBreak => ()

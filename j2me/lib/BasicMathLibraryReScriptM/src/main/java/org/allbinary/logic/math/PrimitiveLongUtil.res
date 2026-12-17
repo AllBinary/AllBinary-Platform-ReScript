@@ -64,7 +64,7 @@ and c_PrimitiveLongUtil__s_createPowerOfTen_1__pI = (jp_p_powerOfTen) => {
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_put_4__hSOSO(l_logUtil.contents, jgetf_EXCEPTION(l_commonStrings.contents), l_primitiveLongUtil.contents, jgetf_CONSTRUCTOR(l_commonStrings.contents), c_Exception__new_1(jr_str(jr_lit("jls_5562642738f2d11f")))))
+      ignore(jm_put_4__hSOSO__xString_PrimitiveLongUtil_String_Exception(l_logUtil.contents, jgetf_EXCEPTION(l_commonStrings.contents), l_primitiveLongUtil.contents, jgetf_CONSTRUCTOR(l_commonStrings.contents), c_Exception__new_1(jr_str(jr_lit("jls_5562642738f2d11f")))))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }

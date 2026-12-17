@@ -75,7 +75,7 @@ and c_GameSkill__init_3 = (jp_this, jp_p_gameSkillType, jp_p_extra, jp_p_time) =
       throw(JReturn(0.0))
     }
     ignore(c_GameSkill__initFields(this.contents))
-    ignore(jm_setGameSkillType_1__hO(this.contents, l_gameSkillType.contents))
+    ignore(jm_setGameSkillType_1__hO__xGameSkillType(this.contents, l_gameSkillType.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -121,7 +121,7 @@ and c_GameSkill__m_getGameSkillType_0 = (jp_this) => {
   let this = ref(jp_this)
     c_GameSkill__uget_gameSkillType(this.contents)
 }
-and c_GameSkill__m_setGameSkillType_1__pO = (jp_this, jp_p_gameSkillType) => {
+and c_GameSkill__m_setGameSkillType_1__pO__xGameSkillType = (jp_this, jp_p_gameSkillType) => {
   let this = ref(jp_this)
   let p_gameSkillType = ref(jp_p_gameSkillType)
   let l_gameSkillType = ref(0.0)
@@ -153,13 +153,13 @@ and c_GameSkill__m_setTime_1__pI = (jp_this, jp_p_time) => {
     ignore(c_GameSkill__uset_time(this.contents, l_time.contents))
     0.0
 }
-and c_GameSkill__m_addProperty_1__pO = (jp_this, jp_p_gameSkillPropertyInterface) => {
+and c_GameSkill__m_addProperty_1__pO__xGameSkillPropertyInterface = (jp_this, jp_p_gameSkillPropertyInterface) => {
   let this = ref(jp_this)
   let p_gameSkillPropertyInterface = ref(jp_p_gameSkillPropertyInterface)
   let l_gameSkillPropertyInterface = ref(0.0)
   try {
     l_gameSkillPropertyInterface := p_gameSkillPropertyInterface.contents
-    ignore(jm_add_1__hO(c_GameSkill__uget_vector(this.contents), l_gameSkillPropertyInterface.contents))
+    ignore(jm_add_1__hO__xGameSkillPropertyInterface(c_GameSkill__uget_vector(this.contents), l_gameSkillPropertyInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

@@ -130,7 +130,7 @@ and c_ImageUtil__m_create_2__pII = (jp_this, jp_p_width, jp_p_height) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageUtil__m_createBufferedImageForResize_3__pAIZ = (jp_this, jp_p_bufferedImageArray, jp_p_percent, jp_p_scale) => {
+and c_ImageUtil__m_createBufferedImageForResize_3__pAIZ__xBufferedImageA_int_boolean = (jp_this, jp_p_bufferedImageArray, jp_p_percent, jp_p_scale) => {
   let this = ref(jp_this)
   let p_bufferedImageArray = ref(jp_p_bufferedImageArray)
   let p_percent = ref(jp_p_percent)
@@ -142,7 +142,7 @@ and c_ImageUtil__m_createBufferedImageForResize_3__pAIZ = (jp_this, jp_p_buffere
   let l_scaledBufferedImageArray = ref(0.0)
   let l_bufferedImage = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N72239 = ref(0.0)
+  let jfirst_N72266 = ref(0.0)
   let l_newWidth = ref(0.0)
   let l_newHeight = ref(0.0)
   try {
@@ -156,11 +156,11 @@ and c_ImageUtil__m_createBufferedImageForResize_3__pAIZ = (jp_this, jp_p_buffere
     }
     l_bufferedImage := 0.0
     l_index := 0.0
-    jfirst_N72239 := 1.0
-    if !((jfirst_N72239.contents != 0.0)) {
+    jfirst_N72266 := 1.0
+    if !((jfirst_N72266.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N72239 := 0.0
+    jfirst_N72266 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_bufferedImage := jr_aget(l_bufferedImageArray.contents, l_index.contents)
@@ -175,14 +175,14 @@ and c_ImageUtil__m_createBufferedImageForResize_3__pAIZ = (jp_this, jp_p_buffere
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jr_aset(l_scaledBufferedImageArray.contents, l_index.contents, jm_createBufferedImage_4__hOIIZ(this.contents, l_bufferedImage.contents, l_newWidth.contents, l_newHeight.contents, l_scale.contents)))
+          ignore(jr_aset(l_scaledBufferedImageArray.contents, l_index.contents, jm_createBufferedImage_4__hOIIZ__xBufferedImage_int_int_boolean(this.contents, l_bufferedImage.contents, l_newWidth.contents, l_newHeight.contents, l_scale.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N72239.contents != 0.0)) {
+        if !((jfirst_N72266.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N72239 := 0.0
+        jfirst_N72266 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -195,7 +195,7 @@ and c_ImageUtil__m_createBufferedImageForResize_3__pAIZ = (jp_this, jp_p_buffere
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageUtil__m_createBufferedImage2_3__pADZ = (jp_this, jp_p_bufferedImageArray, jp_p_percent, jp_p_scale) => {
+and c_ImageUtil__m_createBufferedImage2_3__pADZ__xBufferedImageA_float_boolean = (jp_this, jp_p_bufferedImageArray, jp_p_percent, jp_p_scale) => {
   let this = ref(jp_this)
   let p_bufferedImageArray = ref(jp_p_bufferedImageArray)
   let p_percent = ref(jp_p_percent)
@@ -207,7 +207,7 @@ and c_ImageUtil__m_createBufferedImage2_3__pADZ = (jp_this, jp_p_bufferedImageAr
   let l_scaledBufferedImageArray = ref(0.0)
   let l_bufferedImage = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N72854 = ref(0.0)
+  let jfirst_N72881 = ref(0.0)
   let l_newWidth = ref(0.0)
   let l_newHeight = ref(0.0)
   try {
@@ -221,11 +221,11 @@ and c_ImageUtil__m_createBufferedImage2_3__pADZ = (jp_this, jp_p_bufferedImageAr
     }
     l_bufferedImage := 0.0
     l_index := 0.0
-    jfirst_N72854 := 1.0
-    if !((jfirst_N72854.contents != 0.0)) {
+    jfirst_N72881 := 1.0
+    if !((jfirst_N72881.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N72854 := 0.0
+    jfirst_N72881 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_bufferedImage := jr_aget(l_bufferedImageArray.contents, l_index.contents)
@@ -240,14 +240,14 @@ and c_ImageUtil__m_createBufferedImage2_3__pADZ = (jp_this, jp_p_bufferedImageAr
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jr_aset(l_scaledBufferedImageArray.contents, l_index.contents, jm_createBufferedImage_4__hOIIZ(this.contents, l_bufferedImage.contents, l_newWidth.contents, l_newHeight.contents, l_scale.contents)))
+          ignore(jr_aset(l_scaledBufferedImageArray.contents, l_index.contents, jm_createBufferedImage_4__hOIIZ__xBufferedImage_int_int_boolean(this.contents, l_bufferedImage.contents, l_newWidth.contents, l_newHeight.contents, l_scale.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N72854.contents != 0.0)) {
+        if !((jfirst_N72881.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N72854 := 0.0
+        jfirst_N72881 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -260,7 +260,7 @@ and c_ImageUtil__m_createBufferedImage2_3__pADZ = (jp_this, jp_p_bufferedImageAr
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageUtil__m_createBufferedImage3_4__pAIIZ = (jp_this, jp_p_bufferedImageArray, jp_p_width, jp_p_height, jp_p_scale) => {
+and c_ImageUtil__m_createBufferedImage3_4__pAIIZ__xBufferedImageA_int_int_boolean = (jp_this, jp_p_bufferedImageArray, jp_p_width, jp_p_height, jp_p_scale) => {
   let this = ref(jp_this)
   let p_bufferedImageArray = ref(jp_p_bufferedImageArray)
   let p_width = ref(jp_p_width)
@@ -273,7 +273,7 @@ and c_ImageUtil__m_createBufferedImage3_4__pAIIZ = (jp_this, jp_p_bufferedImageA
   let l_size = ref(0.0)
   let l_scaledBufferedImageArray = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N73424 = ref(0.0)
+  let jfirst_N73451 = ref(0.0)
   try {
     l_bufferedImageArray := p_bufferedImageArray.contents
     l_width := p_width.contents
@@ -285,21 +285,21 @@ and c_ImageUtil__m_createBufferedImage3_4__pAIIZ = (jp_this, jp_p_bufferedImageA
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N73424 := 1.0
-    if !((jfirst_N73424.contents != 0.0)) {
+    jfirst_N73451 := 1.0
+    if !((jfirst_N73451.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N73424 := 0.0
+    jfirst_N73451 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           ignore(jr_aset(l_scaledBufferedImageArray.contents, l_index.contents, jm_createBufferedImage_4__hOIIZ(this.contents, jr_aget(l_bufferedImageArray.contents, l_index.contents), l_width.contents, l_height.contents, l_scale.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N73424.contents != 0.0)) {
+        if !((jfirst_N73451.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N73424 := 0.0
+        jfirst_N73451 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -312,7 +312,7 @@ and c_ImageUtil__m_createBufferedImage3_4__pAIIZ = (jp_this, jp_p_bufferedImageA
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageUtil__m_createBufferedImageForSave_3__pOII = (jp_this, jp_p_bufferedImage, jp_p_newWidth, jp_p_newHeight) => {
+and c_ImageUtil__m_createBufferedImageForSave_3__pOII__xBufferedImage_int_int = (jp_this, jp_p_bufferedImage, jp_p_newWidth, jp_p_newHeight) => {
   let this = ref(jp_this)
   let p_bufferedImage = ref(jp_p_bufferedImage)
   let p_newWidth = ref(jp_p_newWidth)
@@ -323,9 +323,9 @@ and c_ImageUtil__m_createBufferedImageForSave_3__pOII = (jp_this, jp_p_bufferedI
     l_bufferedImage := p_bufferedImage.contents
     l_newWidth := p_newWidth.contents
     l_newHeight := p_newHeight.contents
-    jm_createBufferedImage_4__hOIIZ(this.contents, l_bufferedImage.contents, l_newWidth.contents, l_newHeight.contents, 1.0)
+    jm_createBufferedImage_4__hOIIZ__xBufferedImage_int_int_boolean(this.contents, l_bufferedImage.contents, l_newWidth.contents, l_newHeight.contents, 1.0)
 }
-and c_ImageUtil__m_createBufferedImage_4__pOIIZ = (jp_this, jp_p_bufferedImage, jp_p_newWidth, jp_p_newHeight, jp_p_scale) => {
+and c_ImageUtil__m_createBufferedImage_4__pOIIZ__xBufferedImage_int_int_boolean = (jp_this, jp_p_bufferedImage, jp_p_newWidth, jp_p_newHeight, jp_p_scale) => {
   let this = ref(jp_this)
   let p_bufferedImage = ref(jp_p_bufferedImage)
   let p_newWidth = ref(jp_p_newWidth)
@@ -339,9 +339,9 @@ and c_ImageUtil__m_createBufferedImage_4__pOIIZ = (jp_this, jp_p_bufferedImage, 
     l_newWidth := p_newWidth.contents
     l_newHeight := p_newHeight.contents
     l_scale := p_scale.contents
-    jm_createBufferedImageAllowTranslate_5__hOIIZZ(this.contents, l_bufferedImage.contents, l_newWidth.contents, l_newHeight.contents, l_scale.contents, 0.0)
+    jm_createBufferedImageAllowTranslate_5__hOIIZZ__xBufferedImage_int_int_boolean_boolean(this.contents, l_bufferedImage.contents, l_newWidth.contents, l_newHeight.contents, l_scale.contents, 0.0)
 }
-and c_ImageUtil__m_createBufferedImageAllowTranslate_5__pOIIZZ = (jp_this, jp_p_bufferedImage, jp_p_newWidth, jp_p_newHeight, jp_p_scale, jp_p_allowTranslate) => {
+and c_ImageUtil__m_createBufferedImageAllowTranslate_5__pOIIZZ__xBufferedImage_int_int_boolean_boolean = (jp_this, jp_p_bufferedImage, jp_p_newWidth, jp_p_newHeight, jp_p_scale, jp_p_allowTranslate) => {
   let this = ref(jp_this)
   let p_bufferedImage = ref(jp_p_bufferedImage)
   let p_newWidth = ref(jp_p_newWidth)
@@ -410,7 +410,7 @@ and c_ImageUtil__m_createBufferedImageAllowTranslate_5__pOIIZZ = (jp_this, jp_p_
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_drawRenderedImage_2__hOO(l_graphics.contents, l_bufferedImage.contents, l_affineTransform.contents))
+    ignore(jm_drawRenderedImage_2__hOO__xBufferedImage_AffineTransform(l_graphics.contents, l_bufferedImage.contents, l_affineTransform.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -419,7 +419,7 @@ and c_ImageUtil__m_createBufferedImageAllowTranslate_5__pOIIZZ = (jp_this, jp_p_
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageUtil__m_createBufferedImageWithLargerCanvas_3__pOII = (jp_this, jp_p_bufferedImage, jp_p_newWidth, jp_p_newHeight) => {
+and c_ImageUtil__m_createBufferedImageWithLargerCanvas_3__pOII__xBufferedImage_int_int = (jp_this, jp_p_bufferedImage, jp_p_newWidth, jp_p_newHeight) => {
   let this = ref(jp_this)
   let p_bufferedImage = ref(jp_p_bufferedImage)
   let p_newWidth = ref(jp_p_newWidth)
@@ -480,7 +480,7 @@ and c_ImageUtil__m_createBufferedImageWithLargerCanvas_3__pOII = (jp_this, jp_p_
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageUtil__m_convertToBufferedImage_1__pO = (jp_this, jp_p_toolkitImage) => {
+and c_ImageUtil__m_convertToBufferedImage_1__pO__xjava_awt_Image = (jp_this, jp_p_toolkitImage) => {
   let this = ref(jp_this)
   let p_toolkitImage = ref(jp_p_toolkitImage)
   let l_toolkitImage = ref(0.0)
@@ -513,7 +513,7 @@ and c_ImageUtil__m_convertToBufferedImage_1__pO = (jp_this, jp_p_toolkitImage) =
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageUtil__m_getBufferedImage_1__pO = (jp_this, jp_p_image) => {
+and c_ImageUtil__m_getBufferedImage_1__pO__xImage = (jp_this, jp_p_image) => {
   let this = ref(jp_this)
   let p_image = ref(jp_p_image)
   let l_image = ref(0.0)
@@ -540,7 +540,7 @@ and c_ImageUtil__m_getBufferedImage_1__pO = (jp_this, jp_p_image) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageUtil__m_toString_1__pO = (jp_this, jp_p_bufferedImage) => {
+and c_ImageUtil__m_toString_1__pO__xBufferedImage = (jp_this, jp_p_bufferedImage) => {
   let this = ref(jp_this)
   let p_bufferedImage = ref(jp_p_bufferedImage)
   let l_bufferedImage = ref(0.0)

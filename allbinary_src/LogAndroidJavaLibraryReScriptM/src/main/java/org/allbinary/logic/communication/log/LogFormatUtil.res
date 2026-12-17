@@ -129,7 +129,7 @@ and c_LogFormatUtil__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_LogFormatUtil__m_get_4__pSSSO = (jp_this, jp_p_className, jp_p_functionName, jp_p_specialMessage, jp_p_exception) => {
+and c_LogFormatUtil__m_get_4__pSSSO__xString_String_String_Any = (jp_this, jp_p_className, jp_p_functionName, jp_p_specialMessage, jp_p_exception) => {
   let this = ref(jp_this)
   let p_className = ref(jp_p_className)
   let p_functionName = ref(jp_p_functionName)
@@ -149,7 +149,7 @@ and c_LogFormatUtil__m_get_4__pSSSO = (jp_this, jp_p_className, jp_p_functionNam
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_append_1(l_stringBuffer.contents, jr_strOf(jm_getO_1__hO(this.contents, l_exception.contents))))
+    ignore(jm_append_1(l_stringBuffer.contents, jr_strOf(jm_getO_1__hO__xAny(this.contents, l_exception.contents))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -250,7 +250,7 @@ and c_LogFormatUtil__m_getF_2__pSS = (jp_this, jp_p_className, jp_p_functionName
   | JReturn(jrv) => jrv
   }
 }
-and c_LogFormatUtil__m_getO_1__pO = (jp_this, jp_p_exception) => {
+and c_LogFormatUtil__m_getO_1__pO__xAny = (jp_this, jp_p_exception) => {
   let this = ref(jp_this)
   let p_exception = ref(jp_p_exception)
   let l_exception = ref(0.0)
@@ -287,7 +287,7 @@ and c_LogFormatUtil__m_getO_1__pO = (jp_this, jp_p_exception) => {
         throw(JReturn(0.0))
       }
       if (l_exception.contents != jgetf_NULL_OBJECT(c_LogFormatUtil__uget_nullUtil(this.contents))) {
-        ignore(jm_append_1__hS(l_stringBuffer.contents, jm_getStackTrace_1__hO(c_LogFormatUtil__uget_exceptionUtil(this.contents), l_exception.contents)))
+        ignore(jm_append_1__hS(l_stringBuffer.contents, jm_getStackTrace_1__hO__xThrowable(c_LogFormatUtil__uget_exceptionUtil(this.contents), l_exception.contents)))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }

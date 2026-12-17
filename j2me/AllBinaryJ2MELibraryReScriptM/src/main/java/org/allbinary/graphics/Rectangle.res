@@ -76,7 +76,7 @@ and c_Rectangle__m_getPoint_0 = (jp_this) => {
   let this = ref(jp_this)
     c_Rectangle__uget_point(this.contents)
 }
-and c_Rectangle__m_setPoint_1__pO = (jp_this, jp_p_point) => {
+and c_Rectangle__m_setPoint_1__pO__xGPoint = (jp_this, jp_p_point) => {
   let this = ref(jp_this)
   let p_point = ref(jp_p_point)
   let l_point = ref(0.0)

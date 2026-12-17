@@ -59,7 +59,7 @@ and c_BaseDropCellPositionGenerator__m_getName_0 = (jp_this) => {
   let this = ref(jp_this)
     jr_classNameOf(this.contents)
 }
-and c_BaseDropCellPositionGenerator__m_update_2__pOO = (jp_this, jp_p_allBinaryGameLayerManager, jp_p_geographicMapInterface) => {
+and c_BaseDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap = (jp_this, jp_p_allBinaryGameLayerManager, jp_p_geographicMapInterface) => {
   let this = ref(jp_this)
   let p_allBinaryGameLayerManager = ref(jp_p_allBinaryGameLayerManager)
   let p_geographicMapInterface = ref(jp_p_geographicMapInterface)
@@ -69,14 +69,14 @@ and c_BaseDropCellPositionGenerator__m_update_2__pOO = (jp_this, jp_p_allBinaryG
     l_geographicMapInterface := p_geographicMapInterface.contents
     0.0
 }
-and c_BaseDropCellPositionGenerator__m_isDropAllowedAt_1__pO = (jp_this, jp_p_geographicMapCellPosition) => {
+and c_BaseDropCellPositionGenerator__m_isDropAllowedAt_1__pO__xGeographicMapCellPosition = (jp_this, jp_p_geographicMapCellPosition) => {
   let this = ref(jp_this)
   let p_geographicMapCellPosition = ref(jp_p_geographicMapCellPosition)
   let l_geographicMapCellPosition = ref(0.0)
     l_geographicMapCellPosition := p_geographicMapCellPosition.contents
     1.0
 }
-and c_BaseDropCellPositionGenerator__m_processTick_1__pO = (jp_this, jp_p_allBinaryLayerManager) => {
+and c_BaseDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager = (jp_this, jp_p_allBinaryLayerManager) => {
   let this = ref(jp_this)
   let p_allBinaryLayerManager = ref(jp_p_allBinaryLayerManager)
   let l_allBinaryLayerManager = ref(0.0)

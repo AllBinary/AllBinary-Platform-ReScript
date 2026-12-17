@@ -81,14 +81,14 @@ and c_MultiSelectPaintable__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MultiSelectPaintable__m_updateMeasurement_1__pO = (jp_this, jp_p_graphics) => {
+and c_MultiSelectPaintable__m_updateMeasurement_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
   let l_font = ref(0.0)
   try {
     l_graphics := p_graphics.contents
-    ignore(c_SelectionHudPaintable__m_updateMeasurement_1__hO(this.contents, l_graphics.contents))
+    ignore(c_SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(this.contents, l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -109,17 +109,17 @@ and c_MultiSelectPaintable__m_updateMeasurement_1__pO = (jp_this, jp_p_graphics)
   | JReturn(jrv) => jrv
   }
 }
-and c_MultiSelectPaintable__m_update_1__pO = (jp_this, jp_p_list) => {
+and c_MultiSelectPaintable__m_update_1__pO__xBasicArrayList = (jp_this, jp_p_list) => {
   let this = ref(jp_this)
   let p_list = ref(jp_p_list)
   let l_list = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N77804 = ref(0.0)
+  let jfirst_N77819 = ref(0.0)
   let l_rtsLayer = ref(0.0)
   let l_COMMA_SEP = ref(0.0)
   let l_stringBuffer = ref(0.0)
-  let jfirst_N78161 = ref(0.0)
+  let jfirst_N78176 = ref(0.0)
   let l_rootName = ref(0.0)
   try {
     l_list := p_list.contents
@@ -136,11 +136,11 @@ and c_MultiSelectPaintable__m_update_1__pO = (jp_this, jp_p_list) => {
       throw(JReturn(0.0))
     }
     l_index := ji((jm_size_0(l_list.contents) -. 1.0))
-    jfirst_N77804 := 1.0
-    if !((jfirst_N77804.contents != 0.0)) {
+    jfirst_N77819 := 1.0
+    if !((jfirst_N77819.contents != 0.0)) {
       l_index := ji((l_index.contents -. 1.0))
     }
-    jfirst_N77804 := 0.0
+    jfirst_N77819 := 0.0
     try {
       while !(!((l_index.contents >= 0.0))) {
           l_rtsLayer := jm_get_1__hI(l_list.contents, l_index.contents)
@@ -153,10 +153,10 @@ and c_MultiSelectPaintable__m_update_1__pO = (jp_this, jp_p_list) => {
               throw(JBreak)
             }
           }
-        if !((jfirst_N77804.contents != 0.0)) {
+        if !((jfirst_N77819.contents != 0.0)) {
           l_index := ji((l_index.contents -. 1.0))
         }
-        jfirst_N77804 := 0.0
+        jfirst_N77819 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -173,11 +173,11 @@ and c_MultiSelectPaintable__m_update_1__pO = (jp_this, jp_p_list) => {
       throw(JReturn(0.0))
     }
     l_index := ji((jm_size_0(c_MultiSelectPaintable__uget_rootNameList(this.contents)) -. 1.0))
-    jfirst_N78161 := 1.0
-    if !((jfirst_N78161.contents != 0.0)) {
+    jfirst_N78176 := 1.0
+    if !((jfirst_N78176.contents != 0.0)) {
       l_index := ji((l_index.contents -. 1.0))
     }
-    jfirst_N78161 := 0.0
+    jfirst_N78176 := 0.0
     try {
       while !(!((l_index.contents >= 0.0))) {
           l_rootName := jm_get_1__hI(c_MultiSelectPaintable__uget_rootNameList(this.contents), l_index.contents)
@@ -194,10 +194,10 @@ and c_MultiSelectPaintable__m_update_1__pO = (jp_this, jp_p_list) => {
               throw(JBreak)
             }
           }
-        if !((jfirst_N78161.contents != 0.0)) {
+        if !((jfirst_N78176.contents != 0.0)) {
           l_index := ji((l_index.contents -. 1.0))
         }
-        jfirst_N78161 := 0.0
+        jfirst_N78176 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -226,7 +226,7 @@ and c_MultiSelectPaintable__m_clear_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MultiSelectPaintable__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_MultiSelectPaintable__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)

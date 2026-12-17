@@ -109,7 +109,7 @@ and c_MiniMapLayer__m_init_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MiniMapLayer__m_onEvent_1__pO = (jp_this, jp_p_eventObject) => {
+and c_MiniMapLayer__m_onEvent_1__pO__xAllBinaryEventObject = (jp_this, jp_p_eventObject) => {
   let this = ref(jp_this)
   let p_eventObject = ref(jp_p_eventObject)
   let l_eventObject = ref(0.0)
@@ -124,7 +124,7 @@ and c_MiniMapLayer__m_onEvent_1__pO = (jp_this, jp_p_eventObject) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MiniMapLayer__m_onRemoveGeographicMapCellPositionEvent_1__pO = (jp_this, jp_p_geographicMapCellPositionEvent) => {
+and c_MiniMapLayer__m_onRemoveGeographicMapCellPositionEvent_1__pO__xGeographicMapCellPositionEvent = (jp_this, jp_p_geographicMapCellPositionEvent) => {
   let this = ref(jp_this)
   let p_geographicMapCellPositionEvent = ref(jp_p_geographicMapCellPositionEvent)
   let l_geographicMapCellPositionEvent = ref(0.0)
@@ -136,7 +136,7 @@ and c_MiniMapLayer__m_onRemoveGeographicMapCellPositionEvent_1__pO = (jp_this, j
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_index := jm_indexOf_1__hO(c_MiniMapLayer__uget_list(this.contents), l_colorCompositeInterface.contents)
+    l_index := jm_indexOf_1__hO__xColorCompositeInterface(c_MiniMapLayer__uget_list(this.contents), l_colorCompositeInterface.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -159,7 +159,7 @@ and c_MiniMapLayer__m_onRemoveGeographicMapCellPositionEvent_1__pO = (jp_this, j
   | JReturn(jrv) => jrv
   }
 }
-and c_MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO = (jp_this, jp_p_geographicMapCellPositionEvent) => {
+and c_MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO__xGeographicMapCellPositionEvent = (jp_this, jp_p_geographicMapCellPositionEvent) => {
   let this = ref(jp_this)
   let p_geographicMapCellPositionEvent = ref(jp_p_geographicMapCellPositionEvent)
   let l_geographicMapCellPositionEvent = ref(0.0)
@@ -168,7 +168,7 @@ and c_MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO = (jp_this, jp_p_ge
   let l_size = ref(0.0)
   let l_nextColorCompositeInterface = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N73839 = ref(0.0)
+  let jfirst_N73866 = ref(0.0)
   let l_geographicMapCellPosition = ref(0.0)
   let l_point = ref(0.0)
   let l_basicColor = ref(0.0)
@@ -185,11 +185,11 @@ and c_MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO = (jp_this, jp_p_ge
     }
     l_nextColorCompositeInterface := 0.0
     l_index := 0.0
-    jfirst_N73839 := 1.0
-    if !((jfirst_N73839.contents != 0.0)) {
+    jfirst_N73866 := 1.0
+    if !((jfirst_N73866.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N73839 := 0.0
+    jfirst_N73866 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_nextColorCompositeInterface := jm_get_1__hI(c_MiniMapLayer__uget_list(this.contents), l_index.contents)
@@ -200,10 +200,10 @@ and c_MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO = (jp_this, jp_p_ge
             l_layerIndex := l_index.contents
             throw(JBreak)
           }
-        if !((jfirst_N73839.contents != 0.0)) {
+        if !((jfirst_N73866.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N73839 := 0.0
+        jfirst_N73866 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -220,7 +220,7 @@ and c_MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO = (jp_this, jp_p_ge
       throw(JReturn(0.0))
     }
     if (l_layerIndex.contents == ((0.0 -. 1.0))) {
-      ignore(jm_add_1__hO(c_MiniMapLayer__uget_list(this.contents), l_colorCompositeInterface.contents))
+      ignore(jm_add_1__hO__xColorCompositeInterface(c_MiniMapLayer__uget_list(this.contents), l_colorCompositeInterface.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -228,11 +228,11 @@ and c_MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO = (jp_this, jp_p_ge
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_add_1__hO(c_MiniMapLayer__uget_basicColorList(this.contents), l_basicColor.contents))
+      ignore(jm_add_1__hO__xBasicColor(c_MiniMapLayer__uget_basicColorList(this.contents), l_basicColor.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_add_1__hO(c_MiniMapLayer__uget_positionList(this.contents), l_point.contents))
+      ignore(jm_add_1__hO__xGPoint(c_MiniMapLayer__uget_positionList(this.contents), l_point.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -241,7 +241,7 @@ and c_MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO = (jp_this, jp_p_ge
         throw(JReturn(0.0))
       }
     } else {
-      ignore(jm_set_2__hIO(c_MiniMapLayer__uget_positionList(this.contents), l_layerIndex.contents, l_point.contents))
+      ignore(jm_set_2__hIO__xint_GPoint(c_MiniMapLayer__uget_positionList(this.contents), l_layerIndex.contents, l_point.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -251,7 +251,7 @@ and c_MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO = (jp_this, jp_p_ge
   | JReturn(jrv) => jrv
   }
 }
-and c_MiniMapLayer__m_paintDots_1__pO = (jp_this, jp_p_graphics) => {
+and c_MiniMapLayer__m_paintDots_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -261,7 +261,7 @@ and c_MiniMapLayer__m_paintDots_1__pO = (jp_this, jp_p_graphics) => {
   let l_point = ref(0.0)
   let l_basicColor = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N74695 = ref(0.0)
+  let jfirst_N74722 = ref(0.0)
   try {
     l_graphics := p_graphics.contents
     l_localPositionList := c_MiniMapLayer__uget_positionList(this.contents)
@@ -273,8 +273,8 @@ and c_MiniMapLayer__m_paintDots_1__pO = (jp_this, jp_p_graphics) => {
     l_point := 0.0
     l_basicColor := 0.0
     l_index := l_length.contents
-    jfirst_N74695 := 1.0
-    jfirst_N74695 := 0.0
+    jfirst_N74722 := 1.0
+    jfirst_N74722 := 0.0
     try {
       while !(!((jr_predec(l_index) >= 0.0))) {
           l_point := jm_get_1__hI(l_localPositionList.contents, l_index.contents)
@@ -289,7 +289,7 @@ and c_MiniMapLayer__m_paintDots_1__pO = (jp_this, jp_p_graphics) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_setBasicColorP_1__hO(c_MiniMapLayer__uget_animationInterface(this.contents), l_basicColor.contents))
+          ignore(jm_setBasicColorP_1__hO__xBasicColor(c_MiniMapLayer__uget_animationInterface(this.contents), l_basicColor.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -297,7 +297,7 @@ and c_MiniMapLayer__m_paintDots_1__pO = (jp_this, jp_p_graphics) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        jfirst_N74695 := 0.0
+        jfirst_N74722 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -310,17 +310,17 @@ and c_MiniMapLayer__m_paintDots_1__pO = (jp_this, jp_p_graphics) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MiniMapLayer__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_MiniMapLayer__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
   try {
     l_graphics := p_graphics.contents
-    ignore(jm_paint_1__hO(c_MiniMapLayer__uget_allBinaryTiledLayer(this.contents), l_graphics.contents))
+    ignore(jm_paint_1__hO__xGraphics(c_MiniMapLayer__uget_allBinaryTiledLayer(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_paintDots_1__hO(this.contents, l_graphics.contents))
+    ignore(jm_paintDots_1__hO__xGraphics(this.contents, l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

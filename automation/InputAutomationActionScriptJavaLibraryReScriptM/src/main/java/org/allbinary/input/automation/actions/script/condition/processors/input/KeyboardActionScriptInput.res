@@ -62,7 +62,7 @@ and c_KeyboardActionScriptInput__init_1 = (jp_this, jp_p_node) => {
   let l_nodeList = ref(0.0)
   let l_vector = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N71479 = ref(0.0)
+  let jfirst_N72777 = ref(0.0)
   let l_childNode = ref(0.0)
   let l_keyString = ref(0.0)
   let l_time = ref(0.0)
@@ -92,11 +92,11 @@ and c_KeyboardActionScriptInput__init_1 = (jp_this, jp_p_node) => {
         throw(JReturn(0.0))
       }
       l_index := 0.0
-      jfirst_N71479 := 1.0
-      if !((jfirst_N71479.contents != 0.0)) {
+      jfirst_N72777 := 1.0
+      if !((jfirst_N72777.contents != 0.0)) {
         l_index := ji((l_index.contents +. 1.0))
       }
-      jfirst_N71479 := 0.0
+      jfirst_N72777 := 0.0
       try {
         while !(!((l_index.contents < jm_getLength_0(l_nodeList.contents)))) {
             l_childNode := jm_item_1__hI(l_nodeList.contents, l_index.contents)
@@ -104,7 +104,7 @@ and c_KeyboardActionScriptInput__init_1 = (jp_this, jp_p_node) => {
               throw(JBreak)
             }
             if (jm_startsWith_1__hS(jm_getNodeName_0(l_childNode.contents), c_KeyboardActionScriptInputData__sget_KEY()) != 0.0) {
-              l_keyString := c_DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode.contents)
+              l_keyString := c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode.contents)
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
@@ -113,7 +113,7 @@ and c_KeyboardActionScriptInput__init_1 = (jp_this, jp_p_node) => {
                 throw(JBreak)
               }
             } else if (jm_compareTo_1__hS(jm_getNodeName_0(l_childNode.contents), c_KeyboardActionScriptInputData__sget_DELAY_BETWEEN_KEYS()) == 0.0) {
-              l_time := c_DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode.contents)
+              l_time := c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode.contents)
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
@@ -122,7 +122,7 @@ and c_KeyboardActionScriptInput__init_1 = (jp_this, jp_p_node) => {
                 throw(JBreak)
               }
             } else if (jm_compareTo_1__hS(jm_getNodeName_0(l_childNode.contents), c_KeyboardActionScriptInputData__sget_PRESS()) == 0.0) {
-              l_value := c_DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode.contents)
+              l_value := c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode.contents)
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
@@ -131,7 +131,7 @@ and c_KeyboardActionScriptInput__init_1 = (jp_this, jp_p_node) => {
                 throw(JBreak)
               }
             } else if (jm_compareTo_1__hS(jm_getNodeName_0(l_childNode.contents), c_KeyboardActionScriptInputData__sget_RELEASE()) == 0.0) {
-              l_value := c_DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode.contents)
+              l_value := c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode.contents)
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
@@ -145,10 +145,10 @@ and c_KeyboardActionScriptInput__init_1 = (jp_this, jp_p_node) => {
                 throw(JBreak)
               }
             }
-          if !((jfirst_N71479.contents != 0.0)) {
+          if !((jfirst_N72777.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N71479 := 0.0
+          jfirst_N72777 := 0.0
         }
       } catch {
       | JBreak => ()
@@ -156,7 +156,7 @@ and c_KeyboardActionScriptInput__init_1 = (jp_this, jp_p_node) => {
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_setKeyArray_1__hA(this.contents, jm_toArrayType_1__hA(l_vector.contents, jr_newArray(jm_size_0(l_vector.contents)))))
+      ignore(jm_setKeyArray_1__hA(this.contents, jm_toArrayType_1__hA__xIntegerA(l_vector.contents, jr_newArray(jm_size_0(l_vector.contents)))))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -305,7 +305,7 @@ and c_KeyboardActionScriptInput__m_getKeyArray_0 = (jp_this) => {
   let this = ref(jp_this)
     c_KeyboardActionScriptInput__uget_keyArray(this.contents)
 }
-and c_KeyboardActionScriptInput__m_setKeyArray_1__pA = (jp_this, jp_p_keyArray) => {
+and c_KeyboardActionScriptInput__m_setKeyArray_1__pA__xIntegerA = (jp_this, jp_p_keyArray) => {
   let this = ref(jp_this)
   let p_keyArray = ref(jp_p_keyArray)
   let l_keyArray = ref(0.0)
@@ -354,7 +354,7 @@ and c_KeyboardActionScriptInput__m_setText_1__pS = (jp_this, jp_p_text) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setKeyArray_1__hA(this.contents, l_integerArray.contents))
+    ignore(jm_setKeyArray_1__hA__xIntegerA(this.contents, l_integerArray.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -383,8 +383,8 @@ and c_KeyboardActionScriptInput__s_getText_1__pA = (jp_p_integerArray) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          if (c_KeyUtil__s_isNormallyDisplayed_1__hO(l_nextInteger.contents) != 0.0) {
-            ignore(jm_append_1__hU(l_stringBuffer.contents, c_AwtKeyEvent__s_getKeyText_1__hO(l_nextInteger.contents)))
+          if (c_KeyUtil__s_isNormallyDisplayed_1__hO__xInteger(l_nextInteger.contents) != 0.0) {
+            ignore(jm_append_1__hU(l_stringBuffer.contents, c_AwtKeyEvent__s_getKeyText_1__hO__xInteger(l_nextInteger.contents)))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -477,7 +477,7 @@ and c_KeyboardActionScriptInput__m_integerArrayValue_1__pS = (jp_this, jp_p_text
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_integerArray := jm_toArrayType_1__hA(l_vector.contents, jr_newArray(jm_size_0(l_vector.contents)))
+    l_integerArray := jm_toArrayType_1__hA__xIntegerA(l_vector.contents, jr_newArray(jm_size_0(l_vector.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -490,28 +490,28 @@ and c_KeyboardActionScriptInput__m_toHashMap_0 = (jp_this) => {
   let this = ref(jp_this)
   let l_hashMap = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N75165 = ref(0.0)
+  let jfirst_N76463 = ref(0.0)
   try {
     l_hashMap := jm_createHashMap_0(c_StdUtil__s_getInstance_0())
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N75165 := 1.0
-    if !((jfirst_N75165.contents != 0.0)) {
+    jfirst_N76463 := 1.0
+    if !((jfirst_N76463.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N75165 := 0.0
+    jfirst_N76463 := 0.0
     try {
       while !(!((l_index.contents < jr_alen(jm_getKeyArray_0(this.contents))))) {
           ignore(jm_put_2__hSS(l_hashMap.contents, jr_concat(c_KeyboardActionScriptInputData__sget_KEY(), jr_strOfLong(l_index.contents)), jr_strOfLong(jr_aget(jm_getKeyArray_0(this.contents), l_index.contents))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N75165.contents != 0.0)) {
+        if !((jfirst_N76463.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N75165 := 0.0
+        jfirst_N76463 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -540,14 +540,14 @@ and c_KeyboardActionScriptInput__m_toHashMap_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_KeyboardActionScriptInput__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_KeyboardActionScriptInput__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
   let l_node = ref(0.0)
   try {
     l_document := p_document.contents
-    l_node := c_BasicProfileActionScriptInput__m_toXmlNode_1__hO(this.contents, l_document.contents)
+    l_node := c_BasicProfileActionScriptInput__m_toXmlNode_1__hO__xDocument(this.contents, l_document.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -560,7 +560,7 @@ and c_KeyboardActionScriptInput__m_toXmlNode_1__pO = (jp_this, jp_p_document) =>
   | JReturn(jrv) => jrv
   }
 }
-and c_KeyboardActionScriptInput__m_process_1__pO = (jp_this, jp_p_frame) => {
+and c_KeyboardActionScriptInput__m_process_1__pO__xLong = (jp_this, jp_p_frame) => {
   let this = ref(jp_this)
   let p_frame = ref(jp_p_frame)
   let l_frame = ref(0.0)

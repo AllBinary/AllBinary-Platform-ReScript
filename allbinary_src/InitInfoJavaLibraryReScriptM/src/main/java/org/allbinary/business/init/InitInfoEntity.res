@@ -179,12 +179,12 @@ and c_InitInfoEntity__m_get_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_hashMap := c_InitInfoEntity__u_getRow_1__hO(this.contents, l_keyAndValue.contents)
+          l_hashMap := c_InitInfoEntity__u_getRow_1__hO__xHashMap(this.contents, l_keyAndValue.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
           if (l_hashMap.contents != 0.0) {
-            ignore(jm_set_1__hO(c_InitInfo__s_getInstance_0(), l_hashMap.contents))
+            ignore(jm_set_1__hO__xHashMap(c_InitInfo__s_getInstance_0(), l_hashMap.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -237,7 +237,7 @@ and c_InitInfoEntity__m_is_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_hashMap := c_InitInfoEntity__u_getRow_1__hO(this.contents, l_keyAndValue.contents)
+          l_hashMap := c_InitInfoEntity__u_getRow_1__hO__xHashMap(this.contents, l_keyAndValue.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -314,7 +314,7 @@ and c_InitInfoEntity__m_add_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(c_InitInfoEntity__u_insert_1__hO(this.contents, l_values.contents))
+          ignore(c_InitInfoEntity__u_insert_1__hO__xBasicArrayList(this.contents, l_values.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

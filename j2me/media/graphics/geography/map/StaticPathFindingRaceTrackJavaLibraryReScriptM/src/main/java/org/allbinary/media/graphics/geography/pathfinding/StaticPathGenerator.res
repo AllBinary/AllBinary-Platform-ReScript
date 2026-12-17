@@ -73,7 +73,7 @@ and c_StaticPathGenerator__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_StaticPathGenerator__m_init_2__pOI = (jp_this, jp_p_geographicMapInterface, jp_p_totalPaths) => {
+and c_StaticPathGenerator__m_init_2__pOI__xAny_int = (jp_this, jp_p_geographicMapInterface, jp_p_totalPaths) => {
   let this = ref(jp_this)
   let p_geographicMapInterface = ref(jp_p_geographicMapInterface)
   let p_totalPaths = ref(jp_p_totalPaths)
@@ -83,7 +83,7 @@ and c_StaticPathGenerator__m_init_2__pOI = (jp_this, jp_p_geographicMapInterface
     l_totalPaths := p_totalPaths.contents
     0.0
 }
-and c_StaticPathGenerator__m_getGeographicMapCellPositionListFromBasicGeographicMapCellPositionList_2__pOO = (jp_this, jp_p_geographicMapCellPositionFactory, jp_p_pathList) => {
+and c_StaticPathGenerator__m_getGeographicMapCellPositionListFromBasicGeographicMapCellPositionList_2__pOO__xBasicGeographicMapCellPositionFactory_BasicArrayList = (jp_this, jp_p_geographicMapCellPositionFactory, jp_p_pathList) => {
   let this = ref(jp_this)
   let p_geographicMapCellPositionFactory = ref(jp_p_geographicMapCellPositionFactory)
   let p_pathList = ref(jp_p_pathList)
@@ -124,7 +124,7 @@ and c_StaticPathGenerator__m_getGeographicMapCellPositionListFromBasicGeographic
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_add_1__hO(l_list.contents, l_geographicMapCellPosition.contents))
+          ignore(jm_add_1__hO__xGeographicMapCellPosition(l_list.contents, l_geographicMapCellPosition.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -144,7 +144,7 @@ and c_StaticPathGenerator__m_getGeographicMapCellPositionListFromBasicGeographic
   | JReturn(jrv) => jrv
   }
 }
-and c_StaticPathGenerator__m_createList_4__pOOOI = (jp_this, jp_p_geographicMapInterface, jp_p_geographicMapCellHistory, jp_p_pathFindingInfo, jp_p_totalPaths) => {
+and c_StaticPathGenerator__m_createList_4__pOOOI__xBasicGeographicMap_GeographicMapCellHistory_PathFindingInfo_int = (jp_this, jp_p_geographicMapInterface, jp_p_geographicMapCellHistory, jp_p_pathFindingInfo, jp_p_totalPaths) => {
   let this = ref(jp_this)
   let p_geographicMapInterface = ref(jp_p_geographicMapInterface)
   let p_geographicMapCellHistory = ref(jp_p_geographicMapCellHistory)
@@ -183,7 +183,7 @@ and c_StaticPathGenerator__m_createList_4__pOOOI = (jp_this, jp_p_geographicMapI
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_list := jm_getOrCreate_1__hO(l_pathCacheFactory.contents, l_mapIdInteger.contents)
+          l_list := jm_getOrCreate_1__hO__xInteger(l_pathCacheFactory.contents, l_mapIdInteger.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -221,11 +221,11 @@ and c_StaticPathGenerator__m_createList_4__pOOOI = (jp_this, jp_p_geographicMapI
             jfirst_N72558 := 0.0
             try {
               while !(!((l_index.contents < l_size.contents))) {
-                  l_pathList := jm_getGeographicMapCellPositionListFromBasicGeographicMapCellPositionList_2__hOO(this.contents, l_geographicMapCellPositionFactory.contents, jm_get_1__hI(l_basicList.contents, l_index.contents))
+                  l_pathList := jm_getGeographicMapCellPositionListFromBasicGeographicMapCellPositionList_2__hOO__xBasicGeographicMapCellPositionFactory_BasicArrayList(this.contents, l_geographicMapCellPositionFactory.contents, jm_get_1__hI(l_basicList.contents, l_index.contents))
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
-                  ignore(jm_add_1__hO(l_list.contents, l_pathList.contents))
+                  ignore(jm_add_1__hO__xBasicArrayList(l_list.contents, l_pathList.contents))
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
@@ -240,7 +240,7 @@ and c_StaticPathGenerator__m_createList_4__pOOOI = (jp_this, jp_p_geographicMapI
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_add_2__hOO(l_pathCacheFactory.contents, l_mapIdInteger.contents, l_list.contents))
+            ignore(jm_add_2__hOO__xInteger_BasicArrayList(l_pathCacheFactory.contents, l_mapIdInteger.contents, l_list.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -249,7 +249,7 @@ and c_StaticPathGenerator__m_createList_4__pOOOI = (jp_this, jp_p_geographicMapI
               throw(JBreak)
             }
           }
-          ignore(jm_putF_3__hSOS(c_StaticPathGenerator__uget_logUtil(this.contents), jm_toString_0(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jr_str(jr_lit("jls_20bbba9ebbfe9fd5"))), jm_toString_1__hO(c_StringUtil__s_getInstance_0(), l_list.contents))), this.contents, jgetf_GET_INSTANCE(l_commonStrings.contents)))
+          ignore(jm_putF_3__hSOS(c_StaticPathGenerator__uget_logUtil(this.contents), jm_toString_0(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jr_str(jr_lit("jls_20bbba9ebbfe9fd5"))), jm_toString_1__hO__xBasicArrayList(c_StringUtil__s_getInstance_0(), l_list.contents))), this.contents, jgetf_GET_INSTANCE(l_commonStrings.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

@@ -62,11 +62,11 @@ and c_SecuredNativeLibraryHelperWrapper__new_1 = (jp_p_securedNativeLibraryInter
   | JReturn(jrv) => jrv
   }
 }
-and c_SecuredNativeLibraryHelperWrapper__m_unlock_1__pO = (jp_this, jp_p_abeClientInformation) => {
+and c_SecuredNativeLibraryHelperWrapper__m_unlock_1__pO__xAbeClientInformationInterface = (jp_this, jp_p_abeClientInformation) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let l_abeClientInformation = ref(0.0)
     l_abeClientInformation := p_abeClientInformation.contents
-    jm_unlock_1__hS(c_SecuredNativeLibraryHelperWrapper__uget_securedNativeLibraryInterface(this.contents), jm_getKey_2__hOS(c_AbKeys__s_getInstance_0(), l_abeClientInformation.contents, jm_getName_0(c_SecuredNativeLibraryHelperWrapper__uget_securedNativeLibraryInterface(this.contents))))
+    jm_unlock_1__hS(c_SecuredNativeLibraryHelperWrapper__uget_securedNativeLibraryInterface(this.contents), jm_getKey_2__hOS__xAbeClientInformationInterface_String(c_AbKeys__s_getInstance_0(), l_abeClientInformation.contents, jm_getName_0(c_SecuredNativeLibraryHelperWrapper__uget_securedNativeLibraryInterface(this.contents))))
 }
 

@@ -208,7 +208,7 @@ and c_OrderTag__m_doStartTag_0 = (jp_this) => {
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_put_2__hUS(c_OrderTag__uget_propertiesHashMap(this.contents), jgetf_NAME(c_StoreFrontData__s_getInstance_0()), c_OrderTag__uget_storeName(this.contents)))
+            ignore(jm_put_2__hSS(c_OrderTag__uget_propertiesHashMap(this.contents), jgetf_NAME(c_StoreFrontData__s_getInstance_0()), c_OrderTag__uget_storeName(this.contents)))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }

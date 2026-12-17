@@ -89,14 +89,14 @@ and c_LayerManagerEventHandler__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_LayerManagerEventHandler__m_addListener_1__pO = (jp_this, jp_p_layerManagerEventListener) => {
+and c_LayerManagerEventHandler__m_addListener_1__pO__xLayerManagerEventListener = (jp_this, jp_p_layerManagerEventListener) => {
   let this = ref(jp_this)
   let p_layerManagerEventListener = ref(jp_p_layerManagerEventListener)
   let l_layerManagerEventListener = ref(0.0)
   try {
     l_layerManagerEventListener := p_layerManagerEventListener.contents
-    if (jnot(jm_contains_1__hO(c_LayerManagerEventHandler__uget_list(this.contents), l_layerManagerEventListener.contents)) != 0.0) {
-      ignore(jm_add_1__hO(c_LayerManagerEventHandler__uget_list(this.contents), l_layerManagerEventListener.contents))
+    if (jnot(jm_contains_1__hO__xLayerManagerEventListener(c_LayerManagerEventHandler__uget_list(this.contents), l_layerManagerEventListener.contents)) != 0.0) {
+      ignore(jm_add_1__hO__xLayerManagerEventListener(c_LayerManagerEventHandler__uget_list(this.contents), l_layerManagerEventListener.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -122,17 +122,17 @@ and c_LayerManagerEventHandler__m_removeAllListeners_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_LayerManagerEventHandler__m_removeListener_1__pO = (jp_this, jp_p_eventListenerInterface) => {
+and c_LayerManagerEventHandler__m_removeListener_1__pO__xEventListenerInterface = (jp_this, jp_p_eventListenerInterface) => {
   let this = ref(jp_this)
   let p_eventListenerInterface = ref(jp_p_eventListenerInterface)
   let l_eventListenerInterface = ref(0.0)
   try {
     l_eventListenerInterface := p_eventListenerInterface.contents
-    ignore(jm_remove_1__hO(c_LayerManagerEventHandler__uget_list(this.contents), l_eventListenerInterface.contents))
+    ignore(jm_remove_1__hO__xEventListenerInterface(c_LayerManagerEventHandler__uget_list(this.contents), l_eventListenerInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_BasicEventHandler__m_removeListener_1__hO(this.contents, l_eventListenerInterface.contents))
+    ignore(c_BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this.contents, l_eventListenerInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -141,7 +141,7 @@ and c_LayerManagerEventHandler__m_removeListener_1__pO = (jp_this, jp_p_eventLis
   | JReturn(jrv) => jrv
   }
 }
-and c_LayerManagerEventHandler__m_fireEvent_1__pO = (jp_this, jp_p_eventObject) => {
+and c_LayerManagerEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject = (jp_this, jp_p_eventObject) => {
   let this = ref(jp_this)
   let p_eventObject = ref(jp_p_eventObject)
   let l_eventObject = ref(0.0)
@@ -159,7 +159,7 @@ and c_LayerManagerEventHandler__m_fireEvent_1__pO = (jp_this, jp_p_eventObject) 
           l_layerManagerEventListener := jr_aget(jgetf_objectArray(c_LayerManagerEventHandler__uget_list(this.contents)), l_index.contents)
           try {
             while !((jexc.contents != 0.0)) {
-                ignore(jm_onCreateLayerManagerEvent_1__hO(l_layerManagerEventListener.contents, l_eventObject.contents))
+                ignore(jm_onCreateLayerManagerEvent_1__hO__xLayerManagerEvent(l_layerManagerEventListener.contents, l_eventObject.contents))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
@@ -188,7 +188,7 @@ and c_LayerManagerEventHandler__m_fireEvent_1__pO = (jp_this, jp_p_eventObject) 
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_BasicEventHandler__m_fireEvent_1__hO(this.contents, l_eventObject.contents))
+    ignore(c_BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this.contents, l_eventObject.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -197,7 +197,7 @@ and c_LayerManagerEventHandler__m_fireEvent_1__pO = (jp_this, jp_p_eventObject) 
   | JReturn(jrv) => jrv
   }
 }
-and c_LayerManagerEventHandler__m_fireDeleteEvent_1__pO = (jp_this, jp_p_eventObject) => {
+and c_LayerManagerEventHandler__m_fireDeleteEvent_1__pO__xAllBinaryEventObject = (jp_this, jp_p_eventObject) => {
   let this = ref(jp_this)
   let p_eventObject = ref(jp_p_eventObject)
   let l_eventObject = ref(0.0)
@@ -219,7 +219,7 @@ and c_LayerManagerEventHandler__m_fireDeleteEvent_1__pO = (jp_this, jp_p_eventOb
           l_layerManagerEventListener := jr_aget(jgetf_objectArray(c_LayerManagerEventHandler__uget_list(this.contents)), l_index.contents)
           try {
             while !((jexc.contents != 0.0)) {
-                ignore(jm_onDeleteLayerManagerEvent_1__hO(l_layerManagerEventListener.contents, l_eventObject.contents))
+                ignore(jm_onDeleteLayerManagerEvent_1__hO__xLayerManagerEvent(l_layerManagerEventListener.contents, l_eventObject.contents))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
@@ -258,7 +258,7 @@ and c_LayerManagerEventHandler__m_fireDeleteEvent_1__pO = (jp_this, jp_p_eventOb
           try {
             while !((jexc.contents != 0.0)) {
                 l_layerManagerEventListenerInterface := (l_eventListenerInterface.contents)
-                ignore(jm_onDeleteLayerManagerEvent_1__hO(l_layerManagerEventListenerInterface.contents, l_eventObject.contents))
+                ignore(jm_onDeleteLayerManagerEvent_1__hO__xLayerManagerEvent(l_layerManagerEventListenerInterface.contents, l_eventObject.contents))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
@@ -292,7 +292,7 @@ and c_LayerManagerEventHandler__m_fireDeleteEvent_1__pO = (jp_this, jp_p_eventOb
   | JReturn(jrv) => jrv
   }
 }
-and c_LayerManagerEventHandler__m_process_2__pOO = (jp_this, jp_p_eventObject, jp_p_eventListenerInterface) => {
+and c_LayerManagerEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface = (jp_this, jp_p_eventObject, jp_p_eventListenerInterface) => {
   let this = ref(jp_this)
   let p_eventObject = ref(jp_p_eventObject)
   let p_eventListenerInterface = ref(jp_p_eventListenerInterface)
@@ -303,7 +303,7 @@ and c_LayerManagerEventHandler__m_process_2__pOO = (jp_this, jp_p_eventObject, j
     l_eventObject := p_eventObject.contents
     l_eventListenerInterface := p_eventListenerInterface.contents
     l_layerManagerEventListenerInterface := (l_eventListenerInterface.contents)
-    ignore(jm_onCreateLayerManagerEvent_1__hO(l_layerManagerEventListenerInterface.contents, l_eventObject.contents))
+    ignore(jm_onCreateLayerManagerEvent_1__hO__xLayerManagerEvent(l_layerManagerEventListenerInterface.contents, l_eventObject.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

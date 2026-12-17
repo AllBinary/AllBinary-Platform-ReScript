@@ -82,7 +82,7 @@ and c_ShippingAddressView__m_getRequest_0 = (jp_this) => {
   let this = ref(jp_this)
     c_ShippingAddressView__uget_request(this.contents)
 }
-and c_ShippingAddressView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_ShippingAddressView__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -93,7 +93,7 @@ and c_ShippingAddressView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
     l_formNode := jm_createElement_1__hS(l_document.contents, c_StreetAddressData__sget_FORM())
     try {
       while !((jexc.contents != 0.0)) {
-          ignore(jm_appendChild_1__hU(l_formNode.contents, jm_toXmlNode_1__hO(c_ShippingAddressView__uget_streetAddress(this.contents), l_document.contents)))
+          ignore(jm_appendChild_1__hU(l_formNode.contents, jm_toXmlNode_1__hO__xDocument(c_ShippingAddressView__uget_streetAddress(this.contents), l_document.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -129,11 +129,11 @@ and c_ShippingAddressView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
 and c_ShippingAddressView__m_addDomNodeInterfaces_0 = (jp_this) => {
   let this = ref(jp_this)
   try {
-    ignore(jm_addDomNodeInterface_1__hO(this.contents, this.contents))
+    ignore(jm_addDomNodeInterface_1__hO__xDomNodeInterface(this.contents, this.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addDomNodeInterface_1__hO(this.contents, c_StatesView__new_0()))
+    ignore(jm_addDomNodeInterface_1__hO__xDomNodeInterface(this.contents, c_StatesView__new_0()))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

@@ -105,7 +105,7 @@ and c_GraphicsAnalysisUtil__s_getNominator_4__pOOOO = (jp_p_bufferedImage, jp_p_
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_colorCacheable := jm_get_1__hO(l_automaticCacheInterface.contents, l_colorInteger.contents)
+          l_colorCacheable := jm_get_1__hO__xInteger(l_automaticCacheInterface.contents, l_colorInteger.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

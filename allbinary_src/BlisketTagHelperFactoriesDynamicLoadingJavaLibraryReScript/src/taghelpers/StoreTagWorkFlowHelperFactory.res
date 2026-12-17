@@ -80,7 +80,7 @@ and c_StoreTagWorkFlowHelperFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_StoreTagWorkFlowHelperFactory__m_getInstance_2__pOO = (jp_this, jp_p_propertiesHashMap, jp_p_pageContext) => {
+and c_StoreTagWorkFlowHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext = (jp_this, jp_p_propertiesHashMap, jp_p_pageContext) => {
   let this = ref(jp_this)
   let p_propertiesHashMap = ref(jp_p_propertiesHashMap)
   let p_pageContext = ref(jp_p_pageContext)
@@ -88,7 +88,7 @@ and c_StoreTagWorkFlowHelperFactory__m_getInstance_2__pOO = (jp_this, jp_p_prope
   let l_pageContext = ref(0.0)
     l_propertiesHashMap := p_propertiesHashMap.contents
     l_pageContext := p_pageContext.contents
-    c_HelperFactory__s_getInstance_4__hSSOO(c_StoreTagWorkFlowHelperFactory__uget_FACTORYNAME(this.contents), c_StoreTagWorkFlowHelperFactory__uget_CLASSNAME(this.contents), l_propertiesHashMap.contents, l_pageContext.contents)
+    c_HelperFactory__s_getInstance_4__hSSOO__xString_String_HashMap_PageContext(c_StoreTagWorkFlowHelperFactory__uget_FACTORYNAME(this.contents), c_StoreTagWorkFlowHelperFactory__uget_CLASSNAME(this.contents), l_propertiesHashMap.contents, l_pageContext.contents)
 }
 // The String literals (UTF-16 code units) of this file
 jr_deflit("jls_7eae6018518ce876", [116, 97, 103, 104, 101, 108, 112, 101, 114, 115, 46, 83, 116, 111, 114, 101, 84, 97, 103, 87, 111, 114, 107, 70, 108, 111, 119, 72, 101, 108, 112, 101, 114])

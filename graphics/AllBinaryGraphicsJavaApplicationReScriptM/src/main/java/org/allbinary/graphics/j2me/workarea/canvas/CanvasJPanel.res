@@ -123,7 +123,7 @@ and c_CanvasJPanel__init_4 = (jp_this, jp_p_workAreaJTreeJPanel, jp_p_dimension,
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_setSize_1__hO(this.contents, l_dimension.contents))
+          ignore(jm_setSize_1__hO__xDimension(this.contents, l_dimension.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -185,7 +185,7 @@ and c_CanvasJPanel__init_3 = (jp_this, jp_p_workAreaJTreeJPanel, jp_p_dimension,
   let l_graphicItemArray = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N80077 = ref(0.0)
+  let jfirst_N81375 = ref(0.0)
   let l_graphicItemTreeNode = ref(0.0)
   let l_e = ref(0.0)
   try {
@@ -209,7 +209,7 @@ and c_CanvasJPanel__init_3 = (jp_this, jp_p_workAreaJTreeJPanel, jp_p_dimension,
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_setSize_1__hO(this.contents, l_dimension.contents))
+          ignore(jm_setSize_1__hO__xDimension(this.contents, l_dimension.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -227,25 +227,25 @@ and c_CanvasJPanel__init_3 = (jp_this, jp_p_workAreaJTreeJPanel, jp_p_dimension,
           }
           l_size := jr_alen(l_graphicItemArray.contents)
           l_index := 0.0
-          jfirst_N80077 := 1.0
-          if !((jfirst_N80077.contents != 0.0)) {
+          jfirst_N81375 := 1.0
+          if !((jfirst_N81375.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N80077 := 0.0
+          jfirst_N81375 := 0.0
           try {
             while !(!((l_index.contents < l_size.contents))) {
                 l_graphicItemTreeNode := jr_aget(l_graphicItemArray.contents, l_index.contents)
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                ignore(jm_add_1__hO(c_CanvasJPanel__uget_canvasTreeNode(this.contents), l_graphicItemTreeNode.contents))
+                ignore(jm_add_1__hO__xMutableTreeNode(c_CanvasJPanel__uget_canvasTreeNode(this.contents), l_graphicItemTreeNode.contents))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-              if !((jfirst_N80077.contents != 0.0)) {
+              if !((jfirst_N81375.contents != 0.0)) {
                 l_index := ji((l_index.contents +. 1.0))
               }
-              jfirst_N80077 := 0.0
+              jfirst_N81375 := 0.0
             }
           } catch {
           | JBreak => ()
@@ -339,7 +339,7 @@ and c_CanvasJPanel__m_initMyComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setCanvasDimension_1__hO(this.contents, c_IntegerDimension__new_2(0.0, 0.0)))
+    ignore(jm_setCanvasDimension_1__hO__xIntegerDimension(this.contents, c_IntegerDimension__new_2(0.0, 0.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -372,7 +372,7 @@ and c_CanvasJPanel__m_getTreeNode_0 = (jp_this) => {
 and c_CanvasJPanel__m_initComponents_0 = (jp_this) => {
   let this = ref(jp_this)
   try {
-    ignore(c_CanvasJPanel__u_setLayout_1__hO(this.contents, c_GridLayout__new_2(1.0, 1.0)))
+    ignore(c_CanvasJPanel__u_setLayout_1__hO__xGridLayout(this.contents, c_GridLayout__new_2(1.0, 1.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -411,7 +411,7 @@ and c_CanvasJPanel__m_setCanvasSize_2__pII = (jp_this, jp_p_x, jp_p_y) => {
     if (l_y.contents > jm_getHeight_0(this.contents)) {
       ignore(jsetf_isGridPossible(c_CanvasJPanel__uget_grid(this.contents), 0.0))
     }
-    ignore(jm_setCanvasDimension_1__hO(this.contents, c_IntegerDimension__new_2(l_x.contents, l_y.contents)))
+    ignore(jm_setCanvasDimension_1__hO__xIntegerDimension(this.contents, c_IntegerDimension__new_2(l_x.contents, l_y.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -421,7 +421,7 @@ and c_CanvasJPanel__m_setCanvasSize_2__pII = (jp_this, jp_p_x, jp_p_y) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CanvasJPanel__m_setGrid_1__pO = (jp_this, jp_p_point) => {
+and c_CanvasJPanel__m_setGrid_1__pO__xGPoint = (jp_this, jp_p_point) => {
   let this = ref(jp_this)
   let p_point = ref(jp_p_point)
   let l_point = ref(0.0)
@@ -538,14 +538,14 @@ and c_CanvasJPanel__m_explodeAll_0 = (jp_this) => {
   let l_graphicItemArray = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N82834 = ref(0.0)
+  let jfirst_N84132 = ref(0.0)
   let l_graphicItemNode = ref(0.0)
   let l_graphicItem = ref(0.0)
   let l_newGraphicItem = ref(0.0)
   let l_pointOne = ref(0.0)
   let l_pointTwo = ref(0.0)
   let l_size2 = ref(0.0)
-  let jfirst_N83527 = ref(0.0)
+  let jfirst_N84825 = ref(0.0)
   try {
     l_newPoints := c_BasicArrayListD__new_0()
     if (jexc.contents != 0.0) {
@@ -557,18 +557,18 @@ and c_CanvasJPanel__m_explodeAll_0 = (jp_this) => {
     }
     l_size := jr_alen(l_graphicItemArray.contents)
     l_index := 0.0
-    jfirst_N82834 := 1.0
-    if !((jfirst_N82834.contents != 0.0)) {
+    jfirst_N84132 := 1.0
+    if !((jfirst_N84132.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N82834 := 0.0
+    jfirst_N84132 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_graphicItemNode := jr_aget(l_graphicItemArray.contents, l_index.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_graphicItem := jm_get_1__hO(jm_getGraphicItemHashMap_0(this.contents), l_graphicItemNode.contents)
+          l_graphicItem := jm_get_1__hO__xMutableTreeNode(jm_getGraphicItemHashMap_0(this.contents), l_graphicItemNode.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -588,16 +588,16 @@ and c_CanvasJPanel__m_explodeAll_0 = (jp_this) => {
                     throw(JBreak)
                   }
                   if ((l_pointOne.contents != 0.0) && (l_pointTwo.contents != 0.0)) {
-                    ignore(jm_addPoint_1__hO(l_newGraphicItem.contents, l_pointOne.contents))
+                    ignore(jm_addPoint_1__hO__xGPoint(l_newGraphicItem.contents, l_pointOne.contents))
                     if (jexc.contents != 0.0) {
                       throw(JBreak)
                     }
-                    ignore(jm_addPoint_1__hO(l_newGraphicItem.contents, l_pointTwo.contents))
+                    ignore(jm_addPoint_1__hO__xGPoint(l_newGraphicItem.contents, l_pointTwo.contents))
                     if (jexc.contents != 0.0) {
                       throw(JBreak)
                     }
                   }
-                  ignore(jm_add_1__hO(l_newPoints.contents, l_newGraphicItem.contents))
+                  ignore(jm_add_1__hO__xGraphicItemInterface(l_newPoints.contents, l_newGraphicItem.contents))
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
@@ -609,10 +609,10 @@ and c_CanvasJPanel__m_explodeAll_0 = (jp_this) => {
               throw(JBreak)
             }
           }
-        if !((jfirst_N82834.contents != 0.0)) {
+        if !((jfirst_N84132.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N82834 := 0.0
+        jfirst_N84132 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -625,11 +625,11 @@ and c_CanvasJPanel__m_explodeAll_0 = (jp_this) => {
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N83527 := 1.0
-    if !((jfirst_N83527.contents != 0.0)) {
+    jfirst_N84825 := 1.0
+    if !((jfirst_N84825.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N83527 := 0.0
+    jfirst_N84825 := 0.0
     try {
       while !(!((l_index.contents < l_size2.contents))) {
           l_newGraphicItem := jm_get_1__hI(l_newPoints.contents, l_index.contents)
@@ -644,10 +644,10 @@ and c_CanvasJPanel__m_explodeAll_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N83527.contents != 0.0)) {
+        if !((jfirst_N84825.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N83527 := 0.0
+        jfirst_N84825 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -681,7 +681,7 @@ and c_CanvasJPanel__m_explode_2__pII = (jp_this, jp_p_howMuch, jp_p_explosionTyp
   let l_graphicItemArray = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N83973 = ref(0.0)
+  let jfirst_N85271 = ref(0.0)
   let l_item = ref(0.0)
   let l_basicArrayList = ref(0.0)
   let l_newPoints = ref(0.0)
@@ -695,11 +695,11 @@ and c_CanvasJPanel__m_explode_2__pII = (jp_this, jp_p_howMuch, jp_p_explosionTyp
     }
     l_size := jr_alen(l_graphicItemArray.contents)
     l_index := 0.0
-    jfirst_N83973 := 1.0
-    if !((jfirst_N83973.contents != 0.0)) {
+    jfirst_N85271 := 1.0
+    if !((jfirst_N85271.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N83973 := 0.0
+    jfirst_N85271 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_item := jm_get_1__hO(jm_getGraphicItemHashMap_0(this.contents), jr_aget(l_graphicItemArray.contents, l_index.contents))
@@ -714,11 +714,11 @@ and c_CanvasJPanel__m_explode_2__pII = (jp_this, jp_p_howMuch, jp_p_explosionTyp
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_addPoints_1__hO(l_newPoints.contents, l_basicArrayList.contents))
+          ignore(jm_addPoints_1__hO__xBasicArrayList(l_newPoints.contents, l_basicArrayList.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_setPointsInterface_1__hO(l_item.contents, l_newPoints.contents))
+          ignore(jm_setPointsInterface_1__hO__xPoints(l_item.contents, l_newPoints.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -730,10 +730,10 @@ and c_CanvasJPanel__m_explode_2__pII = (jp_this, jp_p_howMuch, jp_p_explosionTyp
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N83973.contents != 0.0)) {
+        if !((jfirst_N85271.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N83973 := 0.0
+        jfirst_N85271 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -756,7 +756,7 @@ and c_CanvasJPanel__m_mirror_0 = (jp_this) => {
   let l_graphicItemArray = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N84670 = ref(0.0)
+  let jfirst_N85968 = ref(0.0)
   let l_item = ref(0.0)
   let l_basicArrayList = ref(0.0)
   let l_newPoints = ref(0.0)
@@ -771,11 +771,11 @@ and c_CanvasJPanel__m_mirror_0 = (jp_this) => {
     }
     l_size := jr_alen(l_graphicItemArray.contents)
     l_index := 0.0
-    jfirst_N84670 := 1.0
-    if !((jfirst_N84670.contents != 0.0)) {
+    jfirst_N85968 := 1.0
+    if !((jfirst_N85968.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N84670 := 0.0
+    jfirst_N85968 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_item := jm_get_1__hO(jm_getGraphicItemHashMap_0(this.contents), jr_aget(l_graphicItemArray.contents, l_index.contents))
@@ -790,18 +790,18 @@ and c_CanvasJPanel__m_mirror_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_addPoints_1__hO(l_newPoints.contents, l_basicArrayList.contents))
+          ignore(jm_addPoints_1__hO__xBasicArrayList(l_newPoints.contents, l_basicArrayList.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_setPointsInterface_1__hO(l_item.contents, l_newPoints.contents))
+          ignore(jm_setPointsInterface_1__hO__xPoints(l_item.contents, l_newPoints.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N84670.contents != 0.0)) {
+        if !((jfirst_N85968.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N84670 := 0.0
+        jfirst_N85968 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -854,7 +854,7 @@ and c_CanvasJPanel__m_setNewTool_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_add_1__hO(c_CanvasJPanel__uget_canvasTreeNode(this.contents), l_newNode.contents))
+          ignore(jm_add_1__hO__xMutableTreeNode(c_CanvasJPanel__uget_canvasTreeNode(this.contents), l_newNode.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -882,7 +882,7 @@ and c_CanvasJPanel__m_setNewTool_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CanvasJPanel__m_duplicateGraphicItem_1__pO = (jp_this, jp_p_graphicItem) => {
+and c_CanvasJPanel__m_duplicateGraphicItem_1__pO__xGraphicItemInterface = (jp_this, jp_p_graphicItem) => {
   let this = ref(jp_this)
   let p_graphicItem = ref(jp_p_graphicItem)
   let l_graphicItem = ref(0.0)
@@ -906,14 +906,14 @@ and c_CanvasJPanel__m_duplicateGraphicItem_1__pO = (jp_this, jp_p_graphicItem) =
   | JReturn(jrv) => jrv
   }
 }
-and c_CanvasJPanel__m_duplicateGraphicItemHashMap_1__pO = (jp_this, jp_p_hashMap) => {
+and c_CanvasJPanel__m_duplicateGraphicItemHashMap_1__pO__xHashMap = (jp_this, jp_p_hashMap) => {
   let this = ref(jp_this)
   let p_hashMap = ref(jp_p_hashMap)
   let l_hashMap = ref(0.0)
   let l_mutableTreeNodeArray = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N85809 = ref(0.0)
+  let jfirst_N87107 = ref(0.0)
   let l_treeNode = ref(0.0)
   let l_graphicItem = ref(0.0)
   try {
@@ -924,29 +924,29 @@ and c_CanvasJPanel__m_duplicateGraphicItemHashMap_1__pO = (jp_this, jp_p_hashMap
     }
     l_size := jr_alen(l_mutableTreeNodeArray.contents)
     l_index := 0.0
-    jfirst_N85809 := 1.0
-    if !((jfirst_N85809.contents != 0.0)) {
+    jfirst_N87107 := 1.0
+    if !((jfirst_N87107.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N85809 := 0.0
+    jfirst_N87107 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_treeNode := jr_aget(l_mutableTreeNodeArray.contents, l_index.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_graphicItem := jm_get_1__hO(l_hashMap.contents, l_treeNode.contents)
+          l_graphicItem := jm_get_1__hO__xMutableTreeNode(l_hashMap.contents, l_treeNode.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_duplicateGraphicItem_1__hO(this.contents, l_graphicItem.contents))
+          ignore(jm_duplicateGraphicItem_1__hO__xGraphicItemInterface(this.contents, l_graphicItem.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N85809.contents != 0.0)) {
+        if !((jfirst_N87107.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N85809 := 0.0
+        jfirst_N87107 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -1001,7 +1001,7 @@ and c_CanvasJPanel__m_getSelectedTool_0 = (jp_this) => {
   let this = ref(jp_this)
     c_CanvasJPanel__uget_selectedTool(this.contents)
 }
-and c_CanvasJPanel__m_drawItems_1__pO = (jp_this, jp_p_graphics) => {
+and c_CanvasJPanel__m_drawItems_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -1009,7 +1009,7 @@ and c_CanvasJPanel__m_drawItems_1__pO = (jp_this, jp_p_graphics) => {
   let l_graphicItemArray = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N86743 = ref(0.0)
+  let jfirst_N88041 = ref(0.0)
   let l_item = ref(0.0)
   try {
     l_graphics := p_graphics.contents
@@ -1023,11 +1023,11 @@ and c_CanvasJPanel__m_drawItems_1__pO = (jp_this, jp_p_graphics) => {
     }
     l_size := jr_alen(l_graphicItemArray.contents)
     l_index := 0.0
-    jfirst_N86743 := 1.0
-    if !((jfirst_N86743.contents != 0.0)) {
+    jfirst_N88041 := 1.0
+    if !((jfirst_N88041.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N86743 := 0.0
+    jfirst_N88041 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_item := jm_get_1__hO(jm_getGraphicItemHashMap_0(this.contents), jr_aget(l_graphicItemArray.contents, l_index.contents))
@@ -1038,10 +1038,10 @@ and c_CanvasJPanel__m_drawItems_1__pO = (jp_this, jp_p_graphics) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N86743.contents != 0.0)) {
+        if !((jfirst_N88041.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N86743 := 0.0
+        jfirst_N88041 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -1054,7 +1054,7 @@ and c_CanvasJPanel__m_drawItems_1__pO = (jp_this, jp_p_graphics) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CanvasJPanel__m_drawGrid_1__pO = (jp_this, jp_p_graphics) => {
+and c_CanvasJPanel__m_drawGrid_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -1065,8 +1065,8 @@ and c_CanvasJPanel__m_drawGrid_1__pO = (jp_this, jp_p_graphics) => {
   let l_xRight = ref(0.0)
   let l_yLower = ref(0.0)
   let l_value = ref(0.0)
-  let jfirst_N87336 = ref(0.0)
-  let jfirst_N87496 = ref(0.0)
+  let jfirst_N88634 = ref(0.0)
+  let jfirst_N88794 = ref(0.0)
   try {
     l_graphics := p_graphics.contents
     l_xAdjust := jidiv((jirem(jm_getWidth_0(this.contents), jm_getXPixelsPerWorkAreaPixel_0(this.contents))), 2.0)
@@ -1092,21 +1092,21 @@ and c_CanvasJPanel__m_drawGrid_1__pO = (jp_this, jp_p_graphics) => {
       throw(JReturn(0.0))
     }
     l_value := l_yAdjust.contents
-    jfirst_N87336 := 1.0
-    if !((jfirst_N87336.contents != 0.0)) {
+    jfirst_N88634 := 1.0
+    if !((jfirst_N88634.contents != 0.0)) {
       l_value := ji((l_value.contents +. jm_getYPixelsPerWorkAreaPixel_0(this.contents)))
     }
-    jfirst_N87336 := 0.0
+    jfirst_N88634 := 0.0
     try {
       while !(!((l_value.contents <= ji((jm_getHeight_0(this.contents) -. l_yAdjust.contents))))) {
           ignore(jm_drawLine_4__hIIII(l_graphics.contents, l_xLeft.contents, l_value.contents, l_xRight.contents, l_value.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N87336.contents != 0.0)) {
+        if !((jfirst_N88634.contents != 0.0)) {
           l_value := ji((l_value.contents +. jm_getYPixelsPerWorkAreaPixel_0(this.contents)))
         }
-        jfirst_N87336 := 0.0
+        jfirst_N88634 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -1115,21 +1115,21 @@ and c_CanvasJPanel__m_drawGrid_1__pO = (jp_this, jp_p_graphics) => {
       throw(JReturn(0.0))
     }
     l_value := l_xAdjust.contents
-    jfirst_N87496 := 1.0
-    if !((jfirst_N87496.contents != 0.0)) {
+    jfirst_N88794 := 1.0
+    if !((jfirst_N88794.contents != 0.0)) {
       l_value := ji((l_value.contents +. jm_getYPixelsPerWorkAreaPixel_0(this.contents)))
     }
-    jfirst_N87496 := 0.0
+    jfirst_N88794 := 0.0
     try {
       while !(!((l_value.contents <= ji((jm_getWidth_0(this.contents) -. l_xAdjust.contents))))) {
           ignore(jm_drawLine_4__hIIII(l_graphics.contents, l_value.contents, l_yUpper.contents, l_value.contents, l_yLower.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N87496.contents != 0.0)) {
+        if !((jfirst_N88794.contents != 0.0)) {
           l_value := ji((l_value.contents +. jm_getYPixelsPerWorkAreaPixel_0(this.contents)))
         }
-        jfirst_N87496 := 0.0
+        jfirst_N88794 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -1142,7 +1142,7 @@ and c_CanvasJPanel__m_drawGrid_1__pO = (jp_this, jp_p_graphics) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CanvasJPanel__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_CanvasJPanel__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -1165,12 +1165,12 @@ and c_CanvasJPanel__m_paint_1__pO = (jp_this, jp_p_graphics) => {
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
-              ignore(jm_drawGrid_1__hO(this.contents, l_graphics.contents))
+              ignore(jm_drawGrid_1__hO__xGraphics(this.contents, l_graphics.contents))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
             }
-            ignore(jm_drawItems_1__hO(this.contents, l_graphics.contents))
+            ignore(jm_drawItems_1__hO__xGraphics(this.contents, l_graphics.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -1221,14 +1221,14 @@ and c_CanvasJPanel__m_changed_0 = (jp_this) => {
     ignore(jsetf_isChanged(c_CanvasJPanel__uget_grid(this.contents), 1.0))
     0.0
 }
-and c_CanvasJPanel__m_mouseClicked_1__pO = (jp_this, jp_p_mouseEvent) => {
+and c_CanvasJPanel__m_mouseClicked_1__pO__xMouseEvent = (jp_this, jp_p_mouseEvent) => {
   let this = ref(jp_this)
   let p_mouseEvent = ref(jp_p_mouseEvent)
   let l_mouseEvent = ref(0.0)
   let l_graphicItem = ref(0.0)
   try {
     l_mouseEvent := p_mouseEvent.contents
-    ignore(jm_setStatusNoLog_1__hS(c_StatusFactory__s_getInstance_0(), jr_concat(jgetf_MOUSE_CLICKED_LABEL(c_MouseStrings__s_getInstance_0()), jr_strOf(jm_logMouseEvent_1__hO(this.contents, l_mouseEvent.contents)))))
+    ignore(jm_setStatusNoLog_1__hS(c_StatusFactory__s_getInstance_0(), jr_concat(jgetf_MOUSE_CLICKED_LABEL(c_MouseStrings__s_getInstance_0()), jr_strOf(jm_logMouseEvent_1__hO__xMouseEvent(this.contents, l_mouseEvent.contents)))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -1237,7 +1237,7 @@ and c_CanvasJPanel__m_mouseClicked_1__pO = (jp_this, jp_p_mouseEvent) => {
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_mouseClicked_3__hOII(l_graphicItem.contents, l_mouseEvent.contents, jm_getXPixelsPerWorkAreaPixel_0(this.contents), jm_getYPixelsPerWorkAreaPixel_0(this.contents)))
+      ignore(jm_mouseClicked_3__hOII__xMouseEvent_int_int(l_graphicItem.contents, l_mouseEvent.contents, jm_getXPixelsPerWorkAreaPixel_0(this.contents), jm_getYPixelsPerWorkAreaPixel_0(this.contents)))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -1251,7 +1251,7 @@ and c_CanvasJPanel__m_mouseClicked_1__pO = (jp_this, jp_p_mouseEvent) => {
         throw(JReturn(0.0))
       }
       if (l_graphicItem.contents != 0.0) {
-        ignore(jm_mouseClicked_3__hOII(l_graphicItem.contents, l_mouseEvent.contents, jm_getXPixelsPerWorkAreaPixel_0(this.contents), jm_getYPixelsPerWorkAreaPixel_0(this.contents)))
+        ignore(jm_mouseClicked_3__hOII__xMouseEvent_int_int(l_graphicItem.contents, l_mouseEvent.contents, jm_getXPixelsPerWorkAreaPixel_0(this.contents), jm_getYPixelsPerWorkAreaPixel_0(this.contents)))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
@@ -1279,13 +1279,13 @@ and c_CanvasJPanel__m_mouseClicked_1__pO = (jp_this, jp_p_mouseEvent) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CanvasJPanel__m_mouseEntered_1__pO = (jp_this, jp_p_mouseEvent) => {
+and c_CanvasJPanel__m_mouseEntered_1__pO__xMouseEvent = (jp_this, jp_p_mouseEvent) => {
   let this = ref(jp_this)
   let p_mouseEvent = ref(jp_p_mouseEvent)
   let l_mouseEvent = ref(0.0)
   try {
     l_mouseEvent := p_mouseEvent.contents
-    ignore(jm_setStatusNoLog_1__hO(c_StatusFactory__s_getInstance_0(), jm_logMouseEvent_1__hO(this.contents, l_mouseEvent.contents)))
+    ignore(jm_setStatusNoLog_1__hO(c_StatusFactory__s_getInstance_0(), jm_logMouseEvent_1__hO__xMouseEvent(this.contents, l_mouseEvent.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -1294,13 +1294,13 @@ and c_CanvasJPanel__m_mouseEntered_1__pO = (jp_this, jp_p_mouseEvent) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CanvasJPanel__m_mouseExited_1__pO = (jp_this, jp_p_mouseEvent) => {
+and c_CanvasJPanel__m_mouseExited_1__pO__xMouseEvent = (jp_this, jp_p_mouseEvent) => {
   let this = ref(jp_this)
   let p_mouseEvent = ref(jp_p_mouseEvent)
   let l_mouseEvent = ref(0.0)
   try {
     l_mouseEvent := p_mouseEvent.contents
-    ignore(jm_setStatusNoLog_1__hO(c_StatusFactory__s_getInstance_0(), jm_logMouseEvent_1__hO(this.contents, l_mouseEvent.contents)))
+    ignore(jm_setStatusNoLog_1__hO(c_StatusFactory__s_getInstance_0(), jm_logMouseEvent_1__hO__xMouseEvent(this.contents, l_mouseEvent.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -1309,14 +1309,14 @@ and c_CanvasJPanel__m_mouseExited_1__pO = (jp_this, jp_p_mouseEvent) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CanvasJPanel__m_mousePressed_1__pO = (jp_this, jp_p_mouseEvent) => {
+and c_CanvasJPanel__m_mousePressed_1__pO__xMouseEvent = (jp_this, jp_p_mouseEvent) => {
   let this = ref(jp_this)
   let p_mouseEvent = ref(jp_p_mouseEvent)
   let l_mouseEvent = ref(0.0)
   let l_graphicItem = ref(0.0)
   try {
     l_mouseEvent := p_mouseEvent.contents
-    ignore(jm_setStatusNoLog_1__hS(c_StatusFactory__s_getInstance_0(), jr_concat(jgetf_MOUSE_PRESSED_LABEL(c_MouseStrings__s_getInstance_0()), jr_strOf(jm_logMouseEvent_1__hO(this.contents, l_mouseEvent.contents)))))
+    ignore(jm_setStatusNoLog_1__hS(c_StatusFactory__s_getInstance_0(), jr_concat(jgetf_MOUSE_PRESSED_LABEL(c_MouseStrings__s_getInstance_0()), jr_strOf(jm_logMouseEvent_1__hO__xMouseEvent(this.contents, l_mouseEvent.contents)))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -1325,7 +1325,7 @@ and c_CanvasJPanel__m_mousePressed_1__pO = (jp_this, jp_p_mouseEvent) => {
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_mousePressed_3__hOII(l_graphicItem.contents, l_mouseEvent.contents, jm_getXPixelsPerWorkAreaPixel_0(this.contents), jm_getYPixelsPerWorkAreaPixel_0(this.contents)))
+      ignore(jm_mousePressed_3__hOII__xMouseEvent_int_int(l_graphicItem.contents, l_mouseEvent.contents, jm_getXPixelsPerWorkAreaPixel_0(this.contents), jm_getYPixelsPerWorkAreaPixel_0(this.contents)))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -1344,14 +1344,14 @@ and c_CanvasJPanel__m_mousePressed_1__pO = (jp_this, jp_p_mouseEvent) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CanvasJPanel__m_mouseReleased_1__pO = (jp_this, jp_p_mouseEvent) => {
+and c_CanvasJPanel__m_mouseReleased_1__pO__xMouseEvent = (jp_this, jp_p_mouseEvent) => {
   let this = ref(jp_this)
   let p_mouseEvent = ref(jp_p_mouseEvent)
   let l_mouseEvent = ref(0.0)
   let l_graphicItem = ref(0.0)
   try {
     l_mouseEvent := p_mouseEvent.contents
-    ignore(jm_setStatusNoLog_1__hS(c_StatusFactory__s_getInstance_0(), jr_concat(jgetf_MOUSE_RELEASED_LABEL(c_MouseStrings__s_getInstance_0()), jr_strOf(jm_logMouseEvent_1__hO(this.contents, l_mouseEvent.contents)))))
+    ignore(jm_setStatusNoLog_1__hS(c_StatusFactory__s_getInstance_0(), jr_concat(jgetf_MOUSE_RELEASED_LABEL(c_MouseStrings__s_getInstance_0()), jr_strOf(jm_logMouseEvent_1__hO__xMouseEvent(this.contents, l_mouseEvent.contents)))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -1360,7 +1360,7 @@ and c_CanvasJPanel__m_mouseReleased_1__pO = (jp_this, jp_p_mouseEvent) => {
       throw(JReturn(0.0))
     }
     if (l_graphicItem.contents != 0.0) {
-      ignore(jm_mouseReleased_3__hOII(l_graphicItem.contents, l_mouseEvent.contents, jm_getXPixelsPerWorkAreaPixel_0(this.contents), jm_getYPixelsPerWorkAreaPixel_0(this.contents)))
+      ignore(jm_mouseReleased_3__hOII__xMouseEvent_int_int(l_graphicItem.contents, l_mouseEvent.contents, jm_getXPixelsPerWorkAreaPixel_0(this.contents), jm_getYPixelsPerWorkAreaPixel_0(this.contents)))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -1379,14 +1379,14 @@ and c_CanvasJPanel__m_mouseReleased_1__pO = (jp_this, jp_p_mouseEvent) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CanvasJPanel__m_mouseDragged_1__pO = (jp_this, jp_p_mouseEvent) => {
+and c_CanvasJPanel__m_mouseDragged_1__pO__xMouseEvent = (jp_this, jp_p_mouseEvent) => {
   let this = ref(jp_this)
   let p_mouseEvent = ref(jp_p_mouseEvent)
   let l_mouseEvent = ref(0.0)
   let l_graphicItem = ref(0.0)
   try {
     l_mouseEvent := p_mouseEvent.contents
-    ignore(jm_setStatusNoLog_1__hS(c_StatusFactory__s_getInstance_0(), jr_concat(jgetf_MOUSE_DRAGGED_LABEL(c_MouseStrings__s_getInstance_0()), jr_strOf(jm_logMouseEvent_1__hO(this.contents, l_mouseEvent.contents)))))
+    ignore(jm_setStatusNoLog_1__hS(c_StatusFactory__s_getInstance_0(), jr_concat(jgetf_MOUSE_DRAGGED_LABEL(c_MouseStrings__s_getInstance_0()), jr_strOf(jm_logMouseEvent_1__hO__xMouseEvent(this.contents, l_mouseEvent.contents)))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -1395,7 +1395,7 @@ and c_CanvasJPanel__m_mouseDragged_1__pO = (jp_this, jp_p_mouseEvent) => {
       throw(JReturn(0.0))
     }
     if (l_graphicItem.contents != 0.0) {
-      ignore(jm_mouseDragged_3__hOII(l_graphicItem.contents, l_mouseEvent.contents, jm_getXPixelsPerWorkAreaPixel_0(this.contents), jm_getYPixelsPerWorkAreaPixel_0(this.contents)))
+      ignore(jm_mouseDragged_3__hOII__xMouseEvent_int_int(l_graphicItem.contents, l_mouseEvent.contents, jm_getXPixelsPerWorkAreaPixel_0(this.contents), jm_getYPixelsPerWorkAreaPixel_0(this.contents)))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -1414,14 +1414,14 @@ and c_CanvasJPanel__m_mouseDragged_1__pO = (jp_this, jp_p_mouseEvent) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CanvasJPanel__m_mouseMoved_1__pO = (jp_this, jp_p_mouseEvent) => {
+and c_CanvasJPanel__m_mouseMoved_1__pO__xMouseEvent = (jp_this, jp_p_mouseEvent) => {
   let this = ref(jp_this)
   let p_mouseEvent = ref(jp_p_mouseEvent)
   let l_mouseEvent = ref(0.0)
   let l_graphicItem = ref(0.0)
   try {
     l_mouseEvent := p_mouseEvent.contents
-    ignore(jm_setStatusNoLog_1__hS(c_StatusFactory__s_getInstance_0(), jr_concat(jgetf_MOUSE_MOVED_LABEL(c_MouseStrings__s_getInstance_0()), jr_strOf(jm_logMouseEvent_1__hO(this.contents, l_mouseEvent.contents)))))
+    ignore(jm_setStatusNoLog_1__hS(c_StatusFactory__s_getInstance_0(), jr_concat(jgetf_MOUSE_MOVED_LABEL(c_MouseStrings__s_getInstance_0()), jr_strOf(jm_logMouseEvent_1__hO__xMouseEvent(this.contents, l_mouseEvent.contents)))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -1430,7 +1430,7 @@ and c_CanvasJPanel__m_mouseMoved_1__pO = (jp_this, jp_p_mouseEvent) => {
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_mouseMoved_3__hOII(l_graphicItem.contents, l_mouseEvent.contents, jm_getXPixelsPerWorkAreaPixel_0(this.contents), jm_getYPixelsPerWorkAreaPixel_0(this.contents)))
+      ignore(jm_mouseMoved_3__hOII__xMouseEvent_int_int(l_graphicItem.contents, l_mouseEvent.contents, jm_getXPixelsPerWorkAreaPixel_0(this.contents), jm_getYPixelsPerWorkAreaPixel_0(this.contents)))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -1449,7 +1449,7 @@ and c_CanvasJPanel__m_mouseMoved_1__pO = (jp_this, jp_p_mouseEvent) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CanvasJPanel__m_logMouseEvent_1__pO = (jp_this, jp_p_mouseEvent) => {
+and c_CanvasJPanel__m_logMouseEvent_1__pO__xMouseEvent = (jp_this, jp_p_mouseEvent) => {
   let this = ref(jp_this)
   let p_mouseEvent = ref(jp_p_mouseEvent)
   let l_mouseEvent = ref(0.0)
@@ -1485,14 +1485,14 @@ and c_CanvasJPanel__m_logMouseEvent_1__pO = (jp_this, jp_p_mouseEvent) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CanvasJPanel__m_keyPressed_1__pO = (jp_this, jp_p_keyEvent) => {
+and c_CanvasJPanel__m_keyPressed_1__pO__xAwtKeyEvent = (jp_this, jp_p_keyEvent) => {
   let this = ref(jp_this)
   let p_keyEvent = ref(jp_p_keyEvent)
   let l_keyEvent = ref(0.0)
   let l_graphicItemArray = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N90952 = ref(0.0)
+  let jfirst_N92250 = ref(0.0)
   let l_graphicItemInterface = ref(0.0)
   let l_keyCode = ref(0.0)
   let l_e = ref(0.0)
@@ -1509,11 +1509,11 @@ and c_CanvasJPanel__m_keyPressed_1__pO = (jp_this, jp_p_keyEvent) => {
       while !((jexc.contents != 0.0)) {
           l_size := jr_alen(l_graphicItemArray.contents)
           l_index := 0.0
-          jfirst_N90952 := 1.0
-          if !((jfirst_N90952.contents != 0.0)) {
+          jfirst_N92250 := 1.0
+          if !((jfirst_N92250.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N90952 := 0.0
+          jfirst_N92250 := 0.0
           try {
             while !(!((l_index.contents < l_size.contents))) {
                 l_graphicItemInterface := jm_get_1__hO(c_CanvasJPanel__uget_graphicItemHashMap(this.contents), jr_aget(l_graphicItemArray.contents, l_index.contents))
@@ -1547,10 +1547,10 @@ and c_CanvasJPanel__m_keyPressed_1__pO = (jp_this, jp_p_keyEvent) => {
                     }
                   }
                 }
-              if !((jfirst_N90952.contents != 0.0)) {
+              if !((jfirst_N92250.contents != 0.0)) {
                 l_index := ji((l_index.contents +. 1.0))
               }
-              jfirst_N90952 := 0.0
+              jfirst_N92250 := 0.0
             }
           } catch {
           | JBreak => ()
@@ -1588,7 +1588,7 @@ and c_CanvasJPanel__m_keyPressed_1__pO = (jp_this, jp_p_keyEvent) => {
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_keyPressed_1__hO(l_graphicItem.contents, l_keyEvent.contents))
+      ignore(jm_keyPressed_1__hO__xAwtKeyEvent(l_graphicItem.contents, l_keyEvent.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -1608,21 +1608,21 @@ and c_CanvasJPanel__m_keyPressed_1__pO = (jp_this, jp_p_keyEvent) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CanvasJPanel__m_keyReleased_1__pO = (jp_this, jp_p_keyEvent) => {
+and c_CanvasJPanel__m_keyReleased_1__pO__xAwtKeyEvent = (jp_this, jp_p_keyEvent) => {
   let this = ref(jp_this)
   let p_keyEvent = ref(jp_p_keyEvent)
   let l_keyEvent = ref(0.0)
     l_keyEvent := p_keyEvent.contents
     0.0
 }
-and c_CanvasJPanel__m_keyTyped_1__pO = (jp_this, jp_p_keyEvent) => {
+and c_CanvasJPanel__m_keyTyped_1__pO__xAwtKeyEvent = (jp_this, jp_p_keyEvent) => {
   let this = ref(jp_this)
   let p_keyEvent = ref(jp_p_keyEvent)
   let l_keyEvent = ref(0.0)
     l_keyEvent := p_keyEvent.contents
     0.0
 }
-and c_CanvasJPanel__m_delete_1__pO = (jp_this, jp_p_evt) => {
+and c_CanvasJPanel__m_delete_1__pO__xMyGraphicItemEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -1649,7 +1649,7 @@ and c_CanvasJPanel__m_delete_1__pO = (jp_this, jp_p_evt) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CanvasJPanel__m_deselect_1__pO = (jp_this, jp_p_evt) => {
+and c_CanvasJPanel__m_deselect_1__pO__xMyGraphicItemEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -1679,7 +1679,7 @@ and c_CanvasJPanel__m_deselect_1__pO = (jp_this, jp_p_evt) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CanvasJPanel__m_highlight_1__pO = (jp_this, jp_p_evt) => {
+and c_CanvasJPanel__m_highlight_1__pO__xMyGraphicItemEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -1746,7 +1746,7 @@ and c_CanvasJPanel__m_duplicate_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CanvasJPanel__m_duplicate_1__pO = (jp_this, jp_p_event) => {
+and c_CanvasJPanel__m_duplicate_1__pO__xMyGraphicItemEvent = (jp_this, jp_p_event) => {
   let this = ref(jp_this)
   let p_event = ref(jp_p_event)
   let l_event = ref(0.0)
@@ -1758,12 +1758,12 @@ and c_CanvasJPanel__m_duplicate_1__pO = (jp_this, jp_p_event) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_graphicItem := jm_get_1__hO(jm_getGraphicItemHashMap_0(this.contents), l_treeNode.contents)
+    l_graphicItem := jm_get_1__hO__xMutableTreeNode(jm_getGraphicItemHashMap_0(this.contents), l_treeNode.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
     if (l_graphicItem.contents != 0.0) {
-      ignore(jm_duplicateGraphicItem_1__hO(this.contents, l_graphicItem.contents))
+      ignore(jm_duplicateGraphicItem_1__hO__xGraphicItemInterface(this.contents, l_graphicItem.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -1785,7 +1785,7 @@ and c_CanvasJPanel__m_duplicate_1__pO = (jp_this, jp_p_event) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CanvasJPanel__m_rotate_1__pO = (jp_this, jp_p_event) => {
+and c_CanvasJPanel__m_rotate_1__pO__xMyGraphicItemEvent = (jp_this, jp_p_event) => {
   let this = ref(jp_this)
   let p_event = ref(jp_p_event)
   let l_event = ref(0.0)
@@ -1797,7 +1797,7 @@ and c_CanvasJPanel__m_rotate_1__pO = (jp_this, jp_p_event) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_graphicItem := jm_get_1__hO(jm_getGraphicItemHashMap_0(this.contents), l_treeNode.contents)
+    l_graphicItem := jm_get_1__hO__xMutableTreeNode(jm_getGraphicItemHashMap_0(this.contents), l_treeNode.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -1816,7 +1816,7 @@ and c_CanvasJPanel__m_getCanvasDimension_0 = (jp_this) => {
   let this = ref(jp_this)
     c_CanvasJPanel__uget_canvasDimension(this.contents)
 }
-and c_CanvasJPanel__m_setCanvasDimension_1__pO = (jp_this, jp_p_canvasDimension) => {
+and c_CanvasJPanel__m_setCanvasDimension_1__pO__xIntegerDimension = (jp_this, jp_p_canvasDimension) => {
   let this = ref(jp_this)
   let p_canvasDimension = ref(jp_p_canvasDimension)
   let l_canvasDimension = ref(0.0)

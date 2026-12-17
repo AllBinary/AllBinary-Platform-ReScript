@@ -81,7 +81,7 @@ and c_ViewSwapper__new_2 = (jp_p_activity, jp_p_rootViewId) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ViewSwapper__m_setMainViews_1__pA = (jp_this, jp_p_viewArray) => {
+and c_ViewSwapper__m_setMainViews_1__pA__xViewA = (jp_this, jp_p_viewArray) => {
   let this = ref(jp_this)
   let p_viewArray = ref(jp_p_viewArray)
   let l_viewArray = ref(0.0)
@@ -89,7 +89,7 @@ and c_ViewSwapper__m_setMainViews_1__pA = (jp_this, jp_p_viewArray) => {
     ignore(c_ViewSwapper__uset_mainViewArray(this.contents, l_viewArray.contents))
     0.0
 }
-and c_ViewSwapper__m_setTopViewArray_1__pA = (jp_this, jp_p_topViewArray) => {
+and c_ViewSwapper__m_setTopViewArray_1__pA__xViewA = (jp_this, jp_p_topViewArray) => {
   let this = ref(jp_this)
   let p_topViewArray = ref(jp_p_topViewArray)
   let l_topViewArray = ref(0.0)

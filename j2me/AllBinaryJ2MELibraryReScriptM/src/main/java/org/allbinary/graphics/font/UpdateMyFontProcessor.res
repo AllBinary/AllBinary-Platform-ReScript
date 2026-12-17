@@ -62,13 +62,13 @@ and c_UpdateMyFontProcessor__new_1 = (jp_p_keyValueDrawCharArray) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_UpdateMyFontProcessor__m_process_1__pO = (jp_this, jp_p_graphics) => {
+and c_UpdateMyFontProcessor__m_process_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
   try {
     l_graphics := p_graphics.contents
-    ignore(jm_updateMeasurement_1__hO(c_UpdateMyFontProcessor__uget_updateMeasurementProcessor(this.contents), l_graphics.contents))
+    ignore(jm_updateMeasurement_1__hO__xGraphics(c_UpdateMyFontProcessor__uget_updateMeasurementProcessor(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

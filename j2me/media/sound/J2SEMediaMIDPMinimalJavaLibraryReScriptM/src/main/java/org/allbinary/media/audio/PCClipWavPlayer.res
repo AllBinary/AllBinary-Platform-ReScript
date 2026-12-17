@@ -60,10 +60,10 @@ and c_PCClipWavPlayer__init_1 = (jp_this, jp_p_inputStream) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_audioInputStream := c_AudioSystem__s_getAudioInputStream_1__hO(l_inputStream.contents)
+    l_audioInputStream := c_AudioSystem__s_getAudioInputStream_1__hO__xInputStream(l_inputStream.contents)
     try {
       while !((jexc.contents != 0.0)) {
-          l_clip := jm_create_1__hO(this.contents, l_audioInputStream.contents)
+          l_clip := jm_create_1__hO__xAudioInputStream(this.contents, l_audioInputStream.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -78,7 +78,7 @@ and c_PCClipWavPlayer__init_1 = (jp_this, jp_p_inputStream) => {
             }
           }
           throw(JBreak)
-        l_audioInputStream := c_AudioSystem__s_getAudioInputStream_1__hO(l_inputStream.contents)
+        l_audioInputStream := c_AudioSystem__s_getAudioInputStream_1__hO__xInputStream(l_inputStream.contents)
       }
     } catch {
     | JBreak => ()
@@ -119,7 +119,7 @@ and c_PCClipWavPlayer__new_1 = (jp_p_inputStream) => {
 and c_PCClipWavPlayer__m_close_0 = (jp_this) => {
   let this = ref(jp_this)
   try {
-    ignore(jm_runTask_1__hO(c_MusicThreadPool__s_getInstance_0(), c_PCClipWavPlayer_1__new_1(this.contents)))
+    ignore(jm_runTask_1__hO__xARunnable(c_MusicThreadPool__s_getInstance_0(), c_PCClipWavPlayer_1__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -155,7 +155,7 @@ and c_PCClipWavPlayer__m_getContentType_0 = (jp_this) => {
 and c_PCClipWavPlayer__m_start_0 = (jp_this) => {
   let this = ref(jp_this)
   try {
-    ignore(jm_runTask_1__hO(c_MusicThreadPool__s_getInstance_0(), c_PCClipWavPlayer_2__new_1(this.contents)))
+    ignore(jm_runTask_1__hO__xARunnable(c_MusicThreadPool__s_getInstance_0(), c_PCClipWavPlayer_2__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -188,7 +188,7 @@ and c_PCClipWavPlayer__m_start2_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_PCClipWavPlayer__m_create_1__pO = (jp_this, jp_p_audioInputStream) => {
+and c_PCClipWavPlayer__m_create_1__pO__xAudioInputStream = (jp_this, jp_p_audioInputStream) => {
   let this = ref(jp_this)
   let p_audioInputStream = ref(jp_p_audioInputStream)
   let l_audioInputStream = ref(0.0)
@@ -203,7 +203,7 @@ and c_PCClipWavPlayer__m_create_1__pO = (jp_this, jp_p_audioInputStream) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_open_1__hO(l_clip.contents, l_audioInputStream.contents))
+    ignore(jm_open_1__hO__xAudioInputStream(l_clip.contents, l_audioInputStream.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -215,7 +215,7 @@ and c_PCClipWavPlayer__m_create_1__pO = (jp_this, jp_p_audioInputStream) => {
 and c_PCClipWavPlayer__m_stop_0 = (jp_this) => {
   let this = ref(jp_this)
   try {
-    ignore(jm_runTask_1__hO(c_MusicThreadPool__s_getInstance_0(), c_PCClipWavPlayer_3__new_1(this.contents)))
+    ignore(jm_runTask_1__hO__xARunnable(c_MusicThreadPool__s_getInstance_0(), c_PCClipWavPlayer_3__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -312,13 +312,13 @@ and c_PCClipWavPlayer__m_getDuration_0 = (jp_this) => {
   let this = ref(jp_this)
     jldiv(jm_getMicrosecondLength_0(c_PCClipWavPlayer__uget_clip(this.contents)), 1000.0)
 }
-and c_PCClipWavPlayer__m_update_1__pO = (jp_this, jp_p_event) => {
+and c_PCClipWavPlayer__m_update_1__pO__xLineEvent = (jp_this, jp_p_event) => {
   let this = ref(jp_this)
   let p_event = ref(jp_p_event)
   let l_event = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N85687 = ref(0.0)
+  let jfirst_N85747 = ref(0.0)
   let l_listener = ref(0.0)
   try {
     l_event := p_event.contents
@@ -328,11 +328,11 @@ and c_PCClipWavPlayer__m_update_1__pO = (jp_this, jp_p_event) => {
         throw(JReturn(0.0))
       }
       l_index := 0.0
-      jfirst_N85687 := 1.0
-      if !((jfirst_N85687.contents != 0.0)) {
+      jfirst_N85747 := 1.0
+      if !((jfirst_N85747.contents != 0.0)) {
         l_index := ji((l_index.contents +. 1.0))
       }
-      jfirst_N85687 := 0.0
+      jfirst_N85747 := 0.0
       try {
         while !(!((l_index.contents < l_size.contents))) {
             l_listener := jm_get_1__hI(c_PCClipWavPlayer__uget_listenersList(this.contents), l_size.contents)
@@ -343,10 +343,10 @@ and c_PCClipWavPlayer__m_update_1__pO = (jp_this, jp_p_event) => {
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-          if !((jfirst_N85687.contents != 0.0)) {
+          if !((jfirst_N85747.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N85687 := 0.0
+          jfirst_N85747 := 0.0
         }
       } catch {
       | JBreak => ()

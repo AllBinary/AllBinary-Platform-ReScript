@@ -181,7 +181,7 @@ and c_Layer__m_isVisible_0 = (jp_this) => {
   let this = ref(jp_this)
     c_Layer__uget_visible(this.contents)
 }
-and c_Layer__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_Layer__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -242,7 +242,7 @@ and c_Layer__m_setLayerHeight_1__pI = (jp_this, jp_p_height) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_Layer__m_toStringAppend_1__pO = (jp_this, jp_p_stringBuffer) => {
+and c_Layer__m_toStringAppend_1__pO__xStringMaker = (jp_this, jp_p_stringBuffer) => {
   let this = ref(jp_this)
   let p_stringBuffer = ref(jp_p_stringBuffer)
   let l_stringBuffer = ref(0.0)

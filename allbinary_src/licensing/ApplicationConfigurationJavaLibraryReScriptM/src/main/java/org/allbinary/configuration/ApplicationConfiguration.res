@@ -225,7 +225,7 @@ and c_ApplicationConfiguration__m_write_0 = (jp_this) => {
   let l_fileOutputStream = ref(0.0)
   let l_dataOutputStream = ref(0.0)
   let l_e = ref(0.0)
-  let jsave_N73076 = ref(0.0)
+  let jsave_N73196 = ref(0.0)
   try {
     l_closeable := c_NullCloseable__sget_NULL_CLOSEABLE()
     ignore(jm_putF_3__hSOS(c_ApplicationConfiguration__uget_logUtil(this.contents), jr_concat(jr_str(jr_lit("jls_6bcb755cd2c2cbdb")), jm_toString_0(this.contents)), this.contents, jr_str(jr_lit("jls_80d0afcb851477df"))))
@@ -295,14 +295,14 @@ and c_ApplicationConfiguration__m_write_0 = (jp_this) => {
         throw(JReturn(0.0))
       }
     }
-    jsave_N73076 := jexc.contents
+    jsave_N73196 := jexc.contents
     jexc := 0.0
-    ignore(jm_close_1__hO(c_StreamUtil__s_getInstance_0(), l_closeable.contents))
+    ignore(jm_close_1__hO__xCloseable(c_StreamUtil__s_getInstance_0(), l_closeable.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
     if (jexc.contents == 0.0) {
-      jexc := jsave_N73076.contents
+      jexc := jsave_N73196.contents
     }
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
@@ -312,7 +312,7 @@ and c_ApplicationConfiguration__m_write_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ApplicationConfiguration__m_update_1__pO = (jp_this, jp_p_gameFeature) => {
+and c_ApplicationConfiguration__m_update_1__pO__xFeature = (jp_this, jp_p_gameFeature) => {
   let this = ref(jp_this)
   let p_gameFeature = ref(jp_p_gameFeature)
   let l_gameFeature = ref(0.0)
@@ -324,7 +324,7 @@ and c_ApplicationConfiguration__m_update_1__pO = (jp_this, jp_p_gameFeature) => 
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      if (jm_isFeature_1__hO(l_features.contents, l_gameFeature.contents) != 0.0) {
+      if (jm_isFeature_1__hO__xFeature(l_features.contents, l_gameFeature.contents) != 0.0) {
         if (jnot(jm_isFullscreen_0(this.contents)) != 0.0) {
           ignore(jm_setFullscreen_1__hZ(this.contents, 1.0))
           if (jexc.contents != 0.0) {

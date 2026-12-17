@@ -81,7 +81,7 @@ and c_TransformInfoObjectConfigNoManipulationFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_TransformInfoObjectConfigNoManipulationFactory__m_getInstance_2__pOO = (jp_this, jp_p_transformInfoInterface, jp_p_objectConfigFileAbPath) => {
+and c_TransformInfoObjectConfigNoManipulationFactory__m_getInstance_2__pOO__xTransformInfoInterface_AbPath = (jp_this, jp_p_transformInfoInterface, jp_p_objectConfigFileAbPath) => {
   let this = ref(jp_this)
   let p_transformInfoInterface = ref(jp_p_transformInfoInterface)
   let p_objectConfigFileAbPath = ref(jp_p_objectConfigFileAbPath)
@@ -97,7 +97,7 @@ and c_TransformInfoObjectConfigNoManipulationFactory__m_getInstance_2__pOO = (jp
     l_transformInfoObjectConfigData := c_TransformInfoObjectConfigData__s_getInstance_0()
     try {
       while !((jexc.contents != 0.0)) {
-          l_data := jm_get_1__hO(c_CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(l_transformInfoObjectConfigData.contents), jgetf_ENCRYPTED_EXTENSION(jm_getInstance_0(l_transformInfoObjectConfigData.contents))), l_objectConfigFileAbPath.contents)
+          l_data := jm_get_1__hO__xAbPath(c_CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(l_transformInfoObjectConfigData.contents), jgetf_ENCRYPTED_EXTENSION(jm_getInstance_0(l_transformInfoObjectConfigData.contents))), l_objectConfigFileAbPath.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

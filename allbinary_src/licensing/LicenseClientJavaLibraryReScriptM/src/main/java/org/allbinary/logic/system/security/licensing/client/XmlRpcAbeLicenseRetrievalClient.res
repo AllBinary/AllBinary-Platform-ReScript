@@ -69,7 +69,7 @@ and c_XmlRpcAbeLicenseRetrievalClient__new_1 = (jp_p_clientInfo) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_XmlRpcAbeLicenseRetrievalClient__m_get_2__pOO = (jp_this, jp_p_anyType, jp_p_cryptInterface) => {
+and c_XmlRpcAbeLicenseRetrievalClient__m_get_2__pOO__xAny_CryptInterface = (jp_this, jp_p_anyType, jp_p_cryptInterface) => {
   let this = ref(jp_this)
   let p_anyType = ref(jp_p_anyType)
   let p_cryptInterface = ref(jp_p_cryptInterface)
@@ -122,7 +122,7 @@ and c_XmlRpcAbeLicenseRetrievalClient__m_get_2__pOO = (jp_this, jp_p_anyType, jp
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_setClient_1__hO(this.contents, l_xmlRpcClient.contents))
+          ignore(jm_setClient_1__hO__xXmlRpcClient(this.contents, l_xmlRpcClient.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -138,7 +138,7 @@ and c_XmlRpcAbeLicenseRetrievalClient__m_get_2__pOO = (jp_this, jp_p_anyType, jp
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_add_1__hO(l_param.contents, l_hashtable.contents))
+          ignore(jm_add_1__hO__xABHashtable(l_param.contents, l_hashtable.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -151,12 +151,12 @@ and c_XmlRpcAbeLicenseRetrievalClient__m_get_2__pOO = (jp_this, jp_p_anyType, jp
             throw(JBreak)
           }
           l_resultHashtable := l_result.contents
-          if (jnot(c_AbeClientLicense__s_hasRequiredKeys_1__hO(l_resultHashtable.contents)) != 0.0) {
+          if (jnot(c_AbeClientLicense__s_hasRequiredKeys_1__hO__xABHashtable(l_resultHashtable.contents)) != 0.0) {
             ignore(jm_putF_3__hUOS(c_XmlRpcAbeLicenseRetrievalClient__uget_logUtil(this.contents), c_XmlRpcAbeLicenseRetrievalClient__uget_INVALID(this.contents), this.contents, jgetf_GET(c_XmlRpcAbeLicenseRetrievalClient__uget_commonStrings(this.contents))))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            throw(JReturn(jm_tryAnother_1__hO(this.contents, l_anyType.contents)))
+            throw(JReturn(jm_tryAnother_1__hO__xAny(this.contents, l_anyType.contents)))
           }
           l_abeLicenseInterface := c_AbeClientLicense__new_1(l_resultHashtable.contents)
           if (jexc.contents != 0.0) {
@@ -186,7 +186,7 @@ and c_XmlRpcAbeLicenseRetrievalClient__m_get_2__pOO = (jp_this, jp_p_anyType, jp
         throw(JReturn(0.0))
       }
       if (jnot(jm_startsWith_1__hU(jm_getMessage_0(l_e.contents), c_XmlRpcAbeLicenseRetrievalClient__uget_HOST_NOT_RESOLVED(this.contents))) != 0.0) {
-        throw(JReturn(jm_tryAnother_1__hO(this.contents, l_anyType.contents)))
+        throw(JReturn(jm_tryAnother_1__hO__xAny(this.contents, l_anyType.contents)))
       } else {
         ignore(c_XmlRpcAbeLicenseRetrievalClient__uset_isOnline(this.contents, 0.0))
         ignore(jthrow(c_Exception__new_1(c_XmlRpcAbeLicenseRetrievalClient__uget_HOST_NOT_RESOLVED_MSG(this.contents))))
@@ -201,7 +201,7 @@ and c_XmlRpcAbeLicenseRetrievalClient__m_get_2__pOO = (jp_this, jp_p_anyType, jp
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      throw(JReturn(jm_tryAnother_1__hO(this.contents, l_anyType.contents)))
+      throw(JReturn(jm_tryAnother_1__hO__xAny(this.contents, l_anyType.contents)))
     } else if ((jexc.contents != 0.0) && ((jr_catch(jcid_Exception)) != 0.0)) {
       l_e := jexc.contents
       jexc := 0.0
@@ -209,7 +209,7 @@ and c_XmlRpcAbeLicenseRetrievalClient__m_get_2__pOO = (jp_this, jp_p_anyType, jp
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      throw(JReturn(jm_tryAnother_1__hO(this.contents, l_anyType.contents)))
+      throw(JReturn(jm_tryAnother_1__hO__xAny(this.contents, l_anyType.contents)))
     }
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))

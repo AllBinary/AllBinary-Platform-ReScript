@@ -55,7 +55,7 @@ and c_VectorAnimationFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_VectorAnimationFactory__m_getInstance_2__pAO = (jp_this, jp_p_points, jp_p_basicColor) => {
+and c_VectorAnimationFactory__m_getInstance_2__pAO__xintAAA_BasicColor = (jp_this, jp_p_points, jp_p_basicColor) => {
   let this = ref(jp_this)
   let p_points = ref(jp_p_points)
   let p_basicColor = ref(jp_p_basicColor)

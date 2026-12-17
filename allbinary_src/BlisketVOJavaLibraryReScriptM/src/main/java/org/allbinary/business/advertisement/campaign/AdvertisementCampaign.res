@@ -100,7 +100,7 @@ and c_AdvertisementCampaign__m_setName_1__pS = (jp_this, jp_p_name) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AdvertisementCampaign__m_search_1__pO = (jp_this, jp_p_advertisementSearchInterface) => {
+and c_AdvertisementCampaign__m_search_1__pO__xAdvertisementSearchInterface = (jp_this, jp_p_advertisementSearchInterface) => {
   let this = ref(jp_this)
   let p_advertisementSearchInterface = ref(jp_p_advertisementSearchInterface)
   let l_advertisementSearchInterface = ref(0.0)

@@ -92,7 +92,7 @@ and c_WebCommandProcessor__s_getInstance_0 = () => {
     ignore(c_WebCommandProcessor__clinit())
     c_WebCommandProcessor__sget_instance()
 }
-and c_WebCommandProcessor__m_process_3__pOOO = (jp_this, jp_p_midletCommandListener, jp_p_command, jp_p_canvas) => {
+and c_WebCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas = (jp_this, jp_p_midletCommandListener, jp_p_command, jp_p_canvas) => {
   let this = ref(jp_this)
   let p_midletCommandListener = ref(jp_p_midletCommandListener)
   let p_command = ref(jp_p_command)
@@ -115,7 +115,7 @@ and c_WebCommandProcessor__m_process_3__pOOO = (jp_this, jp_p_midletCommandListe
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_putExtra_2__hSO(l_intent.contents, jgetf_URL(c_WebCommandProcessor__uget_aboutCommandProcessor(this.contents)), jm_removeAt_1__hI(c_WebCommandProcessor__uget_list(this.contents), 0.0)))
+          ignore(jm_putExtra_2__hSO__xString_String(l_intent.contents, jgetf_URL(c_WebCommandProcessor__uget_aboutCommandProcessor(this.contents)), jm_removeAt_1__hI(c_WebCommandProcessor__uget_list(this.contents), 0.0)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -123,7 +123,7 @@ and c_WebCommandProcessor__m_process_3__pOOO = (jp_this, jp_p_midletCommandListe
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_startActivity_1__hO(l_context.contents, l_intent.contents))
+          ignore(jm_startActivity_1__hO__xIntent(l_context.contents, l_intent.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

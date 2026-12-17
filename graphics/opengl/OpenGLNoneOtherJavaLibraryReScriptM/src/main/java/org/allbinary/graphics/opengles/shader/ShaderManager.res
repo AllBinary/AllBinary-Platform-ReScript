@@ -95,7 +95,7 @@ and c_ShaderManager__new_2 = (jp_p_GL_VERTEX_SHADER, jp_p_GL_FRAGMENT_SHADER) =>
   | JReturn(jrv) => jrv
   }
 }
-and c_ShaderManager__m_load_4__pOSAI = (jp_this, jp_p_gl, jp_p_resource, jp_p_shaderAsStringArray, jp_p_shaderType) => {
+and c_ShaderManager__m_load_4__pOSAI__xGL10_String_StringA_int = (jp_this, jp_p_gl, jp_p_resource, jp_p_shaderAsStringArray, jp_p_shaderType) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let p_resource = ref(jp_p_resource)
@@ -111,7 +111,7 @@ and c_ShaderManager__m_load_4__pOSAI = (jp_this, jp_p_gl, jp_p_resource, jp_p_sh
     l_shaderType := p_shaderType.contents
     ((0.0 -. 1.0))
 }
-and c_ShaderManager__m_loadShader_4__pOSOI = (jp_this, jp_p_gl, jp_p_resource, jp_p_stringList, jp_p_shaderType) => {
+and c_ShaderManager__m_loadShader_4__pOSOI__xGL10_String_BasicArrayList_int = (jp_this, jp_p_gl, jp_p_resource, jp_p_stringList, jp_p_shaderType) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let p_resource = ref(jp_p_resource)

@@ -35,7 +35,7 @@ and c_AbFileLocalInputStream__init_1 = (jp_this, jp_p_file) => {
   let l_file = ref(0.0)
   try {
     l_file := p_file.contents
-    ignore(c_AbFileInputStream__init_1(this.contents, jm_getPath_0(c_AbFileNativeUtil__s_get_1__hO(l_file.contents))))
+    ignore(c_AbFileInputStream__init_1(this.contents, jm_getPath_0(c_AbFileNativeUtil__s_get_1__hO__xAbFile(l_file.contents))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

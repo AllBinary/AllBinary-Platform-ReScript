@@ -69,14 +69,14 @@ and c_InputAutomationModuleOSGIServiceVisitor__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_InputAutomationModuleOSGIServiceVisitor__m_visit_1__pO = (jp_this, jp_p_anyType) => {
+and c_InputAutomationModuleOSGIServiceVisitor__m_visit_1__pO__xAny = (jp_this, jp_p_anyType) => {
   let this = ref(jp_this)
   let p_anyType = ref(jp_p_anyType)
   let l_anyType = ref(0.0)
     l_anyType := p_anyType.contents
-    jm_visit_1__hO(this.contents, l_anyType.contents)
+    jm_visit_1__hO__xOSGIServiceInterface(this.contents, l_anyType.contents)
 }
-and c_InputAutomationModuleOSGIServiceVisitor__m_visit_1__pO = (jp_this, jp_p_osgiServiceInterface) => {
+and c_InputAutomationModuleOSGIServiceVisitor__m_visit_1__pO__xOSGIServiceInterface = (jp_this, jp_p_osgiServiceInterface) => {
   let this = ref(jp_this)
   let p_osgiServiceInterface = ref(jp_p_osgiServiceInterface)
   let l_osgiServiceInterface = ref(0.0)

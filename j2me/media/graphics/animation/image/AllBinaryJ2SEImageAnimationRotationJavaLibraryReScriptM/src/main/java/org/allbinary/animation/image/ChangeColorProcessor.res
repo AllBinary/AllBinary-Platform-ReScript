@@ -71,7 +71,7 @@ and c_ChangeColorProcessor__s_getInstance_0 = () => {
     ignore(c_ChangeColorProcessor__clinit())
     c_ChangeColorProcessor__sget_instanceC()
 }
-and c_ChangeColorProcessor__m_updateColor_5__pOOOIO = (jp_this, jp_p_imageModifierUtil, jp_p_originalImage, jp_p_imageToShow, jp_p_index, jp_p_basicColor) => {
+and c_ChangeColorProcessor__m_updateColor_5__pOOOIO__xImageModifierUtil_Image_Image_int_BasicColor = (jp_this, jp_p_imageModifierUtil, jp_p_originalImage, jp_p_imageToShow, jp_p_index, jp_p_basicColor) => {
   let this = ref(jp_this)
   let p_imageModifierUtil = ref(jp_p_imageModifierUtil)
   let p_originalImage = ref(jp_p_originalImage)
@@ -89,7 +89,7 @@ and c_ChangeColorProcessor__m_updateColor_5__pOOOIO = (jp_this, jp_p_imageModifi
     l_imageToShow := p_imageToShow.contents
     l_index := p_index.contents
     l_basicColor := p_basicColor.contents
-    ignore(jm_changeColor_4__hOOIO(l_imageModifierUtil.contents, l_originalImage.contents, l_imageToShow.contents, l_index.contents, l_basicColor.contents))
+    ignore(jm_changeColor_4__hOOIO__xImage_Image_int_BasicColor(l_imageModifierUtil.contents, l_originalImage.contents, l_imageToShow.contents, l_index.contents, l_basicColor.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

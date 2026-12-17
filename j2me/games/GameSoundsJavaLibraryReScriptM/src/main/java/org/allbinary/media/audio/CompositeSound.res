@@ -63,7 +63,7 @@ and c_CompositeSound__new_1 = (jp_p_resource) => {
 and c_CompositeSound__m_init_0 = (jp_this) => {
   let this = ref(jp_this)
   try {
-    ignore(jm_setPlayerP_1__hO(this.contents, c_PlayerComposite__new_2(c_AllBinaryMediaManager__s_createPlayer_1__hU(jm_getResource_0(this.contents)), 570.0)))
+    ignore(jm_setPlayerP_1__hO__xPlayerComposite(this.contents, c_PlayerComposite__new_2(c_AllBinaryMediaManager__s_createPlayer_1__hU(jm_getResource_0(this.contents)), 570.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

@@ -139,7 +139,7 @@ and c_MotionGestureRecognizer__new_1 = (jp_p_id) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII = (jp_this, jp_p_current, jp_p_deviceId, jp_p_button) => {
+and c_MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII__xGPoint_int_int = (jp_this, jp_p_current, jp_p_deviceId, jp_p_button) => {
   let this = ref(jp_this)
   let p_current = ref(jp_p_current)
   let p_deviceId = ref(jp_p_deviceId)
@@ -162,11 +162,11 @@ and c_MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII = (jp_this, j
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setCurrentPoint_1__hO(l_event.contents, l_current.contents))
+    ignore(jm_setCurrentPoint_1__hO__xGPoint(l_event.contents, l_current.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_fireEvent_1__hO(c_MotionGestureRecognizer__uget_motionGesturesHandler(this.contents), l_event.contents))
+    ignore(jm_fireEvent_1__hO__xMotionGestureEvent(c_MotionGestureRecognizer__uget_motionGesturesHandler(this.contents), l_event.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -175,7 +175,7 @@ and c_MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII = (jp_this, j
   | JReturn(jrv) => jrv
   }
 }
-and c_MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII = (jp_this, jp_p_current, jp_p_deviceId, jp_p_button) => {
+and c_MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII__xGPoint_int_int = (jp_this, jp_p_current, jp_p_deviceId, jp_p_button) => {
   let this = ref(jp_this)
   let p_current = ref(jp_p_current)
   let p_deviceId = ref(jp_p_deviceId)
@@ -196,11 +196,11 @@ and c_MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII = (jp_this, 
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setCurrentPoint_1__hO(l_event.contents, l_current.contents))
+    ignore(jm_setCurrentPoint_1__hO__xGPoint(l_event.contents, l_current.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_fireEvent_1__hO(c_MotionGestureRecognizer__uget_motionGesturesHandler(this.contents), l_event.contents))
+    ignore(jm_fireEvent_1__hO__xMotionGestureEvent(c_MotionGestureRecognizer__uget_motionGesturesHandler(this.contents), l_event.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -209,7 +209,7 @@ and c_MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII = (jp_this, 
   | JReturn(jrv) => jrv
   }
 }
-and c_MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII = (jp_this, jp_p_current, jp_p_deviceId, jp_p_buttonMask) => {
+and c_MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII__xGPoint_int_int = (jp_this, jp_p_current, jp_p_deviceId, jp_p_buttonMask) => {
   let this = ref(jp_this)
   let p_current = ref(jp_p_current)
   let p_deviceId = ref(jp_p_deviceId)
@@ -239,7 +239,7 @@ and c_MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII = (jp_this, j
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_setP2_1__hO(c_MotionGestureRecognizer__uget_line(this.contents), l_current.contents))
+      ignore(jm_setP2_1__hO__xGPoint(c_MotionGestureRecognizer__uget_line(this.contents), l_current.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -305,7 +305,7 @@ and c_MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII = (jp_this, j
         }
         ignore(c_MotionGestureRecognizer__uset_previous(this.contents, l_current.contents))
         ignore(c_MotionGestureRecognizer__uset_intermediate(this.contents, l_current.contents))
-        l_event := jm_getInstance_1__hO(c_MotionGestureRecognizer__uget_motionEventCircularPool(this.contents), l_newMotionGesture.contents)
+        l_event := jm_getInstance_1__hO__xMotionGestureInput(c_MotionGestureRecognizer__uget_motionEventCircularPool(this.contents), l_newMotionGesture.contents)
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
@@ -313,11 +313,11 @@ and c_MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII = (jp_this, j
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
-        ignore(jm_setCurrentPoint_1__hO(l_event.contents, l_current.contents))
+        ignore(jm_setCurrentPoint_1__hO__xGPoint(l_event.contents, l_current.contents))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
-        ignore(jm_fireEvent_1__hO(c_MotionGestureRecognizer__uget_motionGesturesHandler(this.contents), l_event.contents))
+        ignore(jm_fireEvent_1__hO__xMotionGestureEvent(c_MotionGestureRecognizer__uget_motionGesturesHandler(this.contents), l_event.contents))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
@@ -328,7 +328,7 @@ and c_MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII = (jp_this, j
   | JReturn(jrv) => jrv
   }
 }
-and c_MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII = (jp_this, jp_p_current, jp_p_deviceId, jp_p_button) => {
+and c_MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII__xGPoint_int_int = (jp_this, jp_p_current, jp_p_deviceId, jp_p_button) => {
   let this = ref(jp_this)
   let p_current = ref(jp_p_current)
   let p_deviceId = ref(jp_p_deviceId)
@@ -349,11 +349,11 @@ and c_MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII = (jp_this, jp_
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setCurrentPoint_1__hO(l_event.contents, l_current.contents))
+    ignore(jm_setCurrentPoint_1__hO__xGPoint(l_event.contents, l_current.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_fireEvent_1__hO(c_MotionGestureRecognizer__uget_movedMotionGesturesHandler(this.contents), l_event.contents))
+    ignore(jm_fireEvent_1__hO__xMotionGestureEvent(c_MotionGestureRecognizer__uget_movedMotionGesturesHandler(this.contents), l_event.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -362,7 +362,7 @@ and c_MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII = (jp_this, jp_
   | JReturn(jrv) => jrv
   }
 }
-and c_MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII = (jp_this, jp_p_current, jp_p_deviceId, jp_p_button) => {
+and c_MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII__xGPoint_int_int = (jp_this, jp_p_current, jp_p_deviceId, jp_p_button) => {
   let this = ref(jp_this)
   let p_current = ref(jp_p_current)
   let p_deviceId = ref(jp_p_deviceId)
@@ -387,7 +387,7 @@ and c_MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII = (jp_this, 
     } else if (l_button.contents < 0.0) {
       l_newMotionGesture := jgetf_SCROLL_DOWN(l_touchMotionGestureFactory.contents)
     }
-    l_event := jm_getInstance_1__hO(c_MotionGestureRecognizer__uget_motionEventCircularPool(this.contents), l_newMotionGesture.contents)
+    l_event := jm_getInstance_1__hO__xMotionGestureInput(c_MotionGestureRecognizer__uget_motionEventCircularPool(this.contents), l_newMotionGesture.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -395,11 +395,11 @@ and c_MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII = (jp_this, 
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setCurrentPoint_1__hO(l_event.contents, l_current.contents))
+    ignore(jm_setCurrentPoint_1__hO__xGPoint(l_event.contents, l_current.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_fireEvent_1__hO(c_MotionGestureRecognizer__uget_scrolledMotionGesturesHandler(this.contents), l_event.contents))
+    ignore(jm_fireEvent_1__hO__xMotionGestureEvent(c_MotionGestureRecognizer__uget_scrolledMotionGesturesHandler(this.contents), l_event.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

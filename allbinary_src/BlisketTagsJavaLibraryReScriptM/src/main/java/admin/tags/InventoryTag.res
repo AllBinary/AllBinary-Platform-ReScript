@@ -38,11 +38,11 @@ and c_InventoryTag__init_0 = (jp_this) => {
       throw(JReturn(0.0))
     }
     ignore(c_InventoryTag__initFields(this.contents))
-    ignore(jm_setTagHelperFactory_1__hO(this.contents, c_InventoryHelperFactory__new_0()))
+    ignore(jm_setTagHelperFactory_1__hO__xInventoryHelperFactory(this.contents, c_InventoryHelperFactory__new_0()))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setTagRequestHelperFactory_1__hO(this.contents, c_InventoryRequestHelperFactory__new_0()))
+    ignore(jm_setTagRequestHelperFactory_1__hO__xInventoryRequestHelperFactory(this.contents, c_InventoryRequestHelperFactory__new_0()))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -91,7 +91,7 @@ and c_InventoryTag__m_doStartTag_0 = (jp_this) => {
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                ignore(jm_put_2__hSO(jm_getPropertiesHashMap_0(this.contents), c_AbTagData__sget_PARENT(), l_parentTag.contents))
+                ignore(jm_put_2__hSO__xString_Tag(jm_getPropertiesHashMap_0(this.contents), c_AbTagData__sget_PARENT(), l_parentTag.contents))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }

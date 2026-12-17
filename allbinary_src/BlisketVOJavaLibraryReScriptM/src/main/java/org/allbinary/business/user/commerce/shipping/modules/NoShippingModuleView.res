@@ -73,7 +73,7 @@ and c_NoShippingModuleView__m_toValidationInfoDoc_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_NoShippingModuleView__m_toValidationInfoNode_1__pO = (jp_this, jp_p_document) => {
+and c_NoShippingModuleView__m_toValidationInfoNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -84,7 +84,7 @@ and c_NoShippingModuleView__m_toXmlDoc_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_NoShippingModuleView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_NoShippingModuleView__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -95,7 +95,7 @@ and c_NoShippingModuleView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
     l_shippingMethodNode := jm_createElement_1__hS(l_document.contents, c_ShippingMethodData__sget_NAME())
     try {
       while !((jexc.contents != 0.0)) {
-          ignore(jm_appendChild_1__hU(l_shippingMethodNode.contents, c_ModDomHelper__s_createNameValueNodes_3__hOSS(l_document.contents, c_ShippingMethodData__sget_NAME(), jm_getName_0(this.contents))))
+          ignore(jm_appendChild_1__hU(l_shippingMethodNode.contents, c_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document.contents, c_ShippingMethodData__sget_NAME(), jm_getName_0(this.contents))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

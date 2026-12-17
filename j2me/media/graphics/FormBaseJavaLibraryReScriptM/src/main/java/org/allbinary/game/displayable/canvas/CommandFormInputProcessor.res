@@ -175,7 +175,7 @@ and c_CommandFormInputProcessor__m_processCommand_0 = (jp_this) => {
         throw(JReturn(0.0))
       }
     } else {
-      ignore(jm_runTask_1__hO(c_PrimaryThreadPool__s_getInstance_0(), c_CommandRunnable__new_2(this.contents, l_command.contents)))
+      ignore(jm_runTask_1__hO__xCommandRunnable(c_PrimaryThreadPool__s_getInstance_0(), c_CommandRunnable__new_2(this.contents, l_command.contents)))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -197,7 +197,7 @@ and c_CommandFormInputProcessor__m_processInputList_0 = (jp_this) => {
   let l_key = ref(0.0)
   let l_gameKeyEvent = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N83522 = ref(0.0)
+  let jfirst_N83635 = ref(0.0)
   let l_e = ref(0.0)
   try {
     l_motionInputsIndex := jm_processMotionInputs_0(this.contents)
@@ -214,11 +214,11 @@ and c_CommandFormInputProcessor__m_processInputList_0 = (jp_this) => {
           l_key := 0.0
           l_gameKeyEvent := 0.0
           l_index := 0.0
-          jfirst_N83522 := 1.0
-          if !((jfirst_N83522.contents != 0.0)) {
+          jfirst_N83635 := 1.0
+          if !((jfirst_N83635.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N83522 := 0.0
+          jfirst_N83635 := 0.0
           try {
             while !(!((l_index.contents < l_size.contents))) {
                 l_gameKeyEvent := jr_aget(jgetf_objectArray(l_list.contents), l_index.contents)
@@ -234,10 +234,10 @@ and c_CommandFormInputProcessor__m_processInputList_0 = (jp_this) => {
                     throw(JBreak)
                   }
                 }
-              if !((jfirst_N83522.contents != 0.0)) {
+              if !((jfirst_N83635.contents != 0.0)) {
                 l_index := ji((l_index.contents +. 1.0))
               }
-              jfirst_N83522 := 0.0
+              jfirst_N83635 := 0.0
             }
           } catch {
           | JBreak => ()
@@ -292,7 +292,7 @@ and c_CommandFormInputProcessor__m_processMotionInputs_0 = (jp_this) => {
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_processMotionInput_1__hO(this.contents, l_motionGestureEvent.contents))
+      ignore(jm_processMotionInput_1__hO__xMotionGestureEvent(this.contents, l_motionGestureEvent.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -306,7 +306,7 @@ and c_CommandFormInputProcessor__m_processMotionInputs_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CommandFormInputProcessor__m_processMotionInput_1__pO = (jp_this, jp_p_motionGestureEvent) => {
+and c_CommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent = (jp_this, jp_p_motionGestureEvent) => {
   let this = ref(jp_this)
   let p_motionGestureEvent = ref(jp_p_motionGestureEvent)
   let l_motionGestureEvent = ref(0.0)
@@ -329,8 +329,8 @@ and c_CommandFormInputProcessor__m_processMotionInput_1__pO = (jp_this, jp_p_mot
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      if (jm_isInForm_1__hO(c_CommandFormInputProcessor__uget_form(this.contents), l_point.contents) != 0.0) {
-        l_index := jm_getSelectedIndexForPoint_1__hO(c_CommandFormInputProcessor__uget_form(this.contents), l_point.contents)
+      if (jm_isInForm_1__hO__xGPoint(c_CommandFormInputProcessor__uget_form(this.contents), l_point.contents) != 0.0) {
+        l_index := jm_getSelectedIndexForPoint_1__hO__xGPoint(c_CommandFormInputProcessor__uget_form(this.contents), l_point.contents)
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }

@@ -84,7 +84,7 @@ and c_GravityUtil__s_getInstance_0 = () => {
     ignore(c_GravityUtil__clinit())
     c_GravityUtil__sget_instance()
 }
-and c_GravityUtil__m_process_2__pOI = (jp_this, jp_p_velocityProperties, jp_p_customGravity) => {
+and c_GravityUtil__m_process_2__pOI__xBasicVelocityProperties_int = (jp_this, jp_p_velocityProperties, jp_p_customGravity) => {
   let this = ref(jp_this)
   let p_velocityProperties = ref(jp_p_velocityProperties)
   let p_customGravity = ref(jp_p_customGravity)

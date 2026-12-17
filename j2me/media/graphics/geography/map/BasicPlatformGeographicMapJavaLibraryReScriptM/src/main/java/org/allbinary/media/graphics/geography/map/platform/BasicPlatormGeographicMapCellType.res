@@ -138,7 +138,7 @@ and c_BasicPlatormGeographicMapCellType__new_1 = (jp_p_types) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicPlatormGeographicMapCellType__m_isType_1__pO = (jp_this, jp_p_type) => {
+and c_BasicPlatormGeographicMapCellType__m_isType_1__pO__xGeographicMapCellType = (jp_this, jp_p_type) => {
   let this = ref(jp_this)
   let p_type = ref(jp_p_type)
   let l_type = ref(0.0)

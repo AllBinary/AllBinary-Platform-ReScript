@@ -72,7 +72,7 @@ and c_BasicArrayListPool__m_clear_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicArrayListPool__m_remove_1__pO = (jp_this, jp_p_key) => {
+and c_BasicArrayListPool__m_remove_1__pO__xAny = (jp_this, jp_p_key) => {
   let this = ref(jp_this)
   let p_key = ref(jp_p_key)
   let l_key = ref(0.0)
@@ -86,13 +86,13 @@ and c_BasicArrayListPool__m_remove_1__pO = (jp_this, jp_p_key) => {
     if (l_size.contents > 0.0) {
       jm_removeAt_1__hI(c_BasicArrayListPool__uget_buffers(this.contents), ji((l_size.contents -. 1.0)))
     } else {
-      jm_getInstance_1__hO(c_BasicArrayListPool__uget_cacheableInterfaceFactoryInterface(this.contents), l_key.contents)
+      jm_getInstance_1__hO__xAny(c_BasicArrayListPool__uget_cacheableInterfaceFactoryInterface(this.contents), l_key.contents)
     }
   } catch {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicArrayListPool__m_addAll_1__pO = (jp_this, jp_p_usedList) => {
+and c_BasicArrayListPool__m_addAll_1__pO__xBasicArrayList = (jp_this, jp_p_usedList) => {
   let this = ref(jp_this)
   let p_usedList = ref(jp_p_usedList)
   let l_usedList = ref(0.0)
@@ -110,7 +110,7 @@ and c_BasicArrayListPool__m_addAll_1__pO = (jp_this, jp_p_usedList) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_add_1__hO(this.contents, l_anyType.contents))
+          ignore(jm_add_1__hO__xCacheableInterface(this.contents, l_anyType.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -131,7 +131,7 @@ and c_BasicArrayListPool__m_addAll_1__pO = (jp_this, jp_p_usedList) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicArrayListPool__m_releaseUsedBackToPool_1__pO = (jp_this, jp_p_usedList) => {
+and c_BasicArrayListPool__m_releaseUsedBackToPool_1__pO__xBasicArrayList = (jp_this, jp_p_usedList) => {
   let this = ref(jp_this)
   let p_usedList = ref(jp_p_usedList)
   let l_usedList = ref(0.0)
@@ -154,7 +154,7 @@ and c_BasicArrayListPool__m_releaseUsedBackToPool_1__pO = (jp_this, jp_p_usedLis
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_add_1__hO(this.contents, l_list.contents))
+            ignore(jm_add_1__hO__xBasicArrayListCacheable(this.contents, l_list.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }

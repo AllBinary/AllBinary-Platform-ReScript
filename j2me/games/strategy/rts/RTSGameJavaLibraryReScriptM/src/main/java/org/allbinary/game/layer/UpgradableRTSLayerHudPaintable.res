@@ -89,14 +89,14 @@ and c_UpgradableRTSLayerHudPaintable__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_UpgradableRTSLayerHudPaintable__m_updateMeasurement_1__pO = (jp_this, jp_p_graphics) => {
+and c_UpgradableRTSLayerHudPaintable__m_updateMeasurement_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
   let l_font = ref(0.0)
   try {
     l_graphics := p_graphics.contents
-    ignore(c_SelectionHudPaintable__m_updateMeasurement_1__hO(this.contents, l_graphics.contents))
+    ignore(c_SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(this.contents, l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -108,7 +108,7 @@ and c_UpgradableRTSLayerHudPaintable__m_updateMeasurement_1__pO = (jp_this, jp_p
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_UpgradableRTSLayerHudPaintable__uset_charWidth(this.contents, c_MyFontProcessor__s_defaultCharWidth_1__hO(l_font.contents)))
+    ignore(c_UpgradableRTSLayerHudPaintable__uset_charWidth(this.contents, c_MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -161,7 +161,7 @@ and c_UpgradableRTSLayerHudPaintable__m_updateSelectionInfo_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_update_1__hO(c_UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit(this.contents), l_rtsLayer.contents))
+    ignore(jm_update_1__hO__xRTSLayer(c_UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit(this.contents), l_rtsLayer.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -210,17 +210,17 @@ and c_UpgradableRTSLayerHudPaintable__m_updateInfo_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_UpgradableRTSLayerHudPaintable__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_UpgradableRTSLayerHudPaintable__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
   try {
     l_graphics := p_graphics.contents
-    ignore(c_SelectionHudPaintable__m_paint_1__hO(this.contents, l_graphics.contents))
+    ignore(c_SelectionHudPaintable__m_paint_1__hO__xGraphics(this.contents, l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_paint_1__hO(c_UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit(this.contents), l_graphics.contents))
+    ignore(jm_paint_1__hO__xGraphics(c_UpgradableRTSLayerHudPaintable__uget_rtsLayerCompositePaintableLateInit(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -241,7 +241,7 @@ and c_UpgradableRTSLayerHudPaintable__m_paint_1__pO = (jp_this, jp_p_graphics) =
   | JReturn(jrv) => jrv
   }
 }
-and c_UpgradableRTSLayerHudPaintable__m_setRtsLayer_1__pO = (jp_this, jp_p_rtsLayer) => {
+and c_UpgradableRTSLayerHudPaintable__m_setRtsLayer_1__pO__xRTSLayer = (jp_this, jp_p_rtsLayer) => {
   let this = ref(jp_this)
   let p_rtsLayer = ref(jp_p_rtsLayer)
   let l_rtsLayer = ref(0.0)

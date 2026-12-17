@@ -81,7 +81,7 @@ and c_ImageAnalysis__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageAnalysis__m_process_2__pAO = (jp_this, jp_p_bufferedImageArray, jp_p_colorRangeInterface) => {
+and c_ImageAnalysis__m_process_2__pAO__xBufferedImageA_ColorRangeInterface = (jp_this, jp_p_bufferedImageArray, jp_p_colorRangeInterface) => {
   let this = ref(jp_this)
   let p_bufferedImageArray = ref(jp_p_bufferedImageArray)
   let p_colorRangeInterface = ref(jp_p_colorRangeInterface)
@@ -183,7 +183,7 @@ and c_ImageAnalysis__s_process_2__pOO = (jp_p_bufferedImage, jp_p_colorRangeInte
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                l_colorCacheable := jm_get_1__hO(c_ColorCacheFactory__s_getInstance_0(), l_keyInteger.contents)
+                l_colorCacheable := jm_get_1__hO__xInteger(c_ColorCacheFactory__s_getInstance_0(), l_keyInteger.contents)
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
@@ -191,7 +191,7 @@ and c_ImageAnalysis__s_process_2__pOO = (jp_p_bufferedImage, jp_p_colorRangeInte
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                ignore(c_ImageAnalysis__s_processColorRangeResults_3__hOOO(l_imageAnalysisResults.contents, l_colorRangeInterface.contents, l_color.contents))
+                ignore(c_ImageAnalysis__s_processColorRangeResults_3__hOOO__xImageAnalysisResults_ColorRangeInterface_Color(l_imageAnalysisResults.contents, l_colorRangeInterface.contents, l_color.contents))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
@@ -270,7 +270,7 @@ and c_ImageAnalysis__s_processColorRangeResults_3__pOOO = (jp_p_imageAnalysisRes
     l_imageAnalysisResults := p_imageAnalysisResults.contents
     l_colorRangeInterface := p_colorRangeInterface.contents
     l_color := p_color.contents
-    if (jm_isInRange_1__hO(l_colorRangeInterface.contents, l_color.contents) != 0.0) {
+    if (jm_isInRange_1__hO__xColor(l_colorRangeInterface.contents, l_color.contents) != 0.0) {
       ignore(jm_addMatchingPixelsChecked_0(jm_getImageColorRangeResults_0(l_imageAnalysisResults.contents)))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))

@@ -50,7 +50,7 @@ and c_ImageComparatorConstraints__init_1 = (jp_this, jp_p_doImageComparisonEvery
     }
     ignore(c_ImageComparatorConstraints__initFields(this.contents))
     ignore(c_ImageComparatorConstraints__uset_doImageComparisonEveryNthFrame(this.contents, l_doImageComparisonEveryNthFrame.contents))
-    ignore(jm_setAvoidVector_1__hO(this.contents, c_BasicArrayListD__new_0()))
+    ignore(jm_setAvoidVector_1__hO__xBasicArrayListD(this.contents, c_BasicArrayListD__new_0()))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -78,7 +78,7 @@ and c_ImageComparatorConstraints__m_getAvoidVector_0 = (jp_this) => {
   let this = ref(jp_this)
     c_ImageComparatorConstraints__uget_avoidVector(this.contents)
 }
-and c_ImageComparatorConstraints__m_isColorAllowed_3__pIOO = (jp_this, jp_p_frame, jp_p_point, jp_p_color) => {
+and c_ImageComparatorConstraints__m_isColorAllowed_3__pIOO__xint_GPoint_Color = (jp_this, jp_p_frame, jp_p_point, jp_p_color) => {
   let this = ref(jp_this)
   let p_frame = ref(jp_p_frame)
   let p_point = ref(jp_p_point)
@@ -99,7 +99,7 @@ and c_ImageComparatorConstraints__m_isColorAllowed_3__pIOO = (jp_this, jp_p_fram
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO = (jp_this, jp_p_rectangle) => {
+and c_ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO__xRectangle = (jp_this, jp_p_rectangle) => {
   let this = ref(jp_this)
   let p_rectangle = ref(jp_p_rectangle)
   let l_rectangle = ref(0.0)
@@ -107,7 +107,7 @@ and c_ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO = (jp_t
   let l_avoidVector = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N69179 = ref(0.0)
+  let jfirst_N69206 = ref(0.0)
   let l_avoidRectangle = ref(0.0)
   try {
     l_rectangle := p_rectangle.contents
@@ -121,24 +121,24 @@ and c_ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO = (jp_t
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N69179 := 1.0
-    if !((jfirst_N69179.contents != 0.0)) {
+    jfirst_N69206 := 1.0
+    if !((jfirst_N69206.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N69179 := 0.0
+    jfirst_N69206 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_avoidRectangle := jm_get_1__hI(l_avoidVector.contents, l_index.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          if (c_RectangleCollisionUtil__s_isCollision_2__hOO(l_avoidRectangle.contents, l_rectangle.contents) != 0.0) {
+          if (c_RectangleCollisionUtil__s_isCollision_2__hOO__xRectangle_Rectangle(l_avoidRectangle.contents, l_rectangle.contents) != 0.0) {
             l_isCollsionWithAvoidRectangles := 1.0
           }
-        if !((jfirst_N69179.contents != 0.0)) {
+        if !((jfirst_N69206.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N69179 := 0.0
+        jfirst_N69206 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -151,7 +151,7 @@ and c_ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO = (jp_t
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO = (jp_this, jp_p_point) => {
+and c_ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO__xGPoint = (jp_this, jp_p_point) => {
   let this = ref(jp_this)
   let p_point = ref(jp_p_point)
   let l_point = ref(0.0)
@@ -159,7 +159,7 @@ and c_ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO = (jp_t
   let l_avoidVector = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N69566 = ref(0.0)
+  let jfirst_N69593 = ref(0.0)
   let l_avoidRectangle = ref(0.0)
   try {
     l_point := p_point.contents
@@ -173,25 +173,25 @@ and c_ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO = (jp_t
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N69566 := 1.0
-    if !((jfirst_N69566.contents != 0.0)) {
+    jfirst_N69593 := 1.0
+    if !((jfirst_N69593.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N69566 := 0.0
+    jfirst_N69593 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_avoidRectangle := jm_get_1__hI(l_avoidVector.contents, l_index.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          if (c_RectangleCollisionUtil__s_isCollision_2__hOO(l_avoidRectangle.contents, l_point.contents) != 0.0) {
+          if (c_RectangleCollisionUtil__s_isCollision_2__hOO__xRectangle_GPoint(l_avoidRectangle.contents, l_point.contents) != 0.0) {
             l_isCollsionWithAvoidRectangles := 1.0
             throw(JBreak)
           }
-        if !((jfirst_N69566.contents != 0.0)) {
+        if !((jfirst_N69593.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N69566 := 0.0
+        jfirst_N69593 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -204,7 +204,7 @@ and c_ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO = (jp_t
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageComparatorConstraints__m_setAvoidVector_1__pO = (jp_this, jp_p_avoidVector) => {
+and c_ImageComparatorConstraints__m_setAvoidVector_1__pO__xBasicArrayList = (jp_this, jp_p_avoidVector) => {
   let this = ref(jp_this)
   let p_avoidVector = ref(jp_p_avoidVector)
   let l_avoidVector = ref(0.0)
@@ -245,7 +245,7 @@ and c_ImageComparatorConstraints__m_isFrameAllowed_1__pI = (jp_this, jp_p_frame)
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageComparatorConstraints__m_isImageValid_1__pO = (jp_this, jp_p_bufferedImage) => {
+and c_ImageComparatorConstraints__m_isImageValid_1__pO__xBufferedImage = (jp_this, jp_p_bufferedImage) => {
   let this = ref(jp_this)
   let p_bufferedImage = ref(jp_p_bufferedImage)
   let l_bufferedImage = ref(0.0)
@@ -265,7 +265,7 @@ and c_ImageComparatorConstraints__m_log_0 = (jp_this) => {
   let l_avoidVector = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N70439 = ref(0.0)
+  let jfirst_N70466 = ref(0.0)
   let l_avoidRectangle = ref(0.0)
   try {
     l_avoidVector := jm_getAvoidVector_0(this.contents)
@@ -277,11 +277,11 @@ and c_ImageComparatorConstraints__m_log_0 = (jp_this) => {
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N70439 := 1.0
-    if !((jfirst_N70439.contents != 0.0)) {
+    jfirst_N70466 := 1.0
+    if !((jfirst_N70466.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N70439 := 0.0
+    jfirst_N70466 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_avoidRectangle := jm_get_1__hI(l_avoidVector.contents, l_index.contents)
@@ -292,10 +292,10 @@ and c_ImageComparatorConstraints__m_log_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N70439.contents != 0.0)) {
+        if !((jfirst_N70466.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N70439 := 0.0
+        jfirst_N70466 := 0.0
       }
     } catch {
     | JBreak => ()

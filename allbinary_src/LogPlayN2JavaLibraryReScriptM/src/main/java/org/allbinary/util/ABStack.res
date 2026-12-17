@@ -55,12 +55,12 @@ and c_ABStack__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ABStack__m_push_1__pO = (jp_this, jp_p_item) => {
+and c_ABStack__m_push_1__pO__xE = (jp_this, jp_p_item) => {
   let this = ref(jp_this)
   let p_item = ref(jp_p_item)
   let l_item = ref(0.0)
     l_item := p_item.contents
-    c_Stack__m_push_1__hO(this.contents, l_item.contents)
+    c_Stack__m_push_1__hO__xE(this.contents, l_item.contents)
 }
 and c_ABStack__m_pop_0 = (jp_this) => {
   let this = ref(jp_this)
@@ -74,18 +74,18 @@ and c_ABStack__m_empty_0 = (jp_this) => {
   let this = ref(jp_this)
     c_Stack__m_empty_0(this.contents)
 }
-and c_ABStack__m_search_1__pO = (jp_this, jp_p_obj) => {
+and c_ABStack__m_search_1__pO__xAny = (jp_this, jp_p_obj) => {
   let this = ref(jp_this)
   let p_obj = ref(jp_p_obj)
   let l_obj = ref(0.0)
     l_obj := p_obj.contents
-    c_Stack__m_search_1__hO(this.contents, l_obj.contents)
+    c_Stack__m_search_1__hO__xAny(this.contents, l_obj.contents)
 }
-and c_ABStack__m_removeElement_1__pO = (jp_this, jp_p_obj) => {
+and c_ABStack__m_removeElement_1__pO__xAny = (jp_this, jp_p_obj) => {
   let this = ref(jp_this)
   let p_obj = ref(jp_p_obj)
   let l_obj = ref(0.0)
     l_obj := p_obj.contents
-    c_Stack__m_removeElement_1__hO(this.contents, l_obj.contents)
+    c_Stack__m_removeElement_1__hO__xAny(this.contents, l_obj.contents)
 }
 

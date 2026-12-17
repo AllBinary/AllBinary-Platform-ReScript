@@ -68,14 +68,14 @@ and c_ComboSequenceAI__new_3 = (jp_p_artificialIntelligenceInterface, jp_p_owner
   | JReturn(jrv) => jrv
   }
 }
-and c_ComboSequenceAI__m_processAI_1__pO = (jp_this, jp_p_allBinaryLayerManager) => {
+and c_ComboSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager = (jp_this, jp_p_allBinaryLayerManager) => {
   let this = ref(jp_this)
   let p_allBinaryLayerManager = ref(jp_p_allBinaryLayerManager)
   let l_allBinaryLayerManager = ref(0.0)
   let l_artificialIntelligenceInterfaceArray = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N70244 = ref(0.0)
+  let jfirst_N70259 = ref(0.0)
   try {
     l_allBinaryLayerManager := p_allBinaryLayerManager.contents
     l_artificialIntelligenceInterfaceArray := jm_getArtificialIntelligenceInterface_0(this.contents)
@@ -84,25 +84,25 @@ and c_ComboSequenceAI__m_processAI_1__pO = (jp_this, jp_p_allBinaryLayerManager)
     }
     l_size := jr_alen(l_artificialIntelligenceInterfaceArray.contents)
     l_index := 0.0
-    jfirst_N70244 := 1.0
-    if !((jfirst_N70244.contents != 0.0)) {
+    jfirst_N70259 := 1.0
+    if !((jfirst_N70259.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N70244 := 0.0
+    jfirst_N70259 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           ignore(jm_setIndex_1__hI(this.contents, l_index.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(c_SequenceAI__m_processAI_1__hO(this.contents, l_allBinaryLayerManager.contents))
+          ignore(c_SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager(this.contents, l_allBinaryLayerManager.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N70244.contents != 0.0)) {
+        if !((jfirst_N70259.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N70244 := 0.0
+        jfirst_N70259 := 0.0
       }
     } catch {
     | JBreak => ()

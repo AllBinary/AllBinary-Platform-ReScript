@@ -154,7 +154,7 @@ and c_AllBinaryMediaManager__s_createPlayer_1__pS = (jp_p_resource) => {
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
-        jm_createPlayerFromInputStream_2__hOS(c_MIDPUtil__s_getInstance_0(), l_inputStream.contents, jm_getName_0(jgetf_MIME_AUDIO_WAV(c_AudioContentTypeDataFactory__s_getInstance_0())))
+        jm_createPlayerFromInputStream_2__hOS__xInputStream_String(c_MIDPUtil__s_getInstance_0(), l_inputStream.contents, jm_getName_0(jgetf_MIME_AUDIO_WAV(c_AudioContentTypeDataFactory__s_getInstance_0())))
       }
     } else {
       c_NoPlayer__sget_NO_PLAYER()

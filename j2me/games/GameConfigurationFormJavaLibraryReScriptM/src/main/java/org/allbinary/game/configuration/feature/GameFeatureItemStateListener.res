@@ -125,8 +125,8 @@ and c_GameFeatureItemStateListener__s_add_1__pO = (jp_p_gameFeature) => {
   try {
     ignore(c_GameFeatureItemStateListener__clinit())
     l_gameFeature := p_gameFeature.contents
-    if (jnot(jm_contains_1__hO(c_GameFeatureItemStateListener__sget_toggleList(), l_gameFeature.contents)) != 0.0) {
-      ignore(jm_add_1__hO(c_GameFeatureItemStateListener__sget_toggleList(), l_gameFeature.contents))
+    if (jnot(jm_contains_1__hO__xGameFeature(c_GameFeatureItemStateListener__sget_toggleList(), l_gameFeature.contents)) != 0.0) {
+      ignore(jm_add_1__hO__xGameFeature(c_GameFeatureItemStateListener__sget_toggleList(), l_gameFeature.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -136,7 +136,7 @@ and c_GameFeatureItemStateListener__s_add_1__pO = (jp_p_gameFeature) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GameFeatureItemStateListener__m_itemStateChanged_1__pO = (jp_this, jp_p_item) => {
+and c_GameFeatureItemStateListener__m_itemStateChanged_1__pO__xLcduiItem = (jp_this, jp_p_item) => {
   let this = ref(jp_this)
   let p_item = ref(jp_p_item)
   let l_item = ref(0.0)
@@ -164,12 +164,12 @@ and c_GameFeatureItemStateListener__m_itemStateChanged_1__pO = (jp_this, jp_p_it
               throw(JBreak)
             }
             if (jm_isExclusive_1__hS(l_gameFeatureUtil.contents, l_itemLabel.contents) != 0.0) {
-              ignore(jm_updateExclusiveForChoiceGroup_1__hO(l_gameFeatureUtil.contents, l_item.contents))
+              ignore(jm_updateExclusiveForChoiceGroup_1__hO__xChoiceGroup(l_gameFeatureUtil.contents, l_item.contents))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
             } else {
-              ignore(jm_updateMultiple_1__hO(l_gameFeatureUtil.contents, l_item.contents))
+              ignore(jm_updateMultiple_1__hO__xChoiceGroup(l_gameFeatureUtil.contents, l_item.contents))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }

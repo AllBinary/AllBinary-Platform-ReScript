@@ -86,7 +86,7 @@ and c_AbstractArrayListPool__m_clear_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AbstractArrayListPool__m_remove_1__pO = (jp_this, jp_p_key) => {
+and c_AbstractArrayListPool__m_remove_1__pO__xAny = (jp_this, jp_p_key) => {
   let this = ref(jp_this)
   let p_key = ref(jp_p_key)
   let l_key = ref(0.0)
@@ -101,13 +101,13 @@ and c_AbstractArrayListPool__m_remove_1__pO = (jp_this, jp_p_key) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AbstractArrayListPool__m_add_1__pO = (jp_this, jp_p_cacheableInterface) => {
+and c_AbstractArrayListPool__m_add_1__pO__xCacheableInterface = (jp_this, jp_p_cacheableInterface) => {
   let this = ref(jp_this)
   let p_cacheableInterface = ref(jp_p_cacheableInterface)
   let l_cacheableInterface = ref(0.0)
   try {
     l_cacheableInterface := p_cacheableInterface.contents
-    ignore(jm_add_1__hO(c_AbstractArrayListPool__uget_buffers(this.contents), l_cacheableInterface.contents))
+    ignore(jm_add_1__hO__xCacheableInterface(c_AbstractArrayListPool__uget_buffers(this.contents), l_cacheableInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -116,7 +116,7 @@ and c_AbstractArrayListPool__m_add_1__pO = (jp_this, jp_p_cacheableInterface) =>
   | JReturn(jrv) => jrv
   }
 }
-and c_AbstractArrayListPool__m_addArray_1__pA = (jp_this, jp_p_cacheableInterfaces) => {
+and c_AbstractArrayListPool__m_addArray_1__pA__xCacheableInterfaceA = (jp_this, jp_p_cacheableInterfaces) => {
   let this = ref(jp_this)
   let p_cacheableInterfaces = ref(jp_p_cacheableInterfaces)
   let l_cacheableInterfaces = ref(0.0)

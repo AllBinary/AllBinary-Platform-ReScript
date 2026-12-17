@@ -74,7 +74,7 @@ and c_NullWriter__m_write_1__pI = (jp_this, jp_p_c) => {
     l_c := p_c.contents
     0.0
 }
-and c_NullWriter__m_write_3__pAII = (jp_this, jp_p_cbuf, jp_p_off, jp_p_len) => {
+and c_NullWriter__m_write_3__pAII__xcharA_int_int = (jp_this, jp_p_cbuf, jp_p_off, jp_p_len) => {
   let this = ref(jp_this)
   let p_cbuf = ref(jp_p_cbuf)
   let p_off = ref(jp_p_off)

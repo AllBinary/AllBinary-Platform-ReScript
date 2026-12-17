@@ -53,11 +53,11 @@ and c_MotionRectangles__init_2 = (jp_this, jp_p_name, jp_p_imageComparisonResult
     }
     ignore(c_MotionRectangles__initFields(this.contents))
     ignore(c_MotionRectangles__uset_name(this.contents, l_name.contents))
-    ignore(jm_setImageComparisonResult_1__hO(this.contents, l_imageComparisonResult.contents))
+    ignore(jm_setImageComparisonResult_1__hO__xImageComparisonResult(this.contents, l_imageComparisonResult.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setVector_1__hO(this.contents, c_BasicArrayListD__new_0()))
+    ignore(jm_setVector_1__hO__xBasicArrayListD(this.contents, c_BasicArrayListD__new_0()))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -86,7 +86,7 @@ and c_MotionRectangles__m_getVector_0 = (jp_this) => {
   let this = ref(jp_this)
     c_MotionRectangles__uget_rectangleVector(this.contents)
 }
-and c_MotionRectangles__m_setVector_1__pO = (jp_this, jp_p_rectangleVector) => {
+and c_MotionRectangles__m_setVector_1__pO__xBasicArrayList = (jp_this, jp_p_rectangleVector) => {
   let this = ref(jp_this)
   let p_rectangleVector = ref(jp_p_rectangleVector)
   let l_rectangleVector = ref(0.0)
@@ -102,7 +102,7 @@ and c_MotionRectangles__m_getImageComparisonResult_0 = (jp_this) => {
   let this = ref(jp_this)
     c_MotionRectangles__uget_imageComparisonResult(this.contents)
 }
-and c_MotionRectangles__m_setImageComparisonResult_1__pO = (jp_this, jp_p_imageComparisonResult) => {
+and c_MotionRectangles__m_setImageComparisonResult_1__pO__xImageComparisonResult = (jp_this, jp_p_imageComparisonResult) => {
   let this = ref(jp_this)
   let p_imageComparisonResult = ref(jp_p_imageComparisonResult)
   let l_imageComparisonResult = ref(0.0)

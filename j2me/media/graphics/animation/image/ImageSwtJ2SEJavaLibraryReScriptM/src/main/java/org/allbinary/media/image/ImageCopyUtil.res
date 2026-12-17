@@ -121,7 +121,7 @@ and c_ImageCopyUtil__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageCopyUtil__m_createImageForRotation_1__pO = (jp_this, jp_p_originalImage) => {
+and c_ImageCopyUtil__m_createImageForRotation_1__pO__xImage = (jp_this, jp_p_originalImage) => {
   let this = ref(jp_this)
   let p_originalImage = ref(jp_p_originalImage)
   let l_originalImage = ref(0.0)
@@ -136,13 +136,13 @@ and c_ImageCopyUtil__m_createImageForRotation_1__pO = (jp_this, jp_p_originalIma
       }
       l_image.contents
     } else {
-      jm_createImage_1__hO(this.contents, l_originalImage.contents)
+      jm_createImage_1__hO__xImage(this.contents, l_originalImage.contents)
     }
   } catch {
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageCopyUtil__m_createImage_1__pO = (jp_this, jp_p_originalImage) => {
+and c_ImageCopyUtil__m_createImage_1__pO__xImage = (jp_this, jp_p_originalImage) => {
   let this = ref(jp_this)
   let p_originalImage = ref(jp_p_originalImage)
   let l_originalImage = ref(0.0)
@@ -163,11 +163,11 @@ and c_ImageCopyUtil__m_createImage_1__pO = (jp_this, jp_p_originalImage) => {
       l_originalImage2 := l_originalImage.contents
       if (jm_isFeature_1__hU(c_ImageCopyUtil__uget_features(this.contents), jgetf_OPENGL(c_ImageCopyUtil__uget_openGLFeatureFactory(this.contents))) != 0.0) {
         if (jm_getType_0(l_originalImage.contents) >= c_OpenGLESImage__sget_TYPE()) {
-          l_openGLESImage := c_SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_originalImage.contents)
+          l_openGLESImage := c_SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_originalImage.contents)
           if (jexc.contents != 0.0) {
             throw(JReturn(0.0))
           }
-          l_originalImage2 := c_SwtOpenGLESImageBridge__s_getBitmapImage_1__hO(l_openGLESImage.contents)
+          l_originalImage2 := c_SwtOpenGLESImageBridge__s_getBitmapImage_1__hO__xOpenGLESImage(l_openGLESImage.contents)
           if (jexc.contents != 0.0) {
             throw(JReturn(0.0))
           }
@@ -197,7 +197,7 @@ and c_ImageCopyUtil__m_createImage_1__pO = (jp_this, jp_p_originalImage) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageCopyUtil__m_createImageWH_4__pOIIZ = (jp_this, jp_p_originalImage, jp_p_width, jp_p_height, jp_p_mutable) => {
+and c_ImageCopyUtil__m_createImageWH_4__pOIIZ__xImage_int_int_boolean = (jp_this, jp_p_originalImage, jp_p_width, jp_p_height, jp_p_mutable) => {
   let this = ref(jp_this)
   let p_originalImage = ref(jp_p_originalImage)
   let p_width = ref(jp_p_width)
@@ -229,14 +229,14 @@ and c_ImageCopyUtil__m_createImageWH_4__pOIIZ = (jp_this, jp_p_originalImage, jp
     } else {
       if (jm_isFeature_1__hU(c_ImageCopyUtil__uget_features(this.contents), jgetf_OPENGL(c_ImageCopyUtil__uget_openGLFeatureFactory(this.contents))) != 0.0) {
         if (c_SwtOpenGLESImageBridge__s_isCustomScaling_2__hOO(c_ImageCopyUtil__uget_openGLESImageExclusionUtil(this.contents), l_originalImage.contents) != 0.0) {
-          throw(JReturn(jm_createImage2_4__hOIIZ(this.contents, l_originalImage.contents, l_width.contents, l_height.contents, l_mutable.contents)))
+          throw(JReturn(jm_createImage2_4__hOIIZ__xImage_int_int_boolean(this.contents, l_originalImage.contents, l_width.contents, l_height.contents, l_mutable.contents)))
         }
         if (jm_getType_0(l_originalImage.contents) >= c_OpenGLESImage__sget_TYPE()) {
-          l_openGLESImage := c_SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_originalImage.contents)
+          l_openGLESImage := c_SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_originalImage.contents)
           if (jexc.contents != 0.0) {
             throw(JReturn(0.0))
           }
-          l_originalImage2 := c_SwtOpenGLESImageBridge__s_getBitmapImage_1__hO(l_openGLESImage.contents)
+          l_originalImage2 := c_SwtOpenGLESImageBridge__s_getBitmapImage_1__hO__xOpenGLESImage(l_openGLESImage.contents)
           if (jexc.contents != 0.0) {
             throw(JReturn(0.0))
           }
@@ -254,7 +254,7 @@ and c_ImageCopyUtil__m_createImageWH_4__pOIIZ = (jp_this, jp_p_originalImage, jp
           if (jexc.contents != 0.0) {
             throw(JReturn(0.0))
           }
-          l_image := c_SwtMutableImage__new_1(c_SwtDeviceComponent__s_createImage_1__hO(l_imageData.contents))
+          l_image := c_SwtMutableImage__new_1(c_SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData.contents))
           if (jexc.contents != 0.0) {
             throw(JReturn(0.0))
           }
@@ -276,7 +276,7 @@ and c_ImageCopyUtil__m_createImageWH_4__pOIIZ = (jp_this, jp_p_originalImage, jp
             if (jexc.contents != 0.0) {
               throw(JReturn(0.0))
             }
-            l_image := c_SwtImmutableImage__new_2(jm_getName_0(l_originalImage.contents), c_SwtDeviceComponent__s_createImage_1__hO(l_imageData.contents))
+            l_image := c_SwtImmutableImage__new_2(jm_getName_0(l_originalImage.contents), c_SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData.contents))
             if (jexc.contents != 0.0) {
               throw(JReturn(0.0))
             }
@@ -307,7 +307,7 @@ and c_ImageCopyUtil__m_createImageWH_4__pOIIZ = (jp_this, jp_p_originalImage, jp
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageCopyUtil__m_createImage2_4__pOIIZ = (jp_this, jp_p_originalImage, jp_p_width, jp_p_height, jp_p_mutable) => {
+and c_ImageCopyUtil__m_createImage2_4__pOIIZ__xImage_int_int_boolean = (jp_this, jp_p_originalImage, jp_p_width, jp_p_height, jp_p_mutable) => {
   let this = ref(jp_this)
   let p_originalImage = ref(jp_p_originalImage)
   let p_width = ref(jp_p_width)
@@ -349,7 +349,7 @@ and c_ImageCopyUtil__m_createImage2_4__pOIIZ = (jp_this, jp_p_originalImage, jp_
           throw(JReturn(0.0))
         }
         if (jm_getType_0(l_originalImage.contents) >= c_OpenGLESImage__sget_TYPE()) {
-          l_openGLESImage := c_SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_originalImage.contents)
+          l_openGLESImage := c_SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_originalImage.contents)
           if (jexc.contents != 0.0) {
             throw(JReturn(0.0))
           }
@@ -372,7 +372,7 @@ and c_ImageCopyUtil__m_createImage2_4__pOIIZ = (jp_this, jp_p_originalImage, jp_
             ignore(jsetf_scaleX2(l_openGLESImageProperties.contents, jr_f32((jgetf_scaleX2(l_openGLESImageProperties.contents) +. jr_f32((1.0 /. jr_f32(l_openGLWidth.contents)))))))
             ignore(jsetf_scaleY2(l_openGLESImageProperties.contents, jr_f32((jgetf_scaleY2(l_openGLESImageProperties.contents) +. jr_f32((1.0 /. jr_f32(l_openGLHeight.contents)))))))
           }
-          l_image := c_SwtOpenGLESImageBridge__s_asImage_1__hO(l_openGLESImage.contents)
+          l_image := c_SwtOpenGLESImageBridge__s_asImage_1__hO__xOpenGLESImage(l_openGLESImage.contents)
           if (jexc.contents != 0.0) {
             throw(JReturn(0.0))
           }
@@ -430,7 +430,7 @@ and c_ImageCopyUtil__m_createImage2_4__pOIIZ = (jp_this, jp_p_originalImage, jp_
               ignore(jsetf_scaleY(l_openGLESImageProperties.contents, 1.0))
             }
           }
-          l_image := c_SwtOpenGLESImageBridge__s_asImage_1__hO(l_openGLESImage.contents)
+          l_image := c_SwtOpenGLESImageBridge__s_asImage_1__hO__xOpenGLESImage(l_openGLESImage.contents)
           if (jexc.contents != 0.0) {
             throw(JReturn(0.0))
           }
@@ -447,7 +447,7 @@ and c_ImageCopyUtil__m_createImage2_4__pOIIZ = (jp_this, jp_p_originalImage, jp_
             if (jexc.contents != 0.0) {
               throw(JReturn(0.0))
             }
-            l_image := c_SwtMutableImage__new_1(c_SwtDeviceComponent__s_createImage_1__hO(l_imageData.contents))
+            l_image := c_SwtMutableImage__new_1(c_SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData.contents))
             if (jexc.contents != 0.0) {
               throw(JReturn(0.0))
             }
@@ -468,7 +468,7 @@ and c_ImageCopyUtil__m_createImage2_4__pOIIZ = (jp_this, jp_p_originalImage, jp_
             if (jexc.contents != 0.0) {
               throw(JReturn(0.0))
             }
-            l_image := c_SwtImmutableImage__new_2(jm_getName_0(l_originalImage.contents), c_SwtDeviceComponent__s_createImage_1__hO(l_imageData.contents))
+            l_image := c_SwtImmutableImage__new_2(jm_getName_0(l_originalImage.contents), c_SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData.contents))
             if (jexc.contents != 0.0) {
               throw(JReturn(0.0))
             }
@@ -490,7 +490,7 @@ and c_ImageCopyUtil__m_createImage2_4__pOIIZ = (jp_this, jp_p_originalImage, jp_
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageCopyUtil__m_createImageScale_3__pODZ = (jp_this, jp_p_originalImage, jp_p_canvasScale, jp_p_resize) => {
+and c_ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean = (jp_this, jp_p_originalImage, jp_p_canvasScale, jp_p_resize) => {
   let this = ref(jp_this)
   let p_originalImage = ref(jp_p_originalImage)
   let p_canvasScale = ref(jp_p_canvasScale)
@@ -510,15 +510,15 @@ and c_ImageCopyUtil__m_createImageScale_3__pODZ = (jp_this, jp_p_originalImage, 
   let l_width = ref(0.0)
   let l_height = ref(0.0)
   let l_i = ref(0.0)
-  let jfirst_N91542 = ref(0.0)
+  let jfirst_N91888 = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N91692 = ref(0.0)
+  let jfirst_N92038 = ref(0.0)
   let l_index2 = ref(0.0)
-  let jfirst_N91700 = ref(0.0)
+  let jfirst_N92046 = ref(0.0)
   let l_originalImmutableImage = ref(0.0)
-  let jfirst_N90388 = ref(0.0)
-  let jfirst_N90538 = ref(0.0)
-  let jfirst_N90546 = ref(0.0)
+  let jfirst_N90734 = ref(0.0)
+  let jfirst_N90884 = ref(0.0)
+  let jfirst_N90892 = ref(0.0)
   try {
     l_originalImage := p_originalImage.contents
     l_canvasScale := p_canvasScale.contents
@@ -546,7 +546,7 @@ and c_ImageCopyUtil__m_createImageScale_3__pODZ = (jp_this, jp_p_originalImage, 
           l_newHeight := l_newWidth.contents
         }
       }
-      l_image := jm_createImageWH_4__hOIIZ(this.contents, l_originalImage.contents, l_newWidth.contents, l_newHeight.contents, 1.0)
+      l_image := jm_createImageWH_4__hOIIZ__xImage_int_int_boolean(this.contents, l_originalImage.contents, l_newWidth.contents, l_newHeight.contents, 1.0)
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -581,21 +581,21 @@ and c_ImageCopyUtil__m_createImageScale_3__pODZ = (jp_this, jp_p_originalImage, 
           throw(JReturn(0.0))
         }
         l_i := 0.0
-        jfirst_N91542 := 1.0
-        if !((jfirst_N91542.contents != 0.0)) {
+        jfirst_N91888 := 1.0
+        if !((jfirst_N91888.contents != 0.0)) {
           l_i := ji((l_i.contents +. 1.0))
         }
-        jfirst_N91542 := 0.0
+        jfirst_N91888 := 0.0
         try {
           while !(!((l_i.contents < l_height.contents))) {
-              ignore(jm_getPixels_5__hIIIAI(l_originalImageData.contents, 0.0, l_i.contents, l_width.contents, l_originalPixelArray.contents, (ji(jr_imul(l_i.contents, l_width.contents)))))
+              ignore(jm_getPixels_5__hIIIAI__xint_int_int_intA_int(l_originalImageData.contents, 0.0, l_i.contents, l_width.contents, l_originalPixelArray.contents, (ji(jr_imul(l_i.contents, l_width.contents)))))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
-            if !((jfirst_N91542.contents != 0.0)) {
+            if !((jfirst_N91888.contents != 0.0)) {
               l_i := ji((l_i.contents +. 1.0))
             }
-            jfirst_N91542 := 0.0
+            jfirst_N91888 := 0.0
           }
         } catch {
         | JBreak => ()
@@ -604,29 +604,29 @@ and c_ImageCopyUtil__m_createImageScale_3__pODZ = (jp_this, jp_p_originalImage, 
           throw(JReturn(0.0))
         }
         l_index := l_halfWidthDelta.contents
-        jfirst_N91692 := 1.0
-        if !((jfirst_N91692.contents != 0.0)) {
+        jfirst_N92038 := 1.0
+        if !((jfirst_N92038.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N91692 := 0.0
+        jfirst_N92038 := 0.0
         try {
           while !(!((l_index.contents < l_width.contents))) {
               l_index2 := l_halfHeightDelta.contents
-              jfirst_N91700 := 1.0
-              if !((jfirst_N91700.contents != 0.0)) {
+              jfirst_N92046 := 1.0
+              if !((jfirst_N92046.contents != 0.0)) {
                 l_index2 := ji((l_index2.contents +. 1.0))
               }
-              jfirst_N91700 := 0.0
+              jfirst_N92046 := 0.0
               try {
                 while !(!((l_index2.contents < l_height.contents))) {
                     ignore(jr_aset(l_newPixelArray.contents, ji((l_index.contents +. (ji(jr_imul(l_index2.contents, l_width.contents))))), jr_aget(l_originalPixelArray.contents, ji(((ji((l_index.contents -. l_halfWidthDelta.contents))) +. (ji(jr_imul((ji((l_index2.contents -. l_halfHeightDelta.contents))), l_width.contents))))))))
                     if (jexc.contents != 0.0) {
                       throw(JBreak)
                     }
-                  if !((jfirst_N91700.contents != 0.0)) {
+                  if !((jfirst_N92046.contents != 0.0)) {
                     l_index2 := ji((l_index2.contents +. 1.0))
                   }
-                  jfirst_N91700 := 0.0
+                  jfirst_N92046 := 0.0
                 }
               } catch {
               | JBreak => ()
@@ -634,10 +634,10 @@ and c_ImageCopyUtil__m_createImageScale_3__pODZ = (jp_this, jp_p_originalImage, 
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
-            if !((jfirst_N91692.contents != 0.0)) {
+            if !((jfirst_N92038.contents != 0.0)) {
               l_index := ji((l_index.contents +. 1.0))
             }
-            jfirst_N91692 := 0.0
+            jfirst_N92038 := 0.0
           }
         } catch {
         | JBreak => ()
@@ -645,7 +645,7 @@ and c_ImageCopyUtil__m_createImageScale_3__pODZ = (jp_this, jp_p_originalImage, 
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
-        ignore(jm_setPixels_5__hIIIAI(jm_getImageData_0((jm_getImage_0(l_mutableImage2.contents))), 0.0, 0.0, jm_getWidth_0(l_image.contents), l_newPixelArray.contents, 0.0))
+        ignore(jm_setPixels_5__hIIIAI__xint_int_int_intA_int(jm_getImageData_0((jm_getImage_0(l_mutableImage2.contents))), 0.0, 0.0, jm_getWidth_0(l_image.contents), l_newPixelArray.contents, 0.0))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
@@ -681,21 +681,21 @@ and c_ImageCopyUtil__m_createImageScale_3__pODZ = (jp_this, jp_p_originalImage, 
           throw(JReturn(0.0))
         }
         l_i := 0.0
-        jfirst_N90388 := 1.0
-        if !((jfirst_N90388.contents != 0.0)) {
+        jfirst_N90734 := 1.0
+        if !((jfirst_N90734.contents != 0.0)) {
           l_i := ji((l_i.contents +. 1.0))
         }
-        jfirst_N90388 := 0.0
+        jfirst_N90734 := 0.0
         try {
           while !(!((l_i.contents < l_height.contents))) {
-              ignore(jm_getPixels_5__hIIIAI(l_originalImageData.contents, 0.0, l_i.contents, l_width.contents, l_originalPixelArray.contents, (ji(jr_imul(l_i.contents, l_width.contents)))))
+              ignore(jm_getPixels_5__hIIIAI__xint_int_int_intA_int(l_originalImageData.contents, 0.0, l_i.contents, l_width.contents, l_originalPixelArray.contents, (ji(jr_imul(l_i.contents, l_width.contents)))))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
-            if !((jfirst_N90388.contents != 0.0)) {
+            if !((jfirst_N90734.contents != 0.0)) {
               l_i := ji((l_i.contents +. 1.0))
             }
-            jfirst_N90388 := 0.0
+            jfirst_N90734 := 0.0
           }
         } catch {
         | JBreak => ()
@@ -704,29 +704,29 @@ and c_ImageCopyUtil__m_createImageScale_3__pODZ = (jp_this, jp_p_originalImage, 
           throw(JReturn(0.0))
         }
         l_index := l_halfWidthDelta.contents
-        jfirst_N90538 := 1.0
-        if !((jfirst_N90538.contents != 0.0)) {
+        jfirst_N90884 := 1.0
+        if !((jfirst_N90884.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N90538 := 0.0
+        jfirst_N90884 := 0.0
         try {
           while !(!((l_index.contents < l_width.contents))) {
               l_index2 := l_halfHeightDelta.contents
-              jfirst_N90546 := 1.0
-              if !((jfirst_N90546.contents != 0.0)) {
+              jfirst_N90892 := 1.0
+              if !((jfirst_N90892.contents != 0.0)) {
                 l_index2 := ji((l_index2.contents +. 1.0))
               }
-              jfirst_N90546 := 0.0
+              jfirst_N90892 := 0.0
               try {
                 while !(!((l_index2.contents < l_height.contents))) {
                     ignore(jr_aset(l_newPixelArray.contents, ji((l_index.contents +. (ji(jr_imul(l_index2.contents, l_width.contents))))), jr_aget(l_originalPixelArray.contents, ji(((ji((l_index.contents -. l_halfWidthDelta.contents))) +. (ji(jr_imul((ji((l_index2.contents -. l_halfHeightDelta.contents))), l_width.contents))))))))
                     if (jexc.contents != 0.0) {
                       throw(JBreak)
                     }
-                  if !((jfirst_N90546.contents != 0.0)) {
+                  if !((jfirst_N90892.contents != 0.0)) {
                     l_index2 := ji((l_index2.contents +. 1.0))
                   }
-                  jfirst_N90546 := 0.0
+                  jfirst_N90892 := 0.0
                 }
               } catch {
               | JBreak => ()
@@ -734,10 +734,10 @@ and c_ImageCopyUtil__m_createImageScale_3__pODZ = (jp_this, jp_p_originalImage, 
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
-            if !((jfirst_N90538.contents != 0.0)) {
+            if !((jfirst_N90884.contents != 0.0)) {
               l_index := ji((l_index.contents +. 1.0))
             }
-            jfirst_N90538 := 0.0
+            jfirst_N90884 := 0.0
           }
         } catch {
         | JBreak => ()
@@ -745,7 +745,7 @@ and c_ImageCopyUtil__m_createImageScale_3__pODZ = (jp_this, jp_p_originalImage, 
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
-        ignore(jm_setPixels_5__hIIIAI(jm_getImageData_0((jm_getImage_0(l_originalImmutableImage.contents))), 0.0, 0.0, jm_getWidth_0(l_image.contents), l_newPixelArray.contents, 0.0))
+        ignore(jm_setPixels_5__hIIIAI__xint_int_int_intA_int(jm_getImageData_0((jm_getImage_0(l_originalImmutableImage.contents))), 0.0, 0.0, jm_getWidth_0(l_image.contents), l_newPixelArray.contents, 0.0))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }

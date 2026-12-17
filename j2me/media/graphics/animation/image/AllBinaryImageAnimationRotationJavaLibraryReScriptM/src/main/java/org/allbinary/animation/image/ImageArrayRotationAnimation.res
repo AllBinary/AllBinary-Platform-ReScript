@@ -62,7 +62,7 @@ and c_ImageArrayRotationAnimation__init_4 = (jp_this, jp_p_imageArray, jp_p_angl
       throw(JReturn(0.0))
     }
     ignore(c_ImageArrayRotationAnimation__initFields(this.contents))
-    ignore(jm_initImageArray_3__hAOI(this.contents, l_imageArray.contents, l_angleInfo.contents, l_totalAngle.contents))
+    ignore(jm_initImageArray_3__hAOI__xImageA_AngleInfo_int(this.contents, l_imageArray.contents, l_angleInfo.contents, l_totalAngle.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -89,7 +89,7 @@ and c_ImageArrayRotationAnimation__new_4 = (jp_p_imageArray, jp_p_angleInfo, jp_
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageArrayRotationAnimation__m_initImageArray_3__pAOI = (jp_this, jp_p_imageArray, jp_p_angleInfo, jp_p_totalAngle) => {
+and c_ImageArrayRotationAnimation__m_initImageArray_3__pAOI__xImageA_AngleInfo_int = (jp_this, jp_p_imageArray, jp_p_angleInfo, jp_p_totalAngle) => {
   let this = ref(jp_this)
   let p_imageArray = ref(jp_p_imageArray)
   let p_angleInfo = ref(jp_p_angleInfo)
@@ -120,13 +120,13 @@ and c_ImageArrayRotationAnimation__m_initImageArray_3__pAOI = (jp_this, jp_p_ima
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageArrayRotationAnimation__m_setImageArray_1__pA = (jp_this, jp_p_imageArray) => {
+and c_ImageArrayRotationAnimation__m_setImageArray_1__pA__xImageA = (jp_this, jp_p_imageArray) => {
   let this = ref(jp_this)
   let p_imageArray = ref(jp_p_imageArray)
   let l_imageArray = ref(0.0)
   try {
     l_imageArray := p_imageArray.contents
-    ignore(c_ImageArrayBaseRotationAnimation__m_setImageArray_1__hA(this.contents, l_imageArray.contents))
+    ignore(c_ImageArrayBaseRotationAnimation__m_setImageArray_1__hA__xImageA(this.contents, l_imageArray.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

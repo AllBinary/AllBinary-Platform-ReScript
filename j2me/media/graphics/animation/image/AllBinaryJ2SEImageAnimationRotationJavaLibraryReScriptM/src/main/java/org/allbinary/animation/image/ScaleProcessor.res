@@ -88,7 +88,7 @@ and c_ScaleProcessor__s_getInstance_0 = () => {
     ignore(c_ScaleProcessor__clinit())
     c_ScaleProcessor__sget_instanceC()
 }
-and c_ScaleProcessor__m_update_8__pOAAIDDDD = (jp_this, jp_p_originalImage, jp_p_originalImageArray, jp_p_ximageToShowArray, jp_p_unused, jp_p_scaleX, jp_p_scaleY, jp_p_maxScaleX, jp_p_maxScaleY) => {
+and c_ScaleProcessor__m_update_8__pOAAIDDDD__xImage_ImageA_ImageA_int_float_float_float_float = (jp_this, jp_p_originalImage, jp_p_originalImageArray, jp_p_ximageToShowArray, jp_p_unused, jp_p_scaleX, jp_p_scaleY, jp_p_maxScaleX, jp_p_maxScaleY) => {
   let this = ref(jp_this)
   let p_originalImage = ref(jp_p_originalImage)
   let p_originalImageArray = ref(jp_p_originalImageArray)
@@ -116,11 +116,11 @@ and c_ScaleProcessor__m_update_8__pOAAIDDDD = (jp_this, jp_p_originalImage, jp_p
     l_scaleY := p_scaleY.contents
     l_maxScaleX := p_maxScaleX.contents
     l_maxScaleY := p_maxScaleY.contents
-    ignore(jm_scale2_8__hOAAIDDDD(c_ScaleProcessor__uget_imageScaleUtil(this.contents), l_originalImage.contents, l_originalImageArray.contents, l_ximageToShowArray.contents, l_unused.contents, l_scaleX.contents, l_scaleY.contents, l_maxScaleX.contents, l_maxScaleY.contents))
+    ignore(jm_scale2_8__hOAAIDDDD__xImage_ImageA_ImageA_int_float_float_float_float(c_ScaleProcessor__uget_imageScaleUtil(this.contents), l_originalImage.contents, l_originalImageArray.contents, l_ximageToShowArray.contents, l_unused.contents, l_scaleX.contents, l_scaleY.contents, l_maxScaleX.contents, l_maxScaleY.contents))
     try {
       while !((jexc.contents != 0.0)) {
           throw(JBreak)
-        ignore(jm_scale2_8__hOAAIDDDD(c_ScaleProcessor__uget_imageScaleUtil(this.contents), l_originalImage.contents, l_originalImageArray.contents, l_ximageToShowArray.contents, l_unused.contents, l_scaleX.contents, l_scaleY.contents, l_maxScaleX.contents, l_maxScaleY.contents))
+        ignore(jm_scale2_8__hOAAIDDDD__xImage_ImageA_ImageA_int_float_float_float_float(c_ScaleProcessor__uget_imageScaleUtil(this.contents), l_originalImage.contents, l_originalImageArray.contents, l_ximageToShowArray.contents, l_unused.contents, l_scaleX.contents, l_scaleY.contents, l_maxScaleX.contents, l_maxScaleY.contents))
       }
     } catch {
     | JBreak => ()

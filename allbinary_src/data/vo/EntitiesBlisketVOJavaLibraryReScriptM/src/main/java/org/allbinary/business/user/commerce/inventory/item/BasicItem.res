@@ -159,7 +159,7 @@ and c_BasicItem__init_1 = (jp_this, jp_p_itemHashMap) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setDownloads_1__hO(this.contents, jm_get_1__hS(l_itemHashMap.contents, jgetf_DOWNLOADS(c_BasicItem__uget_basicItemData(this.contents)))))
+    ignore(jm_setDownloads_1__hO__xString(this.contents, jm_get_1__hS(l_itemHashMap.contents, jgetf_DOWNLOADS(c_BasicItem__uget_basicItemData(this.contents)))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -438,7 +438,7 @@ and c_BasicItem__m_setLastModified_1__pS = (jp_this, jp_p_value) => {
     ignore(c_BasicItem__uset_lastModified(this.contents, l_value.contents))
     0.0
 }
-and c_BasicItem__m_setPrice_1__pO = (jp_this, jp_p_value) => {
+and c_BasicItem__m_setPrice_1__pO__xMoney = (jp_this, jp_p_value) => {
   let this = ref(jp_this)
   let p_value = ref(jp_p_value)
   let l_value = ref(0.0)

@@ -84,7 +84,7 @@ and c_ZipFileUtil__s_getInstance_0 = () => {
     ignore(c_ZipFileUtil__clinit())
     c_ZipFileUtil__sget_instance()
 }
-and c_ZipFileUtil__m_create_2__pSO = (jp_this, jp_p_outFilename, jp_p_fileBasicArrayList) => {
+and c_ZipFileUtil__m_create_2__pSO__xString_BasicArrayList = (jp_this, jp_p_outFilename, jp_p_fileBasicArrayList) => {
   let this = ref(jp_this)
   let p_outFilename = ref(jp_p_outFilename)
   let p_fileBasicArrayList = ref(jp_p_fileBasicArrayList)
@@ -118,7 +118,7 @@ and c_ZipFileUtil__m_create_2__pSO = (jp_this, jp_p_outFilename, jp_p_fileBasicA
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_outputStream := c_ZipOutputStream__new_1(c_AbFileOutputStream__s_createFromAbFile_1__hO(l_zipFile.contents))
+          l_outputStream := c_ZipOutputStream__new_1(c_AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile(l_zipFile.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -175,14 +175,14 @@ and c_ZipFileUtil__m_create_2__pSO = (jp_this, jp_p_outFilename, jp_p_fileBasicA
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
-                  l_fileInputStream := c_AbFileInputStream__s_createFromAbFile_1__hO(l_file.contents)
+                  l_fileInputStream := c_AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_file.contents)
                   try {
                     while !((jexc.contents != 0.0)) {
-                        ignore(jm_putNextEntry_1__hO(l_outputStream.contents, c_ZipEntry__new_1(jm_getPath_0(l_file.contents))))
+                        ignore(jm_putNextEntry_1__hO__xZipEntry(l_outputStream.contents, c_ZipEntry__new_1(jm_getPath_0(l_file.contents))))
                         if (jexc.contents != 0.0) {
                           throw(JBreak)
                         }
-                        ignore(jm_get_3__hOOA(l_streamUtil.contents, l_fileInputStream.contents, l_outputStream.contents, l_byteArray.contents))
+                        ignore(jm_get_3__hOOA__xAbFileInputStream_ZipOutputStream_byteA(l_streamUtil.contents, l_fileInputStream.contents, l_outputStream.contents, l_byteArray.contents))
                         if (jexc.contents != 0.0) {
                           throw(JBreak)
                         }
@@ -190,12 +190,12 @@ and c_ZipFileUtil__m_create_2__pSO = (jp_this, jp_p_outFilename, jp_p_fileBasicA
                         if (jexc.contents != 0.0) {
                           throw(JBreak)
                         }
-                        ignore(jm_close_1__hO(l_streamUtil.contents, l_fileInputStream.contents))
+                        ignore(jm_close_1__hO__xAbFileInputStream(l_streamUtil.contents, l_fileInputStream.contents))
                         if (jexc.contents != 0.0) {
                           throw(JBreak)
                         }
                         throw(JBreak)
-                      l_fileInputStream := c_AbFileInputStream__s_createFromAbFile_1__hO(l_file.contents)
+                      l_fileInputStream := c_AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_file.contents)
                     }
                   } catch {
                   | JBreak => ()
@@ -224,7 +224,7 @@ and c_ZipFileUtil__m_create_2__pSO = (jp_this, jp_p_outFilename, jp_p_fileBasicA
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_close_1__hO(l_streamUtil.contents, l_outputStream.contents))
+          ignore(jm_close_1__hO__xZipOutputStream(l_streamUtil.contents, l_outputStream.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -250,7 +250,7 @@ and c_ZipFileUtil__m_create_2__pSO = (jp_this, jp_p_outFilename, jp_p_fileBasicA
   | JReturn(jrv) => jrv
   }
 }
-and c_ZipFileUtil__m_unzip_3__pSOS = (jp_this, jp_p_path, jp_p_zipFile, jp_p_fileName) => {
+and c_ZipFileUtil__m_unzip_3__pSOS__xString_AbFile_String = (jp_this, jp_p_path, jp_p_zipFile, jp_p_fileName) => {
   let this = ref(jp_this)
   let p_path = ref(jp_p_path)
   let p_zipFile = ref(jp_p_zipFile)
@@ -276,7 +276,7 @@ and c_ZipFileUtil__m_unzip_3__pSOS = (jp_this, jp_p_path, jp_p_zipFile, jp_p_fil
       throw(JReturn(0.0))
     }
     l_inputStream := 0.0
-    l_inputStream := c_ZipInputStream__new_1(c_AbFileInputStream__s_createFromAbFile_1__hO(l_zipFile.contents))
+    l_inputStream := c_ZipInputStream__new_1(c_AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_zipFile.contents))
     try {
       while !((jexc.contents != 0.0)) {
           l_zipEntry := 0.0
@@ -341,11 +341,11 @@ and c_ZipFileUtil__m_unzip_3__pSOS = (jp_this, jp_p_path, jp_p_zipFile, jp_p_fil
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
-                  l_dataOutputStream := jm_getInstanceForAbFile_1__hO(c_DataOutputStreamFactory__s_getInstance_0(), l_entryFile.contents)
+                  l_dataOutputStream := jm_getInstanceForAbFile_1__hO__xAbFile(c_DataOutputStreamFactory__s_getInstance_0(), l_entryFile.contents)
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
-                  ignore(jm_write_3__hOOA(l_fileUtil.contents, l_inputStream.contents, l_dataOutputStream.contents, l_buffer.contents))
+                  ignore(jm_write_3__hOOA__xZipInputStream_AbDataOutputStream_byteA(l_fileUtil.contents, l_inputStream.contents, l_dataOutputStream.contents, l_buffer.contents))
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
@@ -362,14 +362,14 @@ and c_ZipFileUtil__m_unzip_3__pSOS = (jp_this, jp_p_path, jp_p_zipFile, jp_p_fil
             throw(JBreak)
           }
           throw(JBreak)
-        l_inputStream := c_ZipInputStream__new_1(c_AbFileInputStream__s_createFromAbFile_1__hO(l_zipFile.contents))
+        l_inputStream := c_ZipInputStream__new_1(c_AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_zipFile.contents))
       }
     } catch {
     | JBreak => ()
     }
     jsave_N73424 := jexc.contents
     jexc := 0.0
-    ignore(jm_close_1__hO(c_StreamUtil__s_getInstance_0(), l_inputStream.contents))
+    ignore(jm_close_1__hO__xZipInputStream(c_StreamUtil__s_getInstance_0(), l_inputStream.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

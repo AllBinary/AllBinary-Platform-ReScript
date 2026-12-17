@@ -74,7 +74,7 @@ and c_NullOutputStream__m_write_1__pI = (jp_this, jp_p_b) => {
     l_b := p_b.contents
     0.0
 }
-and c_NullOutputStream__m_write_3__pAII = (jp_this, jp_p_b, jp_p_off, jp_p_len) => {
+and c_NullOutputStream__m_write_3__pAII__xbyteA_int_int = (jp_this, jp_p_b, jp_p_off, jp_p_len) => {
   let this = ref(jp_this)
   let p_b = ref(jp_p_b)
   let p_off = ref(jp_p_off)

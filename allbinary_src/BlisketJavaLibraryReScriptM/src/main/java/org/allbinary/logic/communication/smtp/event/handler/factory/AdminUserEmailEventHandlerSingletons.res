@@ -95,7 +95,7 @@ and c_AdminUserEmailEventHandlerSingletons__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AdminUserEmailEventHandlerSingletons__m_getInstance_2__pOO = (jp_this, jp_p_abeClientInformation, jp_p_userEmailEventNameData) => {
+and c_AdminUserEmailEventHandlerSingletons__m_getInstance_2__pOO__xAbeClientInformationInterface_UserEmailEventNameData = (jp_this, jp_p_abeClientInformation, jp_p_userEmailEventNameData) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let p_userEmailEventNameData = ref(jp_p_userEmailEventNameData)
@@ -113,7 +113,7 @@ and c_AdminUserEmailEventHandlerSingletons__m_getInstance_2__pOO = (jp_this, jp_
         throw(JReturn(0.0))
       }
     }
-    l_userEmailEventHandler := jm_get_1__hO(c_AdminUserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap(this.contents), l_userEmailEventNameData.contents)
+    l_userEmailEventHandler := jm_get_1__hO__xUserEmailEventNameData(c_AdminUserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap(this.contents), l_userEmailEventNameData.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -128,11 +128,11 @@ and c_AdminUserEmailEventHandlerSingletons__m_getInstance_2__pOO = (jp_this, jp_
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      l_newUserEmailEventHandler := jm_getEventHandler_3__hOOO(c_EmailEventHandlerUtil__s_getInstance_0(), l_abeClientInformation.contents, l_userEmailEventNameData.contents, l_userVector.contents)
+      l_newUserEmailEventHandler := jm_getEventHandler_3__hOOO__xAbeClientInformationInterface_UserEmailEventNameData_BasicArrayList(c_EmailEventHandlerUtil__s_getInstance_0(), l_abeClientInformation.contents, l_userEmailEventNameData.contents, l_userVector.contents)
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_put_2__hOO(c_AdminUserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap(this.contents), l_userEmailEventNameData.contents, l_newUserEmailEventHandler.contents))
+      ignore(jm_put_2__hOO__xUserEmailEventNameData_UserEmailEventHandler(c_AdminUserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap(this.contents), l_userEmailEventNameData.contents, l_newUserEmailEventHandler.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }

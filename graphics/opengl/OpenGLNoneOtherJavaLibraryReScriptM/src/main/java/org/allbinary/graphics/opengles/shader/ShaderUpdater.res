@@ -84,7 +84,7 @@ and c_ShaderUpdater__s_getInstance_0 = () => {
     ignore(c_ShaderUpdater__clinit())
     c_ShaderUpdater__sget_instance()
 }
-and c_ShaderUpdater__m_onSurfaceCreated_2__pOO = (jp_this, jp_p_gl, jp_p_eglConfig) => {
+and c_ShaderUpdater__m_onSurfaceCreated_2__pOO__xGL10_EGLConfig = (jp_this, jp_p_gl, jp_p_eglConfig) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let p_eglConfig = ref(jp_p_eglConfig)

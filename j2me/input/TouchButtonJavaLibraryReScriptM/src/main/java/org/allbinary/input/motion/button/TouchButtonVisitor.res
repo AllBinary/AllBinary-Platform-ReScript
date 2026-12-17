@@ -55,7 +55,7 @@ and c_TouchButtonVisitor__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_TouchButtonVisitor__m_process_2__pOS = (jp_this, jp_p_touchButtonInput, jp_p_string) => {
+and c_TouchButtonVisitor__m_process_2__pOS__xTouchButtonInput_String = (jp_this, jp_p_touchButtonInput, jp_p_string) => {
   let this = ref(jp_this)
   let p_touchButtonInput = ref(jp_p_touchButtonInput)
   let p_string = ref(jp_p_string)

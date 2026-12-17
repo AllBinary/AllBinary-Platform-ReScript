@@ -79,7 +79,7 @@ and c_ChoiceGroupImageUtil__m_init_0 = (jp_this) => {
   let l_preResourceImageUtil = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N71876 = ref(0.0)
+  let jfirst_N71903 = ref(0.0)
   try {
     l_features := c_Features__s_getInstance_0()
     if (jexc.contents != 0.0) {
@@ -100,21 +100,21 @@ and c_ChoiceGroupImageUtil__m_init_0 = (jp_this) => {
       }
       l_size := jr_alen(l_imageArray.contents)
       l_index := 0.0
-      jfirst_N71876 := 1.0
-      if !((jfirst_N71876.contents != 0.0)) {
+      jfirst_N71903 := 1.0
+      if !((jfirst_N71903.contents != 0.0)) {
         l_index := ji((l_index.contents +. 1.0))
       }
-      jfirst_N71876 := 0.0
+      jfirst_N71903 := 0.0
       try {
         while !(!((l_index.contents < l_size.contents))) {
             ignore(jr_aset(l_imageArray.contents, l_index.contents, jm_encapsulate_1__hO(l_preResourceImageUtil.contents, jr_aget(l_imageArray.contents, l_index.contents))))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-          if !((jfirst_N71876.contents != 0.0)) {
+          if !((jfirst_N71903.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N71876 := 0.0
+          jfirst_N71903 := 0.0
         }
       } catch {
       | JBreak => ()
@@ -122,7 +122,7 @@ and c_ChoiceGroupImageUtil__m_init_0 = (jp_this) => {
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_init_1__hA(l_choiceGroupFactory.contents, l_imageArray.contents))
+      ignore(jm_init_1__hA__xImageA(l_choiceGroupFactory.contents, l_imageArray.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -132,7 +132,7 @@ and c_ChoiceGroupImageUtil__m_init_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ChoiceGroupImageUtil__m_update_1__pO = (jp_this, jp_p_gl) => {
+and c_ChoiceGroupImageUtil__m_update_1__pO__xGL = (jp_this, jp_p_gl) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let l_gl = ref(0.0)
@@ -142,7 +142,7 @@ and c_ChoiceGroupImageUtil__m_update_1__pO = (jp_this, jp_p_gl) => {
   let l_preResourceImageUtil = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N72379 = ref(0.0)
+  let jfirst_N72406 = ref(0.0)
   try {
     l_gl := p_gl.contents
     l_features := c_Features__s_getInstance_0()
@@ -164,21 +164,21 @@ and c_ChoiceGroupImageUtil__m_update_1__pO = (jp_this, jp_p_gl) => {
       }
       l_size := jr_alen(l_imageArray.contents)
       l_index := 0.0
-      jfirst_N72379 := 1.0
-      if !((jfirst_N72379.contents != 0.0)) {
+      jfirst_N72406 := 1.0
+      if !((jfirst_N72406.contents != 0.0)) {
         l_index := ji((l_index.contents +. 1.0))
       }
-      jfirst_N72379 := 0.0
+      jfirst_N72406 := 0.0
       try {
         while !(!((l_index.contents < l_size.contents))) {
             ignore(jm_updateGL_2__hOO(l_preResourceImageUtil.contents, l_gl.contents, jr_aget(l_imageArray.contents, l_index.contents)))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-          if !((jfirst_N72379.contents != 0.0)) {
+          if !((jfirst_N72406.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N72379 := 0.0
+          jfirst_N72406 := 0.0
         }
       } catch {
       | JBreak => ()
@@ -187,7 +187,7 @@ and c_ChoiceGroupImageUtil__m_update_1__pO = (jp_this, jp_p_gl) => {
         throw(JReturn(0.0))
       }
     }
-    ignore(jm_init_1__hA(l_choiceGroupFactory.contents, l_imageArray.contents))
+    ignore(jm_init_1__hA__xImageA(l_choiceGroupFactory.contents, l_imageArray.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -196,7 +196,7 @@ and c_ChoiceGroupImageUtil__m_update_1__pO = (jp_this, jp_p_gl) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ChoiceGroupImageUtil__m_update_1__pO = (jp_this, jp_p_graphics) => {
+and c_ChoiceGroupImageUtil__m_update_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -206,7 +206,7 @@ and c_ChoiceGroupImageUtil__m_update_1__pO = (jp_this, jp_p_graphics) => {
   let l_preResourceImageUtil = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N72885 = ref(0.0)
+  let jfirst_N72912 = ref(0.0)
   try {
     l_graphics := p_graphics.contents
     l_features := c_Features__s_getInstance_0()
@@ -228,21 +228,21 @@ and c_ChoiceGroupImageUtil__m_update_1__pO = (jp_this, jp_p_graphics) => {
       }
       l_size := jr_alen(l_imageArray.contents)
       l_index := 0.0
-      jfirst_N72885 := 1.0
-      if !((jfirst_N72885.contents != 0.0)) {
+      jfirst_N72912 := 1.0
+      if !((jfirst_N72912.contents != 0.0)) {
         l_index := ji((l_index.contents +. 1.0))
       }
-      jfirst_N72885 := 0.0
+      jfirst_N72912 := 0.0
       try {
         while !(!((l_index.contents < l_size.contents))) {
             ignore(jm_update_2__hOO(l_preResourceImageUtil.contents, l_graphics.contents, jr_aget(l_imageArray.contents, l_index.contents)))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-          if !((jfirst_N72885.contents != 0.0)) {
+          if !((jfirst_N72912.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N72885 := 0.0
+          jfirst_N72912 := 0.0
         }
       } catch {
       | JBreak => ()
@@ -251,7 +251,7 @@ and c_ChoiceGroupImageUtil__m_update_1__pO = (jp_this, jp_p_graphics) => {
         throw(JReturn(0.0))
       }
     }
-    ignore(jm_init_1__hA(l_choiceGroupFactory.contents, l_imageArray.contents))
+    ignore(jm_init_1__hA__xImageA(l_choiceGroupFactory.contents, l_imageArray.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

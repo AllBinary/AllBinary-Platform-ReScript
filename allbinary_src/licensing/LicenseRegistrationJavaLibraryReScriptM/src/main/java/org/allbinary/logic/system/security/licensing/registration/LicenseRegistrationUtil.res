@@ -100,7 +100,7 @@ and c_LicenseRegistrationUtil__s_process_2__pOS = (jp_p_abeClientInformation, jp
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_get_1__hO(c_XmlRpcRemoteLicenseRegistrationClient__new_1(l_abeClientInformation.contents), l_hashtable.contents))
+          ignore(jm_get_1__hO__xABHashtable(c_XmlRpcRemoteLicenseRegistrationClient__new_1(l_abeClientInformation.contents), l_hashtable.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

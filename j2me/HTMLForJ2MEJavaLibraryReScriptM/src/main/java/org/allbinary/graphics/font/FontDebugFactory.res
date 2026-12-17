@@ -71,7 +71,7 @@ and c_FontDebugFactory__s_getInstance_0 = () => {
     ignore(c_FontDebugFactory__clinit())
     c_FontDebugFactory__sget_instance()
 }
-and c_FontDebugFactory__m_setFont_2__pOO = (jp_this, jp_p_font, jp_p_graphics) => {
+and c_FontDebugFactory__m_setFont_2__pOO__xFont_Graphics = (jp_this, jp_p_font, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_font = ref(jp_p_font)
   let p_graphics = ref(jp_p_graphics)
@@ -80,7 +80,7 @@ and c_FontDebugFactory__m_setFont_2__pOO = (jp_this, jp_p_font, jp_p_graphics) =
   try {
     l_font := p_font.contents
     l_graphics := p_graphics.contents
-    ignore(jm_setFont_1__hO(l_graphics.contents, l_font.contents))
+    ignore(jm_setFont_1__hO__xFont(l_graphics.contents, l_font.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

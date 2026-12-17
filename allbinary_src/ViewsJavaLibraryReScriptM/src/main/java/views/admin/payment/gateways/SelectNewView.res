@@ -83,7 +83,7 @@ and c_SelectNewView__m_view_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_allGatewaysLessExisting := jm_difference_1__hO(c_BasicPaymentTypeUtil__s_getInstance_0(), l_existingGateways.contents)
+          l_allGatewaysLessExisting := jm_difference_1__hO__xBasicArrayList(c_BasicPaymentTypeUtil__s_getInstance_0(), l_existingGateways.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

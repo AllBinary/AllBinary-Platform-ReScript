@@ -69,13 +69,13 @@ and c_KeyValuePersistance__new_1 = (jp_p_recordId) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_KeyValuePersistance__m_loadAll_1__pO = (jp_this, jp_p_abeClientInformation) => {
+and c_KeyValuePersistance__m_loadAll_1__pO__xAbeClientInformationInterface = (jp_this, jp_p_abeClientInformation) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let l_abeClientInformation = ref(0.0)
   try {
     l_abeClientInformation := p_abeClientInformation.contents
-    ignore(jm_loadAllSize_2__hOI(this.contents, l_abeClientInformation.contents, 1.0))
+    ignore(jm_loadAllSize_2__hOI__xAbeClientInformationInterface_int(this.contents, l_abeClientInformation.contents, 1.0))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -84,7 +84,7 @@ and c_KeyValuePersistance__m_loadAll_1__pO = (jp_this, jp_p_abeClientInformation
   | JReturn(jrv) => jrv
   }
 }
-and c_KeyValuePersistance__m_loadAllSize_2__pOI = (jp_this, jp_p_abeClientInformation, jp_p_size) => {
+and c_KeyValuePersistance__m_loadAllSize_2__pOI__xAbeClientInformationInterface_int = (jp_this, jp_p_abeClientInformation, jp_p_size) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let p_size = ref(jp_p_size)
@@ -102,14 +102,14 @@ and c_KeyValuePersistance__m_loadAllSize_2__pOI = (jp_this, jp_p_abeClientInform
   let l_inputStream = ref(0.0)
   let l_id = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N72829 = ref(0.0)
+  let jfirst_N72872 = ref(0.0)
   let l_e = ref(0.0)
-  let jsave_N71857 = ref(0.0)
+  let jsave_N71900 = ref(0.0)
   try {
     l_abeClientInformation := p_abeClientInformation.contents
     l_size := p_size.contents
     l_recordStore := c_NullRecordStore__sget_NULL_RECORD_STORE()
-    l_recordStore := c_RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO(this.contents, l_abeClientInformation.contents), 1.0)
+    l_recordStore := c_RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this.contents, l_abeClientInformation.contents), 1.0)
     try {
       while !((jexc.contents != 0.0)) {
           l_recordEnum := jm_enumerateRecords_3__hUUZ(l_recordStore.contents, c_NullRecordFilter__sget_NULL_RECORD_FILTER(), c_NullRecordComparator__sget_NULL_RECORD_COMPARATOR(), 1.0)
@@ -144,7 +144,7 @@ and c_KeyValuePersistance__m_loadAllSize_2__pOI = (jp_this, jp_p_abeClientInform
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                l_recordAsBytes := jm_getRecord_2__hOI(c_KeyValuePersistance__uget_tsUtil(this.contents), l_recordStore.contents, l_id.contents)
+                l_recordAsBytes := jm_getRecord_2__hOI__xRecordStore_int(c_KeyValuePersistance__uget_tsUtil(this.contents), l_recordStore.contents, l_id.contents)
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
@@ -162,11 +162,11 @@ and c_KeyValuePersistance__m_loadAllSize_2__pOI = (jp_this, jp_p_abeClientInform
                     throw(JBreak)
                   }
                   l_index := 0.0
-                  jfirst_N72829 := 1.0
-                  if !((jfirst_N72829.contents != 0.0)) {
+                  jfirst_N72872 := 1.0
+                  if !((jfirst_N72872.contents != 0.0)) {
                     l_index := ji((l_index.contents +. 1.0))
                   }
-                  jfirst_N72829 := 0.0
+                  jfirst_N72872 := 0.0
                   try {
                     while !(!((l_index.contents < l_size.contents))) {
                         l_name := jm_readUTF_0(l_inputStream.contents)
@@ -185,10 +185,10 @@ and c_KeyValuePersistance__m_loadAllSize_2__pOI = (jp_this, jp_p_abeClientInform
                         if (jexc.contents != 0.0) {
                           throw(JBreak)
                         }
-                      if !((jfirst_N72829.contents != 0.0)) {
+                      if !((jfirst_N72872.contents != 0.0)) {
                         l_index := ji((l_index.contents +. 1.0))
                       }
-                      jfirst_N72829 := 0.0
+                      jfirst_N72872 := 0.0
                     }
                   } catch {
                   | JBreak => ()
@@ -196,7 +196,7 @@ and c_KeyValuePersistance__m_loadAllSize_2__pOI = (jp_this, jp_p_abeClientInform
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
-                  ignore(jm_add_1__hO(c_KeyValuePersistance__uget_valueList(this.contents), l_hashtable.contents))
+                  ignore(jm_add_1__hO__xABHashtable(c_KeyValuePersistance__uget_valueList(this.contents), l_hashtable.contents))
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
@@ -213,7 +213,7 @@ and c_KeyValuePersistance__m_loadAllSize_2__pOI = (jp_this, jp_p_abeClientInform
             throw(JBreak)
           }
           throw(JBreak)
-        l_recordStore := c_RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO(this.contents, l_abeClientInformation.contents), 1.0)
+        l_recordStore := c_RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this.contents, l_abeClientInformation.contents), 1.0)
       }
     } catch {
     | JBreak => ()
@@ -226,7 +226,7 @@ and c_KeyValuePersistance__m_loadAllSize_2__pOI = (jp_this, jp_p_abeClientInform
         throw(JReturn(0.0))
       }
     }
-    jsave_N71857 := jexc.contents
+    jsave_N71900 := jexc.contents
     jexc := 0.0
     if (l_recordStore.contents != 0.0) {
       ignore(c_PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(c_KeyValuePersistance__uget_persistanceStrings(this.contents)), this.contents, jgetf_LOAD_ALL(c_KeyValuePersistance__uget_persistanceStrings(this.contents))))
@@ -239,7 +239,7 @@ and c_KeyValuePersistance__m_loadAllSize_2__pOI = (jp_this, jp_p_abeClientInform
       }
     }
     if (jexc.contents == 0.0) {
-      jexc := jsave_N71857.contents
+      jexc := jsave_N71900.contents
     }
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
@@ -249,7 +249,7 @@ and c_KeyValuePersistance__m_loadAllSize_2__pOI = (jp_this, jp_p_abeClientInform
   | JReturn(jrv) => jrv
   }
 }
-and c_KeyValuePersistance__m_save_2__pOO = (jp_this, jp_p_abeClientInformation, jp_p_hashtable) => {
+and c_KeyValuePersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable = (jp_this, jp_p_abeClientInformation, jp_p_hashtable) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let p_hashtable = ref(jp_p_hashtable)
@@ -264,19 +264,19 @@ and c_KeyValuePersistance__m_save_2__pOO = (jp_this, jp_p_abeClientInformation, 
   let l_anyType = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N73961 = ref(0.0)
+  let jfirst_N74004 = ref(0.0)
   let l_tsUtil = ref(0.0)
   let l_savedGameBytes = ref(0.0)
   let l_e = ref(0.0)
-  let jsave_N73302 = ref(0.0)
+  let jsave_N73345 = ref(0.0)
   try {
     l_abeClientInformation := p_abeClientInformation.contents
     l_hashtable := p_hashtable.contents
     l_recordStore := c_NullRecordStore__sget_NULL_RECORD_STORE()
-    ignore(jm_putF_3__hSOS(c_KeyValuePersistance__uget_logUtil(this.contents), jm_toString_0(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jgetf_SAVING(c_KeyValuePersistance__uget_persistanceStrings(this.contents))), jm_toString_1__hO(c_StringUtil__s_getInstance_0(), l_hashtable.contents))), this.contents, jgetf_SAVE(c_KeyValuePersistance__uget_commonStrings(this.contents))))
+    ignore(jm_putF_3__hSOS(c_KeyValuePersistance__uget_logUtil(this.contents), jm_toString_0(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jgetf_SAVING(c_KeyValuePersistance__uget_persistanceStrings(this.contents))), jm_toString_1__hO__xABHashtable(c_StringUtil__s_getInstance_0(), l_hashtable.contents))), this.contents, jgetf_SAVE(c_KeyValuePersistance__uget_commonStrings(this.contents))))
     try {
       while !((jexc.contents != 0.0)) {
-          l_recordStore := c_RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO(this.contents, l_abeClientInformation.contents), 1.0)
+          l_recordStore := c_RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this.contents, l_abeClientInformation.contents), 1.0)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -293,21 +293,21 @@ and c_KeyValuePersistance__m_save_2__pOO = (jp_this, jp_p_abeClientInformation, 
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_objectArray := jm_getKeysAsArray_1__hO(c_HashtableUtil__s_getInstance_0(), l_hashtable.contents)
+          l_objectArray := jm_getKeysAsArray_1__hO__xABHashtable(c_HashtableUtil__s_getInstance_0(), l_hashtable.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
           l_anyType := 0.0
           l_size := jr_alen(l_objectArray.contents)
           l_index := 0.0
-          jfirst_N73961 := 1.0
-          if !((jfirst_N73961.contents != 0.0)) {
+          jfirst_N74004 := 1.0
+          if !((jfirst_N74004.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N73961 := 0.0
+          jfirst_N74004 := 0.0
           try {
             while !(!((l_index.contents < l_size.contents))) {
-                ignore(jm_writeUTF_1__hO(l_outputStream.contents, jr_aget(l_objectArray.contents, l_index.contents)))
+                ignore(jm_writeUTF_1__hO__xString(l_outputStream.contents, jr_aget(l_objectArray.contents, l_index.contents)))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
@@ -319,7 +319,7 @@ and c_KeyValuePersistance__m_save_2__pOO = (jp_this, jp_p_abeClientInformation, 
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                l_value := jm_get_1__hO(l_hashtable.contents, l_anyType.contents)
+                l_value := jm_get_1__hO__xAny(l_hashtable.contents, l_anyType.contents)
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
@@ -327,10 +327,10 @@ and c_KeyValuePersistance__m_save_2__pOO = (jp_this, jp_p_abeClientInformation, 
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-              if !((jfirst_N73961.contents != 0.0)) {
+              if !((jfirst_N74004.contents != 0.0)) {
                 l_index := ji((l_index.contents +. 1.0))
               }
-              jfirst_N73961 := 0.0
+              jfirst_N74004 := 0.0
             }
           } catch {
           | JBreak => ()
@@ -346,12 +346,12 @@ and c_KeyValuePersistance__m_save_2__pOO = (jp_this, jp_p_abeClientInformation, 
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_addRecord_3__hAII(l_recordStore.contents, l_savedGameBytes.contents, 0.0, jr_alen(l_savedGameBytes.contents)))
+          ignore(jm_addRecord_3__hAII__xbyteA_int_int(l_recordStore.contents, l_savedGameBytes.contents, 0.0, jr_alen(l_savedGameBytes.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
           throw(JBreak)
-        ignore(jm_putF_3__hSOS(c_KeyValuePersistance__uget_logUtil(this.contents), jm_toString_0(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jgetf_SAVING(c_KeyValuePersistance__uget_persistanceStrings(this.contents))), jm_toString_1__hO(c_StringUtil__s_getInstance_0(), l_hashtable.contents))), this.contents, jgetf_SAVE(c_KeyValuePersistance__uget_commonStrings(this.contents))))
+        ignore(jm_putF_3__hSOS(c_KeyValuePersistance__uget_logUtil(this.contents), jm_toString_0(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jgetf_SAVING(c_KeyValuePersistance__uget_persistanceStrings(this.contents))), jm_toString_1__hO__xABHashtable(c_StringUtil__s_getInstance_0(), l_hashtable.contents))), this.contents, jgetf_SAVE(c_KeyValuePersistance__uget_commonStrings(this.contents))))
       }
     } catch {
     | JBreak => ()
@@ -364,7 +364,7 @@ and c_KeyValuePersistance__m_save_2__pOO = (jp_this, jp_p_abeClientInformation, 
         throw(JReturn(0.0))
       }
     }
-    jsave_N73302 := jexc.contents
+    jsave_N73345 := jexc.contents
     jexc := 0.0
     if (l_recordStore.contents != 0.0) {
       ignore(c_PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(c_KeyValuePersistance__uget_persistanceStrings(this.contents)), this.contents, jgetf_SAVE(c_KeyValuePersistance__uget_commonStrings(this.contents))))
@@ -377,7 +377,7 @@ and c_KeyValuePersistance__m_save_2__pOO = (jp_this, jp_p_abeClientInformation, 
       }
     }
     if (jexc.contents == 0.0) {
-      jexc := jsave_N73302.contents
+      jexc := jsave_N73345.contents
     }
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))

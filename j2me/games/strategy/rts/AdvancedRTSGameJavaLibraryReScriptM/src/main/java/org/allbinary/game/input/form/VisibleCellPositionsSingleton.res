@@ -109,7 +109,7 @@ and c_VisibleCellPositionsSingleton__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_VisibleCellPositionsSingleton__m_init_1__pO = (jp_this, jp_p_simpleTiledLayer) => {
+and c_VisibleCellPositionsSingleton__m_init_1__pO__xSimpleTiledLayer = (jp_this, jp_p_simpleTiledLayer) => {
   let this = ref(jp_this)
   let p_simpleTiledLayer = ref(jp_p_simpleTiledLayer)
   let l_simpleTiledLayer = ref(0.0)
@@ -139,7 +139,7 @@ and c_VisibleCellPositionsSingleton__m_init_1__pO = (jp_this, jp_p_simpleTiledLa
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setSimpleTiledLayer_1__hO(this.contents, l_simpleTiledLayer.contents))
+    ignore(jm_setSimpleTiledLayer_1__hO__xSimpleTiledLayer(this.contents, l_simpleTiledLayer.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -148,7 +148,7 @@ and c_VisibleCellPositionsSingleton__m_init_1__pO = (jp_this, jp_p_simpleTiledLa
   | JReturn(jrv) => jrv
   }
 }
-and c_VisibleCellPositionsSingleton__m_onEvent_1__pO = (jp_this, jp_p_eventObject) => {
+and c_VisibleCellPositionsSingleton__m_onEvent_1__pO__xAllBinaryEventObject = (jp_this, jp_p_eventObject) => {
   let this = ref(jp_this)
   let p_eventObject = ref(jp_p_eventObject)
   let l_eventObject = ref(0.0)
@@ -163,7 +163,7 @@ and c_VisibleCellPositionsSingleton__m_onEvent_1__pO = (jp_this, jp_p_eventObjec
   | JReturn(jrv) => jrv
   }
 }
-and c_VisibleCellPositionsSingleton__m_onBuildingEvent_1__pO = (jp_this, jp_p_event) => {
+and c_VisibleCellPositionsSingleton__m_onBuildingEvent_1__pO__xRTSLayerEvent = (jp_this, jp_p_event) => {
   let this = ref(jp_this)
   let p_event = ref(jp_p_event)
   let l_event = ref(0.0)
@@ -171,7 +171,7 @@ and c_VisibleCellPositionsSingleton__m_onBuildingEvent_1__pO = (jp_this, jp_p_ev
     ignore(c_VisibleCellPositionsSingleton__uset_paintSimpleTiledLayer(this.contents, c_VisibleCellPositionsSingleton__uget_simpleTiledLayer(this.contents)))
     0.0
 }
-and c_VisibleCellPositionsSingleton__m_onMoveEvent_1__pO = (jp_this, jp_p_scrollMapEvent) => {
+and c_VisibleCellPositionsSingleton__m_onMoveEvent_1__pO__xScrollMapEvent = (jp_this, jp_p_scrollMapEvent) => {
   let this = ref(jp_this)
   let p_scrollMapEvent = ref(jp_p_scrollMapEvent)
   let l_scrollMapEvent = ref(0.0)
@@ -186,7 +186,7 @@ and c_VisibleCellPositionsSingleton__m_onMoveEvent_1__pO = (jp_this, jp_p_scroll
   | JReturn(jrv) => jrv
   }
 }
-and c_VisibleCellPositionsSingleton__m_addStationaryCellPositions_1__pO = (jp_this, jp_p_list) => {
+and c_VisibleCellPositionsSingleton__m_addStationaryCellPositions_1__pO__xBasicArrayList = (jp_this, jp_p_list) => {
   let this = ref(jp_this)
   let p_list = ref(jp_p_list)
   let l_list = ref(0.0)
@@ -227,7 +227,7 @@ and c_VisibleCellPositionsSingleton__m_addStationaryCellPositions_1__pO = (jp_th
   | JReturn(jrv) => jrv
   }
 }
-and c_VisibleCellPositionsSingleton__m_removeStationaryCellPositions_1__pO = (jp_this, jp_p_list) => {
+and c_VisibleCellPositionsSingleton__m_removeStationaryCellPositions_1__pO__xBasicArrayList = (jp_this, jp_p_list) => {
   let this = ref(jp_this)
   let p_list = ref(jp_p_list)
   let l_list = ref(0.0)
@@ -340,7 +340,7 @@ and c_VisibleCellPositionsSingleton__m_shouldProcess_0 = (jp_this) => {
       0.0
     }
 }
-and c_VisibleCellPositionsSingleton__m_addCellPositions_1__pO = (jp_this, jp_p_list) => {
+and c_VisibleCellPositionsSingleton__m_addCellPositions_1__pO__xBasicArrayList = (jp_this, jp_p_list) => {
   let this = ref(jp_this)
   let p_list = ref(jp_p_list)
   let l_list = ref(0.0)
@@ -381,7 +381,7 @@ and c_VisibleCellPositionsSingleton__m_addCellPositions_1__pO = (jp_this, jp_p_l
   | JReturn(jrv) => jrv
   }
 }
-and c_VisibleCellPositionsSingleton__m_isVisible_1__pO = (jp_this, jp_p_cellPosition) => {
+and c_VisibleCellPositionsSingleton__m_isVisible_1__pO__xCellPosition = (jp_this, jp_p_cellPosition) => {
   let this = ref(jp_this)
   let p_cellPosition = ref(jp_p_cellPosition)
   let l_cellPosition = ref(0.0)
@@ -410,7 +410,7 @@ and c_VisibleCellPositionsSingleton__m_move_2__pII = (jp_this, jp_p_dx, jp_p_dy)
   | JReturn(jrv) => jrv
   }
 }
-and c_VisibleCellPositionsSingleton__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_VisibleCellPositionsSingleton__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -425,7 +425,7 @@ and c_VisibleCellPositionsSingleton__m_paint_1__pO = (jp_this, jp_p_graphics) =>
   | JReturn(jrv) => jrv
   }
 }
-and c_VisibleCellPositionsSingleton__m_setSimpleTiledLayer_1__pO = (jp_this, jp_p_simpleTiledLayer) => {
+and c_VisibleCellPositionsSingleton__m_setSimpleTiledLayer_1__pO__xSimpleTiledLayer = (jp_this, jp_p_simpleTiledLayer) => {
   let this = ref(jp_this)
   let p_simpleTiledLayer = ref(jp_p_simpleTiledLayer)
   let l_simpleTiledLayer = ref(0.0)

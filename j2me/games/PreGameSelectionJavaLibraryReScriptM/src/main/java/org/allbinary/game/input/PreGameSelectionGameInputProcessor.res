@@ -109,7 +109,7 @@ and c_PreGameSelectionGameInputProcessor__m_process_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_PreGameSelectionGameInputProcessor__m_onInput_1__pO = (jp_this, jp_p_list) => {
+and c_PreGameSelectionGameInputProcessor__m_onInput_1__pO__xBasicArrayList = (jp_this, jp_p_list) => {
   let this = ref(jp_this)
   let p_list = ref(jp_p_list)
   let l_list = ref(0.0)
@@ -137,7 +137,7 @@ and c_PreGameSelectionGameInputProcessor__m_onInput_1__pO = (jp_this, jp_p_list)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_key := c_GameKeyEventUtil__s_getKey_1__hO(l_anyType.contents)
+          l_key := c_GameKeyEventUtil__s_getKey_1__hO__xAny(l_anyType.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -164,7 +164,7 @@ and c_PreGameSelectionGameInputProcessor__m_onInput_1__pO = (jp_this, jp_p_list)
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                ignore(jm_processThread_1__hO(c_ThreadObjectUtil__s_getInstance_0(), c_PreGameSelectionGameInputProcessor__uget_abRunnable(this.contents)))
+                ignore(jm_processThread_1__hO__xABRunnable(c_ThreadObjectUtil__s_getInstance_0(), c_PreGameSelectionGameInputProcessor__uget_abRunnable(this.contents)))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
@@ -201,7 +201,7 @@ and c_PreGameSelectionGameInputProcessor__m_getPreGameSelectorPaintable_0 = (jp_
   let this = ref(jp_this)
     c_PreGameSelectionGameInputProcessor__uget_preGameSelectorPaintable(this.contents)
 }
-and c_PreGameSelectionGameInputProcessor__m_processInput_1__pO = (jp_this, jp_p_layerManager) => {
+and c_PreGameSelectionGameInputProcessor__m_processInput_1__pO__xAllBinaryLayerManager = (jp_this, jp_p_layerManager) => {
   let this = ref(jp_this)
   let p_layerManager = ref(jp_p_layerManager)
   let l_layerManager = ref(0.0)
@@ -220,7 +220,7 @@ and c_PreGameSelectionGameInputProcessor__m_getPlayerGameInput_0 = (jp_this) => 
   let this = ref(jp_this)
     c_PreGameSelectionGameInputProcessor__uget_playerGameInput(this.contents)
 }
-// jclass PreGameSelectionRunnable extends Processor
+// jclass PreGameSelectionRunnable extends ABRunnable
 // jfield PreGameSelectionRunnable jouter inputProcessor
 // jouter PreGameSelectionRunnable PreGameSelectionGameInputProcessor
 let c_PreGameSelectionRunnable__sinit = ref(0.0)
@@ -229,7 +229,7 @@ and c_PreGameSelectionRunnable__clinit = () => {
       0.0
     } else {
       c_PreGameSelectionRunnable__sinit := 1.0
-      ignore(c_Processor__clinit())
+      ignore(c_ABRunnable__clinit())
       0.0
     }
 }
@@ -237,30 +237,33 @@ and c_PreGameSelectionRunnable__initFields = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_PreGameSelectionGameInputProcessor__init_1 = (jp_this, jp_p_inputProcessor) => {
+and c_PreGameSelectionRunnable__init_2 = (jp_this, jp_p_jouter, jp_p_inputProcessor) => {
   let this = ref(jp_this)
+  let p_jouter = ref(jp_p_jouter)
   let p_inputProcessor = ref(jp_p_inputProcessor)
   let l_inputProcessor = ref(0.0)
   try {
+    ignore(c_PreGameSelectionRunnable__uset_jouter(this.contents, p_jouter.contents))
     l_inputProcessor := p_inputProcessor.contents
-    ignore(c_Processor__init_0(this.contents))
+    ignore(c_ABRunnable__init_0(this.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_PreGameSelectionGameInputProcessor__initFields(this.contents))
-    ignore(c_PreGameSelectionGameInputProcessor__uset_inputProcessor(this.contents, l_inputProcessor.contents))
+    ignore(c_PreGameSelectionRunnable__initFields(this.contents))
+    ignore(c_PreGameSelectionRunnable__uset_inputProcessor(this.contents, l_inputProcessor.contents))
     0.0
   } catch {
   | JReturn(jrv) => jrv
   }
 }
-and c_PreGameSelectionGameInputProcessor__new_1 = (jp_p_inputProcessor) => {
+and c_PreGameSelectionRunnable__new_2 = (jp_p_jouter, jp_p_inputProcessor) => {
+  let p_jouter = ref(jp_p_jouter)
   let p_inputProcessor = ref(jp_p_inputProcessor)
   let this = ref(0.0)
   try {
-    ignore(c_PreGameSelectionGameInputProcessor__clinit())
-    this := jnew(jcid_PreGameSelectionGameInputProcessor, jsize_PreGameSelectionGameInputProcessor)
-    ignore(c_PreGameSelectionGameInputProcessor__init_1(this.contents, p_inputProcessor.contents))
+    ignore(c_PreGameSelectionRunnable__clinit())
+    this := jnew(jcid_PreGameSelectionRunnable, jsize_PreGameSelectionRunnable)
+    ignore(c_PreGameSelectionRunnable__init_2(this.contents, p_jouter.contents, p_inputProcessor.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -269,7 +272,7 @@ and c_PreGameSelectionGameInputProcessor__new_1 = (jp_p_inputProcessor) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_PreGameSelectionGameInputProcessor__m_run_0 = (jp_this) => {
+and c_PreGameSelectionRunnable__m_run_0 = (jp_this) => {
   let this = ref(jp_this)
   let l_e = ref(0.0)
   let l_logUtil = ref(0.0)
@@ -282,11 +285,11 @@ and c_PreGameSelectionGameInputProcessor__m_run_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_setGameState_1__hU(jgetf_gameCanvas(c_PreGameSelectionGameInputProcessor__uget_inputProcessor(this.contents)), jgetf_nextGameState(c_PreGameSelectionGameInputProcessor__uget_inputProcessor(this.contents))))
+          ignore(jm_setGameState_1__hU(jgetf_gameCanvas(c_PreGameSelectionRunnable__uget_inputProcessor(this.contents)), jgetf_nextGameState(c_PreGameSelectionRunnable__uget_inputProcessor(this.contents))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_removeListener_1__hU(c_GameKeyEventHandler__s_getInstance_0(), jm_getPlayerGameInput_0(c_PreGameSelectionGameInputProcessor__uget_inputProcessor(this.contents))))
+          ignore(jm_removeListener_1__hU(c_GameKeyEventHandler__s_getInstance_0(), jm_getPlayerGameInput_0(c_PreGameSelectionRunnable__uget_inputProcessor(this.contents))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

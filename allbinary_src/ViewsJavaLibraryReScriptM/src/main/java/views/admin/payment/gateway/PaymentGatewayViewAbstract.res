@@ -41,7 +41,7 @@ and c_PaymentGatewayViewAbstract__init_1 = (jp_this, jp_p_transformInfoInterface
       throw(JReturn(0.0))
     }
     ignore(c_PaymentGatewayViewAbstract__initFields(this.contents))
-    ignore(jm_getFormData_1__hO(this.contents, jm_getRequest_0(jm_getPageContext_0(this.contents))))
+    ignore(jm_getFormData_1__hO__xHttpServletRequest(this.contents, jm_getRequest_0(jm_getPageContext_0(this.contents))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -65,7 +65,7 @@ and c_PaymentGatewayViewAbstract__new_1 = (jp_p_transformInfoInterface) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_PaymentGatewayViewAbstract__m_getFormData_1__pO = (jp_this, jp_p_request) => {
+and c_PaymentGatewayViewAbstract__m_getFormData_1__pO__xHttpServletRequest = (jp_this, jp_p_request) => {
   let this = ref(jp_this)
   let p_request = ref(jp_p_request)
   let l_request = ref(0.0)
@@ -81,7 +81,7 @@ and c_PaymentGatewayViewAbstract__m_getFormData_1__pO = (jp_this, jp_p_request) 
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setPaymentGatewayPrimaryKey_1__hO(this.contents, c_PaymentGatewayPrimaryKey__new_2(l_storeName.contents, l_gatewayName.contents)))
+    ignore(jm_setPaymentGatewayPrimaryKey_1__hO__xPaymentGatewayPrimaryKey(this.contents, c_PaymentGatewayPrimaryKey__new_2(l_storeName.contents, l_gatewayName.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -94,7 +94,7 @@ and c_PaymentGatewayViewAbstract__m_getPaymentGatewayPrimaryKey_0 = (jp_this) =>
   let this = ref(jp_this)
     c_PaymentGatewayViewAbstract__uget_paymentGatewayPrimaryKey(this.contents)
 }
-and c_PaymentGatewayViewAbstract__m_setPaymentGatewayPrimaryKey_1__pO = (jp_this, jp_p_paymentGatewayPrimaryKey) => {
+and c_PaymentGatewayViewAbstract__m_setPaymentGatewayPrimaryKey_1__pO__xPaymentGatewayPrimaryKey = (jp_this, jp_p_paymentGatewayPrimaryKey) => {
   let this = ref(jp_this)
   let p_paymentGatewayPrimaryKey = ref(jp_p_paymentGatewayPrimaryKey)
   let l_paymentGatewayPrimaryKey = ref(0.0)

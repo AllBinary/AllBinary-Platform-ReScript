@@ -80,7 +80,7 @@ and c_LayerCoveringCellPositionsUtil__s_getInstance_0 = () => {
     ignore(c_LayerCoveringCellPositionsUtil__clinit())
     c_LayerCoveringCellPositionsUtil__sget_instance()
 }
-and c_LayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO = (jp_this, jp_p_geographicMapInterface, jp_p_layerInterface, jp_p_x, jp_p_y, jp_p_reusableList) => {
+and c_LayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO__xBasicGeographicMap_AllBinaryLayer_int_int_BasicArrayList = (jp_this, jp_p_geographicMapInterface, jp_p_layerInterface, jp_p_x, jp_p_y, jp_p_reusableList) => {
   let this = ref(jp_this)
   let p_geographicMapInterface = ref(jp_p_geographicMapInterface)
   let p_layerInterface = ref(jp_p_layerInterface)
@@ -103,12 +103,12 @@ and c_LayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO = (jp_this, jp_p_geog
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    jm_getAll_4__hOOOO(this.contents, l_geographicMapInterface.contents, l_topLeftGeographicMapCellPosition.contents, l_layerInterface.contents, l_reusableList.contents)
+    jm_getAll_4__hOOOO__xBasicGeographicMap_GeographicMapCellPosition_AllBinaryLayer_BasicArrayList(this.contents, l_geographicMapInterface.contents, l_topLeftGeographicMapCellPosition.contents, l_layerInterface.contents, l_reusableList.contents)
   } catch {
   | JReturn(jrv) => jrv
   }
 }
-and c_LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO = (jp_this, jp_p_geographicMapInterface, jp_p_topLeftGeographicMapCellPosition, jp_p_layerInterface, jp_p_reusableList) => {
+and c_LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO__xBasicGeographicMap_GeographicMapCellPosition_AllBinaryLayer_BasicArrayList = (jp_this, jp_p_geographicMapInterface, jp_p_topLeftGeographicMapCellPosition, jp_p_layerInterface, jp_p_reusableList) => {
   let this = ref(jp_this)
   let p_geographicMapInterface = ref(jp_p_geographicMapInterface)
   let p_topLeftGeographicMapCellPosition = ref(jp_p_topLeftGeographicMapCellPosition)
@@ -143,7 +143,7 @@ and c_LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO = (jp_this, jp_p_geograp
     if (l_rows.contents == 0.0) {
       l_rows := 1.0
     }
-    jm_getAll_5__hOOIIO(c_LayerCoveringCellPositionsUtil__uget_cellPositionsUtil(this.contents), l_geographicMapInterface.contents, l_topLeftGeographicMapCellPosition.contents, l_columns.contents, l_rows.contents, l_reusableList.contents)
+    jm_getAll_5__hOOIIO__xBasicGeographicMap_GeographicMapCellPosition_int_int_BasicArrayList(c_LayerCoveringCellPositionsUtil__uget_cellPositionsUtil(this.contents), l_geographicMapInterface.contents, l_topLeftGeographicMapCellPosition.contents, l_columns.contents, l_rows.contents, l_reusableList.contents)
   } catch {
   | JReturn(jrv) => jrv
   }

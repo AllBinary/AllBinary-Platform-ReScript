@@ -64,7 +64,7 @@ and c_ABRunnable__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ABRunnable__m_setThread_1__pO = (jp_this, jp_p_thread) => {
+and c_ABRunnable__m_setThread_1__pO__xThread = (jp_this, jp_p_thread) => {
   let this = ref(jp_this)
   let p_thread = ref(jp_p_thread)
   let l_thread = ref(0.0)

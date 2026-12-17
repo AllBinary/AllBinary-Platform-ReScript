@@ -77,7 +77,7 @@ and c_RaceTrackPickupLayer__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_RaceTrackPickupLayer__m_setTiledLayer_1__pO = (jp_this, jp_p_tiledLayer) => {
+and c_RaceTrackPickupLayer__m_setTiledLayer_1__pO__xAllBinaryTiledLayer = (jp_this, jp_p_tiledLayer) => {
   let this = ref(jp_this)
   let p_tiledLayer = ref(jp_p_tiledLayer)
   let l_tiledLayer = ref(0.0)
@@ -88,11 +88,11 @@ and c_RaceTrackPickupLayer__m_setTiledLayer_1__pO = (jp_this, jp_p_tiledLayer) =
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setTiledLayer_1__hO(l_viewPosition.contents, l_tiledLayer.contents))
+    ignore(jm_setTiledLayer_1__hO__xAllBinaryTiledLayer(l_viewPosition.contents, l_tiledLayer.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addListener_1__hO(c_RaceTrackPickupLayer__uget_viewPositionEventHandler(this.contents), this.contents))
+    ignore(jm_addListener_1__hO__xAllBinaryLayer(c_RaceTrackPickupLayer__uget_viewPositionEventHandler(this.contents), this.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

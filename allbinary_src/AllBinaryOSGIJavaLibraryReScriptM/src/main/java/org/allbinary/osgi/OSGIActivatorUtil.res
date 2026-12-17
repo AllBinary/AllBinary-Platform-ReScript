@@ -94,7 +94,7 @@ and c_OSGIActivatorUtil__s_registerAsService_4__pOOSO = (jp_p_bundleContext, jp_
     l_anyType := p_anyType.contents
     l_serviceName := p_serviceName.contents
     l_properties := p_properties.contents
-    l_serviceRegistration := jm_registerService_3__hSOO(l_bundleContext.contents, l_serviceName.contents, l_anyType.contents, l_properties.contents)
+    l_serviceRegistration := jm_registerService_3__hSOO__xString_Any_ABHashtable(l_bundleContext.contents, l_serviceName.contents, l_anyType.contents, l_properties.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

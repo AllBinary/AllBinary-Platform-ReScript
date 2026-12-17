@@ -68,7 +68,7 @@ and c_HighScoresHelper2__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_HighScoresHelper2__m_setSelectedHighScores_1__pO = (jp_this, jp_p_selectedHighScores) => {
+and c_HighScoresHelper2__m_setSelectedHighScores_1__pO__xHighScores = (jp_this, jp_p_selectedHighScores) => {
   let this = ref(jp_this)
   let p_selectedHighScores = ref(jp_p_selectedHighScores)
   let l_selectedHighScores = ref(0.0)
@@ -80,13 +80,13 @@ and c_HighScoresHelper2__m_getSelectedHighScores_0 = (jp_this) => {
   let this = ref(jp_this)
     c_HighScoresHelper2__uget_selectedHighScores(this.contents)
 }
-and c_HighScoresHelper2__m_setHighScoresArray_1__pA = (jp_this, jp_p_highScoresArrayP) => {
+and c_HighScoresHelper2__m_setHighScoresArray_1__pA__xHighScoresA = (jp_this, jp_p_highScoresArrayP) => {
   let this = ref(jp_this)
   let p_highScoresArrayP = ref(jp_p_highScoresArrayP)
   let l_highScoresArrayP = ref(0.0)
   try {
     l_highScoresArrayP := p_highScoresArrayP.contents
-    ignore(c_HighScoresHelperBase__m_setHighScoresArray_1__hA(this.contents, l_highScoresArrayP.contents))
+    ignore(c_HighScoresHelperBase__m_setHighScoresArray_1__hA__xHighScoresA(this.contents, l_highScoresArrayP.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -138,7 +138,7 @@ and c_HighScoresHelper2__m_selectHighScores_0 = (jp_this) => {
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_setSelectedHighScores_1__hO(this.contents, l_highScores.contents))
+      ignore(jm_setSelectedHighScores_1__hO__xHighScores(this.contents, l_highScores.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }

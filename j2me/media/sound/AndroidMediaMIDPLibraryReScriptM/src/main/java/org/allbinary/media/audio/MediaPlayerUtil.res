@@ -80,7 +80,7 @@ and c_MediaPlayerUtil__s_getInstance_0 = () => {
     ignore(c_MediaPlayerUtil__clinit())
     c_MediaPlayerUtil__sget_instance()
 }
-and c_MediaPlayerUtil__m_waitForMediaPlayer_1__pO = (jp_this, jp_p_mediaPlayer) => {
+and c_MediaPlayerUtil__m_waitForMediaPlayer_1__pO__xMediaPlayer = (jp_this, jp_p_mediaPlayer) => {
   let this = ref(jp_this)
   let p_mediaPlayer = ref(jp_p_mediaPlayer)
   let l_mediaPlayer = ref(0.0)

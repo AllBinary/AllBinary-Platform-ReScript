@@ -91,7 +91,7 @@ and c_GeographicMapTopViewGameLayerBehavior1__new_3 = (jp_p_maxGravityActionInde
   | JReturn(jrv) => jrv
   }
 }
-and c_GeographicMapTopViewGameLayerBehavior1__m_gravity_4__pOAAO = (jp_this, jp_p_velocityProperties, jp_p_geographicMapInterfaceArray, jp_p_geographicMapCellTypeArray, jp_p_geographicMapCellPosition) => {
+and c_GeographicMapTopViewGameLayerBehavior1__m_gravity_4__pOAAO__xVelocityProperties_BasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition = (jp_this, jp_p_velocityProperties, jp_p_geographicMapInterfaceArray, jp_p_geographicMapCellTypeArray, jp_p_geographicMapCellPosition) => {
   let this = ref(jp_this)
   let p_velocityProperties = ref(jp_p_velocityProperties)
   let p_geographicMapInterfaceArray = ref(jp_p_geographicMapInterfaceArray)
@@ -108,16 +108,16 @@ and c_GeographicMapTopViewGameLayerBehavior1__m_gravity_4__pOAAO = (jp_this, jp_
     l_geographicMapCellTypeArray := p_geographicMapCellTypeArray.contents
     l_geographicMapCellPosition := p_geographicMapCellPosition.contents
     if (l_geographicMapCellPosition.contents != c_SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()) {
-      ignore(jm_getCellTypeAt_3__hAAO(c_GeographicMapTopViewGameLayerBehavior1__uget_geographicMapBehavior(this.contents), l_geographicMapInterfaceArray.contents, l_geographicMapCellTypeArray.contents, l_geographicMapCellPosition.contents))
+      ignore(jm_getCellTypeAt_3__hAAO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition(c_GeographicMapTopViewGameLayerBehavior1__uget_geographicMapBehavior(this.contents), l_geographicMapInterfaceArray.contents, l_geographicMapCellTypeArray.contents, l_geographicMapCellPosition.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      l_hasSolidBlock := jm_hasSolidBlock_2__hAA(this.contents, l_geographicMapInterfaceArray.contents, l_geographicMapCellTypeArray.contents)
+      l_hasSolidBlock := jm_hasSolidBlock_2__hAA__xBasicGeographicMapA_GeographicMapCellTypeA(this.contents, l_geographicMapInterfaceArray.contents, l_geographicMapCellTypeArray.contents)
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
       if (jnot(l_hasSolidBlock.contents) != 0.0) {
-        ignore(jm_process_2__hOI(c_GeographicMapTopViewGameLayerBehavior1__uget_gravityUtil(this.contents), l_velocityProperties.contents, jgetf_GAME_GRAVITY_VELOCITY(c_GeographicMapTopViewGameLayerBehavior1__uget_gravityUtil(this.contents))))
+        ignore(jm_process_2__hOI__xVelocityProperties_int(c_GeographicMapTopViewGameLayerBehavior1__uget_gravityUtil(this.contents), l_velocityProperties.contents, jgetf_GAME_GRAVITY_VELOCITY(c_GeographicMapTopViewGameLayerBehavior1__uget_gravityUtil(this.contents))))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
@@ -138,7 +138,7 @@ and c_GeographicMapTopViewGameLayerBehavior1__m_gravity_4__pOAAO = (jp_this, jp_
   | JReturn(jrv) => jrv
   }
 }
-and c_GeographicMapTopViewGameLayerBehavior1__m_getPosition_4__pAOII = (jp_this, jp_p_geographicMapInterfaceArray, jp_p_layer, jp_p_x, jp_p_y) => {
+and c_GeographicMapTopViewGameLayerBehavior1__m_getPosition_4__pAOII__xBasicGeographicMapA_AllBinaryLayer_int_int = (jp_this, jp_p_geographicMapInterfaceArray, jp_p_layer, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_geographicMapInterfaceArray = ref(jp_p_geographicMapInterfaceArray)
   let p_layer = ref(jp_p_layer)
@@ -168,7 +168,7 @@ and c_GeographicMapTopViewGameLayerBehavior1__m_getPosition_4__pAOII = (jp_this,
   | JReturn(jrv) => jrv
   }
 }
-and c_GeographicMapTopViewGameLayerBehavior1__m_getLeftPosition_2__pAO = (jp_this, jp_p_geographicMapInterfaceArray, jp_p_layer) => {
+and c_GeographicMapTopViewGameLayerBehavior1__m_getLeftPosition_2__pAO__xBasicGeographicMapA_AllBinaryLayer = (jp_this, jp_p_geographicMapInterfaceArray, jp_p_layer) => {
   let this = ref(jp_this)
   let p_geographicMapInterfaceArray = ref(jp_p_geographicMapInterfaceArray)
   let p_layer = ref(jp_p_layer)
@@ -192,7 +192,7 @@ and c_GeographicMapTopViewGameLayerBehavior1__m_getLeftPosition_2__pAO = (jp_thi
   | JReturn(jrv) => jrv
   }
 }
-and c_GeographicMapTopViewGameLayerBehavior1__m_getRightPosition_2__pAO = (jp_this, jp_p_geographicMapInterfaceArray, jp_p_layer) => {
+and c_GeographicMapTopViewGameLayerBehavior1__m_getRightPosition_2__pAO__xBasicGeographicMapA_AllBinaryLayer = (jp_this, jp_p_geographicMapInterfaceArray, jp_p_layer) => {
   let this = ref(jp_this)
   let p_geographicMapInterfaceArray = ref(jp_p_geographicMapInterfaceArray)
   let p_layer = ref(jp_p_layer)
@@ -216,7 +216,7 @@ and c_GeographicMapTopViewGameLayerBehavior1__m_getRightPosition_2__pAO = (jp_th
   | JReturn(jrv) => jrv
   }
 }
-and c_GeographicMapTopViewGameLayerBehavior1__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation_6__pAAOOII = (jp_this, jp_p_geographicMapInterfaceArray, jp_p_geographicMapCellTypeArray, jp_p_velocityProperties, jp_p_layer, jp_p_x, jp_p_y) => {
+and c_GeographicMapTopViewGameLayerBehavior1__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation_6__pAAOOII__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer_int_int = (jp_this, jp_p_geographicMapInterfaceArray, jp_p_geographicMapCellTypeArray, jp_p_velocityProperties, jp_p_layer, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_geographicMapInterfaceArray = ref(jp_p_geographicMapInterfaceArray)
   let p_geographicMapCellTypeArray = ref(jp_p_geographicMapCellTypeArray)
@@ -241,7 +241,7 @@ and c_GeographicMapTopViewGameLayerBehavior1__m_getGeographicMapCellPositionIfNo
     l_layer := p_layer.contents
     l_x := p_x.contents
     l_y := p_y.contents
-    l_geographicMapCellPosition := jm_getPosition_4__hAOII(this.contents, l_geographicMapInterfaceArray.contents, l_layer.contents, l_x.contents, l_y.contents)
+    l_geographicMapCellPosition := jm_getPosition_4__hAOII__xBasicGeographicMapA_AllBinaryLayer_int_int(this.contents, l_geographicMapInterfaceArray.contents, l_layer.contents, l_x.contents, l_y.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -252,11 +252,11 @@ and c_GeographicMapTopViewGameLayerBehavior1__m_getGeographicMapCellPositionIfNo
         throw(JReturn(0.0))
       }
       if ((((jm_getColumn_0(l_possibleStepGeographicMapCellPosition.contents) > 0.0) && (jm_getRow_0(l_possibleStepGeographicMapCellPosition.contents) > 0.0)) && (jm_getColumn_0(l_possibleStepGeographicMapCellPosition.contents) < jm_getColumns_0(l_tiledLayer.contents))) && (jm_getRow_0(l_possibleStepGeographicMapCellPosition.contents) < jm_getRows_0(l_tiledLayer.contents))) {
-        ignore(jm_getCellTypeAt_3__hAAO(c_GeographicMapTopViewGameLayerBehavior1__uget_geographicMapBehavior(this.contents), l_geographicMapInterfaceArray.contents, l_geographicMapCellTypeArray.contents, l_possibleStepGeographicMapCellPosition.contents))
+        ignore(jm_getCellTypeAt_3__hAAO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition(c_GeographicMapTopViewGameLayerBehavior1__uget_geographicMapBehavior(this.contents), l_geographicMapInterfaceArray.contents, l_geographicMapCellTypeArray.contents, l_possibleStepGeographicMapCellPosition.contents))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
-        l_hasSolidBlock := jm_hasSolidBlock_2__hAA(this.contents, l_geographicMapInterfaceArray.contents, l_geographicMapCellTypeArray.contents)
+        l_hasSolidBlock := jm_hasSolidBlock_2__hAA__xBasicGeographicMapA_GeographicMapCellTypeA(this.contents, l_geographicMapInterfaceArray.contents, l_geographicMapCellTypeArray.contents)
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
@@ -279,7 +279,7 @@ and c_GeographicMapTopViewGameLayerBehavior1__m_getGeographicMapCellPositionIfNo
   | JReturn(jrv) => jrv
   }
 }
-and c_GeographicMapTopViewGameLayerBehavior1__m_moveAndLand_7__pAAOOOII = (jp_this, jp_p_geographicMapInterfaceArray, jp_p_geographicMapCellTypeArray, jp_p_geographicMapCellPosition, jp_p_velocityProperties, jp_p_layer, jp_p_x, jp_p_y) => {
+and c_GeographicMapTopViewGameLayerBehavior1__m_moveAndLand_7__pAAOOOII__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition_VelocityProperties_AllBinaryLayer_int_int = (jp_this, jp_p_geographicMapInterfaceArray, jp_p_geographicMapCellTypeArray, jp_p_geographicMapCellPosition, jp_p_velocityProperties, jp_p_layer, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_geographicMapInterfaceArray = ref(jp_p_geographicMapInterfaceArray)
   let p_geographicMapCellTypeArray = ref(jp_p_geographicMapCellTypeArray)
@@ -306,7 +306,7 @@ and c_GeographicMapTopViewGameLayerBehavior1__m_moveAndLand_7__pAAOOOII = (jp_th
     l_y := p_y.contents
     if (l_geographicMapCellPosition.contents != c_SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()) {
       l_topViewCharacterInterface := (l_layer.contents)
-      ignore(jm_terrainMove_4__hAAII(l_topViewCharacterInterface.contents, l_geographicMapInterfaceArray.contents, l_geographicMapCellTypeArray.contents, l_x.contents, l_y.contents))
+      ignore(jm_terrainMove_4__hAAII__xBasicGeographicMapA_GeographicMapCellTypeA_int_int(l_topViewCharacterInterface.contents, l_geographicMapInterfaceArray.contents, l_geographicMapCellTypeArray.contents, l_x.contents, l_y.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -318,7 +318,7 @@ and c_GeographicMapTopViewGameLayerBehavior1__m_moveAndLand_7__pAAOOOII = (jp_th
   | JReturn(jrv) => jrv
   }
 }
-and c_GeographicMapTopViewGameLayerBehavior1__m_move_6__pAAOOII = (jp_this, jp_p_geographicMapInterfaceArray, jp_p_geographicMapCellTypeArray, jp_p_velocityProperties, jp_p_layer, jp_p_x, jp_p_y) => {
+and c_GeographicMapTopViewGameLayerBehavior1__m_move_6__pAAOOII__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer_int_int = (jp_this, jp_p_geographicMapInterfaceArray, jp_p_geographicMapCellTypeArray, jp_p_velocityProperties, jp_p_layer, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_geographicMapInterfaceArray = ref(jp_p_geographicMapInterfaceArray)
   let p_geographicMapCellTypeArray = ref(jp_p_geographicMapCellTypeArray)
@@ -340,11 +340,11 @@ and c_GeographicMapTopViewGameLayerBehavior1__m_move_6__pAAOOII = (jp_this, jp_p
     l_layer := p_layer.contents
     l_x := p_x.contents
     l_y := p_y.contents
-    l_geographicMapCellPosition := jm_getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation_6__hAAOOII(this.contents, l_geographicMapInterfaceArray.contents, l_geographicMapCellTypeArray.contents, l_velocityProperties.contents, l_layer.contents, l_x.contents, l_y.contents)
+    l_geographicMapCellPosition := jm_getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation_6__hAAOOII__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer_int_int(this.contents, l_geographicMapInterfaceArray.contents, l_geographicMapCellTypeArray.contents, l_velocityProperties.contents, l_layer.contents, l_x.contents, l_y.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_moveAndLand_7__hAAOOOII(this.contents, l_geographicMapInterfaceArray.contents, l_geographicMapCellTypeArray.contents, l_geographicMapCellPosition.contents, l_velocityProperties.contents, l_layer.contents, l_x.contents, l_y.contents))
+    ignore(jm_moveAndLand_7__hAAOOOII__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition_VelocityProperties_AllBinaryLayer_int_int(this.contents, l_geographicMapInterfaceArray.contents, l_geographicMapCellTypeArray.contents, l_geographicMapCellPosition.contents, l_velocityProperties.contents, l_layer.contents, l_x.contents, l_y.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -357,7 +357,7 @@ and c_GeographicMapTopViewGameLayerBehavior1__m_move_6__pAAOOII = (jp_this, jp_p
   | JReturn(jrv) => jrv
   }
 }
-and c_GeographicMapTopViewGameLayerBehavior1__m_left_4__pAAOO = (jp_this, jp_p_geographicMapInterfaceArray, jp_p_geographicMapCellTypeArray, jp_p_velocityProperties, jp_p_layer) => {
+and c_GeographicMapTopViewGameLayerBehavior1__m_left_4__pAAOO__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer = (jp_this, jp_p_geographicMapInterfaceArray, jp_p_geographicMapCellTypeArray, jp_p_velocityProperties, jp_p_layer) => {
   let this = ref(jp_this)
   let p_geographicMapInterfaceArray = ref(jp_p_geographicMapInterfaceArray)
   let p_geographicMapCellTypeArray = ref(jp_p_geographicMapCellTypeArray)
@@ -376,7 +376,7 @@ and c_GeographicMapTopViewGameLayerBehavior1__m_left_4__pAAOO = (jp_this, jp_p_g
     l_geographicMapCellTypeArray := p_geographicMapCellTypeArray.contents
     l_velocityProperties := p_velocityProperties.contents
     l_layer := p_layer.contents
-    l_geographicMapCellPosition := jm_getLeftPosition_2__hAO(this.contents, l_geographicMapInterfaceArray.contents, l_layer.contents)
+    l_geographicMapCellPosition := jm_getLeftPosition_2__hAO__xBasicGeographicMapA_AllBinaryLayer(this.contents, l_geographicMapInterfaceArray.contents, l_layer.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -385,11 +385,11 @@ and c_GeographicMapTopViewGameLayerBehavior1__m_left_4__pAAOO = (jp_this, jp_p_g
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_getCellTypeAt_3__hAAO(c_GeographicMapTopViewGameLayerBehavior1__uget_geographicMapBehavior(this.contents), l_geographicMapInterfaceArray.contents, l_geographicMapCellTypeArray.contents, l_possibleStepGeographicMapCellPosition.contents))
+      ignore(jm_getCellTypeAt_3__hAAO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition(c_GeographicMapTopViewGameLayerBehavior1__uget_geographicMapBehavior(this.contents), l_geographicMapInterfaceArray.contents, l_geographicMapCellTypeArray.contents, l_possibleStepGeographicMapCellPosition.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      l_hasSolidBlock := jm_hasSolidBlock_2__hAA(this.contents, l_geographicMapInterfaceArray.contents, l_geographicMapCellTypeArray.contents)
+      l_hasSolidBlock := jm_hasSolidBlock_2__hAA__xBasicGeographicMapA_GeographicMapCellTypeA(this.contents, l_geographicMapInterfaceArray.contents, l_geographicMapCellTypeArray.contents)
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -419,7 +419,7 @@ and c_GeographicMapTopViewGameLayerBehavior1__m_left_4__pAAOO = (jp_this, jp_p_g
   | JReturn(jrv) => jrv
   }
 }
-and c_GeographicMapTopViewGameLayerBehavior1__m_right_4__pAAOO = (jp_this, jp_p_geographicMapInterfaceArray, jp_p_geographicMapCellTypeArray, jp_p_velocityProperties, jp_p_layer) => {
+and c_GeographicMapTopViewGameLayerBehavior1__m_right_4__pAAOO__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer = (jp_this, jp_p_geographicMapInterfaceArray, jp_p_geographicMapCellTypeArray, jp_p_velocityProperties, jp_p_layer) => {
   let this = ref(jp_this)
   let p_geographicMapInterfaceArray = ref(jp_p_geographicMapInterfaceArray)
   let p_geographicMapCellTypeArray = ref(jp_p_geographicMapCellTypeArray)
@@ -438,7 +438,7 @@ and c_GeographicMapTopViewGameLayerBehavior1__m_right_4__pAAOO = (jp_this, jp_p_
     l_geographicMapCellTypeArray := p_geographicMapCellTypeArray.contents
     l_velocityProperties := p_velocityProperties.contents
     l_layer := p_layer.contents
-    l_geographicMapCellPosition := jm_getRightPosition_2__hAO(this.contents, l_geographicMapInterfaceArray.contents, l_layer.contents)
+    l_geographicMapCellPosition := jm_getRightPosition_2__hAO__xBasicGeographicMapA_AllBinaryLayer(this.contents, l_geographicMapInterfaceArray.contents, l_layer.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -447,11 +447,11 @@ and c_GeographicMapTopViewGameLayerBehavior1__m_right_4__pAAOO = (jp_this, jp_p_
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_getCellTypeAt_3__hAAO(c_GeographicMapTopViewGameLayerBehavior1__uget_geographicMapBehavior(this.contents), l_geographicMapInterfaceArray.contents, l_geographicMapCellTypeArray.contents, l_possibleStepGeographicMapCellPosition.contents))
+      ignore(jm_getCellTypeAt_3__hAAO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition(c_GeographicMapTopViewGameLayerBehavior1__uget_geographicMapBehavior(this.contents), l_geographicMapInterfaceArray.contents, l_geographicMapCellTypeArray.contents, l_possibleStepGeographicMapCellPosition.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      l_hasSolidBlock := jm_hasSolidBlock_2__hAA(this.contents, l_geographicMapInterfaceArray.contents, l_geographicMapCellTypeArray.contents)
+      l_hasSolidBlock := jm_hasSolidBlock_2__hAA__xBasicGeographicMapA_GeographicMapCellTypeA(this.contents, l_geographicMapInterfaceArray.contents, l_geographicMapCellTypeArray.contents)
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }

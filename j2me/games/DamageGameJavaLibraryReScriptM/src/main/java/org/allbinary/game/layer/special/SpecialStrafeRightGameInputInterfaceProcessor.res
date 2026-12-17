@@ -60,7 +60,7 @@ and c_SpecialStrafeRightGameInputInterfaceProcessor__new_1 = (jp_p_collidableDes
   | JReturn(jrv) => jrv
   }
 }
-and c_SpecialStrafeRightGameInputInterfaceProcessor__m_processEvent_2__pOO = (jp_this, jp_p_allbinaryLayerManager, jp_p_gameKeyEvent) => {
+and c_SpecialStrafeRightGameInputInterfaceProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent = (jp_this, jp_p_allbinaryLayerManager, jp_p_gameKeyEvent) => {
   let this = ref(jp_this)
   let p_allbinaryLayerManager = ref(jp_p_allbinaryLayerManager)
   let p_gameKeyEvent = ref(jp_p_gameKeyEvent)

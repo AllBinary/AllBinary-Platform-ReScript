@@ -85,14 +85,14 @@ and c_WorkFlowEntity__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_WorkFlowEntity__m_insert_1__pO = (jp_this, jp_p_values) => {
+and c_WorkFlowEntity__m_insert_1__pO__xBasicArrayList = (jp_this, jp_p_values) => {
   let this = ref(jp_this)
   let p_values = ref(jp_p_values)
   let l_values = ref(0.0)
   let l_e = ref(0.0)
   try {
     l_values := p_values.contents
-    ignore(c_AbSqlBean__m_insert_1__hO(this.contents, l_values.contents))
+    ignore(c_AbSqlBean__m_insert_1__hO__xBasicArrayList(this.contents, l_values.contents))
     try {
       while !((jexc.contents != 0.0)) {
           if (jm_contains_1__hU(c_LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(c_LogConfigTypeFactory__s_getInstance_0())) != 0.0) {
@@ -102,7 +102,7 @@ and c_WorkFlowEntity__m_insert_1__pO = (jp_this, jp_p_values) => {
             }
           }
           throw(JBreak)
-        ignore(c_AbSqlBean__m_insert_1__hO(this.contents, l_values.contents))
+        ignore(c_AbSqlBean__m_insert_1__hO__xBasicArrayList(this.contents, l_values.contents))
       }
     } catch {
     | JBreak => ()
@@ -147,7 +147,7 @@ and c_WorkFlowEntity__m_delete_2__pSS = (jp_this, jp_p_name, jp_p_storeName) => 
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(c_AbSqlBean__m_deleteWhere_1__hO(this.contents, l_keysAndValues.contents))
+          ignore(c_AbSqlBean__m_deleteWhere_1__hO__xHashMap(this.contents, l_keysAndValues.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -204,7 +204,7 @@ and c_WorkFlowEntity__m_get_2__pSS = (jp_this, jp_p_name, jp_p_storeName) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_hashMap := c_AbSqlBean__m_getRow_1__hO(this.contents, l_keysAndValues.contents)
+          l_hashMap := c_AbSqlBean__m_getRow_1__hO__xHashMap(this.contents, l_keysAndValues.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -275,7 +275,7 @@ and c_WorkFlowEntity__m_get_1__pS = (jp_this, jp_p_storeName) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_hashMapVector := c_AbSqlBean__m_getRows_1__hO(this.contents, l_keysAndValues.contents)
+          l_hashMapVector := c_AbSqlBean__m_getRows_1__hO__xHashMap(this.contents, l_keysAndValues.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -296,7 +296,7 @@ and c_WorkFlowEntity__m_get_1__pS = (jp_this, jp_p_storeName) => {
                   throw(JBreak)
                 }
                 if (l_workFlowHashMap.contents != 0.0) {
-                  ignore(jm_add_1__hU(l_workFlowsVector.contents, jm_getInstance_2__hOO(c_DbWorkFlowFactory__s_getInstance_0(), c_WorkFlowEntity__uget_abeClientInformation(this.contents), l_workFlowHashMap.contents)))
+                  ignore(jm_add_1__hU(l_workFlowsVector.contents, jm_getInstance_2__hOO__xAbeClientInformationInterface_HashMap(c_DbWorkFlowFactory__s_getInstance_0(), c_WorkFlowEntity__uget_abeClientInformation(this.contents), l_workFlowHashMap.contents)))
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
@@ -339,7 +339,7 @@ and c_WorkFlowEntity__m_get_1__pS = (jp_this, jp_p_storeName) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_WorkFlowEntity__m_update_1__pO = (jp_this, jp_p_updatedValues) => {
+and c_WorkFlowEntity__m_update_1__pO__xHashMap = (jp_this, jp_p_updatedValues) => {
   let this = ref(jp_this)
   let p_updatedValues = ref(jp_p_updatedValues)
   let l_updatedValues = ref(0.0)
@@ -350,15 +350,15 @@ and c_WorkFlowEntity__m_update_1__pO = (jp_this, jp_p_updatedValues) => {
     l_wherekeysAndValues := jm_createHashMap_0(c_StdUtil__s_getInstance_0())
     try {
       while !((jexc.contents != 0.0)) {
-          ignore(jm_put_2__hSO(l_wherekeysAndValues.contents, jgetf_NAME(c_WorkFlowData__s_getInstance_0()), jm_get_1__hS(l_updatedValues.contents, jgetf_NAME(c_WorkFlowData__s_getInstance_0()))))
+          ignore(jm_put_2__hSO__xString_String(l_wherekeysAndValues.contents, jgetf_NAME(c_WorkFlowData__s_getInstance_0()), jm_get_1__hS(l_updatedValues.contents, jgetf_NAME(c_WorkFlowData__s_getInstance_0()))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_put_2__hSO(l_wherekeysAndValues.contents, jgetf_NAME(c_StoreFrontData__s_getInstance_0()), jm_get_1__hS(l_updatedValues.contents, jgetf_NAME(c_StoreFrontData__s_getInstance_0()))))
+          ignore(jm_put_2__hSO__xString_String(l_wherekeysAndValues.contents, jgetf_NAME(c_StoreFrontData__s_getInstance_0()), jm_get_1__hS(l_updatedValues.contents, jgetf_NAME(c_StoreFrontData__s_getInstance_0()))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(c_AbSqlBean__m_updateWhere_2__hOO(this.contents, l_wherekeysAndValues.contents, l_updatedValues.contents))
+          ignore(c_AbSqlBean__m_updateWhere_2__hOO__xHashMap_HashMap(this.contents, l_wherekeysAndValues.contents, l_updatedValues.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

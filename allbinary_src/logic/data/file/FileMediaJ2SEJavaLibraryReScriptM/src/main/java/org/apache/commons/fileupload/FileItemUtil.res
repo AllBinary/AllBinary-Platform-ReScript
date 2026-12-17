@@ -70,21 +70,21 @@ and c_FileItemUtil__s_getInstance_0 = () => {
     ignore(c_FileItemUtil__clinit())
     c_FileItemUtil__sget_instance()
 }
-and c_FileItemUtil__m_getString_1__pA = (jp_this, jp_p_byteArray) => {
+and c_FileItemUtil__m_getString_1__pA__xbyteA = (jp_this, jp_p_byteArray) => {
   let this = ref(jp_this)
   let p_byteArray = ref(jp_p_byteArray)
   let l_byteArray = ref(0.0)
     l_byteArray := p_byteArray.contents
     jr_newString1(l_byteArray.contents)
 }
-and c_FileItemUtil__m_getString_1__pO = (jp_this, jp_p_fileItem) => {
+and c_FileItemUtil__m_getString_1__pO__xFileItemStream = (jp_this, jp_p_fileItem) => {
   let this = ref(jp_this)
   let p_fileItem = ref(jp_p_fileItem)
   let l_fileItem = ref(0.0)
     l_fileItem := p_fileItem.contents
-    jr_newString1(jm_getBytes_1__hO(this.contents, l_fileItem.contents))
+    jr_newString1(jm_getBytes_1__hO__xFileItemStream(this.contents, l_fileItem.contents))
 }
-and c_FileItemUtil__m_getBytes_1__pO = (jp_this, jp_p_fileItem) => {
+and c_FileItemUtil__m_getBytes_1__pO__xFileItemStream = (jp_this, jp_p_fileItem) => {
   let this = ref(jp_this)
   let p_fileItem = ref(jp_p_fileItem)
   let l_fileItem = ref(0.0)
@@ -139,7 +139,7 @@ and c_FileItemUtil__m_getBytes_1__pO = (jp_this, jp_p_fileItem) => {
               throw(JBreak)
             }
           }
-          l_outputStream := jm_get_3__hOOA(l_streamUtil.contents, l_inputStream.contents, l_outputStream.contents, jr_newArray(16384.0))
+          l_outputStream := jm_get_3__hOOA__xInputStream_ByteArrayOutputStream_byteA(l_streamUtil.contents, l_inputStream.contents, l_outputStream.contents, jr_newArray(16384.0))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -152,11 +152,11 @@ and c_FileItemUtil__m_getBytes_1__pO = (jp_this, jp_p_fileItem) => {
     }
     jsave_N70239 := jexc.contents
     jexc := 0.0
-    ignore(jm_close_1__hO(l_streamUtil.contents, l_outputStream.contents))
+    ignore(jm_close_1__hO__xByteArrayOutputStream(l_streamUtil.contents, l_outputStream.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_close_1__hO(l_streamUtil.contents, l_inputStream.contents))
+    ignore(jm_close_1__hO__xInputStream(l_streamUtil.contents, l_inputStream.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -171,7 +171,7 @@ and c_FileItemUtil__m_getBytes_1__pO = (jp_this, jp_p_fileItem) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_FileItemUtil__m_write_2__pOO = (jp_this, jp_p_fileItem, jp_p_file) => {
+and c_FileItemUtil__m_write_2__pOO__xFileItem_AbFile = (jp_this, jp_p_fileItem, jp_p_file) => {
   let this = ref(jp_this)
   let p_fileItem = ref(jp_p_fileItem)
   let p_file = ref(jp_p_file)
@@ -180,7 +180,7 @@ and c_FileItemUtil__m_write_2__pOO = (jp_this, jp_p_fileItem, jp_p_file) => {
   try {
     l_fileItem := p_fileItem.contents
     l_file := p_file.contents
-    ignore(jm_write_1__hU(l_fileItem.contents, c_AbFileNativeUtil__s_get_1__hO(l_file.contents)))
+    ignore(jm_write_1__hU(l_fileItem.contents, c_AbFileNativeUtil__s_get_1__hO__xAbFile(l_file.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

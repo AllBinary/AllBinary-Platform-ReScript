@@ -91,7 +91,7 @@ and c_ImageFactory__m_createImage_3__pSII = (jp_this, jp_p_caller, jp_p_width, j
     l_height := p_height.contents
     c_Image__s_createImageWH_2__hII(l_width.contents, l_height.contents)
 }
-and c_ImageFactory__m_createImageFromInputStream_2__pOO = (jp_this, jp_p_key, jp_p_inputStream) => {
+and c_ImageFactory__m_createImageFromInputStream_2__pOO__xAny_InputStream = (jp_this, jp_p_key, jp_p_inputStream) => {
   let this = ref(jp_this)
   let p_key = ref(jp_p_key)
   let p_inputStream = ref(jp_p_inputStream)
@@ -101,7 +101,7 @@ and c_ImageFactory__m_createImageFromInputStream_2__pOO = (jp_this, jp_p_key, jp
   try {
     l_key := p_key.contents
     l_inputStream := p_inputStream.contents
-    l_image := c_Image__s_createImageFromInputStream_1__hO(l_inputStream.contents)
+    l_image := c_Image__s_createImageFromInputStream_1__hO__xInputStream(l_inputStream.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -110,11 +110,11 @@ and c_ImageFactory__m_createImageFromInputStream_2__pOO = (jp_this, jp_p_key, jp
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageFactory__m_createImageFromInputStream_1__pO = (jp_this, jp_p_inputStream) => {
+and c_ImageFactory__m_createImageFromInputStream_1__pO__xInputStream = (jp_this, jp_p_inputStream) => {
   let this = ref(jp_this)
   let p_inputStream = ref(jp_p_inputStream)
   let l_inputStream = ref(0.0)
     l_inputStream := p_inputStream.contents
-    c_Image__s_createImageFromInputStream_1__hO(l_inputStream.contents)
+    c_Image__s_createImageFromInputStream_1__hO__xInputStream(l_inputStream.contents)
 }
 

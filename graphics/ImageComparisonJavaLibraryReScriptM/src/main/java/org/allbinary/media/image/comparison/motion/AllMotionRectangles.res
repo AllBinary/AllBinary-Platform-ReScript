@@ -52,7 +52,7 @@ and c_AllMotionRectangles__init_1 = (jp_this, jp_p_imageComparisonResult) => {
       throw(JReturn(0.0))
     }
     ignore(c_AllMotionRectangles__initFields(this.contents))
-    ignore(jm_createMotionRectangles_1__hO(this.contents, l_imageComparisonResult.contents))
+    ignore(jm_createMotionRectangles_1__hO__xImageComparisonResult(this.contents, l_imageComparisonResult.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -76,14 +76,14 @@ and c_AllMotionRectangles__new_1 = (jp_p_imageComparisonResult) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AllMotionRectangles__m_createMotionRectangles_1__pO = (jp_this, jp_p_imageComparisonInfo) => {
+and c_AllMotionRectangles__m_createMotionRectangles_1__pO__xImageComparisonResult = (jp_this, jp_p_imageComparisonInfo) => {
   let this = ref(jp_this)
   let p_imageComparisonInfo = ref(jp_p_imageComparisonInfo)
   let l_imageComparisonInfo = ref(0.0)
   let l_vector = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N67928 = ref(0.0)
+  let jfirst_N67955 = ref(0.0)
   let l_pixelDelta = ref(0.0)
   try {
     l_imageComparisonInfo := p_imageComparisonInfo.contents
@@ -96,25 +96,25 @@ and c_AllMotionRectangles__m_createMotionRectangles_1__pO = (jp_this, jp_p_image
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N67928 := 1.0
-    if !((jfirst_N67928.contents != 0.0)) {
+    jfirst_N67955 := 1.0
+    if !((jfirst_N67955.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N67928 := 0.0
+    jfirst_N67955 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_pixelDelta := jm_get_1__hI(l_vector.contents, l_index.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_addPixelDeltaToAMotionRectangle_1__hO(this.contents, l_pixelDelta.contents))
+          ignore(jm_addPixelDeltaToAMotionRectangle_1__hO__xPixelDelta(this.contents, l_pixelDelta.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N67928.contents != 0.0)) {
+        if !((jfirst_N67955.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N67928 := 0.0
+        jfirst_N67955 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -127,14 +127,14 @@ and c_AllMotionRectangles__m_createMotionRectangles_1__pO = (jp_this, jp_p_image
   | JReturn(jrv) => jrv
   }
 }
-and c_AllMotionRectangles__m_addPixelDeltaToExistingMotionRectangle_1__pO = (jp_this, jp_p_pixelDelta) => {
+and c_AllMotionRectangles__m_addPixelDeltaToExistingMotionRectangle_1__pO__xPixelDelta = (jp_this, jp_p_pixelDelta) => {
   let this = ref(jp_this)
   let p_pixelDelta = ref(jp_p_pixelDelta)
   let l_pixelDelta = ref(0.0)
   let l_vector = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N68245 = ref(0.0)
+  let jfirst_N68272 = ref(0.0)
   let l_motionRectangle = ref(0.0)
   let l_newWidth = ref(0.0)
   let l_newHeight = ref(0.0)
@@ -149,18 +149,18 @@ and c_AllMotionRectangles__m_addPixelDeltaToExistingMotionRectangle_1__pO = (jp_
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N68245 := 1.0
-    if !((jfirst_N68245.contents != 0.0)) {
+    jfirst_N68272 := 1.0
+    if !((jfirst_N68272.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N68245 := 0.0
+    jfirst_N68272 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_motionRectangle := jm_get_1__hI(l_vector.contents, l_index.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          if (c_AllMotionRectangles__u_shouldPixelDeltaPartOfMotionRectangle_2__hOO(this.contents, l_motionRectangle.contents, l_pixelDelta.contents) != 0.0) {
+          if (c_AllMotionRectangles__u_shouldPixelDeltaPartOfMotionRectangle_2__hOO__xMotionRectangle_PixelDelta(this.contents, l_motionRectangle.contents, l_pixelDelta.contents) != 0.0) {
             l_newWidth := ji((jm_getX_0(jm_getPoint_0(l_pixelDelta.contents)) -. jgetf_x(jm_getRectangle_0(l_motionRectangle.contents))))
             if (jexc.contents != 0.0) {
               throw(JBreak)
@@ -187,10 +187,10 @@ and c_AllMotionRectangles__m_addPixelDeltaToExistingMotionRectangle_1__pO = (jp_
             }
             throw(JReturn(1.0))
           }
-        if !((jfirst_N68245.contents != 0.0)) {
+        if !((jfirst_N68272.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N68245 := 0.0
+        jfirst_N68272 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -203,7 +203,7 @@ and c_AllMotionRectangles__m_addPixelDeltaToExistingMotionRectangle_1__pO = (jp_
   | JReturn(jrv) => jrv
   }
 }
-and c_AllMotionRectangles__m_addPixelDeltaToAMotionRectangle_1__pO = (jp_this, jp_p_pixelDelta) => {
+and c_AllMotionRectangles__m_addPixelDeltaToAMotionRectangle_1__pO__xPixelDelta = (jp_this, jp_p_pixelDelta) => {
   let this = ref(jp_this)
   let p_pixelDelta = ref(jp_p_pixelDelta)
   let l_pixelDelta = ref(0.0)
@@ -211,7 +211,7 @@ and c_AllMotionRectangles__m_addPixelDeltaToAMotionRectangle_1__pO = (jp_this, j
   let l_motionRectangle = ref(0.0)
   try {
     l_pixelDelta := p_pixelDelta.contents
-    if (jnot(c_AllMotionRectangles__u_addPixelDeltaToExistingMotionRectangle_1__hO(this.contents, l_pixelDelta.contents)) != 0.0) {
+    if (jnot(c_AllMotionRectangles__u_addPixelDeltaToExistingMotionRectangle_1__hO__xPixelDelta(this.contents, l_pixelDelta.contents)) != 0.0) {
       l_newRectangle := c_Rectangle__new_4(jm_getX_0(jm_getPoint_0(l_pixelDelta.contents)), jm_getY_0(jm_getPoint_0(l_pixelDelta.contents)), 1.0, 1.0)
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
@@ -220,11 +220,11 @@ and c_AllMotionRectangles__m_addPixelDeltaToAMotionRectangle_1__pO = (jp_this, j
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_add_1__hO(jm_getPixelDeltaVector_0(l_motionRectangle.contents), l_pixelDelta.contents))
+      ignore(jm_add_1__hO__xPixelDelta(jm_getPixelDeltaVector_0(l_motionRectangle.contents), l_pixelDelta.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_add_1__hO(jm_getVector_0(this.contents), l_motionRectangle.contents))
+      ignore(jm_add_1__hO__xMotionRectangle(jm_getVector_0(this.contents), l_motionRectangle.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -234,7 +234,7 @@ and c_AllMotionRectangles__m_addPixelDeltaToAMotionRectangle_1__pO = (jp_this, j
   | JReturn(jrv) => jrv
   }
 }
-and c_AllMotionRectangles__m_shouldPixelDeltaPartOfMotionRectangle_2__pOO = (jp_this, jp_p_motionRectangle, jp_p_pixelDelta) => {
+and c_AllMotionRectangles__m_shouldPixelDeltaPartOfMotionRectangle_2__pOO__xMotionRectangle_PixelDelta = (jp_this, jp_p_motionRectangle, jp_p_pixelDelta) => {
   let this = ref(jp_this)
   let p_motionRectangle = ref(jp_p_motionRectangle)
   let p_pixelDelta = ref(jp_p_pixelDelta)
@@ -255,7 +255,7 @@ and c_AllMotionRectangles__m_shouldPixelDeltaPartOfMotionRectangle_2__pOO = (jp_
       l_isPixelLeftOfTheRectangle := 1.0
     }
     if (jnot(l_isPixelLeftOfTheRectangle.contents) != 0.0) {
-      jm_isPixelDeltaLikelyPartOfMotionRectangle_2__hOO(this.contents, l_motionRectangle.contents, l_pixelDelta.contents)
+      jm_isPixelDeltaLikelyPartOfMotionRectangle_2__hOO__xMotionRectangle_PixelDelta(this.contents, l_motionRectangle.contents, l_pixelDelta.contents)
     } else {
       0.0
     }
@@ -263,7 +263,7 @@ and c_AllMotionRectangles__m_shouldPixelDeltaPartOfMotionRectangle_2__pOO = (jp_
   | JReturn(jrv) => jrv
   }
 }
-and c_AllMotionRectangles__m_isPixelDeltaLikelyPartOfMotionRectangle_2__pOO = (jp_this, jp_p_motionRectangle, jp_p_pixelDelta) => {
+and c_AllMotionRectangles__m_isPixelDeltaLikelyPartOfMotionRectangle_2__pOO__xMotionRectangle_PixelDelta = (jp_this, jp_p_motionRectangle, jp_p_pixelDelta) => {
   let this = ref(jp_this)
   let p_motionRectangle = ref(jp_p_motionRectangle)
   let p_pixelDelta = ref(jp_p_pixelDelta)

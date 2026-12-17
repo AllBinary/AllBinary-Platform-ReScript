@@ -99,7 +99,7 @@ and c_HttpComponentView__m_getTransformDocumentInterface_0 = (jp_this) => {
   let this = ref(jp_this)
     c_HttpComponentView__uget_transformDocumentInterface(this.contents)
 }
-and c_HttpComponentView__m_setTransformDocumentInterface_1__pO = (jp_this, jp_p_transformDocumentInterface) => {
+and c_HttpComponentView__m_setTransformDocumentInterface_1__pO__xTransformDocumentInterface = (jp_this, jp_p_transformDocumentInterface) => {
   let this = ref(jp_this)
   let p_transformDocumentInterface = ref(jp_p_transformDocumentInterface)
   let l_transformDocumentInterface = ref(0.0)
@@ -107,13 +107,13 @@ and c_HttpComponentView__m_setTransformDocumentInterface_1__pO = (jp_this, jp_p_
     ignore(c_HttpComponentView__uset_transformDocumentInterface(this.contents, l_transformDocumentInterface.contents))
     0.0
 }
-and c_HttpComponentView__m_addDomNodeInterface_1__pO = (jp_this, jp_p_domNodeInterface) => {
+and c_HttpComponentView__m_addDomNodeInterface_1__pO__xDomNodeInterface = (jp_this, jp_p_domNodeInterface) => {
   let this = ref(jp_this)
   let p_domNodeInterface = ref(jp_p_domNodeInterface)
   let l_domNodeInterface = ref(0.0)
   try {
     l_domNodeInterface := p_domNodeInterface.contents
-    ignore(jm_add_1__hO(c_HttpComponentView__uget_domNodeInterfaceVector(this.contents), l_domNodeInterface.contents))
+    ignore(jm_add_1__hO__xDomNodeInterface(c_HttpComponentView__uget_domNodeInterfaceVector(this.contents), l_domNodeInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -126,7 +126,7 @@ and c_HttpComponentView__m_toXmlDoc_0 = (jp_this) => {
   let this = ref(jp_this)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N72441 = ref(0.0)
+  let jfirst_N73569 = ref(0.0)
   let l_domNodeInterface = ref(0.0)
   let l_e = ref(0.0)
   try {
@@ -134,11 +134,11 @@ and c_HttpComponentView__m_toXmlDoc_0 = (jp_this) => {
     try {
       while !((jexc.contents != 0.0)) {
           l_index := 0.0
-          jfirst_N72441 := 1.0
-          if !((jfirst_N72441.contents != 0.0)) {
+          jfirst_N73569 := 1.0
+          if !((jfirst_N73569.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N72441 := 0.0
+          jfirst_N73569 := 0.0
           try {
             while !(!((l_index.contents < l_size.contents))) {
                 l_domNodeInterface := jm_get_1__hI(c_HttpComponentView__uget_domNodeInterfaceVector(this.contents), l_index.contents)
@@ -149,10 +149,10 @@ and c_HttpComponentView__m_toXmlDoc_0 = (jp_this) => {
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-              if !((jfirst_N72441.contents != 0.0)) {
+              if !((jfirst_N73569.contents != 0.0)) {
                 l_index := ji((l_index.contents +. 1.0))
               }
-              jfirst_N72441 := 0.0
+              jfirst_N73569 := 0.0
             }
           } catch {
           | JBreak => ()
@@ -199,17 +199,17 @@ and c_HttpComponentView__m_getDoc_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_node := c_DomNodeHelper__s_getFirstChildElement_1__hO(l_document.contents)
+    l_node := c_DomNodeHelper__s_getFirstChildElement_1__hO__xDocument(l_document.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
     if (l_node.contents != 0.0) {
-      l_dataNode := jm_importNode_2__hOZ(jm_getDoc_0(jm_getTransformDocumentInterface_0(this.contents)), l_node.contents, 1.0)
+      l_dataNode := jm_importNode_2__hOZ__xNode_boolean(jm_getDoc_0(jm_getTransformDocumentInterface_0(this.contents)), l_node.contents, 1.0)
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
       if (l_dataNode.contents != 0.0) {
-        ignore(jm_appendChild_1__hO(jm_getBaseNode_0(jm_getTransformDocumentInterface_0(this.contents)), l_dataNode.contents))
+        ignore(jm_appendChild_1__hO__xNode(jm_getBaseNode_0(jm_getTransformDocumentInterface_0(this.contents)), l_dataNode.contents))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }

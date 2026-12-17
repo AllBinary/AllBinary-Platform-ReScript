@@ -93,7 +93,7 @@ and c_AbstractInputAutomationFactory__init_2 = (jp_this, jp_p_name, jp_p_jPanel)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_AbstractInputAutomationFactory__uset_helpSet(this.contents, jm_getHelpSet_1__hO(c_JavaHelpUtil__s_getInstance_0(), l_url.contents)))
+    ignore(c_AbstractInputAutomationFactory__uset_helpSet(this.contents, jm_getHelpSet_1__hO__xURL(c_JavaHelpUtil__s_getInstance_0(), l_url.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

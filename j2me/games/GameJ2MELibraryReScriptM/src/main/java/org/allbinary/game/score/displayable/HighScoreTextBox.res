@@ -133,7 +133,7 @@ and c_HighScoreTextBox__new_9 = (jp_p_highScoresFactoryInterface, jp_p_highScore
   | JReturn(jrv) => jrv
   }
 }
-and c_HighScoreTextBox__m_initCommands_1__pO = (jp_this, jp_p_cmdListener) => {
+and c_HighScoreTextBox__m_initCommands_1__pO__xCommandListener = (jp_this, jp_p_cmdListener) => {
   let this = ref(jp_this)
   let p_cmdListener = ref(jp_p_cmdListener)
   let l_cmdListener = ref(0.0)
@@ -151,7 +151,7 @@ and c_HighScoreTextBox__m_initCommands_1__pO = (jp_this, jp_p_cmdListener) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setCommandListener_1__hO(this.contents, l_cmdListener.contents))
+    ignore(jm_setCommandListener_1__hO__xCommandListener(this.contents, l_cmdListener.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -246,17 +246,17 @@ and c_HighScoreTextBox__m_update_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_HighScoreTextBox__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_HighScoreTextBox__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
   try {
     l_graphics := p_graphics.contents
-    ignore(c_CustomTextBox__m_paint_1__hO(this.contents, l_graphics.contents))
+    ignore(c_CustomTextBox__m_paint_1__hO__xGraphics(this.contents, l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_paint_1__hO(c_HighScoreTextBox__uget_paintable(this.contents), l_graphics.contents))
+    ignore(jm_paint_1__hO__xGraphics(c_HighScoreTextBox__uget_paintable(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

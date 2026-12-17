@@ -102,7 +102,7 @@ and c_AllBinaryTiledLayer__new_5 = (jp_p_dataId, jp_p_width, jp_p_height, jp_p_c
   | JReturn(jrv) => jrv
   }
 }
-and c_AllBinaryTiledLayer__m_setCells_1__pA = (jp_this, jp_p_mapTwoDArray) => {
+and c_AllBinaryTiledLayer__m_setCells_1__pA__xintAA = (jp_this, jp_p_mapTwoDArray) => {
   let this = ref(jp_this)
   let p_mapTwoDArray = ref(jp_p_mapTwoDArray)
   let l_mapTwoDArray = ref(0.0)
@@ -210,7 +210,7 @@ and c_AllBinaryTiledLayer__m_setCells_1__pA = (jp_this, jp_p_mapTwoDArray) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AllBinaryTiledLayer__m_updateCells_3__pAII = (jp_this, jp_p_mapTwoDArray, jp_p_fromTileId, jp_p_toTileId) => {
+and c_AllBinaryTiledLayer__m_updateCells_3__pAII__xintAA_int_int = (jp_this, jp_p_mapTwoDArray, jp_p_fromTileId, jp_p_toTileId) => {
   let this = ref(jp_this)
   let p_mapTwoDArray = ref(jp_p_mapTwoDArray)
   let p_fromTileId = ref(jp_p_fromTileId)
@@ -293,14 +293,14 @@ and c_AllBinaryTiledLayer__m_getName_0 = (jp_this) => {
   let this = ref(jp_this)
     jr_classNameOf(this.contents)
 }
-and c_AllBinaryTiledLayer__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_AllBinaryTiledLayer__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
     l_graphics := p_graphics.contents
     0.0
 }
-and c_AllBinaryTiledLayer__m_paintThreed_1__pO = (jp_this, jp_p_graphics) => {
+and c_AllBinaryTiledLayer__m_paintThreed_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)

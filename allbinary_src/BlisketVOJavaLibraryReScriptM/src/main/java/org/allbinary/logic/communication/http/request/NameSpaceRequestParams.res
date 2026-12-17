@@ -145,7 +145,7 @@ and c_NameSpaceRequestParams__new_b_1 = (jp_p_pageContext) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_NameSpaceRequestParams__m_createPackageNode_3__pOSO = (jp_this, jp_p_document, jp_p_packageName, jp_p_packagePropertiesHashMap) => {
+and c_NameSpaceRequestParams__m_createPackageNode_3__pOSO__xDocument_String_HashMap = (jp_this, jp_p_document, jp_p_packageName, jp_p_packagePropertiesHashMap) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let p_packageName = ref(jp_p_packageName)
@@ -158,7 +158,7 @@ and c_NameSpaceRequestParams__m_createPackageNode_3__pOSO = (jp_this, jp_p_docum
   let l_propertyKeySetArray = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N71676 = ref(0.0)
+  let jfirst_N72974 = ref(0.0)
   let l_propertyName = ref(0.0)
   let l_propertyValue = ref(0.0)
   let l_propertyNode = ref(0.0)
@@ -180,11 +180,11 @@ and c_NameSpaceRequestParams__m_createPackageNode_3__pOSO = (jp_this, jp_p_docum
     }
     l_size := jr_alen(l_propertyKeySetArray.contents)
     l_index := 0.0
-    jfirst_N71676 := 1.0
-    if !((jfirst_N71676.contents != 0.0)) {
+    jfirst_N72974 := 1.0
+    if !((jfirst_N72974.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N71676 := 0.0
+    jfirst_N72974 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_propertyName := jr_aget(l_propertyKeySetArray.contents, l_index.contents)
@@ -195,18 +195,18 @@ and c_NameSpaceRequestParams__m_createPackageNode_3__pOSO = (jp_this, jp_p_docum
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_propertyNode := c_ModDomHelper__s_createTextNode_3__hOSS(l_document.contents, l_propertyName.contents, l_propertyValue.contents)
+          l_propertyNode := c_ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String(l_document.contents, l_propertyName.contents, l_propertyValue.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_appendChild_1__hO(l_node.contents, l_propertyNode.contents))
+          ignore(jm_appendChild_1__hO__xNode(l_node.contents, l_propertyNode.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N71676.contents != 0.0)) {
+        if !((jfirst_N72974.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N71676 := 0.0
+        jfirst_N72974 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -219,7 +219,7 @@ and c_NameSpaceRequestParams__m_createPackageNode_3__pOSO = (jp_this, jp_p_docum
   | JReturn(jrv) => jrv
   }
 }
-and c_NameSpaceRequestParams__m_createPackageMultiNode_4__pOOSO = (jp_this, jp_p_document, jp_p_nameSpaceRequestParam, jp_p_packageName, jp_p_packagePropertiesHashMap) => {
+and c_NameSpaceRequestParams__m_createPackageMultiNode_4__pOOSO__xDocument_NameSpaceRequestParam_String_HashMap = (jp_this, jp_p_document, jp_p_nameSpaceRequestParam, jp_p_packageName, jp_p_packagePropertiesHashMap) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let p_nameSpaceRequestParam = ref(jp_p_nameSpaceRequestParam)
@@ -270,15 +270,15 @@ and c_NameSpaceRequestParams__m_createPackageMultiNode_4__pOOSO = (jp_this, jp_p
         throw(JReturn(0.0))
       }
     }
-    l_nextNode := c_ModDomHelper__s_createNameValueNodes_3__hOSS(l_document.contents, l_multiElementPackage.contents, l_selectedValue.contents)
+    l_nextNode := c_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document.contents, l_multiElementPackage.contents, l_selectedValue.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_indexNode := c_ModDomHelper__s_createTextNode_3__hOSS(l_document.contents, c_DomData__sget_INDEX(), l_indexValue.contents)
+    l_indexNode := c_ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String(l_document.contents, c_DomData__sget_INDEX(), l_indexValue.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hO(l_nextNode.contents, l_indexNode.contents))
+    ignore(jm_appendChild_1__hO__xNode(l_nextNode.contents, l_indexNode.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -287,7 +287,7 @@ and c_NameSpaceRequestParams__m_createPackageMultiNode_4__pOOSO = (jp_this, jp_p
   | JReturn(jrv) => jrv
   }
 }
-and c_NameSpaceRequestParams__m_getRootNode_3__pSOO = (jp_this, jp_p_rootElementPackage, jp_p_packagePropertiesHashMap, jp_p_document) => {
+and c_NameSpaceRequestParams__m_getRootNode_3__pSOO__xString_HashMap_Document = (jp_this, jp_p_rootElementPackage, jp_p_packagePropertiesHashMap, jp_p_document) => {
   let this = ref(jp_this)
   let p_rootElementPackage = ref(jp_p_rootElementPackage)
   let p_packagePropertiesHashMap = ref(jp_p_packagePropertiesHashMap)
@@ -312,16 +312,16 @@ and c_NameSpaceRequestParams__m_getRootNode_3__pSOO = (jp_this, jp_p_rootElement
           throw(JReturn(0.0))
         }
       }
-      l_node := jm_createPackageNode_3__hOSO(this.contents, l_document.contents, l_rootElementPackage.contents, l_packagePropertiesHashMap.contents)
+      l_node := jm_createPackageNode_3__hOSO__xDocument_String_HashMap(this.contents, l_document.contents, l_rootElementPackage.contents, l_packagePropertiesHashMap.contents)
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_appendChild_1__hO(l_document.contents, l_node.contents))
+      ignore(jm_appendChild_1__hO__xNode(l_document.contents, l_node.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
       if (jm_contains_1__hU(c_LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(c_LogConfigTypeFactory__s_getInstance_0())) != 0.0) {
-        ignore(jm_putF_3__hSOS(c_NameSpaceRequestParams__uget_logUtil(this.contents), jr_concat(jr_str(jr_lit("jls_74ff284d55bf3261")), c_XmlDocumentHelper__s_toString_1__hO(l_document.contents)), this.contents, jr_str(jr_lit("jls_3f2179c0e62520a4"))))
+        ignore(jm_putF_3__hSOS(c_NameSpaceRequestParams__uget_logUtil(this.contents), jr_concat(jr_str(jr_lit("jls_74ff284d55bf3261")), c_XmlDocumentHelper__s_toString_1__hO__xDocument(l_document.contents)), this.contents, jr_str(jr_lit("jls_3f2179c0e62520a4"))))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
@@ -340,7 +340,7 @@ and c_NameSpaceRequestParams__m_getRootNode_3__pSOO = (jp_this, jp_p_rootElement
   | JReturn(jrv) => jrv
   }
 }
-and c_NameSpaceRequestParams__m_addNewProperties_3__pOOO = (jp_this, jp_p_document, jp_p_node, jp_p_nextPackagePropertiesHashMap) => {
+and c_NameSpaceRequestParams__m_addNewProperties_3__pOOO__xDocument_Node_HashMap = (jp_this, jp_p_document, jp_p_node, jp_p_nextPackagePropertiesHashMap) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let p_node = ref(jp_p_node)
@@ -352,7 +352,7 @@ and c_NameSpaceRequestParams__m_addNewProperties_3__pOOO = (jp_this, jp_p_docume
   let l_propertyNameSetArray = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N73997 = ref(0.0)
+  let jfirst_N75295 = ref(0.0)
   let l_nextPropertyName = ref(0.0)
   let l_propertyValue = ref(0.0)
   let l_valueNode = ref(0.0)
@@ -378,18 +378,18 @@ and c_NameSpaceRequestParams__m_addNewProperties_3__pOOO = (jp_this, jp_p_docume
     }
     l_size := jr_alen(l_propertyNameSetArray.contents)
     l_index := 0.0
-    jfirst_N73997 := 1.0
-    if !((jfirst_N73997.contents != 0.0)) {
+    jfirst_N75295 := 1.0
+    if !((jfirst_N75295.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N73997 := 0.0
+    jfirst_N75295 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_nextPropertyName := jr_aget(l_propertyNameSetArray.contents, l_index.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_propertyValue := jm_getNonNull_1__hO(c_StringUtil__s_getInstance_0(), jm_get_1__hS(l_nextPackagePropertiesHashMap.contents, l_nextPropertyName.contents))
+          l_propertyValue := jm_getNonNull_1__hO__xString(c_StringUtil__s_getInstance_0(), jm_get_1__hS(l_nextPackagePropertiesHashMap.contents, l_nextPropertyName.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -398,7 +398,7 @@ and c_NameSpaceRequestParams__m_addNewProperties_3__pOOO = (jp_this, jp_p_docume
             throw(JBreak)
           }
           if (l_valueNode.contents != 0.0) {
-            l_existingElementNodeTextNodeValue := c_DomNodeHelper__s_getTextNodeValue_1__hO(l_valueNode.contents)
+            l_existingElementNodeTextNodeValue := c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_valueNode.contents)
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -427,19 +427,19 @@ and c_NameSpaceRequestParams__m_addNewProperties_3__pOOO = (jp_this, jp_p_docume
                 throw(JBreak)
               }
             }
-            l_newPropertyNode := c_ModDomHelper__s_createTextNode_3__hOSS(l_document.contents, l_nextPropertyName.contents, l_propertyValue.contents)
+            l_newPropertyNode := c_ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String(l_document.contents, l_nextPropertyName.contents, l_propertyValue.contents)
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_appendChild_1__hO(l_node.contents, l_newPropertyNode.contents))
+            ignore(jm_appendChild_1__hO__xNode(l_node.contents, l_newPropertyNode.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
           }
-        if !((jfirst_N73997.contents != 0.0)) {
+        if !((jfirst_N75295.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N73997 := 0.0
+        jfirst_N75295 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -452,7 +452,7 @@ and c_NameSpaceRequestParams__m_addNewProperties_3__pOOO = (jp_this, jp_p_docume
   | JReturn(jrv) => jrv
   }
 }
-and c_NameSpaceRequestParams__m_isElementValueTextNodeEqual_2__pOO = (jp_this, jp_p_nextPackagePropertiesHashMap, jp_p_node) => {
+and c_NameSpaceRequestParams__m_isElementValueTextNodeEqual_2__pOO__xHashMap_Node = (jp_this, jp_p_nextPackagePropertiesHashMap, jp_p_node) => {
   let this = ref(jp_this)
   let p_nextPackagePropertiesHashMap = ref(jp_p_nextPackagePropertiesHashMap)
   let p_node = ref(jp_p_node)
@@ -479,7 +479,7 @@ and c_NameSpaceRequestParams__m_isElementValueTextNodeEqual_2__pOO = (jp_this, j
       throw(JReturn(0.0))
     }
     if (l_valueNode.contents != 0.0) {
-      l_existingElementNodeTextNodeValue := c_DomNodeHelper__s_getTextNodeValue_1__hO(l_valueNode.contents)
+      l_existingElementNodeTextNodeValue := c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_valueNode.contents)
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -501,7 +501,7 @@ and c_NameSpaceRequestParams__m_isElementValueTextNodeEqual_2__pOO = (jp_this, j
   | JReturn(jrv) => jrv
   }
 }
-and c_NameSpaceRequestParams__m_isElementValueTextNodeUnique_2__pOO = (jp_this, jp_p_nextPackagePropertiesHashMap, jp_p_elementNodeVector) => {
+and c_NameSpaceRequestParams__m_isElementValueTextNodeUnique_2__pOO__xHashMap_BasicArrayList = (jp_this, jp_p_nextPackagePropertiesHashMap, jp_p_elementNodeVector) => {
   let this = ref(jp_this)
   let p_nextPackagePropertiesHashMap = ref(jp_p_nextPackagePropertiesHashMap)
   let p_elementNodeVector = ref(jp_p_elementNodeVector)
@@ -509,7 +509,7 @@ and c_NameSpaceRequestParams__m_isElementValueTextNodeUnique_2__pOO = (jp_this, 
   let l_elementNodeVector = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N75924 = ref(0.0)
+  let jfirst_N77222 = ref(0.0)
   let l_existingElementNode = ref(0.0)
   try {
     l_nextPackagePropertiesHashMap := p_nextPackagePropertiesHashMap.contents
@@ -525,24 +525,24 @@ and c_NameSpaceRequestParams__m_isElementValueTextNodeUnique_2__pOO = (jp_this, 
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N75924 := 1.0
-    if !((jfirst_N75924.contents != 0.0)) {
+    jfirst_N77222 := 1.0
+    if !((jfirst_N77222.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N75924 := 0.0
+    jfirst_N77222 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_existingElementNode := jm_get_1__hI(l_elementNodeVector.contents, l_index.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          if (jm_isElementValueTextNodeEqual_2__hOO(this.contents, l_nextPackagePropertiesHashMap.contents, l_existingElementNode.contents) != 0.0) {
+          if (jm_isElementValueTextNodeEqual_2__hOO__xHashMap_Node(this.contents, l_nextPackagePropertiesHashMap.contents, l_existingElementNode.contents) != 0.0) {
             throw(JReturn(l_index.contents))
           }
-        if !((jfirst_N75924.contents != 0.0)) {
+        if !((jfirst_N77222.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N75924 := 0.0
+        jfirst_N77222 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -555,7 +555,7 @@ and c_NameSpaceRequestParams__m_isElementValueTextNodeUnique_2__pOO = (jp_this, 
   | JReturn(jrv) => jrv
   }
 }
-and c_NameSpaceRequestParams__m_addChildren_3__pOOO = (jp_this, jp_p_document, jp_p_rootNode, jp_p_nameSpaceRequestParam) => {
+and c_NameSpaceRequestParams__m_addChildren_3__pOOO__xDocument_Node_NameSpaceRequestParam = (jp_this, jp_p_document, jp_p_rootNode, jp_p_nameSpaceRequestParam) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let p_rootNode = ref(jp_p_rootNode)
@@ -567,7 +567,7 @@ and c_NameSpaceRequestParams__m_addChildren_3__pOOO = (jp_this, jp_p_document, j
   let l_packageVector = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N76343 = ref(0.0)
+  let jfirst_N77641 = ref(0.0)
   let l_nextPackageName = ref(0.0)
   let l_nextPackagePropertiesHashMap = ref(0.0)
   let l_elementNodeVector = ref(0.0)
@@ -588,11 +588,11 @@ and c_NameSpaceRequestParams__m_addChildren_3__pOOO = (jp_this, jp_p_document, j
       throw(JReturn(0.0))
     }
     l_index := 1.0
-    jfirst_N76343 := 1.0
-    if !((jfirst_N76343.contents != 0.0)) {
+    jfirst_N77641 := 1.0
+    if !((jfirst_N77641.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N76343 := 0.0
+    jfirst_N77641 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_nextPackageName := jm_get_1__hI(l_packageVector.contents, l_index.contents)
@@ -619,16 +619,16 @@ and c_NameSpaceRequestParams__m_addChildren_3__pOOO = (jp_this, jp_p_document, j
               throw(JBreak)
             }
           }
-          l_isElementValueTextNodeUniqueIndex := jm_isElementValueTextNodeUnique_2__hOO(this.contents, l_nextPackagePropertiesHashMap.contents, l_elementNodeVector.contents)
+          l_isElementValueTextNodeUniqueIndex := jm_isElementValueTextNodeUnique_2__hOO__xHashMap_BasicArrayList(this.contents, l_nextPackagePropertiesHashMap.contents, l_elementNodeVector.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
           if (((jm_size_0(l_elementNodeVector.contents) == 0.0) || (l_isElementValueTextNodeUniqueIndex.contents == ((0.0 -. 1.0)))) && (jnot(jm_endsWith_1__hS(l_nextPackageName.contents, jgetf_BRACKET_CLOSE(c_CommonSeps__s_getInstance_0()))) != 0.0)) {
-            l_nextNode := jm_createPackageNode_3__hOSO(this.contents, l_document.contents, l_nextPackageName.contents, l_nextPackagePropertiesHashMap.contents)
+            l_nextNode := jm_createPackageNode_3__hOSO__xDocument_String_HashMap(this.contents, l_document.contents, l_nextPackageName.contents, l_nextPackagePropertiesHashMap.contents)
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_appendChild_1__hO(l_node.contents, l_nextNode.contents))
+            ignore(jm_appendChild_1__hO__xNode(l_node.contents, l_nextNode.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -638,7 +638,7 @@ and c_NameSpaceRequestParams__m_addChildren_3__pOOO = (jp_this, jp_p_document, j
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
-              ignore(jm_putF_3__hSOS(c_NameSpaceRequestParams__uget_logUtil(this.contents), jr_concat(jr_str(jr_lit("jls_74ff284d55bf3261")), c_XmlDocumentHelper__s_toString_1__hO(l_document.contents)), this.contents, jr_str(jr_lit("jls_c5048b1ad8a38642"))))
+              ignore(jm_putF_3__hSOS(c_NameSpaceRequestParams__uget_logUtil(this.contents), jr_concat(jr_str(jr_lit("jls_74ff284d55bf3261")), c_XmlDocumentHelper__s_toString_1__hO__xDocument(l_document.contents)), this.contents, jr_str(jr_lit("jls_c5048b1ad8a38642"))))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
@@ -650,17 +650,17 @@ and c_NameSpaceRequestParams__m_addChildren_3__pOOO = (jp_this, jp_p_document, j
                 throw(JBreak)
               }
             }
-            l_nextNode := jm_createPackageMultiNode_4__hOOSO(this.contents, l_document.contents, l_nameSpaceRequestParam.contents, l_nextPackageName.contents, l_nextPackagePropertiesHashMap.contents)
+            l_nextNode := jm_createPackageMultiNode_4__hOOSO__xDocument_NameSpaceRequestParam_String_HashMap(this.contents, l_document.contents, l_nameSpaceRequestParam.contents, l_nextPackageName.contents, l_nextPackagePropertiesHashMap.contents)
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_appendChild_1__hO(l_node.contents, l_nextNode.contents))
+            ignore(jm_appendChild_1__hO__xNode(l_node.contents, l_nextNode.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
             l_node := l_nextNode.contents
             if (jm_contains_1__hU(c_LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(c_LogConfigTypeFactory__s_getInstance_0())) != 0.0) {
-              ignore(jm_putF_3__hSOS(c_NameSpaceRequestParams__uget_logUtil(this.contents), jr_concat(jr_str(jr_lit("jls_e74f578d09279595")), c_XmlDocumentHelper__s_toString_1__hO(l_document.contents)), this.contents, jr_str(jr_lit("jls_c5048b1ad8a38642"))))
+              ignore(jm_putF_3__hSOS(c_NameSpaceRequestParams__uget_logUtil(this.contents), jr_concat(jr_str(jr_lit("jls_e74f578d09279595")), c_XmlDocumentHelper__s_toString_1__hO__xDocument(l_document.contents)), this.contents, jr_str(jr_lit("jls_c5048b1ad8a38642"))))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
@@ -676,7 +676,7 @@ and c_NameSpaceRequestParams__m_addChildren_3__pOOO = (jp_this, jp_p_document, j
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            l_node := jm_addNewProperties_3__hOOO(this.contents, l_document.contents, l_nodeNameDuplicateNode.contents, l_nextPackagePropertiesHashMap.contents)
+            l_node := jm_addNewProperties_3__hOOO__xDocument_Node_HashMap(this.contents, l_document.contents, l_nodeNameDuplicateNode.contents, l_nextPackagePropertiesHashMap.contents)
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -687,10 +687,10 @@ and c_NameSpaceRequestParams__m_addChildren_3__pOOO = (jp_this, jp_p_document, j
               }
             }
           }
-        if !((jfirst_N76343.contents != 0.0)) {
+        if !((jfirst_N77641.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N76343 := 0.0
+        jfirst_N77641 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -703,7 +703,7 @@ and c_NameSpaceRequestParams__m_addChildren_3__pOOO = (jp_this, jp_p_document, j
   | JReturn(jrv) => jrv
   }
 }
-and c_NameSpaceRequestParams__m_addNameSpace_3__pSSO = (jp_this, jp_p_key, jp_p_value, jp_p_document) => {
+and c_NameSpaceRequestParams__m_addNameSpace_3__pSSO__xString_String_Document = (jp_this, jp_p_key, jp_p_value, jp_p_document) => {
   let this = ref(jp_this)
   let p_key = ref(jp_p_key)
   let p_value = ref(jp_p_value)
@@ -715,7 +715,7 @@ and c_NameSpaceRequestParams__m_addNameSpace_3__pSSO = (jp_this, jp_p_key, jp_p_
   let l_packageVector = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N78624 = ref(0.0)
+  let jfirst_N79922 = ref(0.0)
   let l_packageName = ref(0.0)
   let l_packagePropertiesHashMap = ref(0.0)
   let l_rootNode = ref(0.0)
@@ -742,11 +742,11 @@ and c_NameSpaceRequestParams__m_addNameSpace_3__pSSO = (jp_this, jp_p_key, jp_p_
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N78624 := 1.0
-    if !((jfirst_N78624.contents != 0.0)) {
+    jfirst_N79922 := 1.0
+    if !((jfirst_N79922.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N78624 := 0.0
+    jfirst_N79922 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_packageName := jm_get_1__hI(l_packageVector.contents, l_index.contents)
@@ -757,17 +757,17 @@ and c_NameSpaceRequestParams__m_addNameSpace_3__pSSO = (jp_this, jp_p_key, jp_p_
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_rootNode := jm_getRootNode_3__hSOO(this.contents, l_packageName.contents, l_packagePropertiesHashMap.contents, l_document.contents)
+          l_rootNode := jm_getRootNode_3__hSOO__xString_HashMap_Document(this.contents, l_packageName.contents, l_packagePropertiesHashMap.contents, l_document.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
           if (l_index.contents < ji((l_size.contents -. 1.0))) {
-            throw(JReturn(jm_addChildren_3__hOOO(this.contents, l_document.contents, l_rootNode.contents, l_nameSpaceRequestParam.contents)))
+            throw(JReturn(jm_addChildren_3__hOOO__xDocument_Node_NameSpaceRequestParam(this.contents, l_document.contents, l_rootNode.contents, l_nameSpaceRequestParam.contents)))
           }
-        if !((jfirst_N78624.contents != 0.0)) {
+        if !((jfirst_N79922.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N78624 := 0.0
+        jfirst_N79922 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -788,7 +788,7 @@ and c_NameSpaceRequestParams__m_toHashMap_0 = (jp_this) => {
   let l_keyArray = ref(0.0)
   let l_keySize = ref(0.0)
   let l_i = ref(0.0)
-  let jfirst_N79483 = ref(0.0)
+  let jfirst_N80781 = ref(0.0)
   let l_key = ref(0.0)
   let l_anyType = ref(0.0)
   let l_className = ref(0.0)
@@ -819,11 +819,11 @@ and c_NameSpaceRequestParams__m_toHashMap_0 = (jp_this) => {
       }
     }
     l_i := 0.0
-    jfirst_N79483 := 1.0
-    if !((jfirst_N79483.contents != 0.0)) {
+    jfirst_N80781 := 1.0
+    if !((jfirst_N80781.contents != 0.0)) {
       l_i := ji((l_i.contents +. 1.0))
     }
-    jfirst_N79483 := 0.0
+    jfirst_N80781 := 0.0
     try {
       while !(!((l_i.contents < l_keySize.contents))) {
           l_key := jr_aget(l_keyArray.contents, l_i.contents)
@@ -856,17 +856,17 @@ and c_NameSpaceRequestParams__m_toHashMap_0 = (jp_this) => {
                   throw(JBreak)
                 }
               }
-              ignore(jm_put_2__hOO(l_hashMap.contents, jr_newString1(l_key.contents), jr_newString1(l_value.contents)))
+              ignore(jm_put_2__hOO__xString_String(l_hashMap.contents, jr_newString1(l_key.contents), jr_newString1(l_value.contents)))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
             } else {
-              l_document := jm_addNameSpace_3__hOOO(this.contents, jr_newString1(l_key.contents), jr_newString1(l_value.contents), l_document.contents)
+              l_document := jm_addNameSpace_3__hOOO__xString_String_Document(this.contents, jr_newString1(l_key.contents), jr_newString1(l_value.contents), l_document.contents)
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
             }
-          } else if (jisa(jclass(jm_get_1__hS(jm_getMap_0(this.contents), l_key.contents)), jcid_) != 0.0) {
+          } else if (jisa(jclass(jm_get_1__hS(jm_getMap_0(this.contents), l_key.contents)), jcid_JArray) != 0.0) {
             l_values := jm_get_1__hS(jm_getMap_0(this.contents), l_key.contents)
             if (jexc.contents != 0.0) {
               throw(JBreak)
@@ -878,21 +878,21 @@ and c_NameSpaceRequestParams__m_toHashMap_0 = (jp_this) => {
                   throw(JBreak)
                 }
               }
-              ignore(jm_put_2__hOO(l_hashMap.contents, jr_newString1(l_key.contents), jr_newString1(jr_aget(l_values.contents, 0.0))))
+              ignore(jm_put_2__hOO__xString_String(l_hashMap.contents, jr_newString1(l_key.contents), jr_newString1(jr_aget(l_values.contents, 0.0))))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
             } else {
-              l_document := jm_addNameSpace_3__hOOO(this.contents, jr_newString1(l_key.contents), jr_newString1(jr_aget(l_values.contents, 0.0)), l_document.contents)
+              l_document := jm_addNameSpace_3__hOOO__xString_String_Document(this.contents, jr_newString1(l_key.contents), jr_newString1(jr_aget(l_values.contents, 0.0)), l_document.contents)
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
             }
           }
-        if !((jfirst_N79483.contents != 0.0)) {
+        if !((jfirst_N80781.contents != 0.0)) {
           l_i := ji((l_i.contents +. 1.0))
         }
-        jfirst_N79483 := 0.0
+        jfirst_N80781 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -901,12 +901,12 @@ and c_NameSpaceRequestParams__m_toHashMap_0 = (jp_this) => {
       throw(JReturn(0.0))
     }
     if (jm_contains_1__hU(c_LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(c_LogConfigTypeFactory__s_getInstance_0())) != 0.0) {
-      ignore(jm_putF_3__hSOS(c_NameSpaceRequestParams__uget_logUtil(this.contents), jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit("jls_0fe10fd2f11dc5f2")), jm_toString_0(jm_getMap_0(this.contents))), jr_str(jr_lit("jls_15ddd1148a5ab7fd"))), jm_toString_0(l_hashMap.contents)), jr_str(jr_lit("jls_f2f4a53c40a1939e"))), c_XmlDocumentHelper__s_toString_1__hO(l_document.contents)), this.contents, jr_str(jr_lit("jls_d33dc81abebc5a3e"))))
+      ignore(jm_putF_3__hSOS(c_NameSpaceRequestParams__uget_logUtil(this.contents), jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit("jls_0fe10fd2f11dc5f2")), jm_toString_0(jm_getMap_0(this.contents))), jr_str(jr_lit("jls_15ddd1148a5ab7fd"))), jm_toString_0(l_hashMap.contents)), jr_str(jr_lit("jls_f2f4a53c40a1939e"))), c_XmlDocumentHelper__s_toString_1__hO__xDocument(l_document.contents)), this.contents, jr_str(jr_lit("jls_d33dc81abebc5a3e"))))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
     }
-    ignore(jm_put_2__hSO(l_hashMap.contents, c_NameSpaceRequestParamData__sget_DOCUMENT(), l_document.contents))
+    ignore(jm_put_2__hSO__xString_Document(l_hashMap.contents, c_NameSpaceRequestParamData__sget_DOCUMENT(), l_document.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

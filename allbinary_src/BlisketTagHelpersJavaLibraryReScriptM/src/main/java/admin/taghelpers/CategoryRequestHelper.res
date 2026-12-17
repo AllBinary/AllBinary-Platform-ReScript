@@ -183,12 +183,12 @@ and c_CategoryRequestHelper__m_getXmlData_0 = (jp_this) => {
               throw(JBreak)
             }
             if (jm_contains_1__hU(c_LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(c_LogConfigTypeFactory__s_getInstance_0())) != 0.0) {
-              ignore(jm_putF_3__hSOS(c_CategoryRequestHelper__uget_logUtil(this.contents), c_XmlDocumentHelper__s_toString_1__hO(l_document.contents), this.contents, jr_str(jr_lit("jls_30267f62f600045c"))))
+              ignore(jm_putF_3__hSOS(c_CategoryRequestHelper__uget_logUtil(this.contents), c_XmlDocumentHelper__s_toString_1__hO__xDocument(l_document.contents), this.contents, jr_str(jr_lit("jls_30267f62f600045c"))))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
             }
-            ignore(jm_setCategoryLoader_1__hO(this.contents, l_requestNode.contents))
+            ignore(jm_setCategoryLoader_1__hO__xNode(this.contents, l_requestNode.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -200,7 +200,7 @@ and c_CategoryRequestHelper__m_getXmlData_0 = (jp_this) => {
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(c_CategoryRequestHelper__uset_categoryInterface(this.contents, jm_getRootInstanceFromNode_1__hO(c_StoreCategoryFactory__new_1(c_CategoryRequestHelper__uget_transformInfoInterface(this.contents)), l_categoryNode.contents)))
+            ignore(c_CategoryRequestHelper__uset_categoryInterface(this.contents, jm_getRootInstanceFromNode_1__hO__xNode(c_StoreCategoryFactory__new_1(c_CategoryRequestHelper__uget_transformInfoInterface(this.contents)), l_categoryNode.contents)))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -229,7 +229,7 @@ and c_CategoryRequestHelper__m_getXmlData_0 = (jp_this) => {
                   throw(JBreak)
                 }
               }
-              ignore(c_CategoryRequestHelper__uset_childCategoryInterface(this.contents, jm_getInstance_1__hO(c_StoreCategoryFactory__new_1(c_CategoryRequestHelper__uget_transformInfoInterface(this.contents)), l_childCategoryNode.contents)))
+              ignore(c_CategoryRequestHelper__uset_childCategoryInterface(this.contents, jm_getInstance_1__hO__xNode(c_StoreCategoryFactory__new_1(c_CategoryRequestHelper__uget_transformInfoInterface(this.contents)), l_childCategoryNode.contents)))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
@@ -271,7 +271,7 @@ and c_CategoryRequestHelper__m_getXmlData_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CategoryRequestHelper__m_setCategoryLoader_1__pO = (jp_this, jp_p_requestNode) => {
+and c_CategoryRequestHelper__m_setCategoryLoader_1__pO__xNode = (jp_this, jp_p_requestNode) => {
   let this = ref(jp_this)
   let p_requestNode = ref(jp_p_requestNode)
   let l_requestNode = ref(0.0)
@@ -286,7 +286,7 @@ and c_CategoryRequestHelper__m_setCategoryLoader_1__pO = (jp_this, jp_p_requestN
       throw(JReturn(0.0))
     }
     if (l_storeNameNode.contents != 0.0) {
-      l_storeName := c_DomNodeHelper__s_getTextNodeValue_1__hO(l_storeNameNode.contents)
+      l_storeName := c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_storeNameNode.contents)
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -309,7 +309,7 @@ and c_CategoryRequestHelper__m_setCategoryLoader_1__pO = (jp_this, jp_p_requestN
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
-        ignore(c_CategoryRequestHelper__uset_categoryLoaderInterface(this.contents, c_CategoryLoaderFactory__s_getInstance_1__hO(l_storeCategoryFactory.contents)))
+        ignore(c_CategoryRequestHelper__uset_categoryLoaderInterface(this.contents, c_CategoryLoaderFactory__s_getInstance_1__hO__xStoreCategoryFactory(l_storeCategoryFactory.contents)))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
@@ -463,7 +463,7 @@ and c_CategoryRequestHelper__m_viewCategory_0 = (jp_this) => {
     l_document := jm_toXmlDoc_0(c_CategoryComponent__new_1(c_CategoryRequestHelper__uget_childCategoryInterface(this.contents)))
     try {
       while !((jexc.contents != 0.0)) {
-          l_xmlString := c_XmlDocumentHelper__s_toString_1__hO(l_document.contents)
+          l_xmlString := c_XmlDocumentHelper__s_toString_1__hO__xDocument(l_document.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

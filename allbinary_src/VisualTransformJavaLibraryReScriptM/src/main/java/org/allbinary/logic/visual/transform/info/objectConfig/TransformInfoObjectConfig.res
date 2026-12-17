@@ -135,7 +135,7 @@ and c_TransformInfoObjectConfig__init_2 = (jp_this, jp_p_transformInfoInterface,
       throw(JReturn(0.0))
     }
     if (l_node.contents != 0.0) {
-      ignore(jm_setOutputTypeName_1__hS(this.contents, c_DomNodeHelper__s_getTextNodeValue_1__hO(l_node.contents)))
+      ignore(jm_setOutputTypeName_1__hS(this.contents, c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_node.contents)))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -231,7 +231,7 @@ and c_TransformInfoObjectConfig__init_3 = (jp_this, jp_p_transformInfoInterface,
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hO(l_objectConfigNode.contents, l_configNameAttr.contents))
+    ignore(jm_appendChild_1__hO__xAttr(l_objectConfigNode.contents, l_configNameAttr.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -302,7 +302,7 @@ and c_TransformInfoObjectConfig__m_createDocument_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hO(c_TransformInfoObjectConfig__uget_document(this.contents), l_objectConfigNode.contents))
+    ignore(jm_appendChild_1__hO__xNode(c_TransformInfoObjectConfig__uget_document(this.contents), l_objectConfigNode.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -319,7 +319,7 @@ and c_TransformInfoObjectConfig__m_toXmlDoc_0 = (jp_this) => {
   let this = ref(jp_this)
     c_TransformInfoObjectConfig__uget_document(this.contents)
 }
-and c_TransformInfoObjectConfig__m_setDocument_1__pO = (jp_this, jp_p_document) => {
+and c_TransformInfoObjectConfig__m_setDocument_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -327,7 +327,7 @@ and c_TransformInfoObjectConfig__m_setDocument_1__pO = (jp_this, jp_p_document) 
     ignore(c_TransformInfoObjectConfig__uset_document(this.contents, l_document.contents))
     0.0
 }
-and c_TransformInfoObjectConfig__m_containsView_1__pO = (jp_this, jp_p_transformInfoInterface) => {
+and c_TransformInfoObjectConfig__m_containsView_1__pO__xTransformInfoInterface = (jp_this, jp_p_transformInfoInterface) => {
   let this = ref(jp_this)
   let p_transformInfoInterface = ref(jp_p_transformInfoInterface)
   let l_transformInfoInterface = ref(0.0)
@@ -335,7 +335,7 @@ and c_TransformInfoObjectConfig__m_containsView_1__pO = (jp_this, jp_p_transform
   let l_viewNodeList = ref(0.0)
   let l_numberOfViews = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N73165 = ref(0.0)
+  let jfirst_N74293 = ref(0.0)
   let l_viewNode = ref(0.0)
   let l_viewAttributes = ref(0.0)
   let l_attrNode = ref(0.0)
@@ -354,11 +354,11 @@ and c_TransformInfoObjectConfig__m_containsView_1__pO = (jp_this, jp_p_transform
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N73165 := 1.0
-    if !((jfirst_N73165.contents != 0.0)) {
+    jfirst_N74293 := 1.0
+    if !((jfirst_N74293.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N73165 := 0.0
+    jfirst_N74293 := 0.0
     try {
       while !(!((l_index.contents < l_numberOfViews.contents))) {
           l_viewNode := jm_item_1__hI(l_viewNodeList.contents, l_index.contents)
@@ -376,10 +376,10 @@ and c_TransformInfoObjectConfig__m_containsView_1__pO = (jp_this, jp_p_transform
           if (jm_compareTo_1__hU(jm_getName_0(l_transformInfoInterface.contents), jm_getValue_0(l_attrNode.contents)) == 0.0) {
             throw(JReturn(1.0))
           }
-        if !((jfirst_N73165.contents != 0.0)) {
+        if !((jfirst_N74293.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N73165 := 0.0
+        jfirst_N74293 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -503,7 +503,7 @@ and c_TransformInfoObjectConfig__m_getTransformDomNodes_1__pS = (jp_this, jp_p_n
   let l_viewNodeVector = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N74757 = ref(0.0)
+  let jfirst_N75885 = ref(0.0)
   let l_viewNode = ref(0.0)
   try {
     l_nodeName := p_nodeName.contents
@@ -520,25 +520,25 @@ and c_TransformInfoObjectConfig__m_getTransformDomNodes_1__pS = (jp_this, jp_p_n
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N74757 := 1.0
-    if !((jfirst_N74757.contents != 0.0)) {
+    jfirst_N75885 := 1.0
+    if !((jfirst_N75885.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N74757 := 0.0
+    jfirst_N75885 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_viewNode := jm_get_1__hI(l_viewNodeVector.contents, l_index.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_add_1__hO(l_viewVector.contents, c_TransformInfoDomNode__new_1(l_viewNode.contents)))
+          ignore(jm_add_1__hO__xTransformInfoDomNode(l_viewVector.contents, c_TransformInfoDomNode__new_1(l_viewNode.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N74757.contents != 0.0)) {
+        if !((jfirst_N75885.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N74757 := 0.0
+        jfirst_N75885 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -559,7 +559,7 @@ and c_TransformInfoObjectConfig__m_getTransforms_1__pS = (jp_this, jp_p_nodeName
   let l_viewNodeVector = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N75154 = ref(0.0)
+  let jfirst_N76282 = ref(0.0)
   let l_viewNode = ref(0.0)
   try {
     l_nodeName := p_nodeName.contents
@@ -576,11 +576,11 @@ and c_TransformInfoObjectConfig__m_getTransforms_1__pS = (jp_this, jp_p_nodeName
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N75154 := 1.0
-    if !((jfirst_N75154.contents != 0.0)) {
+    jfirst_N76282 := 1.0
+    if !((jfirst_N76282.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N75154 := 0.0
+    jfirst_N76282 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_viewNode := jm_get_1__hI(l_viewNodeVector.contents, l_index.contents)
@@ -591,10 +591,10 @@ and c_TransformInfoObjectConfig__m_getTransforms_1__pS = (jp_this, jp_p_nodeName
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N75154.contents != 0.0)) {
+        if !((jfirst_N76282.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N75154 := 0.0
+        jfirst_N76282 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -617,7 +617,7 @@ and c_TransformInfoObjectConfig__m_getTransformsGroup_1__pS = (jp_this, jp_p_gro
   let l_componentsNode = ref(0.0)
   let l_length = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N76007 = ref(0.0)
+  let jfirst_N77135 = ref(0.0)
   let l_node = ref(0.0)
   let l_attributes = ref(0.0)
   let l_attrNode = ref(0.0)
@@ -625,7 +625,7 @@ and c_TransformInfoObjectConfig__m_getTransformsGroup_1__pS = (jp_this, jp_p_gro
   let l_viewNodeVector = ref(0.0)
   let l_numberOfViews = ref(0.0)
   let l_size = ref(0.0)
-  let jfirst_N76645 = ref(0.0)
+  let jfirst_N77773 = ref(0.0)
   let l_viewNode = ref(0.0)
   try {
     l_group := p_group.contents
@@ -657,11 +657,11 @@ and c_TransformInfoObjectConfig__m_getTransformsGroup_1__pS = (jp_this, jp_p_gro
         throw(JReturn(0.0))
       }
       l_index := 0.0
-      jfirst_N76007 := 1.0
-      if !((jfirst_N76007.contents != 0.0)) {
+      jfirst_N77135 := 1.0
+      if !((jfirst_N77135.contents != 0.0)) {
         l_index := ji((l_index.contents +. 1.0))
       }
-      jfirst_N76007 := 0.0
+      jfirst_N77135 := 0.0
       try {
         while !(!((l_index.contents < l_length.contents))) {
             l_node := jm_item_1__hI(l_componentsNodeList.contents, l_index.contents)
@@ -684,10 +684,10 @@ and c_TransformInfoObjectConfig__m_getTransformsGroup_1__pS = (jp_this, jp_p_gro
               l_componentsNode := l_node.contents
               throw(JBreak)
             }
-          if !((jfirst_N76007.contents != 0.0)) {
+          if !((jfirst_N77135.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N76007 := 0.0
+          jfirst_N77135 := 0.0
         }
       } catch {
       | JBreak => ()
@@ -714,25 +714,25 @@ and c_TransformInfoObjectConfig__m_getTransformsGroup_1__pS = (jp_this, jp_p_gro
         throw(JReturn(0.0))
       }
       l_index := 0.0
-      jfirst_N76645 := 1.0
-      if !((jfirst_N76645.contents != 0.0)) {
+      jfirst_N77773 := 1.0
+      if !((jfirst_N77773.contents != 0.0)) {
         l_index := ji((l_index.contents +. 1.0))
       }
-      jfirst_N76645 := 0.0
+      jfirst_N77773 := 0.0
       try {
         while !(!((l_index.contents < l_size.contents))) {
             l_viewNode := jm_get_1__hI(l_viewNodeVector.contents, l_index.contents)
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_add_1__hO(l_viewVector.contents, c_TransformInfoDomNode__new_1(l_viewNode.contents)))
+            ignore(jm_add_1__hO__xTransformInfoDomNode(l_viewVector.contents, c_TransformInfoDomNode__new_1(l_viewNode.contents)))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-          if !((jfirst_N76645.contents != 0.0)) {
+          if !((jfirst_N77773.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N76645 := 0.0
+          jfirst_N77773 := 0.0
         }
       } catch {
       | JBreak => ()
@@ -798,7 +798,7 @@ and c_TransformInfoObjectConfig__m_getInputOutputTypeName_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    c_DomNodeHelper__s_getTextNodeValue_1__hO(l_node.contents)
+    c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_node.contents)
   } catch {
   | JReturn(jrv) => jrv
   }
@@ -807,11 +807,11 @@ and c_TransformInfoObjectConfig__m_getInputOutputTypeFile_0 = (jp_this) => {
   let this = ref(jp_this)
   let l_node = ref(0.0)
   try {
-    l_node := c_DomSearchHelper__s_getNode_2__hUU(jgetf_FILE(c_InputOutputTypeData__s_getInstance_0()), jm_getChildNodes_0(jm_getRootNode_0(this.contents)))
+    l_node := c_DomSearchHelper__s_getNode_2__hSU(jgetf_FILE(c_InputOutputTypeData__s_getInstance_0()), jm_getChildNodes_0(jm_getRootNode_0(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    c_DomNodeHelper__s_getTextNodeValue_1__hO(l_node.contents)
+    c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_node.contents)
   } catch {
   | JReturn(jrv) => jrv
   }
@@ -824,7 +824,7 @@ and c_TransformInfoObjectConfig__m_getImportUriPath_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    c_DomNodeHelper__s_getTextNodeValue_1__hO(l_node.contents)
+    c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_node.contents)
   } catch {
   | JReturn(jrv) => jrv
   }

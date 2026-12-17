@@ -55,7 +55,7 @@ and c_GeologicalGeographicMapCellPositionFactoryInitVisitor__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GeologicalGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO = (jp_this, jp_p_tiledLayer, jp_p_cellPosition) => {
+and c_GeologicalGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO__xAllBinaryTiledLayer_GeographicMapCellPosition = (jp_this, jp_p_tiledLayer, jp_p_cellPosition) => {
   let this = ref(jp_this)
   let p_tiledLayer = ref(jp_p_tiledLayer)
   let p_cellPosition = ref(jp_p_cellPosition)

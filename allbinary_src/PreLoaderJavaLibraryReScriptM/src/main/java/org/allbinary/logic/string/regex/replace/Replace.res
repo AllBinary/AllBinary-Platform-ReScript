@@ -72,7 +72,7 @@ and c_Replace__init_2 = (jp_this, jp_p_key, jp_p_value) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_put_2__hAA(c_Replace__uget_hashMap(this.contents), jr_arrayOfL([l_key.contents]), jr_arrayOfL([l_value.contents])))
+    ignore(jm_put_2__hAA__xStringA_StringA(c_Replace__uget_hashMap(this.contents), jr_arrayOfL([l_key.contents]), jr_arrayOfL([l_value.contents])))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -115,7 +115,7 @@ and c_Replace__init_b_2 = (jp_this, jp_p_keys, jp_p_values) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_put_2__hAA(c_Replace__uget_hashMap(this.contents), l_keys.contents, l_values.contents))
+    ignore(jm_put_2__hAA__xStringA_StringA(c_Replace__uget_hashMap(this.contents), l_keys.contents, l_values.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -228,7 +228,7 @@ and c_Replace__m_upTo_2__pSI = (jp_this, jp_p_replace, jp_p_total) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_values := jm_get_1__hA(c_Replace__uget_hashMap(this.contents), l_keys.contents)
+          l_values := jm_get_1__hA__xStringA(c_Replace__uget_hashMap(this.contents), l_keys.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -501,7 +501,7 @@ and c_Replace__s_main_1__pA = (jp_p_args) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(c_URLGLOBALS__s_init_1__hO(l_appUrlGlobals.contents))
+          ignore(c_URLGLOBALS__s_init_1__hO__xAppUrlGlobals(l_appUrlGlobals.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

@@ -78,13 +78,13 @@ and c_MotionRectanglesWorker__new_1 = (jp_p_motionRectangleConstraintsInterface)
   | JReturn(jrv) => jrv
   }
 }
-and c_MotionRectanglesWorker__m_onImageComparisonResultsEvent_1__pO = (jp_this, jp_p_imageComparisonResultsEvent) => {
+and c_MotionRectanglesWorker__m_onImageComparisonResultsEvent_1__pO__xImageComparisonResultsEvent = (jp_this, jp_p_imageComparisonResultsEvent) => {
   let this = ref(jp_this)
   let p_imageComparisonResultsEvent = ref(jp_p_imageComparisonResultsEvent)
   let l_imageComparisonResultsEvent = ref(0.0)
   try {
     l_imageComparisonResultsEvent := p_imageComparisonResultsEvent.contents
-    ignore(jm_add_1__hO(c_MotionRectanglesWorker__uget_imageComparisonInfoVector(this.contents), l_imageComparisonResultsEvent.contents))
+    ignore(jm_add_1__hO__xImageComparisonResultsEvent(c_MotionRectanglesWorker__uget_imageComparisonInfoVector(this.contents), l_imageComparisonResultsEvent.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -97,13 +97,13 @@ and c_MotionRectanglesWorker__m_onImageComparisonResultsEvent_1__pO = (jp_this, 
   | JReturn(jrv) => jrv
   }
 }
-and c_MotionRectanglesWorker__m_onEvent_1__pO = (jp_this, jp_p_allBinaryEventObject) => {
+and c_MotionRectanglesWorker__m_onEvent_1__pO__xAllBinaryEventObject = (jp_this, jp_p_allBinaryEventObject) => {
   let this = ref(jp_this)
   let p_allBinaryEventObject = ref(jp_p_allBinaryEventObject)
   let l_allBinaryEventObject = ref(0.0)
   try {
     l_allBinaryEventObject := p_allBinaryEventObject.contents
-    ignore(jm_onImageComparisonResultsEvent_1__hO(this.contents, l_allBinaryEventObject.contents))
+    ignore(jm_onImageComparisonResultsEvent_1__hO__xImageComparisonResultsEvent(this.contents, l_allBinaryEventObject.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -165,7 +165,7 @@ and c_MotionRectanglesWorker__m_run_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_add_1__hO(c_AllMotionRectanglesResultsCacheSingleton__s_getInstance_0(), c_MotionRectanglesResultsFrameCacheable__new_2(l_allMotionRectangles.contents, jm_getFrameTwo_0(l_imageComparisonInfo.contents))))
+          ignore(jm_add_1__hO__xMotionRectanglesResultsFrameCacheable(c_AllMotionRectanglesResultsCacheSingleton__s_getInstance_0(), c_MotionRectanglesResultsFrameCacheable__new_2(l_allMotionRectangles.contents, jm_getFrameTwo_0(l_imageComparisonInfo.contents))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -173,7 +173,7 @@ and c_MotionRectanglesWorker__m_run_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_add_1__hO(c_ConsolidatedMotionRectanglesResultsCacheSingleton__s_getInstance_0(), c_MotionRectanglesResultsFrameCacheable__new_2(l_consolidatedMotionRectangles.contents, jm_getFrameTwo_0(l_imageComparisonInfo.contents))))
+          ignore(jm_add_1__hO__xMotionRectanglesResultsFrameCacheable(c_ConsolidatedMotionRectanglesResultsCacheSingleton__s_getInstance_0(), c_MotionRectanglesResultsFrameCacheable__new_2(l_consolidatedMotionRectangles.contents, jm_getFrameTwo_0(l_imageComparisonInfo.contents))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -181,19 +181,19 @@ and c_MotionRectanglesWorker__m_run_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_applyMotionRectangleConstraints_1__hO(l_constrainedMotionRectangles.contents, l_consolidatedMotionRectangles.contents))
+          ignore(jm_applyMotionRectangleConstraints_1__hO__xConsolidateMotionRectangles(l_constrainedMotionRectangles.contents, l_consolidatedMotionRectangles.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_add_1__hO(c_ConstrainedMotionRectanglesResultsCacheSingleton__s_getInstance_0(), c_MotionRectanglesResultsFrameCacheable__new_2(l_constrainedMotionRectangles.contents, jm_getFrameTwo_0(l_imageComparisonInfo.contents))))
+          ignore(jm_add_1__hO__xMotionRectanglesResultsFrameCacheable(c_ConstrainedMotionRectanglesResultsCacheSingleton__s_getInstance_0(), c_MotionRectanglesResultsFrameCacheable__new_2(l_constrainedMotionRectangles.contents, jm_getFrameTwo_0(l_imageComparisonInfo.contents))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_fireEvent_1__hO(this.contents, c_MotionRectanglesResultsEvent__new_3(this.contents, jm_getFrameTwo_0(l_imageComparisonInfo.contents), l_constrainedMotionRectangles.contents)))
+          ignore(jm_fireEvent_1__hO__xMotionRectanglesResultsEvent(this.contents, c_MotionRectanglesResultsEvent__new_3(this.contents, jm_getFrameTwo_0(l_imageComparisonInfo.contents), l_constrainedMotionRectangles.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_remove_1__hO(c_MotionRectanglesWorker__uget_imageComparisonInfoVector(this.contents), l_imageComparisonResultsEvent.contents))
+          ignore(jm_remove_1__hO__xImageComparisonResultsEvent(c_MotionRectanglesWorker__uget_imageComparisonInfoVector(this.contents), l_imageComparisonResultsEvent.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

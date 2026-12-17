@@ -53,7 +53,7 @@ and c_NullCommandListener__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_NullCommandListener__m_commandAction_2__pOO = (jp_this, jp_p_c, jp_p_d) => {
+and c_NullCommandListener__m_commandAction_2__pOO__xCommand_Displayable = (jp_this, jp_p_c, jp_p_d) => {
   let this = ref(jp_this)
   let p_c = ref(jp_p_c)
   let p_d = ref(jp_p_d)

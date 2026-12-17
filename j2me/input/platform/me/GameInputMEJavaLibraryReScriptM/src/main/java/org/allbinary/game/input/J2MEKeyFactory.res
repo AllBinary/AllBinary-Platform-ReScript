@@ -115,7 +115,7 @@ and c_J2MEKeyFactory__m_init_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_J2MEKeyFactory__m_isSubmission_1__pO = (jp_this, jp_p_input) => {
+and c_J2MEKeyFactory__m_isSubmission_1__pO__xInput = (jp_this, jp_p_input) => {
   let this = ref(jp_this)
   let p_input = ref(jp_p_input)
   let l_input = ref(0.0)
@@ -126,7 +126,7 @@ and c_J2MEKeyFactory__m_isSubmission_1__pO = (jp_this, jp_p_input) => {
       0.0
     }
 }
-and c_J2MEKeyFactory__m_isDelete_1__pO = (jp_this, jp_p_input) => {
+and c_J2MEKeyFactory__m_isDelete_1__pO__xInput = (jp_this, jp_p_input) => {
   let this = ref(jp_this)
   let p_input = ref(jp_p_input)
   let l_input = ref(0.0)
@@ -137,14 +137,14 @@ and c_J2MEKeyFactory__m_isDelete_1__pO = (jp_this, jp_p_input) => {
       0.0
     }
 }
-and c_J2MEKeyFactory__m_isBackSpace_1__pO = (jp_this, jp_p_input) => {
+and c_J2MEKeyFactory__m_isBackSpace_1__pO__xInput = (jp_this, jp_p_input) => {
   let this = ref(jp_this)
   let p_input = ref(jp_p_input)
   let l_input = ref(0.0)
     l_input := p_input.contents
     0.0
 }
-and c_J2MEKeyFactory__m_isUp_1__pO = (jp_this, jp_p_input) => {
+and c_J2MEKeyFactory__m_isUp_1__pO__xInput = (jp_this, jp_p_input) => {
   let this = ref(jp_this)
   let p_input = ref(jp_p_input)
   let l_input = ref(0.0)
@@ -155,7 +155,7 @@ and c_J2MEKeyFactory__m_isUp_1__pO = (jp_this, jp_p_input) => {
       0.0
     }
 }
-and c_J2MEKeyFactory__m_isDown_1__pO = (jp_this, jp_p_input) => {
+and c_J2MEKeyFactory__m_isDown_1__pO__xInput = (jp_this, jp_p_input) => {
   let this = ref(jp_this)
   let p_input = ref(jp_p_input)
   let l_input = ref(0.0)
@@ -166,7 +166,7 @@ and c_J2MEKeyFactory__m_isDown_1__pO = (jp_this, jp_p_input) => {
       0.0
     }
 }
-and c_J2MEKeyFactory__m_isLeft_1__pO = (jp_this, jp_p_input) => {
+and c_J2MEKeyFactory__m_isLeft_1__pO__xInput = (jp_this, jp_p_input) => {
   let this = ref(jp_this)
   let p_input = ref(jp_p_input)
   let l_input = ref(0.0)
@@ -177,7 +177,7 @@ and c_J2MEKeyFactory__m_isLeft_1__pO = (jp_this, jp_p_input) => {
       0.0
     }
 }
-and c_J2MEKeyFactory__m_isRight_1__pO = (jp_this, jp_p_input) => {
+and c_J2MEKeyFactory__m_isRight_1__pO__xInput = (jp_this, jp_p_input) => {
   let this = ref(jp_this)
   let p_input = ref(jp_p_input)
   let l_input = ref(0.0)
@@ -188,7 +188,7 @@ and c_J2MEKeyFactory__m_isRight_1__pO = (jp_this, jp_p_input) => {
       0.0
     }
 }
-and c_J2MEKeyFactory__m_isEnter_1__pO = (jp_this, jp_p_input) => {
+and c_J2MEKeyFactory__m_isEnter_1__pO__xInput = (jp_this, jp_p_input) => {
   let this = ref(jp_this)
   let p_input = ref(jp_p_input)
   let l_input = ref(0.0)

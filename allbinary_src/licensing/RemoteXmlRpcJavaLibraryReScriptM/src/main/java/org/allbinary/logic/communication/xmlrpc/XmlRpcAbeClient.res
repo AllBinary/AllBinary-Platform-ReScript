@@ -187,7 +187,7 @@ and c_XmlRpcAbeClient__new_2 = (jp_p_clientInfo, jp_p_remoteMethod) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_XmlRpcAbeClient__m_get_1__pO = (jp_this, jp_p_anyType) => {
+and c_XmlRpcAbeClient__m_get_1__pO__xAny = (jp_this, jp_p_anyType) => {
   let this = ref(jp_this)
   let p_anyType = ref(jp_p_anyType)
   let l_anyType = ref(0.0)
@@ -202,7 +202,7 @@ and c_XmlRpcAbeClient__m_get_1__pO = (jp_this, jp_p_anyType) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_XmlRpcAbeClient__m_tryAnother_1__pO = (jp_this, jp_p_anyType) => {
+and c_XmlRpcAbeClient__m_tryAnother_1__pO__xAny = (jp_this, jp_p_anyType) => {
   let this = ref(jp_this)
   let p_anyType = ref(jp_p_anyType)
   let l_anyType = ref(0.0)
@@ -220,7 +220,7 @@ and c_XmlRpcAbeClient__m_tryAnother_1__pO = (jp_this, jp_p_anyType) => {
       }
     }
     if ((c_XmlRpcAbeClient__u_getServer_0(this.contents) != c_XmlRpcAbeClient__u_getStart_0(this.contents)) && (jnot(c_XmlRpcAbeClient__u_isIsDone_0(this.contents)) != 0.0)) {
-      jm_get_1__hO(this.contents, l_anyType.contents)
+      jm_get_1__hO__xAny(this.contents, l_anyType.contents)
     } else {
       ignore(jm_setIsDone_1__hZ(this.contents, 1.0))
       if (jexc.contents != 0.0) {
@@ -244,7 +244,7 @@ and c_XmlRpcAbeClient__m_getClient_0 = (jp_this) => {
   let this = ref(jp_this)
     c_XmlRpcAbeClient__uget_client(this.contents)
 }
-and c_XmlRpcAbeClient__m_setClient_1__pO = (jp_this, jp_p_client) => {
+and c_XmlRpcAbeClient__m_setClient_1__pO__xXmlRpcClient = (jp_this, jp_p_client) => {
   let this = ref(jp_this)
   let p_client = ref(jp_p_client)
   let l_client = ref(0.0)

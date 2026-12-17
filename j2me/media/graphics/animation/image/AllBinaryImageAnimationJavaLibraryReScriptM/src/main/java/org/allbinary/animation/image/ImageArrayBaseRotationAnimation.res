@@ -64,7 +64,7 @@ and c_ImageArrayBaseRotationAnimation__init_3 = (jp_this, jp_p_originalImageArra
     }
     ignore(c_ImageArrayBaseRotationAnimation__initFields(this.contents))
     ignore(c_ImageArrayBaseRotationAnimation__uset_originalImageArray(this.contents, l_originalImageArray.contents))
-    ignore(jm_setImageArray_1__hU(this.contents, jm_getImageArray_1__hA(c_ImageArrayBaseRotationAnimation__uget_imageModifierUtil(this.contents), l_originalImageArray.contents)))
+    ignore(jm_setImageArray_1__hU(this.contents, jm_getImageArray_1__hA__xImageA(c_ImageArrayBaseRotationAnimation__uget_imageModifierUtil(this.contents), l_originalImageArray.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -206,7 +206,7 @@ and c_ImageArrayBaseRotationAnimation__m_setFrame_1__pI = (jp_this, jp_p_index2)
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageArrayBaseRotationAnimation__m_setSequence_1__pA = (jp_this, jp_p_sequence) => {
+and c_ImageArrayBaseRotationAnimation__m_setSequence_1__pA__xintA = (jp_this, jp_p_sequence) => {
   let this = ref(jp_this)
   let p_sequence = ref(jp_p_sequence)
   let l_sequence = ref(0.0)
@@ -217,7 +217,7 @@ and c_ImageArrayBaseRotationAnimation__m_getSequence_0 = (jp_this) => {
   let this = ref(jp_this)
     c_PrimitiveIntUtil__s_getArrayInstance_0()
 }
-and c_ImageArrayBaseRotationAnimation__m_setImageArray_1__pA = (jp_this, jp_p_imageArray) => {
+and c_ImageArrayBaseRotationAnimation__m_setImageArray_1__pA__xImageA = (jp_this, jp_p_imageArray) => {
   let this = ref(jp_this)
   let p_imageArray = ref(jp_p_imageArray)
   let l_imageArray = ref(0.0)
@@ -234,7 +234,7 @@ and c_ImageArrayBaseRotationAnimation__m_setImageArray_1__pA = (jp_this, jp_p_im
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageArrayBaseRotationAnimation__m_paintXY_3__pOII = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
+and c_ImageArrayBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_x = ref(jp_p_x)
@@ -260,9 +260,9 @@ and c_ImageArrayBaseRotationAnimation__m_close_0 = (jp_this) => {
   let l_disposalUtil = ref(0.0)
   let l_size2 = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N75155 = ref(0.0)
+  let jfirst_N75182 = ref(0.0)
   let l_size = ref(0.0)
-  let jfirst_N75324 = ref(0.0)
+  let jfirst_N75351 = ref(0.0)
   try {
     l_disposalUtil := c_DisposalUtil__s_getInstance_0()
     if (jexc.contents != 0.0) {
@@ -270,21 +270,21 @@ and c_ImageArrayBaseRotationAnimation__m_close_0 = (jp_this) => {
     }
     l_size2 := jr_alen(c_ImageArrayBaseRotationAnimation__uget_imageArray(this.contents))
     l_index := 0.0
-    jfirst_N75155 := 1.0
-    if !((jfirst_N75155.contents != 0.0)) {
+    jfirst_N75182 := 1.0
+    if !((jfirst_N75182.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N75155 := 0.0
+    jfirst_N75182 := 0.0
     try {
       while !(!((l_index.contents < l_size2.contents))) {
           ignore(jm_disposeImage_1__hO(l_disposalUtil.contents, jr_aget(c_ImageArrayBaseRotationAnimation__uget_imageArray(this.contents), l_index.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N75155.contents != 0.0)) {
+        if !((jfirst_N75182.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N75155 := 0.0
+        jfirst_N75182 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -294,21 +294,21 @@ and c_ImageArrayBaseRotationAnimation__m_close_0 = (jp_this) => {
     }
     l_size := jr_alen(c_ImageArrayBaseRotationAnimation__uget_originalImageArray(this.contents))
     l_index := 0.0
-    jfirst_N75324 := 1.0
-    if !((jfirst_N75324.contents != 0.0)) {
+    jfirst_N75351 := 1.0
+    if !((jfirst_N75351.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N75324 := 0.0
+    jfirst_N75351 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           ignore(jm_disposeImage_1__hO(l_disposalUtil.contents, jr_aget(c_ImageArrayBaseRotationAnimation__uget_originalImageArray(this.contents), l_index.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N75324.contents != 0.0)) {
+        if !((jfirst_N75351.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N75324 := 0.0
+        jfirst_N75351 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -330,9 +330,9 @@ and c_ImageArrayBaseRotationAnimation__m_finalize_0 = (jp_this) => {
   let l_disposalUtil = ref(0.0)
   let l_size2 = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N75613 = ref(0.0)
+  let jfirst_N75640 = ref(0.0)
   let l_size = ref(0.0)
-  let jfirst_N75782 = ref(0.0)
+  let jfirst_N75809 = ref(0.0)
   try {
     l_disposalUtil := c_DisposalUtil__s_getInstance_0()
     if (jexc.contents != 0.0) {
@@ -340,21 +340,21 @@ and c_ImageArrayBaseRotationAnimation__m_finalize_0 = (jp_this) => {
     }
     l_size2 := jr_alen(c_ImageArrayBaseRotationAnimation__uget_imageArray(this.contents))
     l_index := 0.0
-    jfirst_N75613 := 1.0
-    if !((jfirst_N75613.contents != 0.0)) {
+    jfirst_N75640 := 1.0
+    if !((jfirst_N75640.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N75613 := 0.0
+    jfirst_N75640 := 0.0
     try {
       while !(!((l_index.contents < l_size2.contents))) {
           ignore(jm_disposeImage_1__hO(l_disposalUtil.contents, jr_aget(c_ImageArrayBaseRotationAnimation__uget_imageArray(this.contents), l_index.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N75613.contents != 0.0)) {
+        if !((jfirst_N75640.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N75613 := 0.0
+        jfirst_N75640 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -364,21 +364,21 @@ and c_ImageArrayBaseRotationAnimation__m_finalize_0 = (jp_this) => {
     }
     l_size := jr_alen(c_ImageArrayBaseRotationAnimation__uget_originalImageArray(this.contents))
     l_index := 0.0
-    jfirst_N75782 := 1.0
-    if !((jfirst_N75782.contents != 0.0)) {
+    jfirst_N75809 := 1.0
+    if !((jfirst_N75809.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N75782 := 0.0
+    jfirst_N75809 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           ignore(jm_disposeImage_1__hO(l_disposalUtil.contents, jr_aget(c_ImageArrayBaseRotationAnimation__uget_originalImageArray(this.contents), l_index.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N75782.contents != 0.0)) {
+        if !((jfirst_N75809.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N75782 := 0.0
+        jfirst_N75809 := 0.0
       }
     } catch {
     | JBreak => ()

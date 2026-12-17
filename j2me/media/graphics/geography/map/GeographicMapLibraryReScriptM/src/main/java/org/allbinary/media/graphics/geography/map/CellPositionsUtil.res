@@ -84,7 +84,7 @@ and c_CellPositionsUtil__s_getInstance_0 = () => {
     ignore(c_CellPositionsUtil__clinit())
     c_CellPositionsUtil__sget_instance()
 }
-and c_CellPositionsUtil__m_getAll_5__pOOIIO = (jp_this, jp_p_geographicMapInterface, jp_p_topRightGeographicMapCellPosition, jp_p_columns, jp_p_rows, jp_p_reusableList) => {
+and c_CellPositionsUtil__m_getAll_5__pOOIIO__xBasicGeographicMap_GeographicMapCellPosition_int_int_BasicArrayList = (jp_this, jp_p_geographicMapInterface, jp_p_topRightGeographicMapCellPosition, jp_p_columns, jp_p_rows, jp_p_reusableList) => {
   let this = ref(jp_this)
   let p_geographicMapInterface = ref(jp_p_geographicMapInterface)
   let p_topRightGeographicMapCellPosition = ref(jp_p_topRightGeographicMapCellPosition)
@@ -149,7 +149,7 @@ and c_CellPositionsUtil__m_getAll_5__pOOIIO = (jp_this, jp_p_geographicMapInterf
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
-                  ignore(jm_add_1__hO(l_reusableList.contents, l_geographicMapCellPosition.contents))
+                  ignore(jm_add_1__hO__xGeographicMapCellPosition(l_reusableList.contents, l_geographicMapCellPosition.contents))
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
@@ -181,7 +181,7 @@ and c_CellPositionsUtil__m_getAll_5__pOOIIO = (jp_this, jp_p_geographicMapInterf
   | JReturn(jrv) => jrv
   }
 }
-and c_CellPositionsUtil__m_getAllSurrounding_3__pOOO = (jp_this, jp_p_geographicMapInterface, jp_p_occupyList, jp_p_reusableList) => {
+and c_CellPositionsUtil__m_getAllSurrounding_3__pOOO__xBasicGeographicMap_BasicArrayList_BasicArrayList = (jp_this, jp_p_geographicMapInterface, jp_p_occupyList, jp_p_reusableList) => {
   let this = ref(jp_this)
   let p_geographicMapInterface = ref(jp_p_geographicMapInterface)
   let p_occupyList = ref(jp_p_occupyList)
@@ -232,8 +232,8 @@ and c_CellPositionsUtil__m_getAllSurrounding_3__pOOO = (jp_this, jp_p_geographic
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                if ((jnot(jm_contains_1__hO(l_reusableList.contents, l_geographicMapCellPosition.contents)) != 0.0) && (jnot(jm_contains_1__hO(l_occupyList.contents, l_geographicMapCellPosition.contents)) != 0.0)) {
-                  ignore(jm_add_1__hO(l_reusableList.contents, l_geographicMapCellPosition.contents))
+                if ((jnot(jm_contains_1__hO__xGeographicMapCellPosition(l_reusableList.contents, l_geographicMapCellPosition.contents)) != 0.0) && (jnot(jm_contains_1__hO__xGeographicMapCellPosition(l_occupyList.contents, l_geographicMapCellPosition.contents)) != 0.0)) {
+                  ignore(jm_add_1__hO__xGeographicMapCellPosition(l_reusableList.contents, l_geographicMapCellPosition.contents))
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
@@ -265,7 +265,7 @@ and c_CellPositionsUtil__m_getAllSurrounding_3__pOOO = (jp_this, jp_p_geographic
   | JReturn(jrv) => jrv
   }
 }
-and c_CellPositionsUtil__m_getAllSurroundingAt_3__pOOO = (jp_this, jp_p_geographicMapInterface, jp_p_layerGeographicMapCellPosition, jp_p_reusableSurroundingList) => {
+and c_CellPositionsUtil__m_getAllSurroundingAt_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_BasicArrayList = (jp_this, jp_p_geographicMapInterface, jp_p_layerGeographicMapCellPosition, jp_p_reusableSurroundingList) => {
   let this = ref(jp_this)
   let p_geographicMapInterface = ref(jp_p_geographicMapInterface)
   let p_layerGeographicMapCellPosition = ref(jp_p_layerGeographicMapCellPosition)
@@ -319,7 +319,7 @@ and c_CellPositionsUtil__m_getAllSurroundingAt_3__pOOO = (jp_this, jp_p_geograph
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_add_1__hO(l_reusableSurroundingList.contents, l_geographicMapCellPosition.contents))
+            ignore(jm_add_1__hO__xGeographicMapCellPosition(l_reusableSurroundingList.contents, l_geographicMapCellPosition.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }

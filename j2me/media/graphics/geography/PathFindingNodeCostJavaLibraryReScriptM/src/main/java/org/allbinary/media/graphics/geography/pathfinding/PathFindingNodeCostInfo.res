@@ -126,7 +126,7 @@ and c_PathFindingNodeCostInfo__m_addCostFromStart_1__pL = (jp_this, jp_p_cost) =
     ignore(c_PathFindingNodeCostInfo__uset_costFromStartP(this.contents, jladd(c_PathFindingNodeCostInfo__uget_costFromStartP(this.contents), l_cost.contents)))
     0.0
 }
-and c_PathFindingNodeCostInfo__m_compareTo_1__pO = (jp_this, jp_p_pathFindingNodeCostInfo) => {
+and c_PathFindingNodeCostInfo__m_compareTo_1__pO__xPathFindingNodeCostInfo = (jp_this, jp_p_pathFindingNodeCostInfo) => {
   let this = ref(jp_this)
   let p_pathFindingNodeCostInfo = ref(jp_p_pathFindingNodeCostInfo)
   let l_pathFindingNodeCostInfo = ref(0.0)

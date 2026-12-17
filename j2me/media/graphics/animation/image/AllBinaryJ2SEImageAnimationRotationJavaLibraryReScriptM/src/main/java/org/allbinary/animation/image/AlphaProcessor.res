@@ -71,7 +71,7 @@ and c_AlphaProcessor__s_getInstance_0 = () => {
     ignore(c_AlphaProcessor__clinit())
     c_AlphaProcessor__sget_instanceC()
 }
-and c_AlphaProcessor__m_updateAlpha_5__pOOOII = (jp_this, jp_p_imageModifierUtil, jp_p_originalImage, jp_p_imageToShow, jp_p_index, jp_p_alpha) => {
+and c_AlphaProcessor__m_updateAlpha_5__pOOOII__xImageModifierUtil_Image_Image_int_int = (jp_this, jp_p_imageModifierUtil, jp_p_originalImage, jp_p_imageToShow, jp_p_index, jp_p_alpha) => {
   let this = ref(jp_this)
   let p_imageModifierUtil = ref(jp_p_imageModifierUtil)
   let p_originalImage = ref(jp_p_originalImage)
@@ -89,7 +89,7 @@ and c_AlphaProcessor__m_updateAlpha_5__pOOOII = (jp_this, jp_p_imageModifierUtil
     l_imageToShow := p_imageToShow.contents
     l_index := p_index.contents
     l_alpha := p_alpha.contents
-    ignore(jm_setAlpha_4__hOOII(l_imageModifierUtil.contents, l_originalImage.contents, l_imageToShow.contents, l_index.contents, l_alpha.contents))
+    ignore(jm_setAlpha_4__hOOII__xImage_Image_int_int(l_imageModifierUtil.contents, l_originalImage.contents, l_imageToShow.contents, l_index.contents, l_alpha.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

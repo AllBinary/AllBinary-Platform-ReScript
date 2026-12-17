@@ -72,19 +72,19 @@ and c_AdvancedRTSGameLayerPositionFinder__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AdvancedRTSGameLayerPositionFinder__m_getLayerInterface_1__pO = (jp_this, jp_p_geographicMapCellPosition) => {
+and c_AdvancedRTSGameLayerPositionFinder__m_getLayerInterface_1__pO__xGeographicMapCellPosition = (jp_this, jp_p_geographicMapCellPosition) => {
   let this = ref(jp_this)
   let p_geographicMapCellPosition = ref(jp_p_geographicMapCellPosition)
   let l_geographicMapCellPosition = ref(0.0)
   let l_layerInterface = ref(0.0)
   try {
     l_geographicMapCellPosition := p_geographicMapCellPosition.contents
-    l_layerInterface := jm_getLayerInterface_1__hO(c_DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition.contents)
+    l_layerInterface := jm_getLayerInterface_1__hO__xGeographicMapCellPosition(c_DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
     if (l_layerInterface.contents == c_AllBinaryLayer__sget_NULL_ALLBINARY_LAYER()) {
-      l_layerInterface := jm_getLayerInterface_1__hO(c_WaypointCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition.contents)
+      l_layerInterface := jm_getLayerInterface_1__hO__xGeographicMapCellPosition(c_WaypointCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition.contents)
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }

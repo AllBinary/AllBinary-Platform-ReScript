@@ -72,7 +72,7 @@ and c_LogUtil__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_LogUtil__m_putL_1__pO = (jp_this, jp_p_log) => {
+and c_LogUtil__m_putL_1__pO__xLog = (jp_this, jp_p_log) => {
   let this = ref(jp_this)
   let p_log = ref(jp_p_log)
   let l_log = ref(0.0)
@@ -98,7 +98,7 @@ and c_LogUtil__m_putL_1__pO = (jp_this, jp_p_log) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_put_4__hSOSO(this.contents, l_specialMessage.contents, l_anyType.contents, l_functionName.contents, l_exception.contents))
+    ignore(jm_put_4__hSOSO__xString_Any_String_Any(this.contents, l_specialMessage.contents, l_anyType.contents, l_functionName.contents, l_exception.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -107,7 +107,7 @@ and c_LogUtil__m_putL_1__pO = (jp_this, jp_p_log) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_LogUtil__m_putF_3__pSOS = (jp_this, jp_p_specialMessage, jp_p_anyType, jp_p_functionName) => {
+and c_LogUtil__m_putF_3__pSOS__xString_Any_String = (jp_this, jp_p_specialMessage, jp_p_anyType, jp_p_functionName) => {
   let this = ref(jp_this)
   let p_specialMessage = ref(jp_p_specialMessage)
   let p_anyType = ref(jp_p_anyType)
@@ -119,7 +119,7 @@ and c_LogUtil__m_putF_3__pSOS = (jp_this, jp_p_specialMessage, jp_p_anyType, jp_
     l_specialMessage := p_specialMessage.contents
     l_anyType := p_anyType.contents
     l_functionName := p_functionName.contents
-    ignore(c_FileLog__s_put_3__hSOS(l_specialMessage.contents, l_anyType.contents, l_functionName.contents))
+    ignore(c_FileLog__s_put_3__hSOS__xString_Any_String(l_specialMessage.contents, l_anyType.contents, l_functionName.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -149,7 +149,7 @@ and c_LogUtil__m_putFS_3__pSSS = (jp_this, jp_p_specialMessage, jp_p_className, 
   | JReturn(jrv) => jrv
   }
 }
-and c_LogUtil__m_put_4__pSOSO = (jp_this, jp_p_specialMessage, jp_p_anyType, jp_p_functionName, jp_p_exception) => {
+and c_LogUtil__m_put_4__pSOSO__xString_Any_String_Any = (jp_this, jp_p_specialMessage, jp_p_anyType, jp_p_functionName, jp_p_exception) => {
   let this = ref(jp_this)
   let p_specialMessage = ref(jp_p_specialMessage)
   let p_anyType = ref(jp_p_anyType)
@@ -164,7 +164,7 @@ and c_LogUtil__m_put_4__pSOSO = (jp_this, jp_p_specialMessage, jp_p_anyType, jp_
     l_anyType := p_anyType.contents
     l_functionName := p_functionName.contents
     l_exception := p_exception.contents
-    ignore(c_FileLog__s_put_4__hSOSO(l_specialMessage.contents, l_anyType.contents, l_functionName.contents, l_exception.contents))
+    ignore(c_FileLog__s_put_4__hSOSO__xString_Any_String_Throwable(l_specialMessage.contents, l_anyType.contents, l_functionName.contents, l_exception.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

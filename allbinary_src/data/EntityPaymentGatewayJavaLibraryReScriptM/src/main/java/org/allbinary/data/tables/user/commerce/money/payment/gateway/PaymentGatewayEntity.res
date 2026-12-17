@@ -79,7 +79,7 @@ and c_PaymentGatewayEntity__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_PaymentGatewayEntity__m_add_1__pO = (jp_this, jp_p_paymentGatewayInterface) => {
+and c_PaymentGatewayEntity__m_add_1__pO__xPaymentGatewayInterface = (jp_this, jp_p_paymentGatewayInterface) => {
   let this = ref(jp_this)
   let p_paymentGatewayInterface = ref(jp_p_paymentGatewayInterface)
   let l_paymentGatewayInterface = ref(0.0)
@@ -125,7 +125,7 @@ and c_PaymentGatewayEntity__m_add_1__pO = (jp_this, jp_p_paymentGatewayInterface
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(c_AbSqlBean__m_insert_1__hO(this.contents, l_vector.contents))
+          ignore(c_AbSqlBean__m_insert_1__hO__xBasicArrayList(this.contents, l_vector.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -158,7 +158,7 @@ and c_PaymentGatewayEntity__m_add_1__pO = (jp_this, jp_p_paymentGatewayInterface
   | JReturn(jrv) => jrv
   }
 }
-and c_PaymentGatewayEntity__m_update_1__pO = (jp_this, jp_p_paymentGatewayInterface) => {
+and c_PaymentGatewayEntity__m_update_1__pO__xPaymentGatewayInterface = (jp_this, jp_p_paymentGatewayInterface) => {
   let this = ref(jp_this)
   let p_paymentGatewayInterface = ref(jp_p_paymentGatewayInterface)
   let l_paymentGatewayInterface = ref(0.0)
@@ -202,7 +202,7 @@ and c_PaymentGatewayEntity__m_update_1__pO = (jp_this, jp_p_paymentGatewayInterf
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(c_AbSqlBean__m_updateWhere_2__hOO(this.contents, l_whereKeyValuePairs.contents, l_updateHashMap.contents))
+          ignore(c_AbSqlBean__m_updateWhere_2__hOO__xHashMap_HashMap(this.contents, l_whereKeyValuePairs.contents, l_updateHashMap.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -236,7 +236,7 @@ and c_PaymentGatewayEntity__m_update_1__pO = (jp_this, jp_p_paymentGatewayInterf
   | JReturn(jrv) => jrv
   }
 }
-and c_PaymentGatewayEntity__m_getPaymentGatewayInterface_2__pSO = (jp_this, jp_p_storeName, jp_p_paymentType) => {
+and c_PaymentGatewayEntity__m_getPaymentGatewayInterface_2__pSO__xString_BasicPaymentType = (jp_this, jp_p_storeName, jp_p_paymentType) => {
   let this = ref(jp_this)
   let p_storeName = ref(jp_p_storeName)
   let p_paymentType = ref(jp_p_paymentType)
@@ -276,7 +276,7 @@ and c_PaymentGatewayEntity__m_getPaymentGatewayInterface_2__pSO = (jp_this, jp_p
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_paymentGatewayHashMap := c_AbSqlBean__m_getRow_1__hO(this.contents, l_whereKeyAndValue.contents)
+          l_paymentGatewayHashMap := c_AbSqlBean__m_getRow_1__hO__xHashMap(this.contents, l_whereKeyAndValue.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -373,7 +373,7 @@ and c_PaymentGatewayEntity__m_getPaymentGatewayInterface_2__pSO = (jp_this, jp_p
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            l_paymentGatewayInterface := jm_getInstance_1__hO(c_PaymentGatewayInterfaceFactory__new_0(), l_paymentGatewayHashMap.contents)
+            l_paymentGatewayInterface := jm_getInstance_1__hO__xHashMap(c_PaymentGatewayInterfaceFactory__new_0(), l_paymentGatewayHashMap.contents)
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -385,7 +385,7 @@ and c_PaymentGatewayEntity__m_getPaymentGatewayInterface_2__pSO = (jp_this, jp_p
             }
             throw(JReturn(l_paymentGatewayInterface.contents))
           } else {
-            throw(JReturn(jm_getInstance_1__hO(c_PaymentGatewayInterfaceFactory__new_0(), l_paymentType.contents)))
+            throw(JReturn(jm_getInstance_1__hO__xBasicPaymentType(c_PaymentGatewayInterfaceFactory__new_0(), l_paymentType.contents)))
           }
           throw(JBreak)
         l_paymentGatewayHashMap := jm_createHashMap_0(c_StdUtil__s_getInstance_0())
@@ -459,7 +459,7 @@ and c_PaymentGatewayEntity__m_findPaymentTypeVectorByStore_1__pS = (jp_this, jp_
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
-                  ignore(jm_add_1__hO(l_paymentGatewayVector.contents, l_paymentType.contents))
+                  ignore(jm_add_1__hO__xBasicPaymentType(l_paymentGatewayVector.contents, l_paymentType.contents))
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
@@ -510,7 +510,7 @@ and c_PaymentGatewayEntity__m_findPaymentTypeVectorByStore_1__pS = (jp_this, jp_
   | JReturn(jrv) => jrv
   }
 }
-and c_PaymentGatewayEntity__m_remove_2__pSO = (jp_this, jp_p_storeName, jp_p_paymentType) => {
+and c_PaymentGatewayEntity__m_remove_2__pSO__xString_BasicPaymentType = (jp_this, jp_p_storeName, jp_p_paymentType) => {
   let this = ref(jp_this)
   let p_storeName = ref(jp_p_storeName)
   let p_paymentType = ref(jp_p_paymentType)
@@ -532,7 +532,7 @@ and c_PaymentGatewayEntity__m_remove_2__pSO = (jp_this, jp_p_storeName, jp_p_pay
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(c_AbSqlBean__m_deleteWhere_1__hO(this.contents, l_whereHashMap.contents))
+          ignore(c_AbSqlBean__m_deleteWhere_1__hO__xHashMap(this.contents, l_whereHashMap.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -602,7 +602,7 @@ and c_PaymentGatewayEntity__m_createTableStatement_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_append_1__hU(l_stringBuffer.contents, jgetf_NAME(c_StoreFrontData__s_getInstance_0())))
+    ignore(jm_append_1__hS(l_stringBuffer.contents, jgetf_NAME(c_StoreFrontData__s_getInstance_0())))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

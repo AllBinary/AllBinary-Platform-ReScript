@@ -85,7 +85,7 @@ and c_InputAutomationModuleBundleActivator__m_init_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_InputAutomationModuleBundleActivator__m_getInputAutomationConfigurationModuleChangeListener_1__pO = (jp_this, jp_p_context) => {
+and c_InputAutomationModuleBundleActivator__m_getInputAutomationConfigurationModuleChangeListener_1__pO__xBundleContext = (jp_this, jp_p_context) => {
   let this = ref(jp_this)
   let p_context = ref(jp_p_context)
   let l_context = ref(0.0)
@@ -98,7 +98,7 @@ and c_InputAutomationModuleBundleActivator__m_getInputAutomationConfigurationMod
       throw(JReturn(0.0))
     }
     if (l_serviceReference.contents != 0.0) {
-      l_inputAutomationConfigurationModuleChangeListener := jm_getService_1__hO(l_context.contents, l_serviceReference.contents)
+      l_inputAutomationConfigurationModuleChangeListener := jm_getService_1__hO__xServiceReference(l_context.contents, l_serviceReference.contents)
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -120,7 +120,7 @@ and c_InputAutomationModuleBundleActivator__m_getInputAutomationConfigurationMod
   | JReturn(jrv) => jrv
   }
 }
-and c_InputAutomationModuleBundleActivator__m_addModules_1__pO = (jp_this, jp_p_context) => {
+and c_InputAutomationModuleBundleActivator__m_addModules_1__pO__xBundleContext = (jp_this, jp_p_context) => {
   let this = ref(jp_this)
   let p_context = ref(jp_p_context)
   let l_context = ref(0.0)
@@ -134,7 +134,7 @@ and c_InputAutomationModuleBundleActivator__m_addModules_1__pO = (jp_this, jp_p_
     ignore(jm_putF_3__hSOS(c_InputAutomationModuleBundleActivator__uget_logUtil(this.contents), jgetf_START(c_InputAutomationModuleBundleActivator__uget_commonStrings(this.contents)), this.contents, jr_str(jr_lit("jls_50cd1bddc3a704b6"))))
     try {
       while !((jexc.contents != 0.0)) {
-          l_inputAutomationConfigurationModuleChangeListener := jm_getInputAutomationConfigurationModuleChangeListener_1__hO(this.contents, l_context.contents)
+          l_inputAutomationConfigurationModuleChangeListener := jm_getInputAutomationConfigurationModuleChangeListener_1__hO__xBundleContext(this.contents, l_context.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -151,7 +151,7 @@ and c_InputAutomationModuleBundleActivator__m_addModules_1__pO = (jp_this, jp_p_
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
-                  ignore(jm_onAdd_1__hO(l_inputAutomationConfigurationModuleChangeListener.contents, l_inputAutomationConfigurationModuleChangeEvent.contents))
+                  ignore(jm_onAdd_1__hO__xInputAutomationConfigurationModuleChangeEvent(l_inputAutomationConfigurationModuleChangeListener.contents, l_inputAutomationConfigurationModuleChangeEvent.contents))
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
@@ -189,7 +189,7 @@ and c_InputAutomationModuleBundleActivator__m_addModules_1__pO = (jp_this, jp_p_
   | JReturn(jrv) => jrv
   }
 }
-and c_InputAutomationModuleBundleActivator__m_registerAsService_1__pO = (jp_this, jp_p_bundleContext) => {
+and c_InputAutomationModuleBundleActivator__m_registerAsService_1__pO__xBundleContext = (jp_this, jp_p_bundleContext) => {
   let this = ref(jp_this)
   let p_bundleContext = ref(jp_p_bundleContext)
   let l_bundleContext = ref(0.0)
@@ -204,7 +204,7 @@ and c_InputAutomationModuleBundleActivator__m_registerAsService_1__pO = (jp_this
   | JReturn(jrv) => jrv
   }
 }
-and c_InputAutomationModuleBundleActivator__m_removeModules_1__pO = (jp_this, jp_p_context) => {
+and c_InputAutomationModuleBundleActivator__m_removeModules_1__pO__xBundleContext = (jp_this, jp_p_context) => {
   let this = ref(jp_this)
   let p_context = ref(jp_p_context)
   let l_context = ref(0.0)
@@ -218,7 +218,7 @@ and c_InputAutomationModuleBundleActivator__m_removeModules_1__pO = (jp_this, jp
     ignore(jm_putF_3__hSOS(c_InputAutomationModuleBundleActivator__uget_logUtil(this.contents), jgetf_START(c_InputAutomationModuleBundleActivator__uget_commonStrings(this.contents)), this.contents, jr_str(jr_lit("jls_e05b0ca995c9f522"))))
     try {
       while !((jexc.contents != 0.0)) {
-          l_inputAutomationConfigurationModuleChangeListener := jm_getInputAutomationConfigurationModuleChangeListener_1__hO(this.contents, l_context.contents)
+          l_inputAutomationConfigurationModuleChangeListener := jm_getInputAutomationConfigurationModuleChangeListener_1__hO__xBundleContext(this.contents, l_context.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -235,7 +235,7 @@ and c_InputAutomationModuleBundleActivator__m_removeModules_1__pO = (jp_this, jp
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
-                  ignore(jm_onRemove_1__hO(l_inputAutomationConfigurationModuleChangeListener.contents, l_inputAutomationConfigurationModuleChangeEvent.contents))
+                  ignore(jm_onRemove_1__hO__xInputAutomationConfigurationModuleChangeEvent(l_inputAutomationConfigurationModuleChangeListener.contents, l_inputAutomationConfigurationModuleChangeEvent.contents))
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
@@ -273,7 +273,7 @@ and c_InputAutomationModuleBundleActivator__m_removeModules_1__pO = (jp_this, jp
   | JReturn(jrv) => jrv
   }
 }
-and c_InputAutomationModuleBundleActivator__m_start_1__pO = (jp_this, jp_p_context) => {
+and c_InputAutomationModuleBundleActivator__m_start_1__pO__xBundleContext = (jp_this, jp_p_context) => {
   let this = ref(jp_this)
   let p_context = ref(jp_p_context)
   let l_context = ref(0.0)
@@ -283,11 +283,11 @@ and c_InputAutomationModuleBundleActivator__m_start_1__pO = (jp_this, jp_p_conte
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addModules_1__hO(this.contents, l_context.contents))
+    ignore(jm_addModules_1__hO__xBundleContext(this.contents, l_context.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_registerAsService_1__hO(this.contents, l_context.contents))
+    ignore(jm_registerAsService_1__hO__xBundleContext(this.contents, l_context.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -296,7 +296,7 @@ and c_InputAutomationModuleBundleActivator__m_start_1__pO = (jp_this, jp_p_conte
   | JReturn(jrv) => jrv
   }
 }
-and c_InputAutomationModuleBundleActivator__m_stop_1__pO = (jp_this, jp_p_context) => {
+and c_InputAutomationModuleBundleActivator__m_stop_1__pO__xBundleContext = (jp_this, jp_p_context) => {
   let this = ref(jp_this)
   let p_context = ref(jp_p_context)
   let l_context = ref(0.0)
@@ -306,7 +306,7 @@ and c_InputAutomationModuleBundleActivator__m_stop_1__pO = (jp_this, jp_p_contex
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_removeModules_1__hO(this.contents, l_context.contents))
+    ignore(jm_removeModules_1__hO__xBundleContext(this.contents, l_context.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -319,7 +319,7 @@ and c_InputAutomationModuleBundleActivator__m_getInputAutomationModuleInterface_
   let this = ref(jp_this)
     c_InputAutomationModuleBundleActivator__uget_inputAutomationModuleInterface(this.contents)
 }
-and c_InputAutomationModuleBundleActivator__m_setInputAutomationModuleInterface_1__pA = (jp_this, jp_p_inputAutomationModuleInterface) => {
+and c_InputAutomationModuleBundleActivator__m_setInputAutomationModuleInterface_1__pA__xInputAutomationModuleFactoryInterfaceA = (jp_this, jp_p_inputAutomationModuleInterface) => {
   let this = ref(jp_this)
   let p_inputAutomationModuleInterface = ref(jp_p_inputAutomationModuleInterface)
   let l_inputAutomationModuleInterface = ref(0.0)
@@ -331,7 +331,7 @@ and c_InputAutomationModuleBundleActivator__m_getServiceFactory_0 = (jp_this) =>
   let this = ref(jp_this)
     c_InputAutomationModuleBundleActivator__uget_serviceFactory(this.contents)
 }
-and c_InputAutomationModuleBundleActivator__m_setServiceFactory_1__pO = (jp_this, jp_p_serviceObject) => {
+and c_InputAutomationModuleBundleActivator__m_setServiceFactory_1__pO__xServiceFactory = (jp_this, jp_p_serviceObject) => {
   let this = ref(jp_this)
   let p_serviceObject = ref(jp_p_serviceObject)
   let l_serviceObject = ref(0.0)

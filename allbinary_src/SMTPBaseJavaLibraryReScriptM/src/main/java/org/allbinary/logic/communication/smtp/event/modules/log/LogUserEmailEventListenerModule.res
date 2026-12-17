@@ -65,7 +65,7 @@ and c_LogUserEmailEventListenerModule__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_LogUserEmailEventListenerModule__m_onEmailSendRequest_1__pO = (jp_this, jp_p_userEmailInfoEvent) => {
+and c_LogUserEmailEventListenerModule__m_onEmailSendRequest_1__pO__xEmailEvent = (jp_this, jp_p_userEmailInfoEvent) => {
   let this = ref(jp_this)
   let p_userEmailInfoEvent = ref(jp_p_userEmailInfoEvent)
   let l_userEmailInfoEvent = ref(0.0)

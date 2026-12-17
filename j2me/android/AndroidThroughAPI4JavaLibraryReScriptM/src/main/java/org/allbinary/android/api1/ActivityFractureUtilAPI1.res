@@ -71,14 +71,14 @@ and c_ActivityFractureUtilAPI1__s_getInstance_0 = () => {
     ignore(c_ActivityFractureUtilAPI1__clinit())
     c_ActivityFractureUtilAPI1__sget_instance()
 }
-and c_ActivityFractureUtilAPI1__m_process_1__pO = (jp_this, jp_p_activity) => {
+and c_ActivityFractureUtilAPI1__m_process_1__pO__xActivity = (jp_this, jp_p_activity) => {
   let this = ref(jp_this)
   let p_activity = ref(jp_p_activity)
   let l_activity = ref(0.0)
     l_activity := p_activity.contents
     0.0
 }
-and c_ActivityFractureUtilAPI1__m_setFullScreen_1__pO = (jp_this, jp_p_activity) => {
+and c_ActivityFractureUtilAPI1__m_setFullScreen_1__pO__xActivity = (jp_this, jp_p_activity) => {
   let this = ref(jp_this)
   let p_activity = ref(jp_p_activity)
   let l_activity = ref(0.0)

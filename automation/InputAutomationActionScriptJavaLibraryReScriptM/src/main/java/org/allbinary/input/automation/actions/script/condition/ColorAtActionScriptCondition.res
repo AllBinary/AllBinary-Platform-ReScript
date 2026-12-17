@@ -61,7 +61,7 @@ and c_ColorAtActionScriptCondition__init_1 = (jp_this, jp_p_node) => {
   let l_actionNode = ref(0.0)
   let l_nodeList = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N72220 = ref(0.0)
+  let jfirst_N73518 = ref(0.0)
   let l_childNode = ref(0.0)
   let l_locationX = ref(0.0)
   let l_locationY = ref(0.0)
@@ -87,11 +87,11 @@ and c_ColorAtActionScriptCondition__init_1 = (jp_this, jp_p_node) => {
         throw(JReturn(0.0))
       }
       l_index := 0.0
-      jfirst_N72220 := 1.0
-      if !((jfirst_N72220.contents != 0.0)) {
+      jfirst_N73518 := 1.0
+      if !((jfirst_N73518.contents != 0.0)) {
         l_index := ji((l_index.contents +. 1.0))
       }
-      jfirst_N72220 := 0.0
+      jfirst_N73518 := 0.0
       try {
         while !(!((l_index.contents < jm_getLength_0(l_nodeList.contents)))) {
             l_childNode := jm_item_1__hI(l_nodeList.contents, l_index.contents)
@@ -99,7 +99,7 @@ and c_ColorAtActionScriptCondition__init_1 = (jp_this, jp_p_node) => {
               throw(JBreak)
             }
             if (jm_compareTo_1__hS(jm_getNodeName_0(l_childNode.contents), c_ColorAtActionScriptConditionData__sget_LOCATION_X()) == 0.0) {
-              l_locationX := c_DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode.contents)
+              l_locationX := c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode.contents)
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
@@ -108,7 +108,7 @@ and c_ColorAtActionScriptCondition__init_1 = (jp_this, jp_p_node) => {
                 throw(JBreak)
               }
             } else if (jm_compareTo_1__hS(jm_getNodeName_0(l_childNode.contents), c_ColorAtActionScriptConditionData__sget_LOCATION_Y()) == 0.0) {
-              l_locationY := c_DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode.contents)
+              l_locationY := c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode.contents)
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
@@ -117,7 +117,7 @@ and c_ColorAtActionScriptCondition__init_1 = (jp_this, jp_p_node) => {
                 throw(JBreak)
               }
             } else if (jm_compareTo_1__hS(jm_getNodeName_0(l_childNode.contents), c_ColorAtActionScriptConditionData__sget_MIN_RED()) == 0.0) {
-              l_string := c_DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode.contents)
+              l_string := c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode.contents)
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
@@ -126,7 +126,7 @@ and c_ColorAtActionScriptCondition__init_1 = (jp_this, jp_p_node) => {
                 throw(JBreak)
               }
             } else if (jm_compareTo_1__hS(jm_getNodeName_0(l_childNode.contents), c_ColorAtActionScriptConditionData__sget_MAX_RED()) == 0.0) {
-              l_string := c_DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode.contents)
+              l_string := c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode.contents)
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
@@ -135,7 +135,7 @@ and c_ColorAtActionScriptCondition__init_1 = (jp_this, jp_p_node) => {
                 throw(JBreak)
               }
             } else if (jm_compareTo_1__hS(jm_getNodeName_0(l_childNode.contents), c_ColorAtActionScriptConditionData__sget_MIN_GREEN()) == 0.0) {
-              l_string := c_DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode.contents)
+              l_string := c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode.contents)
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
@@ -144,7 +144,7 @@ and c_ColorAtActionScriptCondition__init_1 = (jp_this, jp_p_node) => {
                 throw(JBreak)
               }
             } else if (jm_compareTo_1__hS(jm_getNodeName_0(l_childNode.contents), c_ColorAtActionScriptConditionData__sget_MAX_GREEN()) == 0.0) {
-              l_string := c_DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode.contents)
+              l_string := c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode.contents)
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
@@ -153,7 +153,7 @@ and c_ColorAtActionScriptCondition__init_1 = (jp_this, jp_p_node) => {
                 throw(JBreak)
               }
             } else if (jm_compareTo_1__hS(jm_getNodeName_0(l_childNode.contents), c_ColorAtActionScriptConditionData__sget_MIN_BLUE()) == 0.0) {
-              l_string := c_DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode.contents)
+              l_string := c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode.contents)
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
@@ -162,7 +162,7 @@ and c_ColorAtActionScriptCondition__init_1 = (jp_this, jp_p_node) => {
                 throw(JBreak)
               }
             } else if (jm_compareTo_1__hS(jm_getNodeName_0(l_childNode.contents), c_ColorAtActionScriptConditionData__sget_MAX_BLUE()) == 0.0) {
-              l_string := c_DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode.contents)
+              l_string := c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode.contents)
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
@@ -171,10 +171,10 @@ and c_ColorAtActionScriptCondition__init_1 = (jp_this, jp_p_node) => {
                 throw(JBreak)
               }
             }
-          if !((jfirst_N72220.contents != 0.0)) {
+          if !((jfirst_N73518.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N72220 := 0.0
+          jfirst_N73518 := 0.0
         }
       } catch {
       | JBreak => ()
@@ -263,7 +263,7 @@ and c_ColorAtActionScriptCondition__m_getPoint_0 = (jp_this) => {
   let this = ref(jp_this)
     c_ColorAtActionScriptCondition__uget_point(this.contents)
 }
-and c_ColorAtActionScriptCondition__m_setPoint_1__pO = (jp_this, jp_p_point) => {
+and c_ColorAtActionScriptCondition__m_setPoint_1__pO__xPoint = (jp_this, jp_p_point) => {
   let this = ref(jp_this)
   let p_point = ref(jp_p_point)
   let l_point = ref(0.0)
@@ -332,14 +332,14 @@ and c_ColorAtActionScriptCondition__m_toHashMap_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ColorAtActionScriptCondition__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_ColorAtActionScriptCondition__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
   let l_node = ref(0.0)
   try {
     l_document := p_document.contents
-    l_node := c_BasicProfileActionScriptCondition__m_toXmlNode_1__hO(this.contents, l_document.contents)
+    l_node := c_BasicProfileActionScriptCondition__m_toXmlNode_1__hO__xDocument(this.contents, l_document.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -380,7 +380,7 @@ and c_ColorAtActionScriptCondition__m_shouldProcess_1__pL = (jp_this, jp_p_frame
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_colorCacheable := jm_get_1__hO(l_automaticCacheInterface.contents, l_colorInteger.contents)
+    l_colorCacheable := jm_get_1__hO__xInteger(l_automaticCacheInterface.contents, l_colorInteger.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -388,7 +388,7 @@ and c_ColorAtActionScriptCondition__m_shouldProcess_1__pL = (jp_this, jp_p_frame
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    if (jm_isInRange_1__hO(c_ColorAtActionScriptCondition__uget_colorRangeInterface(this.contents), l_color.contents) != 0.0) {
+    if (jm_isInRange_1__hO__xColor(c_ColorAtActionScriptCondition__uget_colorRangeInterface(this.contents), l_color.contents) != 0.0) {
       c_BasicProfileActionScriptCondition__m_shouldProcess_1__hL(this.contents, l_frame.contents)
     } else {
       0.0
@@ -418,7 +418,7 @@ and c_ColorAtActionScriptCondition__m_getColorRangeInterface_0 = (jp_this) => {
   let this = ref(jp_this)
     c_ColorAtActionScriptCondition__uget_colorRangeInterface(this.contents)
 }
-and c_ColorAtActionScriptCondition__m_setColorRangeInterface_1__pO = (jp_this, jp_p_colorRangeInterface) => {
+and c_ColorAtActionScriptCondition__m_setColorRangeInterface_1__pO__xColorRangeInterface = (jp_this, jp_p_colorRangeInterface) => {
   let this = ref(jp_this)
   let p_colorRangeInterface = ref(jp_p_colorRangeInterface)
   let l_colorRangeInterface = ref(0.0)

@@ -65,7 +65,7 @@ and c_QuoteHelperFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_QuoteHelperFactory__m_getInstance_2__pOO = (jp_this, jp_p_hashMap, jp_p_pageContext) => {
+and c_QuoteHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext = (jp_this, jp_p_hashMap, jp_p_pageContext) => {
   let this = ref(jp_this)
   let p_hashMap = ref(jp_p_hashMap)
   let p_pageContext = ref(jp_p_pageContext)

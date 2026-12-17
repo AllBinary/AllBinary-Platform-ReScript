@@ -92,12 +92,12 @@ and c_CurrentlyPressedTouchButtonSingleton__m_removeAt_1__pI = (jp_this, jp_p_in
     l_index := p_index.contents
     jm_removeAt_1__hI(c_CurrentlyPressedTouchButtonSingleton__uget_list(this.contents), l_index.contents)
 }
-and c_CurrentlyPressedTouchButtonSingleton__m_remove_1__pO = (jp_this, jp_p_touchButtonInput) => {
+and c_CurrentlyPressedTouchButtonSingleton__m_remove_1__pO__xTouchButtonInput = (jp_this, jp_p_touchButtonInput) => {
   let this = ref(jp_this)
   let p_touchButtonInput = ref(jp_p_touchButtonInput)
   let l_touchButtonInput = ref(0.0)
     l_touchButtonInput := p_touchButtonInput.contents
-    jm_remove_1__hO(c_CurrentlyPressedTouchButtonSingleton__uget_list(this.contents), l_touchButtonInput.contents)
+    jm_remove_1__hO__xTouchButtonInput(c_CurrentlyPressedTouchButtonSingleton__uget_list(this.contents), l_touchButtonInput.contents)
 }
 and c_CurrentlyPressedTouchButtonSingleton__m_get_1__pI = (jp_this, jp_p_index) => {
   let this = ref(jp_this)
@@ -106,20 +106,20 @@ and c_CurrentlyPressedTouchButtonSingleton__m_get_1__pI = (jp_this, jp_p_index) 
     l_index := p_index.contents
     jr_aget(jgetf_objectArray(c_CurrentlyPressedTouchButtonSingleton__uget_list(this.contents)), l_index.contents)
 }
-and c_CurrentlyPressedTouchButtonSingleton__m_contains_1__pO = (jp_this, jp_p_touchButtonInput) => {
+and c_CurrentlyPressedTouchButtonSingleton__m_contains_1__pO__xTouchButtonInput = (jp_this, jp_p_touchButtonInput) => {
   let this = ref(jp_this)
   let p_touchButtonInput = ref(jp_p_touchButtonInput)
   let l_touchButtonInput = ref(0.0)
     l_touchButtonInput := p_touchButtonInput.contents
-    jm_contains_1__hO(c_CurrentlyPressedTouchButtonSingleton__uget_list(this.contents), l_touchButtonInput.contents)
+    jm_contains_1__hO__xTouchButtonInput(c_CurrentlyPressedTouchButtonSingleton__uget_list(this.contents), l_touchButtonInput.contents)
 }
-and c_CurrentlyPressedTouchButtonSingleton__m_add_1__pO = (jp_this, jp_p_touchButtonInput) => {
+and c_CurrentlyPressedTouchButtonSingleton__m_add_1__pO__xTouchButtonInput = (jp_this, jp_p_touchButtonInput) => {
   let this = ref(jp_this)
   let p_touchButtonInput = ref(jp_p_touchButtonInput)
   let l_touchButtonInput = ref(0.0)
   try {
     l_touchButtonInput := p_touchButtonInput.contents
-    ignore(jm_add_1__hO(c_CurrentlyPressedTouchButtonSingleton__uget_list(this.contents), l_touchButtonInput.contents))
+    ignore(jm_add_1__hO__xTouchButtonInput(c_CurrentlyPressedTouchButtonSingleton__uget_list(this.contents), l_touchButtonInput.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

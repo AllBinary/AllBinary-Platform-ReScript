@@ -94,7 +94,7 @@ and c_InputAutomationBundleActivator__s_getBundleContext_0 = () => {
     ignore(c_InputAutomationBundleActivator__clinit())
     c_InputAutomationBundleActivator__sget_bundleContext()
 }
-and c_InputAutomationBundleActivator__m_start_1__pO = (jp_this, jp_p_bundleContext) => {
+and c_InputAutomationBundleActivator__m_start_1__pO__xBundleContext = (jp_this, jp_p_bundleContext) => {
   let this = ref(jp_this)
   let p_bundleContext = ref(jp_p_bundleContext)
   let l_bundleContext = ref(0.0)
@@ -175,7 +175,7 @@ and c_InputAutomationBundleActivator__m_useServices_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_InputAutomationBundleActivator__m_stop_1__pO = (jp_this, jp_p_context) => {
+and c_InputAutomationBundleActivator__m_stop_1__pO__xBundleContext = (jp_this, jp_p_context) => {
   let this = ref(jp_this)
   let p_context = ref(jp_p_context)
   let l_context = ref(0.0)

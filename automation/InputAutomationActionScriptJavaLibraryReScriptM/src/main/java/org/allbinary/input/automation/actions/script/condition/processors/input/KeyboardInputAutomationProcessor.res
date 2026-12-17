@@ -64,9 +64,9 @@ and c_KeyboardInputAutomationProcessor__s_process_1__pO = (jp_p_keyActionScriptI
   let l_inputRobotInterface = ref(0.0)
   let l_integer = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N70549 = ref(0.0)
-  let jfirst_N70748 = ref(0.0)
-  let jfirst_N70090 = ref(0.0)
+  let jfirst_N70651 = ref(0.0)
+  let jfirst_N70850 = ref(0.0)
+  let jfirst_N70192 = ref(0.0)
   let l_timeHelper = ref(0.0)
   let l_toLong = ref(0.0)
   try {
@@ -94,11 +94,11 @@ and c_KeyboardInputAutomationProcessor__s_process_1__pO = (jp_p_keyActionScriptI
     }
     if (jm_getDelayBetweenKeys_0(l_keyActionScriptInputInterface.contents) == 0.0) {
       l_index := 0.0
-      jfirst_N70549 := 1.0
-      if !((jfirst_N70549.contents != 0.0)) {
+      jfirst_N70651 := 1.0
+      if !((jfirst_N70651.contents != 0.0)) {
         l_index := ji((l_index.contents +. 1.0))
       }
-      jfirst_N70549 := 0.0
+      jfirst_N70651 := 0.0
       try {
         while !(!((l_index.contents < jr_alen(jm_getKeyArray_0(l_keyActionScriptInputInterface.contents))))) {
             if (jm_isPress_0(l_keyActionScriptInputInterface.contents) != 0.0) {
@@ -107,10 +107,10 @@ and c_KeyboardInputAutomationProcessor__s_process_1__pO = (jp_p_keyActionScriptI
                 throw(JBreak)
               }
             }
-          if !((jfirst_N70549.contents != 0.0)) {
+          if !((jfirst_N70651.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N70549 := 0.0
+          jfirst_N70651 := 0.0
         }
       } catch {
       | JBreak => ()
@@ -123,11 +123,11 @@ and c_KeyboardInputAutomationProcessor__s_process_1__pO = (jp_p_keyActionScriptI
         throw(JReturn(0.0))
       }
       l_index := ji((jr_alen(jm_getKeyArray_0(l_keyActionScriptInputInterface.contents)) -. 1.0))
-      jfirst_N70748 := 1.0
-      if !((jfirst_N70748.contents != 0.0)) {
+      jfirst_N70850 := 1.0
+      if !((jfirst_N70850.contents != 0.0)) {
         l_index := ji((l_index.contents -. 1.0))
       }
-      jfirst_N70748 := 0.0
+      jfirst_N70850 := 0.0
       try {
         while !(!((l_index.contents >= 0.0))) {
             if (jm_isRelease_0(l_keyActionScriptInputInterface.contents) != 0.0) {
@@ -136,10 +136,10 @@ and c_KeyboardInputAutomationProcessor__s_process_1__pO = (jp_p_keyActionScriptI
                 throw(JBreak)
               }
             }
-          if !((jfirst_N70748.contents != 0.0)) {
+          if !((jfirst_N70850.contents != 0.0)) {
             l_index := ji((l_index.contents -. 1.0))
           }
-          jfirst_N70748 := 0.0
+          jfirst_N70850 := 0.0
         }
       } catch {
       | JBreak => ()
@@ -149,11 +149,11 @@ and c_KeyboardInputAutomationProcessor__s_process_1__pO = (jp_p_keyActionScriptI
       }
     } else {
       l_index := 0.0
-      jfirst_N70090 := 1.0
-      if !((jfirst_N70090.contents != 0.0)) {
+      jfirst_N70192 := 1.0
+      if !((jfirst_N70192.contents != 0.0)) {
         l_index := ji((l_index.contents +. 1.0))
       }
-      jfirst_N70090 := 0.0
+      jfirst_N70192 := 0.0
       try {
         while !(!((l_index.contents < jr_alen(jm_getKeyArray_0(l_keyActionScriptInputInterface.contents))))) {
             if (jm_isPress_0(l_keyActionScriptInputInterface.contents) != 0.0) {
@@ -191,10 +191,10 @@ and c_KeyboardInputAutomationProcessor__s_process_1__pO = (jp_p_keyActionScriptI
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-          if !((jfirst_N70090.contents != 0.0)) {
+          if !((jfirst_N70192.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N70090 := 0.0
+          jfirst_N70192 := 0.0
         }
       } catch {
       | JBreak => ()

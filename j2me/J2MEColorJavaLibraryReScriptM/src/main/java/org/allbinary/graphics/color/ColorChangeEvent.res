@@ -69,7 +69,7 @@ and c_ColorChangeEvent__new_1 = (jp_p_anyType) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ColorChangeEvent__m_setBasicColorP_1__pO = (jp_this, jp_p_basicColor) => {
+and c_ColorChangeEvent__m_setBasicColorP_1__pO__xBasicColor = (jp_this, jp_p_basicColor) => {
   let this = ref(jp_this)
   let p_basicColor = ref(jp_p_basicColor)
   let l_basicColor = ref(0.0)

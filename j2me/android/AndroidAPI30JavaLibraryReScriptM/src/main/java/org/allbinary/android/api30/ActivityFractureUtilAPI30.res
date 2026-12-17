@@ -71,7 +71,7 @@ and c_ActivityFractureUtilAPI30__s_getInstance_0 = () => {
     ignore(c_ActivityFractureUtilAPI30__clinit())
     c_ActivityFractureUtilAPI30__sget_instance30()
 }
-and c_ActivityFractureUtilAPI30__m_setFullScreen_1__pO = (jp_this, jp_p_activity) => {
+and c_ActivityFractureUtilAPI30__m_setFullScreen_1__pO__xActivity = (jp_this, jp_p_activity) => {
   let this = ref(jp_this)
   let p_activity = ref(jp_p_activity)
   let l_activity = ref(0.0)

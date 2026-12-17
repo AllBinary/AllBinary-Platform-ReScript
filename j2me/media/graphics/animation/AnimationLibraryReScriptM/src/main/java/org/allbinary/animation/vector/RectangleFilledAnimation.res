@@ -49,7 +49,7 @@ and c_RectangleFilledAnimation__init_3 = (jp_this, jp_p_width, jp_p_height, jp_p
     ignore(c_RectangleFilledAnimation__initFields(this.contents))
     ignore(c_RectangleFilledAnimation__uset_widthP(this.contents, l_width.contents))
     ignore(c_RectangleFilledAnimation__uset_heightP(this.contents, l_height.contents))
-    ignore(jm_setBasicColorP_1__hO(this.contents, l_basicColor.contents))
+    ignore(jm_setBasicColorP_1__hO__xBasicColor(this.contents, l_basicColor.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -79,7 +79,7 @@ and c_RectangleFilledAnimation__m_nextFrame_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_RectangleFilledAnimation__m_paintXY_3__pOII = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
+and c_RectangleFilledAnimation__m_paintXY_3__pOII__xGraphics_int_int = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_x = ref(jp_p_x)
@@ -124,13 +124,13 @@ and c_RectangleFilledAnimation__m_getBasicColorP_0 = (jp_this) => {
   let this = ref(jp_this)
     c_Animation__m_getBasicColorP_0(this.contents)
 }
-and c_RectangleFilledAnimation__m_setBasicColorP_1__pO = (jp_this, jp_p_basicColor) => {
+and c_RectangleFilledAnimation__m_setBasicColorP_1__pO__xBasicColor = (jp_this, jp_p_basicColor) => {
   let this = ref(jp_this)
   let p_basicColor = ref(jp_p_basicColor)
   let l_basicColor = ref(0.0)
   try {
     l_basicColor := p_basicColor.contents
-    ignore(c_Animation__m_setBasicColorP_1__hO(this.contents, l_basicColor.contents))
+    ignore(c_Animation__m_setBasicColorP_1__hO__xBasicColor(this.contents, l_basicColor.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

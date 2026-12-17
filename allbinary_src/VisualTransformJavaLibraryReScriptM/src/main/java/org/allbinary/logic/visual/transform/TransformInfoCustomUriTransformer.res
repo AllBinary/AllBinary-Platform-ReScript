@@ -44,11 +44,11 @@ and c_TransformInfoCustomUriTransformer__init_2 = (jp_this, jp_p_abeClientInform
       throw(JReturn(0.0))
     }
     ignore(c_TransformInfoCustomUriTransformer__initFields(this.contents))
-    l_transformInfoObjectConfigInterface := jm_getInstance_2__hOO(c_TransformInfoObjectConfigAndManipulatorFactory__s_getInstance_0(), l_abeClientInformation.contents, l_transformInfoInterface.contents)
+    l_transformInfoObjectConfigInterface := jm_getInstance_2__hOO__xAbeClientInformationInterface_TransformInfoInterface(c_TransformInfoObjectConfigAndManipulatorFactory__s_getInstance_0(), l_abeClientInformation.contents, l_transformInfoInterface.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setURIResolver_1__hO(this.contents, c_CustomUriResolver__new_2(jm_getImportUriPath_0(l_transformInfoObjectConfigInterface.contents), jm_getURIResolver_0(this.contents))))
+    ignore(jm_setURIResolver_1__hO__xURIResolver(this.contents, c_CustomUriResolver__new_2(jm_getImportUriPath_0(l_transformInfoObjectConfigInterface.contents), jm_getURIResolver_0(this.contents))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

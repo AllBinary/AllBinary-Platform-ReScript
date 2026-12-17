@@ -89,7 +89,7 @@ and c_GenericProfileActionScriptJPanel__m_updateJTree_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setModel_1__hO(jm_getActionScriptJTree_0(this.contents), l_defaultTreeModel.contents))
+    ignore(jm_setModel_1__hO__xDefaultTreeModel(jm_getActionScriptJTree_0(this.contents), l_defaultTreeModel.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -110,7 +110,7 @@ and c_GenericProfileActionScriptJPanel__m_getGenericProfileActionScript_0 = (jp_
   let this = ref(jp_this)
     c_GenericProfileActionScriptJPanel__uget_genericProfileActionScript(this.contents)
 }
-and c_GenericProfileActionScriptJPanel__m_setGenericProfileActionScript_1__pO = (jp_this, jp_p_genericProfileActionScript) => {
+and c_GenericProfileActionScriptJPanel__m_setGenericProfileActionScript_1__pO__xGenericProfileActionScript = (jp_this, jp_p_genericProfileActionScript) => {
   let this = ref(jp_this)
   let p_genericProfileActionScript = ref(jp_p_genericProfileActionScript)
   let l_genericProfileActionScript = ref(0.0)
@@ -122,7 +122,7 @@ and c_GenericProfileActionScriptJPanel__m_getActionScriptJTree_0 = (jp_this) => 
   let this = ref(jp_this)
     c_GenericProfileActionScriptJPanel__uget_actionScriptJTree(this.contents)
 }
-and c_GenericProfileActionScriptJPanel__m_setActionScriptJTree_1__pO = (jp_this, jp_p_actionScriptJTree) => {
+and c_GenericProfileActionScriptJPanel__m_setActionScriptJTree_1__pO__xJTree = (jp_this, jp_p_actionScriptJTree) => {
   let this = ref(jp_this)
   let p_actionScriptJTree = ref(jp_p_actionScriptJTree)
   let l_actionScriptJTree = ref(0.0)
@@ -141,15 +141,15 @@ and c_GenericProfileActionScriptJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_GenericProfileActionScriptJPanel__u_setLayout_1__hO(this.contents, c_GridLayout__new_2(1.0, 0.0)))
+    ignore(c_GenericProfileActionScriptJPanel__u_setLayout_1__hO__xGridLayout(this.contents, c_GridLayout__new_2(1.0, 0.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setPreferredSize_1__hO(c_GenericProfileActionScriptJPanel__uget_actionScriptJTree(this.contents), c_Dimension__new_2(500.0, 500.0)))
+    ignore(jm_setPreferredSize_1__hO__xDimension(c_GenericProfileActionScriptJPanel__uget_actionScriptJTree(this.contents), c_Dimension__new_2(500.0, 500.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addMouseListener_1__hO(c_GenericProfileActionScriptJPanel__uget_actionScriptJTree(this.contents), c_GenericProfileActionScriptJPanel_1__new_1(this.contents)))
+    ignore(jm_addMouseListener_1__hO__xMouseAdapter(c_GenericProfileActionScriptJPanel__uget_actionScriptJTree(this.contents), c_GenericProfileActionScriptJPanel_1__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -166,7 +166,7 @@ and c_GenericProfileActionScriptJPanel__m_initComponents_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GenericProfileActionScriptJPanel__m_actionScriptJTreeMouseReleased_1__pO = (jp_this, jp_p_evt) => {
+and c_GenericProfileActionScriptJPanel__m_actionScriptJTreeMouseReleased_1__pO__xMouseEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -209,7 +209,7 @@ and c_GenericProfileActionScriptJPanel__m_actionScriptJTreeMouseReleased_1__pO =
   | JReturn(jrv) => jrv
   }
 }
-and c_GenericProfileActionScriptJPanel__m_actionScriptJTreeMouseClicked_1__pO = (jp_this, jp_p_evt) => {
+and c_GenericProfileActionScriptJPanel__m_actionScriptJTreeMouseClicked_1__pO__xMouseEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -245,13 +245,13 @@ and c_GenericProfileActionScriptJPanel_1__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GenericProfileActionScriptJPanel_1__m_mouseClicked_1__pO = (jp_this, jp_p_evt) => {
+and c_GenericProfileActionScriptJPanel_1__m_mouseClicked_1__pO__xMouseEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_GenericProfileActionScriptJPanel_1__u_actionScriptJTreeMouseClicked_1__hU(this.contents, l_evt.contents))
+    ignore(c_GenericProfileActionScriptJPanel_1__u_actionScriptJTreeMouseClicked_1__hU__xMouseEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -260,13 +260,13 @@ and c_GenericProfileActionScriptJPanel_1__m_mouseClicked_1__pO = (jp_this, jp_p_
   | JReturn(jrv) => jrv
   }
 }
-and c_GenericProfileActionScriptJPanel_1__m_mouseReleased_1__pO = (jp_this, jp_p_evt) => {
+and c_GenericProfileActionScriptJPanel_1__m_mouseReleased_1__pO__xMouseEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_GenericProfileActionScriptJPanel_1__u_actionScriptJTreeMouseReleased_1__hU(this.contents, l_evt.contents))
+    ignore(c_GenericProfileActionScriptJPanel_1__u_actionScriptJTreeMouseReleased_1__hU__xMouseEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

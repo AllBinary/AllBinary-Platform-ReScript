@@ -69,7 +69,7 @@ and c_ColorFillPaintable__new_1 = (jp_p_basicColor) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ColorFillPaintable__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_ColorFillPaintable__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)

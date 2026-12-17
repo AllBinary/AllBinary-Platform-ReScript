@@ -62,7 +62,7 @@ and c_VisitorFileFilter__new_1 = (jp_p_booleanVisitorInterface) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_VisitorFileFilter__m_accept_1__pO = (jp_this, jp_p_file) => {
+and c_VisitorFileFilter__m_accept_1__pO__xFile = (jp_this, jp_p_file) => {
   let this = ref(jp_this)
   let p_file = ref(jp_p_file)
   let l_file = ref(0.0)
@@ -70,11 +70,11 @@ and c_VisitorFileFilter__m_accept_1__pO = (jp_this, jp_p_file) => {
   let l_isFileAcceptable = ref(0.0)
   try {
     l_file := p_file.contents
-    l_abFile := c_FileWrapperUtil__s_wrapFile_1__hO(l_file.contents)
+    l_abFile := c_FileWrapperUtil__s_wrapFile_1__hO__xFile(l_file.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_isFileAcceptable := jm_booleanValue_0((jm_visit_1__hO(c_VisitorFileFilter__uget_booleanVisitorInterface(this.contents), l_abFile.contents)))
+    l_isFileAcceptable := jm_booleanValue_0((jm_visit_1__hO__xAbFile(c_VisitorFileFilter__uget_booleanVisitorInterface(this.contents), l_abFile.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -83,14 +83,14 @@ and c_VisitorFileFilter__m_accept_1__pO = (jp_this, jp_p_file) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_VisitorFileFilter__m_accept_1__pO = (jp_this, jp_p_file) => {
+and c_VisitorFileFilter__m_accept_1__pO__xAbFile = (jp_this, jp_p_file) => {
   let this = ref(jp_this)
   let p_file = ref(jp_p_file)
   let l_file = ref(0.0)
   let l_isFileAcceptable = ref(0.0)
   try {
     l_file := p_file.contents
-    l_isFileAcceptable := jm_booleanValue_0((jm_visit_1__hO(c_VisitorFileFilter__uget_booleanVisitorInterface(this.contents), l_file.contents)))
+    l_isFileAcceptable := jm_booleanValue_0((jm_visit_1__hO__xAbFile(c_VisitorFileFilter__uget_booleanVisitorInterface(this.contents), l_file.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

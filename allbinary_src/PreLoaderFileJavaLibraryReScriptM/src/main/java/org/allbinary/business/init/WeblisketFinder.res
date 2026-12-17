@@ -142,7 +142,7 @@ and c_WeblisketFinder__m_findAll_1__pS = (jp_this, jp_p_path) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_WeblisketFinder__m_getInstallationPath_1__pO = (jp_this, jp_p_file) => {
+and c_WeblisketFinder__m_getInstallationPath_1__pO__xAbFile = (jp_this, jp_p_file) => {
   let this = ref(jp_this)
   let p_file = ref(jp_p_file)
   let l_file = ref(0.0)

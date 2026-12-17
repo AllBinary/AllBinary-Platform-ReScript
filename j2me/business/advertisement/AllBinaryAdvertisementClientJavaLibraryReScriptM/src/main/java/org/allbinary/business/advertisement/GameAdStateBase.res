@@ -70,14 +70,14 @@ and c_GameAdStateBase__new_1 = (jp_p_adConfiguration) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GameAdStateBase__m_initViewArray_1__pA = (jp_this, jp_p_viewArray) => {
+and c_GameAdStateBase__m_initViewArray_1__pA__xAnyA = (jp_this, jp_p_viewArray) => {
   let this = ref(jp_this)
   let p_viewArray = ref(jp_p_viewArray)
   let l_viewArray = ref(0.0)
     l_viewArray := p_viewArray.contents
     0.0
 }
-and c_GameAdStateBase__m_onStart_1__pO = (jp_this, jp_p_anyType) => {
+and c_GameAdStateBase__m_onStart_1__pO__xAny = (jp_this, jp_p_anyType) => {
   let this = ref(jp_this)
   let p_anyType = ref(jp_p_anyType)
   let l_anyType = ref(0.0)
@@ -115,7 +115,7 @@ and c_GameAdStateBase__m_hide_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_GameAdStateBase__m_onEvent_1__pO = (jp_this, jp_p_eventObject) => {
+and c_GameAdStateBase__m_onEvent_1__pO__xAllBinaryEventObject = (jp_this, jp_p_eventObject) => {
   let this = ref(jp_this)
   let p_eventObject = ref(jp_p_eventObject)
   let l_eventObject = ref(0.0)
@@ -130,7 +130,7 @@ and c_GameAdStateBase__m_onEvent_1__pO = (jp_this, jp_p_eventObject) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GameAdStateBase__m_processAdState_2__pOO = (jp_this, jp_p_gameState, jp_p_gameType) => {
+and c_GameAdStateBase__m_processAdState_2__pOO__xGameState_GameType = (jp_this, jp_p_gameState, jp_p_gameType) => {
   let this = ref(jp_this)
   let p_gameState = ref(jp_p_gameState)
   let p_gameType = ref(jp_p_gameType)

@@ -127,7 +127,7 @@ and c_NullPathFindingLayer__m_getHudPaintable_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_NullPathFindingLayer__m_handleCost_1__pO = (jp_this, jp_p_ownerLayer) => {
+and c_NullPathFindingLayer__m_handleCost_1__pO__xPathFindingLayerInterface = (jp_this, jp_p_ownerLayer) => {
   let this = ref(jp_this)
   let p_ownerLayer = ref(jp_p_ownerLayer)
   let l_ownerLayer = ref(0.0)
@@ -166,7 +166,7 @@ and c_NullPathFindingLayer__m_getRTSLayer2LogHelper_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_NullPathFindingLayer__m_setTarget_1__pO = (jp_this, jp_p_targetGameLayer) => {
+and c_NullPathFindingLayer__m_setTarget_1__pO__xPathFindingLayerInterface = (jp_this, jp_p_targetGameLayer) => {
   let this = ref(jp_this)
   let p_targetGameLayer = ref(jp_p_targetGameLayer)
   let l_targetGameLayer = ref(0.0)
@@ -181,7 +181,7 @@ and c_NullPathFindingLayer__m_setTarget_1__pO = (jp_this, jp_p_targetGameLayer) 
   | JReturn(jrv) => jrv
   }
 }
-and c_NullPathFindingLayer__m_init_2__pOO = (jp_this, jp_p_geographicMapCellHistory, jp_p_geographicMapCellPositionBasicArrayList) => {
+and c_NullPathFindingLayer__m_init_2__pOO__xGeographicMapCellHistory_BasicArrayList = (jp_this, jp_p_geographicMapCellHistory, jp_p_geographicMapCellPositionBasicArrayList) => {
   let this = ref(jp_this)
   let p_geographicMapCellHistory = ref(jp_p_geographicMapCellHistory)
   let p_geographicMapCellPositionBasicArrayList = ref(jp_p_geographicMapCellPositionBasicArrayList)
@@ -199,7 +199,7 @@ and c_NullPathFindingLayer__m_init_2__pOO = (jp_this, jp_p_geographicMapCellHist
   | JReturn(jrv) => jrv
   }
 }
-and c_NullPathFindingLayer__m_getMoveOutOfBuildAreaPath_1__pO = (jp_this, jp_p_geographicMapCellPosition) => {
+and c_NullPathFindingLayer__m_getMoveOutOfBuildAreaPath_1__pO__xGeographicMapCellPosition = (jp_this, jp_p_geographicMapCellPosition) => {
   let this = ref(jp_this)
   let p_geographicMapCellPosition = ref(jp_p_geographicMapCellPosition)
   let l_geographicMapCellPosition = ref(0.0)
@@ -214,7 +214,7 @@ and c_NullPathFindingLayer__m_getMoveOutOfBuildAreaPath_1__pO = (jp_this, jp_p_g
   | JReturn(jrv) => jrv
   }
 }
-and c_NullPathFindingLayer__m_setClosestGeographicMapCellHistory_1__pO = (jp_this, jp_p_pathsList) => {
+and c_NullPathFindingLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList = (jp_this, jp_p_pathsList) => {
   let this = ref(jp_this)
   let p_pathsList = ref(jp_p_pathsList)
   let l_pathsList = ref(0.0)
@@ -229,7 +229,7 @@ and c_NullPathFindingLayer__m_setClosestGeographicMapCellHistory_1__pO = (jp_thi
   | JReturn(jrv) => jrv
   }
 }
-and c_NullPathFindingLayer__m_teleportTo_1__pO = (jp_this, jp_p_geographicMapCellPosition) => {
+and c_NullPathFindingLayer__m_teleportTo_1__pO__xGeographicMapCellPosition = (jp_this, jp_p_geographicMapCellPosition) => {
   let this = ref(jp_this)
   let p_geographicMapCellPosition = ref(jp_p_geographicMapCellPosition)
   let l_geographicMapCellPosition = ref(0.0)
@@ -340,7 +340,7 @@ and c_NullPathFindingLayer__m_trackToDXY_2__pII = (jp_this, jp_p_dx, jp_p_dy) =>
   | JReturn(jrv) => jrv
   }
 }
-and c_NullPathFindingLayer__m_buildingChase_2__pOO = (jp_this, jp_p_allbinaryLayer, jp_p_cellPosition) => {
+and c_NullPathFindingLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition = (jp_this, jp_p_allbinaryLayer, jp_p_cellPosition) => {
   let this = ref(jp_this)
   let p_allbinaryLayer = ref(jp_p_allbinaryLayer)
   let p_cellPosition = ref(jp_p_cellPosition)

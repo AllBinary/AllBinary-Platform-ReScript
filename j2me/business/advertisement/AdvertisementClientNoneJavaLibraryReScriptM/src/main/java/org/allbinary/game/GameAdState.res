@@ -64,20 +64,20 @@ and c_GameAdState__new_1 = (jp_p_adConfiguration) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GameAdState__m_onVirtualKeyboardEvent_1__pO = (jp_this, jp_p_virtualKeyboardEvent) => {
+and c_GameAdState__m_onVirtualKeyboardEvent_1__pO__xVirtualKeyboardEvent = (jp_this, jp_p_virtualKeyboardEvent) => {
   let this = ref(jp_this)
   let p_virtualKeyboardEvent = ref(jp_p_virtualKeyboardEvent)
   let l_virtualKeyboardEvent = ref(0.0)
     l_virtualKeyboardEvent := p_virtualKeyboardEvent.contents
     0.0
 }
-and c_GameAdState__m_onEvent_1__pO = (jp_this, jp_p_eventObject) => {
+and c_GameAdState__m_onEvent_1__pO__xAllBinaryEventObject = (jp_this, jp_p_eventObject) => {
   let this = ref(jp_this)
   let p_eventObject = ref(jp_p_eventObject)
   let l_eventObject = ref(0.0)
   try {
     l_eventObject := p_eventObject.contents
-    ignore(c_GameAdStateBase__m_onEvent_1__hO(this.contents, l_eventObject.contents))
+    ignore(c_GameAdStateBase__m_onEvent_1__hO__xAllBinaryEventObject(this.contents, l_eventObject.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

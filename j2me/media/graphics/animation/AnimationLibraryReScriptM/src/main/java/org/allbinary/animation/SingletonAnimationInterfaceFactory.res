@@ -69,14 +69,14 @@ and c_SingletonAnimationInterfaceFactory__m_getInstance_1__pI = (jp_this, jp_p_i
     l_instanceId := p_instanceId.contents
     c_SingletonAnimationInterfaceFactory__uget_animationInterface(this.contents)
 }
-and c_SingletonAnimationInterfaceFactory__m_getInstanceAnimation_1__pO = (jp_this, jp_p_animationInterface) => {
+and c_SingletonAnimationInterfaceFactory__m_getInstanceAnimation_1__pO__xAnimation = (jp_this, jp_p_animationInterface) => {
   let this = ref(jp_this)
   let p_animationInterface = ref(jp_p_animationInterface)
   let l_animationInterface = ref(0.0)
     l_animationInterface := p_animationInterface.contents
     c_SingletonAnimationInterfaceFactory__uget_animationInterface(this.contents)
 }
-and c_SingletonAnimationInterfaceFactory__m_setInitialScale_1__pO = (jp_this, jp_p_scaleProperties) => {
+and c_SingletonAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties = (jp_this, jp_p_scaleProperties) => {
   let this = ref(jp_this)
   let p_scaleProperties = ref(jp_p_scaleProperties)
   let l_scaleProperties = ref(0.0)

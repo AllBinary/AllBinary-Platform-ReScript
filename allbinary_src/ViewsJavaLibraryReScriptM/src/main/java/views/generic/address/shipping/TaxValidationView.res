@@ -66,7 +66,7 @@ and c_TaxValidationView__m_isValid_0 = (jp_this) => {
   let l_streetAddressList = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N72579 = ref(0.0)
+  let jfirst_N73707 = ref(0.0)
   let l_aStreetAddress = ref(0.0)
   try {
     l_billingAddressesEntity := c_ShippingAddressesEntity__new_1(jm_getUserName_0(jm_getWeblisketSession_0(this.contents)))
@@ -85,11 +85,11 @@ and c_TaxValidationView__m_isValid_0 = (jp_this) => {
         throw(JReturn(0.0))
       }
       l_index := 0.0
-      jfirst_N72579 := 1.0
-      if !((jfirst_N72579.contents != 0.0)) {
+      jfirst_N73707 := 1.0
+      if !((jfirst_N73707.contents != 0.0)) {
         l_index := ji((l_index.contents +. 1.0))
       }
-      jfirst_N72579 := 0.0
+      jfirst_N73707 := 0.0
       try {
         while !(!((l_index.contents < l_size.contents))) {
             l_aStreetAddress := jm_get_1__hI(l_streetAddressList.contents, l_index.contents)
@@ -100,10 +100,10 @@ and c_TaxValidationView__m_isValid_0 = (jp_this) => {
               ignore(c_TaxValidationView__uset_streetAddress(this.contents, l_aStreetAddress.contents))
               throw(JReturn(1.0))
             }
-          if !((jfirst_N72579.contents != 0.0)) {
+          if !((jfirst_N73707.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N72579 := 0.0
+          jfirst_N73707 := 0.0
         }
       } catch {
       | JBreak => ()
@@ -125,7 +125,7 @@ and c_TaxValidationView__m_toValidationInfoDoc_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_TaxValidationView__m_toValidationInfoNode_1__pO = (jp_this, jp_p_document) => {
+and c_TaxValidationView__m_toValidationInfoNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)

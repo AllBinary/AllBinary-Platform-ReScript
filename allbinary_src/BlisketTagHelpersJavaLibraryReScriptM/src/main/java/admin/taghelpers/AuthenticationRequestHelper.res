@@ -207,7 +207,7 @@ and c_AuthenticationRequestHelper__m_newPassword_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_update_2__hSO(c_UserEntityFactory__s_getInstance_0(), l_userName.contents, l_newPasswordHashMap.contents))
+          ignore(jm_update_2__hSO__xString_HashMap(c_UserEntityFactory__s_getInstance_0(), l_userName.contents, l_newPasswordHashMap.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -332,7 +332,7 @@ and c_AuthenticationRequestHelper__m_changePassword_0 = (jp_this) => {
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_update_2__hSO(c_UserEntityFactory__s_getInstance_0(), l_userName.contents, l_newPasswordHashMap.contents))
+            ignore(jm_update_2__hSO__xString_HashMap(c_UserEntityFactory__s_getInstance_0(), l_userName.contents, l_newPasswordHashMap.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -375,7 +375,7 @@ and c_AuthenticationRequestHelper__m_changePassword_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AuthenticationRequestHelper__m_isRoleValid_3__pSSO = (jp_this, jp_p_userName, jp_p_password, jp_p_roles) => {
+and c_AuthenticationRequestHelper__m_isRoleValid_3__pSSO__xString_String_BasicArrayList = (jp_this, jp_p_userName, jp_p_password, jp_p_roles) => {
   let this = ref(jp_this)
   let p_userName = ref(jp_p_userName)
   let p_password = ref(jp_p_password)
@@ -388,7 +388,7 @@ and c_AuthenticationRequestHelper__m_isRoleValid_3__pSSO = (jp_this, jp_p_userNa
   let l_basicUserRoleArray = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N76388 = ref(0.0)
+  let jfirst_N76490 = ref(0.0)
   let l_nextRole = ref(0.0)
   let l_stringBuffer = ref(0.0)
   let l_e = ref(0.0)
@@ -418,19 +418,19 @@ and c_AuthenticationRequestHelper__m_isRoleValid_3__pSSO = (jp_this, jp_p_userNa
           }
           l_size := jr_alen(l_basicUserRoleArray.contents)
           l_index := 0.0
-          jfirst_N76388 := 1.0
-          if !((jfirst_N76388.contents != 0.0)) {
+          jfirst_N76490 := 1.0
+          if !((jfirst_N76490.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N76388 := 0.0
+          jfirst_N76490 := 0.0
           try {
             while !(!((l_index.contents < l_size.contents))) {
                 l_nextRole := jr_aget(l_basicUserRoleArray.contents, l_index.contents)
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                if (jm_equals_1__hO(jm_getBasicUserRole_0(jm_getRole_0(l_userInterface.contents)), l_nextRole.contents) != 0.0) {
-                  ignore(jm_validateSession_1__hO(l_userInterface.contents, c_AuthenticationRequestHelper__uget_weblisketSession(this.contents)))
+                if (jm_equals_1__hO__xBasicUserRole(jm_getBasicUserRole_0(jm_getRole_0(l_userInterface.contents)), l_nextRole.contents) != 0.0) {
+                  ignore(jm_validateSession_1__hO__xWeblisketSessionInterface(l_userInterface.contents, c_AuthenticationRequestHelper__uget_weblisketSession(this.contents)))
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
@@ -444,10 +444,10 @@ and c_AuthenticationRequestHelper__m_isRoleValid_3__pSSO = (jp_this, jp_p_userNa
                   }
                   throw(JReturn(1.0))
                 }
-              if !((jfirst_N76388.contents != 0.0)) {
+              if !((jfirst_N76490.contents != 0.0)) {
                 l_index := ji((l_index.contents +. 1.0))
               }
-              jfirst_N76388 := 0.0
+              jfirst_N76490 := 0.0
             }
           } catch {
           | JBreak => ()

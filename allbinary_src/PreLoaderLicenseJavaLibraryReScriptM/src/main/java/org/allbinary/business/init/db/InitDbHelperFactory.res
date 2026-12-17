@@ -96,7 +96,7 @@ and c_InitDbHelperFactory__s_getInstance_2__pOO = (jp_p_abeClientInformation, jp
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_anyType := jm_getInstance_4__hOSAA(c_AbeFactory__s_getInstance_0(), l_abeClientInformation.contents, c_InitDbHelperFactory__uget_CLASSNAME(0.0), l_classes.contents, l_params.contents)
+    l_anyType := jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA(c_AbeFactory__s_getInstance_0(), l_abeClientInformation.contents, c_InitDbHelperFactory__uget_CLASSNAME(0.0), l_classes.contents, l_params.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

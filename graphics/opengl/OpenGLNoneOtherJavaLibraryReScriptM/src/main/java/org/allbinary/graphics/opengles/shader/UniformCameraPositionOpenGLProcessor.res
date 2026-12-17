@@ -64,7 +64,7 @@ and c_UniformCameraPositionOpenGLProcessor__new_2 = (jp_p_shaderComposite, jp_p_
   | JReturn(jrv) => jrv
   }
 }
-and c_UniformCameraPositionOpenGLProcessor__m_process_2__pOO = (jp_this, jp_p_gl, jp_p_anyType) => {
+and c_UniformCameraPositionOpenGLProcessor__m_process_2__pOO__xGL10_Any = (jp_this, jp_p_gl, jp_p_anyType) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let p_anyType = ref(jp_p_anyType)

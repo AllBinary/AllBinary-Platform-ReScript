@@ -64,7 +64,7 @@ and c_AllBinaryRendererBase3__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AllBinaryRendererBase3__m_update_1__pO = (jp_this, jp_p_gl) => {
+and c_AllBinaryRendererBase3__m_update_1__pO__xGL10 = (jp_this, jp_p_gl) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let l_gl = ref(0.0)
@@ -78,7 +78,7 @@ and c_AllBinaryRendererBase3__m_update_1__pO = (jp_this, jp_p_gl) => {
             throw(JBreak)
           }
           if (l_openGLESImage.contents != 0.0) {
-            ignore(jm_set_1__hO(l_openGLESImage.contents, l_gl.contents))
+            ignore(jm_set_1__hO__xGL10(l_openGLESImage.contents, l_gl.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -95,13 +95,13 @@ and c_AllBinaryRendererBase3__m_update_1__pO = (jp_this, jp_p_gl) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AllBinaryRendererBase3__m_add_1__pO = (jp_this, jp_p_image) => {
+and c_AllBinaryRendererBase3__m_add_1__pO__xImage = (jp_this, jp_p_image) => {
   let this = ref(jp_this)
   let p_image = ref(jp_p_image)
   let l_image = ref(0.0)
   try {
     l_image := p_image.contents
-    ignore(jm_add_1__hO(c_AllBinaryRendererBase3__uget_list(this.contents), l_image.contents))
+    ignore(jm_add_1__hO__xImage(c_AllBinaryRendererBase3__uget_list(this.contents), l_image.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

@@ -183,7 +183,7 @@ and c_TransformInfo__new_5 = (jp_p_name, jp_p_objectFileName, jp_p_objectConfigF
   | JReturn(jrv) => jrv
   }
 }
-and c_TransformInfo__m_override_1__pO = (jp_this, jp_p_hashMap) => {
+and c_TransformInfo__m_override_1__pO__xHashMap = (jp_this, jp_p_hashMap) => {
   let this = ref(jp_this)
   let p_hashMap = ref(jp_p_hashMap)
   let l_hashMap = ref(0.0)
@@ -294,7 +294,7 @@ and c_TransformInfo__m_override_1__pO = (jp_this, jp_p_hashMap) => {
           throw(JReturn(0.0))
         }
       }
-      l_fileDataString := jm_get_1__hO(c_CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(c_TransformInfoObjectData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(c_TransformInfoObjectData__s_getInstance_0())), c_AbPath__new_2(jm_toString_0(l_fileAbPath.contents), l_aObject.contents))
+      l_fileDataString := jm_get_1__hO__xAbPath(c_CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(c_TransformInfoObjectData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(c_TransformInfoObjectData__s_getInstance_0())), c_AbPath__new_2(jm_toString_0(l_fileAbPath.contents), l_aObject.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -302,14 +302,14 @@ and c_TransformInfo__m_override_1__pO = (jp_this, jp_p_hashMap) => {
         ignore(c_TransformInfo__uset_anyType(this.contents, l_fileDataString.contents))
       }
     }
-    if (jnot(jm_isEmpty_1__hO(l_stringValidationUtil.contents, jm_get_1__hS(l_hashMap.contents, jgetf_OBJECTCONFIG(l_transformInfoData.contents)))) != 0.0) {
+    if (jnot(jm_isEmpty_1__hO__xString(l_stringValidationUtil.contents, jm_get_1__hS(l_hashMap.contents, jgetf_OBJECTCONFIG(l_transformInfoData.contents)))) != 0.0) {
       if (jm_contains_1__hU(c_LogConfigTypes__sget_LOGGING(), jgetf_VIEW(c_LogConfigTypeFactory__s_getInstance_0())) != 0.0) {
         ignore(jm_putF_3__hSOS(c_TransformInfo__uget_logUtil(this.contents), jr_concat(jr_str(jr_lit("jls_96ba694f038c572f")), jm_getName_0(this.contents)), this.contents, jr_str(jr_lit("jls_19dd715dd277af4a"))))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
       }
-      ignore(jm_setObjectConfig_1__hO(this.contents, jm_get_1__hS(l_hashMap.contents, jgetf_OBJECTCONFIG(l_transformInfoData.contents))))
+      ignore(jm_setObjectConfig_1__hO__xString(this.contents, jm_get_1__hS(l_hashMap.contents, jgetf_OBJECTCONFIG(l_transformInfoData.contents))))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -336,7 +336,7 @@ and c_TransformInfo__m_override_1__pO = (jp_this, jp_p_hashMap) => {
     }
     if (jnot(jm_isEmpty_1__hS(l_stringValidationUtil.contents, l_type.contents)) != 0.0) {
       if (jm_getObjectConfigInterface_0(this.contents) == 0.0) {
-        ignore(jm_setObjectConfigInterface_1__hO(this.contents, c_TransformInfoObjectConfig__new_1(this.contents)))
+        ignore(jm_setObjectConfigInterface_1__hO__xTransformInfoObjectConfig(this.contents, c_TransformInfoObjectConfig__new_1(this.contents)))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
@@ -364,7 +364,7 @@ and c_TransformInfo__m_override_1__pO = (jp_this, jp_p_hashMap) => {
           throw(JReturn(0.0))
         }
       }
-      l_fileDataString := jm_get_1__hO(c_CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(c_TransformInfoTemplateData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(c_TransformInfoTemplateData__s_getInstance_0())), c_AbPath__new_2(jm_toString_0(l_fileAbPath.contents), l_aTemplate.contents))
+      l_fileDataString := jm_get_1__hO__xAbPath(c_CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(c_TransformInfoTemplateData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(c_TransformInfoTemplateData__s_getInstance_0())), c_AbPath__new_2(jm_toString_0(l_fileAbPath.contents), l_aTemplate.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -390,7 +390,7 @@ and c_TransformInfo__m_override_1__pO = (jp_this, jp_p_hashMap) => {
           throw(JReturn(0.0))
         }
       }
-      l_fileDataString := jm_get_1__hO(c_CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(c_TransformInfoDataData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(c_TransformInfoDataData__s_getInstance_0())), c_AbPath__new_2(jm_toString_0(l_fileAbPath.contents), l_aData.contents))
+      l_fileDataString := jm_get_1__hO__xAbPath(c_CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(c_TransformInfoDataData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(c_TransformInfoDataData__s_getInstance_0())), c_AbPath__new_2(jm_toString_0(l_fileAbPath.contents), l_aData.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -576,7 +576,7 @@ and c_TransformInfo__m_getStoreName_0 = (jp_this) => {
   let this = ref(jp_this)
     c_TransformInfo__uget_storeName(this.contents)
 }
-and c_TransformInfo__m_setObject_1__pO = (jp_this, jp_p_anyType) => {
+and c_TransformInfo__m_setObject_1__pO__xAny = (jp_this, jp_p_anyType) => {
   let this = ref(jp_this)
   let p_anyType = ref(jp_p_anyType)
   let l_anyType = ref(0.0)
@@ -1018,7 +1018,7 @@ and c_TransformInfo__m_getObjectConfigInterface_0 = (jp_this) => {
   let this = ref(jp_this)
     c_TransformInfo__uget_objectConfigInterface(this.contents)
 }
-and c_TransformInfo__m_setObjectConfigInterface_1__pO = (jp_this, jp_p_objectConfigInterface) => {
+and c_TransformInfo__m_setObjectConfigInterface_1__pO__xTransformInfoObjectConfigInterface = (jp_this, jp_p_objectConfigInterface) => {
   let this = ref(jp_this)
   let p_objectConfigInterface = ref(jp_p_objectConfigInterface)
   let l_objectConfigInterface = ref(0.0)

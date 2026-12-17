@@ -67,7 +67,7 @@ and c_NullProgressActivity__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_NullProgressActivity__m_runOnUiThread_1__pO = (jp_this, jp_p_action) => {
+and c_NullProgressActivity__m_runOnUiThread_1__pO__xRunnable = (jp_this, jp_p_action) => {
   let this = ref(jp_this)
   let p_action = ref(jp_p_action)
   let l_action = ref(0.0)

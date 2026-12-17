@@ -126,7 +126,7 @@ and c_InputAutomationNewBundleRunnable__new_1 = (jp_p_inputAutomationBundleActiv
   | JReturn(jrv) => jrv
   }
 }
-and c_InputAutomationNewBundleRunnable__m_setThread_1__pO = (jp_this, jp_p_thread) => {
+and c_InputAutomationNewBundleRunnable__m_setThread_1__pO__xThread = (jp_this, jp_p_thread) => {
   let this = ref(jp_this)
   let p_thread = ref(jp_p_thread)
   let l_thread = ref(0.0)
@@ -174,7 +174,7 @@ and c_InputAutomationNewBundleRunnable__m_updateModules_0 = (jp_this) => {
     jfirst_N73647 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
-          l_bundle := jm_install_1__hO(this.contents, jm_get_1__hI(l_list.contents, l_index.contents))
+          l_bundle := jm_install_1__hO__xURL(this.contents, jm_get_1__hI(l_list.contents, l_index.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -267,7 +267,7 @@ and c_InputAutomationNewBundleRunnable__m_getAllJarSymbolicNameHashMap_0 = (jp_t
                 throw(JBreak)
               }
               if (l_symbolicName.contents != 0.0) {
-                ignore(jm_put_2__hSO(l_hashMap.contents, l_symbolicName.contents, c_URL__new_1(jr_concat(c_InputAutomationNewBundleRunnable__sget_FILE(), jm_getAbsolutePath_0(l_file.contents)))))
+                ignore(jm_put_2__hSO__xString_URL(l_hashMap.contents, l_symbolicName.contents, c_URL__new_1(jr_concat(c_InputAutomationNewBundleRunnable__sget_FILE(), jm_getAbsolutePath_0(l_file.contents)))))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
@@ -328,7 +328,7 @@ and c_InputAutomationNewBundleRunnable__m_getJarModuleFileBasicArrayList_0 = (jp
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    jm_search_2__hOU(c_SubDirectory__s_getInstance_0(), l_jarFileFilter.contents, c_FileWrapperUtil__s_wrapFile_1__hO(l_file.contents))
+    jm_search_2__hOU(c_SubDirectory__s_getInstance_0(), l_jarFileFilter.contents, c_FileWrapperUtil__s_wrapFile_1__hO__xFile(l_file.contents))
   } catch {
   | JReturn(jrv) => jrv
   }
@@ -521,7 +521,7 @@ and c_InputAutomationNewBundleRunnable__m_findNewModules_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_InputAutomationNewBundleRunnable__m_install_1__pO = (jp_this, jp_p_url) => {
+and c_InputAutomationNewBundleRunnable__m_install_1__pO__xURL = (jp_this, jp_p_url) => {
   let this = ref(jp_this)
   let p_url = ref(jp_p_url)
   let l_url = ref(0.0)

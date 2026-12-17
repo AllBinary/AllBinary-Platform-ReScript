@@ -41,7 +41,7 @@ and c_CollisionProcessor__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CollisionProcessor__m_isCollision_2__pOO = (jp_this, jp_p_myLayer, jp_p_myLayer2) => {
+and c_CollisionProcessor__m_isCollision_2__pOO__xAllBinaryLayer_AllBinaryLayer = (jp_this, jp_p_myLayer, jp_p_myLayer2) => {
   let this = ref(jp_this)
   let p_myLayer = ref(jp_p_myLayer)
   let p_myLayer2 = ref(jp_p_myLayer2)

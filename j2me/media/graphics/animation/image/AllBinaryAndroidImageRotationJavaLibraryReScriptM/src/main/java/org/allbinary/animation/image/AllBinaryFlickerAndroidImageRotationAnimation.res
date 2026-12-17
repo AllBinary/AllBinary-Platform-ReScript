@@ -106,7 +106,7 @@ and c_AllBinaryFlickerAndroidImageRotationAnimation__new_5 = (jp_p_originalImage
   | JReturn(jrv) => jrv
   }
 }
-and c_AllBinaryFlickerAndroidImageRotationAnimation__m_setBasicColorP_1__pO = (jp_this, jp_p_basicColor) => {
+and c_AllBinaryFlickerAndroidImageRotationAnimation__m_setBasicColorP_1__pO__xBasicColor = (jp_this, jp_p_basicColor) => {
   let this = ref(jp_this)
   let p_basicColor = ref(jp_p_basicColor)
   let l_basicColor = ref(0.0)
@@ -121,7 +121,7 @@ and c_AllBinaryFlickerAndroidImageRotationAnimation__m_setBasicColorP_1__pO = (j
       }
       l_changed := 1.0
     }
-    ignore(c_ImageBaseRotationAnimation__m_setBasicColorP_1__hO(this.contents, l_basicColor.contents))
+    ignore(c_ImageBaseRotationAnimation__m_setBasicColorP_1__hO__xBasicColor(this.contents, l_basicColor.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -140,13 +140,13 @@ and c_AllBinaryFlickerAndroidImageRotationAnimation__m_setBasicColorP_1__pO = (j
   | JReturn(jrv) => jrv
   }
 }
-and c_AllBinaryFlickerAndroidImageRotationAnimation__m_changeBasicColor_1__pO = (jp_this, jp_p_basicColor) => {
+and c_AllBinaryFlickerAndroidImageRotationAnimation__m_changeBasicColor_1__pO__xBasicColor = (jp_this, jp_p_basicColor) => {
   let this = ref(jp_this)
   let p_basicColor = ref(jp_p_basicColor)
   let l_basicColor = ref(0.0)
   try {
     l_basicColor := p_basicColor.contents
-    ignore(jm_setBasicColorP_1__hO(this.contents, l_basicColor.contents))
+    ignore(jm_setBasicColorP_1__hO__xBasicColor(this.contents, l_basicColor.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

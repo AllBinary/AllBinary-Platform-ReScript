@@ -76,7 +76,7 @@ and c_BasicWeaponPartCircularPool__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicWeaponPartCircularPool__m_init_1__pO = (jp_this, jp_p_basicWeaponPartFactoryInterface) => {
+and c_BasicWeaponPartCircularPool__m_init_1__pO__xBasicWeaponPartFactoryInterface = (jp_this, jp_p_basicWeaponPartFactoryInterface) => {
   let this = ref(jp_this)
   let p_basicWeaponPartFactoryInterface = ref(jp_p_basicWeaponPartFactoryInterface)
   let l_basicWeaponPartFactoryInterface = ref(0.0)
@@ -91,7 +91,7 @@ and c_BasicWeaponPartCircularPool__m_init_1__pO = (jp_this, jp_p_basicWeaponPart
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicWeaponPartCircularPool__m_getInstance_4__pOOOO = (jp_this, jp_p_sourceLayerInterface, jp_p_weaponProperties, jp_p_scoreableInterface, jp_p_relativeRelationship) => {
+and c_BasicWeaponPartCircularPool__m_getInstance_4__pOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship = (jp_this, jp_p_sourceLayerInterface, jp_p_weaponProperties, jp_p_scoreableInterface, jp_p_relativeRelationship) => {
   let this = ref(jp_this)
   let p_sourceLayerInterface = ref(jp_p_sourceLayerInterface)
   let p_weaponProperties = ref(jp_p_weaponProperties)
@@ -106,7 +106,7 @@ and c_BasicWeaponPartCircularPool__m_getInstance_4__pOOOO = (jp_this, jp_p_sourc
     l_weaponProperties := p_weaponProperties.contents
     l_scoreableInterface := p_scoreableInterface.contents
     l_relativeRelationship := p_relativeRelationship.contents
-    ignore(jm_init_4__hOOOO(c_BasicWeaponPartCircularPool__uget_basicWeaponPart(this.contents), l_sourceLayerInterface.contents, l_weaponProperties.contents, l_scoreableInterface.contents, l_relativeRelationship.contents))
+    ignore(jm_init_4__hOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship(c_BasicWeaponPartCircularPool__uget_basicWeaponPart(this.contents), l_sourceLayerInterface.contents, l_weaponProperties.contents, l_scoreableInterface.contents, l_relativeRelationship.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

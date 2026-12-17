@@ -151,7 +151,7 @@ and c_TouchScreenFactory__m_isMultiTouchDistinct_0 = (jp_this) => {
   let this = ref(jp_this)
     c_TouchScreenFactory__uget_multiTouchDistinct(this.contents)
 }
-and c_TouchScreenFactory__m_setTouchScreenType_1__pO = (jp_this, jp_p_touchScreenType) => {
+and c_TouchScreenFactory__m_setTouchScreenType_1__pO__xTouchScreenType = (jp_this, jp_p_touchScreenType) => {
   let this = ref(jp_this)
   let p_touchScreenType = ref(jp_p_touchScreenType)
   let l_touchScreenType = ref(0.0)

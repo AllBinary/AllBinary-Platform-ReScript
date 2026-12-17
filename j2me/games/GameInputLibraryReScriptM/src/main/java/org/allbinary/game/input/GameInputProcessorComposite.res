@@ -83,7 +83,7 @@ and c_GameInputProcessorComposite__m_update_0 = (jp_this) => {
     l_list := jm_getGameKeyEventList_0(this.contents)
     try {
       while !((jexc.contents != 0.0)) {
-          ignore(jm_onInput_1__hO(c_GameInputProcessorComposite__uget_gameInputProcessorInterface(this.contents), l_list.contents))
+          ignore(jm_onInput_1__hO__xBasicArrayList(c_GameInputProcessorComposite__uget_gameInputProcessorInterface(this.contents), l_list.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

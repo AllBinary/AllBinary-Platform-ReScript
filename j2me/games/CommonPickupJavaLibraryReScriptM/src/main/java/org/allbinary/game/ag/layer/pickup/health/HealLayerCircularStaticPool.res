@@ -43,7 +43,7 @@ and c_HealLayerCircularStaticPool__init_2 = (jp_this, jp_p_allbinaryLayerFactory
       throw(JReturn(0.0))
     }
     ignore(c_HealLayerCircularStaticPool__initFields(this.contents))
-    ignore(c_AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI(this.contents, l_allbinaryLayerFactoryInterface.contents, l_total.contents))
+    ignore(c_AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI__xAllBinaryLayerFactoryInterface_int(this.contents, l_allbinaryLayerFactoryInterface.contents, l_total.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -68,7 +68,7 @@ and c_HealLayerCircularStaticPool__new_2 = (jp_p_allbinaryLayerFactoryInterface,
   | JReturn(jrv) => jrv
   }
 }
-and c_HealLayerCircularStaticPool__m_visit_1__pO = (jp_this, jp_p_sourceLayerInterface) => {
+and c_HealLayerCircularStaticPool__m_visit_1__pO__xAllBinaryLayer = (jp_this, jp_p_sourceLayerInterface) => {
   let this = ref(jp_this)
   let p_sourceLayerInterface = ref(jp_p_sourceLayerInterface)
   let l_sourceLayerInterface = ref(0.0)
@@ -86,7 +86,7 @@ and c_HealLayerCircularStaticPool__m_visit_1__pO = (jp_this, jp_p_sourceLayerInt
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_visit_1__hO(l_healLayer.contents, l_healthInterface.contents))
+    ignore(jm_visit_1__hO__xHealthInterface(l_healLayer.contents, l_healthInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

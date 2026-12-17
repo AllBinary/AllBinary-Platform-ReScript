@@ -80,7 +80,7 @@ and c_NotificationUtil__s_getInstance_0 = () => {
     ignore(c_NotificationUtil__clinit())
     c_NotificationUtil__sget_SINGLETON()
 }
-and c_NotificationUtil__m_notify_3__pOSS = (jp_this, jp_p_command, jp_p_resource, jp_p_message) => {
+and c_NotificationUtil__m_notify_3__pOSS__xCommand_String_String = (jp_this, jp_p_command, jp_p_resource, jp_p_message) => {
   let this = ref(jp_this)
   let p_command = ref(jp_p_command)
   let p_resource = ref(jp_p_resource)
@@ -101,7 +101,7 @@ and c_NotificationUtil__m_notify_3__pOSS = (jp_this, jp_p_command, jp_p_resource
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_intent := jm_getIntent_1__hO(c_CommandUriAction__s_getInstance_0(), l_command.contents)
+    l_intent := jm_getIntent_1__hO__xCommand(c_CommandUriAction__s_getInstance_0(), l_command.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -113,15 +113,15 @@ and c_NotificationUtil__m_notify_3__pOSS = (jp_this, jp_p_command, jp_p_resource
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_pendingIntent := c_PendingIntent__s_getActivity_4__hOIOI(l_context.contents, 0.0, l_intent.contents, 0.0)
+    l_pendingIntent := c_PendingIntent__s_getActivity_4__hOIOI__xContext_int_Intent_int(l_context.contents, 0.0, l_intent.contents, 0.0)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setLatestEventInfo_4__hOSSO(l_notification.contents, l_context.contents, jm_getLabel_0(l_command.contents), l_message.contents, l_pendingIntent.contents))
+    ignore(jm_setLatestEventInfo_4__hOSSO__xContext_String_String_PendingIntent(l_notification.contents, l_context.contents, jm_getLabel_0(l_command.contents), l_message.contents, l_pendingIntent.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_notify_2__hIO(c_NotificationUtil__uget_notificationManager(this.contents), jm_hashCode_1__hO(c_TsUtil__s_getInstance_0(), l_command.contents), l_notification.contents))
+    ignore(jm_notify_2__hIO__xint_Notification(c_NotificationUtil__uget_notificationManager(this.contents), jm_hashCode_1__hO__xCommand(c_TsUtil__s_getInstance_0(), l_command.contents), l_notification.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

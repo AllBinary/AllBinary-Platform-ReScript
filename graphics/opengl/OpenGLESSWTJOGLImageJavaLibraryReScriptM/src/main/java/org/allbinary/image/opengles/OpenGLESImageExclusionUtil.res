@@ -85,7 +85,7 @@ and c_OpenGLESImageExclusionUtil__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO = (jp_this, jp_p_image) => {
+and c_OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO__xImage = (jp_this, jp_p_image) => {
   let this = ref(jp_this)
   let p_image = ref(jp_p_image)
   let l_image = ref(0.0)
@@ -94,7 +94,7 @@ and c_OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO = (jp_this, jp_p_image
   let l_size = ref(0.0)
   let l_name = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N70735 = ref(0.0)
+  let jfirst_N70762 = ref(0.0)
   try {
     l_image := p_image.contents
     l_imageName := jm_getName_0(l_image.contents)
@@ -114,11 +114,11 @@ and c_OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO = (jp_this, jp_p_image
       }
       l_name := 0.0
       l_index := 0.0
-      jfirst_N70735 := 1.0
-      if !((jfirst_N70735.contents != 0.0)) {
+      jfirst_N70762 := 1.0
+      if !((jfirst_N70762.contents != 0.0)) {
         l_index := ji((l_index.contents +. 1.0))
       }
-      jfirst_N70735 := 0.0
+      jfirst_N70762 := 0.0
       try {
         while !(!((l_index.contents < l_size.contents))) {
             l_name := jm_get_1__hI(c_OpenGLESImageExclusionUtil__uget_list(this.contents), l_index.contents)
@@ -128,10 +128,10 @@ and c_OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO = (jp_this, jp_p_image
             if (jm_startsWith_1__hS(l_imageName.contents, l_name.contents) != 0.0) {
               l_isNormalScaling := 1.0
             }
-          if !((jfirst_N70735.contents != 0.0)) {
+          if !((jfirst_N70762.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N70735 := 0.0
+          jfirst_N70762 := 0.0
         }
       } catch {
       | JBreak => ()

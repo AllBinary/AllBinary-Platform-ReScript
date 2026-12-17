@@ -71,7 +71,7 @@ and c_MotionGestureToMotionGestureActionAssociation__m_getMotionGesture_0 = (jp_
   let this = ref(jp_this)
     c_MotionGestureToMotionGestureActionAssociation__uget_list(this.contents)
 }
-and c_MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO = (jp_this, jp_p_list) => {
+and c_MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO__xBasicArrayList = (jp_this, jp_p_list) => {
   let this = ref(jp_this)
   let p_list = ref(jp_p_list)
   let l_list = ref(0.0)
@@ -83,7 +83,7 @@ and c_MotionGestureToMotionGestureActionAssociation__m_getCommandAction_0 = (jp_
   let this = ref(jp_this)
     c_MotionGestureToMotionGestureActionAssociation__uget_motionGestureAction(this.contents)
 }
-and c_MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO = (jp_this, jp_p_commandAction) => {
+and c_MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO__xCompleteMotionGestureInputEvent = (jp_this, jp_p_commandAction) => {
   let this = ref(jp_this)
   let p_commandAction = ref(jp_p_commandAction)
   let l_commandAction = ref(0.0)
@@ -91,7 +91,7 @@ and c_MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1_
     ignore(c_MotionGestureToMotionGestureActionAssociation__uset_motionGestureAction(this.contents, l_commandAction.contents))
     0.0
 }
-and c_MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO = (jp_this, jp_p_aList) => {
+and c_MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO__xBasicArrayList = (jp_this, jp_p_aList) => {
   let this = ref(jp_this)
   let p_aList = ref(jp_p_aList)
   let l_aList = ref(0.0)

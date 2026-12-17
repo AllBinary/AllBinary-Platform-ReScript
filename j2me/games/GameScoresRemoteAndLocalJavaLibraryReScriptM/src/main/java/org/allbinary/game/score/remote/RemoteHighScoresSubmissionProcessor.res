@@ -73,7 +73,7 @@ and c_RemoteHighScoresSubmissionProcessor__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_RemoteHighScoresSubmissionProcessor__m_process_3__pOOO = (jp_this, jp_p_remoteHighScores, jp_p_abeClientInformation, jp_p_highScore) => {
+and c_RemoteHighScoresSubmissionProcessor__m_process_3__pOOO__xRemoteHighScores_AbeClientInformationInterface_HighScore = (jp_this, jp_p_remoteHighScores, jp_p_abeClientInformation, jp_p_highScore) => {
   let this = ref(jp_this)
   let p_remoteHighScores = ref(jp_p_remoteHighScores)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
@@ -142,7 +142,7 @@ and c_RemoteHighScoresSubmissionProcessor__m_process_3__pOOO = (jp_this, jp_p_re
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_update_1__hO(l_remoteHighScores.contents, l_resultHashtable.contents))
+            ignore(jm_update_1__hO__xABHashtable(l_remoteHighScores.contents, l_resultHashtable.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }

@@ -99,7 +99,7 @@ and c_ImageMiniMapLayer__m_init_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageMiniMapLayer__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_ImageMiniMapLayer__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -109,7 +109,7 @@ and c_ImageMiniMapLayer__m_paint_1__pO = (jp_this, jp_p_graphics) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_paintDots_1__hO(this.contents, l_graphics.contents))
+    ignore(jm_paintDots_1__hO__xGraphics(this.contents, l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

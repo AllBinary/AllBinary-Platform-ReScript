@@ -143,7 +143,7 @@ and c_ApplicationConfiguration__m_write_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_ApplicationConfiguration__m_update_1__pO = (jp_this, jp_p_gameFeature) => {
+and c_ApplicationConfiguration__m_update_1__pO__xFeature = (jp_this, jp_p_gameFeature) => {
   let this = ref(jp_this)
   let p_gameFeature = ref(jp_p_gameFeature)
   let l_gameFeature = ref(0.0)
@@ -155,7 +155,7 @@ and c_ApplicationConfiguration__m_update_1__pO = (jp_this, jp_p_gameFeature) => 
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      if (jm_isFeature_1__hO(l_features.contents, l_gameFeature.contents) != 0.0) {
+      if (jm_isFeature_1__hO__xFeature(l_features.contents, l_gameFeature.contents) != 0.0) {
         if (jnot(jm_isFullscreen_0(this.contents)) != 0.0) {
           ignore(jm_setFullscreen_1__hZ(this.contents, 1.0))
           if (jexc.contents != 0.0) {

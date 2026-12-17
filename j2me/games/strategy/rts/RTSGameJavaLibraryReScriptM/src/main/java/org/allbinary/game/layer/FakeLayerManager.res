@@ -76,7 +76,7 @@ and c_FakeLayerManager__m_getGeographicMapInterface_0 = (jp_this) => {
   let this = ref(jp_this)
     c_FakeLayerManager__uget_geographicMapInterfaceArray(this.contents)
 }
-and c_FakeLayerManager__m_setGeographicMapInterface_1__pA = (jp_this, jp_p_geographicMapInterfaceArray) => {
+and c_FakeLayerManager__m_setGeographicMapInterface_1__pA__xBasicGeographicMapA = (jp_this, jp_p_geographicMapInterfaceArray) => {
   let this = ref(jp_this)
   let p_geographicMapInterfaceArray = ref(jp_p_geographicMapInterfaceArray)
   let l_geographicMapInterfaceArray = ref(0.0)

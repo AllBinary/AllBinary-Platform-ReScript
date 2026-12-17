@@ -85,7 +85,7 @@ and c_TransformHttpRequestDocument__init_2 = (jp_this, jp_p_pageContext, jp_p_we
       throw(JReturn(0.0))
     }
     ignore(c_TransformHttpRequestDocument__initFields(this.contents))
-    l_contentType := jm_get_1__hO(c_AcceptableResponseGenerator__s_getInstance_0(), jm_getRequest_0(l_pageContext.contents))
+    l_contentType := jm_get_1__hO__xHttpServletRequest(c_AcceptableResponseGenerator__s_getInstance_0(), jm_getRequest_0(l_pageContext.contents))
     try {
       while !((jexc.contents != 0.0)) {
           ignore(c_TransformHttpRequestDocument__uset_document(this.contents, c_DomDocumentHelper__s_create_0()))
@@ -105,15 +105,15 @@ and c_TransformHttpRequestDocument__init_2 = (jp_this, jp_p_pageContext, jp_p_we
             throw(JBreak)
           }
           ignore(c_TransformHttpRequestDocument__uset_baseNode(this.contents, l_localTypeNode.contents))
-          ignore(jm_appendChild_1__hO(l_languageTypeNode.contents, l_localTypeNode.contents))
+          ignore(jm_appendChild_1__hO__xNode(l_languageTypeNode.contents, l_localTypeNode.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_appendChild_1__hO(l_contentTypeNode.contents, l_languageTypeNode.contents))
+          ignore(jm_appendChild_1__hO__xNode(l_contentTypeNode.contents, l_languageTypeNode.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_appendChild_1__hO(c_TransformHttpRequestDocument__uget_document(this.contents), l_contentTypeNode.contents))
+          ignore(jm_appendChild_1__hO__xNode(c_TransformHttpRequestDocument__uget_document(this.contents), l_contentTypeNode.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -124,7 +124,7 @@ and c_TransformHttpRequestDocument__init_2 = (jp_this, jp_p_pageContext, jp_p_we
             }
           }
           throw(JBreak)
-        l_contentType := jm_get_1__hO(c_AcceptableResponseGenerator__s_getInstance_0(), jm_getRequest_0(l_pageContext.contents))
+        l_contentType := jm_get_1__hO__xHttpServletRequest(c_AcceptableResponseGenerator__s_getInstance_0(), jm_getRequest_0(l_pageContext.contents))
       }
     } catch {
     | JBreak => ()
@@ -203,15 +203,15 @@ and c_TransformHttpRequestDocument__init_1 = (jp_this, jp_p_searchRequest) => {
             throw(JBreak)
           }
           ignore(c_TransformHttpRequestDocument__uset_baseNode(this.contents, l_localTypeNode.contents))
-          ignore(jm_appendChild_1__hO(l_languageTypeNode.contents, l_localTypeNode.contents))
+          ignore(jm_appendChild_1__hO__xNode(l_languageTypeNode.contents, l_localTypeNode.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_appendChild_1__hO(l_contentTypeNode.contents, l_languageTypeNode.contents))
+          ignore(jm_appendChild_1__hO__xNode(l_contentTypeNode.contents, l_languageTypeNode.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_appendChild_1__hO(c_TransformHttpRequestDocument__uget_document(this.contents), l_contentTypeNode.contents))
+          ignore(jm_appendChild_1__hO__xNode(c_TransformHttpRequestDocument__uget_document(this.contents), l_contentTypeNode.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

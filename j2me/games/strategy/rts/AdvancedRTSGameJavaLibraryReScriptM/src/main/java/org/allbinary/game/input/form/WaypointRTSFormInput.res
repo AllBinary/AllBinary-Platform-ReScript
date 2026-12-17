@@ -112,7 +112,7 @@ and c_WaypointRTSFormInput__new_2 = (jp_p_groupInterface, jp_p_isPrimaryWaypoint
   | JReturn(jrv) => jrv
   }
 }
-and c_WaypointRTSFormInput__m_setAllBinaryGameLayerManager_1__pO = (jp_this, jp_p_allBinaryGameLayerManager) => {
+and c_WaypointRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager = (jp_this, jp_p_allBinaryGameLayerManager) => {
   let this = ref(jp_this)
   let p_allBinaryGameLayerManager = ref(jp_p_allBinaryGameLayerManager)
   let l_allBinaryGameLayerManager = ref(0.0)
@@ -120,7 +120,7 @@ and c_WaypointRTSFormInput__m_setAllBinaryGameLayerManager_1__pO = (jp_this, jp_
   let l_geographicMapInterface = ref(0.0)
   try {
     l_allBinaryGameLayerManager := p_allBinaryGameLayerManager.contents
-    ignore(c_RTSFormInput__m_setAllBinaryGameLayerManager_1__hO(this.contents, l_allBinaryGameLayerManager.contents))
+    ignore(c_RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this.contents, l_allBinaryGameLayerManager.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -158,7 +158,7 @@ and c_WaypointRTSFormInput__m_setAllBinaryGameLayerManager_1__pO = (jp_this, jp_
   | JReturn(jrv) => jrv
   }
 }
-and c_WaypointRTSFormInput__m_processAtPoint_4__pOOOO = (jp_this, jp_p_associatedRtsLayer, jp_p_rtsPlayerLayerInterface, jp_p_layerManager, jp_p_point) => {
+and c_WaypointRTSFormInput__m_processAtPoint_4__pOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint = (jp_this, jp_p_associatedRtsLayer, jp_p_rtsPlayerLayerInterface, jp_p_layerManager, jp_p_point) => {
   let this = ref(jp_this)
   let p_associatedRtsLayer = ref(jp_p_associatedRtsLayer)
   let p_rtsPlayerLayerInterface = ref(jp_p_rtsPlayerLayerInterface)
@@ -179,7 +179,7 @@ and c_WaypointRTSFormInput__m_processAtPoint_4__pOOOO = (jp_this, jp_p_associate
     l_rtsPlayerLayerInterface := p_rtsPlayerLayerInterface.contents
     l_layerManager := p_layerManager.contents
     l_point := p_point.contents
-    ignore(c_RTSFormInput__m_process_1__hO(this.contents, l_layerManager.contents))
+    ignore(c_RTSFormInput__m_process_1__hO__xAllBinaryLayerManager(this.contents, l_layerManager.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -206,7 +206,7 @@ and c_WaypointRTSFormInput__m_processAtPoint_4__pOOOO = (jp_this, jp_p_associate
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
-        ignore(jm_processCellPosition_3__hOOO(this.contents, l_rtsPlayerLayerInterface.contents, l_layerManager.contents, l_geographicMapCellPosition.contents))
+        ignore(jm_processCellPosition_3__hOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_GeographicMapCellPosition(this.contents, l_rtsPlayerLayerInterface.contents, l_layerManager.contents, l_geographicMapCellPosition.contents))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
@@ -227,7 +227,7 @@ and c_WaypointRTSFormInput__m_processAtPoint_4__pOOOO = (jp_this, jp_p_associate
   | JReturn(jrv) => jrv
   }
 }
-and c_WaypointRTSFormInput__m_processCellPosition_3__pOOO = (jp_this, jp_p_rtsPlayerLayerInterface, jp_p_layerManager, jp_p_geographicMapCellPosition) => {
+and c_WaypointRTSFormInput__m_processCellPosition_3__pOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_GeographicMapCellPosition = (jp_this, jp_p_rtsPlayerLayerInterface, jp_p_layerManager, jp_p_geographicMapCellPosition) => {
   let this = ref(jp_this)
   let p_rtsPlayerLayerInterface = ref(jp_p_rtsPlayerLayerInterface)
   let p_layerManager = ref(jp_p_layerManager)
@@ -271,12 +271,12 @@ and c_WaypointRTSFormInput__m_processCellPosition_3__pOOO = (jp_this, jp_p_rtsPl
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_update_1__hO(jgetf_geographicMapCellPositionAreaBase(l_rtsLayer.contents), l_geographicMapInterface.contents))
+      ignore(jm_update_1__hO__xBasicGeographicMap(jgetf_geographicMapCellPositionAreaBase(l_rtsLayer.contents), l_geographicMapInterface.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
     }
-    ignore(jm_attemptBuild_4__hOOOI(this.contents, l_rtsPlayerLayerInterface.contents, l_layerManager.contents, jr_aget(c_WaypointRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(this.contents), l_itemIndex.contents), l_itemIndex.contents))
+    ignore(jm_attemptBuild_4__hOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int(this.contents, l_rtsPlayerLayerInterface.contents, l_layerManager.contents, jr_aget(c_WaypointRTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(this.contents), l_itemIndex.contents), l_itemIndex.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -285,7 +285,7 @@ and c_WaypointRTSFormInput__m_processCellPosition_3__pOOO = (jp_this, jp_p_rtsPl
   | JReturn(jrv) => jrv
   }
 }
-and c_WaypointRTSFormInput__m_processStickyGameSpecific_5__pOOOOI = (jp_this, jp_p_associatedRtsLayer, jp_p_rtsPlayerLayerInterface, jp_p_layerManager, jp_p_item, jp_p_index) => {
+and c_WaypointRTSFormInput__m_processStickyGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int = (jp_this, jp_p_associatedRtsLayer, jp_p_rtsPlayerLayerInterface, jp_p_layerManager, jp_p_item, jp_p_index) => {
   let this = ref(jp_this)
   let p_associatedRtsLayer = ref(jp_p_associatedRtsLayer)
   let p_rtsPlayerLayerInterface = ref(jp_p_rtsPlayerLayerInterface)
@@ -307,7 +307,7 @@ and c_WaypointRTSFormInput__m_processStickyGameSpecific_5__pOOOOI = (jp_this, jp
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setSelectedStickyItem_1__hO(this.contents, l_item.contents))
+    ignore(jm_setSelectedStickyItem_1__hO__xABCustomItem(this.contents, l_item.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -329,7 +329,7 @@ and c_WaypointRTSFormInput__m_processStickyGameSpecific_5__pOOOOI = (jp_this, jp
   | JReturn(jrv) => jrv
   }
 }
-and c_WaypointRTSFormInput__m_attemptBuild_4__pOOOI = (jp_this, jp_p_rtsPlayerLayerInterface, jp_p_layerManager, jp_p_layerInterface, jp_p_itemIndex) => {
+and c_WaypointRTSFormInput__m_attemptBuild_4__pOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int = (jp_this, jp_p_rtsPlayerLayerInterface, jp_p_layerManager, jp_p_layerInterface, jp_p_itemIndex) => {
   let this = ref(jp_this)
   let p_rtsPlayerLayerInterface = ref(jp_p_rtsPlayerLayerInterface)
   let p_layerManager = ref(jp_p_layerManager)
@@ -346,7 +346,7 @@ and c_WaypointRTSFormInput__m_attemptBuild_4__pOOOI = (jp_this, jp_p_rtsPlayerLa
   let l_raceTrackGeographicMapCellTypeFactory = ref(0.0)
   let l_geographicMapCellType = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N92894 = ref(0.0)
+  let jfirst_N93658 = ref(0.0)
   let l_cost = ref(0.0)
   let l_capital = ref(0.0)
   let l_stringBuffer = ref(0.0)
@@ -376,7 +376,7 @@ and c_WaypointRTSFormInput__m_attemptBuild_4__pOOOI = (jp_this, jp_p_rtsPlayerLa
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      if ((jm_anyCellPositionWithDrop_1__hO(c_DropCellPositionHistory__s_getInstance_0(), l_list.contents) != 0.0) || (jm_anyCellPositionWithDrop_1__hO(c_WaypointCellPositionHistory__s_getInstance_0(), l_list.contents) != 0.0)) {
+      if ((jm_anyCellPositionWithDrop_1__hO__xBasicArrayList(c_DropCellPositionHistory__s_getInstance_0(), l_list.contents) != 0.0) || (jm_anyCellPositionWithDrop_1__hO__xBasicArrayList(c_WaypointCellPositionHistory__s_getInstance_0(), l_list.contents) != 0.0)) {
         ignore(jm_add_1__hU(l_rtsPlayerLayerInterface.contents, c_ErrorSound__s_getInstance_0()))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
@@ -400,15 +400,15 @@ and c_WaypointRTSFormInput__m_attemptBuild_4__pOOOI = (jp_this, jp_p_rtsPlayerLa
         }
         l_geographicMapCellType := 0.0
         l_index := jm_size_0(l_list.contents)
-        jfirst_N92894 := 1.0
-        jfirst_N92894 := 0.0
+        jfirst_N93658 := 1.0
+        jfirst_N93658 := 0.0
         try {
           while !(!((jr_predec(l_index) >= 0.0))) {
-              l_geographicMapCellType := jm_getCellTypeAt_1__hO(l_geographicMapInterface.contents, jm_get_1__hI(l_list.contents, l_index.contents))
+              l_geographicMapCellType := jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(l_geographicMapInterface.contents, jm_get_1__hI(l_list.contents, l_index.contents))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
-              if (jm_isPath_1__hO(l_raceTrackGeographicMapCellTypeFactory.contents, l_geographicMapCellType.contents) != 0.0) {
+              if (jm_isPath_1__hO__xGeographicMapCellType(l_raceTrackGeographicMapCellTypeFactory.contents, l_geographicMapCellType.contents) != 0.0) {
                 ignore(jm_add_1__hU(l_rtsPlayerLayerInterface.contents, c_ErrorSound__s_getInstance_0()))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
@@ -421,7 +421,7 @@ and c_WaypointRTSFormInput__m_attemptBuild_4__pOOOI = (jp_this, jp_p_rtsPlayerLa
                 }
                 throw(JReturn(0.0))
               }
-            jfirst_N92894 := 0.0
+            jfirst_N93658 := 0.0
           }
         } catch {
         | JBreak => ()
@@ -470,7 +470,7 @@ and c_WaypointRTSFormInput__m_attemptBuild_4__pOOOI = (jp_this, jp_p_rtsPlayerLa
           throw(JReturn(0.0))
         }
         if (l_cost.contents <= jm_getTotalMoney_0(l_capital.contents)) {
-          ignore(jm_construct_1__hO(l_layerInterface.contents, l_rtsPlayerLayerInterface.contents))
+          ignore(jm_construct_1__hO__xRTSPlayerLayerInterface(l_layerInterface.contents, l_rtsPlayerLayerInterface.contents))
           if (jexc.contents != 0.0) {
             throw(JReturn(0.0))
           }
@@ -482,7 +482,7 @@ and c_WaypointRTSFormInput__m_attemptBuild_4__pOOOI = (jp_this, jp_p_rtsPlayerLa
           if (jexc.contents != 0.0) {
             throw(JReturn(0.0))
           }
-          ignore(jm_addList_2__hOO(c_WaypointCellPositionHistory__s_getInstance_0(), l_list.contents, l_layerInterface.contents))
+          ignore(jm_addList_2__hOO__xBasicArrayList_RTSLayer(c_WaypointCellPositionHistory__s_getInstance_0(), l_list.contents, l_layerInterface.contents))
           if (jexc.contents != 0.0) {
             throw(JReturn(0.0))
           }
@@ -491,7 +491,7 @@ and c_WaypointRTSFormInput__m_attemptBuild_4__pOOOI = (jp_this, jp_p_rtsPlayerLa
             throw(JReturn(0.0))
           }
           l_waypointLayer := l_layerInterface.contents
-          ignore(jm_addWayPoint_1__hO(this.contents, l_waypointLayer.contents))
+          ignore(jm_addWayPoint_1__hO__xWaypointLayer(this.contents, l_waypointLayer.contents))
           if (jexc.contents != 0.0) {
             throw(JReturn(0.0))
           }
@@ -499,12 +499,12 @@ and c_WaypointRTSFormInput__m_attemptBuild_4__pOOOI = (jp_this, jp_p_rtsPlayerLa
           if (jexc.contents != 0.0) {
             throw(JReturn(0.0))
           }
-          ignore(jm_setSelectedRTSLayer_2__hOO(l_rtsPlayerGameInput.contents, l_layerInterface.contents, l_geographicMapCellPosition.contents))
+          ignore(jm_setSelectedRTSLayer_2__hOO__xRTSLayer_GeographicMapCellPosition(l_rtsPlayerGameInput.contents, l_layerInterface.contents, l_geographicMapCellPosition.contents))
           if (jexc.contents != 0.0) {
             throw(JReturn(0.0))
           }
           l_advancedRTSPlayerLayerInterface := l_rtsPlayerLayerInterface.contents
-          ignore(jm_addWaypoint_1__hO(jm_getAdvancedPlayerOwnedRTSLayers_0(l_advancedRTSPlayerLayerInterface.contents), l_layerInterface.contents))
+          ignore(jm_addWaypoint_1__hO__xRTSLayer(jm_getAdvancedPlayerOwnedRTSLayers_0(l_advancedRTSPlayerLayerInterface.contents), l_layerInterface.contents))
           if (jexc.contents != 0.0) {
             throw(JReturn(0.0))
           }
@@ -543,7 +543,7 @@ and c_WaypointRTSFormInput__m_attemptBuild_4__pOOOI = (jp_this, jp_p_rtsPlayerLa
   | JReturn(jrv) => jrv
   }
 }
-and c_WaypointRTSFormInput__m_addWayPoint_1__pO = (jp_this, jp_p_layerInterface) => {
+and c_WaypointRTSFormInput__m_addWayPoint_1__pO__xWaypointLayer = (jp_this, jp_p_layerInterface) => {
   let this = ref(jp_this)
   let p_layerInterface = ref(jp_p_layerInterface)
   let l_layerInterface = ref(0.0)
@@ -556,21 +556,21 @@ and c_WaypointRTSFormInput__m_addWayPoint_1__pO = (jp_this, jp_p_layerInterface)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_destroyAndClear_1__hO(c_RTSLayerUtil__s_getInstance_0(), l_list.contents))
+    ignore(jm_destroyAndClear_1__hO__xBasicArrayList(c_RTSLayerUtil__s_getInstance_0(), l_list.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_add_1__hO(l_list.contents, l_layerInterface.contents))
+    ignore(jm_add_1__hO__xWaypointLayer(l_list.contents, l_layerInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
     if (c_WaypointRTSFormInput__uget_isPrimaryWaypointCreator(this.contents) != 0.0) {
-      ignore(jm_setWaypointLayer_1__hO(c_PrimaryWaypointHelper__s_getInstance_0(), l_layerInterface.contents))
+      ignore(jm_setWaypointLayer_1__hO__xWaypointLayer(c_PrimaryWaypointHelper__s_getInstance_0(), l_layerInterface.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
     }
-    ignore(jm_setRtsLayer_1__hO(c_WaypointRTSFormInput__uget_WAYPOINT_EVENT(this.contents), l_layerInterface.contents))
+    ignore(jm_setRtsLayer_1__hO__xWaypointLayer(c_WaypointRTSFormInput__uget_WAYPOINT_EVENT(this.contents), l_layerInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

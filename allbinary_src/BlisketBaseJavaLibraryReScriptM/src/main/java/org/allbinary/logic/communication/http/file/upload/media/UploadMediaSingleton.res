@@ -300,7 +300,7 @@ and c_UploadMediaSingleton__m_isWriterMedia_2__pSS = (jp_this, jp_p_mediaFileTyp
     l_aMediaType := p_aMediaType.contents
     jm_isMedia_3__hSSO(this.contents, l_mediaFileType.contents, l_aMediaType.contents, c_UploadMediaSingleton__uget_writerFileTypesHashMap(this.contents))
 }
-and c_UploadMediaSingleton__m_isMedia_3__pSSO = (jp_this, jp_p_mediaFileType, jp_p_aMediaType, jp_p_hashMap) => {
+and c_UploadMediaSingleton__m_isMedia_3__pSSO__xString_String_HashMap = (jp_this, jp_p_mediaFileType, jp_p_aMediaType, jp_p_hashMap) => {
   let this = ref(jp_this)
   let p_mediaFileType = ref(jp_p_mediaFileType)
   let p_aMediaType = ref(jp_p_aMediaType)

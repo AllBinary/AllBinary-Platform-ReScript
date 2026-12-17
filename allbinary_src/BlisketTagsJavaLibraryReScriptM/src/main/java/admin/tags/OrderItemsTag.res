@@ -46,11 +46,11 @@ and c_OrderItemsTag__init_0 = (jp_this) => {
       throw(JReturn(0.0))
     }
     ignore(c_OrderItemsTag__initFields(this.contents))
-    ignore(jm_setTagHelperFactory_1__hO(this.contents, c_OrderItemsHelperFactory__new_0()))
+    ignore(jm_setTagHelperFactory_1__hO__xOrderItemsHelperFactory(this.contents, c_OrderItemsHelperFactory__new_0()))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setTagRequestHelperFactory_1__hO(this.contents, c_OrderItemsRequestHelperFactory__new_0()))
+    ignore(jm_setTagRequestHelperFactory_1__hO__xOrderItemsRequestHelperFactory(this.contents, c_OrderItemsRequestHelperFactory__new_0()))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -118,12 +118,12 @@ and c_OrderItemsTag__m_setOrderStatus_0 = (jp_this) => {
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            l_method := jm_getMethod_2__hSA(l_helperClass.contents, jr_str(jr_lit("jls_29e318a7bcd91fb1")), l_methodParams.contents)
+            l_method := jm_getMethod_2__hSA__xString_ClassA(l_helperClass.contents, jr_str(jr_lit("jls_29e318a7bcd91fb1")), l_methodParams.contents)
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
             l_methodArgs := jr_arrayOfL([c_OrderItemsTag__uget_status(this.contents)])
-            l_result := jm_invoke_2__hOA(l_method.contents, l_anyType.contents, l_methodArgs.contents)
+            l_result := jm_invoke_2__hOA__xAny_AnyA(l_method.contents, l_anyType.contents, l_methodArgs.contents)
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }

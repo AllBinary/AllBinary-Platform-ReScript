@@ -72,7 +72,7 @@ and c_ImageJ2MEScaleUtil__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageJ2MEScaleUtil__m_scaleArray_3__pAII = (jp_this, jp_p_images, jp_p_width, jp_p_height) => {
+and c_ImageJ2MEScaleUtil__m_scaleArray_3__pAII__xImageA_int_int = (jp_this, jp_p_images, jp_p_width, jp_p_height) => {
   let this = ref(jp_this)
   let p_images = ref(jp_p_images)
   let p_width = ref(jp_p_width)
@@ -81,18 +81,18 @@ and c_ImageJ2MEScaleUtil__m_scaleArray_3__pAII = (jp_this, jp_p_images, jp_p_wid
   let l_width = ref(0.0)
   let l_height = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N71834 = ref(0.0)
+  let jfirst_N71861 = ref(0.0)
   let l_image = ref(0.0)
   try {
     l_images := p_images.contents
     l_width := p_width.contents
     l_height := p_height.contents
     l_index := 0.0
-    jfirst_N71834 := 1.0
-    if !((jfirst_N71834.contents != 0.0)) {
+    jfirst_N71861 := 1.0
+    if !((jfirst_N71861.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N71834 := 0.0
+    jfirst_N71861 := 0.0
     try {
       while !(!((l_index.contents < jr_alen(l_images.contents)))) {
           l_image := jr_aget(l_images.contents, l_index.contents)
@@ -103,10 +103,10 @@ and c_ImageJ2MEScaleUtil__m_scaleArray_3__pAII = (jp_this, jp_p_images, jp_p_wid
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N71834.contents != 0.0)) {
+        if !((jfirst_N71861.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N71834 := 0.0
+        jfirst_N71861 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -119,7 +119,7 @@ and c_ImageJ2MEScaleUtil__m_scaleArray_3__pAII = (jp_this, jp_p_images, jp_p_wid
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageJ2MEScaleUtil__m_scale_3__pOII = (jp_this, jp_p_image, jp_p_width, jp_p_height) => {
+and c_ImageJ2MEScaleUtil__m_scale_3__pOII__xImage_int_int = (jp_this, jp_p_image, jp_p_width, jp_p_height) => {
   let this = ref(jp_this)
   let p_image = ref(jp_p_image)
   let p_width = ref(jp_p_width)

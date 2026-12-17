@@ -68,7 +68,7 @@ and c_PropsTileMapPlacementVisitor__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_PropsTileMapPlacementVisitor__m_visit_2__pOA = (jp_this, jp_p_lastMap, jp_p_mapData) => {
+and c_PropsTileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA = (jp_this, jp_p_lastMap, jp_p_mapData) => {
   let this = ref(jp_this)
   let p_lastMap = ref(jp_p_lastMap)
   let p_mapData = ref(jp_p_mapData)
@@ -80,9 +80,9 @@ and c_PropsTileMapPlacementVisitor__m_visit_2__pOA = (jp_this, jp_p_lastMap, jp_
   let l_size = ref(0.0)
   let l_size2 = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N70340 = ref(0.0)
+  let jfirst_N70367 = ref(0.0)
   let l_index2 = ref(0.0)
-  let jfirst_N70348 = ref(0.0)
+  let jfirst_N70375 = ref(0.0)
   let l_randomInt = ref(0.0)
   try {
     l_lastMap := p_lastMap.contents
@@ -102,25 +102,25 @@ and c_PropsTileMapPlacementVisitor__m_visit_2__pOA = (jp_this, jp_p_lastMap, jp_
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N70340 := 1.0
-    if !((jfirst_N70340.contents != 0.0)) {
+    jfirst_N70367 := 1.0
+    if !((jfirst_N70367.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N70340 := 0.0
+    jfirst_N70367 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_index2 := 0.0
-          jfirst_N70348 := 1.0
-          if !((jfirst_N70348.contents != 0.0)) {
+          jfirst_N70375 := 1.0
+          if !((jfirst_N70375.contents != 0.0)) {
             l_index2 := ji((l_index2.contents +. 1.0))
           }
-          jfirst_N70348 := 0.0
+          jfirst_N70375 := 0.0
           try {
             while !(!((l_index2.contents < l_size2.contents))) {
                 if (jr_aget(jr_aget(l_mapArray.contents, l_index.contents), l_index2.contents) == 14.0) {
                   ()
                 } else {
-                  ignore(jm_visit2_4__hAAII(this.contents, l_mapArray.contents, l_mapData.contents, l_index.contents, l_index2.contents))
+                  ignore(jm_visit2_4__hAAII__xintAA_intAA_int_int(this.contents, l_mapArray.contents, l_mapData.contents, l_index.contents, l_index2.contents))
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
@@ -199,10 +199,10 @@ and c_PropsTileMapPlacementVisitor__m_visit_2__pOA = (jp_this, jp_p_lastMap, jp_
                     }
                   }
                 }
-              if !((jfirst_N70348.contents != 0.0)) {
+              if !((jfirst_N70375.contents != 0.0)) {
                 l_index2 := ji((l_index2.contents +. 1.0))
               }
-              jfirst_N70348 := 0.0
+              jfirst_N70375 := 0.0
             }
           } catch {
           | JBreak => ()
@@ -210,10 +210,10 @@ and c_PropsTileMapPlacementVisitor__m_visit_2__pOA = (jp_this, jp_p_lastMap, jp_
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N70340.contents != 0.0)) {
+        if !((jfirst_N70367.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N70340 := 0.0
+        jfirst_N70367 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -226,7 +226,7 @@ and c_PropsTileMapPlacementVisitor__m_visit_2__pOA = (jp_this, jp_p_lastMap, jp_
   | JReturn(jrv) => jrv
   }
 }
-and c_PropsTileMapPlacementVisitor__m_visit2_4__pAAII = (jp_this, jp_p_mapArray, jp_p_mapData, jp_p_index, jp_p_index2) => {
+and c_PropsTileMapPlacementVisitor__m_visit2_4__pAAII__xintAA_intAA_int_int = (jp_this, jp_p_mapArray, jp_p_mapData, jp_p_index, jp_p_index2) => {
   let this = ref(jp_this)
   let p_mapArray = ref(jp_p_mapArray)
   let p_mapData = ref(jp_p_mapData)
@@ -241,11 +241,11 @@ and c_PropsTileMapPlacementVisitor__m_visit2_4__pAAII = (jp_this, jp_p_mapArray,
   let l_countY = ref(0.0)
   let l_index3 = ref(0.0)
   let l_index4 = ref(0.0)
-  let jfirst_N71962 = ref(0.0)
+  let jfirst_N71989 = ref(0.0)
   let l_index5 = ref(0.0)
-  let jfirst_N72182 = ref(0.0)
+  let jfirst_N72209 = ref(0.0)
   let l_index6 = ref(0.0)
-  let jfirst_N72190 = ref(0.0)
+  let jfirst_N72217 = ref(0.0)
   let l_x = ref(0.0)
   let l_y = ref(0.0)
   try {
@@ -261,11 +261,11 @@ and c_PropsTileMapPlacementVisitor__m_visit2_4__pAAII = (jp_this, jp_p_mapArray,
     l_countY := 0.0
     l_index3 := ji((l_index.contents -. 1.0))
     l_index4 := ji((l_index2.contents -. 1.0))
-    jfirst_N71962 := 1.0
-    if !((jfirst_N71962.contents != 0.0)) {
+    jfirst_N71989 := 1.0
+    if !((jfirst_N71989.contents != 0.0)) {
       l_index4 := ji((l_index4.contents -. 1.0))
     }
-    jfirst_N71962 := 0.0
+    jfirst_N71989 := 0.0
     try {
       while !(!((l_index4.contents > 0.0))) {
           l_index3 := ji((l_index3.contents -. 1.0))
@@ -275,35 +275,35 @@ and c_PropsTileMapPlacementVisitor__m_visit2_4__pAAII = (jp_this, jp_p_mapArray,
           if ((jr_aget(jr_aget(l_mapArray.contents, l_index3.contents), l_index4.contents) != 14.0) || (jr_aget(jr_aget(l_mapData.contents, l_index3.contents), l_index4.contents) != 0.0)) {
             if ((l_countX.contents > 10.0) && (l_countY.contents > 10.0)) {
               l_index5 := ji((l_index3.contents +. 1.0))
-              jfirst_N72182 := 1.0
-              if !((jfirst_N72182.contents != 0.0)) {
+              jfirst_N72209 := 1.0
+              if !((jfirst_N72209.contents != 0.0)) {
                 l_index5 := ji((l_index5.contents +. 1.0))
               }
-              jfirst_N72182 := 0.0
+              jfirst_N72209 := 0.0
               try {
                 while !(!((l_index5.contents < ji((l_index.contents -. 1.0))))) {
                     l_index6 := ji((l_index4.contents +. 1.0))
-                    jfirst_N72190 := 1.0
-                    if !((jfirst_N72190.contents != 0.0)) {
+                    jfirst_N72217 := 1.0
+                    if !((jfirst_N72217.contents != 0.0)) {
                       l_index6 := ji((l_index6.contents +. 1.0))
                     }
-                    jfirst_N72190 := 0.0
+                    jfirst_N72217 := 0.0
                     while !(!((l_index6.contents < ji((l_index2.contents -. 1.0))))) {
                           if ((jr_aget(jr_aget(l_mapArray.contents, l_index5.contents), l_index6.contents) != 14.0) || (jr_aget(jr_aget(l_mapData.contents, l_index5.contents), l_index6.contents) != 0.0)) {
                             throw(JReturn(0.0))
                           }
-                        if !((jfirst_N72190.contents != 0.0)) {
+                        if !((jfirst_N72217.contents != 0.0)) {
                           l_index6 := ji((l_index6.contents +. 1.0))
                         }
-                        jfirst_N72190 := 0.0
+                        jfirst_N72217 := 0.0
                     }
                     if (jexc.contents != 0.0) {
                       throw(JBreak)
                     }
-                  if !((jfirst_N72182.contents != 0.0)) {
+                  if !((jfirst_N72209.contents != 0.0)) {
                     l_index5 := ji((l_index5.contents +. 1.0))
                   }
-                  jfirst_N72182 := 0.0
+                  jfirst_N72209 := 0.0
                 }
               } catch {
               | JBreak => ()
@@ -321,10 +321,10 @@ and c_PropsTileMapPlacementVisitor__m_visit2_4__pAAII = (jp_this, jp_p_mapArray,
           }
           l_countY := ji((l_countY.contents +. 1.0))
           l_countX := ji((l_countX.contents +. 1.0))
-        if !((jfirst_N71962.contents != 0.0)) {
+        if !((jfirst_N71989.contents != 0.0)) {
           l_index4 := ji((l_index4.contents -. 1.0))
         }
-        jfirst_N71962 := 0.0
+        jfirst_N71989 := 0.0
       }
     } catch {
     | JBreak => ()

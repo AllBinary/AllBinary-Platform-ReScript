@@ -74,7 +74,7 @@ and c_CaptureWorkerUtil__s_processProfileActionConditions_2__pOO = (jp_p_vector,
   let l_commonStrings = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N68287 = ref(0.0)
+  let jfirst_N68389 = ref(0.0)
   let l_profileActionConditionInterface = ref(0.0)
   try {
     ignore(c_CaptureWorkerUtil__clinit())
@@ -97,29 +97,29 @@ and c_CaptureWorkerUtil__s_processProfileActionConditions_2__pOO = (jp_p_vector,
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N68287 := 1.0
-    if !((jfirst_N68287.contents != 0.0)) {
+    jfirst_N68389 := 1.0
+    if !((jfirst_N68389.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N68287 := 0.0
+    jfirst_N68389 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_profileActionConditionInterface := jm_get_1__hI(l_vector.contents, l_index.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          if (jm_shouldProcess_1__hO(l_profileActionConditionInterface.contents, l_frame.contents) != 0.0) {
-            ignore(jm_process_1__hO(l_profileActionConditionInterface.contents, l_frame.contents))
+          if (jm_shouldProcess_1__hO__xLong(l_profileActionConditionInterface.contents, l_frame.contents) != 0.0) {
+            ignore(jm_process_1__hO__xLong(l_profileActionConditionInterface.contents, l_frame.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
           } else {
             ()
           }
-        if !((jfirst_N68287.contents != 0.0)) {
+        if !((jfirst_N68389.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N68287 := 0.0
+        jfirst_N68389 := 0.0
       }
     } catch {
     | JBreak => ()

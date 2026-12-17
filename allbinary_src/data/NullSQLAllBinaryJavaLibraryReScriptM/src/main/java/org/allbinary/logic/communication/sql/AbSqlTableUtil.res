@@ -96,7 +96,7 @@ and c_AbSqlTableUtil__s_getInstance_0 = () => {
     ignore(c_AbSqlTableUtil__clinit())
     c_AbSqlTableUtil__sget_instance()
 }
-and c_AbSqlTableUtil__m_backupTable_1__pO = (jp_this, jp_p_abSqlTable) => {
+and c_AbSqlTableUtil__m_backupTable_1__pO__xAbSqlTable = (jp_this, jp_p_abSqlTable) => {
   let this = ref(jp_this)
   let p_abSqlTable = ref(jp_p_abSqlTable)
   let l_abSqlTable = ref(0.0)
@@ -112,7 +112,7 @@ and c_AbSqlTableUtil__m_backupTable_1__pO = (jp_this, jp_p_abSqlTable) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AbSqlTableUtil__m_restoreTable_2__pOO = (jp_this, jp_p_abSqlTable, jp_p_portion) => {
+and c_AbSqlTableUtil__m_restoreTable_2__pOO__xAbSqlTable_Portion = (jp_this, jp_p_abSqlTable, jp_p_portion) => {
   let this = ref(jp_this)
   let p_abSqlTable = ref(jp_p_abSqlTable)
   let p_portion = ref(jp_p_portion)

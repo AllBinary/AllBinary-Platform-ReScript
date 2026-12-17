@@ -85,28 +85,28 @@ and c_PathUtil__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_PathUtil__m_getExtensionWithAbFilePath_1__pO = (jp_this, jp_p_abFilePath) => {
+and c_PathUtil__m_getExtensionWithAbFilePath_1__pO__xAbFilePath = (jp_this, jp_p_abFilePath) => {
   let this = ref(jp_this)
   let p_abFilePath = ref(jp_p_abFilePath)
   let l_abFilePath = ref(0.0)
     l_abFilePath := p_abFilePath.contents
     jm_getExtension_1__hS(c_PathUtil__uget_abPathData(this.contents), jm_toString_0(l_abFilePath.contents))
 }
-and c_PathUtil__m_getExtensionWithAbPath_1__pO = (jp_this, jp_p_abPath) => {
+and c_PathUtil__m_getExtensionWithAbPath_1__pO__xAbPath = (jp_this, jp_p_abPath) => {
   let this = ref(jp_this)
   let p_abPath = ref(jp_p_abPath)
   let l_abPath = ref(0.0)
     l_abPath := p_abPath.contents
     jm_getExtension_1__hS(c_PathUtil__uget_abPathData(this.contents), jm_toString_0(l_abPath.contents))
 }
-and c_PathUtil__m_getWithoutExtensionWithAbFilePath_1__pO = (jp_this, jp_p_abFilePath) => {
+and c_PathUtil__m_getWithoutExtensionWithAbFilePath_1__pO__xAbFilePath = (jp_this, jp_p_abFilePath) => {
   let this = ref(jp_this)
   let p_abFilePath = ref(jp_p_abFilePath)
   let l_abFilePath = ref(0.0)
     l_abFilePath := p_abFilePath.contents
     jm_getWithoutExtension_1__hS(this.contents, jm_toString_0(l_abFilePath.contents))
 }
-and c_PathUtil__m_getWithoutExtensionWithAbPath_1__pO = (jp_this, jp_p_abPath) => {
+and c_PathUtil__m_getWithoutExtensionWithAbPath_1__pO__xAbPath = (jp_this, jp_p_abPath) => {
   let this = ref(jp_this)
   let p_abPath = ref(jp_p_abPath)
   let l_abPath = ref(0.0)

@@ -72,7 +72,7 @@ and c_InGameFeatures__m_init_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_exclusiveOrientationSensorVector := jm_get_1__hO(jm_get_0(c_GameFeatureChoiceGroups__s_getExclusiveInstance_0()), jgetf_ORIENTATION_SENSOR_INPUT(l_orientationData.contents))
+    l_exclusiveOrientationSensorVector := jm_get_1__hO__xAny(jm_get_0(c_GameFeatureChoiceGroups__s_getExclusiveInstance_0()), jgetf_ORIENTATION_SENSOR_INPUT(l_orientationData.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -81,7 +81,7 @@ and c_InGameFeatures__m_init_0 = (jp_this) => {
       throw(JReturn(0.0))
     }
     if (l_exclusiveOrientationSensorVector.contents != 0.0) {
-      l_inGameExclusiveOrientationSensorVectorCanBeNull := jm_get_1__hO(jm_get_0(l_inGameFeatureChoiceGroups.contents), jgetf_ORIENTATION_SENSOR_INPUT(l_orientationData.contents))
+      l_inGameExclusiveOrientationSensorVectorCanBeNull := jm_get_1__hO__xAny(jm_get_0(l_inGameFeatureChoiceGroups.contents), jgetf_ORIENTATION_SENSOR_INPUT(l_orientationData.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -125,7 +125,7 @@ and c_InGameFeatures__m_init_0 = (jp_this) => {
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_add_2__hSO(l_inGameFeatureChoiceGroups.contents, l_LABEL.contents, l_exclusiveScreenButtonsVector.contents))
+      ignore(jm_add_2__hSO__xString_BasicArrayList(l_inGameFeatureChoiceGroups.contents, l_LABEL.contents, l_exclusiveScreenButtonsVector.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -156,7 +156,7 @@ and c_InGameFeatures__m_addToInGameMenu_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_add_2__hSO(c_InGameFeatureChoiceGroups__s_getExclusiveInstance_0(), jgetf_ORIENTATION_SENSOR_INPUT(l_orientationData.contents), l_inGameExclusiveOrientationSensorVector.contents))
+    ignore(jm_add_2__hSO__xString_BasicArrayList(c_InGameFeatureChoiceGroups__s_getExclusiveInstance_0(), jgetf_ORIENTATION_SENSOR_INPUT(l_orientationData.contents), l_inGameExclusiveOrientationSensorVector.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -182,7 +182,7 @@ and c_InGameFeatures__m_isAny_0 = (jp_this) => {
     if (((jm_isFeature_1__hU(l_features.contents, jgetf_SHOW_SCREEN_BUTTONS(l_touchFeatureFactory.contents)) != 0.0) || (jm_isFeature_1__hU(l_features.contents, jgetf_AUTO_HIDE_SHOW_SCREEN_BUTTONS(l_touchFeatureFactory.contents)) != 0.0)) || (jm_isFeature_1__hU(l_features.contents, jgetf_HIDE_SCREEN_BUTTONS(l_touchFeatureFactory.contents)) != 0.0)) {
       1.0
     } else {
-      l_exclusiveOrientationSensorVector := jm_get_1__hO(jm_get_0(c_GameFeatureChoiceGroups__s_getExclusiveInstance_0()), jgetf_ORIENTATION_SENSOR_INPUT(c_OrientationData__s_getInstance_0()))
+      l_exclusiveOrientationSensorVector := jm_get_1__hO__xAny(jm_get_0(c_GameFeatureChoiceGroups__s_getExclusiveInstance_0()), jgetf_ORIENTATION_SENSOR_INPUT(c_OrientationData__s_getInstance_0()))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }

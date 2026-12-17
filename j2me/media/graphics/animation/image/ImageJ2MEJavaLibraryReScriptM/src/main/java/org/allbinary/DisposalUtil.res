@@ -71,14 +71,14 @@ and c_DisposalUtil__s_getInstance_0 = () => {
     ignore(c_DisposalUtil__clinit())
     c_DisposalUtil__sget_instance()
 }
-and c_DisposalUtil__m_disposeImage_1__pO = (jp_this, jp_p_image) => {
+and c_DisposalUtil__m_disposeImage_1__pO__xImage = (jp_this, jp_p_image) => {
   let this = ref(jp_this)
   let p_image = ref(jp_p_image)
   let l_image = ref(0.0)
     l_image := p_image.contents
     0.0
 }
-and c_DisposalUtil__m_disposeResource_1__pO = (jp_this, jp_p_resource) => {
+and c_DisposalUtil__m_disposeResource_1__pO__xResource = (jp_this, jp_p_resource) => {
   let this = ref(jp_this)
   let p_resource = ref(jp_p_resource)
   let l_resource = ref(0.0)

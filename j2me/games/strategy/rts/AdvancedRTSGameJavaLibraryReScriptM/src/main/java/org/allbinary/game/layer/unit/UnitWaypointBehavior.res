@@ -147,7 +147,7 @@ and c_UnitWaypointBehavior__m_initRange_1__pI = (jp_this, jp_p_weaponRange) => {
     ignore(c_UnitWaypointBehavior__uset_longWeaponRange(this.contents, jidiv(l_weaponRange.contents, 2.0)))
     0.0
 }
-and c_UnitWaypointBehavior__m_onEvent_1__pO = (jp_this, jp_p_eventObject) => {
+and c_UnitWaypointBehavior__m_onEvent_1__pO__xAllBinaryEventObject = (jp_this, jp_p_eventObject) => {
   let this = ref(jp_this)
   let p_eventObject = ref(jp_p_eventObject)
   let l_eventObject = ref(0.0)
@@ -162,7 +162,7 @@ and c_UnitWaypointBehavior__m_onEvent_1__pO = (jp_this, jp_p_eventObject) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_UnitWaypointBehavior__m_onWaypointEvent_1__pO = (jp_this, jp_p_event) => {
+and c_UnitWaypointBehavior__m_onWaypointEvent_1__pO__xRTSLayerEvent = (jp_this, jp_p_event) => {
   let this = ref(jp_this)
   let p_event = ref(jp_p_event)
   let l_event = ref(0.0)
@@ -178,12 +178,12 @@ and c_UnitWaypointBehavior__m_onWaypointEvent_1__pO = (jp_this, jp_p_event) => {
       throw(JReturn(0.0))
     }
     if (jm_isSelected_0(c_UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this.contents)) != 0.0) {
-      ignore(jm_addWaypointFromUser_1__hO(this.contents, l_advancedRTSGameLayer.contents))
+      ignore(jm_addWaypointFromUser_1__hO__xAdvancedRTSGameLayer(this.contents, l_advancedRTSGameLayer.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
     } else if (jm_shouldAddWaypointFromBuilding_0(l_advancedRTSGameLayer.contents) != 0.0) {
-      ignore(jm_addWaypointFromBuilding_1__hO(this.contents, l_advancedRTSGameLayer.contents))
+      ignore(jm_addWaypointFromBuilding_1__hO__xAdvancedRTSGameLayer(this.contents, l_advancedRTSGameLayer.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -193,21 +193,21 @@ and c_UnitWaypointBehavior__m_onWaypointEvent_1__pO = (jp_this, jp_p_event) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_UnitWaypointBehavior__m_addWaypointFromUser_1__pO = (jp_this, jp_p_advancedRTSGameLayer) => {
+and c_UnitWaypointBehavior__m_addWaypointFromUser_1__pO__xAdvancedRTSGameLayer = (jp_this, jp_p_advancedRTSGameLayer) => {
   let this = ref(jp_this)
   let p_advancedRTSGameLayer = ref(jp_p_advancedRTSGameLayer)
   let l_advancedRTSGameLayer = ref(0.0)
     l_advancedRTSGameLayer := p_advancedRTSGameLayer.contents
     0.0
 }
-and c_UnitWaypointBehavior__m_addWaypointFromBuilding_1__pO = (jp_this, jp_p_advancedRTSGameLayer) => {
+and c_UnitWaypointBehavior__m_addWaypointFromBuilding_1__pO__xAdvancedRTSGameLayer = (jp_this, jp_p_advancedRTSGameLayer) => {
   let this = ref(jp_this)
   let p_advancedRTSGameLayer = ref(jp_p_advancedRTSGameLayer)
   let l_advancedRTSGameLayer = ref(0.0)
   try {
     l_advancedRTSGameLayer := p_advancedRTSGameLayer.contents
     if ((l_advancedRTSGameLayer.contents == jm_getWaypointLayer_0(c_PrimaryWaypointHelper__s_getInstance_0())) || (jm_getParentLayer_0(l_advancedRTSGameLayer.contents) == jm_getParentLayer_0(c_UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this.contents)))) {
-      if (jnot(jm_contains_1__hO(c_UnitWaypointBehavior__uget_targetList(this.contents), l_advancedRTSGameLayer.contents)) != 0.0) {
+      if (jnot(jm_contains_1__hO__xAdvancedRTSGameLayer(c_UnitWaypointBehavior__uget_targetList(this.contents), l_advancedRTSGameLayer.contents)) != 0.0) {
         ignore(jm_addWaypointFromBuilding_2__hOO(jgetf_waypointLogHelperP(c_UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this.contents)), c_UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this.contents), l_advancedRTSGameLayer.contents))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
@@ -218,7 +218,7 @@ and c_UnitWaypointBehavior__m_addWaypointFromBuilding_1__pO = (jp_this, jp_p_adv
             throw(JReturn(0.0))
           }
         }
-        ignore(jm_add_1__hO(c_UnitWaypointBehavior__uget_targetList(this.contents), l_advancedRTSGameLayer.contents))
+        ignore(jm_add_1__hO__xAdvancedRTSGameLayer(c_UnitWaypointBehavior__uget_targetList(this.contents), l_advancedRTSGameLayer.contents))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
@@ -237,7 +237,7 @@ and c_UnitWaypointBehavior__m_isWaypointListEmptyOrOnlyTargets_0 = (jp_this) => 
   let this = ref(jp_this)
     0.0
 }
-and c_UnitWaypointBehavior__m_insertWaypoint_2__pIO = (jp_this, jp_p_index, jp_p_rtsLayer) => {
+and c_UnitWaypointBehavior__m_insertWaypoint_2__pIO__xint_CollidableDestroyableDamageableLayer = (jp_this, jp_p_index, jp_p_rtsLayer) => {
   let this = ref(jp_this)
   let p_index = ref(jp_p_index)
   let p_rtsLayer = ref(jp_p_rtsLayer)
@@ -246,7 +246,7 @@ and c_UnitWaypointBehavior__m_insertWaypoint_2__pIO = (jp_this, jp_p_index, jp_p
   try {
     l_index := p_index.contents
     l_rtsLayer := p_rtsLayer.contents
-    if (jm_canInsertWaypoint_2__hIO(this.contents, l_index.contents, l_rtsLayer.contents) != 0.0) {
+    if (jm_canInsertWaypoint_2__hIO__xint_CollidableDestroyableDamageableLayer(this.contents, l_index.contents, l_rtsLayer.contents) != 0.0) {
       ignore(jm_insertWaypoint_4__hOIOS(jgetf_waypointLogHelperP(c_UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this.contents)), c_UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this.contents), l_index.contents, l_rtsLayer.contents, jm_getName_0(this.contents)))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
@@ -257,7 +257,7 @@ and c_UnitWaypointBehavior__m_insertWaypoint_2__pIO = (jp_this, jp_p_index, jp_p
           throw(JReturn(0.0))
         }
       }
-      ignore(jm_addAt_2__hIO(c_UnitWaypointBehavior__uget_targetList(this.contents), l_index.contents, l_rtsLayer.contents))
+      ignore(jm_addAt_2__hIO__xint_CollidableDestroyableDamageableLayer(c_UnitWaypointBehavior__uget_targetList(this.contents), l_index.contents, l_rtsLayer.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -296,7 +296,7 @@ and c_UnitWaypointBehavior__m_move_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_UnitWaypointBehavior__m_setRandomGeographicMapCellHistory_1__pO = (jp_this, jp_p_pathsList) => {
+and c_UnitWaypointBehavior__m_setRandomGeographicMapCellHistory_1__pO__xBasicArrayList = (jp_this, jp_p_pathsList) => {
   let this = ref(jp_this)
   let p_pathsList = ref(jp_p_pathsList)
   let l_pathsList = ref(0.0)
@@ -313,11 +313,11 @@ and c_UnitWaypointBehavior__m_setRandomGeographicMapCellHistory_1__pO = (jp_this
       throw(JReturn(0.0))
     }
     if (l_size.contents > 0.0) {
-      l_geographicMapCellPositionBasicArrayList := jm_getRandom_1__hO(c_BasicArrayListUtil__s_getInstance_0(), l_pathsList.contents)
+      l_geographicMapCellPositionBasicArrayList := jm_getRandom_1__hO__xBasicArrayList(c_BasicArrayListUtil__s_getInstance_0(), l_pathsList.contents)
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_setGeographicMapCellHistoryPath_1__hO(this.contents, l_geographicMapCellPositionBasicArrayList.contents))
+      ignore(jm_setGeographicMapCellHistoryPath_1__hO__xBasicArrayList(this.contents, l_geographicMapCellPositionBasicArrayList.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -327,7 +327,7 @@ and c_UnitWaypointBehavior__m_setRandomGeographicMapCellHistory_1__pO = (jp_this
   | JReturn(jrv) => jrv
   }
 }
-and c_UnitWaypointBehavior__m_setGeographicMapCellHistoryPath_1__pO = (jp_this, jp_p_geographicMapCellPositionBasicArrayList) => {
+and c_UnitWaypointBehavior__m_setGeographicMapCellHistoryPath_1__pO__xBasicArrayList = (jp_this, jp_p_geographicMapCellPositionBasicArrayList) => {
   let this = ref(jp_this)
   let p_geographicMapCellPositionBasicArrayList = ref(jp_p_geographicMapCellPositionBasicArrayList)
   let l_geographicMapCellPositionBasicArrayList = ref(0.0)
@@ -361,7 +361,7 @@ and c_UnitWaypointBehavior__m_setGeographicMapCellHistoryPath_1__pO = (jp_this, 
   | JReturn(jrv) => jrv
   }
 }
-and c_UnitWaypointBehavior__m_canInsertWaypoint_2__pIO = (jp_this, jp_p_index, jp_p_rtsLayer) => {
+and c_UnitWaypointBehavior__m_canInsertWaypoint_2__pIO__xint_CollidableDestroyableDamageableLayer = (jp_this, jp_p_index, jp_p_rtsLayer) => {
   let this = ref(jp_this)
   let p_index = ref(jp_p_index)
   let p_rtsLayer = ref(jp_p_rtsLayer)
@@ -372,7 +372,7 @@ and c_UnitWaypointBehavior__m_canInsertWaypoint_2__pIO = (jp_this, jp_p_index, j
     l_rtsLayer := p_rtsLayer.contents
     if (jm_size_0(c_UnitWaypointBehavior__uget_targetList(this.contents)) > 4.0) {
       ()
-    } else if (jm_contains_1__hO(c_UnitWaypointBehavior__uget_targetList(this.contents), l_rtsLayer.contents) != 0.0) {
+    } else if (jm_contains_1__hO__xCollidableDestroyableDamageableLayer(c_UnitWaypointBehavior__uget_targetList(this.contents), l_rtsLayer.contents) != 0.0) {
       ()
     } else {
       throw(JReturn(1.0))
@@ -382,7 +382,7 @@ and c_UnitWaypointBehavior__m_canInsertWaypoint_2__pIO = (jp_this, jp_p_index, j
   | JReturn(jrv) => jrv
   }
 }
-and c_UnitWaypointBehavior__m_addBuildingChase_2__pOO = (jp_this, jp_p_allbinaryLayer, jp_p_cellPosition) => {
+and c_UnitWaypointBehavior__m_addBuildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition = (jp_this, jp_p_allbinaryLayer, jp_p_cellPosition) => {
   let this = ref(jp_this)
   let p_allbinaryLayer = ref(jp_p_allbinaryLayer)
   let p_cellPosition = ref(jp_p_cellPosition)
@@ -392,7 +392,7 @@ and c_UnitWaypointBehavior__m_addBuildingChase_2__pOO = (jp_this, jp_p_allbinary
     l_cellPosition := p_cellPosition.contents
     0.0
 }
-and c_UnitWaypointBehavior__m_moveAwayFromBuilding_1__pO = (jp_this, jp_p_buildingLayer) => {
+and c_UnitWaypointBehavior__m_moveAwayFromBuilding_1__pO__xBuildingLayer = (jp_this, jp_p_buildingLayer) => {
   let this = ref(jp_this)
   let p_buildingLayer = ref(jp_p_buildingLayer)
   let l_buildingLayer = ref(0.0)
@@ -409,21 +409,21 @@ and c_UnitWaypointBehavior__m_moveAwayFromBuilding_1__pO = (jp_this, jp_p_buildi
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    if (jm_contains_1__hO(l_list.contents, l_geographicMapCellPosition.contents) != 0.0) {
+    if (jm_contains_1__hO__xGeographicMapCellPosition(l_list.contents, l_geographicMapCellPosition.contents) != 0.0) {
       if (jm_insertWaypoint_2__hIO(this.contents, 0.0, c_UnitWaypointBehavior__uget_FAKE_WAYPOINT_LAYER(this.contents)) != 0.0) {
         ignore(jm_moveAwayFromBuilding_1__hO(jgetf_waypointLogHelperP(c_UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this.contents)), c_UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this.contents)))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
-        ignore(jm_setCurrentTargetLayerInterface_1__hO(this.contents, c_UnitWaypointBehavior__uget_FAKE_WAYPOINT_LAYER(this.contents)))
+        ignore(jm_setCurrentTargetLayerInterface_1__hO__xCollidableDestroyableDamageableLayer(this.contents, c_UnitWaypointBehavior__uget_FAKE_WAYPOINT_LAYER(this.contents)))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
-        l_pathsList := jm_getMoveOutOfBuildAreaPath_1__hO(l_buildingLayer.contents, l_geographicMapCellPosition.contents)
+        l_pathsList := jm_getMoveOutOfBuildAreaPath_1__hO__xGeographicMapCellPosition(l_buildingLayer.contents, l_geographicMapCellPosition.contents)
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
-        ignore(jm_setClosestGeographicMapCellHistory_1__hO(c_UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this.contents), l_pathsList.contents))
+        ignore(jm_setClosestGeographicMapCellHistory_1__hO__xBasicArrayList(c_UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this.contents), l_pathsList.contents))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
@@ -532,7 +532,7 @@ and c_UnitWaypointBehavior__m_setMovingFromStopped_1__pZ = (jp_this, jp_p_moving
     ignore(c_UnitWaypointBehavior__uset_movingFromStopped(this.contents, l_movingFromStopped.contents))
     0.0
 }
-and c_UnitWaypointBehavior__m_setWaypointPathsList_1__pO = (jp_this, jp_p_waypointPathsList) => {
+and c_UnitWaypointBehavior__m_setWaypointPathsList_1__pO__xBasicArrayList = (jp_this, jp_p_waypointPathsList) => {
   let this = ref(jp_this)
   let p_waypointPathsList = ref(jp_p_waypointPathsList)
   let l_waypointPathsList = ref(0.0)
@@ -564,7 +564,7 @@ and c_UnitWaypointBehavior__m_getPossibleTargetList_0 = (jp_this) => {
   let this = ref(jp_this)
     c_UnitWaypointBehavior__uget_possibleTargetList(this.contents)
 }
-and c_UnitWaypointBehavior__m_setLastPathGeographicMapCellPosition_1__pO = (jp_this, jp_p_lastPathGeographicMapCellPosition) => {
+and c_UnitWaypointBehavior__m_setLastPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition = (jp_this, jp_p_lastPathGeographicMapCellPosition) => {
   let this = ref(jp_this)
   let p_lastPathGeographicMapCellPosition = ref(jp_p_lastPathGeographicMapCellPosition)
   let l_lastPathGeographicMapCellPosition = ref(0.0)
@@ -576,7 +576,7 @@ and c_UnitWaypointBehavior__m_getLastPathGeographicMapCellPosition_0 = (jp_this)
   let this = ref(jp_this)
     c_UnitWaypointBehavior__uget_lastPathGeographicMapCellPosition(this.contents)
 }
-and c_UnitWaypointBehavior__m_setCurrentPathGeographicMapCellPosition_1__pO = (jp_this, jp_p_currentPathGeographicMapCellPosition) => {
+and c_UnitWaypointBehavior__m_setCurrentPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition = (jp_this, jp_p_currentPathGeographicMapCellPosition) => {
   let this = ref(jp_this)
   let p_currentPathGeographicMapCellPosition = ref(jp_p_currentPathGeographicMapCellPosition)
   let l_currentPathGeographicMapCellPosition = ref(0.0)
@@ -588,7 +588,7 @@ and c_UnitWaypointBehavior__m_getCurrentPathGeographicMapCellPosition_0 = (jp_th
   let this = ref(jp_this)
     c_UnitWaypointBehavior__uget_currentPathGeographicMapCellPosition(this.contents)
 }
-and c_UnitWaypointBehavior__m_setSensorAction_1__pO = (jp_this, jp_p_sensorAction) => {
+and c_UnitWaypointBehavior__m_setSensorAction_1__pO__xSensorAction = (jp_this, jp_p_sensorAction) => {
   let this = ref(jp_this)
   let p_sensorAction = ref(jp_p_sensorAction)
   let l_sensorAction = ref(0.0)
@@ -600,7 +600,7 @@ and c_UnitWaypointBehavior__m_getSensorAction_0 = (jp_this) => {
   let this = ref(jp_this)
     c_UnitWaypointBehavior__uget_sensorAction(this.contents)
 }
-and c_UnitWaypointBehavior__m_setCurrentTargetLayerInterface_1__pO = (jp_this, jp_p_currentTargetLayerInterface) => {
+and c_UnitWaypointBehavior__m_setCurrentTargetLayerInterface_1__pO__xCollidableDestroyableDamageableLayer = (jp_this, jp_p_currentTargetLayerInterface) => {
   let this = ref(jp_this)
   let p_currentTargetLayerInterface = ref(jp_p_currentTargetLayerInterface)
   let l_currentTargetLayerInterface = ref(0.0)

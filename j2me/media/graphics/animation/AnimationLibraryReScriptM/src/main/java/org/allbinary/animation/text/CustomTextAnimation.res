@@ -90,7 +90,7 @@ and c_CustomTextAnimation__new_3 = (jp_p_text, jp_p_fontSize, jp_p_animationBeha
   | JReturn(jrv) => jrv
   }
 }
-and c_CustomTextAnimation__m_paintXY_3__pOII = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
+and c_CustomTextAnimation__m_paintXY_3__pOII__xGraphics_int_int = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_x = ref(jp_p_x)
@@ -103,7 +103,7 @@ and c_CustomTextAnimation__m_paintXY_3__pOII = (jp_this, jp_p_graphics, jp_p_x, 
     l_graphics := p_graphics.contents
     l_x := p_x.contents
     l_y := p_y.contents
-    ignore(jm_process_1__hO(c_CustomTextAnimation__uget_myFontProcessor(this.contents), l_graphics.contents))
+    ignore(jm_process_1__hO__xGraphics(c_CustomTextAnimation__uget_myFontProcessor(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -115,11 +115,11 @@ and c_CustomTextAnimation__m_paintXY_3__pOII = (jp_this, jp_p_graphics, jp_p_x, 
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_TextAnimation__m_paintXYNoUpdate_3__hOII(this.contents, l_graphics.contents, l_x.contents, l_y.contents))
+    ignore(c_TextAnimation__m_paintXYNoUpdate_3__hOII__xGraphics_int_int(this.contents, l_graphics.contents, l_x.contents, l_y.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setFont_2__hOO(c_CustomTextAnimation__uget_fontDebugFactory(this.contents), l_existingFont.contents, l_graphics.contents))
+    ignore(jm_setFont_2__hOO__xFont_Graphics(c_CustomTextAnimation__uget_fontDebugFactory(this.contents), l_existingFont.contents, l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -153,7 +153,7 @@ and c_CustomTextAnimation__m_setScale_2__pDD = (jp_this, jp_p_scaleX, jp_p_scale
   | JReturn(jrv) => jrv
   }
 }
-and c_CustomTextAnimation__m_setTextWithOnMeasure_2__pSO = (jp_this, jp_p_text, jp_p_textChangeListener) => {
+and c_CustomTextAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener = (jp_this, jp_p_text, jp_p_textChangeListener) => {
   let this = ref(jp_this)
   let p_text = ref(jp_p_text)
   let p_textChangeListener = ref(jp_p_textChangeListener)
@@ -162,7 +162,7 @@ and c_CustomTextAnimation__m_setTextWithOnMeasure_2__pSO = (jp_this, jp_p_text, 
   try {
     l_text := p_text.contents
     l_textChangeListener := p_textChangeListener.contents
-    ignore(c_TextAnimation__m_setTextWithOnMeasure_2__hSO(this.contents, l_text.contents, l_textChangeListener.contents))
+    ignore(c_TextAnimation__m_setTextWithOnMeasure_2__hSO__xString_TextChangeListener(this.contents, l_text.contents, l_textChangeListener.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

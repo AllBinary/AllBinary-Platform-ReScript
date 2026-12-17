@@ -50,7 +50,7 @@ and c_TrackingEvent__init_1 = (jp_this, jp_p_allBinaryLayerInterface) => {
     }
     ignore(c_TrackingEvent__initFields(this.contents))
     if (l_allBinaryLayerInterface.contents != c_TrackingEventHandler__s_getInstance_0()) {
-      ignore(jm_setLayerInterface_1__hO(this.contents, l_allBinaryLayerInterface.contents))
+      ignore(jm_setLayerInterface_1__hO__xAllBinaryLayer(this.contents, l_allBinaryLayerInterface.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -75,13 +75,13 @@ and c_TrackingEvent__new_1 = (jp_p_allBinaryLayerInterface) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_TrackingEvent__m_init_1__pO = (jp_this, jp_p_anyType) => {
+and c_TrackingEvent__m_init_1__pO__xAny = (jp_this, jp_p_anyType) => {
   let this = ref(jp_this)
   let p_anyType = ref(jp_p_anyType)
   let l_anyType = ref(0.0)
   try {
     l_anyType := p_anyType.contents
-    ignore(jm_setSource_1__hO(this.contents, l_anyType.contents))
+    ignore(jm_setSource_1__hO__xAny(this.contents, l_anyType.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -94,7 +94,7 @@ and c_TrackingEvent__m_getLayerInterface_0 = (jp_this) => {
   let this = ref(jp_this)
     c_TrackingEvent__uget_layerInterface(this.contents)
 }
-and c_TrackingEvent__m_setLayerInterface_1__pO = (jp_this, jp_p_layerInterface) => {
+and c_TrackingEvent__m_setLayerInterface_1__pO__xAllBinaryLayer = (jp_this, jp_p_layerInterface) => {
   let this = ref(jp_this)
   let p_layerInterface = ref(jp_p_layerInterface)
   let l_layerInterface = ref(0.0)
@@ -102,7 +102,7 @@ and c_TrackingEvent__m_setLayerInterface_1__pO = (jp_this, jp_p_layerInterface) 
     ignore(c_TrackingEvent__uset_layerInterface(this.contents, l_layerInterface.contents))
     0.0
 }
-and c_TrackingEvent__m_setLayerInterfaceForCircularStaticPool_1__pO = (jp_this, jp_p_layerInterface) => {
+and c_TrackingEvent__m_setLayerInterfaceForCircularStaticPool_1__pO__xAllBinaryLayer = (jp_this, jp_p_layerInterface) => {
   let this = ref(jp_this)
   let p_layerInterface = ref(jp_p_layerInterface)
   let l_layerInterface = ref(0.0)

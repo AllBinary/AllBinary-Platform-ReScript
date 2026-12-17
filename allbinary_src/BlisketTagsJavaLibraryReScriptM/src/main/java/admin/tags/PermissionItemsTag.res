@@ -37,11 +37,11 @@ and c_PermissionItemsTag__init_0 = (jp_this) => {
       throw(JReturn(0.0))
     }
     ignore(c_PermissionItemsTag__initFields(this.contents))
-    ignore(jm_setTagHelperFactory_1__hO(this.contents, c_PermissionItemsHelperFactory__new_0()))
+    ignore(jm_setTagHelperFactory_1__hO__xPermissionItemsHelperFactory(this.contents, c_PermissionItemsHelperFactory__new_0()))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setTagRequestHelperFactory_1__hO(this.contents, c_PermissionItemsRequestHelperFactory__new_0()))
+    ignore(jm_setTagRequestHelperFactory_1__hO__xPermissionItemsRequestHelperFactory(this.contents, c_PermissionItemsRequestHelperFactory__new_0()))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

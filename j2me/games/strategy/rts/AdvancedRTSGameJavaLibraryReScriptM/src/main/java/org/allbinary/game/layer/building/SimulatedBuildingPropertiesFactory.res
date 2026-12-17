@@ -71,14 +71,14 @@ and c_SimulatedBuildingPropertiesFactory__s_getInstance_0 = () => {
     ignore(c_SimulatedBuildingPropertiesFactory__clinit())
     c_SimulatedBuildingPropertiesFactory__sget_instanceC()
 }
-and c_SimulatedBuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO = (jp_this, jp_p_buildingLayer) => {
+and c_SimulatedBuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO__xBuildingLayer = (jp_this, jp_p_buildingLayer) => {
   let this = ref(jp_this)
   let p_buildingLayer = ref(jp_p_buildingLayer)
   let l_buildingLayer = ref(0.0)
     l_buildingLayer := p_buildingLayer.contents
     0.0
 }
-and c_SimulatedBuildingPropertiesFactory__m_getDamageFloaters_1__pO = (jp_this, jp_p_buildingLayer) => {
+and c_SimulatedBuildingPropertiesFactory__m_getDamageFloaters_1__pO__xBuildingLayer = (jp_this, jp_p_buildingLayer) => {
   let this = ref(jp_this)
   let p_buildingLayer = ref(jp_p_buildingLayer)
   let l_buildingLayer = ref(0.0)
@@ -95,7 +95,7 @@ and c_SimulatedBuildingPropertiesFactory__m_getDamageFloaters_1__pO = (jp_this, 
   | JReturn(jrv) => jrv
   }
 }
-and c_SimulatedBuildingPropertiesFactory__m_getHealthBar_1__pO = (jp_this, jp_p_buildingLayer) => {
+and c_SimulatedBuildingPropertiesFactory__m_getHealthBar_1__pO__xBuildingLayer = (jp_this, jp_p_buildingLayer) => {
   let this = ref(jp_this)
   let p_buildingLayer = ref(jp_p_buildingLayer)
   let l_buildingLayer = ref(0.0)
@@ -106,7 +106,7 @@ and c_SimulatedBuildingPropertiesFactory__m_getHashtable_0 = (jp_this) => {
   let this = ref(jp_this)
     jgetf_NULL_TABLE(c_StdUtil__s_getInstance_0())
 }
-and c_SimulatedBuildingPropertiesFactory__m_getTrackingEvent_1__pO = (jp_this, jp_p_buildingLayer) => {
+and c_SimulatedBuildingPropertiesFactory__m_getTrackingEvent_1__pO__xBuildingLayer = (jp_this, jp_p_buildingLayer) => {
   let this = ref(jp_this)
   let p_buildingLayer = ref(jp_p_buildingLayer)
   let l_buildingLayer = ref(0.0)

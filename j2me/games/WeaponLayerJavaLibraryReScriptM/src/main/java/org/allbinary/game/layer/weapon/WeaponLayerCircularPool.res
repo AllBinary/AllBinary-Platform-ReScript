@@ -56,7 +56,7 @@ and c_WeaponLayerCircularPool__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO = (jp_this, jp_p_sourceLayerInterface, jp_p_x, jp_p_y, jp_p_z, jp_p_angle, jp_p_otherAngle, jp_p_weaponProperties, jp_p_scoreable) => {
+and c_WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO__xAllBinaryLayer_int_int_int_int_int_WeaponProperties_ScoreableInterface = (jp_this, jp_p_sourceLayerInterface, jp_p_x, jp_p_y, jp_p_z, jp_p_angle, jp_p_otherAngle, jp_p_weaponProperties, jp_p_scoreable) => {
   let this = ref(jp_this)
   let p_sourceLayerInterface = ref(jp_p_sourceLayerInterface)
   let p_x = ref(jp_p_x)
@@ -92,7 +92,7 @@ and c_WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO = (jp_this,
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_init_5__hOIIOO(l_weaponLayer.contents, l_sourceLayerInterface.contents, l_angle.contents, l_otherAngle.contents, l_weaponProperties.contents, l_scoreable.contents))
+    ignore(jm_init_5__hOIIOO__xAllBinaryLayer_int_int_WeaponProperties_ScoreableInterface(l_weaponLayer.contents, l_sourceLayerInterface.contents, l_angle.contents, l_otherAngle.contents, l_weaponProperties.contents, l_scoreable.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

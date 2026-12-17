@@ -55,7 +55,7 @@ and c_RTSLayerFormFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_RTSLayerFormFactory__m_getInstance_1__pO = (jp_this, jp_p_rtsLayer) => {
+and c_RTSLayerFormFactory__m_getInstance_1__pO__xRTSLayer = (jp_this, jp_p_rtsLayer) => {
   let this = ref(jp_this)
   let p_rtsLayer = ref(jp_p_rtsLayer)
   let l_rtsLayer = ref(0.0)

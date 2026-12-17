@@ -80,7 +80,7 @@ and c_BasicGeographicMapUtil__s_getInstance_0 = () => {
     ignore(c_BasicGeographicMapUtil__clinit())
     c_BasicGeographicMapUtil__sget_instance()
 }
-and c_BasicGeographicMapUtil__m_getBorderingRow_2__pIO = (jp_this, jp_p_direction, jp_p_oldGeographicMapCellPosition) => {
+and c_BasicGeographicMapUtil__m_getBorderingRow_2__pIO__xint_GeographicMapCellPosition = (jp_this, jp_p_direction, jp_p_oldGeographicMapCellPosition) => {
   let this = ref(jp_this)
   let p_direction = ref(jp_p_direction)
   let p_oldGeographicMapCellPosition = ref(jp_p_oldGeographicMapCellPosition)
@@ -124,7 +124,7 @@ and c_BasicGeographicMapUtil__m_getBorderingRow_2__pIO = (jp_this, jp_p_directio
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicGeographicMapUtil__m_getBorderingColumn_2__pIO = (jp_this, jp_p_direction, jp_p_oldGeographicMapCellPosition) => {
+and c_BasicGeographicMapUtil__m_getBorderingColumn_2__pIO__xint_GeographicMapCellPosition = (jp_this, jp_p_direction, jp_p_oldGeographicMapCellPosition) => {
   let this = ref(jp_this)
   let p_direction = ref(jp_p_direction)
   let p_oldGeographicMapCellPosition = ref(jp_p_oldGeographicMapCellPosition)
@@ -168,7 +168,7 @@ and c_BasicGeographicMapUtil__m_getBorderingColumn_2__pIO = (jp_this, jp_p_direc
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicGeographicMapUtil__m_isSameCellPosition_2__pOO = (jp_this, jp_p_fromGeographicMapCellPosition, jp_p_toGeographicMapCellPosition) => {
+and c_BasicGeographicMapUtil__m_isSameCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition = (jp_this, jp_p_fromGeographicMapCellPosition, jp_p_toGeographicMapCellPosition) => {
   let this = ref(jp_this)
   let p_fromGeographicMapCellPosition = ref(jp_p_fromGeographicMapCellPosition)
   let p_toGeographicMapCellPosition = ref(jp_p_toGeographicMapCellPosition)
@@ -206,7 +206,7 @@ and c_BasicGeographicMapUtil__m_isSameCellPosition_2__pOO = (jp_this, jp_p_fromG
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA = (jp_this, jp_p_geographicMapInterfaceArray) => {
+and c_BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA__xBasicGeographicMapA = (jp_this, jp_p_geographicMapInterfaceArray) => {
   let this = ref(jp_this)
   let p_geographicMapInterfaceArray = ref(jp_p_geographicMapInterfaceArray)
   let l_geographicMapInterfaceArray = ref(0.0)
@@ -217,12 +217,12 @@ and c_BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA = (jp_this,
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    jm_getAllBinaryTiledLayerArray_3__hAAI(this.contents, l_geographicMapInterfaceArray.contents, l_tiledLayerArray.contents, 0.0)
+    jm_getAllBinaryTiledLayerArray_3__hAAI__xBasicGeographicMapA_LayerA_int(this.contents, l_geographicMapInterfaceArray.contents, l_tiledLayerArray.contents, 0.0)
   } catch {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI = (jp_this, jp_p_geographicMapInterfaceArray, jp_p_tiledLayerArray, jp_p_startIndex) => {
+and c_BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI__xBasicGeographicMapA_LayerA_int = (jp_this, jp_p_geographicMapInterfaceArray, jp_p_tiledLayerArray, jp_p_startIndex) => {
   let this = ref(jp_this)
   let p_geographicMapInterfaceArray = ref(jp_p_geographicMapInterfaceArray)
   let p_tiledLayerArray = ref(jp_p_tiledLayerArray)
@@ -268,7 +268,7 @@ and c_BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI = (jp_this, 
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicGeographicMapUtil__m_move_3__pAII = (jp_this, jp_p_geographicMapInterfaceArray, jp_p_dx, jp_p_dy) => {
+and c_BasicGeographicMapUtil__m_move_3__pAII__xBasicGeographicMapA_int_int = (jp_this, jp_p_geographicMapInterfaceArray, jp_p_dx, jp_p_dy) => {
   let this = ref(jp_this)
   let p_geographicMapInterfaceArray = ref(jp_p_geographicMapInterfaceArray)
   let p_dx = ref(jp_p_dx)
@@ -312,7 +312,7 @@ and c_BasicGeographicMapUtil__m_move_3__pAII = (jp_this, jp_p_geographicMapInter
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicGeographicMapUtil__m_setPosition_3__pAII = (jp_this, jp_p_geographicMapInterfaceArray, jp_p_x, jp_p_y) => {
+and c_BasicGeographicMapUtil__m_setPosition_3__pAII__xBasicGeographicMapA_int_int = (jp_this, jp_p_geographicMapInterfaceArray, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_geographicMapInterfaceArray = ref(jp_p_geographicMapInterfaceArray)
   let p_x = ref(jp_p_x)

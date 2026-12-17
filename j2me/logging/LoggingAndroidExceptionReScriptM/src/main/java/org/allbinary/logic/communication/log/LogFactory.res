@@ -98,6 +98,6 @@ and c_LogFactory__s_getInstanceSE_4__pSSSO = (jp_p_specialMessage, jp_p_classNam
     l_className := p_className.contents
     l_functionName := p_functionName.contents
     l_exception := p_exception.contents
-    c_LogFactory__s_getInstance_4__hSSSO(l_specialMessage.contents, l_className.contents, l_functionName.contents, l_exception.contents)
+    c_LogFactory__s_getInstance_4__hSSSO__xString_String_String_Any(l_specialMessage.contents, l_className.contents, l_functionName.contents, l_exception.contents)
 }
 

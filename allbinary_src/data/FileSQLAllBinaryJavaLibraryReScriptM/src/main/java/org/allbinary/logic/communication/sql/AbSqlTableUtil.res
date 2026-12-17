@@ -207,12 +207,12 @@ and c_AbSqlTableUtil__m_getOutputStream_2__pSS = (jp_this, jp_p_backupPath, jp_p
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_backupFile := c_AbFile__s_createAbFile_1__hO(l_backupFilePath.contents)
+          l_backupFile := c_AbFile__s_createAbFile_1__hO__xAbPath(l_backupFilePath.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
           if (jm_exists_0(l_backupFile.contents) != 0.0) {
-            ignore(jm_backupFile_3__hOSS(this.contents, l_backupFilePath.contents, l_backupPath.contents, l_tableName.contents))
+            ignore(jm_backupFile_3__hOSS__xAbPath_String_String(this.contents, l_backupFilePath.contents, l_backupPath.contents, l_tableName.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -255,7 +255,7 @@ and c_AbSqlTableUtil__m_getOutputStream_2__pSS = (jp_this, jp_p_backupPath, jp_p
   | JReturn(jrv) => jrv
   }
 }
-and c_AbSqlTableUtil__m_backupFile_3__pOSS = (jp_this, jp_p_path, jp_p_backupPath, jp_p_tableName) => {
+and c_AbSqlTableUtil__m_backupFile_3__pOSS__xAbPath_String_String = (jp_this, jp_p_path, jp_p_backupPath, jp_p_tableName) => {
   let this = ref(jp_this)
   let p_path = ref(jp_p_path)
   let p_backupPath = ref(jp_p_backupPath)
@@ -333,7 +333,7 @@ and c_AbSqlTableUtil__m_backupFile_3__pOSS = (jp_this, jp_p_path, jp_p_backupPat
               throw(JBreak)
             }
           }
-          ignore(c_Directory__s_create_1__hO(l_backupAbPath.contents))
+          ignore(c_Directory__s_create_1__hO__xAbPath(l_backupAbPath.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -345,7 +345,7 @@ and c_AbSqlTableUtil__m_backupFile_3__pOSS = (jp_this, jp_p_path, jp_p_backupPat
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_copy_2__hOO(c_FileUtil__s_getInstance_0(), l_path.contents, l_backupAbPath.contents))
+          ignore(jm_copy_2__hOO__xAbPath_AbPath(c_FileUtil__s_getInstance_0(), l_path.contents, l_backupAbPath.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -433,7 +433,7 @@ and c_AbSqlTableUtil__m_convertNewLines_1__pS = (jp_this, jp_p_value) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AbSqlTableUtil__m_backupTable_1__pO = (jp_this, jp_p_abSqlTable) => {
+and c_AbSqlTableUtil__m_backupTable_1__pO__xAbSqlTable = (jp_this, jp_p_abSqlTable) => {
   let this = ref(jp_this)
   let p_abSqlTable = ref(jp_p_abSqlTable)
   let l_abSqlTable = ref(0.0)
@@ -463,7 +463,7 @@ and c_AbSqlTableUtil__m_backupTable_1__pO = (jp_this, jp_p_abSqlTable) => {
     l_path := jr_concat(c_URLGLOBALS__s_getMainPath_0(), jgetf_BACKUP_PATH(c_PATH_GLOBALS__s_getInstance_0()))
     try {
       while !((jexc.contents != 0.0)) {
-          if (jnot(c_Directory__s_create_1__hO(c_AbPath__new_1(l_path.contents))) != 0.0) {
+          if (jnot(c_Directory__s_create_1__hO__xAbPath(c_AbPath__new_1(l_path.contents))) != 0.0) {
             if (jm_contains_1__hU(c_LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(c_LogConfigTypeFactory__s_getInstance_0())) != 0.0) {
               ignore(jm_putF_3__hSOS(c_AbSqlTableUtil__uget_logUtil(this.contents), jr_concat(c_AbSqlTableUtil__uget_ERROR_CREATING(this.contents), l_path.contents), this.contents, c_AbSqlTableUtil__uget_METHOD_BACKUP_TABLE(this.contents)))
               if (jexc.contents != 0.0) {
@@ -565,7 +565,7 @@ and c_AbSqlTableUtil__m_backupTable_1__pO = (jp_this, jp_p_abSqlTable) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_close_1__hO(c_StreamUtil__s_getInstance_0(), l_outputStream.contents))
+          ignore(jm_close_1__hO__xOutputStream(c_StreamUtil__s_getInstance_0(), l_outputStream.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -598,7 +598,7 @@ and c_AbSqlTableUtil__m_backupTable_1__pO = (jp_this, jp_p_abSqlTable) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AbSqlTableUtil__m_restoreTable_2__pOO = (jp_this, jp_p_abSqlTable, jp_p_portion) => {
+and c_AbSqlTableUtil__m_restoreTable_2__pOO__xAbSqlTable_Portion = (jp_this, jp_p_abSqlTable, jp_p_portion) => {
   let this = ref(jp_this)
   let p_abSqlTable = ref(jp_p_abSqlTable)
   let p_portion = ref(jp_p_portion)
@@ -631,7 +631,7 @@ and c_AbSqlTableUtil__m_restoreTable_2__pOO = (jp_this, jp_p_abSqlTable, jp_p_po
             throw(JBreak)
           }
           if (l_current.contents == 0.0) {
-            if (c_Directory__s_create_1__hO(c_AbPath__new_1(l_path.contents)) != 0.0) {
+            if (c_Directory__s_create_1__hO__xAbPath(c_AbPath__new_1(l_path.contents)) != 0.0) {
               if (jm_contains_1__hU(c_LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(c_LogConfigTypeFactory__s_getInstance_0())) != 0.0) {
                 ignore(jm_putF_3__hSOS(c_AbSqlTableUtil__uget_logUtil(this.contents), jr_concat(c_AbSqlTableUtil__uget_ERROR_CREATING(this.contents), l_path.contents), this.contents, c_AbSqlTableUtil__uget_METHOD_RESTORE_TABLE(this.contents)))
                 if (jexc.contents != 0.0) {

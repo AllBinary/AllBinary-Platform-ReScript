@@ -134,7 +134,7 @@ and c_WeakCrypt__m_encrypt_1__pS = (jp_this, jp_p_value) => {
     l_crypted := jm_encrypt_1__hU(c_WeakCrypt__uget_abCrypt(this.contents), jm_getByteArray_1__hS(c_WeakCrypt__uget_tsUtil(this.contents), l_value.contents))
     try {
       while !((jexc.contents != 0.0)) {
-          throw(JReturn(c_DatabaseEncoder__s_encode_1__hA(l_crypted.contents)))
+          throw(JReturn(c_DatabaseEncoder__s_encode_1__hA__xbyteA(l_crypted.contents)))
           throw(JBreak)
         l_crypted := jm_encrypt_1__hU(c_WeakCrypt__uget_abCrypt(this.contents), jm_getByteArray_1__hS(c_WeakCrypt__uget_tsUtil(this.contents), l_value.contents))
       }

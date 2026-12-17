@@ -74,7 +74,7 @@ and c_NumberLayersSequenceAI__new_4 = (jp_p_numberOfEnemiesLeft, jp_p_artificial
   | JReturn(jrv) => jrv
   }
 }
-and c_NumberLayersSequenceAI__m_processAI_1__pO = (jp_this, jp_p_allBinaryLayerManager) => {
+and c_NumberLayersSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager = (jp_this, jp_p_allBinaryLayerManager) => {
   let this = ref(jp_this)
   let p_allBinaryLayerManager = ref(jp_p_allBinaryLayerManager)
   let l_allBinaryLayerManager = ref(0.0)
@@ -88,7 +88,7 @@ and c_NumberLayersSequenceAI__m_processAI_1__pO = (jp_this, jp_p_allBinaryLayerM
         }
       }
     }
-    ignore(c_SequenceAI__m_processAI_1__hO(this.contents, l_allBinaryLayerManager.contents))
+    ignore(c_SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager(this.contents, l_allBinaryLayerManager.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

@@ -56,7 +56,7 @@ and c_IntArrayUtil__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_IntArrayUtil__s_toString_1__pA = (jp_p_array) => {
+and c_IntArrayUtil__s_toString_1__pA__xintA = (jp_p_array) => {
   let p_array = ref(jp_p_array)
   let l_array = ref(0.0)
   let l_stringBuffer = ref(0.0)
@@ -103,7 +103,7 @@ and c_IntArrayUtil__s_toString_1__pA = (jp_p_array) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_IntArrayUtil__s_toString_1__pA = (jp_p_array) => {
+and c_IntArrayUtil__s_toString_1__pA__xintAA = (jp_p_array) => {
   let p_array = ref(jp_p_array)
   let l_array = ref(0.0)
   let l_stringBuffer = ref(0.0)
@@ -185,7 +185,7 @@ and c_IntArrayUtil__s_toString_1__pA = (jp_p_array) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_IntArrayUtil__s_toString_1__pA = (jp_p_array) => {
+and c_IntArrayUtil__s_toString_1__pA__xintAAA = (jp_p_array) => {
   let p_array = ref(jp_p_array)
   let l_array = ref(0.0)
   let l_stringBuffer = ref(0.0)

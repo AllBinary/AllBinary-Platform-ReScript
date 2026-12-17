@@ -62,7 +62,7 @@ and c_TransactionType__new_1 = (jp_p_name) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_TransactionType__m_isEqual_1__pO = (jp_this, jp_p_transactionType) => {
+and c_TransactionType__m_isEqual_1__pO__xTransactionType = (jp_this, jp_p_transactionType) => {
   let this = ref(jp_this)
   let p_transactionType = ref(jp_p_transactionType)
   let l_transactionType = ref(0.0)

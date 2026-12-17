@@ -67,7 +67,7 @@ and c_NotificationBuilder__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_NotificationBuilder__m_build_5__pOOSOO = (jp_this, jp_p_context, jp_p_command, jp_p_message, jp_p_integer, jp_p_pendingIntent) => {
+and c_NotificationBuilder__m_build_5__pOOSOO__xContext_Command_String_Integer_PendingIntent = (jp_this, jp_p_context, jp_p_command, jp_p_message, jp_p_integer, jp_p_pendingIntent) => {
   let this = ref(jp_this)
   let p_context = ref(jp_p_context)
   let p_command = ref(jp_p_command)

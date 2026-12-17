@@ -65,7 +65,7 @@ and c_SimpleWeaponLayer__init_8 = (jp_this, jp_p_name, jp_p_remoteInfo, jp_p_mul
       throw(JReturn(0.0))
     }
     ignore(c_SimpleWeaponLayer__initFields(this.contents))
-    ignore(jm_setCollidableInferface_1__hO(this.contents, c_CollidableWeaponBehavior__new_1(1.0)))
+    ignore(jm_setCollidableInferface_1__hO__xCollidableWeaponBehavior(this.contents, c_CollidableWeaponBehavior__new_1(1.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

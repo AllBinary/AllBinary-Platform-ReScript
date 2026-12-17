@@ -146,7 +146,7 @@ and c_ProgressCanvas__new_3 = (jp_p_title, jp_p_backgroundBasicColor, jp_p_foreg
   | JReturn(jrv) => jrv
   }
 }
-and c_ProgressCanvas__m_updateMeasurement_1__pO = (jp_this, jp_p_graphics) => {
+and c_ProgressCanvas__m_updateMeasurement_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -170,7 +170,7 @@ and c_ProgressCanvas__m_updateMeasurement_1__pO = (jp_this, jp_p_graphics) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ProgressCanvas__m_init_1__pO = (jp_this, jp_p_gameMidlet) => {
+and c_ProgressCanvas__m_init_1__pO__xAllBinaryMidlet = (jp_this, jp_p_gameMidlet) => {
   let this = ref(jp_this)
   let p_gameMidlet = ref(jp_p_gameMidlet)
   let l_gameMidlet = ref(0.0)
@@ -178,14 +178,14 @@ and c_ProgressCanvas__m_init_1__pO = (jp_this, jp_p_gameMidlet) => {
     ignore(c_ProgressCanvas__uset_allbinaryMidlet(this.contents, l_gameMidlet.contents))
     0.0
 }
-and c_ProgressCanvas__m_update_1__pO = (jp_this, jp_p_graphics) => {
+and c_ProgressCanvas__m_update_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
     l_graphics := p_graphics.contents
     0.0
 }
-and c_ProgressCanvas__m_initCommands_1__pO = (jp_this, jp_p_cmdListener) => {
+and c_ProgressCanvas__m_initCommands_1__pO__xCommandListener = (jp_this, jp_p_cmdListener) => {
   let this = ref(jp_this)
   let p_cmdListener = ref(jp_p_cmdListener)
   let l_cmdListener = ref(0.0)
@@ -452,13 +452,13 @@ and c_ProgressCanvas__m_setValue_1__pI = (jp_this, jp_p_value) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ProgressCanvas__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_ProgressCanvas__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
   try {
     l_graphics := p_graphics.contents
-    ignore(jm_paint_1__hO(c_ProgressCanvas__uget_paintable(this.contents), l_graphics.contents))
+    ignore(jm_paint_1__hO__xGraphics(c_ProgressCanvas__uget_paintable(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -467,13 +467,13 @@ and c_ProgressCanvas__m_paint_1__pO = (jp_this, jp_p_graphics) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ProgressCanvas__m_paint2_1__pO = (jp_this, jp_p_graphics) => {
+and c_ProgressCanvas__m_paint2_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
   try {
     l_graphics := p_graphics.contents
-    ignore(jm_process_1__hO(c_ProgressCanvas__uget_myFontProcessor(this.contents), l_graphics.contents))
+    ignore(jm_process_1__hO__xGraphics(c_ProgressCanvas__uget_myFontProcessor(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -485,7 +485,7 @@ and c_ProgressCanvas__m_paint2_1__pO = (jp_this, jp_p_graphics) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_paintXY_3__hOII(c_ProgressCanvas__uget_gauge(this.contents), l_graphics.contents, 0.0, 0.0))
+    ignore(jm_paintXY_3__hOII__xGraphics_int_int(c_ProgressCanvas__uget_gauge(this.contents), l_graphics.contents, 0.0, 0.0))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -495,7 +495,7 @@ and c_ProgressCanvas__m_paint2_1__pO = (jp_this, jp_p_graphics) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ProgressCanvas__m_paintThreed_1__pO = (jp_this, jp_p_graphics) => {
+and c_ProgressCanvas__m_paintThreed_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)

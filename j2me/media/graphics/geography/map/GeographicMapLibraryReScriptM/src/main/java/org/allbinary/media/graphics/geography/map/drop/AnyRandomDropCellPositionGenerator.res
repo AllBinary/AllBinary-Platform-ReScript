@@ -68,7 +68,7 @@ and c_AnyRandomDropCellPositionGenerator__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AnyRandomDropCellPositionGenerator__m_update_2__pOO = (jp_this, jp_p_allBinaryGameLayerManager, jp_p_geographicMapInterface) => {
+and c_AnyRandomDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap = (jp_this, jp_p_allBinaryGameLayerManager, jp_p_geographicMapInterface) => {
   let this = ref(jp_this)
   let p_allBinaryGameLayerManager = ref(jp_p_allBinaryGameLayerManager)
   let p_geographicMapInterface = ref(jp_p_geographicMapInterface)
@@ -123,8 +123,8 @@ and c_AnyRandomDropCellPositionGenerator__m_update_2__pOO = (jp_this, jp_p_allBi
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          if (jm_isDropAllowedAt_1__hO(this.contents, l_geographicMapCellPosition.contents) != 0.0) {
-            ignore(jm_add_1__hO(c_AnyRandomDropCellPositionGenerator__uget_list(this.contents), l_geographicMapCellPosition.contents))
+          if (jm_isDropAllowedAt_1__hO__xGeographicMapCellPosition(this.contents, l_geographicMapCellPosition.contents) != 0.0) {
+            ignore(jm_add_1__hO__xGeographicMapCellPosition(c_AnyRandomDropCellPositionGenerator__uget_list(this.contents), l_geographicMapCellPosition.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -142,7 +142,7 @@ and c_AnyRandomDropCellPositionGenerator__m_update_2__pOO = (jp_this, jp_p_allBi
   | JReturn(jrv) => jrv
   }
 }
-and c_AnyRandomDropCellPositionGenerator__m_processTick_1__pO = (jp_this, jp_p_allBinaryLayerManager) => {
+and c_AnyRandomDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager = (jp_this, jp_p_allBinaryLayerManager) => {
   let this = ref(jp_this)
   let p_allBinaryLayerManager = ref(jp_p_allBinaryLayerManager)
   let l_allBinaryLayerManager = ref(0.0)

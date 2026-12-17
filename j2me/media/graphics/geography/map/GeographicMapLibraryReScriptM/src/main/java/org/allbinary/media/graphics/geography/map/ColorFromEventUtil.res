@@ -84,7 +84,7 @@ and c_ColorFromEventUtil__s_getInstance_0 = () => {
     ignore(c_ColorFromEventUtil__clinit())
     c_ColorFromEventUtil__sget_instance()
 }
-and c_ColorFromEventUtil__m_getForegroundColor_1__pO = (jp_this, jp_p_gameCanvasInterface) => {
+and c_ColorFromEventUtil__m_getForegroundColor_1__pO__xAllBinaryGameCanvas = (jp_this, jp_p_gameCanvasInterface) => {
   let this = ref(jp_this)
   let p_gameCanvasInterface = ref(jp_p_gameCanvasInterface)
   let l_gameCanvasInterface = ref(0.0)

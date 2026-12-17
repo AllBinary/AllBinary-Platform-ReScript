@@ -137,7 +137,7 @@ and c_BasicUserRole__m_getSessionInactivityTimeout_0 = (jp_this) => {
   let this = ref(jp_this)
     c_BasicUserRole__uget_sessionInactivityTimeout(this.contents)
 }
-and c_BasicUserRole__m_equals_1__pO = (jp_this, jp_p_basicUserRole) => {
+and c_BasicUserRole__m_equals_1__pO__xBasicUserRole = (jp_this, jp_p_basicUserRole) => {
   let this = ref(jp_this)
   let p_basicUserRole = ref(jp_p_basicUserRole)
   let l_basicUserRole = ref(0.0)

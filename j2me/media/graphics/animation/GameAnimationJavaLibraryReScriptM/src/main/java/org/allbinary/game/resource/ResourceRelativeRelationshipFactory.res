@@ -103,7 +103,7 @@ and c_ResourceRelativeRelationshipFactory__m_getResourceRelativeRelationshipList
   | JReturn(jrv) => jrv
   }
 }
-and c_ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pSO = (jp_this, jp_p_resource, jp_p_hardPoint) => {
+and c_ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pSO__xString_RelativeRelationship = (jp_this, jp_p_resource, jp_p_hardPoint) => {
   let this = ref(jp_this)
   let p_resource = ref(jp_p_resource)
   let p_hardPoint = ref(jp_p_hardPoint)
@@ -123,11 +123,11 @@ and c_ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__
         throw(JReturn(0.0))
       }
     }
-    ignore(jm_add_1__hO(l_list.contents, l_hardPoint.contents))
+    ignore(jm_add_1__hO__xRelativeRelationship(l_list.contents, l_hardPoint.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_put_2__hSO(c_ResourceRelativeRelationshipFactory__uget_hashtable(this.contents), l_resource.contents, l_list.contents))
+    ignore(jm_put_2__hSO__xString_BasicArrayList(c_ResourceRelativeRelationshipFactory__uget_hashtable(this.contents), l_resource.contents, l_list.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

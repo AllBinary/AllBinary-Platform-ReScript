@@ -123,11 +123,11 @@ and c_GameCanvasInputProcessor__m_keyPressedByDevice_2__pII = (jp_this, jp_p_key
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_fireEvent_1__hO(c_GameCanvasInputProcessor__uget_downGameKeyEventHandler(this.contents), l_gameKeyEvent.contents))
+            ignore(jm_fireEvent_1__hO__xGameKeyEvent(c_GameCanvasInputProcessor__uget_downGameKeyEventHandler(this.contents), l_gameKeyEvent.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(c_GameCanvasInputProcessor__uget_downGameKeyEventHandler(this.contents), l_deviceId.contents), l_gameKeyEvent.contents))
+            ignore(jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(c_GameCanvasInputProcessor__uget_downGameKeyEventHandler(this.contents), l_deviceId.contents), l_gameKeyEvent.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -141,11 +141,11 @@ and c_GameCanvasInputProcessor__m_keyPressedByDevice_2__pII = (jp_this, jp_p_key
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_fireEventI_1__hO(c_GameCanvasInputProcessor__uget_downKeyEventHandler(this.contents), l_keyCodeAsInteger.contents))
+          ignore(jm_fireEventI_1__hO__xInteger(c_GameCanvasInputProcessor__uget_downKeyEventHandler(this.contents), l_keyCodeAsInteger.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_fireEventI_1__hO(jm_getInstanceForDevice_1__hI(c_GameCanvasInputProcessor__uget_downKeyEventHandler(this.contents), l_deviceId.contents), l_keyCodeAsInteger.contents))
+          ignore(jm_fireEventI_1__hO__xInteger(jm_getInstanceForDevice_1__hI(c_GameCanvasInputProcessor__uget_downKeyEventHandler(this.contents), l_deviceId.contents), l_keyCodeAsInteger.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -171,7 +171,7 @@ and c_GameCanvasInputProcessor__m_keyPressedByDevice_2__pII = (jp_this, jp_p_key
   | JReturn(jrv) => jrv
   }
 }
-and c_GameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII = (jp_this, jp_p_canvas, jp_p_keyCode, jp_p_deviceId) => {
+and c_GameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int = (jp_this, jp_p_canvas, jp_p_keyCode, jp_p_deviceId) => {
   let this = ref(jp_this)
   let p_canvas = ref(jp_p_canvas)
   let p_keyCode = ref(jp_p_keyCode)
@@ -183,7 +183,7 @@ and c_GameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII = (jp_this, jp_p_c
     l_canvas := p_canvas.contents
     l_keyCode := p_keyCode.contents
     l_deviceId := p_deviceId.contents
-    ignore(jm_removeGameKeyEvent_4__hOIIZ(this.contents, l_canvas.contents, l_keyCode.contents, l_deviceId.contents, 0.0))
+    ignore(jm_removeGameKeyEvent_4__hOIIZ__xCanvas_int_int_boolean(this.contents, l_canvas.contents, l_keyCode.contents, l_deviceId.contents, 0.0))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -192,7 +192,7 @@ and c_GameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII = (jp_this, jp_p_c
   | JReturn(jrv) => jrv
   }
 }
-and c_GameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ = (jp_this, jp_p_canvas, jp_p_keyCode, jp_p_deviceId, jp_p_repeated) => {
+and c_GameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ__xCanvas_int_int_boolean = (jp_this, jp_p_canvas, jp_p_keyCode, jp_p_deviceId, jp_p_repeated) => {
   let this = ref(jp_this)
   let p_canvas = ref(jp_p_canvas)
   let p_keyCode = ref(jp_p_keyCode)
@@ -211,20 +211,20 @@ and c_GameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ = (jp_this, jp_p_c
     l_keyCode := p_keyCode.contents
     l_deviceId := p_deviceId.contents
     l_repeated := p_repeated.contents
-    l_gameKey := jm_getInstanceForCanvas_2__hOI(c_GameCanvasInputProcessor__uget_inputToGameKeyMapping(this.contents), l_canvas.contents, l_keyCode.contents)
+    l_gameKey := jm_getInstanceForCanvas_2__hOI__xCanvas_int(c_GameCanvasInputProcessor__uget_inputToGameKeyMapping(this.contents), l_canvas.contents, l_keyCode.contents)
     try {
       while !((jexc.contents != 0.0)) {
           if (l_gameKey.contents != c_GameCanvasInputProcessor__uget_NONE(this.contents)) {
             l_gameKeyEventSourceInterface := l_canvas.contents
-            l_gameKeyEvent := jm_getInstanceForInput_2__hOO(c_GameCanvasInputProcessor__uget_gameKeyEventFactory(this.contents), l_gameKeyEventSourceInterface.contents, l_gameKey.contents)
+            l_gameKeyEvent := jm_getInstanceForInput_2__hOO__xGameKeyEventSourceInterface_GameKey(c_GameCanvasInputProcessor__uget_gameKeyEventFactory(this.contents), l_gameKeyEventSourceInterface.contents, l_gameKey.contents)
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_fireEvent_1__hO(c_GameCanvasInputProcessor__uget_upGameKeyEventHandler(this.contents), l_gameKeyEvent.contents))
+            ignore(jm_fireEvent_1__hO__xGameKeyEvent(c_GameCanvasInputProcessor__uget_upGameKeyEventHandler(this.contents), l_gameKeyEvent.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(c_GameCanvasInputProcessor__uget_upGameKeyEventHandler(this.contents), l_deviceId.contents), l_gameKeyEvent.contents))
+            ignore(jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(c_GameCanvasInputProcessor__uget_upGameKeyEventHandler(this.contents), l_deviceId.contents), l_gameKeyEvent.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -235,7 +235,7 @@ and c_GameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ = (jp_this, jp_p_c
             }
           }
           throw(JBreak)
-        l_gameKey := jm_getInstanceForCanvas_2__hOI(c_GameCanvasInputProcessor__uget_inputToGameKeyMapping(this.contents), l_canvas.contents, l_keyCode.contents)
+        l_gameKey := jm_getInstanceForCanvas_2__hOI__xCanvas_int(c_GameCanvasInputProcessor__uget_inputToGameKeyMapping(this.contents), l_canvas.contents, l_keyCode.contents)
       }
     } catch {
     | JBreak => ()

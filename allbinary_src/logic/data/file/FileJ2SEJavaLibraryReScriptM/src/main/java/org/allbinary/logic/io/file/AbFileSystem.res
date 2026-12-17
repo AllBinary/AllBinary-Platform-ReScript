@@ -138,12 +138,12 @@ and c_AbFileSystem__m_readAsString_1__pS = (jp_this, jp_p_fileName) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    jm_readAsString_2__hSA(this.contents, l_fileName.contents, l_bytes.contents)
+    jm_readAsString_2__hSA__xString_byteA(this.contents, l_fileName.contents, l_bytes.contents)
   } catch {
   | JReturn(jrv) => jrv
   }
 }
-and c_AbFileSystem__m_readAsString_2__pSA = (jp_this, jp_p_fileName, jp_p_bytes) => {
+and c_AbFileSystem__m_readAsString_2__pSA__xString_byteA = (jp_this, jp_p_fileName, jp_p_bytes) => {
   let this = ref(jp_this)
   let p_fileName = ref(jp_p_fileName)
   let p_bytes = ref(jp_p_bytes)
@@ -165,7 +165,7 @@ and c_AbFileSystem__m_readAsString_2__pSA = (jp_this, jp_p_fileName, jp_p_bytes)
     try {
       while !((jexc.contents != 0.0)) {
           l_closeable := l_idFile.contents
-          l_size := jm_read_1__hA(l_idFile.contents, l_bytes.contents)
+          l_size := jm_read_1__hA__xbyteA(l_idFile.contents, l_bytes.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -188,7 +188,7 @@ and c_AbFileSystem__m_readAsString_2__pSA = (jp_this, jp_p_fileName, jp_p_bytes)
     }
     jsave_N70261 := jexc.contents
     jexc := 0.0
-    ignore(jm_close_1__hO(this.contents, l_closeable.contents))
+    ignore(jm_close_1__hO__xAny(this.contents, l_closeable.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -203,7 +203,7 @@ and c_AbFileSystem__m_readAsString_2__pSA = (jp_this, jp_p_fileName, jp_p_bytes)
   | JReturn(jrv) => jrv
   }
 }
-and c_AbFileSystem__m_close_1__pO = (jp_this, jp_p_closeable) => {
+and c_AbFileSystem__m_close_1__pO__xAny = (jp_this, jp_p_closeable) => {
   let this = ref(jp_this)
   let p_closeable = ref(jp_p_closeable)
   let l_closeable = ref(0.0)

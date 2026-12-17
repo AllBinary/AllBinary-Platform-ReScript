@@ -67,7 +67,7 @@ and c_VirtualKeyboard__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_VirtualKeyboard__m_onEvent_1__pO = (jp_this, jp_p_eventObject) => {
+and c_VirtualKeyboard__m_onEvent_1__pO__xAllBinaryEventObject = (jp_this, jp_p_eventObject) => {
   let this = ref(jp_this)
   let p_eventObject = ref(jp_p_eventObject)
   let l_eventObject = ref(0.0)
@@ -82,7 +82,7 @@ and c_VirtualKeyboard__m_onEvent_1__pO = (jp_this, jp_p_eventObject) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_VirtualKeyboard__m_onVirtualKeyboardEvent_1__pO = (jp_this, jp_p_virtualKeyboardEvent) => {
+and c_VirtualKeyboard__m_onVirtualKeyboardEvent_1__pO__xVirtualKeyboardEvent = (jp_this, jp_p_virtualKeyboardEvent) => {
   let this = ref(jp_this)
   let p_virtualKeyboardEvent = ref(jp_p_virtualKeyboardEvent)
   let l_virtualKeyboardEvent = ref(0.0)

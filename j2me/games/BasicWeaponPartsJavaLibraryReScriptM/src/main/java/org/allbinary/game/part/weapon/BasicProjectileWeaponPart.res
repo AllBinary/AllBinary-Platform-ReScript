@@ -92,7 +92,7 @@ and c_BasicProjectileWeaponPart__new_6 = (jp_p_animationInterface, jp_p_sourceLa
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicProjectileWeaponPart__m_processScore_5__pOIIOO = (jp_this, jp_p_allbinaryLayerManager, jp_p_angle, jp_p_otherAngle, jp_p_weaponProperties, jp_p_scoreableInterface) => {
+and c_BasicProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface = (jp_this, jp_p_allbinaryLayerManager, jp_p_angle, jp_p_otherAngle, jp_p_weaponProperties, jp_p_scoreableInterface) => {
   let this = ref(jp_this)
   let p_allbinaryLayerManager = ref(jp_p_allbinaryLayerManager)
   let p_angle = ref(jp_p_angle)

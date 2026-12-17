@@ -96,11 +96,11 @@ and c_BasicWeaponPart__init_5 = (jp_this, jp_p_animationInterface, jp_p_sourceLa
       throw(JReturn(0.0))
     }
     ignore(c_BasicWeaponPart__initFields(this.contents))
-    ignore(jm_init_4__hOOOO(this.contents, l_sourceLayerInterface.contents, l_weaponProperties.contents, l_scoreableInterface.contents, l_relativeRelationship.contents))
+    ignore(jm_init_4__hOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship(this.contents, l_sourceLayerInterface.contents, l_weaponProperties.contents, l_scoreableInterface.contents, l_relativeRelationship.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setAnimationInterface_1__hO(this.contents, l_animationInterface.contents))
+    ignore(jm_setAnimationInterface_1__hO__xAnimation(this.contents, l_animationInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -128,7 +128,7 @@ and c_BasicWeaponPart__new_5 = (jp_p_animationInterface, jp_p_sourceLayerInterfa
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicWeaponPart__m_init_4__pOOOO = (jp_this, jp_p_sourceLayerInterface, jp_p_weaponProperties, jp_p_scoreableInterface, jp_p_relativeRelationship) => {
+and c_BasicWeaponPart__m_init_4__pOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship = (jp_this, jp_p_sourceLayerInterface, jp_p_weaponProperties, jp_p_scoreableInterface, jp_p_relativeRelationship) => {
   let this = ref(jp_this)
   let p_sourceLayerInterface = ref(jp_p_sourceLayerInterface)
   let p_weaponProperties = ref(jp_p_weaponProperties)
@@ -143,11 +143,11 @@ and c_BasicWeaponPart__m_init_4__pOOOO = (jp_this, jp_p_sourceLayerInterface, jp
     l_weaponProperties := p_weaponProperties.contents
     l_scoreableInterface := p_scoreableInterface.contents
     l_relativeRelationship := p_relativeRelationship.contents
-    ignore(jm_setOwnerLayerInterface_1__hO(this.contents, l_sourceLayerInterface.contents))
+    ignore(jm_setOwnerLayerInterface_1__hO__xAllBinaryLayer(this.contents, l_sourceLayerInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setWeaponProperties_1__hO(this.contents, l_weaponProperties.contents))
+    ignore(jm_setWeaponProperties_1__hO__xWeaponProperties(this.contents, l_weaponProperties.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -158,7 +158,7 @@ and c_BasicWeaponPart__m_init_4__pOOOO = (jp_this, jp_p_sourceLayerInterface, jp
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicWeaponPart__m_process_3__pOII = (jp_this, jp_p_allbinaryLayerManager, jp_p_angle, jp_p_otherAngle) => {
+and c_BasicWeaponPart__m_process_3__pOII__xAllBinaryLayerManager_short_short = (jp_this, jp_p_allbinaryLayerManager, jp_p_angle, jp_p_otherAngle) => {
   let this = ref(jp_this)
   let p_allbinaryLayerManager = ref(jp_p_allbinaryLayerManager)
   let p_angle = ref(jp_p_angle)
@@ -179,7 +179,7 @@ and c_BasicWeaponPart__m_process_3__pOII = (jp_this, jp_p_allbinaryLayerManager,
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicWeaponPart__m_processScore_5__pOIIOO = (jp_this, jp_p_allbinaryLayerManager, jp_p_angle, jp_p_otherAngle, jp_p_weaponProperties, jp_p_scoreableInterface) => {
+and c_BasicWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface = (jp_this, jp_p_allbinaryLayerManager, jp_p_angle, jp_p_otherAngle, jp_p_weaponProperties, jp_p_scoreableInterface) => {
   let this = ref(jp_this)
   let p_allbinaryLayerManager = ref(jp_p_allbinaryLayerManager)
   let p_angle = ref(jp_p_angle)
@@ -210,7 +210,7 @@ and c_BasicWeaponPart__m_getOwnerLayerInterface_0 = (jp_this) => {
   let this = ref(jp_this)
     c_BasicWeaponPart__uget_ownerLayerInterface(this.contents)
 }
-and c_BasicWeaponPart__m_setOwnerLayerInterface_1__pO = (jp_this, jp_p_ownerLayerInterface) => {
+and c_BasicWeaponPart__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer = (jp_this, jp_p_ownerLayerInterface) => {
   let this = ref(jp_this)
   let p_ownerLayerInterface = ref(jp_p_ownerLayerInterface)
   let l_ownerLayerInterface = ref(0.0)
@@ -222,7 +222,7 @@ and c_BasicWeaponPart__m_getAnimationInterface_0 = (jp_this) => {
   let this = ref(jp_this)
     c_BasicWeaponPart__uget_animationInterface(this.contents)
 }
-and c_BasicWeaponPart__m_setAnimationInterface_1__pO = (jp_this, jp_p_animationInterface) => {
+and c_BasicWeaponPart__m_setAnimationInterface_1__pO__xAnimation = (jp_this, jp_p_animationInterface) => {
   let this = ref(jp_this)
   let p_animationInterface = ref(jp_p_animationInterface)
   let l_animationInterface = ref(0.0)
@@ -230,7 +230,7 @@ and c_BasicWeaponPart__m_setAnimationInterface_1__pO = (jp_this, jp_p_animationI
     ignore(c_BasicWeaponPart__uset_animationInterface(this.contents, l_animationInterface.contents))
     0.0
 }
-and c_BasicWeaponPart__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_BasicWeaponPart__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -251,7 +251,7 @@ and c_BasicWeaponPart__m_paint_1__pO = (jp_this, jp_p_graphics) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_paintXY_3__hOII(c_BasicWeaponPart__uget_animationInterface(this.contents), l_graphics.contents, l_viewX.contents, l_viewY.contents))
+    ignore(jm_paintXY_3__hOII__xGraphics_int_int(c_BasicWeaponPart__uget_animationInterface(this.contents), l_graphics.contents, l_viewX.contents, l_viewY.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -260,7 +260,7 @@ and c_BasicWeaponPart__m_paint_1__pO = (jp_this, jp_p_graphics) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicWeaponPart__m_paintThreed_1__pO = (jp_this, jp_p_graphics) => {
+and c_BasicWeaponPart__m_paintThreed_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -271,7 +271,7 @@ and c_BasicWeaponPart__m_getWeaponProperties_0 = (jp_this) => {
   let this = ref(jp_this)
     c_BasicWeaponPart__uget_weaponProperties(this.contents)
 }
-and c_BasicWeaponPart__m_setWeaponProperties_1__pO = (jp_this, jp_p_weaponProperties) => {
+and c_BasicWeaponPart__m_setWeaponProperties_1__pO__xWeaponProperties = (jp_this, jp_p_weaponProperties) => {
   let this = ref(jp_this)
   let p_weaponProperties = ref(jp_p_weaponProperties)
   let l_weaponProperties = ref(0.0)

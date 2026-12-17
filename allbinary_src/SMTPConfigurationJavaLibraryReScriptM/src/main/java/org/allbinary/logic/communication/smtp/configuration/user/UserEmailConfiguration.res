@@ -56,7 +56,7 @@ and c_UserEmailConfiguration__init_0 = (jp_this) => {
         throw(JReturn(0.0))
       }
     }
-    ignore(jm_setUserEmailEventsConfigurationInterface_1__hO(this.contents, c_UserEmailEventsConfiguration__new_0()))
+    ignore(jm_setUserEmailEventsConfigurationInterface_1__hO__xUserEmailEventsConfiguration(this.contents, c_UserEmailEventsConfiguration__new_0()))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -96,7 +96,7 @@ and c_UserEmailConfiguration__init_1 = (jp_this, jp_p_hashMap) => {
         throw(JReturn(0.0))
       }
     }
-    ignore(jm_setUserEmailEventsConfigurationInterface_1__hO(this.contents, c_UserEmailEventsConfiguration__new_1(l_hashMap.contents)))
+    ignore(jm_setUserEmailEventsConfigurationInterface_1__hO__xUserEmailEventsConfiguration(this.contents, c_UserEmailEventsConfiguration__new_1(l_hashMap.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -124,7 +124,7 @@ and c_UserEmailConfiguration__m_getUserEmailEventsConfigurationInterface_0 = (jp
   let this = ref(jp_this)
     c_UserEmailConfiguration__uget_userEmailEventsConfigurationInterface(this.contents)
 }
-and c_UserEmailConfiguration__m_setUserEmailEventsConfigurationInterface_1__pO = (jp_this, jp_p_userEmailEventsConfigurationInterface) => {
+and c_UserEmailConfiguration__m_setUserEmailEventsConfigurationInterface_1__pO__xUserEmailEventsConfigurationInterface = (jp_this, jp_p_userEmailEventsConfigurationInterface) => {
   let this = ref(jp_this)
   let p_userEmailEventsConfigurationInterface = ref(jp_p_userEmailEventsConfigurationInterface)
   let l_userEmailEventsConfigurationInterface = ref(0.0)

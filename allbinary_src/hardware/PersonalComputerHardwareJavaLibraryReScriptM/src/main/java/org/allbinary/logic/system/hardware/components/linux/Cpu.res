@@ -121,11 +121,11 @@ and c_Cpu__m_init_1__pS = (jp_this, jp_p_filePath) => {
   try {
     l_filePath := p_filePath.contents
     l_lineNumberReader := 0.0
-    ignore(jm_init_2__hOS(this.contents, l_lineNumberReader.contents, l_filePath.contents))
+    ignore(jm_init_2__hOS__xLineNumberReader_String(this.contents, l_lineNumberReader.contents, l_filePath.contents))
     try {
       while !((jexc.contents != 0.0)) {
           throw(JBreak)
-        ignore(jm_init_2__hOS(this.contents, l_lineNumberReader.contents, l_filePath.contents))
+        ignore(jm_init_2__hOS__xLineNumberReader_String(this.contents, l_lineNumberReader.contents, l_filePath.contents))
       }
     } catch {
     | JBreak => ()
@@ -152,7 +152,7 @@ and c_Cpu__m_init_1__pS = (jp_this, jp_p_filePath) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_Cpu__m_init_2__pOS = (jp_this, jp_p_lineNumberReader, jp_p_filePath) => {
+and c_Cpu__m_init_2__pOS__xLineNumberReader_String = (jp_this, jp_p_lineNumberReader, jp_p_filePath) => {
   let this = ref(jp_this)
   let p_lineNumberReader = ref(jp_p_lineNumberReader)
   let p_filePath = ref(jp_p_filePath)
@@ -166,7 +166,7 @@ and c_Cpu__m_init_2__pOS = (jp_this, jp_p_lineNumberReader, jp_p_filePath) => {
   let l_key = ref(0.0)
   let l_valueIndex = ref(0.0)
   let l_value = ref(0.0)
-  let jsave_N89439 = ref(0.0)
+  let jsave_N89445 = ref(0.0)
   try {
     l_lineNumberReader := p_lineNumberReader.contents
     l_filePath := p_filePath.contents
@@ -291,7 +291,7 @@ and c_Cpu__m_init_2__pOS = (jp_this, jp_p_lineNumberReader, jp_p_filePath) => {
     } catch {
     | JBreak => ()
     }
-    jsave_N89439 := jexc.contents
+    jsave_N89445 := jexc.contents
     jexc := 0.0
     if (l_lineNumberReader.contents != 0.0) {
       ignore(jm_close_0(l_lineNumberReader.contents))
@@ -300,7 +300,7 @@ and c_Cpu__m_init_2__pOS = (jp_this, jp_p_lineNumberReader, jp_p_filePath) => {
       }
     }
     if (jexc.contents == 0.0) {
-      jexc := jsave_N89439.contents
+      jexc := jsave_N89445.contents
     }
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
@@ -342,14 +342,14 @@ and c_Cpu__m_getCacheSize_0 = (jp_this) => {
   let this = ref(jp_this)
     jm_get_1__hU(c_Cpu__uget_cpuHashMap(this.contents), c_CpuInfo__sget_CACHESIZE())
 }
-and c_Cpu__m_compareTo_1__pO = (jp_this, jp_p_cpuInterface) => {
+and c_Cpu__m_compareTo_1__pO__xCpuInterface = (jp_this, jp_p_cpuInterface) => {
   let this = ref(jp_this)
   let p_cpuInterface = ref(jp_p_cpuInterface)
   let l_cpuInterface = ref(0.0)
     l_cpuInterface := p_cpuInterface.contents
     1.0
 }
-and c_Cpu__m_compareTo_1__pO = (jp_this, jp_p_componentInterface) => {
+and c_Cpu__m_compareTo_1__pO__xHardwareComponentInterface = (jp_this, jp_p_componentInterface) => {
   let this = ref(jp_this)
   let p_componentInterface = ref(jp_p_componentInterface)
   let l_componentInterface = ref(0.0)

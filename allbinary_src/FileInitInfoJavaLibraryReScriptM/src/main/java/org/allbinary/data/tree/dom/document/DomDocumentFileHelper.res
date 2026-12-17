@@ -65,7 +65,7 @@ and c_DomDocumentFileHelper__s_createDocument_1__pO = (jp_p_xmlFile) => {
     l_xmlFile := p_xmlFile.contents
     try {
       while true {
-          throw(JReturn(c_DomDocumentHelper__s_create_1__hU(c_AbFileInputStream__s_createFromAbFile_1__hO(l_xmlFile.contents))))
+          throw(JReturn(c_DomDocumentHelper__s_create_1__hU(c_AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_xmlFile.contents))))
           throw(JBreak)
       }
     } catch {
@@ -98,7 +98,7 @@ and c_DomDocumentFileHelper__s_save_2__pOO = (jp_p_file, jp_p_document) => {
   let l_domSource = ref(0.0)
   let l_streamResult = ref(0.0)
   let l_e = ref(0.0)
-  let jsave_N70172 = ref(0.0)
+  let jsave_N71470 = ref(0.0)
   try {
     ignore(c_DomDocumentFileHelper__clinit())
     l_file := p_file.contents
@@ -125,7 +125,7 @@ and c_DomDocumentFileHelper__s_save_2__pOO = (jp_p_file, jp_p_document) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_dataOutputStream := jm_getInstanceForAbFile_1__hO(c_DataOutputStreamFactory__s_getInstance_0(), l_file.contents)
+          l_dataOutputStream := jm_getInstanceForAbFile_1__hO__xAbFile(c_DataOutputStreamFactory__s_getInstance_0(), l_file.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -133,7 +133,7 @@ and c_DomDocumentFileHelper__s_save_2__pOO = (jp_p_file, jp_p_document) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_transform_2__hOO(l_copyTransformer.contents, l_domSource.contents, l_streamResult.contents))
+          ignore(jm_transform_2__hOO__xDOMSource_StreamResult(l_copyTransformer.contents, l_domSource.contents, l_streamResult.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -155,14 +155,14 @@ and c_DomDocumentFileHelper__s_save_2__pOO = (jp_p_file, jp_p_document) => {
         throw(JReturn(0.0))
       }
     }
-    jsave_N70172 := jexc.contents
+    jsave_N71470 := jexc.contents
     jexc := 0.0
-    ignore(jm_close_1__hO(c_StreamUtil__s_getInstance_0(), l_dataOutputStream.contents))
+    ignore(jm_close_1__hO__xAbDataOutputStream(c_StreamUtil__s_getInstance_0(), l_dataOutputStream.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
     if (jexc.contents == 0.0) {
-      jexc := jsave_N70172.contents
+      jexc := jsave_N71470.contents
     }
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))

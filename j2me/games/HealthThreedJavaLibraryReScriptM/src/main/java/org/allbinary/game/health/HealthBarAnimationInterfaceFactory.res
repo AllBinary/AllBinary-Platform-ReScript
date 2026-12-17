@@ -56,7 +56,7 @@ and c_HealthBarAnimationInterfaceFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_HealthBarAnimationInterfaceFactory__m_getInstanceByLocation_2__pOI = (jp_this, jp_p_layerInterface, jp_p_location) => {
+and c_HealthBarAnimationInterfaceFactory__m_getInstanceByLocation_2__pOI__xAllBinaryLayer_int = (jp_this, jp_p_layerInterface, jp_p_location) => {
   let this = ref(jp_this)
   let p_layerInterface = ref(jp_p_layerInterface)
   let p_location = ref(jp_p_location)
@@ -73,14 +73,14 @@ and c_HealthBarAnimationInterfaceFactory__m_getInstance_1__pI = (jp_this, jp_p_i
     l_instanceId := p_instanceId.contents
     0.0
 }
-and c_HealthBarAnimationInterfaceFactory__m_getInstanceAnimation_1__pO = (jp_this, jp_p_animationInterface) => {
+and c_HealthBarAnimationInterfaceFactory__m_getInstanceAnimation_1__pO__xAnimation = (jp_this, jp_p_animationInterface) => {
   let this = ref(jp_this)
   let p_animationInterface = ref(jp_p_animationInterface)
   let l_animationInterface = ref(0.0)
     l_animationInterface := p_animationInterface.contents
     0.0
 }
-and c_HealthBarAnimationInterfaceFactory__m_setInitialScale_1__pO = (jp_this, jp_p_scaleProperties) => {
+and c_HealthBarAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties = (jp_this, jp_p_scaleProperties) => {
   let this = ref(jp_this)
   let p_scaleProperties = ref(jp_p_scaleProperties)
   let l_scaleProperties = ref(0.0)

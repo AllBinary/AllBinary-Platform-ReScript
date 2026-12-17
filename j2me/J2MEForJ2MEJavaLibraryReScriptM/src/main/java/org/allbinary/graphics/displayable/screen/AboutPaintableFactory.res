@@ -69,7 +69,7 @@ and c_AboutPaintableFactory__init_0 = (jp_this) => {
       throw(JReturn(0.0))
     }
     l_DEVELOPERS := jr_arrayOfL([jr_str(jr_lit("jls_abe8ae2389e1b860")), jr_str(jr_lit("jls_e70c855a557ce186"))])
-    ignore(c_AboutPaintableFactory__uset_paintableArray(this.contents, jm_getPaintableArrayInstance_0(c_AboutPaintable__s_getInstance_2__hAA(l_INFO.contents, l_DEVELOPERS.contents))))
+    ignore(c_AboutPaintableFactory__uset_paintableArray(this.contents, jm_getPaintableArrayInstance_0(c_AboutPaintable__s_getInstance_2__hAA__xStringA_StringA(l_INFO.contents, l_DEVELOPERS.contents))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

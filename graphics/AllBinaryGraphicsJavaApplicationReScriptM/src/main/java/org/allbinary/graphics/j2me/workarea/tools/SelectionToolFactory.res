@@ -55,7 +55,7 @@ and c_SelectionToolFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_SelectionToolFactory__m_getInstance_1__pO = (jp_this, jp_p_canvasJPanel) => {
+and c_SelectionToolFactory__m_getInstance_1__pO__xCanvasJPanel = (jp_this, jp_p_canvasJPanel) => {
   let this = ref(jp_this)
   let p_canvasJPanel = ref(jp_p_canvasJPanel)
   let l_canvasJPanel = ref(0.0)

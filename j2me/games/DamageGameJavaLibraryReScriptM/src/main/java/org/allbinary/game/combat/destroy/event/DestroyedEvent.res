@@ -53,7 +53,7 @@ and c_DestroyedEvent__init_1 = (jp_this, jp_p_combatGameCanvas) => {
       throw(JReturn(0.0))
     }
     ignore(c_DestroyedEvent__initFields(this.contents))
-    ignore(jm_setAllBinaryGameCanvas_1__hO(this.contents, l_combatGameCanvas.contents))
+    ignore(jm_setAllBinaryGameCanvas_1__hO__xAllBinaryGameCanvas(this.contents, l_combatGameCanvas.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -85,7 +85,7 @@ and c_DestroyedEvent__m_getLayerInterface_0 = (jp_this) => {
   let this = ref(jp_this)
     c_DestroyedEvent__uget_allBinaryLayerInterface(this.contents)
 }
-and c_DestroyedEvent__m_setAllBinaryGameCanvas_1__pO = (jp_this, jp_p_allBinaryGameCanvas) => {
+and c_DestroyedEvent__m_setAllBinaryGameCanvas_1__pO__xAllBinaryGameCanvas = (jp_this, jp_p_allBinaryGameCanvas) => {
   let this = ref(jp_this)
   let p_allBinaryGameCanvas = ref(jp_p_allBinaryGameCanvas)
   let l_allBinaryGameCanvas = ref(0.0)
@@ -93,7 +93,7 @@ and c_DestroyedEvent__m_setAllBinaryGameCanvas_1__pO = (jp_this, jp_p_allBinaryG
     ignore(c_DestroyedEvent__uset_allBinaryGameCanvas(this.contents, l_allBinaryGameCanvas.contents))
     0.0
 }
-and c_DestroyedEvent__m_setLayerInterfaceForCircularStaticPool_1__pO = (jp_this, jp_p_allBinaryLayerInterface) => {
+and c_DestroyedEvent__m_setLayerInterfaceForCircularStaticPool_1__pO__xAllBinaryLayer = (jp_this, jp_p_allBinaryLayerInterface) => {
   let this = ref(jp_this)
   let p_allBinaryLayerInterface = ref(jp_p_allBinaryLayerInterface)
   let l_allBinaryLayerInterface = ref(0.0)

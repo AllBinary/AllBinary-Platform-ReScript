@@ -55,7 +55,7 @@ and c_AllAnimationsEverywhereTileMapPlacementVisitor__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA = (jp_this, jp_p_lastMap, jp_p_mapData) => {
+and c_AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA = (jp_this, jp_p_lastMap, jp_p_mapData) => {
   let this = ref(jp_this)
   let p_lastMap = ref(jp_p_lastMap)
   let p_mapData = ref(jp_p_mapData)
@@ -64,9 +64,9 @@ and c_AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA = (jp_this,
   let l_size = ref(0.0)
   let l_size2 = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N67621 = ref(0.0)
+  let jfirst_N67648 = ref(0.0)
   let l_index2 = ref(0.0)
-  let jfirst_N67629 = ref(0.0)
+  let jfirst_N67656 = ref(0.0)
   try {
     l_lastMap := p_lastMap.contents
     l_mapData := p_mapData.contents
@@ -76,19 +76,19 @@ and c_AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA = (jp_this,
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N67621 := 1.0
-    if !((jfirst_N67621.contents != 0.0)) {
+    jfirst_N67648 := 1.0
+    if !((jfirst_N67648.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N67621 := 0.0
+    jfirst_N67648 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_index2 := 0.0
-          jfirst_N67629 := 1.0
-          if !((jfirst_N67629.contents != 0.0)) {
+          jfirst_N67656 := 1.0
+          if !((jfirst_N67656.contents != 0.0)) {
             l_index2 := ji((l_index2.contents +. 7.0))
           }
-          jfirst_N67629 := 0.0
+          jfirst_N67656 := 0.0
           try {
             while !(!((l_index2.contents < l_size2.contents))) {
                 ignore(jr_aset(jr_aget(l_mapData.contents, l_index.contents), l_index2.contents, 1.0))
@@ -119,10 +119,10 @@ and c_AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA = (jp_this,
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-              if !((jfirst_N67629.contents != 0.0)) {
+              if !((jfirst_N67656.contents != 0.0)) {
                 l_index2 := ji((l_index2.contents +. 7.0))
               }
-              jfirst_N67629 := 0.0
+              jfirst_N67656 := 0.0
             }
           } catch {
           | JBreak => ()
@@ -130,10 +130,10 @@ and c_AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA = (jp_this,
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N67621.contents != 0.0)) {
+        if !((jfirst_N67648.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N67621 := 0.0
+        jfirst_N67648 := 0.0
       }
     } catch {
     | JBreak => ()

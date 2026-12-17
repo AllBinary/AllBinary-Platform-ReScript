@@ -67,7 +67,7 @@ and c_PathFindingNodeCostInfoFactoryBase__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_PathFindingNodeCostInfoFactoryBase__m_create_5__pOOOLL = (jp_this, jp_p_geographicMapInterface, jp_p_comingFromGeographicMapCellPosition, jp_p_geographicMapCellPosition, jp_p_costFromStart, jp_p_costToEnd) => {
+and c_PathFindingNodeCostInfoFactoryBase__m_create_5__pOOOLL__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition_long_long = (jp_this, jp_p_geographicMapInterface, jp_p_comingFromGeographicMapCellPosition, jp_p_geographicMapCellPosition, jp_p_costFromStart, jp_p_costToEnd) => {
   let this = ref(jp_this)
   let p_geographicMapInterface = ref(jp_p_geographicMapInterface)
   let p_comingFromGeographicMapCellPosition = ref(jp_p_comingFromGeographicMapCellPosition)
@@ -94,7 +94,7 @@ and c_PathFindingNodeCostInfoFactoryBase__m_create_5__pOOOLL = (jp_this, jp_p_ge
   | JReturn(jrv) => jrv
   }
 }
-and c_PathFindingNodeCostInfoFactoryBase__m_getTotalCost_3__pOOO = (jp_this, jp_p_geographicMapInterface, jp_p_comingFromGeographicMapCellPosition, jp_p_geographicMapCellPosition) => {
+and c_PathFindingNodeCostInfoFactoryBase__m_getTotalCost_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition = (jp_this, jp_p_geographicMapInterface, jp_p_comingFromGeographicMapCellPosition, jp_p_geographicMapCellPosition) => {
   let this = ref(jp_this)
   let p_geographicMapInterface = ref(jp_p_geographicMapInterface)
   let p_comingFromGeographicMapCellPosition = ref(jp_p_comingFromGeographicMapCellPosition)

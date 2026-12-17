@@ -69,23 +69,23 @@ and c_QuoteRequest__init_2 = (jp_this, jp_p_userName, jp_p_request) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setProjectInfo_1__hO(this.contents, jm_getParameter_1__hS(l_request.contents, jgetf_PROJECT_INFO(l_quoteRequestData.contents))))
+    ignore(jm_setProjectInfo_1__hO__xString(this.contents, jm_getParameter_1__hS(l_request.contents, jgetf_PROJECT_INFO(l_quoteRequestData.contents))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setUserComments_1__hO(this.contents, jm_getParameter_1__hS(l_request.contents, jgetf_CUSTOMER_COMMENTS(l_quoteRequestData.contents))))
+    ignore(jm_setUserComments_1__hO__xString(this.contents, jm_getParameter_1__hS(l_request.contents, jgetf_CUSTOMER_COMMENTS(l_quoteRequestData.contents))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setBudget_1__hO(this.contents, jm_getParameter_1__hS(l_request.contents, jgetf_BUDGET(l_quoteRequestData.contents))))
+    ignore(jm_setBudget_1__hO__xString(this.contents, jm_getParameter_1__hS(l_request.contents, jgetf_BUDGET(l_quoteRequestData.contents))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setTimeFrame_1__hO(this.contents, jm_getParameter_1__hS(l_request.contents, jgetf_TIMEFRAME(l_quoteRequestData.contents))))
+    ignore(jm_setTimeFrame_1__hO__xString(this.contents, jm_getParameter_1__hS(l_request.contents, jgetf_TIMEFRAME(l_quoteRequestData.contents))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setComments_1__hO(this.contents, jm_getParameter_1__hS(l_request.contents, jgetf_COMMENTS(l_quoteRequestData.contents))))
+    ignore(jm_setComments_1__hO__xString(this.contents, jm_getParameter_1__hS(l_request.contents, jgetf_COMMENTS(l_quoteRequestData.contents))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -136,27 +136,27 @@ and c_QuoteRequest__init_1 = (jp_this, jp_p_hashMap) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setUserName_1__hO(this.contents, jm_get_1__hS(l_hashMap.contents, c_UserData__sget_USERNAME())))
+    ignore(jm_setUserName_1__hO__xString(this.contents, jm_get_1__hS(l_hashMap.contents, c_UserData__sget_USERNAME())))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setProjectInfo_1__hO(this.contents, jm_get_1__hS(l_hashMap.contents, jgetf_PROJECT_INFO(l_quoteRequestData.contents))))
+    ignore(jm_setProjectInfo_1__hO__xString(this.contents, jm_get_1__hS(l_hashMap.contents, jgetf_PROJECT_INFO(l_quoteRequestData.contents))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setUserComments_1__hO(this.contents, jm_get_1__hS(l_hashMap.contents, jgetf_CUSTOMER_COMMENTS(l_quoteRequestData.contents))))
+    ignore(jm_setUserComments_1__hO__xString(this.contents, jm_get_1__hS(l_hashMap.contents, jgetf_CUSTOMER_COMMENTS(l_quoteRequestData.contents))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setBudget_1__hO(this.contents, jm_get_1__hS(l_hashMap.contents, jgetf_BUDGET(l_quoteRequestData.contents))))
+    ignore(jm_setBudget_1__hO__xString(this.contents, jm_get_1__hS(l_hashMap.contents, jgetf_BUDGET(l_quoteRequestData.contents))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setTimeFrame_1__hO(this.contents, jm_get_1__hS(l_hashMap.contents, jgetf_TIMEFRAME(l_quoteRequestData.contents))))
+    ignore(jm_setTimeFrame_1__hO__xString(this.contents, jm_get_1__hS(l_hashMap.contents, jgetf_TIMEFRAME(l_quoteRequestData.contents))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setComments_1__hO(this.contents, jm_get_1__hS(l_hashMap.contents, jgetf_COMMENTS(l_quoteRequestData.contents))))
+    ignore(jm_setComments_1__hO__xString(this.contents, jm_get_1__hS(l_hashMap.contents, jgetf_COMMENTS(l_quoteRequestData.contents))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

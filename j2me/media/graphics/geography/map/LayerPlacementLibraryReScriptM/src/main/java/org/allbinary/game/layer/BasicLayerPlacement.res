@@ -84,7 +84,7 @@ and c_BasicLayerPlacement__m_getLayerType_0 = (jp_this) => {
   let this = ref(jp_this)
     c_BasicLayerPlacement__uget_layerType(this.contents)
 }
-and c_BasicLayerPlacement__m_setLayerType_1__pO = (jp_this, jp_p_layerType) => {
+and c_BasicLayerPlacement__m_setLayerType_1__pO__xLayerPlacementType = (jp_this, jp_p_layerType) => {
   let this = ref(jp_this)
   let p_layerType = ref(jp_p_layerType)
   let l_layerType = ref(0.0)

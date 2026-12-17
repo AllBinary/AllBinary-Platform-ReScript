@@ -108,11 +108,11 @@ and c_DeleteCloud__m_delete_3__pSII = (jp_this, jp_p_prePath, jp_p_current, jp_p
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            l_file := c_AbFile__s_createAbFileFromAbPath_1__hO(l_path.contents)
+            l_file := c_AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_path.contents)
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            l_fileBasicArrayList := jm_search_2__hOZ(c_Directory__s_getInstance_0(), l_file.contents, 1.0)
+            l_fileBasicArrayList := jm_search_2__hOZ__xAbFile_boolean(c_Directory__s_getInstance_0(), l_file.contents, 1.0)
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }

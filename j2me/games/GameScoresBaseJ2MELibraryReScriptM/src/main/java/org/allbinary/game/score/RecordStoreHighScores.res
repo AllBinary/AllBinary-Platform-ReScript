@@ -151,7 +151,7 @@ and c_RecordStoreHighScores__s_getInstance_6__pOOSSSO = (jp_p_abeClientInformati
     l_heading := p_heading.contents
     l_columnTwoHeading := p_columnTwoHeading.contents
     l_recordComparatorInterface := p_recordComparatorInterface.contents
-    l_highScoresCanBeNull := jm_get_1__hO(c_RecordStoreHighScores__sget_hashTable(), l_highScoreName.contents)
+    l_highScoresCanBeNull := jm_get_1__hO__xAny(c_RecordStoreHighScores__sget_hashTable(), l_highScoreName.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -160,7 +160,7 @@ and c_RecordStoreHighScores__s_getInstance_6__pOOSSSO = (jp_p_abeClientInformati
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_put_2__hSO(c_RecordStoreHighScores__sget_hashTable(), jm_getName_0(l_highScores.contents), l_highScores.contents))
+      ignore(jm_put_2__hSO__xString_HighScores(c_RecordStoreHighScores__sget_hashTable(), jm_getName_0(l_highScores.contents), l_highScores.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -172,14 +172,14 @@ and c_RecordStoreHighScores__s_getInstance_6__pOOSSSO = (jp_p_abeClientInformati
   | JReturn(jrv) => jrv
   }
 }
-and c_RecordStoreHighScores__m_getRecordId_1__pO = (jp_this, jp_p_abeClientInformation) => {
+and c_RecordStoreHighScores__m_getRecordId_1__pO__xAbeClientInformationInterface = (jp_this, jp_p_abeClientInformation) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let l_abeClientInformation = ref(0.0)
     l_abeClientInformation := p_abeClientInformation.contents
-    jm_getRecordId_2__hOS(c_RecordStoreHighScores__uget_platformRecordIdUtil(this.contents), l_abeClientInformation.contents, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jgetf_UNDERSCORE(c_CommonSeps__s_getInstance_0())), jm_getName_0(this.contents)), c_RecordStoreHighScores__uget_RECORD_ID(this.contents))))
+    jm_getRecordId_2__hOS__xAbeClientInformationInterface_String(c_RecordStoreHighScores__uget_platformRecordIdUtil(this.contents), l_abeClientInformation.contents, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jgetf_UNDERSCORE(c_CommonSeps__s_getInstance_0())), jm_getName_0(this.contents)), c_RecordStoreHighScores__uget_RECORD_ID(this.contents))))
 }
-and c_RecordStoreHighScores__m_addHighScore_1__pO = (jp_this, jp_p_newHighScore) => {
+and c_RecordStoreHighScores__m_addHighScore_1__pO__xHighScore = (jp_this, jp_p_newHighScore) => {
   let this = ref(jp_this)
   let p_newHighScore = ref(jp_p_newHighScore)
   let l_newHighScore = ref(0.0)
@@ -187,7 +187,7 @@ and c_RecordStoreHighScores__m_addHighScore_1__pO = (jp_this, jp_p_newHighScore)
   let l_highScoreBytes = ref(0.0)
   let l_recordId = ref(0.0)
   let l_e = ref(0.0)
-  let jsave_N74206 = ref(0.0)
+  let jsave_N74249 = ref(0.0)
   try {
     l_newHighScore := p_newHighScore.contents
     l_recordStore := c_NullRecordStore__sget_NULL_RECORD_STORE()
@@ -212,7 +212,7 @@ and c_RecordStoreHighScores__m_addHighScore_1__pO = (jp_this, jp_p_newHighScore)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_recordId := jm_addRecord_3__hAII(l_recordStore.contents, l_highScoreBytes.contents, 0.0, jr_alen(l_highScoreBytes.contents))
+          l_recordId := jm_addRecord_3__hAII__xbyteA_int_int(l_recordStore.contents, l_highScoreBytes.contents, 0.0, jr_alen(l_highScoreBytes.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -248,7 +248,7 @@ and c_RecordStoreHighScores__m_addHighScore_1__pO = (jp_this, jp_p_newHighScore)
         throw(JReturn(0.0))
       }
     }
-    jsave_N74206 := jexc.contents
+    jsave_N74249 := jexc.contents
     jexc := 0.0
     try {
       while true {
@@ -279,7 +279,7 @@ and c_RecordStoreHighScores__m_addHighScore_1__pO = (jp_this, jp_p_newHighScore)
       throw(JReturn(0.0))
     }
     if (jexc.contents == 0.0) {
-      jexc := jsave_N74206.contents
+      jexc := jsave_N74249.contents
     }
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
@@ -303,7 +303,7 @@ and c_RecordStoreHighScores__m_removeLowestHighScore_0 = (jp_this) => {
   let l_nextScore = ref(0.0)
   let l_nextCurrentHighScore = ref(0.0)
   let l_e = ref(0.0)
-  let jsave_N75288 = ref(0.0)
+  let jsave_N75331 = ref(0.0)
   try {
     l_recordStore := c_NullRecordStore__sget_NULL_RECORD_STORE()
     l_recordStore := c_RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(this.contents, c_RecordStoreHighScores__uget_abeClientInformation(this.contents)), 1.0)
@@ -327,7 +327,7 @@ and c_RecordStoreHighScores__m_removeLowestHighScore_0 = (jp_this) => {
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                l_recordAsBytes := jm_getRecord_2__hOI(c_RecordStoreHighScores__uget_tsUtil(this.contents), l_recordStore.contents, l_id.contents)
+                l_recordAsBytes := jm_getRecord_2__hOI__xRecordStore_int(c_RecordStoreHighScores__uget_tsUtil(this.contents), l_recordStore.contents, l_id.contents)
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
@@ -394,7 +394,7 @@ and c_RecordStoreHighScores__m_removeLowestHighScore_0 = (jp_this) => {
         throw(JReturn(0.0))
       }
     }
-    jsave_N75288 := jexc.contents
+    jsave_N75331 := jexc.contents
     jexc := 0.0
     try {
       while true {
@@ -425,7 +425,7 @@ and c_RecordStoreHighScores__m_removeLowestHighScore_0 = (jp_this) => {
       throw(JReturn(0.0))
     }
     if (jexc.contents == 0.0) {
-      jexc := jsave_N75288.contents
+      jexc := jsave_N75331.contents
     }
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
@@ -450,16 +450,16 @@ and c_RecordStoreHighScores__m_load_0 = (jp_this) => {
   let l_size = ref(0.0)
   let l_lastIndex = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N77882 = ref(0.0)
+  let jfirst_N77925 = ref(0.0)
   let l_highScore = ref(0.0)
   let l_e = ref(0.0)
-  let jsave_N76851 = ref(0.0)
+  let jsave_N76894 = ref(0.0)
   try {
     l_recordStore := c_NullRecordStore__sget_NULL_RECORD_STORE()
     l_recordStore := c_RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(this.contents, c_RecordStoreHighScores__uget_abeClientInformation(this.contents)), 1.0)
     try {
       while !((jexc.contents != 0.0)) {
-          ignore(jm_setList_1__hO(this.contents, c_BasicArrayListD__new_0()))
+          ignore(jm_setList_1__hO__xBasicArrayListD(this.contents, c_BasicArrayListD__new_0()))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -476,7 +476,7 @@ and c_RecordStoreHighScores__m_load_0 = (jp_this) => {
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                l_recordAsBytes := jm_getRecord_2__hOI(c_RecordStoreHighScores__uget_tsUtil(this.contents), l_recordStore.contents, l_id.contents)
+                l_recordAsBytes := jm_getRecord_2__hOI__xRecordStore_int(c_RecordStoreHighScores__uget_tsUtil(this.contents), l_recordStore.contents, l_id.contents)
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
@@ -510,11 +510,11 @@ and c_RecordStoreHighScores__m_load_0 = (jp_this) => {
                         }
                         l_lastIndex := l_size.contents
                         l_index := 0.0
-                        jfirst_N77882 := 1.0
-                        if !((jfirst_N77882.contents != 0.0)) {
+                        jfirst_N77925 := 1.0
+                        if !((jfirst_N77925.contents != 0.0)) {
                           l_index := ji((l_index.contents +. 1.0))
                         }
-                        jfirst_N77882 := 0.0
+                        jfirst_N77925 := 0.0
                         try {
                           while !(!((l_index.contents < l_size.contents))) {
                               l_highScore := jr_aget(jgetf_objectArray(l_list.contents), l_index.contents)
@@ -525,10 +525,10 @@ and c_RecordStoreHighScores__m_load_0 = (jp_this) => {
                                 l_lastIndex := l_index.contents
                                 throw(JBreak)
                               }
-                            if !((jfirst_N77882.contents != 0.0)) {
+                            if !((jfirst_N77925.contents != 0.0)) {
                               l_index := ji((l_index.contents +. 1.0))
                             }
-                            jfirst_N77882 := 0.0
+                            jfirst_N77925 := 0.0
                           }
                         } catch {
                         | JBreak => ()
@@ -536,7 +536,7 @@ and c_RecordStoreHighScores__m_load_0 = (jp_this) => {
                         if (jexc.contents != 0.0) {
                           throw(JBreak)
                         }
-                        ignore(jm_addAt_2__hIO(l_list.contents, l_lastIndex.contents, l_newHighScore.contents))
+                        ignore(jm_addAt_2__hIO__xint_HighScore(l_list.contents, l_lastIndex.contents, l_newHighScore.contents))
                         if (jexc.contents != 0.0) {
                           throw(JBreak)
                         }
@@ -604,7 +604,7 @@ and c_RecordStoreHighScores__m_load_0 = (jp_this) => {
         throw(JReturn(0.0))
       }
     }
-    jsave_N76851 := jexc.contents
+    jsave_N76894 := jexc.contents
     jexc := 0.0
     try {
       while true {
@@ -635,7 +635,7 @@ and c_RecordStoreHighScores__m_load_0 = (jp_this) => {
       throw(JReturn(0.0))
     }
     if (jexc.contents == 0.0) {
-      jexc := jsave_N76851.contents
+      jexc := jsave_N76894.contents
     }
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
@@ -661,14 +661,14 @@ and c_RecordStoreHighScores__m_isTooManyHighScores_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_RecordStoreHighScores__m_isBestScore_1__pO = (jp_this, jp_p_newHighScore) => {
+and c_RecordStoreHighScores__m_isBestScore_1__pO__xHighScore = (jp_this, jp_p_newHighScore) => {
   let this = ref(jp_this)
   let p_newHighScore = ref(jp_p_newHighScore)
   let l_newHighScore = ref(0.0)
   let l_list = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N79105 = ref(0.0)
+  let jfirst_N79148 = ref(0.0)
   let l_highScore = ref(0.0)
   let l_e = ref(0.0)
   try {
@@ -691,11 +691,11 @@ and c_RecordStoreHighScores__m_isBestScore_1__pO = (jp_this, jp_p_newHighScore) 
               throw(JBreak)
             }
             l_index := 0.0
-            jfirst_N79105 := 1.0
-            if !((jfirst_N79105.contents != 0.0)) {
+            jfirst_N79148 := 1.0
+            if !((jfirst_N79148.contents != 0.0)) {
               l_index := ji((l_index.contents +. 1.0))
             }
-            jfirst_N79105 := 0.0
+            jfirst_N79148 := 0.0
             try {
               while !(!((l_index.contents < l_size.contents))) {
                   l_highScore := jr_aget(jgetf_objectArray(l_list.contents), l_index.contents)
@@ -709,10 +709,10 @@ and c_RecordStoreHighScores__m_isBestScore_1__pO = (jp_this, jp_p_newHighScore) 
                     }
                     throw(JReturn(1.0))
                   }
-                if !((jfirst_N79105.contents != 0.0)) {
+                if !((jfirst_N79148.contents != 0.0)) {
                   l_index := ji((l_index.contents +. 1.0))
                 }
-                jfirst_N79105 := 0.0
+                jfirst_N79148 := 0.0
               }
             } catch {
             | JBreak => ()
@@ -757,7 +757,7 @@ and c_RecordStoreHighScores__m_toString_0 = (jp_this) => {
   let l_list = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N79856 = ref(0.0)
+  let jfirst_N79899 = ref(0.0)
   let l_highScore = ref(0.0)
   try {
     l_stringBuffer := c_StringMaker__new_0()
@@ -777,11 +777,11 @@ and c_RecordStoreHighScores__m_toString_0 = (jp_this) => {
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N79856 := 1.0
-    if !((jfirst_N79856.contents != 0.0)) {
+    jfirst_N79899 := 1.0
+    if !((jfirst_N79899.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N79856 := 0.0
+    jfirst_N79899 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_highScore := jr_aget(jgetf_objectArray(l_list.contents), l_index.contents)
@@ -796,10 +796,10 @@ and c_RecordStoreHighScores__m_toString_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N79856.contents != 0.0)) {
+        if !((jfirst_N79899.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N79856 := 0.0
+        jfirst_N79899 := 0.0
       }
     } catch {
     | JBreak => ()

@@ -90,11 +90,11 @@ and c_UserEmailEventConfiguration__init_1 = (jp_this, jp_p_hashMap) => {
       throw(JReturn(0.0))
     }
     ignore(c_UserEmailEventConfiguration__initFields(this.contents))
-    ignore(jm_setName_1__hO(this.contents, jm_get_1__hS(l_hashMap.contents, c_UserEmailEventConfigurationData__sget_NAME())))
+    ignore(jm_setName_1__hO__xString(this.contents, jm_get_1__hS(l_hashMap.contents, c_UserEmailEventConfigurationData__sget_NAME())))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setEventListenerClassPath_1__hO(this.contents, jm_get_1__hS(l_hashMap.contents, c_UserEmailEventConfigurationData__sget_LISTENER_CLASSPATH())))
+    ignore(jm_setEventListenerClassPath_1__hO__xString(this.contents, jm_get_1__hS(l_hashMap.contents, c_UserEmailEventConfigurationData__sget_LISTENER_CLASSPATH())))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

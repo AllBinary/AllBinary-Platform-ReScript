@@ -64,13 +64,13 @@ and c_RequestHandler__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_RequestHandler__m_init_1__pO = (jp_this, jp_p_config) => {
+and c_RequestHandler__m_init_1__pO__xServletConfig = (jp_this, jp_p_config) => {
   let this = ref(jp_this)
   let p_config = ref(jp_p_config)
   let l_config = ref(0.0)
   try {
     l_config := p_config.contents
-    ignore(c_HttpServlet__m_init_1__hO(this.contents, l_config.contents))
+    ignore(c_HttpServlet__m_init_1__hO__xServletConfig(this.contents, l_config.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -83,7 +83,7 @@ and c_RequestHandler__m_destroy_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_RequestHandler__m_processRequest_2__pOO = (jp_this, jp_p_request, jp_p_response) => {
+and c_RequestHandler__m_processRequest_2__pOO__xHttpServletRequest_HttpServletResponse = (jp_this, jp_p_request, jp_p_response) => {
   let this = ref(jp_this)
   let p_request = ref(jp_p_request)
   let p_response = ref(jp_p_response)
@@ -161,7 +161,7 @@ and c_RequestHandler__m_processRequest_2__pOO = (jp_this, jp_p_request, jp_p_res
   | JReturn(jrv) => jrv
   }
 }
-and c_RequestHandler__m_doGet_2__pOO = (jp_this, jp_p_request, jp_p_response) => {
+and c_RequestHandler__m_doGet_2__pOO__xHttpServletRequest_HttpServletResponse = (jp_this, jp_p_request, jp_p_response) => {
   let this = ref(jp_this)
   let p_request = ref(jp_p_request)
   let p_response = ref(jp_p_response)
@@ -170,7 +170,7 @@ and c_RequestHandler__m_doGet_2__pOO = (jp_this, jp_p_request, jp_p_response) =>
   try {
     l_request := p_request.contents
     l_response := p_response.contents
-    ignore(jm_processRequest_2__hOO(this.contents, l_request.contents, l_response.contents))
+    ignore(jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse(this.contents, l_request.contents, l_response.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -179,7 +179,7 @@ and c_RequestHandler__m_doGet_2__pOO = (jp_this, jp_p_request, jp_p_response) =>
   | JReturn(jrv) => jrv
   }
 }
-and c_RequestHandler__m_doPost_2__pOO = (jp_this, jp_p_request, jp_p_response) => {
+and c_RequestHandler__m_doPost_2__pOO__xHttpServletRequest_HttpServletResponse = (jp_this, jp_p_request, jp_p_response) => {
   let this = ref(jp_this)
   let p_request = ref(jp_p_request)
   let p_response = ref(jp_p_response)
@@ -188,7 +188,7 @@ and c_RequestHandler__m_doPost_2__pOO = (jp_this, jp_p_request, jp_p_response) =
   try {
     l_request := p_request.contents
     l_response := p_response.contents
-    ignore(jm_processRequest_2__hOO(this.contents, l_request.contents, l_response.contents))
+    ignore(jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse(this.contents, l_request.contents, l_response.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

@@ -168,7 +168,7 @@ and c_MediaPlayerOnBufferingUpdateListener__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AndroidMediaPlayerWrapperListener__m_onBufferingUpdate_2__pOI = (jp_this, jp_p_mediaPlayer, jp_p_i) => {
+and c_MediaPlayerOnBufferingUpdateListener__m_onBufferingUpdate_2__pOI__xMediaPlayer_int = (jp_this, jp_p_mediaPlayer, jp_p_i) => {
   let this = ref(jp_this)
   let p_mediaPlayer = ref(jp_p_mediaPlayer)
   let p_i = ref(jp_p_i)
@@ -224,7 +224,7 @@ and c_MediaPlayerOnPreparedListener__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AndroidMediaPlayerWrapperListener__m_onPrepared_1__pO = (jp_this, jp_p_mp) => {
+and c_MediaPlayerOnPreparedListener__m_onPrepared_1__pO__xMediaPlayer = (jp_this, jp_p_mp) => {
   let this = ref(jp_this)
   let p_mp = ref(jp_p_mp)
   let l_mp = ref(0.0)
@@ -277,7 +277,7 @@ and c_MediaPlayerOnErrorListener__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AndroidMediaPlayerWrapperListener__m_onError_3__pOII = (jp_this, jp_p_mp, jp_p_what, jp_p_extra) => {
+and c_MediaPlayerOnErrorListener__m_onError_3__pOII__xMediaPlayer_int_int = (jp_this, jp_p_mp, jp_p_what, jp_p_extra) => {
   let this = ref(jp_this)
   let p_mp = ref(jp_p_mp)
   let p_what = ref(jp_p_what)
@@ -336,14 +336,14 @@ and c_MediaPlayerOnCompletionListener__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AndroidMediaPlayerWrapperListener__m_onCompletion_1__pO = (jp_this, jp_p_mp) => {
+and c_MediaPlayerOnCompletionListener__m_onCompletion_1__pO__xMediaPlayer = (jp_this, jp_p_mp) => {
   let this = ref(jp_this)
   let p_mp = ref(jp_p_mp)
   let l_mp = ref(0.0)
     l_mp := p_mp.contents
     0.0
 }
-// jclass AndroidMediaPlayerOnBufferingUpdateListener extends Object
+// jclass AndroidMediaPlayerOnBufferingUpdateListener extends MediaPlayerOnBufferingUpdateListener
 // jfield AndroidMediaPlayerOnBufferingUpdateListener jouter ON_BUFFERING_UPDATE androidMediaPlayerWrapperListener
 // jouter AndroidMediaPlayerOnBufferingUpdateListener AndroidMediaPlayerWrapperListener
 let c_AndroidMediaPlayerOnBufferingUpdateListener__sinit = ref(0.0)
@@ -352,7 +352,7 @@ and c_AndroidMediaPlayerOnBufferingUpdateListener__clinit = () => {
       0.0
     } else {
       c_AndroidMediaPlayerOnBufferingUpdateListener__sinit := 1.0
-      ignore(c_Object__clinit())
+      ignore(c_MediaPlayerOnBufferingUpdateListener__clinit())
       0.0
     }
 }
@@ -368,30 +368,33 @@ and c_AndroidMediaPlayerOnBufferingUpdateListener__initFields = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AndroidMediaPlayerWrapperListener__init_1 = (jp_this, jp_p_androidMediaPlayerWrapperListener) => {
+and c_AndroidMediaPlayerOnBufferingUpdateListener__init_2 = (jp_this, jp_p_jouter, jp_p_androidMediaPlayerWrapperListener) => {
   let this = ref(jp_this)
+  let p_jouter = ref(jp_p_jouter)
   let p_androidMediaPlayerWrapperListener = ref(jp_p_androidMediaPlayerWrapperListener)
   let l_androidMediaPlayerWrapperListener = ref(0.0)
   try {
+    ignore(c_AndroidMediaPlayerOnBufferingUpdateListener__uset_jouter(this.contents, p_jouter.contents))
     l_androidMediaPlayerWrapperListener := p_androidMediaPlayerWrapperListener.contents
-    ignore(c_Object__init_0(this.contents))
+    ignore(c_MediaPlayerOnBufferingUpdateListener__init_0(this.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_AndroidMediaPlayerWrapperListener__initFields(this.contents))
-    ignore(c_AndroidMediaPlayerWrapperListener__uset_androidMediaPlayerWrapperListener(this.contents, l_androidMediaPlayerWrapperListener.contents))
+    ignore(c_AndroidMediaPlayerOnBufferingUpdateListener__initFields(this.contents))
+    ignore(c_AndroidMediaPlayerOnBufferingUpdateListener__uset_androidMediaPlayerWrapperListener(this.contents, l_androidMediaPlayerWrapperListener.contents))
     0.0
   } catch {
   | JReturn(jrv) => jrv
   }
 }
-and c_AndroidMediaPlayerWrapperListener__new_1 = (jp_p_androidMediaPlayerWrapperListener) => {
+and c_AndroidMediaPlayerOnBufferingUpdateListener__new_2 = (jp_p_jouter, jp_p_androidMediaPlayerWrapperListener) => {
+  let p_jouter = ref(jp_p_jouter)
   let p_androidMediaPlayerWrapperListener = ref(jp_p_androidMediaPlayerWrapperListener)
   let this = ref(0.0)
   try {
-    ignore(c_AndroidMediaPlayerWrapperListener__clinit())
-    this := jnew(jcid_AndroidMediaPlayerWrapperListener, jsize_AndroidMediaPlayerWrapperListener)
-    ignore(c_AndroidMediaPlayerWrapperListener__init_1(this.contents, p_androidMediaPlayerWrapperListener.contents))
+    ignore(c_AndroidMediaPlayerOnBufferingUpdateListener__clinit())
+    this := jnew(jcid_AndroidMediaPlayerOnBufferingUpdateListener, jsize_AndroidMediaPlayerOnBufferingUpdateListener)
+    ignore(c_AndroidMediaPlayerOnBufferingUpdateListener__init_2(this.contents, p_jouter.contents, p_androidMediaPlayerWrapperListener.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -400,7 +403,7 @@ and c_AndroidMediaPlayerWrapperListener__new_1 = (jp_p_androidMediaPlayerWrapper
   | JReturn(jrv) => jrv
   }
 }
-and c_AndroidMediaPlayerWrapperListener__m_onBufferingUpdate_2__pOI = (jp_this, jp_p_mediaPlayer, jp_p_i) => {
+and c_AndroidMediaPlayerOnBufferingUpdateListener__m_onBufferingUpdate_2__pOI__xMediaPlayer_int = (jp_this, jp_p_mediaPlayer, jp_p_i) => {
   let this = ref(jp_this)
   let p_mediaPlayer = ref(jp_p_mediaPlayer)
   let p_i = ref(jp_p_i)
@@ -414,11 +417,11 @@ and c_AndroidMediaPlayerWrapperListener__m_onBufferingUpdate_2__pOI = (jp_this, 
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_putF_3__hSOS(l_logUtil.contents, jm_toString_0(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(c_StringMaker__new_0(), jr_str(jr_lit("jls_b1ae58b947c46afe"))), l_i.contents), jr_str(jr_lit("jls_79849975473505fd")))), this.contents, c_AndroidMediaPlayerWrapperListener__uget_ON_BUFFERING_UPDATE(this.contents)))
+    ignore(jm_putF_3__hSOS(l_logUtil.contents, jm_toString_0(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(c_StringMaker__new_0(), jr_str(jr_lit("jls_b1ae58b947c46afe"))), l_i.contents), jr_str(jr_lit("jls_79849975473505fd")))), this.contents, c_AndroidMediaPlayerOnBufferingUpdateListener__uget_ON_BUFFERING_UPDATE(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_update_1__hS(jgetf_androidMediaPlayerWrapper(c_AndroidMediaPlayerWrapperListener__uget_androidMediaPlayerWrapperListener(this.contents)), c_PlayerListener__sget_DEVICE_UNAVAILABLE()))
+    ignore(jm_update_1__hS(jgetf_androidMediaPlayerWrapper(c_AndroidMediaPlayerOnBufferingUpdateListener__uget_androidMediaPlayerWrapperListener(this.contents)), c_PlayerListener__sget_DEVICE_UNAVAILABLE()))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -427,7 +430,7 @@ and c_AndroidMediaPlayerWrapperListener__m_onBufferingUpdate_2__pOI = (jp_this, 
   | JReturn(jrv) => jrv
   }
 }
-// jclass AndroidMediaPlayerOnPreparedListener extends Object
+// jclass AndroidMediaPlayerOnPreparedListener extends MediaPlayerOnPreparedListener
 // jfield AndroidMediaPlayerOnPreparedListener jouter ON_PREPARE androidMediaPlayerWrapperListener
 // jouter AndroidMediaPlayerOnPreparedListener AndroidMediaPlayerWrapperListener
 let c_AndroidMediaPlayerOnPreparedListener__sinit = ref(0.0)
@@ -436,7 +439,7 @@ and c_AndroidMediaPlayerOnPreparedListener__clinit = () => {
       0.0
     } else {
       c_AndroidMediaPlayerOnPreparedListener__sinit := 1.0
-      ignore(c_Object__clinit())
+      ignore(c_MediaPlayerOnPreparedListener__clinit())
       0.0
     }
 }
@@ -452,30 +455,33 @@ and c_AndroidMediaPlayerOnPreparedListener__initFields = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AndroidMediaPlayerWrapperListener__init_1 = (jp_this, jp_p_androidMediaPlayerWrapperListener) => {
+and c_AndroidMediaPlayerOnPreparedListener__init_2 = (jp_this, jp_p_jouter, jp_p_androidMediaPlayerWrapperListener) => {
   let this = ref(jp_this)
+  let p_jouter = ref(jp_p_jouter)
   let p_androidMediaPlayerWrapperListener = ref(jp_p_androidMediaPlayerWrapperListener)
   let l_androidMediaPlayerWrapperListener = ref(0.0)
   try {
+    ignore(c_AndroidMediaPlayerOnPreparedListener__uset_jouter(this.contents, p_jouter.contents))
     l_androidMediaPlayerWrapperListener := p_androidMediaPlayerWrapperListener.contents
-    ignore(c_Object__init_0(this.contents))
+    ignore(c_MediaPlayerOnPreparedListener__init_0(this.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_AndroidMediaPlayerWrapperListener__initFields(this.contents))
-    ignore(c_AndroidMediaPlayerWrapperListener__uset_androidMediaPlayerWrapperListener(this.contents, l_androidMediaPlayerWrapperListener.contents))
+    ignore(c_AndroidMediaPlayerOnPreparedListener__initFields(this.contents))
+    ignore(c_AndroidMediaPlayerOnPreparedListener__uset_androidMediaPlayerWrapperListener(this.contents, l_androidMediaPlayerWrapperListener.contents))
     0.0
   } catch {
   | JReturn(jrv) => jrv
   }
 }
-and c_AndroidMediaPlayerWrapperListener__new_1 = (jp_p_androidMediaPlayerWrapperListener) => {
+and c_AndroidMediaPlayerOnPreparedListener__new_2 = (jp_p_jouter, jp_p_androidMediaPlayerWrapperListener) => {
+  let p_jouter = ref(jp_p_jouter)
   let p_androidMediaPlayerWrapperListener = ref(jp_p_androidMediaPlayerWrapperListener)
   let this = ref(0.0)
   try {
-    ignore(c_AndroidMediaPlayerWrapperListener__clinit())
-    this := jnew(jcid_AndroidMediaPlayerWrapperListener, jsize_AndroidMediaPlayerWrapperListener)
-    ignore(c_AndroidMediaPlayerWrapperListener__init_1(this.contents, p_androidMediaPlayerWrapperListener.contents))
+    ignore(c_AndroidMediaPlayerOnPreparedListener__clinit())
+    this := jnew(jcid_AndroidMediaPlayerOnPreparedListener, jsize_AndroidMediaPlayerOnPreparedListener)
+    ignore(c_AndroidMediaPlayerOnPreparedListener__init_2(this.contents, p_jouter.contents, p_androidMediaPlayerWrapperListener.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -484,7 +490,7 @@ and c_AndroidMediaPlayerWrapperListener__new_1 = (jp_p_androidMediaPlayerWrapper
   | JReturn(jrv) => jrv
   }
 }
-and c_AndroidMediaPlayerWrapperListener__m_onPrepared_1__pO = (jp_this, jp_p_mp) => {
+and c_AndroidMediaPlayerOnPreparedListener__m_onPrepared_1__pO__xMediaPlayer = (jp_this, jp_p_mp) => {
   let this = ref(jp_this)
   let p_mp = ref(jp_p_mp)
   let l_mp = ref(0.0)
@@ -500,11 +506,11 @@ and c_AndroidMediaPlayerWrapperListener__m_onPrepared_1__pO = (jp_this, jp_p_mp)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_putF_3__hSOS(l_logUtil.contents, jgetf_START(l_commonStrings.contents), this.contents, c_AndroidMediaPlayerWrapperListener__uget_ON_PREPARE(this.contents)))
+    ignore(jm_putF_3__hSOS(l_logUtil.contents, jgetf_START(l_commonStrings.contents), this.contents, c_AndroidMediaPlayerOnPreparedListener__uget_ON_PREPARE(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_update_1__hS(jgetf_androidMediaPlayerWrapper(c_AndroidMediaPlayerWrapperListener__uget_androidMediaPlayerWrapperListener(this.contents)), c_PlayerListener__sget_DEVICE_AVAILABLE()))
+    ignore(jm_update_1__hS(jgetf_androidMediaPlayerWrapper(c_AndroidMediaPlayerOnPreparedListener__uget_androidMediaPlayerWrapperListener(this.contents)), c_PlayerListener__sget_DEVICE_AVAILABLE()))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -513,7 +519,7 @@ and c_AndroidMediaPlayerWrapperListener__m_onPrepared_1__pO = (jp_this, jp_p_mp)
   | JReturn(jrv) => jrv
   }
 }
-// jclass AndroidMediaPlayerOnErrorListener extends Object
+// jclass AndroidMediaPlayerOnErrorListener extends MediaPlayerOnErrorListener
 // jfield AndroidMediaPlayerOnErrorListener jouter ON_ERROR androidMediaPlayerWrapperListener
 // jouter AndroidMediaPlayerOnErrorListener AndroidMediaPlayerWrapperListener
 let c_AndroidMediaPlayerOnErrorListener__sinit = ref(0.0)
@@ -522,7 +528,7 @@ and c_AndroidMediaPlayerOnErrorListener__clinit = () => {
       0.0
     } else {
       c_AndroidMediaPlayerOnErrorListener__sinit := 1.0
-      ignore(c_Object__clinit())
+      ignore(c_MediaPlayerOnErrorListener__clinit())
       0.0
     }
 }
@@ -538,30 +544,33 @@ and c_AndroidMediaPlayerOnErrorListener__initFields = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AndroidMediaPlayerWrapperListener__init_1 = (jp_this, jp_p_androidMediaPlayerWrapperListener) => {
+and c_AndroidMediaPlayerOnErrorListener__init_2 = (jp_this, jp_p_jouter, jp_p_androidMediaPlayerWrapperListener) => {
   let this = ref(jp_this)
+  let p_jouter = ref(jp_p_jouter)
   let p_androidMediaPlayerWrapperListener = ref(jp_p_androidMediaPlayerWrapperListener)
   let l_androidMediaPlayerWrapperListener = ref(0.0)
   try {
+    ignore(c_AndroidMediaPlayerOnErrorListener__uset_jouter(this.contents, p_jouter.contents))
     l_androidMediaPlayerWrapperListener := p_androidMediaPlayerWrapperListener.contents
-    ignore(c_Object__init_0(this.contents))
+    ignore(c_MediaPlayerOnErrorListener__init_0(this.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_AndroidMediaPlayerWrapperListener__initFields(this.contents))
-    ignore(c_AndroidMediaPlayerWrapperListener__uset_androidMediaPlayerWrapperListener(this.contents, l_androidMediaPlayerWrapperListener.contents))
+    ignore(c_AndroidMediaPlayerOnErrorListener__initFields(this.contents))
+    ignore(c_AndroidMediaPlayerOnErrorListener__uset_androidMediaPlayerWrapperListener(this.contents, l_androidMediaPlayerWrapperListener.contents))
     0.0
   } catch {
   | JReturn(jrv) => jrv
   }
 }
-and c_AndroidMediaPlayerWrapperListener__new_1 = (jp_p_androidMediaPlayerWrapperListener) => {
+and c_AndroidMediaPlayerOnErrorListener__new_2 = (jp_p_jouter, jp_p_androidMediaPlayerWrapperListener) => {
+  let p_jouter = ref(jp_p_jouter)
   let p_androidMediaPlayerWrapperListener = ref(jp_p_androidMediaPlayerWrapperListener)
   let this = ref(0.0)
   try {
-    ignore(c_AndroidMediaPlayerWrapperListener__clinit())
-    this := jnew(jcid_AndroidMediaPlayerWrapperListener, jsize_AndroidMediaPlayerWrapperListener)
-    ignore(c_AndroidMediaPlayerWrapperListener__init_1(this.contents, p_androidMediaPlayerWrapperListener.contents))
+    ignore(c_AndroidMediaPlayerOnErrorListener__clinit())
+    this := jnew(jcid_AndroidMediaPlayerOnErrorListener, jsize_AndroidMediaPlayerOnErrorListener)
+    ignore(c_AndroidMediaPlayerOnErrorListener__init_2(this.contents, p_jouter.contents, p_androidMediaPlayerWrapperListener.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -570,7 +579,7 @@ and c_AndroidMediaPlayerWrapperListener__new_1 = (jp_p_androidMediaPlayerWrapper
   | JReturn(jrv) => jrv
   }
 }
-and c_AndroidMediaPlayerWrapperListener__m_onError_3__pOII = (jp_this, jp_p_mp, jp_p_what, jp_p_extra) => {
+and c_AndroidMediaPlayerOnErrorListener__m_onError_3__pOII__xMediaPlayer_int_int = (jp_this, jp_p_mp, jp_p_what, jp_p_extra) => {
   let this = ref(jp_this)
   let p_mp = ref(jp_p_mp)
   let p_what = ref(jp_p_what)
@@ -587,11 +596,11 @@ and c_AndroidMediaPlayerWrapperListener__m_onError_3__pOII = (jp_this, jp_p_mp, 
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_putF_3__hSOS(l_logUtil.contents, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jgetf_START_LABEL(c_CommonLabels__s_getInstance_0())), jr_str(jr_lit("jls_d251fe087912af96"))), l_what.contents), jr_str(jr_lit("jls_525c17754cc2611a"))), l_extra.contents)), this.contents, c_AndroidMediaPlayerWrapperListener__uget_ON_ERROR(this.contents)))
+    ignore(jm_putF_3__hSOS(l_logUtil.contents, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jgetf_START_LABEL(c_CommonLabels__s_getInstance_0())), jr_str(jr_lit("jls_d251fe087912af96"))), l_what.contents), jr_str(jr_lit("jls_525c17754cc2611a"))), l_extra.contents)), this.contents, c_AndroidMediaPlayerOnErrorListener__uget_ON_ERROR(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_update_1__hS(jgetf_androidMediaPlayerWrapper(c_AndroidMediaPlayerWrapperListener__uget_androidMediaPlayerWrapperListener(this.contents)), c_PlayerListener__sget_ERROR()))
+    ignore(jm_update_1__hS(jgetf_androidMediaPlayerWrapper(c_AndroidMediaPlayerOnErrorListener__uget_androidMediaPlayerWrapperListener(this.contents)), c_PlayerListener__sget_ERROR()))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -600,7 +609,7 @@ and c_AndroidMediaPlayerWrapperListener__m_onError_3__pOII = (jp_this, jp_p_mp, 
   | JReturn(jrv) => jrv
   }
 }
-// jclass AndroidMediaPlayerOnCompletionListener extends Object
+// jclass AndroidMediaPlayerOnCompletionListener extends MediaPlayerOnCompletionListener
 // jfield AndroidMediaPlayerOnCompletionListener jouter ON_COMPLETE androidMediaPlayerWrapperListener
 // jouter AndroidMediaPlayerOnCompletionListener AndroidMediaPlayerWrapperListener
 let c_AndroidMediaPlayerOnCompletionListener__sinit = ref(0.0)
@@ -609,7 +618,7 @@ and c_AndroidMediaPlayerOnCompletionListener__clinit = () => {
       0.0
     } else {
       c_AndroidMediaPlayerOnCompletionListener__sinit := 1.0
-      ignore(c_Object__clinit())
+      ignore(c_MediaPlayerOnCompletionListener__clinit())
       0.0
     }
 }
@@ -625,30 +634,33 @@ and c_AndroidMediaPlayerOnCompletionListener__initFields = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AndroidMediaPlayerWrapperListener__init_1 = (jp_this, jp_p_androidMediaPlayerWrapperListener) => {
+and c_AndroidMediaPlayerOnCompletionListener__init_2 = (jp_this, jp_p_jouter, jp_p_androidMediaPlayerWrapperListener) => {
   let this = ref(jp_this)
+  let p_jouter = ref(jp_p_jouter)
   let p_androidMediaPlayerWrapperListener = ref(jp_p_androidMediaPlayerWrapperListener)
   let l_androidMediaPlayerWrapperListener = ref(0.0)
   try {
+    ignore(c_AndroidMediaPlayerOnCompletionListener__uset_jouter(this.contents, p_jouter.contents))
     l_androidMediaPlayerWrapperListener := p_androidMediaPlayerWrapperListener.contents
-    ignore(c_Object__init_0(this.contents))
+    ignore(c_MediaPlayerOnCompletionListener__init_0(this.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_AndroidMediaPlayerWrapperListener__initFields(this.contents))
-    ignore(c_AndroidMediaPlayerWrapperListener__uset_androidMediaPlayerWrapperListener(this.contents, l_androidMediaPlayerWrapperListener.contents))
+    ignore(c_AndroidMediaPlayerOnCompletionListener__initFields(this.contents))
+    ignore(c_AndroidMediaPlayerOnCompletionListener__uset_androidMediaPlayerWrapperListener(this.contents, l_androidMediaPlayerWrapperListener.contents))
     0.0
   } catch {
   | JReturn(jrv) => jrv
   }
 }
-and c_AndroidMediaPlayerWrapperListener__new_1 = (jp_p_androidMediaPlayerWrapperListener) => {
+and c_AndroidMediaPlayerOnCompletionListener__new_2 = (jp_p_jouter, jp_p_androidMediaPlayerWrapperListener) => {
+  let p_jouter = ref(jp_p_jouter)
   let p_androidMediaPlayerWrapperListener = ref(jp_p_androidMediaPlayerWrapperListener)
   let this = ref(0.0)
   try {
-    ignore(c_AndroidMediaPlayerWrapperListener__clinit())
-    this := jnew(jcid_AndroidMediaPlayerWrapperListener, jsize_AndroidMediaPlayerWrapperListener)
-    ignore(c_AndroidMediaPlayerWrapperListener__init_1(this.contents, p_androidMediaPlayerWrapperListener.contents))
+    ignore(c_AndroidMediaPlayerOnCompletionListener__clinit())
+    this := jnew(jcid_AndroidMediaPlayerOnCompletionListener, jsize_AndroidMediaPlayerOnCompletionListener)
+    ignore(c_AndroidMediaPlayerOnCompletionListener__init_2(this.contents, p_jouter.contents, p_androidMediaPlayerWrapperListener.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -657,7 +669,7 @@ and c_AndroidMediaPlayerWrapperListener__new_1 = (jp_p_androidMediaPlayerWrapper
   | JReturn(jrv) => jrv
   }
 }
-and c_AndroidMediaPlayerWrapperListener__m_onCompletion_1__pO = (jp_this, jp_p_mp) => {
+and c_AndroidMediaPlayerOnCompletionListener__m_onCompletion_1__pO__xMediaPlayer = (jp_this, jp_p_mp) => {
   let this = ref(jp_this)
   let p_mp = ref(jp_p_mp)
   let l_mp = ref(0.0)
@@ -673,11 +685,11 @@ and c_AndroidMediaPlayerWrapperListener__m_onCompletion_1__pO = (jp_this, jp_p_m
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_putF_3__hSOS(l_logUtil.contents, jgetf_START(l_commonStrings.contents), this.contents, c_AndroidMediaPlayerWrapperListener__uget_ON_COMPLETE(this.contents)))
+    ignore(jm_putF_3__hSOS(l_logUtil.contents, jgetf_START(l_commonStrings.contents), this.contents, c_AndroidMediaPlayerOnCompletionListener__uget_ON_COMPLETE(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_update_1__hS(jgetf_androidMediaPlayerWrapper(c_AndroidMediaPlayerWrapperListener__uget_androidMediaPlayerWrapperListener(this.contents)), c_PlayerListener__sget_END_OF_MEDIA()))
+    ignore(jm_update_1__hS(jgetf_androidMediaPlayerWrapper(c_AndroidMediaPlayerOnCompletionListener__uget_androidMediaPlayerWrapperListener(this.contents)), c_PlayerListener__sget_END_OF_MEDIA()))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

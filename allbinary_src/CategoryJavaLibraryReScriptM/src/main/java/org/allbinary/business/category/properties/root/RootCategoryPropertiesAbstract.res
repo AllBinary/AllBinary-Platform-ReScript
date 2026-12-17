@@ -92,7 +92,7 @@ and c_RootCategoryPropertiesAbstract__m_setValue_1__pS = (jp_this, jp_p_value) =
   | JReturn(jrv) => jrv
   }
 }
-and c_RootCategoryPropertiesAbstract__m_setRootFilePath_1__pO = (jp_this, jp_p_value) => {
+and c_RootCategoryPropertiesAbstract__m_setRootFilePath_1__pO__xAbPath = (jp_this, jp_p_value) => {
   let this = ref(jp_this)
   let p_value = ref(jp_p_value)
   let l_value = ref(0.0)
@@ -158,7 +158,7 @@ and c_RootCategoryPropertiesAbstract__m_isRoot_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_RootCategoryPropertiesAbstract__m_getWebAppPath_1__pO = (jp_this, jp_p_categoryHierarchyInterface) => {
+and c_RootCategoryPropertiesAbstract__m_getWebAppPath_1__pO__xCategoryHierarchyInterface = (jp_this, jp_p_categoryHierarchyInterface) => {
   let this = ref(jp_this)
   let p_categoryHierarchyInterface = ref(jp_p_categoryHierarchyInterface)
   let l_categoryHierarchyInterface = ref(0.0)
@@ -173,7 +173,7 @@ and c_RootCategoryPropertiesAbstract__m_getWebAppPath_1__pO = (jp_this, jp_p_cat
   | JReturn(jrv) => jrv
   }
 }
-and c_RootCategoryPropertiesAbstract__m_getPath_1__pO = (jp_this, jp_p_categoryHierarchyInterface) => {
+and c_RootCategoryPropertiesAbstract__m_getPath_1__pO__xCategoryHierarchyInterface = (jp_this, jp_p_categoryHierarchyInterface) => {
   let this = ref(jp_this)
   let p_categoryHierarchyInterface = ref(jp_p_categoryHierarchyInterface)
   let l_categoryHierarchyInterface = ref(0.0)
@@ -226,7 +226,7 @@ and c_RootCategoryPropertiesAbstract__m_toValidationInfoDoc_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_RootCategoryPropertiesAbstract__m_toValidationInfoNode_1__pO = (jp_this, jp_p_document) => {
+and c_RootCategoryPropertiesAbstract__m_toValidationInfoNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)

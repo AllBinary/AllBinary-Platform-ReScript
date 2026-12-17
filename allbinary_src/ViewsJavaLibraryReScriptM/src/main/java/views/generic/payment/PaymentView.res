@@ -69,7 +69,7 @@ and c_PaymentView__new_1 = (jp_p_transformInfoInterface) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_PaymentView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_PaymentView__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -77,7 +77,7 @@ and c_PaymentView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
   let l_paymentVector = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N71807 = ref(0.0)
+  let jfirst_N72935 = ref(0.0)
   let l_payment = ref(0.0)
   let l_e = ref(0.0)
   try {
@@ -85,7 +85,7 @@ and c_PaymentView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
     l_paymentNode := jm_createElement_1__hU(l_document.contents, c_PaymentData__sget_PAYMENT())
     try {
       while !((jexc.contents != 0.0)) {
-          ignore(jm_appendChild_1__hO(l_document.contents, l_paymentNode.contents))
+          ignore(jm_appendChild_1__hO__xNode(l_document.contents, l_paymentNode.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -98,25 +98,25 @@ and c_PaymentView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
             throw(JBreak)
           }
           l_index := 0.0
-          jfirst_N71807 := 1.0
-          if !((jfirst_N71807.contents != 0.0)) {
+          jfirst_N72935 := 1.0
+          if !((jfirst_N72935.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N71807 := 0.0
+          jfirst_N72935 := 0.0
           try {
             while !(!((l_index.contents < l_size.contents))) {
                 l_payment := jm_get_1__hI(l_paymentVector.contents, l_index.contents)
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                ignore(jm_appendChild_1__hU(l_paymentNode.contents, jm_toXmlNode_1__hO(l_payment.contents, l_document.contents)))
+                ignore(jm_appendChild_1__hU(l_paymentNode.contents, jm_toXmlNode_1__hO__xDocument(l_payment.contents, l_document.contents)))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-              if !((jfirst_N71807.contents != 0.0)) {
+              if !((jfirst_N72935.contents != 0.0)) {
                 l_index := ji((l_index.contents +. 1.0))
               }
-              jfirst_N71807 := 0.0
+              jfirst_N72935 := 0.0
             }
           } catch {
           | JBreak => ()
@@ -156,7 +156,7 @@ and c_PaymentView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
 and c_PaymentView__m_addDomNodeInterfaces_0 = (jp_this) => {
   let this = ref(jp_this)
   try {
-    ignore(jm_addDomNodeInterface_1__hO(this.contents, this.contents))
+    ignore(jm_addDomNodeInterface_1__hO__xDomNodeInterface(this.contents, this.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

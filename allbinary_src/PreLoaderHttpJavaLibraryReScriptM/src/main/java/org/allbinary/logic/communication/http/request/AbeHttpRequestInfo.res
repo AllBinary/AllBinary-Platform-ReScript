@@ -62,27 +62,27 @@ and c_AbeHttpRequestInfo__init_1 = (jp_this, jp_p_hashMap) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_AbeHttpRequestInfo__uset_httpUserAgent(this.contents, jm_getNonNull_1__hO(l_stringUtil.contents, jm_get_1__hS(l_hashMap.contents, jgetf_HTTP_USER_AGENT(c_AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this.contents))))))
+    ignore(c_AbeHttpRequestInfo__uset_httpUserAgent(this.contents, jm_getNonNull_1__hO__xString(l_stringUtil.contents, jm_get_1__hS(l_hashMap.contents, jgetf_HTTP_USER_AGENT(c_AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this.contents))))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_AbeHttpRequestInfo__uset_remoteAddress(this.contents, jm_getNonNull_1__hO(l_stringUtil.contents, jm_get_1__hS(l_hashMap.contents, jgetf_REMOTE_ADDRESS(c_AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this.contents))))))
+    ignore(c_AbeHttpRequestInfo__uset_remoteAddress(this.contents, jm_getNonNull_1__hO__xString(l_stringUtil.contents, jm_get_1__hS(l_hashMap.contents, jgetf_REMOTE_ADDRESS(c_AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this.contents))))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_AbeHttpRequestInfo__uset_remoteHost(this.contents, jm_getNonNull_1__hO(l_stringUtil.contents, jm_get_1__hS(l_hashMap.contents, jgetf_REMOTE_HOST(c_AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this.contents))))))
+    ignore(c_AbeHttpRequestInfo__uset_remoteHost(this.contents, jm_getNonNull_1__hO__xString(l_stringUtil.contents, jm_get_1__hS(l_hashMap.contents, jgetf_REMOTE_HOST(c_AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this.contents))))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_AbeHttpRequestInfo__uset_remoteHostByAddr(this.contents, jm_getNonNull_1__hO(l_stringUtil.contents, jm_get_1__hS(l_hashMap.contents, jgetf_REMOTE_HOST_BY_ADDRESS(c_AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this.contents))))))
+    ignore(c_AbeHttpRequestInfo__uset_remoteHostByAddr(this.contents, jm_getNonNull_1__hO__xString(l_stringUtil.contents, jm_get_1__hS(l_hashMap.contents, jgetf_REMOTE_HOST_BY_ADDRESS(c_AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this.contents))))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_AbeHttpRequestInfo__uset_remotePort(this.contents, jm_getNonNull_1__hO(l_stringUtil.contents, jm_get_1__hS(l_hashMap.contents, jgetf_REMOTE_PORT(c_AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this.contents))))))
+    ignore(c_AbeHttpRequestInfo__uset_remotePort(this.contents, jm_getNonNull_1__hO__xString(l_stringUtil.contents, jm_get_1__hS(l_hashMap.contents, jgetf_REMOTE_PORT(c_AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this.contents))))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_AbeHttpRequestInfo__uset_requestedFilePath(this.contents, jm_getNonNull_1__hO(l_stringUtil.contents, jm_get_1__hS(l_hashMap.contents, jgetf_REQUEST_FILE_PATH(c_AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this.contents))))))
+    ignore(c_AbeHttpRequestInfo__uset_requestedFilePath(this.contents, jm_getNonNull_1__hO__xString(l_stringUtil.contents, jm_get_1__hS(l_hashMap.contents, jgetf_REQUEST_FILE_PATH(c_AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this.contents))))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

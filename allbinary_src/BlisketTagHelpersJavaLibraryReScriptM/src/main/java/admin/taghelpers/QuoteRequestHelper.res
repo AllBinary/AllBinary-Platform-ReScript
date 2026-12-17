@@ -115,7 +115,7 @@ and c_QuoteRequestHelper__m_insert_0 = (jp_this) => {
     l_values := jm_toVector_0(c_QuoteRequestHelper__uget_quoteRequest(this.contents))
     try {
       while !((jexc.contents != 0.0)) {
-          ignore(jm_insert_1__hO(jm_getQuoteRequestEntityInstance_0(c_QuoteRequestEntityFactory__s_getInstance_0()), l_values.contents))
+          ignore(jm_insert_1__hO__xBasicArrayList(jm_getQuoteRequestEntityInstance_0(c_QuoteRequestEntityFactory__s_getInstance_0()), l_values.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -164,7 +164,7 @@ and c_QuoteRequestHelper__m_update_0 = (jp_this) => {
     l_values := jm_toHashMap_0(c_QuoteRequestHelper__uget_quoteRequest(this.contents))
     try {
       while !((jexc.contents != 0.0)) {
-          ignore(jm_update_2__hSO(jm_getQuoteRequestEntityInstance_0(c_QuoteRequestEntityFactory__s_getInstance_0()), jm_getUserName_0(c_QuoteRequestHelper__uget_quoteRequest(this.contents)), l_values.contents))
+          ignore(jm_update_2__hSO__xString_HashMap(jm_getQuoteRequestEntityInstance_0(c_QuoteRequestEntityFactory__s_getInstance_0()), jm_getUserName_0(c_QuoteRequestHelper__uget_quoteRequest(this.contents)), l_values.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

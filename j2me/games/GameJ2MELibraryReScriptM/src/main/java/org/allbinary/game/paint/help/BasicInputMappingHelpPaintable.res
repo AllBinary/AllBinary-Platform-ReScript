@@ -78,7 +78,7 @@ and c_BasicInputMappingHelpPaintable__new_2 = (jp_p_gameInputMappingArray, jp_p_
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicInputMappingHelpPaintable__m_update_2__pOO = (jp_this, jp_p_selectedGameKey, jp_p_selectedInput) => {
+and c_BasicInputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input = (jp_this, jp_p_selectedGameKey, jp_p_selectedInput) => {
   let this = ref(jp_this)
   let p_selectedGameKey = ref(jp_p_selectedGameKey)
   let p_selectedInput = ref(jp_p_selectedInput)
@@ -130,7 +130,7 @@ and c_BasicInputMappingHelpPaintable__m_update_2__pOO = (jp_this, jp_p_selectedG
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_list := jm_getMappedInput_1__hO(jm_getInputMapping_0(l_gameKeyMapping.contents), l_gameKey.contents)
+          l_list := jm_getMappedInput_1__hO__xGameKey(jm_getInputMapping_0(l_gameKeyMapping.contents), l_gameKey.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -138,7 +138,7 @@ and c_BasicInputMappingHelpPaintable__m_update_2__pOO = (jp_this, jp_p_selectedG
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jr_aset(l_keyInfo.contents, l_index.contents, jm_toString_0(jm_append_1(jm_append_1__hS(jm_append_1__hS(l_stringMaker.contents, jm_getName_0(l_gameInputMapping.contents)), l_EQUAL.contents), jr_strOf(jm_get_1__hO(this.contents, l_list.contents))))))
+          ignore(jr_aset(l_keyInfo.contents, l_index.contents, jm_toString_0(jm_append_1(jm_append_1__hS(jm_append_1__hS(l_stringMaker.contents, jm_getName_0(l_gameInputMapping.contents)), l_EQUAL.contents), jr_strOf(jm_get_1__hO__xBasicArrayList(this.contents, l_list.contents))))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -153,7 +153,7 @@ and c_BasicInputMappingHelpPaintable__m_update_2__pOO = (jp_this, jp_p_selectedG
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_HelpPaintable__m_setInputInfoP_1__hA(this.contents, l_keyInfo.contents))
+    ignore(c_HelpPaintable__m_setInputInfoP_1__hA__xStringA(this.contents, l_keyInfo.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -162,7 +162,7 @@ and c_BasicInputMappingHelpPaintable__m_update_2__pOO = (jp_this, jp_p_selectedG
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicInputMappingHelpPaintable__m_get_1__pO = (jp_this, jp_p_keyList) => {
+and c_BasicInputMappingHelpPaintable__m_get_1__pO__xBasicArrayList = (jp_this, jp_p_keyList) => {
   let this = ref(jp_this)
   let p_keyList = ref(jp_p_keyList)
   let l_keyList = ref(0.0)

@@ -74,7 +74,7 @@ and c_ColorCacheable__m_getColor_0 = (jp_this) => {
   let this = ref(jp_this)
     c_ColorCacheable__uget_color(this.contents)
 }
-and c_ColorCacheable__m_setColor_1__pO = (jp_this, jp_p_color) => {
+and c_ColorCacheable__m_setColor_1__pO__xColor = (jp_this, jp_p_color) => {
   let this = ref(jp_this)
   let p_color = ref(jp_p_color)
   let l_color = ref(0.0)

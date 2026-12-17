@@ -95,14 +95,14 @@ and c_BasicProfileActionScriptProcessor__new_1 = (jp_p_label) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicProfileActionScriptProcessor__m_actionPerformed_1__pO = (jp_this, jp_p_actionEvent) => {
+and c_BasicProfileActionScriptProcessor__m_actionPerformed_1__pO__xActionEvent = (jp_this, jp_p_actionEvent) => {
   let this = ref(jp_this)
   let p_actionEvent = ref(jp_p_actionEvent)
   let l_actionEvent = ref(0.0)
   let l_profileActionScriptConditionInterface = ref(0.0)
   try {
     l_actionEvent := p_actionEvent.contents
-    ignore(c_ProfileActionScriptItem__m_actionPerformed_1__hO(this.contents, l_actionEvent.contents))
+    ignore(c_ProfileActionScriptItem__m_actionPerformed_1__hO__xActionEvent(this.contents, l_actionEvent.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -112,7 +112,7 @@ and c_BasicProfileActionScriptProcessor__m_actionPerformed_1__pO = (jp_this, jp_
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
-        ignore(jm_removeProcessor_1__hO(l_profileActionScriptConditionInterface.contents, this.contents))
+        ignore(jm_removeProcessor_1__hO__xProfileActionScriptProcessorInterface(l_profileActionScriptConditionInterface.contents, this.contents))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
@@ -127,7 +127,7 @@ and c_BasicProfileActionScriptProcessor__m_actionPerformed_1__pO = (jp_this, jp_
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicProfileActionScriptProcessor__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_BasicProfileActionScriptProcessor__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)

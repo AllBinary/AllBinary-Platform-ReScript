@@ -273,7 +273,7 @@ and c_ProfileActionScriptItem__m_init_0 = (jp_this) => {
   let l_jMenuItemEdit = ref(0.0)
   let l_jMenuItemDelete = ref(0.0)
   try {
-    ignore(jm_setJPopupMenu_1__hO(this.contents, c_JPopupMenu__new_0()))
+    ignore(jm_setJPopupMenu_1__hO__xJPopupMenu(this.contents, c_JPopupMenu__new_0()))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -293,11 +293,11 @@ and c_ProfileActionScriptItem__m_init_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_add_1__hO(jm_getJPopupMenu_0(this.contents), l_jMenuItemEdit.contents))
+    ignore(jm_add_1__hO__xJMenuItem(jm_getJPopupMenu_0(this.contents), l_jMenuItemEdit.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_add_1__hO(jm_getJPopupMenu_0(this.contents), l_jMenuItemDelete.contents))
+    ignore(jm_add_1__hO__xJMenuItem(jm_getJPopupMenu_0(this.contents), l_jMenuItemDelete.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -306,7 +306,7 @@ and c_ProfileActionScriptItem__m_init_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ProfileActionScriptItem__m_process_1__pO = (jp_this, jp_p_frame) => {
+and c_ProfileActionScriptItem__m_process_1__pO__xLong = (jp_this, jp_p_frame) => {
   let this = ref(jp_this)
   let p_frame = ref(jp_p_frame)
   let l_frame = ref(0.0)
@@ -337,7 +337,7 @@ and c_ProfileActionScriptItem__m_showDialog_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ProfileActionScriptItem__m_actionPerformed_1__pO = (jp_this, jp_p_actionEvent) => {
+and c_ProfileActionScriptItem__m_actionPerformed_1__pO__xActionEvent = (jp_this, jp_p_actionEvent) => {
   let this = ref(jp_this)
   let p_actionEvent = ref(jp_p_actionEvent)
   let l_actionEvent = ref(0.0)
@@ -354,7 +354,7 @@ and c_ProfileActionScriptItem__m_actionPerformed_1__pO = (jp_this, jp_p_actionEv
   | JReturn(jrv) => jrv
   }
 }
-and c_ProfileActionScriptItem__m_setJPopupMenu_1__pO = (jp_this, jp_p_jPopupMenu) => {
+and c_ProfileActionScriptItem__m_setJPopupMenu_1__pO__xJPopupMenu = (jp_this, jp_p_jPopupMenu) => {
   let this = ref(jp_this)
   let p_jPopupMenu = ref(jp_p_jPopupMenu)
   let l_jPopupMenu = ref(0.0)

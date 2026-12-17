@@ -69,13 +69,13 @@ and c_BasketReview__m_isValid_0 = (jp_this) => {
   let this = ref(jp_this)
     1.0
 }
-and c_BasketReview__m_addItem_1__pO = (jp_this, jp_p_item) => {
+and c_BasketReview__m_addItem_1__pO__xItem = (jp_this, jp_p_item) => {
   let this = ref(jp_this)
   let p_item = ref(jp_p_item)
   let l_item = ref(0.0)
   try {
     l_item := p_item.contents
-    ignore(jm_add_1__hO(c_BasketReview__uget_items(this.contents), l_item.contents))
+    ignore(jm_add_1__hO__xItem(c_BasketReview__uget_items(this.contents), l_item.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -95,7 +95,7 @@ and c_BasketReview__m_removeItem_1__pS = (jp_this, jp_p_id) => {
   let l_itemArray = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N72493 = ref(0.0)
+  let jfirst_N73337 = ref(0.0)
   let l_item = ref(0.0)
   try {
     l_id := p_id.contents
@@ -105,11 +105,11 @@ and c_BasketReview__m_removeItem_1__pS = (jp_this, jp_p_id) => {
     }
     l_size := jr_alen(l_itemArray.contents)
     l_index := 0.0
-    jfirst_N72493 := 1.0
-    if !((jfirst_N72493.contents != 0.0)) {
+    jfirst_N73337 := 1.0
+    if !((jfirst_N73337.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N72493 := 0.0
+    jfirst_N73337 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_item := jr_aget(l_itemArray.contents, l_index.contents)
@@ -117,15 +117,15 @@ and c_BasketReview__m_removeItem_1__pS = (jp_this, jp_p_id) => {
             throw(JBreak)
           }
           if (jm_compareTo_1__hS(jm_getId_0(l_item.contents), l_id.contents) == 0.0) {
-            ignore(jm_remove_1__hO(c_BasketReview__uget_items(this.contents), l_item.contents))
+            ignore(jm_remove_1__hO__xItem(c_BasketReview__uget_items(this.contents), l_item.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
           }
-        if !((jfirst_N72493.contents != 0.0)) {
+        if !((jfirst_N73337.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N72493 := 0.0
+        jfirst_N73337 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -147,7 +147,7 @@ and c_BasketReview__m_adjustItem_2__pSS = (jp_this, jp_p_id, jp_p_num) => {
   let l_itemArray = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N72864 = ref(0.0)
+  let jfirst_N73708 = ref(0.0)
   let l_item = ref(0.0)
   try {
     l_id := p_id.contents
@@ -158,11 +158,11 @@ and c_BasketReview__m_adjustItem_2__pSS = (jp_this, jp_p_id, jp_p_num) => {
     }
     l_size := jr_alen(l_itemArray.contents)
     l_index := 0.0
-    jfirst_N72864 := 1.0
-    if !((jfirst_N72864.contents != 0.0)) {
+    jfirst_N73708 := 1.0
+    if !((jfirst_N73708.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N72864 := 0.0
+    jfirst_N73708 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_item := jr_aget(l_itemArray.contents, l_index.contents)
@@ -175,10 +175,10 @@ and c_BasketReview__m_adjustItem_2__pSS = (jp_this, jp_p_id, jp_p_num) => {
               throw(JBreak)
             }
           }
-        if !((jfirst_N72864.contents != 0.0)) {
+        if !((jfirst_N73708.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N72864 := 0.0
+        jfirst_N73708 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -197,7 +197,7 @@ and c_BasketReview__m_getTotalWeight_0 = (jp_this) => {
   let l_itemArray = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N73276 = ref(0.0)
+  let jfirst_N74120 = ref(0.0)
   let l_item = ref(0.0)
   try {
     l_weightFloat := 0.0
@@ -207,11 +207,11 @@ and c_BasketReview__m_getTotalWeight_0 = (jp_this) => {
     }
     l_size := jr_alen(l_itemArray.contents)
     l_index := 0.0
-    jfirst_N73276 := 1.0
-    if !((jfirst_N73276.contents != 0.0)) {
+    jfirst_N74120 := 1.0
+    if !((jfirst_N74120.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N73276 := 0.0
+    jfirst_N74120 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_item := jr_aget(l_itemArray.contents, l_index.contents)
@@ -222,10 +222,10 @@ and c_BasketReview__m_getTotalWeight_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N73276.contents != 0.0)) {
+        if !((jfirst_N74120.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N73276 := 0.0
+        jfirst_N74120 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -248,7 +248,7 @@ and c_BasketReview__m_getIds_0 = (jp_this) => {
   let l_itemArray = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N73741 = ref(0.0)
+  let jfirst_N74585 = ref(0.0)
   let l_item = ref(0.0)
   try {
     l_idSet := c_HashSet__new_0()
@@ -261,11 +261,11 @@ and c_BasketReview__m_getIds_0 = (jp_this) => {
     }
     l_size := jr_alen(l_itemArray.contents)
     l_index := 0.0
-    jfirst_N73741 := 1.0
-    if !((jfirst_N73741.contents != 0.0)) {
+    jfirst_N74585 := 1.0
+    if !((jfirst_N74585.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N73741 := 0.0
+    jfirst_N74585 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_item := jr_aget(l_itemArray.contents, l_index.contents)
@@ -276,10 +276,10 @@ and c_BasketReview__m_getIds_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N73741.contents != 0.0)) {
+        if !((jfirst_N74585.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N73741 := 0.0
+        jfirst_N74585 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -299,7 +299,7 @@ and c_BasketReview__m_getNumberOf_1__pS = (jp_this, jp_p_id) => {
   let l_itemArray = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N74071 = ref(0.0)
+  let jfirst_N74915 = ref(0.0)
   let l_item = ref(0.0)
   try {
     l_id := p_id.contents
@@ -309,11 +309,11 @@ and c_BasketReview__m_getNumberOf_1__pS = (jp_this, jp_p_id) => {
     }
     l_size := jr_alen(l_itemArray.contents)
     l_index := 0.0
-    jfirst_N74071 := 1.0
-    if !((jfirst_N74071.contents != 0.0)) {
+    jfirst_N74915 := 1.0
+    if !((jfirst_N74915.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N74071 := 0.0
+    jfirst_N74915 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_item := jr_aget(l_itemArray.contents, l_index.contents)
@@ -323,10 +323,10 @@ and c_BasketReview__m_getNumberOf_1__pS = (jp_this, jp_p_id) => {
           if (jm_compareTo_1__hS(jm_getId_0(l_item.contents), l_id.contents) == 0.0) {
             throw(JReturn(c_Integer__new_1(jm_getNumber_0(l_item.contents))))
           }
-        if !((jfirst_N74071.contents != 0.0)) {
+        if !((jfirst_N74915.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N74071 := 0.0
+        jfirst_N74915 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -339,7 +339,7 @@ and c_BasketReview__m_getNumberOf_1__pS = (jp_this, jp_p_id) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasketReview__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_BasketReview__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -347,7 +347,7 @@ and c_BasketReview__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
   let l_itemArray = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N74533 = ref(0.0)
+  let jfirst_N75377 = ref(0.0)
   let l_item = ref(0.0)
   try {
     l_document := p_document.contents
@@ -361,25 +361,25 @@ and c_BasketReview__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
     }
     l_size := jr_alen(l_itemArray.contents)
     l_index := 0.0
-    jfirst_N74533 := 1.0
-    if !((jfirst_N74533.contents != 0.0)) {
+    jfirst_N75377 := 1.0
+    if !((jfirst_N75377.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N74533 := 0.0
+    jfirst_N75377 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_item := jr_aget(l_itemArray.contents, l_index.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_appendChild_1__hU(l_node.contents, jm_toXmlNode_1__hO(c_ItemView__new_2(l_item.contents, c_BasicArrayListD__new_0()), l_document.contents)))
+          ignore(jm_appendChild_1__hU(l_node.contents, jm_toXmlNode_1__hO__xDocument(c_ItemView__new_2(l_item.contents, c_BasicArrayListD__new_0()), l_document.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N74533.contents != 0.0)) {
+        if !((jfirst_N75377.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N74533 := 0.0
+        jfirst_N75377 := 0.0
       }
     } catch {
     | JBreak => ()

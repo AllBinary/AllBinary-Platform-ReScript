@@ -44,7 +44,7 @@ and c_KeySingletonFactory__clinit = () => {
   let l_commonStrings = ref(0.0)
   let l_STATIC_BLOCK = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N72130 = ref(0.0)
+  let jfirst_N72173 = ref(0.0)
   let l_keyAsString = ref(0.0)
   let l_e = ref(0.0)
   try {
@@ -67,11 +67,11 @@ and c_KeySingletonFactory__clinit = () => {
       try {
         while true {
             l_index := 0.0
-            jfirst_N72130 := 1.0
-            if !((jfirst_N72130.contents != 0.0)) {
+            jfirst_N72173 := 1.0
+            if !((jfirst_N72173.contents != 0.0)) {
               l_index := ji((l_index.contents +. 1.0))
             }
-            jfirst_N72130 := 0.0
+            jfirst_N72173 := 0.0
             try {
               while !(!((l_index.contents < jr_alen(c_KeySingletonFactory__uget_keyArray(0.0))))) {
                   l_keyAsString := c_AwtKeyEvent__s_getKeyText_1__hO(jr_aget(c_KeySingletonFactory__uget_keyArray(0.0), l_index.contents))
@@ -82,10 +82,10 @@ and c_KeySingletonFactory__clinit = () => {
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
-                if !((jfirst_N72130.contents != 0.0)) {
+                if !((jfirst_N72173.contents != 0.0)) {
                   l_index := ji((l_index.contents +. 1.0))
                 }
-                jfirst_N72130 := 0.0
+                jfirst_N72173 := 0.0
               }
             } catch {
             | JBreak => ()

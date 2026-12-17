@@ -64,7 +64,7 @@ and c_ConstrainedMotionRectangles__init_2 = (jp_this, jp_p_motionRectangleConstr
       throw(JReturn(0.0))
     }
     ignore(c_ConstrainedMotionRectangles__initFields(this.contents))
-    ignore(jm_setMotionRectangleConstraintsInterface_1__hO(this.contents, l_motionRectangleConstraintsInterface.contents))
+    ignore(jm_setMotionRectangleConstraintsInterface_1__hO__xMotionRectangleConstraintsInterface(this.contents, l_motionRectangleConstraintsInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -89,7 +89,7 @@ and c_ConstrainedMotionRectangles__new_2 = (jp_p_motionRectangleConstraintsInter
   | JReturn(jrv) => jrv
   }
 }
-and c_ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO = (jp_this, jp_p_motionRectangles) => {
+and c_ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO__xMotionRectangles = (jp_this, jp_p_motionRectangles) => {
   let this = ref(jp_this)
   let p_motionRectangles = ref(jp_p_motionRectangles)
   let l_motionRectangles = ref(0.0)
@@ -99,7 +99,7 @@ and c_ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO = (jp
   let l_vector2 = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N69578 = ref(0.0)
+  let jfirst_N69605 = ref(0.0)
   let l_motionRectangle = ref(0.0)
   let l_rectangle = ref(0.0)
   let l_isTooSmall = ref(0.0)
@@ -133,11 +133,11 @@ and c_ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO = (jp
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N69578 := 1.0
-    if !((jfirst_N69578.contents != 0.0)) {
+    jfirst_N69605 := 1.0
+    if !((jfirst_N69605.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N69578 := 0.0
+    jfirst_N69605 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
         try {
@@ -149,21 +149,21 @@ and c_ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO = (jp
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_isTooSmall := jm_isTooSmall_1__hO(jm_getMotionRectangleConstraintsInterface_0(this.contents), l_rectangle.contents)
+          l_isTooSmall := jm_isTooSmall_1__hO__xRectangle(jm_getMotionRectangleConstraintsInterface_0(this.contents), l_rectangle.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
           if (l_isTooSmall.contents != 0.0) {
             throw(JContinue)
           }
-          l_isAreaTooSmall := jm_isAreaTooSmall_1__hO(jm_getMotionRectangleConstraintsInterface_0(this.contents), l_rectangle.contents)
+          l_isAreaTooSmall := jm_isAreaTooSmall_1__hO__xRectangle(jm_getMotionRectangleConstraintsInterface_0(this.contents), l_rectangle.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
           if (l_isAreaTooSmall.contents != 0.0) {
             throw(JContinue)
           }
-          l_isTooBig := jm_isTooBig_1__hO(jm_getMotionRectangleConstraintsInterface_0(this.contents), l_rectangle.contents)
+          l_isTooBig := jm_isTooBig_1__hO__xRectangle(jm_getMotionRectangleConstraintsInterface_0(this.contents), l_rectangle.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -178,7 +178,7 @@ and c_ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO = (jp
             throw(JContinue)
           }
           if ((((jnot(l_isTooSmall.contents) != 0.0) && (jnot(l_isAreaTooSmall.contents) != 0.0)) && (jnot(l_isTooBig.contents) != 0.0)) && (l_isValid.contents != 0.0)) {
-            ignore(jm_add_1__hO(l_vector.contents, l_motionRectangle.contents))
+            ignore(jm_add_1__hO__xMotionRectangle(l_vector.contents, l_motionRectangle.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -186,10 +186,10 @@ and c_ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO = (jp
         } catch {
         | JContinue => ()
         }
-        if !((jfirst_N69578.contents != 0.0)) {
+        if !((jfirst_N69605.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N69578 := 0.0
+        jfirst_N69605 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -197,7 +197,7 @@ and c_ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO = (jp
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setVector_1__hO(this.contents, l_vector.contents))
+    ignore(jm_setVector_1__hO__xBasicArrayList(this.contents, l_vector.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -210,7 +210,7 @@ and c_ConstrainedMotionRectangles__m_getMotionRectangleConstraintsInterface_0 = 
   let this = ref(jp_this)
     c_ConstrainedMotionRectangles__uget_motionRectangleConstraintsInterface(this.contents)
 }
-and c_ConstrainedMotionRectangles__m_setMotionRectangleConstraintsInterface_1__pO = (jp_this, jp_p_motionRectangleConstraintsInterface) => {
+and c_ConstrainedMotionRectangles__m_setMotionRectangleConstraintsInterface_1__pO__xMotionRectangleConstraintsInterface = (jp_this, jp_p_motionRectangleConstraintsInterface) => {
   let this = ref(jp_this)
   let p_motionRectangleConstraintsInterface = ref(jp_p_motionRectangleConstraintsInterface)
   let l_motionRectangleConstraintsInterface = ref(0.0)

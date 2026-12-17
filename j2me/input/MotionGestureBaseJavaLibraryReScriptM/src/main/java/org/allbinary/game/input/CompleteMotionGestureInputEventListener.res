@@ -41,14 +41,14 @@ and c_CompleteMotionGestureInputEventListener__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CompleteMotionGestureInputEventListener__m_onEvent_1__pO = (jp_this, jp_p_eventObject) => {
+and c_CompleteMotionGestureInputEventListener__m_onEvent_1__pO__xAllBinaryEventObject = (jp_this, jp_p_eventObject) => {
   let this = ref(jp_this)
   let p_eventObject = ref(jp_p_eventObject)
   let l_eventObject = ref(0.0)
     l_eventObject := p_eventObject.contents
     0.0
 }
-and c_CompleteMotionGestureInputEventListener__m_onCompleteMotionGestureInputEvent_1__pO = (jp_this, jp_p_completeMotionGestureInputEvent) => {
+and c_CompleteMotionGestureInputEventListener__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent = (jp_this, jp_p_completeMotionGestureInputEvent) => {
   let this = ref(jp_this)
   let p_completeMotionGestureInputEvent = ref(jp_p_completeMotionGestureInputEvent)
   let l_completeMotionGestureInputEvent = ref(0.0)

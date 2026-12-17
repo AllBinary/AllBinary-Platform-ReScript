@@ -85,7 +85,7 @@ and c_NoHighScoresFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_NoHighScoresFactory__m_fetchHighScores_2__pOO = (jp_this, jp_p_gameInfo, jp_p_highScoresResultsListener) => {
+and c_NoHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener = (jp_this, jp_p_gameInfo, jp_p_highScoresResultsListener) => {
   let this = ref(jp_this)
   let p_gameInfo = ref(jp_p_gameInfo)
   let p_highScoresResultsListener = ref(jp_p_highScoresResultsListener)

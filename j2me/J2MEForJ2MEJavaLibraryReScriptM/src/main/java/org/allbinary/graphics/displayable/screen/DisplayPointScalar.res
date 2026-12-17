@@ -85,7 +85,7 @@ and c_DisplayPointScalar__m_processY_1__pI = (jp_this, jp_p_value) => {
     l_value := p_value.contents
     l_value.contents
 }
-and c_DisplayPointScalar__m_process_1__pO = (jp_this, jp_p_point) => {
+and c_DisplayPointScalar__m_process_1__pO__xGPoint = (jp_this, jp_p_point) => {
   let this = ref(jp_this)
   let p_point = ref(jp_p_point)
   let l_point = ref(0.0)

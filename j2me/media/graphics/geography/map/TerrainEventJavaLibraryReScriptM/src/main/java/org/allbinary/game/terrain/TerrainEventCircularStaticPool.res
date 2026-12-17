@@ -83,7 +83,7 @@ and c_TerrainEventCircularStaticPool__s_getInstance_0 = () => {
 and c_TerrainEventCircularStaticPool__m_init_0 = (jp_this) => {
   let this = ref(jp_this)
   try {
-    ignore(jm_initAllBinaryEventCircularPool_1__hO(c_TerrainEventCircularStaticPool__uget_EVENT_POOL(this.contents), c_TerrainEventFactory__new_0()))
+    ignore(jm_initAllBinaryEventCircularPool_1__hO__xTerrainEventFactory(c_TerrainEventCircularStaticPool__uget_EVENT_POOL(this.contents), c_TerrainEventFactory__new_0()))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -92,7 +92,7 @@ and c_TerrainEventCircularStaticPool__m_init_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_TerrainEventCircularStaticPool__m_getNext_1__pO = (jp_this, jp_p_basicTerrainInfo) => {
+and c_TerrainEventCircularStaticPool__m_getNext_1__pO__xBasicTerrainInfo = (jp_this, jp_p_basicTerrainInfo) => {
   let this = ref(jp_this)
   let p_basicTerrainInfo = ref(jp_p_basicTerrainInfo)
   let l_basicTerrainInfo = ref(0.0)
@@ -103,7 +103,7 @@ and c_TerrainEventCircularStaticPool__m_getNext_1__pO = (jp_this, jp_p_basicTerr
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setBasicTerrainInfoForCircularStaticPool_1__hO(l_trackingEvent.contents, l_basicTerrainInfo.contents))
+    ignore(jm_setBasicTerrainInfoForCircularStaticPool_1__hO__xBasicTerrainInfo(l_trackingEvent.contents, l_basicTerrainInfo.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

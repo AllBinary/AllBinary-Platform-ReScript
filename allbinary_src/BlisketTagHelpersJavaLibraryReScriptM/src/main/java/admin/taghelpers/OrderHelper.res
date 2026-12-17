@@ -59,7 +59,7 @@ and c_OrderHelper__init_2 = (jp_this, jp_p_propertiesHashMap, jp_p_pageContext) 
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_storeName := jm_get_1__hU(l_propertiesHashMap.contents, jgetf_NAME(c_StoreFrontData__s_getInstance_0()))
+    l_storeName := jm_get_1__hS(l_propertiesHashMap.contents, jgetf_NAME(c_StoreFrontData__s_getInstance_0()))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -140,7 +140,7 @@ and c_OrderHelper__m_setPaymentGateway_0 = (jp_this) => {
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            l_paymentGatewayInterface := jm_getPaymentGatewayInterface_2__hSO(l_paymentGatewayEntityInterface.contents, jm_getStoreName_0(c_OrderHelper__uget_weblisketSession(this.contents)), l_paymentType.contents)
+            l_paymentGatewayInterface := jm_getPaymentGatewayInterface_2__hSO__xString_BasicPaymentType(l_paymentGatewayEntityInterface.contents, jm_getStoreName_0(c_OrderHelper__uget_weblisketSession(this.contents)), l_paymentType.contents)
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -270,7 +270,7 @@ and c_OrderHelper__m_process_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_result := jm_process_2__hSO(c_OrderProcessorUtil__s_getInstance_0(), jm_getUserName_0(c_OrderHelper__uget_weblisketSession(this.contents)), l_order.contents)
+          l_result := jm_process_2__hSO__xString_Order(c_OrderProcessorUtil__s_getInstance_0(), jm_getUserName_0(c_OrderHelper__uget_weblisketSession(this.contents)), l_order.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

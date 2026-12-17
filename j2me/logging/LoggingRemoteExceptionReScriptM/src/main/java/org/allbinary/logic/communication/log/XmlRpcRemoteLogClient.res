@@ -69,7 +69,7 @@ and c_XmlRpcRemoteLogClient__new_1 = (jp_p_clientInfo) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_XmlRpcRemoteLogClient__m_get_1__pO = (jp_this, jp_p_anyType) => {
+and c_XmlRpcRemoteLogClient__m_get_1__pO__xAny = (jp_this, jp_p_anyType) => {
   let this = ref(jp_this)
   let p_anyType = ref(jp_p_anyType)
   let l_anyType = ref(0.0)
@@ -101,7 +101,7 @@ and c_XmlRpcRemoteLogClient__m_get_1__pO = (jp_this, jp_p_anyType) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_setClient_1__hO(this.contents, l_xmlRpcClient.contents))
+          ignore(jm_setClient_1__hO__xXmlRpcClient(this.contents, l_xmlRpcClient.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -110,7 +110,7 @@ and c_XmlRpcRemoteLogClient__m_get_1__pO = (jp_this, jp_p_anyType) => {
             throw(JBreak)
           }
           l_hashtable := l_anyType.contents
-          ignore(jm_add_1__hO(l_param.contents, l_hashtable.contents))
+          ignore(jm_add_1__hO__xABHashtable(l_param.contents, l_hashtable.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -137,7 +137,7 @@ and c_XmlRpcRemoteLogClient__m_get_1__pO = (jp_this, jp_p_anyType) => {
         throw(JReturn(0.0))
       }
       if (jnot(jm_startsWith_1__hU(jm_getMessage_0(l_e.contents), c_XmlRpcRemoteLogClient__uget_HOST_NOT_RESOLVED(this.contents))) != 0.0) {
-        throw(JReturn(jm_tryAnother_1__hO(this.contents, l_anyType.contents)))
+        throw(JReturn(jm_tryAnother_1__hO__xAny(this.contents, l_anyType.contents)))
       } else {
         ignore(jthrow(c_Exception__new_1(c_XmlRpcRemoteLogClient__uget_HOST_NOT_RESOLVED_MSG(this.contents))))
         if (jexc.contents != 0.0) {
@@ -147,11 +147,11 @@ and c_XmlRpcRemoteLogClient__m_get_1__pO = (jp_this, jp_p_anyType) => {
     } else if ((jexc.contents != 0.0) && ((jr_catch(jcid_XmlRpcException)) != 0.0)) {
       l_e := jexc.contents
       jexc := 0.0
-      throw(JReturn(jm_tryAnother_1__hO(this.contents, l_anyType.contents)))
+      throw(JReturn(jm_tryAnother_1__hO__xAny(this.contents, l_anyType.contents)))
     } else if ((jexc.contents != 0.0) && ((jr_catch(jcid_Exception)) != 0.0)) {
       l_e := jexc.contents
       jexc := 0.0
-      throw(JReturn(jm_tryAnother_1__hO(this.contents, l_anyType.contents)))
+      throw(JReturn(jm_tryAnother_1__hO__xAny(this.contents, l_anyType.contents)))
     }
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))

@@ -81,7 +81,7 @@ and c_TransformsGeneratorUtil__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_3__pOOS = (jp_this, jp_p_abeClientInformation, jp_p_transformInfoInterface, jp_p_group) => {
+and c_TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_3__pOOS__xAbeClientInformationInterface_TransformInfoInterface_String = (jp_this, jp_p_abeClientInformation, jp_p_transformInfoInterface, jp_p_group) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let p_transformInfoInterface = ref(jp_p_transformInfoInterface)
@@ -105,7 +105,7 @@ and c_TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_3__pOOS = (j
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_result := jm_generateComponentsFromObjectConfig_4__hOOOS(this.contents, l_abeClientInformation.contents, l_transformInfoObjectConfigInterface.contents, l_transformInfoInterface.contents, l_group.contents)
+    l_result := jm_generateComponentsFromObjectConfig_4__hOOOS__xAbeClientInformationInterface_TransformInfoObjectConfigInterface_TransformInfoInterface_String(this.contents, l_abeClientInformation.contents, l_transformInfoObjectConfigInterface.contents, l_transformInfoInterface.contents, l_group.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -120,7 +120,7 @@ and c_TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_3__pOOS = (j
   | JReturn(jrv) => jrv
   }
 }
-and c_TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_4__pOOOS = (jp_this, jp_p_abeClientInformation, jp_p_transformInfoObjectConfigInterface, jp_p_transformInfoInterface, jp_p_group) => {
+and c_TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_4__pOOOS__xAbeClientInformationInterface_TransformInfoObjectConfigInterface_TransformInfoInterface_String = (jp_this, jp_p_abeClientInformation, jp_p_transformInfoObjectConfigInterface, jp_p_transformInfoInterface, jp_p_group) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let p_transformInfoObjectConfigInterface = ref(jp_p_transformInfoObjectConfigInterface)
@@ -134,7 +134,7 @@ and c_TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_4__pOOOS = (
   let l_stringBuffer = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N70642 = ref(0.0)
+  let jfirst_N70744 = ref(0.0)
   let l_transformInfoObjectConfigComponent = ref(0.0)
   try {
     l_abeClientInformation := p_abeClientInformation.contents
@@ -188,25 +188,25 @@ and c_TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_4__pOOOS = (
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N70642 := 1.0
-    if !((jfirst_N70642.contents != 0.0)) {
+    jfirst_N70744 := 1.0
+    if !((jfirst_N70744.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N70642 := 0.0
+    jfirst_N70744 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_transformInfoObjectConfigComponent := jm_get_1__hI(l_transformInfoObjectConfigComponentVector.contents, l_index.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_generate_3__hOOO(c_TransformGeneratorUtil__s_getInstance_0(), l_abeClientInformation.contents, l_transformInfoObjectConfigComponent.contents, l_transformInfoInterface.contents))
+          ignore(jm_generate_3__hOOO__xAbeClientInformationInterface_TransformInfoDomNode_TransformInfoInterface(c_TransformGeneratorUtil__s_getInstance_0(), l_abeClientInformation.contents, l_transformInfoObjectConfigComponent.contents, l_transformInfoInterface.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N70642.contents != 0.0)) {
+        if !((jfirst_N70744.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N70642 := 0.0
+        jfirst_N70744 := 0.0
       }
     } catch {
     | JBreak => ()

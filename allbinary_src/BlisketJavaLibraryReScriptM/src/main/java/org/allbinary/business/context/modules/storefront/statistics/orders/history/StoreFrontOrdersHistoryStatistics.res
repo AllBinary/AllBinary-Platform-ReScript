@@ -68,7 +68,7 @@ and c_StoreFrontOrdersHistoryStatistics__init_1 = (jp_this, jp_p_storeFrontInter
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_orderHistoryInterfaceVector := jm_getStoreOrders_1__hO(l_orderHistoryEntityInterface.contents, l_storeFrontInterface.contents)
+    l_orderHistoryInterfaceVector := jm_getStoreOrders_1__hO__xStoreFrontInterface(l_orderHistoryEntityInterface.contents, l_storeFrontInterface.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

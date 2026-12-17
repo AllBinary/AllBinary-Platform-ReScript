@@ -73,7 +73,7 @@ and c_CommonGameInitialization__new_2 = (jp_p_resourceInitializationArray, jp_p_
   | JReturn(jrv) => jrv
   }
 }
-and c_CommonGameInitialization__m_init_3__pOOI = (jp_this, jp_p_abeClientInformation, jp_p_commandListener, jp_p_level) => {
+and c_CommonGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_CommandListener_int = (jp_this, jp_p_abeClientInformation, jp_p_commandListener, jp_p_level) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let p_commandListener = ref(jp_p_commandListener)
@@ -87,7 +87,7 @@ and c_CommonGameInitialization__m_init_3__pOOI = (jp_this, jp_p_abeClientInforma
     l_abeClientInformation := p_abeClientInformation.contents
     l_commandListener := p_commandListener.contents
     l_level := p_level.contents
-    ignore(c_BaseGameInitialization__m_init_3__hOOI(this.contents, l_abeClientInformation.contents, l_commandListener.contents, l_level.contents))
+    ignore(c_BaseGameInitialization__m_init_3__hOOI__xAbeClientInformationInterface_CommandListener_int(this.contents, l_abeClientInformation.contents, l_commandListener.contents, l_level.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

@@ -99,7 +99,7 @@ and c_BasicHighScoresFactory__new_2 = (jp_p_abeClientInformation, jp_p_softwareI
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicHighScoresFactory__m_fetchHighScores_2__pOO = (jp_this, jp_p_gameInfo, jp_p_highScoresResultsListener) => {
+and c_BasicHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener = (jp_this, jp_p_gameInfo, jp_p_highScoresResultsListener) => {
   let this = ref(jp_this)
   let p_gameInfo = ref(jp_p_gameInfo)
   let p_highScoresResultsListener = ref(jp_p_highScoresResultsListener)
@@ -112,7 +112,7 @@ and c_BasicHighScoresFactory__m_fetchHighScores_2__pOO = (jp_this, jp_p_gameInfo
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_fetchHighScoresPreload_3__hOOZ(this.contents, l_gameInfo.contents, l_highScoresResultsListener.contents, 1.0))
+    ignore(jm_fetchHighScoresPreload_3__hOOZ__xGameInfo_HighScoresResultsListener_boolean(this.contents, l_gameInfo.contents, l_highScoresResultsListener.contents, 1.0))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -121,7 +121,7 @@ and c_BasicHighScoresFactory__m_fetchHighScores_2__pOO = (jp_this, jp_p_gameInfo
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ = (jp_this, jp_p_gameInfo, jp_p_highScoresResultsListener, jp_p_preload) => {
+and c_BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ__xGameInfo_HighScoresResultsListener_boolean = (jp_this, jp_p_gameInfo, jp_p_highScoresResultsListener, jp_p_preload) => {
   let this = ref(jp_this)
   let p_gameInfo = ref(jp_p_gameInfo)
   let p_highScoresResultsListener = ref(jp_p_highScoresResultsListener)
@@ -133,7 +133,7 @@ and c_BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ = (jp_this, jp_p_
     l_gameInfo := p_gameInfo.contents
     l_highScoresResultsListener := p_highScoresResultsListener.contents
     l_preload := p_preload.contents
-    ignore(jm_runTask_1__hO(c_SecondaryThreadPool__s_getInstance_0(), c_BasicHighScoresFactory_1__new_4(this.contents, l_gameInfo.contents, l_preload.contents, l_highScoresResultsListener.contents)))
+    ignore(jm_runTask_1__hO__xARunnable(c_SecondaryThreadPool__s_getInstance_0(), c_BasicHighScoresFactory_1__new_4(this.contents, l_gameInfo.contents, l_preload.contents, l_highScoresResultsListener.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -207,7 +207,7 @@ and c_BasicHighScoresFactory_1__m_run_0 = (jp_this) => {
     ignore(jm_putF_3__hSOS(l_logUtil.contents, jgetf_START(c_BasicHighScoresFactory_1__uget_commonStrings(this.contents)), this.contents, c_BasicHighScoresFactory_1__uget_FETCH(this.contents)))
     try {
       while !((jexc.contents != 0.0)) {
-          ignore(jr_aset(c_BasicHighScoresFactory_1__uget_highScoresArray(this.contents), 0.0, c_RecordStoreHighScores__s_getInstance_6__hOOSSSO(c_BasicHighScoresFactory_1__uget_abeClientInformation(this.contents), c_BasicHighScoresFactory_1__uget_c_gameInfo(this.contents), c_BasicHighScoresFactory_1__uget_TOP(this.contents), c_BasicHighScoresFactory_1__uget_PERSONAL_HIGH_SCORES(this.contents), c_BasicHighScoresFactory_1__uget_SCORES(this.contents), c_ScoreComparator__new_1(1.0))))
+          ignore(jr_aset(c_BasicHighScoresFactory_1__uget_highScoresArray(this.contents), 0.0, c_RecordStoreHighScores__s_getInstance_6__hOOSSSO__xAbeClientInformationInterface_GameInfo_String_String_String_ScoreComparator(c_BasicHighScoresFactory_1__uget_abeClientInformation(this.contents), c_BasicHighScoresFactory_1__uget_c_gameInfo(this.contents), c_BasicHighScoresFactory_1__uget_TOP(this.contents), c_BasicHighScoresFactory_1__uget_PERSONAL_HIGH_SCORES(this.contents), c_BasicHighScoresFactory_1__uget_SCORES(this.contents), c_ScoreComparator__new_1(1.0))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -243,7 +243,7 @@ and c_BasicHighScoresFactory_1__m_run_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_setHighScoresArray_1__hA(c_BasicHighScoresFactory_1__uget_c_highScoresResultsListener(this.contents), c_BasicHighScoresFactory_1__uget_highScoresArray(this.contents)))
+          ignore(jm_setHighScoresArray_1__hA__xHighScoresA(c_BasicHighScoresFactory_1__uget_c_highScoresResultsListener(this.contents), c_BasicHighScoresFactory_1__uget_highScoresArray(this.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

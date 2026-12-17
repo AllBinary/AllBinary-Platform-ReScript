@@ -123,7 +123,7 @@ and c_TransformInfoHttpStore__init_3 = (jp_this, jp_p_databaseHashMap, jp_p_prop
         throw(JReturn(0.0))
       }
     }
-    ignore(jm_setStoreName_1__hO(this.contents, jm_get_1__hS(l_databaseHashMap.contents, jgetf_NAME(c_StoreFrontData__s_getInstance_0()))))
+    ignore(jm_setStoreName_1__hO__xString(this.contents, jm_get_1__hS(l_databaseHashMap.contents, jgetf_NAME(c_StoreFrontData__s_getInstance_0()))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

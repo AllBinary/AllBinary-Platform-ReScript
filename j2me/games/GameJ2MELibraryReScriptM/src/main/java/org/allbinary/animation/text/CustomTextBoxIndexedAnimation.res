@@ -78,13 +78,13 @@ and c_CustomTextBoxIndexedAnimation__new_1 = (jp_p_customTextBox) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CustomTextBoxIndexedAnimation__m_setBasicColorP_1__pO = (jp_this, jp_p_basicColor) => {
+and c_CustomTextBoxIndexedAnimation__m_setBasicColorP_1__pO__xBasicColor = (jp_this, jp_p_basicColor) => {
   let this = ref(jp_this)
   let p_basicColor = ref(jp_p_basicColor)
   let l_basicColor = ref(0.0)
   try {
     l_basicColor := p_basicColor.contents
-    ignore(jm_setForegroundBasicColorP_1__hO(jm_getTextFieldItem_0(c_CustomTextBoxIndexedAnimation__uget_customTextBox(this.contents)), l_basicColor.contents))
+    ignore(jm_setForegroundBasicColorP_1__hO__xBasicColor(jm_getTextFieldItem_0(c_CustomTextBoxIndexedAnimation__uget_customTextBox(this.contents)), l_basicColor.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -93,13 +93,13 @@ and c_CustomTextBoxIndexedAnimation__m_setBasicColorP_1__pO = (jp_this, jp_p_bas
   | JReturn(jrv) => jrv
   }
 }
-and c_CustomTextBoxIndexedAnimation__m_setBackgroundBasicColorP_1__pO = (jp_this, jp_p_basicColor) => {
+and c_CustomTextBoxIndexedAnimation__m_setBackgroundBasicColorP_1__pO__xBasicColor = (jp_this, jp_p_basicColor) => {
   let this = ref(jp_this)
   let p_basicColor = ref(jp_p_basicColor)
   let l_basicColor = ref(0.0)
   try {
     l_basicColor := p_basicColor.contents
-    ignore(jm_setBackgroundBasicColorP_1__hO(jm_getTextFieldItem_0(c_CustomTextBoxIndexedAnimation__uget_customTextBox(this.contents)), l_basicColor.contents))
+    ignore(jm_setBackgroundBasicColorP_1__hO__xBasicColor(jm_getTextFieldItem_0(c_CustomTextBoxIndexedAnimation__uget_customTextBox(this.contents)), l_basicColor.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -108,7 +108,7 @@ and c_CustomTextBoxIndexedAnimation__m_setBackgroundBasicColorP_1__pO = (jp_this
   | JReturn(jrv) => jrv
   }
 }
-and c_CustomTextBoxIndexedAnimation__m_setTextWithOnMeasure_2__pSO = (jp_this, jp_p_text, jp_p_textChangeListener) => {
+and c_CustomTextBoxIndexedAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener = (jp_this, jp_p_text, jp_p_textChangeListener) => {
   let this = ref(jp_this)
   let p_text = ref(jp_p_text)
   let p_textChangeListener = ref(jp_p_textChangeListener)
@@ -127,7 +127,7 @@ and c_CustomTextBoxIndexedAnimation__m_setTextWithOnMeasure_2__pSO = (jp_this, j
   | JReturn(jrv) => jrv
   }
 }
-and c_CustomTextBoxIndexedAnimation__m_updateMeasurement_1__pO = (jp_this, jp_p_graphics) => {
+and c_CustomTextBoxIndexedAnimation__m_updateMeasurement_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -199,7 +199,7 @@ and c_CustomTextBoxIndexedAnimation__m_getFontHeight_0 = (jp_this) => {
   let this = ref(jp_this)
     jm_getFontHeight_0(jm_getTextFieldItem_0(c_CustomTextBoxIndexedAnimation__uget_customTextBox(this.contents)))
 }
-and c_CustomTextBoxIndexedAnimation__m_paintXY_3__pOII = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
+and c_CustomTextBoxIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_x = ref(jp_p_x)
@@ -211,7 +211,7 @@ and c_CustomTextBoxIndexedAnimation__m_paintXY_3__pOII = (jp_this, jp_p_graphics
     l_graphics := p_graphics.contents
     l_x := p_x.contents
     l_y := p_y.contents
-    ignore(jm_paintXY_3__hOII(c_CustomTextBoxIndexedAnimation__uget_customTextBox(this.contents), l_graphics.contents, l_x.contents, l_y.contents))
+    ignore(jm_paintXY_3__hOII__xGraphics_int_int(c_CustomTextBoxIndexedAnimation__uget_customTextBox(this.contents), l_graphics.contents, l_x.contents, l_y.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -220,7 +220,7 @@ and c_CustomTextBoxIndexedAnimation__m_paintXY_3__pOII = (jp_this, jp_p_graphics
   | JReturn(jrv) => jrv
   }
 }
-and c_CustomTextBoxIndexedAnimation__m_paintThreedXYZ_4__pOIII = (jp_this, jp_p_graphics, jp_p_x, jp_p_y, jp_p_z) => {
+and c_CustomTextBoxIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int = (jp_this, jp_p_graphics, jp_p_x, jp_p_y, jp_p_z) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_x = ref(jp_p_x)

@@ -63,7 +63,7 @@ and c_TestRemoteLogUtil__init_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_put_4__hSSSO(l_logUtil.contents, jgetf_EXCEPTION(l_commonStrings.contents), jr_str(jr_lit("jls_e70d5571fe3ff326")), jr_str(jr_lit("jls_db28223d30cbbafd")), c_Exception__new_1(jr_str(jr_lit("jls_518bc52d600d4c0d")))))
+    ignore(jm_put_4__hSSSO__xString_String_String_Exception(l_logUtil.contents, jgetf_EXCEPTION(l_commonStrings.contents), jr_str(jr_lit("jls_e70d5571fe3ff326")), jr_str(jr_lit("jls_db28223d30cbbafd")), c_Exception__new_1(jr_str(jr_lit("jls_518bc52d600d4c0d")))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

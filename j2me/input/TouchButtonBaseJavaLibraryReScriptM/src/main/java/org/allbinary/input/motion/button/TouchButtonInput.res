@@ -94,7 +94,7 @@ and c_TouchButtonInput__new_2 = (jp_p_id, jp_p_name) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_TouchButtonInput__m_update_1__pO = (jp_this, jp_p_inputToGameKeyMapping) => {
+and c_TouchButtonInput__m_update_1__pO__xInputToGameKeyMapping = (jp_this, jp_p_inputToGameKeyMapping) => {
   let this = ref(jp_this)
   let p_inputToGameKeyMapping = ref(jp_p_inputToGameKeyMapping)
   let l_inputToGameKeyMapping = ref(0.0)

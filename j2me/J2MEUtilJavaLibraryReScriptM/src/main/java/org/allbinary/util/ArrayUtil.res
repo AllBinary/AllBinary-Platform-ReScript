@@ -66,7 +66,7 @@ and c_ArrayUtil__s_getInstance_0 = () => {
     ignore(c_ArrayUtil__clinit())
     c_ArrayUtil__sget_instance()
 }
-and c_ArrayUtil__m_copyOf_2__pAI = (jp_this, jp_p_original, jp_p_newLength) => {
+and c_ArrayUtil__m_copyOf_2__pAI__xAnyA_int = (jp_this, jp_p_original, jp_p_newLength) => {
   let this = ref(jp_this)
   let p_original = ref(jp_p_original)
   let p_newLength = ref(jp_p_newLength)
@@ -76,7 +76,7 @@ and c_ArrayUtil__m_copyOf_2__pAI = (jp_this, jp_p_original, jp_p_newLength) => {
     l_newLength := p_newLength.contents
     jm_copyOfType_3__hAIU(this.contents, l_original.contents, l_newLength.contents, jr_classNameOf(l_original.contents))
 }
-and c_ArrayUtil__m_copyOfType_3__pAIO = (jp_this, jp_p_original, jp_p_newLength, jp_p_newType) => {
+and c_ArrayUtil__m_copyOfType_3__pAIO__xAnyA_int_Class = (jp_this, jp_p_original, jp_p_newLength, jp_p_newType) => {
   let this = ref(jp_this)
   let p_original = ref(jp_p_original)
   let p_newLength = ref(jp_p_newLength)
@@ -102,7 +102,7 @@ and c_ArrayUtil__m_copyOfType_3__pAIO = (jp_this, jp_p_original, jp_p_newLength,
   | JReturn(jrv) => jrv
   }
 }
-and c_ArrayUtil__m_copyOfbyte_2__pAI = (jp_this, jp_p_original, jp_p_newLength) => {
+and c_ArrayUtil__m_copyOfbyte_2__pAI__xbyteA_int = (jp_this, jp_p_original, jp_p_newLength) => {
   let this = ref(jp_this)
   let p_original = ref(jp_p_original)
   let p_newLength = ref(jp_p_newLength)
@@ -125,7 +125,7 @@ and c_ArrayUtil__m_copyOfbyte_2__pAI = (jp_this, jp_p_original, jp_p_newLength) 
   | JReturn(jrv) => jrv
   }
 }
-and c_ArrayUtil__m_copyOfshort_2__pAI = (jp_this, jp_p_original, jp_p_newLength) => {
+and c_ArrayUtil__m_copyOfshort_2__pAI__xshortA_int = (jp_this, jp_p_original, jp_p_newLength) => {
   let this = ref(jp_this)
   let p_original = ref(jp_p_original)
   let p_newLength = ref(jp_p_newLength)
@@ -148,7 +148,7 @@ and c_ArrayUtil__m_copyOfshort_2__pAI = (jp_this, jp_p_original, jp_p_newLength)
   | JReturn(jrv) => jrv
   }
 }
-and c_ArrayUtil__m_copyOfint_2__pAI = (jp_this, jp_p_original, jp_p_newLength) => {
+and c_ArrayUtil__m_copyOfint_2__pAI__xintA_int = (jp_this, jp_p_original, jp_p_newLength) => {
   let this = ref(jp_this)
   let p_original = ref(jp_p_original)
   let p_newLength = ref(jp_p_newLength)
@@ -171,7 +171,7 @@ and c_ArrayUtil__m_copyOfint_2__pAI = (jp_this, jp_p_original, jp_p_newLength) =
   | JReturn(jrv) => jrv
   }
 }
-and c_ArrayUtil__m_copyOflong_2__pAI = (jp_this, jp_p_original, jp_p_newLength) => {
+and c_ArrayUtil__m_copyOflong_2__pAI__xlongA_int = (jp_this, jp_p_original, jp_p_newLength) => {
   let this = ref(jp_this)
   let p_original = ref(jp_p_original)
   let p_newLength = ref(jp_p_newLength)
@@ -194,7 +194,7 @@ and c_ArrayUtil__m_copyOflong_2__pAI = (jp_this, jp_p_original, jp_p_newLength) 
   | JReturn(jrv) => jrv
   }
 }
-and c_ArrayUtil__m_copyOfchar_2__pAI = (jp_this, jp_p_original, jp_p_newLength) => {
+and c_ArrayUtil__m_copyOfchar_2__pAI__xcharA_int = (jp_this, jp_p_original, jp_p_newLength) => {
   let this = ref(jp_this)
   let p_original = ref(jp_p_original)
   let p_newLength = ref(jp_p_newLength)
@@ -217,7 +217,7 @@ and c_ArrayUtil__m_copyOfchar_2__pAI = (jp_this, jp_p_original, jp_p_newLength) 
   | JReturn(jrv) => jrv
   }
 }
-and c_ArrayUtil__m_copyOffloat_2__pAI = (jp_this, jp_p_original, jp_p_newLength) => {
+and c_ArrayUtil__m_copyOffloat_2__pAI__xfloatA_int = (jp_this, jp_p_original, jp_p_newLength) => {
   let this = ref(jp_this)
   let p_original = ref(jp_p_original)
   let p_newLength = ref(jp_p_newLength)
@@ -240,7 +240,7 @@ and c_ArrayUtil__m_copyOffloat_2__pAI = (jp_this, jp_p_original, jp_p_newLength)
   | JReturn(jrv) => jrv
   }
 }
-and c_ArrayUtil__m_copyOfdouble_2__pAI = (jp_this, jp_p_original, jp_p_newLength) => {
+and c_ArrayUtil__m_copyOfdouble_2__pAI__xdoubleA_int = (jp_this, jp_p_original, jp_p_newLength) => {
   let this = ref(jp_this)
   let p_original = ref(jp_p_original)
   let p_newLength = ref(jp_p_newLength)
@@ -263,7 +263,7 @@ and c_ArrayUtil__m_copyOfdouble_2__pAI = (jp_this, jp_p_original, jp_p_newLength
   | JReturn(jrv) => jrv
   }
 }
-and c_ArrayUtil__m_copyOfboolean_2__pAI = (jp_this, jp_p_original, jp_p_newLength) => {
+and c_ArrayUtil__m_copyOfboolean_2__pAI__xbooleanA_int = (jp_this, jp_p_original, jp_p_newLength) => {
   let this = ref(jp_this)
   let p_original = ref(jp_p_original)
   let p_newLength = ref(jp_p_newLength)
@@ -286,7 +286,7 @@ and c_ArrayUtil__m_copyOfboolean_2__pAI = (jp_this, jp_p_original, jp_p_newLengt
   | JReturn(jrv) => jrv
   }
 }
-and c_ArrayUtil__m_reverse_1__pA = (jp_this, jp_p_intArray) => {
+and c_ArrayUtil__m_reverse_1__pA__xintA = (jp_this, jp_p_intArray) => {
   let this = ref(jp_this)
   let p_intArray = ref(jp_p_intArray)
   let l_intArray = ref(0.0)
@@ -336,7 +336,7 @@ and c_ArrayUtil__m_reverse_1__pA = (jp_this, jp_p_intArray) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ArrayUtil__m_flip_3__pAII = (jp_this, jp_p_intArray, jp_p_width, jp_p_height) => {
+and c_ArrayUtil__m_flip_3__pAII__xintA_int_int = (jp_this, jp_p_intArray, jp_p_width, jp_p_height) => {
   let this = ref(jp_this)
   let p_intArray = ref(jp_p_intArray)
   let p_width = ref(jp_p_width)
@@ -417,7 +417,7 @@ and c_ArrayUtil__m_flip_3__pAII = (jp_this, jp_p_intArray, jp_p_width, jp_p_heig
   | JReturn(jrv) => jrv
   }
 }
-and c_ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA = (jp_this, jp_p_twoDimensionalIntArray) => {
+and c_ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA__xintAA = (jp_this, jp_p_twoDimensionalIntArray) => {
   let this = ref(jp_this)
   let p_twoDimensionalIntArray = ref(jp_p_twoDimensionalIntArray)
   let l_twoDimensionalIntArray = ref(0.0)
@@ -507,7 +507,7 @@ and c_ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA = (jp_this, jp_p_twoDime
   | JReturn(jrv) => jrv
   }
 }
-and c_ArrayUtil__m_toStringFromObjectArray_1__pA = (jp_this, jp_p_objectArray) => {
+and c_ArrayUtil__m_toStringFromObjectArray_1__pA__xAnyA = (jp_this, jp_p_objectArray) => {
   let this = ref(jp_this)
   let p_objectArray = ref(jp_p_objectArray)
   let l_objectArray = ref(0.0)
@@ -557,7 +557,7 @@ and c_ArrayUtil__m_toStringFromObjectArray_1__pA = (jp_this, jp_p_objectArray) =
   | JReturn(jrv) => jrv
   }
 }
-and c_ArrayUtil__m_toStringFromByteArray_1__pA = (jp_this, jp_p_byteArray) => {
+and c_ArrayUtil__m_toStringFromByteArray_1__pA__xbyteA = (jp_this, jp_p_byteArray) => {
   let this = ref(jp_this)
   let p_byteArray = ref(jp_p_byteArray)
   let l_byteArray = ref(0.0)

@@ -64,12 +64,12 @@ and c_AccelerometerSensorUpdateProcessor__m_process_0 = (jp_this) => {
       throw(JReturn(0.0))
     }
     if (jm_isFeature_1__hU(c_Features__s_getInstance_0(), jgetf_ORIENTATION_SENSORS(l_sensorFeatureFactory.contents)) != 0.0) {
-      ignore(jm_setCompleteMotionGestureInputEventListener_1__hO(c_AccelerometerSensorFactory__s_getInstance_0(), c_SingleKeyPressGameKeyFromMotionGestureEventListener__new_0()))
+      ignore(jm_setCompleteMotionGestureInputEventListener_1__hO__xSingleKeyPressGameKeyFromMotionGestureEventListener(c_AccelerometerSensorFactory__s_getInstance_0(), c_SingleKeyPressGameKeyFromMotionGestureEventListener__new_0()))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
     } else if (jm_isFeature_1__hU(c_Features__s_getInstance_0(), jgetf_SIMULATED_ORIENTATION_SENSORS(l_sensorFeatureFactory.contents)) != 0.0) {
-      ignore(jm_setCompleteMotionGestureInputEventListener_1__hO(c_AccelerometerSensorFactory__s_getInstance_0(), c_SingleKeyPressGameKeyFromMotionGestureEventListener__new_0()))
+      ignore(jm_setCompleteMotionGestureInputEventListener_1__hO__xSingleKeyPressGameKeyFromMotionGestureEventListener(c_AccelerometerSensorFactory__s_getInstance_0(), c_SingleKeyPressGameKeyFromMotionGestureEventListener__new_0()))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }

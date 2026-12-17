@@ -86,7 +86,7 @@ and c_AnalogLocationInputFactory__m_addPlayer_1__pI = (jp_this, jp_p_playerInput
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_add_1__hO(c_AnalogLocationInputFactory__uget_list(this.contents), l_analogLocationInput.contents))
+      ignore(jm_add_1__hO__xAnalogLocationInput(c_AnalogLocationInputFactory__uget_list(this.contents), l_analogLocationInput.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }

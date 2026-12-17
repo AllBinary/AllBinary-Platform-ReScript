@@ -67,7 +67,7 @@ and c_ShakeAnimationListener__m_onLargeShakeEvent_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_ShakeAnimationListener__m_onShakeEvent_1__pO = (jp_this, jp_p_shakeEvent) => {
+and c_ShakeAnimationListener__m_onShakeEvent_1__pO__xShakeEvent = (jp_this, jp_p_shakeEvent) => {
   let this = ref(jp_this)
   let p_shakeEvent = ref(jp_p_shakeEvent)
   let l_shakeEvent = ref(0.0)

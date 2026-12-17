@@ -86,7 +86,7 @@ and c_AnalogControllerHelper__new_1 = (jp_p_reduceTimeFactor) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AnalogControllerHelper__m_right_2__pOI = (jp_this, jp_p_collidableDestroyableDamageableLayer, jp_p_xAnalogValue) => {
+and c_AnalogControllerHelper__m_right_2__pOI__xCollidableDestroyableDamageableLayer_int = (jp_this, jp_p_collidableDestroyableDamageableLayer, jp_p_xAnalogValue) => {
   let this = ref(jp_this)
   let p_collidableDestroyableDamageableLayer = ref(jp_p_collidableDestroyableDamageableLayer)
   let p_xAnalogValue = ref(jp_p_xAnalogValue)
@@ -107,7 +107,7 @@ and c_AnalogControllerHelper__m_right_2__pOI = (jp_this, jp_p_collidableDestroya
   | JReturn(jrv) => jrv
   }
 }
-and c_AnalogControllerHelper__m_left_2__pOI = (jp_this, jp_p_collidableDestroyableDamageableLayer, jp_p_xAnalogValue) => {
+and c_AnalogControllerHelper__m_left_2__pOI__xCollidableDestroyableDamageableLayer_int = (jp_this, jp_p_collidableDestroyableDamageableLayer, jp_p_xAnalogValue) => {
   let this = ref(jp_this)
   let p_collidableDestroyableDamageableLayer = ref(jp_p_collidableDestroyableDamageableLayer)
   let p_xAnalogValue = ref(jp_p_xAnalogValue)
@@ -128,7 +128,7 @@ and c_AnalogControllerHelper__m_left_2__pOI = (jp_this, jp_p_collidableDestroyab
   | JReturn(jrv) => jrv
   }
 }
-and c_AnalogControllerHelper__m_up_2__pOI = (jp_this, jp_p_collidableDestroyableDamageableLayer, jp_p_xAnalogValue) => {
+and c_AnalogControllerHelper__m_up_2__pOI__xCollidableDestroyableDamageableLayer_int = (jp_this, jp_p_collidableDestroyableDamageableLayer, jp_p_xAnalogValue) => {
   let this = ref(jp_this)
   let p_collidableDestroyableDamageableLayer = ref(jp_p_collidableDestroyableDamageableLayer)
   let p_xAnalogValue = ref(jp_p_xAnalogValue)
@@ -149,7 +149,7 @@ and c_AnalogControllerHelper__m_up_2__pOI = (jp_this, jp_p_collidableDestroyable
   | JReturn(jrv) => jrv
   }
 }
-and c_AnalogControllerHelper__m_down_2__pOI = (jp_this, jp_p_collidableDestroyableDamageableLayer, jp_p_xAnalogValue) => {
+and c_AnalogControllerHelper__m_down_2__pOI__xCollidableDestroyableDamageableLayer_int = (jp_this, jp_p_collidableDestroyableDamageableLayer, jp_p_xAnalogValue) => {
   let this = ref(jp_this)
   let p_collidableDestroyableDamageableLayer = ref(jp_p_collidableDestroyableDamageableLayer)
   let p_xAnalogValue = ref(jp_p_xAnalogValue)

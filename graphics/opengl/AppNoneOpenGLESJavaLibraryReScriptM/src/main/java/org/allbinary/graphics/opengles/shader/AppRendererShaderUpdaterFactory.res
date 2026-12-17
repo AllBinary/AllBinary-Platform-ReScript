@@ -92,7 +92,7 @@ and c_AppRendererShaderUpdaterFactory__m_getTestShaders_0 = (jp_this) => {
   let this = ref(jp_this)
     c_AppRendererShaderUpdaterFactory__uget_shaderOpenGLProcessorArray(this.contents)
 }
-and c_AppRendererShaderUpdaterFactory__m_setShaderComposite_1__pO = (jp_this, jp_p_object3d) => {
+and c_AppRendererShaderUpdaterFactory__m_setShaderComposite_1__pO__xAny = (jp_this, jp_p_object3d) => {
   let this = ref(jp_this)
   let p_object3d = ref(jp_p_object3d)
   let l_object3d = ref(0.0)

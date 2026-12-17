@@ -102,17 +102,17 @@ and c_BasicEmailQueue__s_getInstance_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicEmailQueue__m_offer_1__pO = (jp_this, jp_p_emailInterface) => {
+and c_BasicEmailQueue__m_offer_1__pO__xEmailInterface = (jp_this, jp_p_emailInterface) => {
   let this = ref(jp_this)
   let p_emailInterface = ref(jp_p_emailInterface)
   let l_emailInterface = ref(0.0)
   try {
     l_emailInterface := p_emailInterface.contents
-    ignore(jm_offer_1__hO(this.contents, l_emailInterface.contents))
+    ignore(jm_offer_1__hO__xAny(this.contents, l_emailInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_post_1__hO(this.contents, l_emailInterface.contents))
+    ignore(jm_post_1__hO__xEmailInterface(this.contents, l_emailInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -121,13 +121,13 @@ and c_BasicEmailQueue__m_offer_1__pO = (jp_this, jp_p_emailInterface) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicEmailQueue__m_remove_1__pO = (jp_this, jp_p_emailInterface) => {
+and c_BasicEmailQueue__m_remove_1__pO__xEmailInterface = (jp_this, jp_p_emailInterface) => {
   let this = ref(jp_this)
   let p_emailInterface = ref(jp_p_emailInterface)
   let l_emailInterface = ref(0.0)
   try {
     l_emailInterface := p_emailInterface.contents
-    ignore(jm_remove_1__hO(this.contents, l_emailInterface.contents))
+    ignore(jm_remove_1__hO__xAny(this.contents, l_emailInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -140,14 +140,14 @@ and c_BasicEmailQueue__m_remove_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_BasicEmailQueue__m_post_1__pO = (jp_this, jp_p_emailInterface) => {
+and c_BasicEmailQueue__m_post_1__pO__xEmailInterface = (jp_this, jp_p_emailInterface) => {
   let this = ref(jp_this)
   let p_emailInterface = ref(jp_p_emailInterface)
   let l_emailInterface = ref(0.0)
   try {
     l_emailInterface := p_emailInterface.contents
-    if (jm_send_1__hO(this.contents, l_emailInterface.contents) != 0.0) {
-      ignore(jm_remove_1__hO(this.contents, l_emailInterface.contents))
+    if (jm_send_1__hO__xEmailInterface(this.contents, l_emailInterface.contents) != 0.0) {
+      ignore(jm_remove_1__hO__xEmailInterface(this.contents, l_emailInterface.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -165,7 +165,7 @@ and c_BasicEmailQueue__m_processAllUnsent_0 = (jp_this) => {
   let this = ref(jp_this)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N69105 = ref(0.0)
+  let jfirst_N69207 = ref(0.0)
   let l_emailInterface = ref(0.0)
   try {
     l_size := jm_size_0(c_BasicEmailQueue__uget_queueVector(this.contents))
@@ -173,19 +173,19 @@ and c_BasicEmailQueue__m_processAllUnsent_0 = (jp_this) => {
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N69105 := 1.0
-    if !((jfirst_N69105.contents != 0.0)) {
+    jfirst_N69207 := 1.0
+    if !((jfirst_N69207.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N69105 := 0.0
+    jfirst_N69207 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_emailInterface := jm_get_1__hI(c_BasicEmailQueue__uget_queueVector(this.contents), l_index.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          if (jm_send_1__hO(this.contents, l_emailInterface.contents) != 0.0) {
-            ignore(jm_remove_1__hO(this.contents, l_emailInterface.contents))
+          if (jm_send_1__hO__xEmailInterface(this.contents, l_emailInterface.contents) != 0.0) {
+            ignore(jm_remove_1__hO__xEmailInterface(this.contents, l_emailInterface.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -194,10 +194,10 @@ and c_BasicEmailQueue__m_processAllUnsent_0 = (jp_this) => {
               throw(JBreak)
             }
           }
-        if !((jfirst_N69105.contents != 0.0)) {
+        if !((jfirst_N69207.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N69105 := 0.0
+        jfirst_N69207 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -210,7 +210,7 @@ and c_BasicEmailQueue__m_processAllUnsent_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicEmailQueue__m_send_1__pO = (jp_this, jp_p_emailInterface) => {
+and c_BasicEmailQueue__m_send_1__pO__xEmailInterface = (jp_this, jp_p_emailInterface) => {
   let this = ref(jp_this)
   let p_emailInterface = ref(jp_p_emailInterface)
   let l_emailInterface = ref(0.0)

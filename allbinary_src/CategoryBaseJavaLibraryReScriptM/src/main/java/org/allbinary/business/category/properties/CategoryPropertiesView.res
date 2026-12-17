@@ -62,7 +62,7 @@ and c_CategoryPropertiesView__new_1 = (jp_p_categoryPropertiesInterface) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CategoryPropertiesView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_CategoryPropertiesView__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)

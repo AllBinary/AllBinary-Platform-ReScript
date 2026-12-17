@@ -14,14 +14,14 @@
 // 
 // Generated Code Do Not Modify
 // jpackage org.allbinary.media.audio
-// jclass NullJ2SEControl extends Control
+// jclass NullJ2SEControl extends SoundControl
 let c_NullJ2SEControl__sinit = ref(0.0)
 and c_NullJ2SEControl__clinit = () => {
     if (c_NullJ2SEControl__sinit.contents != 0.0) {
       0.0
     } else {
       c_NullJ2SEControl__sinit := 1.0
-      ignore(c_Control__clinit())
+      ignore(c_SoundControl__clinit())
       0.0
     }
 }
@@ -35,7 +35,7 @@ and c_NullJ2SEControl__init_1 = (jp_this, jp_p_type) => {
   let l_type = ref(0.0)
   try {
     l_type := p_type.contents
-    ignore(c_Control__init_1(this.contents, l_type.contents))
+    ignore(c_SoundControl__init_1(this.contents, l_type.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

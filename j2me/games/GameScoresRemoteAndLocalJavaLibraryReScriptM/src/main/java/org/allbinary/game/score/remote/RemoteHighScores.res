@@ -89,7 +89,7 @@ and c_RemoteHighScores__init_7 = (jp_this, jp_p_abeClientInformation, jp_p_softw
     ignore(c_RemoteHighScores__initFields(this.contents))
     ignore(c_RemoteHighScores__uset_abeClientInformation(this.contents, l_abeClientInformation.contents))
     ignore(c_RemoteHighScores__uset_softwareInformation(this.contents, l_softwareInformation.contents))
-    ignore(jm_setAscending_1__hO(this.contents, l_ascending.contents))
+    ignore(jm_setAscending_1__hO__xBoolean(this.contents, l_ascending.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -145,7 +145,7 @@ and c_RemoteHighScores__s_getInstance_6__pOOOSSO = (jp_p_abeClientInformation, j
     l_heading := p_heading.contents
     l_columnTwoHeading := p_columnTwoHeading.contents
     l_isAscending := p_isAscending.contents
-    c_RemoteHighScores__s_getInstancePreload_7__hOOOSSOZ(l_abeClientInformation.contents, l_softwareInformation.contents, l_gameInfo.contents, l_heading.contents, l_columnTwoHeading.contents, l_isAscending.contents, 1.0)
+    c_RemoteHighScores__s_getInstancePreload_7__hOOOSSOZ__xAbeClientInformationInterface_SoftwareInformation_GameInfo_String_String_Boolean_boolean(l_abeClientInformation.contents, l_softwareInformation.contents, l_gameInfo.contents, l_heading.contents, l_columnTwoHeading.contents, l_isAscending.contents, 1.0)
 }
 and c_RemoteHighScores__s_getInstancePreload_7__pOOOSSOZ = (jp_p_abeClientInformation, jp_p_softwareInformation, jp_p_gameInfo, jp_p_heading, jp_p_columnTwoHeading, jp_p_isAscending, jp_p_preload) => {
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
@@ -179,7 +179,7 @@ and c_RemoteHighScores__s_getInstancePreload_7__pOOOSSOZ = (jp_p_abeClientInform
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_highScores := jm_get_1__hO(c_RemoteHighScores__sget_hashTable(), l_gameInfo.contents)
+    l_highScores := jm_get_1__hO__xGameInfo(c_RemoteHighScores__sget_hashTable(), l_gameInfo.contents)
     try {
       while !((jexc.contents != 0.0)) {
           if (l_highScores.contents == 0.0) {
@@ -187,14 +187,14 @@ and c_RemoteHighScores__s_getInstancePreload_7__pOOOSSOZ = (jp_p_abeClientInform
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_put_2__hOO(c_RemoteHighScores__sget_hashTable(), l_gameInfo.contents, l_highScores.contents))
+            ignore(jm_put_2__hOO__xGameInfo_HighScores(c_RemoteHighScores__sget_hashTable(), l_gameInfo.contents, l_highScores.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
           }
           throw(JReturn(l_highScores.contents))
           throw(JBreak)
-        l_highScores := jm_get_1__hO(c_RemoteHighScores__sget_hashTable(), l_gameInfo.contents)
+        l_highScores := jm_get_1__hO__xGameInfo(c_RemoteHighScores__sget_hashTable(), l_gameInfo.contents)
       }
     } catch {
     | JBreak => ()
@@ -221,7 +221,7 @@ and c_RemoteHighScores__s_getInstancePreload_7__pOOOSSOZ = (jp_p_abeClientInform
   | JReturn(jrv) => jrv
   }
 }
-and c_RemoteHighScores__m_addHighScore_1__pO = (jp_this, jp_p_newHighScore) => {
+and c_RemoteHighScores__m_addHighScore_1__pO__xHighScore = (jp_this, jp_p_newHighScore) => {
   let this = ref(jp_this)
   let p_newHighScore = ref(jp_p_newHighScore)
   let l_newHighScore = ref(0.0)
@@ -236,14 +236,14 @@ and c_RemoteHighScores__m_addHighScore_1__pO = (jp_this, jp_p_newHighScore) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_RemoteHighScores__m_update_1__pO = (jp_this, jp_p_hashtable) => {
+and c_RemoteHighScores__m_update_1__pO__xABHashtable = (jp_this, jp_p_hashtable) => {
   let this = ref(jp_this)
   let p_hashtable = ref(jp_p_hashtable)
   let l_hashtable = ref(0.0)
   let l_vector = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N72817 = ref(0.0)
+  let jfirst_N72860 = ref(0.0)
   let l_highScoreVector = ref(0.0)
   let l_displayName = ref(0.0)
   let l_score = ref(0.0)
@@ -259,7 +259,7 @@ and c_RemoteHighScores__m_update_1__pO = (jp_this, jp_p_hashtable) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_vector := jm_get_1__hO(l_hashtable.contents, jgetf_HIGH_SCORES(c_RemoteHighScoresData__s_getInstance_0()))
+    l_vector := jm_get_1__hO__xAny(l_hashtable.contents, jgetf_HIGH_SCORES(c_RemoteHighScoresData__s_getInstance_0()))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -269,11 +269,11 @@ and c_RemoteHighScores__m_update_1__pO = (jp_this, jp_p_hashtable) => {
         throw(JReturn(0.0))
       }
       l_index := 0.0
-      jfirst_N72817 := 1.0
-      if !((jfirst_N72817.contents != 0.0)) {
+      jfirst_N72860 := 1.0
+      if !((jfirst_N72860.contents != 0.0)) {
         l_index := ji((l_index.contents +. 1.0))
       }
-      jfirst_N72817 := 0.0
+      jfirst_N72860 := 0.0
       try {
         while !(!((l_index.contents < l_size.contents))) {
             l_highScoreVector := jm_get_1__hI(l_vector.contents, l_index.contents)
@@ -296,14 +296,14 @@ and c_RemoteHighScores__m_update_1__pO = (jp_this, jp_p_hashtable) => {
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_add_1__hO(jm_getList_0(this.contents), l_highScore.contents))
+            ignore(jm_add_1__hO__xHighScore(jm_getList_0(this.contents), l_highScore.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-          if !((jfirst_N72817.contents != 0.0)) {
+          if !((jfirst_N72860.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N72817 := 0.0
+          jfirst_N72860 := 0.0
         }
       } catch {
       | JBreak => ()
@@ -326,8 +326,8 @@ and c_RemoteHighScores__m_update_1__pO = (jp_this, jp_p_hashtable) => {
       }
       l_nextElement := 0.0
       try {
-        while (jm_hasMoreElements_1__hO(c_RemoteHighScores__uget_enumerationUtil(this.contents), l_enumeration.contents) != 0.0) {
-            l_nextElement := jm_nextElement_1__hO(c_RemoteHighScores__uget_enumerationUtil(this.contents), l_enumeration.contents)
+        while (jm_hasMoreElements_1__hO__xEnumeration(c_RemoteHighScores__uget_enumerationUtil(this.contents), l_enumeration.contents) != 0.0) {
+            l_nextElement := jm_nextElement_1__hO__xEnumeration(c_RemoteHighScores__uget_enumerationUtil(this.contents), l_enumeration.contents)
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -348,7 +348,7 @@ and c_RemoteHighScores__m_update_1__pO = (jp_this, jp_p_hashtable) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_RemoteHighScores__m_setAscending_1__pO = (jp_this, jp_p_ascending) => {
+and c_RemoteHighScores__m_setAscending_1__pO__xBoolean = (jp_this, jp_p_ascending) => {
   let this = ref(jp_this)
   let p_ascending = ref(jp_p_ascending)
   let l_ascending = ref(0.0)

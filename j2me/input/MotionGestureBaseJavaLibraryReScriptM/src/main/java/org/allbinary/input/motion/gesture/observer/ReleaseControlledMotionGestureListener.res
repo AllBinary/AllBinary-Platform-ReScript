@@ -90,7 +90,7 @@ and c_ReleaseControlledMotionGestureListener__new_1 = (jp_p_signed) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ReleaseControlledMotionGestureListener__m_onEvent_1__pO = (jp_this, jp_p_eventObject) => {
+and c_ReleaseControlledMotionGestureListener__m_onEvent_1__pO__xAllBinaryEventObject = (jp_this, jp_p_eventObject) => {
   let this = ref(jp_this)
   let p_eventObject = ref(jp_p_eventObject)
   let l_eventObject = ref(0.0)
@@ -105,13 +105,13 @@ and c_ReleaseControlledMotionGestureListener__m_onEvent_1__pO = (jp_this, jp_p_e
   | JReturn(jrv) => jrv
   }
 }
-and c_ReleaseControlledMotionGestureListener__m_onUpMotionGestureEvent_1__pO = (jp_this, jp_p_ev) => {
+and c_ReleaseControlledMotionGestureListener__m_onUpMotionGestureEvent_1__pO__xMotionGestureEvent = (jp_this, jp_p_ev) => {
   let this = ref(jp_this)
   let p_ev = ref(jp_p_ev)
   let l_ev = ref(0.0)
   try {
     l_ev := p_ev.contents
-    ignore(jm_onMotionGestureEvent_1__hO(this.contents, l_ev.contents))
+    ignore(jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this.contents, l_ev.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -120,13 +120,13 @@ and c_ReleaseControlledMotionGestureListener__m_onUpMotionGestureEvent_1__pO = (
   | JReturn(jrv) => jrv
   }
 }
-and c_ReleaseControlledMotionGestureListener__m_onDownMotionGestureEvent_1__pO = (jp_this, jp_p_ev) => {
+and c_ReleaseControlledMotionGestureListener__m_onDownMotionGestureEvent_1__pO__xMotionGestureEvent = (jp_this, jp_p_ev) => {
   let this = ref(jp_this)
   let p_ev = ref(jp_p_ev)
   let l_ev = ref(0.0)
   try {
     l_ev := p_ev.contents
-    ignore(jm_onMotionGestureEvent_1__hO(this.contents, l_ev.contents))
+    ignore(jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this.contents, l_ev.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -135,13 +135,13 @@ and c_ReleaseControlledMotionGestureListener__m_onDownMotionGestureEvent_1__pO =
   | JReturn(jrv) => jrv
   }
 }
-and c_ReleaseControlledMotionGestureListener__m_onLeftMotionGestureEvent_1__pO = (jp_this, jp_p_ev) => {
+and c_ReleaseControlledMotionGestureListener__m_onLeftMotionGestureEvent_1__pO__xMotionGestureEvent = (jp_this, jp_p_ev) => {
   let this = ref(jp_this)
   let p_ev = ref(jp_p_ev)
   let l_ev = ref(0.0)
   try {
     l_ev := p_ev.contents
-    ignore(jm_onMotionGestureEvent_1__hO(this.contents, l_ev.contents))
+    ignore(jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this.contents, l_ev.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -150,13 +150,13 @@ and c_ReleaseControlledMotionGestureListener__m_onLeftMotionGestureEvent_1__pO =
   | JReturn(jrv) => jrv
   }
 }
-and c_ReleaseControlledMotionGestureListener__m_onRightMotionGestureEvent_1__pO = (jp_this, jp_p_ev) => {
+and c_ReleaseControlledMotionGestureListener__m_onRightMotionGestureEvent_1__pO__xMotionGestureEvent = (jp_this, jp_p_ev) => {
   let this = ref(jp_this)
   let p_ev = ref(jp_p_ev)
   let l_ev = ref(0.0)
   try {
     l_ev := p_ev.contents
-    ignore(jm_onMotionGestureEvent_1__hO(this.contents, l_ev.contents))
+    ignore(jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this.contents, l_ev.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -165,13 +165,13 @@ and c_ReleaseControlledMotionGestureListener__m_onRightMotionGestureEvent_1__pO 
   | JReturn(jrv) => jrv
   }
 }
-and c_ReleaseControlledMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO = (jp_this, jp_p_ev) => {
+and c_ReleaseControlledMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO__xMotionGestureEvent = (jp_this, jp_p_ev) => {
   let this = ref(jp_this)
   let p_ev = ref(jp_p_ev)
   let l_ev = ref(0.0)
   try {
     l_ev := p_ev.contents
-    ignore(jm_onMotionGestureEvent_1__hO(this.contents, l_ev.contents))
+    ignore(jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this.contents, l_ev.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -180,13 +180,13 @@ and c_ReleaseControlledMotionGestureListener__m_onDiagonalDownRightMotionGesture
   | JReturn(jrv) => jrv
   }
 }
-and c_ReleaseControlledMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO = (jp_this, jp_p_ev) => {
+and c_ReleaseControlledMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO__xMotionGestureEvent = (jp_this, jp_p_ev) => {
   let this = ref(jp_this)
   let p_ev = ref(jp_p_ev)
   let l_ev = ref(0.0)
   try {
     l_ev := p_ev.contents
-    ignore(jm_onMotionGestureEvent_1__hO(this.contents, l_ev.contents))
+    ignore(jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this.contents, l_ev.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -195,13 +195,13 @@ and c_ReleaseControlledMotionGestureListener__m_onDiagonalDownLeftMotionGestureE
   | JReturn(jrv) => jrv
   }
 }
-and c_ReleaseControlledMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO = (jp_this, jp_p_ev) => {
+and c_ReleaseControlledMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO__xMotionGestureEvent = (jp_this, jp_p_ev) => {
   let this = ref(jp_this)
   let p_ev = ref(jp_p_ev)
   let l_ev = ref(0.0)
   try {
     l_ev := p_ev.contents
-    ignore(jm_onMotionGestureEvent_1__hO(this.contents, l_ev.contents))
+    ignore(jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this.contents, l_ev.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -210,13 +210,13 @@ and c_ReleaseControlledMotionGestureListener__m_onDiagonalUpRightMotionGestureEv
   | JReturn(jrv) => jrv
   }
 }
-and c_ReleaseControlledMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO = (jp_this, jp_p_ev) => {
+and c_ReleaseControlledMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO__xMotionGestureEvent = (jp_this, jp_p_ev) => {
   let this = ref(jp_this)
   let p_ev = ref(jp_p_ev)
   let l_ev = ref(0.0)
   try {
     l_ev := p_ev.contents
-    ignore(jm_onMotionGestureEvent_1__hO(this.contents, l_ev.contents))
+    ignore(jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this.contents, l_ev.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -225,7 +225,7 @@ and c_ReleaseControlledMotionGestureListener__m_onDiagonalUpLeftMotionGestureEve
   | JReturn(jrv) => jrv
   }
 }
-and c_ReleaseControlledMotionGestureListener__m_onPressedMotionGestureEvent_1__pO = (jp_this, jp_p_ev) => {
+and c_ReleaseControlledMotionGestureListener__m_onPressedMotionGestureEvent_1__pO__xMotionGestureEvent = (jp_this, jp_p_ev) => {
   let this = ref(jp_this)
   let p_ev = ref(jp_p_ev)
   let l_ev = ref(0.0)
@@ -236,7 +236,7 @@ and c_ReleaseControlledMotionGestureListener__m_onPressedMotionGestureEvent_1__p
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_onMotionGestureEvent_1__hO(this.contents, l_ev.contents))
+    ignore(jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this.contents, l_ev.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -245,14 +245,14 @@ and c_ReleaseControlledMotionGestureListener__m_onPressedMotionGestureEvent_1__p
   | JReturn(jrv) => jrv
   }
 }
-and c_ReleaseControlledMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO = (jp_this, jp_p_motionGestureEvent) => {
+and c_ReleaseControlledMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent = (jp_this, jp_p_motionGestureEvent) => {
   let this = ref(jp_this)
   let p_motionGestureEvent = ref(jp_p_motionGestureEvent)
   let l_motionGestureEvent = ref(0.0)
     l_motionGestureEvent := p_motionGestureEvent.contents
     0.0
 }
-and c_ReleaseControlledMotionGestureListener__m_released_1__pO = (jp_this, jp_p_ev) => {
+and c_ReleaseControlledMotionGestureListener__m_released_1__pO__xMotionGestureEvent = (jp_this, jp_p_ev) => {
   let this = ref(jp_this)
   let p_ev = ref(jp_p_ev)
   let l_ev = ref(0.0)
@@ -294,7 +294,7 @@ and c_ReleaseControlledMotionGestureListener__m_released_1__pO = (jp_this, jp_p_
   | JReturn(jrv) => jrv
   }
 }
-and c_ReleaseControlledMotionGestureListener__m_onMotionGestureEvent_1__pO = (jp_this, jp_p_ev) => {
+and c_ReleaseControlledMotionGestureListener__m_onMotionGestureEvent_1__pO__xMotionGestureEvent = (jp_this, jp_p_ev) => {
   let this = ref(jp_this)
   let p_ev = ref(jp_p_ev)
   let l_ev = ref(0.0)
@@ -309,12 +309,12 @@ and c_ReleaseControlledMotionGestureListener__m_onMotionGestureEvent_1__pO = (jp
         throw(JReturn(0.0))
       }
       if (l_motionGestureInput.contents == jgetf_PRESSED(c_TouchMotionGestureFactory__s_getInstance_0())) {
-        ignore(jm_onPressedMotionGestureEvent_1__hO(this.contents, l_ev.contents))
+        ignore(jm_onPressedMotionGestureEvent_1__hO__xMotionGestureEvent(this.contents, l_ev.contents))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
       } else if (l_motionGestureInput.contents == jgetf_RELEASED(c_TouchMotionGestureFactory__s_getInstance_0())) {
-        ignore(jm_released_1__hO(this.contents, l_ev.contents))
+        ignore(jm_released_1__hO__xMotionGestureEvent(this.contents, l_ev.contents))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }

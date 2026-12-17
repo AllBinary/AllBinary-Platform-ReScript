@@ -73,7 +73,7 @@ and c_AbeLicenseClient__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AbeLicenseClient__m_get_1__pO = (jp_this, jp_p_abeClientInformation) => {
+and c_AbeLicenseClient__m_get_1__pO__xAbeClientInformationInterface = (jp_this, jp_p_abeClientInformation) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let l_abeClientInformation = ref(0.0)
@@ -116,7 +116,7 @@ and c_AbeLicenseClient__m_get_1__pO = (jp_this, jp_p_abeClientInformation) => {
           if ((jm_isEmpty_1__hS(l_stringValidationUtil.contents, jm_getLicenseId_0(l_abeClientInformation.contents)) != 0.0) && (jnot(jm_isSameId_1__hS(l_abeClientInformation.contents, l_licenseId.contents)) != 0.0)) {
             l_isNewLicenseId := 1.0
           }
-          if ((jm_size_0(l_servers.contents) >= c_AbeLicenseClient__uget_MINSERVERS(this.contents)) && (jm_isLargerOrDifferentServerList_1__hO(l_abeClientInformation.contents, l_servers.contents) != 0.0)) {
+          if ((jm_size_0(l_servers.contents) >= c_AbeLicenseClient__uget_MINSERVERS(this.contents)) && (jm_isLargerOrDifferentServerList_1__hO__xBasicArrayList(l_abeClientInformation.contents, l_servers.contents) != 0.0)) {
             l_isBetterServerList := 1.0
           }
           if ((l_isBetterServerList.contents != 0.0) || (l_isNewLicenseId.contents != 0.0)) {
@@ -128,11 +128,11 @@ and c_AbeLicenseClient__m_get_1__pO = (jp_this, jp_p_abeClientInformation) => {
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_setServerList_1__hO(l_initInfo.contents, l_servers.contents))
+            ignore(jm_setServerList_1__hO__xBasicArrayList(l_initInfo.contents, l_servers.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_write_1__hO(c_LicenseInitInfoUtil__s_getInstance_0(), l_initInfo.contents))
+            ignore(jm_write_1__hO__xLicenseInitInfo(c_LicenseInitInfoUtil__s_getInstance_0(), l_initInfo.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }

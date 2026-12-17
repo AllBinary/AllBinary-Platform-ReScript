@@ -89,14 +89,14 @@ and c_ImageCopyUtil__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageCopyUtil__m_createImageForRotation_1__pO = (jp_this, jp_p_originalImage) => {
+and c_ImageCopyUtil__m_createImageForRotation_1__pO__xImage = (jp_this, jp_p_originalImage) => {
   let this = ref(jp_this)
   let p_originalImage = ref(jp_p_originalImage)
   let l_originalImage = ref(0.0)
     l_originalImage := p_originalImage.contents
-    jm_createImage_1__hO(this.contents, l_originalImage.contents)
+    jm_createImage_1__hO__xImage(this.contents, l_originalImage.contents)
 }
-and c_ImageCopyUtil__m_createImage_1__pO = (jp_this, jp_p_originalImage) => {
+and c_ImageCopyUtil__m_createImage_1__pO__xImage = (jp_this, jp_p_originalImage) => {
   let this = ref(jp_this)
   let p_originalImage = ref(jp_p_originalImage)
   let l_originalImage = ref(0.0)
@@ -108,7 +108,7 @@ and c_ImageCopyUtil__m_createImage_1__pO = (jp_this, jp_p_originalImage) => {
       throw(JReturn(0.0))
     }
     if (jm_isMutable_0(l_image.contents) != 0.0) {
-      ignore(jm_drawImage_4__hOIII(jm_getGraphics_0(l_image.contents), l_originalImage.contents, 0.0, 0.0, c_ImageCopyUtil__uget_anchor(this.contents)))
+      ignore(jm_drawImage_4__hOIII__xImage_int_int_int(jm_getGraphics_0(l_image.contents), l_originalImage.contents, 0.0, 0.0, c_ImageCopyUtil__uget_anchor(this.contents)))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -124,7 +124,7 @@ and c_ImageCopyUtil__m_createImage_1__pO = (jp_this, jp_p_originalImage) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageCopyUtil__m_createImageScale_3__pODZ = (jp_this, jp_p_originalImage, jp_p_canvasScale, jp_p_resize) => {
+and c_ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean = (jp_this, jp_p_originalImage, jp_p_canvasScale, jp_p_resize) => {
   let this = ref(jp_this)
   let p_originalImage = ref(jp_p_originalImage)
   let p_canvasScale = ref(jp_p_canvasScale)
@@ -175,7 +175,7 @@ and c_ImageCopyUtil__m_createImageScale_3__pODZ = (jp_this, jp_p_originalImage, 
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_drawImage_4__hOIII(l_graphics.contents, l_originalImage.contents, l_halfWidthDelta.contents, l_halfHeightDelta.contents, c_ImageCopyUtil__uget_anchor(this.contents)))
+      ignore(jm_drawImage_4__hOIII__xImage_int_int_int(l_graphics.contents, l_originalImage.contents, l_halfWidthDelta.contents, l_halfHeightDelta.contents, c_ImageCopyUtil__uget_anchor(this.contents)))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }

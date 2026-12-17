@@ -72,7 +72,7 @@ and c_PathFinderGraphHackVisitor__new_4 = (jp_p_geographicMapInterface, jp_p_edg
   | JReturn(jrv) => jrv
   }
 }
-and c_PathFinderGraphHackVisitor__m_visit_3__pOOO = (jp_this, jp_p_graph, jp_p_startPathFindingNodeList, jp_p_endPathFindingNodeList) => {
+and c_PathFinderGraphHackVisitor__m_visit_3__pOOO__xAny_BasicArrayList_BasicArrayList = (jp_this, jp_p_graph, jp_p_startPathFindingNodeList, jp_p_endPathFindingNodeList) => {
   let this = ref(jp_this)
   let p_graph = ref(jp_p_graph)
   let p_startPathFindingNodeList = ref(jp_p_startPathFindingNodeList)
@@ -84,15 +84,15 @@ and c_PathFinderGraphHackVisitor__m_visit_3__pOOO = (jp_this, jp_p_graph, jp_p_s
     l_graph := p_graph.contents
     l_startPathFindingNodeList := p_startPathFindingNodeList.contents
     l_endPathFindingNodeList := p_endPathFindingNodeList.contents
-    ignore(jm_fixStart_2__hOO(this.contents, l_graph.contents, l_startPathFindingNodeList.contents))
+    ignore(jm_fixStart_2__hOO__xAny_BasicArrayList(this.contents, l_graph.contents, l_startPathFindingNodeList.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_fixEnd_2__hOO(this.contents, l_graph.contents, l_endPathFindingNodeList.contents))
+    ignore(jm_fixEnd_2__hOO__xAny_BasicArrayList(this.contents, l_graph.contents, l_endPathFindingNodeList.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_fixOverPassEdges_1__hO(this.contents, l_graph.contents))
+    ignore(jm_fixOverPassEdges_1__hO__xAny(this.contents, l_graph.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -101,7 +101,7 @@ and c_PathFinderGraphHackVisitor__m_visit_3__pOOO = (jp_this, jp_p_graph, jp_p_s
   | JReturn(jrv) => jrv
   }
 }
-and c_PathFinderGraphHackVisitor__m_fixStart_2__pOO = (jp_this, jp_p_graph, jp_p_startPathFindingNodeList) => {
+and c_PathFinderGraphHackVisitor__m_fixStart_2__pOO__xAny_BasicArrayList = (jp_this, jp_p_graph, jp_p_startPathFindingNodeList) => {
   let this = ref(jp_this)
   let p_graph = ref(jp_p_graph)
   let p_startPathFindingNodeList = ref(jp_p_startPathFindingNodeList)
@@ -111,7 +111,7 @@ and c_PathFinderGraphHackVisitor__m_fixStart_2__pOO = (jp_this, jp_p_graph, jp_p
     l_startPathFindingNodeList := p_startPathFindingNodeList.contents
     0.0
 }
-and c_PathFinderGraphHackVisitor__m_fixEnd_2__pOO = (jp_this, jp_p_graph, jp_p_endPathFindingNodeList) => {
+and c_PathFinderGraphHackVisitor__m_fixEnd_2__pOO__xAny_BasicArrayList = (jp_this, jp_p_graph, jp_p_endPathFindingNodeList) => {
   let this = ref(jp_this)
   let p_graph = ref(jp_p_graph)
   let p_endPathFindingNodeList = ref(jp_p_endPathFindingNodeList)
@@ -121,14 +121,14 @@ and c_PathFinderGraphHackVisitor__m_fixEnd_2__pOO = (jp_this, jp_p_graph, jp_p_e
     l_endPathFindingNodeList := p_endPathFindingNodeList.contents
     0.0
 }
-and c_PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO = (jp_this, jp_p_graph) => {
+and c_PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO__xAny = (jp_this, jp_p_graph) => {
   let this = ref(jp_this)
   let p_graph = ref(jp_p_graph)
   let l_graph = ref(0.0)
     l_graph := p_graph.contents
     0.0
 }
-and c_PathFinderGraphHackVisitor__m_fixPath_3__pOOO = (jp_this, jp_p_startPathFindingNodeList, jp_p_endPathFindingNodeList, jp_p_pathList) => {
+and c_PathFinderGraphHackVisitor__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList = (jp_this, jp_p_startPathFindingNodeList, jp_p_endPathFindingNodeList, jp_p_pathList) => {
   let this = ref(jp_this)
   let p_startPathFindingNodeList = ref(jp_p_startPathFindingNodeList)
   let p_endPathFindingNodeList = ref(jp_p_endPathFindingNodeList)
@@ -141,14 +141,14 @@ and c_PathFinderGraphHackVisitor__m_fixPath_3__pOOO = (jp_this, jp_p_startPathFi
     l_pathList := p_pathList.contents
     0.0
 }
-and c_PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO = (jp_this, jp_p_pathList) => {
+and c_PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO__xBasicArrayList = (jp_this, jp_p_pathList) => {
   let this = ref(jp_this)
   let p_pathList = ref(jp_p_pathList)
   let l_pathList = ref(0.0)
     l_pathList := p_pathList.contents
     0.0
 }
-and c_PathFinderGraphHackVisitor__m_isValid_1__pO = (jp_this, jp_p_graphPath) => {
+and c_PathFinderGraphHackVisitor__m_isValid_1__pO__xAny = (jp_this, jp_p_graphPath) => {
   let this = ref(jp_this)
   let p_graphPath = ref(jp_p_graphPath)
   let l_graphPath = ref(0.0)

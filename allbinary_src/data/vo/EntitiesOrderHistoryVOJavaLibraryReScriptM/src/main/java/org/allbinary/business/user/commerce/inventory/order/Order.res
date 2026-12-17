@@ -279,7 +279,7 @@ and c_Order__m_viewOrder_1__pS = (jp_this, jp_p_paymentMethod) => {
     l_paymentMethod := p_paymentMethod.contents
     jr_str(jr_lit("jls_09ed3e3be00718c9"))
 }
-and c_Order__m_emailOrder_3__pSSO = (jp_this, jp_p_userName, jp_p_paymentMethod, jp_p_storeFrontInterface) => {
+and c_Order__m_emailOrder_3__pSSO__xString_String_StoreFrontInterface = (jp_this, jp_p_userName, jp_p_paymentMethod, jp_p_storeFrontInterface) => {
   let this = ref(jp_this)
   let p_userName = ref(jp_p_userName)
   let p_paymentMethod = ref(jp_p_paymentMethod)
@@ -341,7 +341,7 @@ and c_Order__m_toHashMapOrder_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_Order__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_Order__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -351,7 +351,7 @@ and c_Order__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
   let l_size = ref(0.0)
   let l_node = ref(0.0)
   let l_i = ref(0.0)
-  let jfirst_N73811 = ref(0.0)
+  let jfirst_N75109 = ref(0.0)
   let l_name = ref(0.0)
   let l_value = ref(0.0)
   try {
@@ -374,11 +374,11 @@ and c_Order__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
       throw(JReturn(0.0))
     }
     l_i := 0.0
-    jfirst_N73811 := 1.0
-    if !((jfirst_N73811.contents != 0.0)) {
+    jfirst_N75109 := 1.0
+    if !((jfirst_N75109.contents != 0.0)) {
       l_i := ji((l_i.contents +. 1.0))
     }
-    jfirst_N73811 := 0.0
+    jfirst_N75109 := 0.0
     try {
       while !(!((l_i.contents < l_size.contents))) {
           l_name := jr_aget(l_keyArray.contents, l_i.contents)
@@ -393,14 +393,14 @@ and c_Order__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_appendChild_1__hU(l_node.contents, c_ModDomHelper__s_createNameValueNodes_3__hOSS(l_document.contents, l_name.contents, l_value.contents)))
+          ignore(jm_appendChild_1__hU(l_node.contents, c_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document.contents, l_name.contents, l_value.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N73811.contents != 0.0)) {
+        if !((jfirst_N75109.contents != 0.0)) {
           l_i := ji((l_i.contents +. 1.0))
         }
-        jfirst_N73811 := 0.0
+        jfirst_N75109 := 0.0
       }
     } catch {
     | JBreak => ()

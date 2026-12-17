@@ -117,7 +117,7 @@ and c_LogConfigTypes__s_init_0 = () => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_addAllList_1__hO(c_LogConfigTypes__sget_LOGGING(), l_logConfigTypeVector.contents))
+          ignore(jm_addAllList_1__hO__xBasicArrayList(c_LogConfigTypes__sget_LOGGING(), l_logConfigTypeVector.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -158,7 +158,7 @@ and c_LogConfigTypes__s_getInstance_1__pO = (jp_p_node) => {
   let l_size = ref(0.0)
   let l_logConfigType = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N69269 = ref(0.0)
+  let jfirst_N70397 = ref(0.0)
   try {
     ignore(c_LogConfigTypes__clinit())
     l_node := p_node.contents
@@ -166,7 +166,7 @@ and c_LogConfigTypes__s_getInstance_1__pO = (jp_p_node) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_name := c_DomNodeHelper__s_getTextNodeValue_1__hO(l_nameValueNode.contents)
+    l_name := c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_nameValueNode.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -175,7 +175,7 @@ and c_LogConfigTypes__s_getInstance_1__pO = (jp_p_node) => {
       throw(JReturn(0.0))
     }
     if (l_descriptionValueNode.contents != 0.0) {
-      l_description := c_DomNodeHelper__s_getTextNodeValue_1__hO(l_descriptionValueNode.contents)
+      l_description := c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_descriptionValueNode.contents)
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -187,11 +187,11 @@ and c_LogConfigTypes__s_getInstance_1__pO = (jp_p_node) => {
     }
     l_logConfigType := 0.0
     l_index := 0.0
-    jfirst_N69269 := 1.0
-    if !((jfirst_N69269.contents != 0.0)) {
+    jfirst_N70397 := 1.0
+    if !((jfirst_N70397.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N69269 := 0.0
+    jfirst_N70397 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_logConfigType := jm_get_1__hI(l_availableLogConfigTypes.contents, l_index.contents)
@@ -201,10 +201,10 @@ and c_LogConfigTypes__s_getInstance_1__pO = (jp_p_node) => {
           if (jm_compareTo_1__hS(jm_getName_0(l_logConfigType.contents), l_name.contents) == 0.0) {
             throw(JReturn(l_logConfigType.contents))
           }
-        if !((jfirst_N69269.contents != 0.0)) {
+        if !((jfirst_N70397.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N69269 := 0.0
+        jfirst_N70397 := 0.0
       }
     } catch {
     | JBreak => ()

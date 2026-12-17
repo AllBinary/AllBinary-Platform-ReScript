@@ -69,14 +69,14 @@ and c_WaypointInfoHudPaintable__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_WaypointInfoHudPaintable__m_updateMeasurement_1__pO = (jp_this, jp_p_graphics) => {
+and c_WaypointInfoHudPaintable__m_updateMeasurement_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
   let l_font = ref(0.0)
   try {
     l_graphics := p_graphics.contents
-    ignore(c_SelectionHudPaintable__m_updateMeasurement_1__hO(this.contents, l_graphics.contents))
+    ignore(c_SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(this.contents, l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -115,7 +115,7 @@ and c_WaypointInfoHudPaintable__m_updateSelectionInfo_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_WaypointInfoHudPaintable__m_setRtsLayer_1__pO = (jp_this, jp_p_rtsLayer) => {
+and c_WaypointInfoHudPaintable__m_setRtsLayer_1__pO__xRTSLayer = (jp_this, jp_p_rtsLayer) => {
   let this = ref(jp_this)
   let p_rtsLayer = ref(jp_p_rtsLayer)
   let l_rtsLayer = ref(0.0)
@@ -127,17 +127,17 @@ and c_WaypointInfoHudPaintable__m_getRtsLayer_0 = (jp_this) => {
   let this = ref(jp_this)
     c_WaypointInfoHudPaintable__uget_rtsLayerP(this.contents)
 }
-and c_WaypointInfoHudPaintable__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_WaypointInfoHudPaintable__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
   try {
     l_graphics := p_graphics.contents
-    ignore(c_SelectionHudPaintable__m_paint_1__hO(this.contents, l_graphics.contents))
+    ignore(c_SelectionHudPaintable__m_paint_1__hO__xGraphics(this.contents, l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_paint_2__hOI(c_WaypointInfoHudPaintable__uget_keyvalueDrawString(this.contents), l_graphics.contents, c_WaypointInfoHudPaintable__uget_textLine2Y(this.contents)))
+    ignore(jm_paint_2__hOI__xGraphics_int(c_WaypointInfoHudPaintable__uget_keyvalueDrawString(this.contents), l_graphics.contents, c_WaypointInfoHudPaintable__uget_textLine2Y(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

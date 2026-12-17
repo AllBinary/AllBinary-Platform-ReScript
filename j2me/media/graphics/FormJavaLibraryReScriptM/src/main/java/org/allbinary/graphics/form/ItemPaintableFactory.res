@@ -71,7 +71,7 @@ and c_ItemPaintableFactory__s_getInstance_0 = () => {
     ignore(c_ItemPaintableFactory__clinit())
     c_ItemPaintableFactory__sget_instance()
 }
-and c_ItemPaintableFactory__m_getInstanceItemPaintable_1__pO = (jp_this, jp_p_paintableForm) => {
+and c_ItemPaintableFactory__m_getInstanceItemPaintable_1__pO__xPaintableForm = (jp_this, jp_p_paintableForm) => {
   let this = ref(jp_this)
   let p_paintableForm = ref(jp_p_paintableForm)
   let l_paintableForm = ref(0.0)

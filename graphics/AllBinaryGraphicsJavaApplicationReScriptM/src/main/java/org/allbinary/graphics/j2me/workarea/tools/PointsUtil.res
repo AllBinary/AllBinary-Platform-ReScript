@@ -71,7 +71,7 @@ and c_PointsUtil__s_getInstance_0 = () => {
     ignore(c_PointsUtil__clinit())
     c_PointsUtil__sget_instance()
 }
-and c_PointsUtil__m_doTransforms_3__pOOO = (jp_this, jp_p_pointVector, jp_p_angle, jp_p_fulcrumPoint) => {
+and c_PointsUtil__m_doTransforms_3__pOOO__xBasicArrayList_Double_GPoint = (jp_this, jp_p_pointVector, jp_p_angle, jp_p_fulcrumPoint) => {
   let this = ref(jp_this)
   let p_pointVector = ref(jp_p_pointVector)
   let p_angle = ref(jp_p_angle)

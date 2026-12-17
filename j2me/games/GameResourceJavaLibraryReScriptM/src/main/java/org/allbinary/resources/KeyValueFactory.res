@@ -85,10 +85,10 @@ and c_KeyValueFactory__m_get_1__pS = (jp_this, jp_p_key) => {
   let p_key = ref(jp_p_key)
   let l_key = ref(0.0)
     l_key := p_key.contents
-    if (jnot(jm_containsKey_1__hO(c_KeyValueFactory__uget_MAP(this.contents), l_key.contents)) != 0.0) {
+    if (jnot(jm_containsKey_1__hO__xAny(c_KeyValueFactory__uget_MAP(this.contents), l_key.contents)) != 0.0) {
       l_key.contents
     } else {
-      jm_get_1__hO(c_KeyValueFactory__uget_MAP(this.contents), l_key.contents)
+      jm_get_1__hO__xAny(c_KeyValueFactory__uget_MAP(this.contents), l_key.contents)
     }
 }
 

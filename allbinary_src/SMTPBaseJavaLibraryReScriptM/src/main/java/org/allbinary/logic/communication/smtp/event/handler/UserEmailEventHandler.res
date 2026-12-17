@@ -61,7 +61,7 @@ and c_UserEmailEventHandler__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_UserEmailEventHandler__m_receiveEmailInfo_2__pOO = (jp_this, jp_p_userEmailEventNameData, jp_p_emailInfo) => {
+and c_UserEmailEventHandler__m_receiveEmailInfo_2__pOO__xUserEmailEventNameData_EmailInfo = (jp_this, jp_p_userEmailEventNameData, jp_p_emailInfo) => {
   let this = ref(jp_this)
   let p_userEmailEventNameData = ref(jp_p_userEmailEventNameData)
   let p_emailInfo = ref(jp_p_emailInfo)
@@ -81,7 +81,7 @@ and c_UserEmailEventHandler__m_receiveEmailInfo_2__pOO = (jp_this, jp_p_userEmai
   | JReturn(jrv) => jrv
   }
 }
-and c_UserEmailEventHandler__m_addListener_1__pO = (jp_this, jp_p_vector) => {
+and c_UserEmailEventHandler__m_addListener_1__pO__xBasicArrayList = (jp_this, jp_p_vector) => {
   let this = ref(jp_this)
   let p_vector = ref(jp_p_vector)
   let l_vector = ref(0.0)
@@ -107,7 +107,7 @@ and c_UserEmailEventHandler__m_addListener_1__pO = (jp_this, jp_p_vector) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_addListener_1__hO(this.contents, l_userEmailEventListenerInterface.contents))
+          ignore(jm_addListener_1__hO__xUserEmailEventListenerInterface(this.contents, l_userEmailEventListenerInterface.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -127,13 +127,13 @@ and c_UserEmailEventHandler__m_addListener_1__pO = (jp_this, jp_p_vector) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_UserEmailEventHandler__m_addListener_1__pO = (jp_this, jp_p_emailEventListenerInterface) => {
+and c_UserEmailEventHandler__m_addListener_1__pO__xUserEmailEventListenerInterface = (jp_this, jp_p_emailEventListenerInterface) => {
   let this = ref(jp_this)
   let p_emailEventListenerInterface = ref(jp_p_emailEventListenerInterface)
   let l_emailEventListenerInterface = ref(0.0)
   try {
     l_emailEventListenerInterface := p_emailEventListenerInterface.contents
-    ignore(jm_add_1__hO(c_UserEmailEventHandler__uget_emailVector(this.contents), l_emailEventListenerInterface.contents))
+    ignore(jm_add_1__hO__xUserEmailEventListenerInterface(c_UserEmailEventHandler__uget_emailVector(this.contents), l_emailEventListenerInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -142,13 +142,13 @@ and c_UserEmailEventHandler__m_addListener_1__pO = (jp_this, jp_p_emailEventList
   | JReturn(jrv) => jrv
   }
 }
-and c_UserEmailEventHandler__m_removeListener_1__pO = (jp_this, jp_p_emailEventListenerInterface) => {
+and c_UserEmailEventHandler__m_removeListener_1__pO__xUserEmailEventListenerInterface = (jp_this, jp_p_emailEventListenerInterface) => {
   let this = ref(jp_this)
   let p_emailEventListenerInterface = ref(jp_p_emailEventListenerInterface)
   let l_emailEventListenerInterface = ref(0.0)
   try {
     l_emailEventListenerInterface := p_emailEventListenerInterface.contents
-    ignore(jm_remove_1__hO(c_UserEmailEventHandler__uget_emailVector(this.contents), l_emailEventListenerInterface.contents))
+    ignore(jm_remove_1__hO__xUserEmailEventListenerInterface(c_UserEmailEventHandler__uget_emailVector(this.contents), l_emailEventListenerInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -185,7 +185,7 @@ and c_UserEmailEventHandler__m_fireEmailEvent_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_onEmailSendRequest_1__hO(l_emailEventListenerInterface.contents, l_emailEvent.contents))
+          ignore(jm_onEmailSendRequest_1__hO__xEmailEvent(l_emailEventListenerInterface.contents, l_emailEvent.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

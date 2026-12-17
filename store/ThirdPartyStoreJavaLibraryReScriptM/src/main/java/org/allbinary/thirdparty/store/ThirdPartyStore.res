@@ -62,7 +62,7 @@ and c_ThirdPartyStore__new_1 = (jp_p_name) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ThirdPartyStore__m_authorize_1__pO = (jp_this, jp_p_clientInformationInterface) => {
+and c_ThirdPartyStore__m_authorize_1__pO__xAbeClientInformationInterface = (jp_this, jp_p_clientInformationInterface) => {
   let this = ref(jp_this)
   let p_clientInformationInterface = ref(jp_p_clientInformationInterface)
   let l_clientInformationInterface = ref(0.0)

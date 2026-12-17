@@ -64,7 +64,7 @@ and c_JTreeInterfaceFactory__s_getInstance_0 = () => {
     ignore(c_JTreeInterfaceFactory__clinit())
     c_JTreeInterfaceFactory__sget_instance()
 }
-and c_JTreeInterfaceFactory__m_set_1__pO = (jp_this, jp_p_jTreeInterface) => {
+and c_JTreeInterfaceFactory__m_set_1__pO__xJTreeInterface = (jp_this, jp_p_jTreeInterface) => {
   let this = ref(jp_this)
   let p_jTreeInterface = ref(jp_p_jTreeInterface)
   let l_jTreeInterface = ref(0.0)

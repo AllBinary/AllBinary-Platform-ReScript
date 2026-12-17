@@ -94,13 +94,13 @@ and c_ImageComparisonWorker__m_setRunning_1__pZ = (jp_this, jp_p_running) => {
     ignore(c_ImageComparisonWorker__uset_running(this.contents, l_running.contents))
     0.0
 }
-and c_ImageComparisonWorker__m_onCaptureEvent_1__pO = (jp_this, jp_p_capturedImageWorkerResultsEvent) => {
+and c_ImageComparisonWorker__m_onCaptureEvent_1__pO__xCapturedImageWorkerResultsEvent = (jp_this, jp_p_capturedImageWorkerResultsEvent) => {
   let this = ref(jp_this)
   let p_capturedImageWorkerResultsEvent = ref(jp_p_capturedImageWorkerResultsEvent)
   let l_capturedImageWorkerResultsEvent = ref(0.0)
   try {
     l_capturedImageWorkerResultsEvent := p_capturedImageWorkerResultsEvent.contents
-    ignore(jm_add_1__hO(c_ImageComparisonWorker__uget_bufferedImageVector(this.contents), l_capturedImageWorkerResultsEvent.contents))
+    ignore(jm_add_1__hO__xCapturedImageWorkerResultsEvent(c_ImageComparisonWorker__uget_bufferedImageVector(this.contents), l_capturedImageWorkerResultsEvent.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -115,13 +115,13 @@ and c_ImageComparisonWorker__m_onCaptureEvent_1__pO = (jp_this, jp_p_capturedIma
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageComparisonWorker__m_onEvent_1__pO = (jp_this, jp_p_allBinaryEventObject) => {
+and c_ImageComparisonWorker__m_onEvent_1__pO__xAllBinaryEventObject = (jp_this, jp_p_allBinaryEventObject) => {
   let this = ref(jp_this)
   let p_allBinaryEventObject = ref(jp_p_allBinaryEventObject)
   let l_allBinaryEventObject = ref(0.0)
   try {
     l_allBinaryEventObject := p_allBinaryEventObject.contents
-    ignore(jm_onCaptureEvent_1__hO(this.contents, l_allBinaryEventObject.contents))
+    ignore(jm_onCaptureEvent_1__hO__xCapturedImageWorkerResultsEvent(this.contents, l_allBinaryEventObject.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -181,15 +181,15 @@ and c_ImageComparisonWorker__m_run_0 = (jp_this) => {
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
-              ignore(jm_add_1__hO(c_ImageComparisonResultCacheSingleton__s_getInstance_0(), l_imageComparisonResultFrameCacheable.contents))
+              ignore(jm_add_1__hO__xImageComparisonResultFrameCacheable(c_ImageComparisonResultCacheSingleton__s_getInstance_0(), l_imageComparisonResultFrameCacheable.contents))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
-              ignore(jm_fireEvent_1__hO(this.contents, c_ImageComparisonResultsEvent__new_2(this.contents, l_imageComparisonResult.contents)))
+              ignore(jm_fireEvent_1__hO__xImageComparisonResultsEvent(this.contents, c_ImageComparisonResultsEvent__new_2(this.contents, l_imageComparisonResult.contents)))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
-              ignore(jm_putF_3__hSOS(c_ImageComparisonWorker__uget_logUtil(this.contents), jm_toString_0(jm_appendlong_1__hO(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jr_str(jr_lit("jls_9fdb51f4df17b9de"))), jm_toString_0(l_imageComparisonResult.contents)), jr_str(jr_lit("jls_4596e50e0599599a"))), l_frame.contents)), this.contents, jgetf_RUN(c_ImageComparisonWorker__uget_commonStrings(this.contents))))
+              ignore(jm_putF_3__hSOS(c_ImageComparisonWorker__uget_logUtil(this.contents), jm_toString_0(jm_appendlong_1__hO__xLong(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jr_str(jr_lit("jls_9fdb51f4df17b9de"))), jm_toString_0(l_imageComparisonResult.contents)), jr_str(jr_lit("jls_4596e50e0599599a"))), l_frame.contents)), this.contents, jgetf_RUN(c_ImageComparisonWorker__uget_commonStrings(this.contents))))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }

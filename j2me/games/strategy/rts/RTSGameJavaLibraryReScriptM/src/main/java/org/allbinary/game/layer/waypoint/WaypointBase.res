@@ -90,7 +90,7 @@ and c_WaypointBase__m_getSound_0 = (jp_this) => {
   let this = ref(jp_this)
     c_WaypointBase__uget_sound(this.contents)
 }
-and c_WaypointBase__m_setAllBinaryGameLayerManager_1__pO = (jp_this, jp_p_allBinaryGameLayerManager) => {
+and c_WaypointBase__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager = (jp_this, jp_p_allBinaryGameLayerManager) => {
   let this = ref(jp_this)
   let p_allBinaryGameLayerManager = ref(jp_p_allBinaryGameLayerManager)
   let l_allBinaryGameLayerManager = ref(0.0)
@@ -102,7 +102,7 @@ and c_WaypointBase__m_getConnectedWaypointList_0 = (jp_this) => {
   let this = ref(jp_this)
     c_WaypointBase__uget_connectedWaypointList(this.contents)
 }
-and c_WaypointBase__m_onEvent_1__pO = (jp_this, jp_p_eventObject) => {
+and c_WaypointBase__m_onEvent_1__pO__xAllBinaryEventObject = (jp_this, jp_p_eventObject) => {
   let this = ref(jp_this)
   let p_eventObject = ref(jp_p_eventObject)
   let l_eventObject = ref(0.0)
@@ -117,7 +117,7 @@ and c_WaypointBase__m_onEvent_1__pO = (jp_this, jp_p_eventObject) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_WaypointBase__m_getPathFindingInfo_1__pO = (jp_this, jp_p_geographicMapCellPosition) => {
+and c_WaypointBase__m_getPathFindingInfo_1__pO__xGeographicMapCellPosition = (jp_this, jp_p_geographicMapCellPosition) => {
   let this = ref(jp_this)
   let p_geographicMapCellPosition = ref(jp_p_geographicMapCellPosition)
   let l_geographicMapCellPosition = ref(0.0)
@@ -132,7 +132,7 @@ and c_WaypointBase__m_getPathFindingInfo_1__pO = (jp_this, jp_p_geographicMapCel
   | JReturn(jrv) => jrv
   }
 }
-and c_WaypointBase__m_getPathsList_3__pOOO = (jp_this, jp_p_geographicMapCellPosition, jp_p_pathFindingInfo, jp_p_multipassState) => {
+and c_WaypointBase__m_getPathsList_3__pOOO__xGeographicMapCellPosition_PathFindingInfo_MultipassState = (jp_this, jp_p_geographicMapCellPosition, jp_p_pathFindingInfo, jp_p_multipassState) => {
   let this = ref(jp_this)
   let p_geographicMapCellPosition = ref(jp_p_geographicMapCellPosition)
   let p_pathFindingInfo = ref(jp_p_pathFindingInfo)
@@ -153,7 +153,7 @@ and c_WaypointBase__m_getPathsList_3__pOOO = (jp_this, jp_p_geographicMapCellPos
   | JReturn(jrv) => jrv
   }
 }
-and c_WaypointBase__m_getPathsListRunnable_1__pO = (jp_this, jp_p_geographicMapCellPosition) => {
+and c_WaypointBase__m_getPathsListRunnable_1__pO__xGeographicMapCellPosition = (jp_this, jp_p_geographicMapCellPosition) => {
   let this = ref(jp_this)
   let p_geographicMapCellPosition = ref(jp_p_geographicMapCellPosition)
   let l_geographicMapCellPosition = ref(0.0)
@@ -168,7 +168,7 @@ and c_WaypointBase__m_getPathsListRunnable_1__pO = (jp_this, jp_p_geographicMapC
   | JReturn(jrv) => jrv
   }
 }
-and c_WaypointBase__m_getPathsListFromCacheOnly_1__pO = (jp_this, jp_p_geographicMapCellPosition) => {
+and c_WaypointBase__m_getPathsListFromCacheOnly_1__pO__xGeographicMapCellPosition = (jp_this, jp_p_geographicMapCellPosition) => {
   let this = ref(jp_this)
   let p_geographicMapCellPosition = ref(jp_p_geographicMapCellPosition)
   let l_geographicMapCellPosition = ref(0.0)
@@ -183,7 +183,7 @@ and c_WaypointBase__m_getPathsListFromCacheOnly_1__pO = (jp_this, jp_p_geographi
   | JReturn(jrv) => jrv
   }
 }
-and c_WaypointBase__m_visit_1__pO = (jp_this, jp_p_unitLayer) => {
+and c_WaypointBase__m_visit_1__pO__xPathFindingLayerInterface = (jp_this, jp_p_unitLayer) => {
   let this = ref(jp_this)
   let p_unitLayer = ref(jp_p_unitLayer)
   let l_unitLayer = ref(0.0)

@@ -81,14 +81,14 @@ and c_GeologicalResourceInfoHudPaintable__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GeologicalResourceInfoHudPaintable__m_updateMeasurement_1__pO = (jp_this, jp_p_graphics) => {
+and c_GeologicalResourceInfoHudPaintable__m_updateMeasurement_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
   let l_font = ref(0.0)
   try {
     l_graphics := p_graphics.contents
-    ignore(c_WaypointInfoHudPaintable__m_updateMeasurement_1__hO(this.contents, l_graphics.contents))
+    ignore(c_WaypointInfoHudPaintable__m_updateMeasurement_1__hO__xGraphics(this.contents, l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -111,7 +111,7 @@ and c_GeologicalResourceInfoHudPaintable__m_updateSelectionInfo_0 = (jp_this) =>
   let l_list = ref(0.0)
   let l_total = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N77123 = ref(0.0)
+  let jfirst_N77138 = ref(0.0)
   let l_geographicMapCellPosition = ref(0.0)
   try {
     ignore(c_WaypointInfoHudPaintable__m_updateSelectionInfo_0(this.contents))
@@ -125,8 +125,8 @@ and c_GeologicalResourceInfoHudPaintable__m_updateSelectionInfo_0 = (jp_this) =>
     }
     l_total := 0.0
     l_index := jm_size_0(l_list.contents)
-    jfirst_N77123 := 1.0
-    jfirst_N77123 := 0.0
+    jfirst_N77138 := 1.0
+    jfirst_N77138 := 0.0
     try {
       while !(!((jr_predec(l_index) >= 0.0))) {
           l_geographicMapCellPosition := jm_get_1__hI(l_list.contents, l_index.contents)
@@ -137,7 +137,7 @@ and c_GeologicalResourceInfoHudPaintable__m_updateSelectionInfo_0 = (jp_this) =>
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        jfirst_N77123 := 0.0
+        jfirst_N77138 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -154,13 +154,13 @@ and c_GeologicalResourceInfoHudPaintable__m_updateSelectionInfo_0 = (jp_this) =>
   | JReturn(jrv) => jrv
   }
 }
-and c_GeologicalResourceInfoHudPaintable__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_GeologicalResourceInfoHudPaintable__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
   try {
     l_graphics := p_graphics.contents
-    ignore(c_WaypointInfoHudPaintable__m_paint_1__hO(this.contents, l_graphics.contents))
+    ignore(c_WaypointInfoHudPaintable__m_paint_1__hO__xGraphics(this.contents, l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

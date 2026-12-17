@@ -120,7 +120,7 @@ and c_FileFactory__m_getFile_1__pS = (jp_this, jp_p_filePath) => {
     l_filePath := p_filePath.contents
     c_AbFile__s_createAbFileFromRawPath_1__hS(l_filePath.contents)
 }
-and c_FileFactory__m_getInstance_2__pOS = (jp_this, jp_p_file, jp_p_childFilePath) => {
+and c_FileFactory__m_getInstance_2__pOS__xAbFile_String = (jp_this, jp_p_file, jp_p_childFilePath) => {
   let this = ref(jp_this)
   let p_file = ref(jp_p_file)
   let p_childFilePath = ref(jp_p_childFilePath)
@@ -128,6 +128,6 @@ and c_FileFactory__m_getInstance_2__pOS = (jp_this, jp_p_file, jp_p_childFilePat
   let l_childFilePath = ref(0.0)
     l_file := p_file.contents
     l_childFilePath := p_childFilePath.contents
-    c_AbFile__s_createAbFileWithChild_2__hOS(l_file.contents, l_childFilePath.contents)
+    c_AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String(l_file.contents, l_childFilePath.contents)
 }
 

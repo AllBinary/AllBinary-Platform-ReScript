@@ -114,7 +114,7 @@ and c_GestureOnlyMotionRecognizer__m_processStartMotionEvent_4__pIIII = (jp_this
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_processPressedMotionEvent_3__hOII(c_GestureOnlyMotionRecognizer__uget_motionGestureRecognizer(this.contents), l_point.contents, l_deviceId.contents, l_modifiers.contents))
+    ignore(jm_processPressedMotionEvent_3__hOII__xCustomGPoint_int_int(c_GestureOnlyMotionRecognizer__uget_motionGestureRecognizer(this.contents), l_point.contents, l_deviceId.contents, l_modifiers.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -151,7 +151,7 @@ and c_GestureOnlyMotionRecognizer__m_processEndMotionEvent_4__pIIII = (jp_this, 
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_processReleasedMotionEvent_3__hOII(c_GestureOnlyMotionRecognizer__uget_motionGestureRecognizer(this.contents), l_point.contents, l_deviceId.contents, l_modifiers.contents))
+    ignore(jm_processReleasedMotionEvent_3__hOII__xCustomGPoint_int_int(c_GestureOnlyMotionRecognizer__uget_motionGestureRecognizer(this.contents), l_point.contents, l_deviceId.contents, l_modifiers.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -188,7 +188,7 @@ and c_GestureOnlyMotionRecognizer__m_processDraggedMotionEvent_4__pIIII = (jp_th
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_processDraggedMotionEvent_3__hOII(c_GestureOnlyMotionRecognizer__uget_motionGestureRecognizer(this.contents), l_point.contents, l_deviceId.contents, l_modifiers.contents))
+    ignore(jm_processDraggedMotionEvent_3__hOII__xCustomGPoint_int_int(c_GestureOnlyMotionRecognizer__uget_motionGestureRecognizer(this.contents), l_point.contents, l_deviceId.contents, l_modifiers.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

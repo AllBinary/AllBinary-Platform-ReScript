@@ -81,7 +81,7 @@ and c_AbFileUploadFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AbFileUploadFactory__m_getFileItemStreamList_1__pO = (jp_this, jp_p_httpServletRequest) => {
+and c_AbFileUploadFactory__m_getFileItemStreamList_1__pO__xHttpServletRequest = (jp_this, jp_p_httpServletRequest) => {
   let this = ref(jp_this)
   let p_httpServletRequest = ref(jp_p_httpServletRequest)
   let l_httpServletRequest = ref(0.0)
@@ -97,7 +97,7 @@ and c_AbFileUploadFactory__m_getFileItemStreamList_1__pO = (jp_this, jp_p_httpSe
     l_fileUpload := c_AbFileUpload__new_1(c_AbFileItemFactory__new_0())
     try {
       while !((jexc.contents != 0.0)) {
-          l_iterator := jm_getItemIterator_1__hO(l_fileUpload.contents, l_httpServletRequest.contents)
+          l_iterator := jm_getItemIterator_1__hO__xHttpServletRequest(l_fileUpload.contents, l_httpServletRequest.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -111,15 +111,15 @@ and c_AbFileUploadFactory__m_getFileItemStreamList_1__pO = (jp_this, jp_p_httpSe
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                ignore(c_HttpFileUploadUtil__s_log_1__hO(l_fileItemStream.contents))
+                ignore(c_HttpFileUploadUtil__s_log_1__hO__xFileItemStream(l_fileItemStream.contents))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                l_fileItem := c_AbFileItem__new_3(jm_getName_0(l_fileItemStream.contents), jm_getFieldName_0(l_fileItemStream.contents), jm_getBytes_1__hO(c_FileItemUtil__s_getInstance_0(), l_fileItemStream.contents))
+                l_fileItem := c_AbFileItem__new_3(jm_getName_0(l_fileItemStream.contents), jm_getFieldName_0(l_fileItemStream.contents), jm_getBytes_1__hO__xFileItemStream(c_FileItemUtil__s_getInstance_0(), l_fileItemStream.contents))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                ignore(jm_add_1__hO(l_items.contents, l_fileItem.contents))
+                ignore(jm_add_1__hO__xAbFileItem(l_items.contents, l_fileItem.contents))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
@@ -163,7 +163,7 @@ and c_AbFileUploadFactory__m_getFileItemStreamList_1__pO = (jp_this, jp_p_httpSe
   | JReturn(jrv) => jrv
   }
 }
-and c_AbFileUploadFactory__m_getFileItemList_1__pO = (jp_this, jp_p_httpServletRequest) => {
+and c_AbFileUploadFactory__m_getFileItemList_1__pO__xHttpServletRequest = (jp_this, jp_p_httpServletRequest) => {
   let this = ref(jp_this)
   let p_httpServletRequest = ref(jp_p_httpServletRequest)
   let l_httpServletRequest = ref(0.0)
@@ -175,7 +175,7 @@ and c_AbFileUploadFactory__m_getFileItemList_1__pO = (jp_this, jp_p_httpServletR
     l_abFileUpload := c_AbFileUpload__new_1(c_AbFileItemFactory__new_0())
     try {
       while !((jexc.contents != 0.0)) {
-          throw(JReturn(jm_parseRequest_1__hO(l_abFileUpload.contents, l_httpServletRequest.contents)))
+          throw(JReturn(jm_parseRequest_1__hO__xHttpServletRequest(l_abFileUpload.contents, l_httpServletRequest.contents)))
           throw(JBreak)
         l_abFileUpload := c_AbFileUpload__new_1(c_AbFileItemFactory__new_0())
       }

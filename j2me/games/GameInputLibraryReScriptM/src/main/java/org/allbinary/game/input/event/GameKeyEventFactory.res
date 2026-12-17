@@ -159,7 +159,7 @@ and c_GameKeyEventFactory__m_init_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GameKeyEventFactory__m_getInstanceForKey_2__pOI = (jp_this, jp_p_anyType, jp_p_key) => {
+and c_GameKeyEventFactory__m_getInstanceForKey_2__pOI__xGameKeyEventSourceInterface_int = (jp_this, jp_p_anyType, jp_p_key) => {
   let this = ref(jp_this)
   let p_anyType = ref(jp_p_anyType)
   let p_key = ref(jp_p_key)
@@ -178,7 +178,7 @@ and c_GameKeyEventFactory__m_getInstanceForKey_2__pOI = (jp_this, jp_p_anyType, 
   | JReturn(jrv) => jrv
   }
 }
-and c_GameKeyEventFactory__m_getInstanceForInput_2__pOO = (jp_this, jp_p_anyType, jp_p_input) => {
+and c_GameKeyEventFactory__m_getInstanceForInput_2__pOO__xGameKeyEventSourceInterface_Input = (jp_this, jp_p_anyType, jp_p_input) => {
   let this = ref(jp_this)
   let p_anyType = ref(jp_p_anyType)
   let p_input = ref(jp_p_input)

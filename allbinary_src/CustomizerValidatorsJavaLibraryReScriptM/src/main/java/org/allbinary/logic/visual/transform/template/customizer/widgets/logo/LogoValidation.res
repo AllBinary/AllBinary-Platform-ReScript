@@ -120,7 +120,7 @@ and c_LogoValidation__init_b_1 = (jp_this, jp_p_hashMap) => {
     }
     ignore(c_LogoValidation__initFields(this.contents))
     ignore(c_LogoValidation__uset_isFile(this.contents, 1.0))
-    ignore(jm_getFormData_1__hO(this.contents, l_hashMap.contents))
+    ignore(jm_getFormData_1__hO__xHashMap(this.contents, l_hashMap.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -144,7 +144,7 @@ and c_LogoValidation__new_b_1 = (jp_p_hashMap) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_LogoValidation__m_getFormData_1__pO = (jp_this, jp_p_hashMap) => {
+and c_LogoValidation__m_getFormData_1__pO__xHashMap = (jp_this, jp_p_hashMap) => {
   let this = ref(jp_this)
   let p_hashMap = ref(jp_p_hashMap)
   let l_hashMap = ref(0.0)
@@ -321,7 +321,7 @@ and c_LogoValidation__m_toValidationInfoDoc_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_LogoValidation__m_toValidationInfoNode_1__pO = (jp_this, jp_p_document) => {
+and c_LogoValidation__m_toValidationInfoNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -369,7 +369,7 @@ and c_LogoValidation__m_toHashMap_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_LogoValidation__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_LogoValidation__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -380,7 +380,7 @@ and c_LogoValidation__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    c_ModDomHelper__s_createNameValueNodes_3__hOSO(l_document.contents, jgetf_NAME(c_LogoData__s_getInstance_0()), l_hashMap.contents)
+    c_ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document.contents, jgetf_NAME(c_LogoData__s_getInstance_0()), l_hashMap.contents)
   } catch {
   | JReturn(jrv) => jrv
   }

@@ -71,7 +71,7 @@ and c_ColorFillPaintableFactory__s_getInstance_0 = () => {
     ignore(c_ColorFillPaintableFactory__clinit())
     c_ColorFillPaintableFactory__sget_instance()
 }
-and c_ColorFillPaintableFactory__m_getInstance_2__pOZ = (jp_this, jp_p_basicColor, jp_p_forThreedCanvas) => {
+and c_ColorFillPaintableFactory__m_getInstance_2__pOZ__xBasicColor_boolean = (jp_this, jp_p_basicColor, jp_p_forThreedCanvas) => {
   let this = ref(jp_this)
   let p_basicColor = ref(jp_p_basicColor)
   let p_forThreedCanvas = ref(jp_p_forThreedCanvas)

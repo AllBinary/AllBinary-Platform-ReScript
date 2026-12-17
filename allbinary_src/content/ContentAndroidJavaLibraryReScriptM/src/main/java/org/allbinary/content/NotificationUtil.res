@@ -98,7 +98,7 @@ and c_NotificationUtil__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_NotificationUtil__m_notify_3__pOSS = (jp_this, jp_p_command, jp_p_resource, jp_p_message) => {
+and c_NotificationUtil__m_notify_3__pOSS__xCommand_String_String = (jp_this, jp_p_command, jp_p_resource, jp_p_message) => {
   let this = ref(jp_this)
   let p_command = ref(jp_p_command)
   let p_resource = ref(jp_p_resource)
@@ -121,7 +121,7 @@ and c_NotificationUtil__m_notify_3__pOSS = (jp_this, jp_p_command, jp_p_resource
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_intent := jm_getIntent_1__hO(c_CommandUriAction__s_getInstance_0(), l_command.contents)
+    l_intent := jm_getIntent_1__hO__xCommand(c_CommandUriAction__s_getInstance_0(), l_command.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -134,7 +134,7 @@ and c_NotificationUtil__m_notify_3__pOSS = (jp_this, jp_p_command, jp_p_resource
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_pendingIntent := c_PendingIntent__s_getActivity_4__hOIOI(l_context.contents, 0.0, l_intent.contents, ((l_SDK_VERSION.contents > 22.0) ? l_FLAG_IMMUTABLE.contents : 0.0))
+    l_pendingIntent := c_PendingIntent__s_getActivity_4__hOIOI__xContext_int_Intent_int(l_context.contents, 0.0, l_intent.contents, ((l_SDK_VERSION.contents > 22.0) ? l_FLAG_IMMUTABLE.contents : 0.0))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -149,7 +149,7 @@ and c_NotificationUtil__m_notify_3__pOSS = (jp_this, jp_p_command, jp_p_resource
       }
       0.0
     } else {
-      ignore(jm_build_5__hOOSOO(c_NotificationUtil__uget_notificationBuilder(this.contents), l_context.contents, l_command.contents, l_message.contents, l_integer.contents, l_pendingIntent.contents))
+      ignore(jm_build_5__hOOSOO__xContext_Command_String_Integer_PendingIntent(c_NotificationUtil__uget_notificationBuilder(this.contents), l_context.contents, l_command.contents, l_message.contents, l_integer.contents, l_pendingIntent.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }

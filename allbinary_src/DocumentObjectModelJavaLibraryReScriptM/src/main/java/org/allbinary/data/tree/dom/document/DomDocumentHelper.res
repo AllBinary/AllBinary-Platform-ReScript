@@ -147,7 +147,7 @@ and c_DomDocumentHelper__s_create_1__pO = (jp_p_inputStream) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_document := jm_parse_1__hO(l_builder.contents, l_inputStream.contents)
+          l_document := jm_parse_1__hO__xInputStream(l_builder.contents, l_inputStream.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -191,7 +191,7 @@ and c_DomDocumentHelper__s_create_1__pS = (jp_p_xmlString) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_document := jm_parse_1__hO(l_builder.contents, c_StringBufferInputStream__new_1(l_xmlString.contents))
+          l_document := jm_parse_1__hO__xStringBufferInputStream(l_builder.contents, c_StringBufferInputStream__new_1(l_xmlString.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

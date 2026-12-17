@@ -105,12 +105,12 @@ and c_SimultaneousCompoundIndexAnimationInterfaceFactory__m_getInstance_1__pI = 
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    jm_getOrCreate_1__hA(this.contents, l_animationInterfaceArray.contents)
+    jm_getOrCreate_1__hA__xIndexedAnimationA(this.contents, l_animationInterfaceArray.contents)
   } catch {
   | JReturn(jrv) => jrv
   }
 }
-and c_SimultaneousCompoundIndexAnimationInterfaceFactory__m_getOrCreate_1__pA = (jp_this, jp_p_animationInterfaceArray) => {
+and c_SimultaneousCompoundIndexAnimationInterfaceFactory__m_getOrCreate_1__pA__xIndexedAnimationA = (jp_this, jp_p_animationInterfaceArray) => {
   let this = ref(jp_this)
   let p_animationInterfaceArray = ref(jp_p_animationInterfaceArray)
   let l_animationInterfaceArray = ref(0.0)
@@ -121,7 +121,7 @@ and c_SimultaneousCompoundIndexAnimationInterfaceFactory__m_getBasicAnimationInt
   let this = ref(jp_this)
     c_SimultaneousCompoundIndexAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArray(this.contents)
 }
-and c_SimultaneousCompoundIndexAnimationInterfaceFactory__m_setInitialScale_1__pO = (jp_this, jp_p_scaleProperties) => {
+and c_SimultaneousCompoundIndexAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties = (jp_this, jp_p_scaleProperties) => {
   let this = ref(jp_this)
   let p_scaleProperties = ref(jp_p_scaleProperties)
   let l_scaleProperties = ref(0.0)

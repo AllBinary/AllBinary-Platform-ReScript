@@ -80,7 +80,7 @@ and c_CustomLoaderHelperFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CustomLoaderHelperFactory__m_getInstance_2__pOO = (jp_this, jp_p_hashMap, jp_p_pageContext) => {
+and c_CustomLoaderHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext = (jp_this, jp_p_hashMap, jp_p_pageContext) => {
   let this = ref(jp_this)
   let p_hashMap = ref(jp_p_hashMap)
   let p_pageContext = ref(jp_p_pageContext)
@@ -94,17 +94,17 @@ and c_CustomLoaderHelperFactory__m_getInstance_2__pOO = (jp_this, jp_p_hashMap, 
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    c_HelperFactory__s_getInstance_5__hOSSOO(l_abeClientInformation.contents, c_CustomLoaderHelperFactory__uget_FACTORYNAME(this.contents), c_CustomLoaderHelperFactory__uget_CLASSNAME(this.contents), l_hashMap.contents, l_pageContext.contents)
+    c_HelperFactory__s_getInstance_5__hOSSOO__xAbeClientInformationInterface_String_String_HashMap_PageContext(l_abeClientInformation.contents, c_CustomLoaderHelperFactory__uget_FACTORYNAME(this.contents), c_CustomLoaderHelperFactory__uget_CLASSNAME(this.contents), l_hashMap.contents, l_pageContext.contents)
   } catch {
   | JReturn(jrv) => jrv
   }
 }
-and c_CustomLoaderHelperFactory__m_getInstance_1__pO = (jp_this, jp_p_abeClientInformation) => {
+and c_CustomLoaderHelperFactory__m_getInstance_1__pO__xAbeClientInformationInterface = (jp_this, jp_p_abeClientInformation) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let l_abeClientInformation = ref(0.0)
     l_abeClientInformation := p_abeClientInformation.contents
-    c_HelperFactory__s_getInstance_3__hOSS(l_abeClientInformation.contents, c_CustomLoaderHelperFactory__uget_FACTORYNAME(this.contents), c_CustomLoaderHelperFactory__sget_CLASSNAME())
+    c_HelperFactory__s_getInstance_3__hOSS__xAbeClientInformationInterface_String_String(l_abeClientInformation.contents, c_CustomLoaderHelperFactory__uget_FACTORYNAME(this.contents), c_CustomLoaderHelperFactory__sget_CLASSNAME())
 }
 // The String literals (UTF-16 code units) of this file
 jr_deflit("jls_fcc0c2ec6bfd9f24", [97, 100, 109, 105, 110, 46, 116, 97, 103, 104, 101, 108, 112, 101, 114, 115, 46, 67, 117, 115, 116, 111, 109, 76, 111, 97, 100, 101, 114, 72, 101, 108, 112, 101, 114])

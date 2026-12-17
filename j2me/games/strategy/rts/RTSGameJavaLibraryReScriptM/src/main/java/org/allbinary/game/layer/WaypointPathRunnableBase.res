@@ -88,14 +88,14 @@ and c_WaypointPathRunnableBase__m_setRunning_1__pZ = (jp_this, jp_p_isRunning) =
     ignore(c_WaypointPathRunnableBase__uset_runningP(this.contents, l_isRunning.contents))
     0.0
 }
-and c_WaypointPathRunnableBase__m_setThread_1__pO = (jp_this, jp_p_thread) => {
+and c_WaypointPathRunnableBase__m_setThread_1__pO__xThread = (jp_this, jp_p_thread) => {
   let this = ref(jp_this)
   let p_thread = ref(jp_p_thread)
   let l_thread = ref(0.0)
     l_thread := p_thread.contents
     0.0
 }
-and c_WaypointPathRunnableBase__m_setTargetLayer_1__pO = (jp_this, jp_p_waypointLayer) => {
+and c_WaypointPathRunnableBase__m_setTargetLayer_1__pO__xPathFindingLayerInterface = (jp_this, jp_p_waypointLayer) => {
   let this = ref(jp_this)
   let p_waypointLayer = ref(jp_p_waypointLayer)
   let l_waypointLayer = ref(0.0)
@@ -121,7 +121,7 @@ and c_WaypointPathRunnableBase__m_setPriority_0 = (jp_this) => {
     l_pathFindingLayer := c_WaypointPathRunnableBase__uget_pathFindingLayer(this.contents)
     l_targetLayer := c_WaypointPathRunnableBase__uget_targetPathFindingLayer(this.contents)
     if (l_targetLayer.contents != 0.0) {
-      l_distance := jm_getDistance_2__hOO(c_WaypointPathRunnableBase__uget_layerDistanceUtil(this.contents), l_targetLayer.contents, l_pathFindingLayer.contents)
+      l_distance := jm_getDistance_2__hOO__xAllBinaryLayer_AllBinaryLayer(c_WaypointPathRunnableBase__uget_layerDistanceUtil(this.contents), l_targetLayer.contents, l_pathFindingLayer.contents)
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -137,7 +137,7 @@ and c_WaypointPathRunnableBase__m_getTargetLayer_0 = (jp_this) => {
   let this = ref(jp_this)
     c_WaypointPathRunnableBase__uget_targetPathFindingLayer(this.contents)
 }
-and c_WaypointPathRunnableBase__m_setUnitLayer_1__pO = (jp_this, jp_p_unitLayer) => {
+and c_WaypointPathRunnableBase__m_setUnitLayer_1__pO__xPathFindingLayerInterface = (jp_this, jp_p_unitLayer) => {
   let this = ref(jp_this)
   let p_unitLayer = ref(jp_p_unitLayer)
   let l_unitLayer = ref(0.0)

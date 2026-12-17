@@ -77,13 +77,13 @@ and c_Points__m_getPoints_0 = (jp_this) => {
   let this = ref(jp_this)
     c_Points__uget_pointVector(this.contents)
 }
-and c_Points__m_addPoints_1__pO = (jp_this, jp_p_vector) => {
+and c_Points__m_addPoints_1__pO__xBasicArrayList = (jp_this, jp_p_vector) => {
   let this = ref(jp_this)
   let p_vector = ref(jp_p_vector)
   let l_vector = ref(0.0)
   try {
     l_vector := p_vector.contents
-    ignore(jm_addAll2_1__hO(c_Points__uget_pointVector(this.contents), l_vector.contents))
+    ignore(jm_addAll2_1__hO__xBasicArrayList(c_Points__uget_pointVector(this.contents), l_vector.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

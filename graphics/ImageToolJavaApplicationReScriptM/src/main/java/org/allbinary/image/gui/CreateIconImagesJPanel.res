@@ -144,7 +144,7 @@ and c_CreateIconImagesJPanel__m_getImageProcessorInput_0 = (jp_this) => {
   let this = ref(jp_this)
     c_CreateIconImagesJPanel__uget_imageProcessorInput(this.contents)
 }
-and c_CreateIconImagesJPanel__m_setImageProcessorInput_1__pO = (jp_this, jp_p_imageProcessorInput) => {
+and c_CreateIconImagesJPanel__m_setImageProcessorInput_1__pO__xImageProcessorInput = (jp_this, jp_p_imageProcessorInput) => {
   let this = ref(jp_this)
   let p_imageProcessorInput = ref(jp_p_imageProcessorInput)
   let l_imageProcessorInput = ref(0.0)
@@ -164,7 +164,7 @@ and c_CreateIconImagesJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addActionListener_1__hO(c_CreateIconImagesJPanel__uget_aboveJButton(this.contents), c_CreateIconImagesJPanel_2__new_1(this.contents)))
+    ignore(jm_addActionListener_1__hO__xActionListener(c_CreateIconImagesJPanel__uget_aboveJButton(this.contents), c_CreateIconImagesJPanel_2__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -172,15 +172,15 @@ and c_CreateIconImagesJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setLayout_1__hO(this.contents, l_layout.contents))
+    ignore(jm_setLayout_1__hO__xGroupLayout(this.contents, l_layout.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setHorizontalGroup_1__hU(l_layout.contents, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), jm_addGap_3__hIII(jm_addComponent_1__hO(jm_createSequentialGroup_0(l_layout.contents), c_CreateIconImagesJPanel__uget_aboveJButton(this.contents)), 0.0, 335.0, c_Short__sget_MAX_VALUE()))))
+    ignore(jm_setHorizontalGroup_1__hU(l_layout.contents, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), jm_addGap_3__hIII(jm_addComponent_1__hO__xJButton(jm_createSequentialGroup_0(l_layout.contents), c_CreateIconImagesJPanel__uget_aboveJButton(this.contents)), 0.0, 335.0, c_Short__sget_MAX_VALUE()))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setVerticalGroup_1__hU(l_layout.contents, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), jm_addContainerGap_2__hII(jm_addComponent_1__hO(jm_addContainerGap_0(jm_createSequentialGroup_0(l_layout.contents)), c_CreateIconImagesJPanel__uget_aboveJButton(this.contents)), 286.0, c_Short__sget_MAX_VALUE()))))
+    ignore(jm_setVerticalGroup_1__hU(l_layout.contents, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), jm_addContainerGap_2__hII(jm_addComponent_1__hO__xJButton(jm_addContainerGap_0(jm_createSequentialGroup_0(l_layout.contents)), c_CreateIconImagesJPanel__uget_aboveJButton(this.contents)), 286.0, c_Short__sget_MAX_VALUE()))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -189,7 +189,7 @@ and c_CreateIconImagesJPanel__m_initComponents_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CreateIconImagesJPanel__m_aboveJButtonActionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_CreateIconImagesJPanel__m_aboveJButtonActionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -455,13 +455,13 @@ and c_CreateIconImagesJPanel_2__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CreateIconImagesJPanel_2__m_actionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_CreateIconImagesJPanel_2__m_actionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_CreateIconImagesJPanel_2__u_aboveJButtonActionPerformed_1__hU(this.contents, l_evt.contents))
+    ignore(c_CreateIconImagesJPanel_2__u_aboveJButtonActionPerformed_1__hU__xActionEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

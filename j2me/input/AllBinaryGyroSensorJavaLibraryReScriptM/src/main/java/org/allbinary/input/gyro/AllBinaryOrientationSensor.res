@@ -54,7 +54,7 @@ and c_AllBinaryOrientationSensor__initFields = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AllBinaryOrientationSensor__m_setCompleteMotionGestureInputEventListener_1__pO = (jp_this, jp_p_completeMotionGestureInputEventListenerInterface) => {
+and c_AllBinaryOrientationSensor__m_setCompleteMotionGestureInputEventListener_1__pO__xCompleteMotionGestureInputEventListenerInterface = (jp_this, jp_p_completeMotionGestureInputEventListenerInterface) => {
   let this = ref(jp_this)
   let p_completeMotionGestureInputEventListenerInterface = ref(jp_p_completeMotionGestureInputEventListenerInterface)
   let l_completeMotionGestureInputEventListenerInterface = ref(0.0)

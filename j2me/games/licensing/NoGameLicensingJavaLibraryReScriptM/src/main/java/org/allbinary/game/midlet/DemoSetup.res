@@ -55,7 +55,7 @@ and c_DemoSetup__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_DemoSetup__m_init_1__pO = (jp_this, jp_p_gameMidlet) => {
+and c_DemoSetup__m_init_1__pO__xGameMidlet = (jp_this, jp_p_gameMidlet) => {
   let this = ref(jp_this)
   let p_gameMidlet = ref(jp_p_gameMidlet)
   let l_gameMidlet = ref(0.0)

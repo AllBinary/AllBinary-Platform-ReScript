@@ -37,11 +37,11 @@ and c_UpdateOrderTag__init_0 = (jp_this) => {
       throw(JReturn(0.0))
     }
     ignore(c_UpdateOrderTag__initFields(this.contents))
-    ignore(jm_setTagHelperFactory_1__hO(this.contents, c_UpdateOrderHelperFactory__new_0()))
+    ignore(jm_setTagHelperFactory_1__hO__xUpdateOrderHelperFactory(this.contents, c_UpdateOrderHelperFactory__new_0()))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setTagRequestHelperFactory_1__hO(this.contents, c_UpdateOrderHelperFactory__new_0()))
+    ignore(jm_setTagRequestHelperFactory_1__hO__xUpdateOrderHelperFactory(this.contents, c_UpdateOrderHelperFactory__new_0()))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

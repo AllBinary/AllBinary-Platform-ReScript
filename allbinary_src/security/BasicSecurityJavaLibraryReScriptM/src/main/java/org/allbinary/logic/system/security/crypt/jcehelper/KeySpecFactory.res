@@ -89,7 +89,7 @@ and c_KeySpecFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_KeySpecFactory__m_getInstance_2__pSA = (jp_this, jp_p_algorithm, jp_p_keyData) => {
+and c_KeySpecFactory__m_getInstance_2__pSA__xString_byteA = (jp_this, jp_p_algorithm, jp_p_keyData) => {
   let this = ref(jp_this)
   let p_algorithm = ref(jp_p_algorithm)
   let p_keyData = ref(jp_p_keyData)

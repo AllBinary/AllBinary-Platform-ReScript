@@ -106,7 +106,7 @@ and c_TouchButtonFactory__m_defaultList_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_TouchButtonFactory__m_toggle_2__pZO = (jp_this, jp_p_save, jp_p_list) => {
+and c_TouchButtonFactory__m_toggle_2__pZO__xboolean_BasicArrayList = (jp_this, jp_p_save, jp_p_list) => {
   let this = ref(jp_this)
   let p_save = ref(jp_p_save)
   let p_list = ref(jp_p_list)
@@ -133,7 +133,7 @@ and c_TouchButtonFactory__m_toggle_2__pZO = (jp_this, jp_p_save, jp_p_list) => {
     }
     0.0
 }
-and c_TouchButtonFactory__m_setList_1__pO = (jp_this, jp_p_list) => {
+and c_TouchButtonFactory__m_setList_1__pO__xBasicArrayList = (jp_this, jp_p_list) => {
   let this = ref(jp_this)
   let p_list = ref(jp_p_list)
   let l_list = ref(0.0)

@@ -29,7 +29,7 @@ and c_CapitalEventHandlerFactory__sset_capitalEventHandlerArray = (jp_v) => {
 }
 and c_CapitalEventHandlerFactory__clinit = () => {
   let l_index = ref(0.0)
-  let jfirst_N67645 = ref(0.0)
+  let jfirst_N68855 = ref(0.0)
   try {
     if (c_CapitalEventHandlerFactory__sinit.contents != 0.0) {
       0.0
@@ -38,21 +38,21 @@ and c_CapitalEventHandlerFactory__clinit = () => {
       ignore(c_Object__clinit())
       c_CapitalEventHandlerFactory__sv_capitalEventHandlerArray := jr_newArray(10.0)
       l_index := ji((jr_alen(c_CapitalEventHandlerFactory__sget_capitalEventHandlerArray()) -. 1.0))
-      jfirst_N67645 := 1.0
-      if !((jfirst_N67645.contents != 0.0)) {
+      jfirst_N68855 := 1.0
+      if !((jfirst_N68855.contents != 0.0)) {
         l_index := ji((l_index.contents -. 1.0))
       }
-      jfirst_N67645 := 0.0
+      jfirst_N68855 := 0.0
       try {
         while !(!((l_index.contents >= 0.0))) {
             ignore(jr_aset(c_CapitalEventHandlerFactory__sget_capitalEventHandlerArray(), l_index.contents, c_CapitalEventHandler__new_0()))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-          if !((jfirst_N67645.contents != 0.0)) {
+          if !((jfirst_N68855.contents != 0.0)) {
             l_index := ji((l_index.contents -. 1.0))
           }
-          jfirst_N67645 := 0.0
+          jfirst_N68855 := 0.0
         }
       } catch {
       | JBreak => ()
@@ -114,25 +114,25 @@ and c_CapitalEventHandlerFactory__s_getInstance_1__pO = (jp_p_groupInterface) =>
 }
 and c_CapitalEventHandlerFactory__s_removeAll_0 = () => {
   let l_index = ref(0.0)
-  let jfirst_N67944 = ref(0.0)
+  let jfirst_N69154 = ref(0.0)
   try {
     ignore(c_CapitalEventHandlerFactory__clinit())
     l_index := ji((jr_alen(c_CapitalEventHandlerFactory__sget_capitalEventHandlerArray()) -. 1.0))
-    jfirst_N67944 := 1.0
-    if !((jfirst_N67944.contents != 0.0)) {
+    jfirst_N69154 := 1.0
+    if !((jfirst_N69154.contents != 0.0)) {
       l_index := ji((l_index.contents -. 1.0))
     }
-    jfirst_N67944 := 0.0
+    jfirst_N69154 := 0.0
     try {
       while !(!((l_index.contents >= 0.0))) {
           ignore(jm_removeAllListeners_0(jr_aget(c_CapitalEventHandlerFactory__sget_capitalEventHandlerArray(), l_index.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N67944.contents != 0.0)) {
+        if !((jfirst_N69154.contents != 0.0)) {
           l_index := ji((l_index.contents -. 1.0))
         }
-        jfirst_N67944 := 0.0
+        jfirst_N69154 := 0.0
       }
     } catch {
     | JBreak => ()

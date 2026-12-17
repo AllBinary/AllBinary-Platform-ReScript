@@ -63,15 +63,15 @@ and c_Aggression__init_3 = (jp_this, jp_p_ram, jp_p_projectile, jp_p_drops) => {
       throw(JReturn(0.0))
     }
     ignore(c_Aggression__initFields(this.contents))
-    ignore(jm_setRam_1__hO(this.contents, l_ram.contents))
+    ignore(jm_setRam_1__hO__xInteger(this.contents, l_ram.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setProjectile_1__hO(this.contents, l_projectile.contents))
+    ignore(jm_setProjectile_1__hO__xInteger(this.contents, l_projectile.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setDrops_1__hO(this.contents, l_drops.contents))
+    ignore(jm_setDrops_1__hO__xInteger(this.contents, l_drops.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -101,7 +101,7 @@ and c_Aggression__m_getRam_0 = (jp_this) => {
   let this = ref(jp_this)
     c_Aggression__uget_ram(this.contents)
 }
-and c_Aggression__m_setRam_1__pO = (jp_this, jp_p_ram) => {
+and c_Aggression__m_setRam_1__pO__xInteger = (jp_this, jp_p_ram) => {
   let this = ref(jp_this)
   let p_ram = ref(jp_p_ram)
   let l_ram = ref(0.0)
@@ -113,7 +113,7 @@ and c_Aggression__m_getProjectile_0 = (jp_this) => {
   let this = ref(jp_this)
     c_Aggression__uget_projectile(this.contents)
 }
-and c_Aggression__m_setProjectile_1__pO = (jp_this, jp_p_projectile) => {
+and c_Aggression__m_setProjectile_1__pO__xInteger = (jp_this, jp_p_projectile) => {
   let this = ref(jp_this)
   let p_projectile = ref(jp_p_projectile)
   let l_projectile = ref(0.0)
@@ -125,7 +125,7 @@ and c_Aggression__m_getDrops_0 = (jp_this) => {
   let this = ref(jp_this)
     c_Aggression__uget_drops(this.contents)
 }
-and c_Aggression__m_setDrops_1__pO = (jp_this, jp_p_drops) => {
+and c_Aggression__m_setDrops_1__pO__xInteger = (jp_this, jp_p_drops) => {
   let this = ref(jp_this)
   let p_drops = ref(jp_p_drops)
   let l_drops = ref(0.0)

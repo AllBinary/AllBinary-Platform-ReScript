@@ -65,7 +65,7 @@ and c_HighScoresBase__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_HighScoresBase__m_fetchHighScores_2__pOO = (jp_this, jp_p_gameInfo, jp_p_highScoresResultsListener) => {
+and c_HighScoresBase__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener = (jp_this, jp_p_gameInfo, jp_p_highScoresResultsListener) => {
   let this = ref(jp_this)
   let p_gameInfo = ref(jp_p_gameInfo)
   let p_highScoresResultsListener = ref(jp_p_highScoresResultsListener)
@@ -83,7 +83,7 @@ and c_HighScoresBase__m_fetchHighScores_2__pOO = (jp_this, jp_p_gameInfo, jp_p_h
   | JReturn(jrv) => jrv
   }
 }
-and c_HighScoresBase__m_fetchHighScoresPreload_3__pOOZ = (jp_this, jp_p_gameInfo, jp_p_highScoresResultsListener, jp_p_preload) => {
+and c_HighScoresBase__m_fetchHighScoresPreload_3__pOOZ__xGameInfo_HighScoresResultsListener_boolean = (jp_this, jp_p_gameInfo, jp_p_highScoresResultsListener, jp_p_preload) => {
   let this = ref(jp_this)
   let p_gameInfo = ref(jp_p_gameInfo)
   let p_highScoresResultsListener = ref(jp_p_highScoresResultsListener)

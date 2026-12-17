@@ -82,14 +82,14 @@ and c_PlayerGameInputGameLayer__m_initInputProcessors_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_PlayerGameInputGameLayer__m_processInput_1__pO = (jp_this, jp_p_myManager) => {
+and c_PlayerGameInputGameLayer__m_processInput_1__pO__xAllBinaryLayerManager = (jp_this, jp_p_myManager) => {
   let this = ref(jp_this)
   let p_myManager = ref(jp_p_myManager)
   let l_myManager = ref(0.0)
     l_myManager := p_myManager.contents
     0.0
 }
-and c_PlayerGameInputGameLayer__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_PlayerGameInputGameLayer__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)

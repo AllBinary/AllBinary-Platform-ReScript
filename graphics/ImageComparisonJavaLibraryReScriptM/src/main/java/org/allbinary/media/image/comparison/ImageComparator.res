@@ -62,7 +62,7 @@ and c_ImageComparator__new_1 = (jp_p_imageComparatorConstraintsInterface) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageComparator__m_process_2__pOO = (jp_this, jp_p_imageComparisonInfo, jp_p_point) => {
+and c_ImageComparator__m_process_2__pOO__xImageComparisonResult_GPoint = (jp_this, jp_p_imageComparisonInfo, jp_p_point) => {
   let this = ref(jp_this)
   let p_imageComparisonInfo = ref(jp_p_imageComparisonInfo)
   let p_point = ref(jp_p_point)
@@ -81,7 +81,7 @@ and c_ImageComparator__m_process_2__pOO = (jp_this, jp_p_imageComparisonInfo, jp
   try {
     l_imageComparisonInfo := p_imageComparisonInfo.contents
     l_point := p_point.contents
-    l_isCollsionWithAvoidRectangles := jm_isCollisionWithAvoidRectangles_1__hO(c_ImageComparator__uget_imageComparatorConstraintsInterface(this.contents), l_point.contents)
+    l_isCollsionWithAvoidRectangles := jm_isCollisionWithAvoidRectangles_1__hO__xGPoint(c_ImageComparator__uget_imageComparatorConstraintsInterface(this.contents), l_point.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -102,7 +102,7 @@ and c_ImageComparator__m_process_2__pOO = (jp_this, jp_p_imageComparisonInfo, jp
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      l_colorCacheable := jm_get_1__hO(l_automaticCacheInterface.contents, l_colorInteger.contents)
+      l_colorCacheable := jm_get_1__hO__xInteger(l_automaticCacheInterface.contents, l_colorInteger.contents)
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -114,7 +114,7 @@ and c_ImageComparator__m_process_2__pOO = (jp_this, jp_p_imageComparisonInfo, jp
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      l_colorCacheable2 := jm_get_1__hO(l_automaticCacheInterface.contents, l_colorInteger.contents)
+      l_colorCacheable2 := jm_get_1__hO__xInteger(l_automaticCacheInterface.contents, l_colorInteger.contents)
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -122,7 +122,7 @@ and c_ImageComparator__m_process_2__pOO = (jp_this, jp_p_imageComparisonInfo, jp
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      if ((jm_isColorAllowed_3__hIOO(c_ImageComparator__uget_imageComparatorConstraintsInterface(this.contents), 0.0, l_point.contents, l_color.contents) != 0.0) || (jm_isColorAllowed_3__hIOO(c_ImageComparator__uget_imageComparatorConstraintsInterface(this.contents), 1.0, l_point.contents, l_color2.contents) != 0.0)) {
+      if ((jm_isColorAllowed_3__hIOO__xint_GPoint_Color(c_ImageComparator__uget_imageComparatorConstraintsInterface(this.contents), 0.0, l_point.contents, l_color.contents) != 0.0) || (jm_isColorAllowed_3__hIOO__xint_GPoint_Color(c_ImageComparator__uget_imageComparatorConstraintsInterface(this.contents), 1.0, l_point.contents, l_color2.contents) != 0.0)) {
         if (jr_iabs(ji((l_rgb1.contents -. l_rgb2.contents))) <= jm_getTolerance_0(l_imageComparisonInfo.contents)) {
           ignore(jsetf_pixelsThatMatch(l_imageComparisonInfo.contents, ji((jgetf_pixelsThatMatch(l_imageComparisonInfo.contents) +. 1.0))))
         } else {
@@ -140,7 +140,7 @@ and c_ImageComparator__m_process_2__pOO = (jp_this, jp_p_imageComparisonInfo, jp
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageComparator__m_compare_5__pOOOOI = (jp_this, jp_p_bufferedImage1, jp_p_bufferedImage2, jp_p_frameOne, jp_p_frameTwo, jp_p_tolerance) => {
+and c_ImageComparator__m_compare_5__pOOOOI__xBufferedImage_BufferedImage_Long_Long_int = (jp_this, jp_p_bufferedImage1, jp_p_bufferedImage2, jp_p_frameOne, jp_p_frameTwo, jp_p_tolerance) => {
   let this = ref(jp_this)
   let p_bufferedImage1 = ref(jp_p_bufferedImage1)
   let p_bufferedImage2 = ref(jp_p_bufferedImage2)
@@ -157,9 +157,9 @@ and c_ImageComparator__m_compare_5__pOOOOI = (jp_this, jp_p_bufferedImage1, jp_p
     l_frameOne := p_frameOne.contents
     l_frameTwo := p_frameTwo.contents
     l_tolerance := p_tolerance.contents
-    jm_compare_6__hOOOOIS(this.contents, l_bufferedImage1.contents, l_bufferedImage2.contents, l_frameOne.contents, l_frameTwo.contents, l_tolerance.contents, jgetf_EMPTY_STRING(c_StringUtil__s_getInstance_0()))
+    jm_compare_6__hOOOOIS__xBufferedImage_BufferedImage_Long_Long_int_String(this.contents, l_bufferedImage1.contents, l_bufferedImage2.contents, l_frameOne.contents, l_frameTwo.contents, l_tolerance.contents, jgetf_EMPTY_STRING(c_StringUtil__s_getInstance_0()))
 }
-and c_ImageComparator__m_compare_6__pOOOOIS = (jp_this, jp_p_bufferedImage1, jp_p_bufferedImage2, jp_p_frameOne, jp_p_frameTwo, jp_p_tolerance, jp_p_name) => {
+and c_ImageComparator__m_compare_6__pOOOOIS__xBufferedImage_BufferedImage_Long_Long_int_String = (jp_this, jp_p_bufferedImage1, jp_p_bufferedImage2, jp_p_frameOne, jp_p_frameTwo, jp_p_tolerance, jp_p_name) => {
   let this = ref(jp_this)
   let p_bufferedImage1 = ref(jp_p_bufferedImage1)
   let p_bufferedImage2 = ref(jp_p_bufferedImage2)

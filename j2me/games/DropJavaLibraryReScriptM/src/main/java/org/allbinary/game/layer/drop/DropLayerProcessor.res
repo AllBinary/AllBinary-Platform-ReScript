@@ -72,7 +72,7 @@ and c_DropLayerProcessor__s_getInstance_0 = () => {
     ignore(c_DropLayerProcessor__clinit())
     c_DropLayerProcessor__sget_LAYER_PROCESSOR()
 }
-and c_DropLayerProcessor__m_process_1__pO = (jp_this, jp_p_allBinaryLayerManager) => {
+and c_DropLayerProcessor__m_process_1__pO__xAllBinaryLayerManager = (jp_this, jp_p_allBinaryLayerManager) => {
   let this = ref(jp_this)
   let p_allBinaryLayerManager = ref(jp_p_allBinaryLayerManager)
   let l_allBinaryLayerManager = ref(0.0)
@@ -81,7 +81,7 @@ and c_DropLayerProcessor__m_process_1__pO = (jp_this, jp_p_allBinaryLayerManager
   let l_layerInterface = ref(0.0)
   let l_dropLayerInterface = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N70131 = ref(0.0)
+  let jfirst_N70146 = ref(0.0)
   try {
     l_allBinaryLayerManager := p_allBinaryLayerManager.contents
     l_list := jm_getList_0(this.contents)
@@ -95,11 +95,11 @@ and c_DropLayerProcessor__m_process_1__pO = (jp_this, jp_p_allBinaryLayerManager
     l_layerInterface := 0.0
     l_dropLayerInterface := 0.0
     l_index := 0.0
-    jfirst_N70131 := 1.0
-    if !((jfirst_N70131.contents != 0.0)) {
+    jfirst_N70146 := 1.0
+    if !((jfirst_N70146.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N70131 := 0.0
+    jfirst_N70146 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_layerInterface := jr_aget(jgetf_objectArray(l_list.contents), l_index.contents)
@@ -115,10 +115,10 @@ and c_DropLayerProcessor__m_process_1__pO = (jp_this, jp_p_allBinaryLayerManager
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N70131.contents != 0.0)) {
+        if !((jfirst_N70146.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N70131 := 0.0
+        jfirst_N70146 := 0.0
       }
     } catch {
     | JBreak => ()

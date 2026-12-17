@@ -71,7 +71,7 @@ and c_NoHardwareComponent__s_getInstance_0 = () => {
     ignore(c_NoHardwareComponent__clinit())
     c_NoHardwareComponent__sget_instance()
 }
-and c_NoHardwareComponent__m_compareTo_1__pO = (jp_this, jp_p_componentInterface) => {
+and c_NoHardwareComponent__m_compareTo_1__pO__xHardwareComponentInterface = (jp_this, jp_p_componentInterface) => {
   let this = ref(jp_this)
   let p_componentInterface = ref(jp_p_componentInterface)
   let l_componentInterface = ref(0.0)

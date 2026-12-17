@@ -93,7 +93,7 @@ and c_DemoGameMidlet__m_createDemoGameCanvasRunnableInterface_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_DemoGameMidlet__m_createGameCanvasRunnable_1__pO = (jp_this, jp_p_allBinaryGameLayerManager) => {
+and c_DemoGameMidlet__m_createGameCanvasRunnable_1__pO__xAllBinaryGameLayerManager = (jp_this, jp_p_allBinaryGameLayerManager) => {
   let this = ref(jp_this)
   let p_allBinaryGameLayerManager = ref(jp_p_allBinaryGameLayerManager)
   let l_allBinaryGameLayerManager = ref(0.0)
@@ -136,7 +136,7 @@ and c_DemoGameMidlet__m_setDemo_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_runTask_1__hO(c_PrimaryThreadPool__s_getInstance_0(), c_DemoRunnable__new_1(this.contents)))
+    ignore(jm_runTask_1__hO__xDemoRunnable(c_PrimaryThreadPool__s_getInstance_0(), c_DemoRunnable__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -172,7 +172,7 @@ and c_DemoGameMidlet__m_createGame_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_runTask_1__hO(c_PrimaryThreadPool__s_getInstance_0(), c_CreateGameRunnable__new_2(this.contents, l_hashtable.contents)))
+    ignore(jm_runTask_1__hO__xCreateGameRunnable(c_PrimaryThreadPool__s_getInstance_0(), c_CreateGameRunnable__new_2(this.contents, l_hashtable.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

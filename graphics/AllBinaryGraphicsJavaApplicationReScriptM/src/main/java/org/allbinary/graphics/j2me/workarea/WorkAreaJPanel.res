@@ -79,7 +79,7 @@ and c_WorkAreaJPanel__init_4 = (jp_this, jp_p_name, jp_p_dimension, jp_p_x, jp_p
     try {
       while !((jexc.contents != 0.0)) {
           ignore(c_WorkAreaJPanel__uset_name(this.contents, l_name.contents))
-          ignore(jm_initMyComponents_1__hO(this.contents, l_dimension.contents))
+          ignore(jm_initMyComponents_1__hO__xDimension(this.contents, l_dimension.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -91,7 +91,7 @@ and c_WorkAreaJPanel__init_4 = (jp_this, jp_p_name, jp_p_dimension, jp_p_x, jp_p
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_add_1__hO(c_WorkAreaJPanel__uget_canvasJPanelList(this.contents), l_canvasJPanel.contents))
+          ignore(jm_add_1__hO__xCanvasJPanel(c_WorkAreaJPanel__uget_canvasJPanelList(this.contents), l_canvasJPanel.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -100,7 +100,7 @@ and c_WorkAreaJPanel__init_4 = (jp_this, jp_p_name, jp_p_dimension, jp_p_x, jp_p
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_add_1__hO(c_WorkAreaJPanel__uget_canvasHolderJPanel(this.contents), l_canvasJPanel.contents))
+          ignore(jm_add_1__hO__xComponent(c_WorkAreaJPanel__uget_canvasHolderJPanel(this.contents), l_canvasJPanel.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -153,7 +153,7 @@ and c_WorkAreaJPanel__init_2 = (jp_this, jp_p_workAreaDom, jp_p_dimension) => {
   let l_canvasNodeList = ref(0.0)
   let l_numberOfFrames = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N75398 = ref(0.0)
+  let jfirst_N75513 = ref(0.0)
   let l_node = ref(0.0)
   let l_canvasJPanel = ref(0.0)
   let l_e = ref(0.0)
@@ -172,7 +172,7 @@ and c_WorkAreaJPanel__init_2 = (jp_this, jp_p_workAreaDom, jp_p_dimension) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_initMyComponents_1__hO(this.contents, l_dimension.contents))
+          ignore(jm_initMyComponents_1__hO__xDimension(this.contents, l_dimension.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -185,11 +185,11 @@ and c_WorkAreaJPanel__init_2 = (jp_this, jp_p_workAreaDom, jp_p_dimension) => {
             throw(JBreak)
           }
           l_index := 0.0
-          jfirst_N75398 := 1.0
-          if !((jfirst_N75398.contents != 0.0)) {
+          jfirst_N75513 := 1.0
+          if !((jfirst_N75513.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N75398 := 0.0
+          jfirst_N75513 := 0.0
           try {
             while !(!((l_index.contents < l_numberOfFrames.contents))) {
                 l_node := jm_get_1__hI(l_canvasNodeList.contents, l_index.contents)
@@ -200,14 +200,14 @@ and c_WorkAreaJPanel__init_2 = (jp_this, jp_p_workAreaDom, jp_p_dimension) => {
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                ignore(jm_add_1__hO(c_WorkAreaJPanel__uget_canvasJPanelList(this.contents), l_canvasJPanel.contents))
+                ignore(jm_add_1__hO__xCanvasJPanel(c_WorkAreaJPanel__uget_canvasJPanelList(this.contents), l_canvasJPanel.contents))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-              if !((jfirst_N75398.contents != 0.0)) {
+              if !((jfirst_N75513.contents != 0.0)) {
                 l_index := ji((l_index.contents +. 1.0))
               }
-              jfirst_N75398 := 0.0
+              jfirst_N75513 := 0.0
             }
           } catch {
           | JBreak => ()
@@ -216,7 +216,7 @@ and c_WorkAreaJPanel__init_2 = (jp_this, jp_p_workAreaDom, jp_p_dimension) => {
             throw(JBreak)
           }
           ignore(c_WorkAreaJPanel__uset_selectedFrame(this.contents, 0.0))
-          ignore(jm_add_1__hO(c_WorkAreaJPanel__uget_canvasHolderJPanel(this.contents), jm_getCurrentFrame_0(this.contents)))
+          ignore(jm_add_1__hO__xComponent(c_WorkAreaJPanel__uget_canvasHolderJPanel(this.contents), jm_getCurrentFrame_0(this.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -268,7 +268,7 @@ and c_WorkAreaJPanel__new_2 = (jp_p_workAreaDom, jp_p_dimension) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_WorkAreaJPanel__m_initMyComponents_1__pO = (jp_this, jp_p_dimension) => {
+and c_WorkAreaJPanel__m_initMyComponents_1__pO__xDimension = (jp_this, jp_p_dimension) => {
   let this = ref(jp_this)
   let p_dimension = ref(jp_p_dimension)
   let l_dimension = ref(0.0)
@@ -285,15 +285,15 @@ and c_WorkAreaJPanel__m_initMyComponents_1__pO = (jp_this, jp_p_dimension) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setSize_1__hO(c_WorkAreaJPanel__uget_canvasHolderJPanel(this.contents), l_dimension.contents))
+    ignore(jm_setSize_1__hO__xDimension(c_WorkAreaJPanel__uget_canvasHolderJPanel(this.contents), l_dimension.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setLayout_1__hO(c_WorkAreaJPanel__uget_canvasHolderJPanel(this.contents), c_GridLayout__new_2(1.0, 1.0)))
+    ignore(jm_setLayout_1__hO__xGridLayout(c_WorkAreaJPanel__uget_canvasHolderJPanel(this.contents), c_GridLayout__new_2(1.0, 1.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setSize_1__hO(this.contents, l_dimension.contents))
+    ignore(jm_setSize_1__hO__xDimension(this.contents, l_dimension.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -309,7 +309,7 @@ and c_WorkAreaJPanel__m_initMyComponents_1__pO = (jp_this, jp_p_dimension) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setLayout_1__hO(c_WorkAreaJPanel__uget_innerJPanel(this.contents), l_gridBagLayout.contents))
+    ignore(jm_setLayout_1__hO__xGridBagLayout(c_WorkAreaJPanel__uget_innerJPanel(this.contents), l_gridBagLayout.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -323,11 +323,11 @@ and c_WorkAreaJPanel__m_initMyComponents_1__pO = (jp_this, jp_p_dimension) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setConstraints_2__hOO(l_gridBagLayout.contents, l_toolJPanel.contents, l_gridBagConstraints.contents))
+    ignore(jm_setConstraints_2__hOO__xToolJPanel_GridBagConstraints(l_gridBagLayout.contents, l_toolJPanel.contents, l_gridBagConstraints.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_add_1__hO(c_WorkAreaJPanel__uget_innerJPanel(this.contents), l_toolJPanel.contents))
+    ignore(jm_add_1__hO__xToolJPanel(c_WorkAreaJPanel__uget_innerJPanel(this.contents), l_toolJPanel.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -371,7 +371,7 @@ and c_WorkAreaJPanel__m_initMyComponents_1__pO = (jp_this, jp_p_dimension) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_MyCanvasEventService__s_addListener_1__hO(this.contents))
+    ignore(c_MyCanvasEventService__s_addListener_1__hO__xMyCanvasEventListener(this.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -385,7 +385,7 @@ and c_WorkAreaJPanel__m_getCanvasHashMap_0 = (jp_this) => {
   let l_canvasJPanelHashMap = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N77447 = ref(0.0)
+  let jfirst_N77562 = ref(0.0)
   let l_canvasJPanel = ref(0.0)
   try {
     l_canvasJPanelHashMap := jm_createHashMap_0(c_StdUtil__s_getInstance_0())
@@ -397,11 +397,11 @@ and c_WorkAreaJPanel__m_getCanvasHashMap_0 = (jp_this) => {
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N77447 := 1.0
-    if !((jfirst_N77447.contents != 0.0)) {
+    jfirst_N77562 := 1.0
+    if !((jfirst_N77562.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N77447 := 0.0
+    jfirst_N77562 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_canvasJPanel := jm_get_1__hI(c_WorkAreaJPanel__uget_canvasJPanelList(this.contents), l_index.contents)
@@ -412,10 +412,10 @@ and c_WorkAreaJPanel__m_getCanvasHashMap_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N77447.contents != 0.0)) {
+        if !((jfirst_N77562.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N77447 := 0.0
+        jfirst_N77562 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -469,7 +469,7 @@ and c_WorkAreaJPanel__m_disableCanvas_0 = (jp_this) => {
 and c_WorkAreaJPanel__m_enableCanvas_0 = (jp_this) => {
   let this = ref(jp_this)
   try {
-    ignore(jm_add_1__hO(c_WorkAreaJPanel__uget_canvasHolderJPanel(this.contents), jm_getCurrentFrame_0(this.contents)))
+    ignore(jm_add_1__hO__xComponent(c_WorkAreaJPanel__uget_canvasHolderJPanel(this.contents), jm_getCurrentFrame_0(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -521,7 +521,7 @@ and c_WorkAreaJPanel__m_changeZoom_1__pI = (jp_this, jp_p_factor) => {
   let l_factor = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N78385 = ref(0.0)
+  let jfirst_N78500 = ref(0.0)
   let l_canvasJPanel = ref(0.0)
   try {
     l_factor := p_factor.contents
@@ -530,11 +530,11 @@ and c_WorkAreaJPanel__m_changeZoom_1__pI = (jp_this, jp_p_factor) => {
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N78385 := 1.0
-    if !((jfirst_N78385.contents != 0.0)) {
+    jfirst_N78500 := 1.0
+    if !((jfirst_N78500.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N78385 := 0.0
+    jfirst_N78500 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_canvasJPanel := jm_get_1__hI(c_WorkAreaJPanel__uget_canvasJPanelList(this.contents), l_index.contents)
@@ -545,10 +545,10 @@ and c_WorkAreaJPanel__m_changeZoom_1__pI = (jp_this, jp_p_factor) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N78385.contents != 0.0)) {
+        if !((jfirst_N78500.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N78385 := 0.0
+        jfirst_N78500 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -565,14 +565,14 @@ and c_WorkAreaJPanel__m_getCurrentFrame_0 = (jp_this) => {
   let this = ref(jp_this)
     jm_get_1__hI(c_WorkAreaJPanel__uget_canvasJPanelList(this.contents), c_WorkAreaJPanel__uget_selectedFrame(this.contents))
 }
-and c_WorkAreaJPanel__m_initDuplicate_1__pO = (jp_this, jp_p_newCanvasJPanel) => {
+and c_WorkAreaJPanel__m_initDuplicate_1__pO__xCanvasJPanel = (jp_this, jp_p_newCanvasJPanel) => {
   let this = ref(jp_this)
   let p_newCanvasJPanel = ref(jp_p_newCanvasJPanel)
   let l_newCanvasJPanel = ref(0.0)
   try {
     l_newCanvasJPanel := p_newCanvasJPanel.contents
     if (l_newCanvasJPanel.contents != 0.0) {
-      ignore(jm_add_1__hO(c_WorkAreaJPanel__uget_canvasJPanelList(this.contents), l_newCanvasJPanel.contents))
+      ignore(jm_add_1__hO__xCanvasJPanel(c_WorkAreaJPanel__uget_canvasJPanelList(this.contents), l_newCanvasJPanel.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -586,7 +586,7 @@ and c_WorkAreaJPanel__m_initDuplicate_1__pO = (jp_this, jp_p_newCanvasJPanel) =>
   | JReturn(jrv) => jrv
   }
 }
-and c_WorkAreaJPanel__m_duplicate_1__pO = (jp_this, jp_p_treeNode) => {
+and c_WorkAreaJPanel__m_duplicate_1__pO__xMutableTreeNode = (jp_this, jp_p_treeNode) => {
   let this = ref(jp_this)
   let p_treeNode = ref(jp_p_treeNode)
   let l_treeNode = ref(0.0)
@@ -599,8 +599,8 @@ and c_WorkAreaJPanel__m_duplicate_1__pO = (jp_this, jp_p_treeNode) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    if (jm_containsKey_1__hO(l_canvasJPanelHashMap.contents, l_treeNode.contents) != 0.0) {
-      l_frameInteger := jm_get_1__hO(l_canvasJPanelHashMap.contents, l_treeNode.contents)
+    if (jm_containsKey_1__hO__xMutableTreeNode(l_canvasJPanelHashMap.contents, l_treeNode.contents) != 0.0) {
+      l_frameInteger := jm_get_1__hO__xMutableTreeNode(l_canvasJPanelHashMap.contents, l_treeNode.contents)
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -626,7 +626,7 @@ and c_WorkAreaJPanel__m_autoRotate_2__pII = (jp_this, jp_p_increments, jp_p_tota
   let l_totalAngle = ref(0.0)
   let l_incrementAngle = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N79237 = ref(0.0)
+  let jfirst_N79352 = ref(0.0)
   let l_canvasJPanel = ref(0.0)
   let l_newCanvasJPanel = ref(0.0)
   try {
@@ -634,11 +634,11 @@ and c_WorkAreaJPanel__m_autoRotate_2__pII = (jp_this, jp_p_increments, jp_p_tota
     l_totalAngle := p_totalAngle.contents
     l_incrementAngle := (jidiv(l_totalAngle.contents, l_increments.contents))
     l_index := 1.0
-    jfirst_N79237 := 1.0
-    if !((jfirst_N79237.contents != 0.0)) {
+    jfirst_N79352 := 1.0
+    if !((jfirst_N79352.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N79237 := 0.0
+    jfirst_N79352 := 0.0
     try {
       while !(!((l_index.contents < l_increments.contents))) {
           l_canvasJPanel := jm_getCurrentFrame_0(this.contents)
@@ -653,14 +653,14 @@ and c_WorkAreaJPanel__m_autoRotate_2__pII = (jp_this, jp_p_increments, jp_p_tota
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_initDuplicate_1__hO(this.contents, l_newCanvasJPanel.contents))
+          ignore(jm_initDuplicate_1__hO__xCanvasJPanel(this.contents, l_newCanvasJPanel.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N79237.contents != 0.0)) {
+        if !((jfirst_N79352.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N79237 := 0.0
+        jfirst_N79352 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -697,18 +697,18 @@ and c_WorkAreaJPanel__m_autoExplode_2__pII = (jp_this, jp_p_numberOfFrames, jp_p
   let l_numberOfFrames = ref(0.0)
   let l_explodeType = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N79638 = ref(0.0)
+  let jfirst_N79753 = ref(0.0)
   let l_canvasJPanel = ref(0.0)
   let l_newCanvasJPanel = ref(0.0)
   try {
     l_numberOfFrames := p_numberOfFrames.contents
     l_explodeType := p_explodeType.contents
     l_index := 1.0
-    jfirst_N79638 := 1.0
-    if !((jfirst_N79638.contents != 0.0)) {
+    jfirst_N79753 := 1.0
+    if !((jfirst_N79753.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N79638 := 0.0
+    jfirst_N79753 := 0.0
     try {
       while !(!((l_index.contents < l_numberOfFrames.contents))) {
           l_canvasJPanel := jm_getCurrentFrame_0(this.contents)
@@ -723,14 +723,14 @@ and c_WorkAreaJPanel__m_autoExplode_2__pII = (jp_this, jp_p_numberOfFrames, jp_p
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_initDuplicate_1__hO(this.contents, l_newCanvasJPanel.contents))
+          ignore(jm_initDuplicate_1__hO__xCanvasJPanel(this.contents, l_newCanvasJPanel.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N79638.contents != 0.0)) {
+        if !((jfirst_N79753.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N79638 := 0.0
+        jfirst_N79753 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -760,7 +760,7 @@ and c_WorkAreaJPanel__m_autoMirror_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_initDuplicate_1__hO(this.contents, l_newCanvasJPanel.contents))
+    ignore(jm_initDuplicate_1__hO__xCanvasJPanel(this.contents, l_newCanvasJPanel.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -786,7 +786,7 @@ and c_WorkAreaJPanel__m_select_1__pI = (jp_this, jp_p_index) => {
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
-        ignore(jm_add_1__hO(c_WorkAreaJPanel__uget_canvasHolderJPanel(this.contents), l_canvasJPanel.contents))
+        ignore(jm_add_1__hO__xCanvasJPanel(c_WorkAreaJPanel__uget_canvasHolderJPanel(this.contents), l_canvasJPanel.contents))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
@@ -810,7 +810,7 @@ and c_WorkAreaJPanel__m_select_1__pI = (jp_this, jp_p_index) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_WorkAreaJPanel__m_select_1__pO = (jp_this, jp_p_treeNode) => {
+and c_WorkAreaJPanel__m_select_1__pO__xMutableTreeNode = (jp_this, jp_p_treeNode) => {
   let this = ref(jp_this)
   let p_treeNode = ref(jp_p_treeNode)
   let l_treeNode = ref(0.0)
@@ -822,7 +822,7 @@ and c_WorkAreaJPanel__m_select_1__pO = (jp_this, jp_p_treeNode) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_frameInteger := jm_get_1__hO(l_canvasJPanelHashMap.contents, l_treeNode.contents)
+    l_frameInteger := jm_get_1__hO__xMutableTreeNode(l_canvasJPanelHashMap.contents, l_treeNode.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -849,7 +849,7 @@ and c_WorkAreaJPanel__m_toDocument_0 = (jp_this) => {
   let l_framesNode = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N81123 = ref(0.0)
+  let jfirst_N81238 = ref(0.0)
   let l_canvasJPanel = ref(0.0)
   try {
     ignore(c_WorkAreaJPanel__sset_document(jm_createDocument_0(c_DomHelper__s_getInstance_0())))
@@ -868,7 +868,7 @@ and c_WorkAreaJPanel__m_toDocument_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hO(l_nameNode.contents, l_nameTextNode.contents))
+    ignore(jm_appendChild_1__hO__xNode(l_nameNode.contents, l_nameTextNode.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -881,11 +881,11 @@ and c_WorkAreaJPanel__m_toDocument_0 = (jp_this) => {
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N81123 := 1.0
-    if !((jfirst_N81123.contents != 0.0)) {
+    jfirst_N81238 := 1.0
+    if !((jfirst_N81238.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N81123 := 0.0
+    jfirst_N81238 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_canvasJPanel := jm_get_1__hI(c_WorkAreaJPanel__uget_canvasJPanelList(this.contents), l_index.contents)
@@ -896,10 +896,10 @@ and c_WorkAreaJPanel__m_toDocument_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N81123.contents != 0.0)) {
+        if !((jfirst_N81238.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N81123 := 0.0
+        jfirst_N81238 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -907,15 +907,15 @@ and c_WorkAreaJPanel__m_toDocument_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hO(l_workAreaNode.contents, l_nameNode.contents))
+    ignore(jm_appendChild_1__hO__xNode(l_workAreaNode.contents, l_nameNode.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hO(l_workAreaNode.contents, l_framesNode.contents))
+    ignore(jm_appendChild_1__hO__xNode(l_workAreaNode.contents, l_framesNode.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hO(c_WorkAreaJPanel__sget_document(), l_workAreaNode.contents))
+    ignore(jm_appendChild_1__hO__xNode(c_WorkAreaJPanel__sget_document(), l_workAreaNode.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -931,11 +931,11 @@ and c_WorkAreaJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_WorkAreaJPanel__u_setLayout_1__hO(this.contents, c_GridLayout__new_2(1.0, 1.0)))
+    ignore(c_WorkAreaJPanel__u_setLayout_1__hO__xGridLayout(this.contents, c_GridLayout__new_2(1.0, 1.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addKeyListener_1__hO(c_WorkAreaJPanel__uget_innerJPanel(this.contents), c_WorkAreaJPanel_1__new_1(this.contents)))
+    ignore(jm_addKeyListener_1__hO__xKeyAdapter(c_WorkAreaJPanel__uget_innerJPanel(this.contents), c_WorkAreaJPanel_1__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -948,7 +948,7 @@ and c_WorkAreaJPanel__m_initComponents_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_WorkAreaJPanel__m_innerJPanelKeyReleased_1__pO = (jp_this, jp_p_evt) => {
+and c_WorkAreaJPanel__m_innerJPanelKeyReleased_1__pO__xAwtKeyEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -963,7 +963,7 @@ and c_WorkAreaJPanel__m_innerJPanelKeyReleased_1__pO = (jp_this, jp_p_evt) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_WorkAreaJPanel__m_innerJPanelKeyPressed_1__pO = (jp_this, jp_p_evt) => {
+and c_WorkAreaJPanel__m_innerJPanelKeyPressed_1__pO__xAwtKeyEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -978,7 +978,7 @@ and c_WorkAreaJPanel__m_innerJPanelKeyPressed_1__pO = (jp_this, jp_p_evt) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_WorkAreaJPanel__m_innerJPanelKeyTyped_1__pO = (jp_this, jp_p_evt) => {
+and c_WorkAreaJPanel__m_innerJPanelKeyTyped_1__pO__xAwtKeyEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -993,13 +993,13 @@ and c_WorkAreaJPanel__m_innerJPanelKeyTyped_1__pO = (jp_this, jp_p_evt) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_WorkAreaJPanel__m_keyPressed_1__pO = (jp_this, jp_p_keyEvent) => {
+and c_WorkAreaJPanel__m_keyPressed_1__pO__xAwtKeyEvent = (jp_this, jp_p_keyEvent) => {
   let this = ref(jp_this)
   let p_keyEvent = ref(jp_p_keyEvent)
   let l_keyEvent = ref(0.0)
   try {
     l_keyEvent := p_keyEvent.contents
-    ignore(jm_keyPressed_1__hO(jm_getCurrentFrame_0(this.contents), l_keyEvent.contents))
+    ignore(jm_keyPressed_1__hO__xAwtKeyEvent(jm_getCurrentFrame_0(this.contents), l_keyEvent.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -1008,21 +1008,21 @@ and c_WorkAreaJPanel__m_keyPressed_1__pO = (jp_this, jp_p_keyEvent) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_WorkAreaJPanel__m_keyReleased_1__pO = (jp_this, jp_p_keyEvent) => {
+and c_WorkAreaJPanel__m_keyReleased_1__pO__xAwtKeyEvent = (jp_this, jp_p_keyEvent) => {
   let this = ref(jp_this)
   let p_keyEvent = ref(jp_p_keyEvent)
   let l_keyEvent = ref(0.0)
     l_keyEvent := p_keyEvent.contents
     0.0
 }
-and c_WorkAreaJPanel__m_keyTyped_1__pO = (jp_this, jp_p_keyEvent) => {
+and c_WorkAreaJPanel__m_keyTyped_1__pO__xAwtKeyEvent = (jp_this, jp_p_keyEvent) => {
   let this = ref(jp_this)
   let p_keyEvent = ref(jp_p_keyEvent)
   let l_keyEvent = ref(0.0)
     l_keyEvent := p_keyEvent.contents
     0.0
 }
-and c_WorkAreaJPanel__m_delete_1__pO = (jp_this, jp_p_evt) => {
+and c_WorkAreaJPanel__m_delete_1__pO__xMyCanvasEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -1057,7 +1057,7 @@ and c_WorkAreaJPanel__m_delete_1__pO = (jp_this, jp_p_evt) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_WorkAreaJPanel__m_duplicate_1__pO = (jp_this, jp_p_evt) => {
+and c_WorkAreaJPanel__m_duplicate_1__pO__xMyCanvasEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -1072,7 +1072,7 @@ and c_WorkAreaJPanel__m_duplicate_1__pO = (jp_this, jp_p_evt) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_WorkAreaJPanel__m_select_1__pO = (jp_this, jp_p_evt) => {
+and c_WorkAreaJPanel__m_select_1__pO__xMyCanvasEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -1091,7 +1091,7 @@ and c_WorkAreaJPanel__m_select_1__pO = (jp_this, jp_p_evt) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_WorkAreaJPanel__m_rotate_1__pO = (jp_this, jp_p_evt) => {
+and c_WorkAreaJPanel__m_rotate_1__pO__xMyCanvasEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -1136,7 +1136,7 @@ and c_WorkAreaJPanel__m_rotate_1__pO = (jp_this, jp_p_evt) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_WorkAreaJPanel__m_explode_1__pO = (jp_this, jp_p_evt) => {
+and c_WorkAreaJPanel__m_explode_1__pO__xMyCanvasEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -1151,7 +1151,7 @@ and c_WorkAreaJPanel__m_explode_1__pO = (jp_this, jp_p_evt) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_WorkAreaJPanel__m_autoExplode_1__pO = (jp_this, jp_p_evt) => {
+and c_WorkAreaJPanel__m_autoExplode_1__pO__xMyCanvasEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -1183,7 +1183,7 @@ and c_WorkAreaJPanel__m_center_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_WorkAreaJPanel__m_center_1__pO = (jp_this, jp_p_evt) => {
+and c_WorkAreaJPanel__m_center_1__pO__xMyCanvasEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -1202,7 +1202,7 @@ and c_WorkAreaJPanel__m_run_0 = (jp_this) => {
   let this = ref(jp_this)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N83661 = ref(0.0)
+  let jfirst_N83776 = ref(0.0)
   let l_e = ref(0.0)
   try {
     try {
@@ -1215,11 +1215,11 @@ and c_WorkAreaJPanel__m_run_0 = (jp_this) => {
                     throw(JBreak)
                   }
                   l_index := 0.0
-                  jfirst_N83661 := 1.0
-                  if !((jfirst_N83661.contents != 0.0)) {
+                  jfirst_N83776 := 1.0
+                  if !((jfirst_N83776.contents != 0.0)) {
                     l_index := ji((l_index.contents +. 1.0))
                   }
-                  jfirst_N83661 := 0.0
+                  jfirst_N83776 := 0.0
                   try {
                     while !(!((l_index.contents < l_size.contents))) {
                         if (jnot(jm_isPlaying_0(this.contents)) != 0.0) {
@@ -1233,10 +1233,10 @@ and c_WorkAreaJPanel__m_run_0 = (jp_this) => {
                         if (jexc.contents != 0.0) {
                           throw(JBreak)
                         }
-                      if !((jfirst_N83661.contents != 0.0)) {
+                      if !((jfirst_N83776.contents != 0.0)) {
                         l_index := ji((l_index.contents +. 1.0))
                       }
-                      jfirst_N83661 := 0.0
+                      jfirst_N83776 := 0.0
                     }
                   } catch {
                   | JBreak => ()
@@ -1307,13 +1307,13 @@ and c_WorkAreaJPanel_1__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_WorkAreaJPanel_1__m_keyTyped_1__pO = (jp_this, jp_p_evt) => {
+and c_WorkAreaJPanel_1__m_keyTyped_1__pO__xAwtKeyEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_WorkAreaJPanel_1__u_innerJPanelKeyTyped_1__hU(this.contents, l_evt.contents))
+    ignore(c_WorkAreaJPanel_1__u_innerJPanelKeyTyped_1__hU__xAwtKeyEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -1322,13 +1322,13 @@ and c_WorkAreaJPanel_1__m_keyTyped_1__pO = (jp_this, jp_p_evt) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_WorkAreaJPanel_1__m_keyPressed_1__pO = (jp_this, jp_p_evt) => {
+and c_WorkAreaJPanel_1__m_keyPressed_1__pO__xAwtKeyEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_WorkAreaJPanel_1__u_innerJPanelKeyPressed_1__hU(this.contents, l_evt.contents))
+    ignore(c_WorkAreaJPanel_1__u_innerJPanelKeyPressed_1__hU__xAwtKeyEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -1337,13 +1337,13 @@ and c_WorkAreaJPanel_1__m_keyPressed_1__pO = (jp_this, jp_p_evt) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_WorkAreaJPanel_1__m_keyReleased_1__pO = (jp_this, jp_p_evt) => {
+and c_WorkAreaJPanel_1__m_keyReleased_1__pO__xAwtKeyEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_WorkAreaJPanel_1__u_innerJPanelKeyReleased_1__hU(this.contents, l_evt.contents))
+    ignore(c_WorkAreaJPanel_1__u_innerJPanelKeyReleased_1__hU__xAwtKeyEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

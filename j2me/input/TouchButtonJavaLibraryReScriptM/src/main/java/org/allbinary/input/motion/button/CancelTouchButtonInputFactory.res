@@ -137,7 +137,7 @@ and c_CancelTouchButtonInputFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CancelTouchButtonInputFactory__m_getCancel_1__pO = (jp_this, jp_p_touchButtonInput) => {
+and c_CancelTouchButtonInputFactory__m_getCancel_1__pO__xTouchButtonInput = (jp_this, jp_p_touchButtonInput) => {
   let this = ref(jp_this)
   let p_touchButtonInput = ref(jp_p_touchButtonInput)
   let l_touchButtonInput = ref(0.0)

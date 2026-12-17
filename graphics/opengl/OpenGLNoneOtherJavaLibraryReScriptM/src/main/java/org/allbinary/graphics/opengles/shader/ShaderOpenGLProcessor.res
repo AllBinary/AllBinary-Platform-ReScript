@@ -42,35 +42,35 @@ and c_ShaderOpenGLProcessor__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ShaderOpenGLProcessor__m_process0_1__pO = (jp_this, jp_p_gl) => {
+and c_ShaderOpenGLProcessor__m_process0_1__pO__xGL10 = (jp_this, jp_p_gl) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let l_gl = ref(0.0)
     l_gl := p_gl.contents
     0.0
 }
-and c_ShaderOpenGLProcessor__m_process1_1__pO = (jp_this, jp_p_gl) => {
+and c_ShaderOpenGLProcessor__m_process1_1__pO__xGL10 = (jp_this, jp_p_gl) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let l_gl = ref(0.0)
     l_gl := p_gl.contents
     0.0
 }
-and c_ShaderOpenGLProcessor__m_process_1__pO = (jp_this, jp_p_gl) => {
+and c_ShaderOpenGLProcessor__m_process_1__pO__xGL10 = (jp_this, jp_p_gl) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let l_gl = ref(0.0)
     l_gl := p_gl.contents
     0.0
 }
-and c_ShaderOpenGLProcessor__m_process2_1__pO = (jp_this, jp_p_gl) => {
+and c_ShaderOpenGLProcessor__m_process2_1__pO__xGL10 = (jp_this, jp_p_gl) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let l_gl = ref(0.0)
     l_gl := p_gl.contents
     0.0
 }
-and c_ShaderOpenGLProcessor__m_process3_1__pO = (jp_this, jp_p_gl) => {
+and c_ShaderOpenGLProcessor__m_process3_1__pO__xGL10 = (jp_this, jp_p_gl) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let l_gl = ref(0.0)

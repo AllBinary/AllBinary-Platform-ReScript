@@ -68,7 +68,7 @@ and c_AllBinaryEventCircularPool__new_1 = (jp_p_max) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AllBinaryEventCircularPool__m_initAllBinaryEventCircularPool_1__pO = (jp_this, jp_p_allBinaryEventObjectFactoryInterface) => {
+and c_AllBinaryEventCircularPool__m_initAllBinaryEventCircularPool_1__pO__xAllBinaryEventObjectFactoryInterface = (jp_this, jp_p_allBinaryEventObjectFactoryInterface) => {
   let this = ref(jp_this)
   let p_allBinaryEventObjectFactoryInterface = ref(jp_p_allBinaryEventObjectFactoryInterface)
   let l_allBinaryEventObjectFactoryInterface = ref(0.0)

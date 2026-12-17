@@ -72,7 +72,7 @@ and c_PathFindingInfoFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA = (jp_this, jp_p_geographicMapInterface, jp_p_graphArray) => {
+and c_PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA__xBasicGeographicMap_intAA = (jp_this, jp_p_geographicMapInterface, jp_p_graphArray) => {
   let this = ref(jp_this)
   let p_geographicMapInterface = ref(jp_p_geographicMapInterface)
   let p_graphArray = ref(jp_p_graphArray)
@@ -99,7 +99,7 @@ and c_PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA = (jp_this, jp
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_init_3__hOOA(this.contents, l_geographicMapInterface.contents, l_pathFindingInfo.contents, l_graphArray.contents))
+    ignore(jm_init_3__hOOA__xBasicGeographicMap_PathFindingInfo_intAA(this.contents, l_geographicMapInterface.contents, l_pathFindingInfo.contents, l_graphArray.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

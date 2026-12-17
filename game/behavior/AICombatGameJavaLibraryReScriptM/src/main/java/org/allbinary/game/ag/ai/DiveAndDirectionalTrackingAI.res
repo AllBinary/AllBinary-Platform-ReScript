@@ -145,7 +145,7 @@ and c_DiveAndDirectionalTrackingAI__new_4 = (jp_p_ownerLayerInterface, jp_p_arti
   | JReturn(jrv) => jrv
   }
 }
-and c_DiveAndDirectionalTrackingAI__m_processAI_1__pO = (jp_this, jp_p_allBinaryLayerManager) => {
+and c_DiveAndDirectionalTrackingAI__m_processAI_1__pO__xAllBinaryLayerManager = (jp_this, jp_p_allBinaryLayerManager) => {
   let this = ref(jp_this)
   let p_allBinaryLayerManager = ref(jp_p_allBinaryLayerManager)
   let l_allBinaryLayerManager = ref(0.0)
@@ -162,7 +162,7 @@ and c_DiveAndDirectionalTrackingAI__m_processAI_1__pO = (jp_this, jp_p_allBinary
       }
     }
     if (jnot(c_DiveAndDirectionalTrackingAI__uget_diveP(this.contents)) != 0.0) {
-      ignore(jm_target_1__hO(this.contents, l_allBinaryLayerManager.contents))
+      ignore(jm_target_1__hO__xAllBinaryLayerManager(this.contents, l_allBinaryLayerManager.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -202,7 +202,7 @@ and c_DiveAndDirectionalTrackingAI__m_init_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_DiveAndDirectionalTrackingAI__m_target_1__pO = (jp_this, jp_p_allBinaryLayerManager) => {
+and c_DiveAndDirectionalTrackingAI__m_target_1__pO__xAllBinaryLayerManager = (jp_this, jp_p_allBinaryLayerManager) => {
   let this = ref(jp_this)
   let p_allBinaryLayerManager = ref(jp_p_allBinaryLayerManager)
   let l_allBinaryLayerManager = ref(0.0)
@@ -294,7 +294,7 @@ and c_DiveAndDirectionalTrackingAI__m_target_1__pO = (jp_this, jp_p_allBinaryLay
               throw(JReturn(0.0))
             }
           } else {
-            ignore(jm_processAI_1__hO(c_DiveAndDirectionalTrackingAI__uget_artificialIntelligenceInterface(this.contents), l_allBinaryLayerManager.contents))
+            ignore(jm_processAI_1__hO__xAllBinaryLayerManager(c_DiveAndDirectionalTrackingAI__uget_artificialIntelligenceInterface(this.contents), l_allBinaryLayerManager.contents))
             if (jexc.contents != 0.0) {
               throw(JReturn(0.0))
             }
@@ -551,7 +551,7 @@ and c_DiveAndDirectionalTrackingAI__m_isBeyondTarget_0 = (jp_this) => {
       }
     }
 }
-and c_DiveAndDirectionalTrackingAI__m_onEvent_1__pO = (jp_this, jp_p_eventObject) => {
+and c_DiveAndDirectionalTrackingAI__m_onEvent_1__pO__xAllBinaryEventObject = (jp_this, jp_p_eventObject) => {
   let this = ref(jp_this)
   let p_eventObject = ref(jp_p_eventObject)
   let l_eventObject = ref(0.0)
@@ -566,13 +566,13 @@ and c_DiveAndDirectionalTrackingAI__m_onEvent_1__pO = (jp_this, jp_p_eventObject
   | JReturn(jrv) => jrv
   }
 }
-and c_DiveAndDirectionalTrackingAI__m_onMovement_1__pO = (jp_this, jp_p_trackingEvent) => {
+and c_DiveAndDirectionalTrackingAI__m_onMovement_1__pO__xTrackingEvent = (jp_this, jp_p_trackingEvent) => {
   let this = ref(jp_this)
   let p_trackingEvent = ref(jp_p_trackingEvent)
   let l_trackingEvent = ref(0.0)
   try {
     l_trackingEvent := p_trackingEvent.contents
-    ignore(jm_add_1__hO(c_DiveAndDirectionalTrackingAI__uget_list(this.contents), l_trackingEvent.contents))
+    ignore(jm_add_1__hO__xTrackingEvent(c_DiveAndDirectionalTrackingAI__uget_list(this.contents), l_trackingEvent.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -581,7 +581,7 @@ and c_DiveAndDirectionalTrackingAI__m_onMovement_1__pO = (jp_this, jp_p_tracking
   | JReturn(jrv) => jrv
   }
 }
-and c_DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO = (jp_this, jp_p_destroyedEvent) => {
+and c_DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO__xDestroyedEvent = (jp_this, jp_p_destroyedEvent) => {
   let this = ref(jp_this)
   let p_destroyedEvent = ref(jp_p_destroyedEvent)
   let l_destroyedEvent = ref(0.0)
@@ -602,7 +602,7 @@ and c_DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO = (jp_this, jp_p_destroy
   | JReturn(jrv) => jrv
   }
 }
-and c_DiveAndDirectionalTrackingAI__m_setLastDirection_1__pO = (jp_this, jp_p_lastDirection) => {
+and c_DiveAndDirectionalTrackingAI__m_setLastDirection_1__pO__xDirection = (jp_this, jp_p_lastDirection) => {
   let this = ref(jp_this)
   let p_lastDirection = ref(jp_p_lastDirection)
   let l_lastDirection = ref(0.0)

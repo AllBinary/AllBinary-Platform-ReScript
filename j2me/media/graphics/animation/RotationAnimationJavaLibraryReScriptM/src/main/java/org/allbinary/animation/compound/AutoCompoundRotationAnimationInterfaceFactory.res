@@ -71,7 +71,7 @@ and c_AutoCompoundRotationAnimationInterfaceFactory__m_createArray_1__pI = (jp_t
     l_size := p_size.contents
     jr_newArray(l_size.contents)
 }
-and c_AutoCompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA = (jp_this, jp_p_animationInterfaceArray) => {
+and c_AutoCompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA = (jp_this, jp_p_animationInterfaceArray) => {
   let this = ref(jp_this)
   let p_animationInterfaceArray = ref(jp_p_animationInterfaceArray)
   let l_animationInterfaceArray = ref(0.0)

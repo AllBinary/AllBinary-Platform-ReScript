@@ -61,13 +61,13 @@ and c_PropertiesJPanel__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_PropertiesJPanel__m_set_1__pO = (jp_this, jp_p_panel) => {
+and c_PropertiesJPanel__m_set_1__pO__xJPanel = (jp_this, jp_p_panel) => {
   let this = ref(jp_this)
   let p_panel = ref(jp_p_panel)
   let l_panel = ref(0.0)
   try {
     l_panel := p_panel.contents
-    ignore(jm_add_1__hO(c_PropertiesJPanel__uget_workAreaPropertiesJPanel(this.contents), l_panel.contents))
+    ignore(jm_add_1__hO__xJPanel(c_PropertiesJPanel__uget_workAreaPropertiesJPanel(this.contents), l_panel.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -135,11 +135,11 @@ and c_PropertiesJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_PropertiesJPanel__u_setLayout_1__hO(this.contents, c_GridLayout__new_2(2.0, 1.0)))
+    ignore(c_PropertiesJPanel__u_setLayout_1__hO__xGridLayout(this.contents, c_GridLayout__new_2(2.0, 1.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setLayout_1__hO(c_PropertiesJPanel__uget_workAreaPropertiesJPanel(this.contents), c_GridLayout__new_0()))
+    ignore(jm_setLayout_1__hO__xGridLayout(c_PropertiesJPanel__uget_workAreaPropertiesJPanel(this.contents), c_GridLayout__new_0()))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -147,11 +147,11 @@ and c_PropertiesJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setLayout_1__hO(c_PropertiesJPanel__uget_modifierJPanel(this.contents), c_GridLayout__new_2(6.0, 0.0)))
+    ignore(jm_setLayout_1__hO__xGridLayout(c_PropertiesJPanel__uget_modifierJPanel(this.contents), c_GridLayout__new_2(6.0, 0.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setFont_1__hO(c_PropertiesJPanel__uget_copyVerticalJButton(this.contents), c_Font__new_3(jr_str(jr_lit("jls_2939898c600cfe11")), 0.0, 10.0)))
+    ignore(jm_setFont_1__hO__xFont(c_PropertiesJPanel__uget_copyVerticalJButton(this.contents), c_Font__new_3(jr_str(jr_lit("jls_2939898c600cfe11")), 0.0, 10.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -163,7 +163,7 @@ and c_PropertiesJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setFont_1__hO(c_PropertiesJPanel__uget_copyHorizontalJButton(this.contents), c_Font__new_3(jr_str(jr_lit("jls_2939898c600cfe11")), 0.0, 10.0)))
+    ignore(jm_setFont_1__hO__xFont(c_PropertiesJPanel__uget_copyHorizontalJButton(this.contents), c_Font__new_3(jr_str(jr_lit("jls_2939898c600cfe11")), 0.0, 10.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -175,11 +175,11 @@ and c_PropertiesJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setLayout_1__hO(c_PropertiesJPanel__uget_rotateJPanel(this.contents), c_GridLayout__new_2(1.0, 2.0)))
+    ignore(jm_setLayout_1__hO__xGridLayout(c_PropertiesJPanel__uget_rotateJPanel(this.contents), c_GridLayout__new_2(1.0, 2.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setFont_1__hO(c_PropertiesJPanel__uget_rotateJButton(this.contents), c_Font__new_3(jr_str(jr_lit("jls_2939898c600cfe11")), 0.0, 10.0)))
+    ignore(jm_setFont_1__hO__xFont(c_PropertiesJPanel__uget_rotateJButton(this.contents), c_Font__new_3(jr_str(jr_lit("jls_2939898c600cfe11")), 0.0, 10.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -203,11 +203,11 @@ and c_PropertiesJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setLayout_1__hO(c_PropertiesJPanel__uget_jPanel7(this.contents), c_GridLayout__new_2(1.0, 2.0)))
+    ignore(jm_setLayout_1__hO__xGridLayout(c_PropertiesJPanel__uget_jPanel7(this.contents), c_GridLayout__new_2(1.0, 2.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setFont_1__hO(c_PropertiesJPanel__uget_upJButton(this.contents), c_Font__new_3(jr_str(jr_lit("jls_2939898c600cfe11")), 0.0, 10.0)))
+    ignore(jm_setFont_1__hO__xFont(c_PropertiesJPanel__uget_upJButton(this.contents), c_Font__new_3(jr_str(jr_lit("jls_2939898c600cfe11")), 0.0, 10.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -219,7 +219,7 @@ and c_PropertiesJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setFont_1__hO(c_PropertiesJPanel__uget_downJButton(this.contents), c_Font__new_3(jr_str(jr_lit("jls_2939898c600cfe11")), 0.0, 10.0)))
+    ignore(jm_setFont_1__hO__xFont(c_PropertiesJPanel__uget_downJButton(this.contents), c_Font__new_3(jr_str(jr_lit("jls_2939898c600cfe11")), 0.0, 10.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -235,11 +235,11 @@ and c_PropertiesJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setLayout_1__hO(c_PropertiesJPanel__uget_jPanel8(this.contents), c_GridLayout__new_2(1.0, 2.0)))
+    ignore(jm_setLayout_1__hO__xGridLayout(c_PropertiesJPanel__uget_jPanel8(this.contents), c_GridLayout__new_2(1.0, 2.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setFont_1__hO(c_PropertiesJPanel__uget_leftJButton(this.contents), c_Font__new_3(jr_str(jr_lit("jls_2939898c600cfe11")), 0.0, 10.0)))
+    ignore(jm_setFont_1__hO__xFont(c_PropertiesJPanel__uget_leftJButton(this.contents), c_Font__new_3(jr_str(jr_lit("jls_2939898c600cfe11")), 0.0, 10.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -251,7 +251,7 @@ and c_PropertiesJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setFont_1__hO(c_PropertiesJPanel__uget_rightJButton(this.contents), c_Font__new_3(jr_str(jr_lit("jls_2939898c600cfe11")), 0.0, 10.0)))
+    ignore(jm_setFont_1__hO__xFont(c_PropertiesJPanel__uget_rightJButton(this.contents), c_Font__new_3(jr_str(jr_lit("jls_2939898c600cfe11")), 0.0, 10.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

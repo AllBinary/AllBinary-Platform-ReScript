@@ -56,7 +56,7 @@ and c_UserFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_UserFactory__m_getInstance_1__pO = (jp_this, jp_p_hashMap) => {
+and c_UserFactory__m_getInstance_1__pO__xHashMap = (jp_this, jp_p_hashMap) => {
   let this = ref(jp_this)
   let p_hashMap = ref(jp_p_hashMap)
   let l_hashMap = ref(0.0)

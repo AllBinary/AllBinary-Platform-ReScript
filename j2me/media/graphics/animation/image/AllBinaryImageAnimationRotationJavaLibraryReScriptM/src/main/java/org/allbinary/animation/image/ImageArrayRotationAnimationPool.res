@@ -76,7 +76,7 @@ and c_ImageArrayRotationAnimationPool__s_getInstance_0 = () => {
     ignore(c_ImageArrayRotationAnimationPool__clinit())
     c_ImageArrayRotationAnimationPool__sget_IMAGE_ROTATION_ANIMATION_POOL()
 }
-and c_ImageArrayRotationAnimationPool__m_remove_1__pO = (jp_this, jp_p_key) => {
+and c_ImageArrayRotationAnimationPool__m_remove_1__pO__xAny = (jp_this, jp_p_key) => {
   let this = ref(jp_this)
   let p_key = ref(jp_p_key)
   let l_key = ref(0.0)
@@ -85,7 +85,7 @@ and c_ImageArrayRotationAnimationPool__m_remove_1__pO = (jp_this, jp_p_key) => {
   let l_imageArrayRotationAnimationCacheable = ref(0.0)
   try {
     l_key := p_key.contents
-    l_cacheableInterface := c_BasicArrayListResetablePool__m_remove_1__hO(this.contents, l_key.contents)
+    l_cacheableInterface := c_BasicArrayListResetablePool__m_remove_1__hO__xAny(this.contents, l_key.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

@@ -96,7 +96,7 @@ and c_AllBinaryPreloaderActivator__s_getBundleContext_0 = () => {
     ignore(c_AllBinaryPreloaderActivator__clinit())
     c_AllBinaryPreloaderActivator__sget_context()
 }
-and c_AllBinaryPreloaderActivator__m_start_1__pO = (jp_this, jp_p_context) => {
+and c_AllBinaryPreloaderActivator__m_start_1__pO__xBundleContext = (jp_this, jp_p_context) => {
   let this = ref(jp_this)
   let p_context = ref(jp_p_context)
   let l_context = ref(0.0)
@@ -147,7 +147,7 @@ and c_AllBinaryPreloaderActivator__m_registerAsService_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_serviceRegistration := jm_registerService_3__hSOO(c_AllBinaryPreloaderActivator__sget_context(), c_AllBinaryPreloaderActivator__uget_CRYPT_REGISTRY_NAME(this.contents), c_CryptServiceFactory__new_0(), l_properties.contents)
+    l_serviceRegistration := jm_registerService_3__hSOO__xString_CryptServiceFactory_ABHashtable(c_AllBinaryPreloaderActivator__sget_context(), c_AllBinaryPreloaderActivator__uget_CRYPT_REGISTRY_NAME(this.contents), c_CryptServiceFactory__new_0(), l_properties.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -170,7 +170,7 @@ and c_AllBinaryPreloaderActivator__m_registerAsService_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AllBinaryPreloaderActivator__m_stop_1__pO = (jp_this, jp_p_context) => {
+and c_AllBinaryPreloaderActivator__m_stop_1__pO__xBundleContext = (jp_this, jp_p_context) => {
   let this = ref(jp_this)
   let p_context = ref(jp_p_context)
   let l_context = ref(0.0)

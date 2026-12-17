@@ -81,13 +81,13 @@ and c_SequenceAI__new_3 = (jp_p_artificialIntelligenceInterfaceArray, jp_p_owner
   | JReturn(jrv) => jrv
   }
 }
-and c_SequenceAI__m_processAI_1__pO = (jp_this, jp_p_allBinaryLayerManager) => {
+and c_SequenceAI__m_processAI_1__pO__xAllBinaryLayerManager = (jp_this, jp_p_allBinaryLayerManager) => {
   let this = ref(jp_this)
   let p_allBinaryLayerManager = ref(jp_p_allBinaryLayerManager)
   let l_allBinaryLayerManager = ref(0.0)
   try {
     l_allBinaryLayerManager := p_allBinaryLayerManager.contents
-    ignore(jm_processAI_1__hO(jr_aget(jm_getArtificialIntelligenceInterface_0(this.contents), c_SequenceAI__uget_index(this.contents)), l_allBinaryLayerManager.contents))
+    ignore(jm_processAI_1__hO__xAllBinaryLayerManager(jr_aget(jm_getArtificialIntelligenceInterface_0(this.contents), c_SequenceAI__uget_index(this.contents)), l_allBinaryLayerManager.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

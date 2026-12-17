@@ -338,7 +338,7 @@ and c_Email__m_init_7__pSSSSSSS = (jp_this, jp_p_from, jp_p_to, jp_p_subject, jp
   | JReturn(jrv) => jrv
   }
 }
-and c_Email__m_init_8__pSOAAAASA = (jp_this, jp_p_server, jp_p_authenticator, jp_p_addresses_from, jp_p_addresses_to, jp_p_addresses_cc, jp_p_addresses_bcc, jp_p_subject, jp_p_mimeBodyParts) => {
+and c_Email__m_init_8__pSOAAAASA__xString_Authenticator_InternetAddressA_InternetAddressA_InternetAddressA_InternetAddressA_String_MimeBodyPartA = (jp_this, jp_p_server, jp_p_authenticator, jp_p_addresses_from, jp_p_addresses_to, jp_p_addresses_cc, jp_p_addresses_bcc, jp_p_subject, jp_p_mimeBodyParts) => {
   let this = ref(jp_this)
   let p_server = ref(jp_p_server)
   let p_authenticator = ref(jp_p_authenticator)
@@ -362,7 +362,7 @@ and c_Email__m_init_8__pSOAAAASA = (jp_this, jp_p_server, jp_p_authenticator, jp
   let l_printStream = ref(0.0)
   let l_mimeMultipart = ref(0.0)
   let l_i = ref(0.0)
-  let jfirst_N76035 = ref(0.0)
+  let jfirst_N76150 = ref(0.0)
   try {
     l_server := p_server.contents
     l_authenticator := p_authenticator.contents
@@ -441,7 +441,7 @@ and c_Email__m_init_8__pSOAAAASA = (jp_this, jp_p_server, jp_p_authenticator, jp
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_setDebugOut_1__hO(l_session.contents, l_printStream.contents))
+      ignore(jm_setDebugOut_1__hO__xPrintStream(l_session.contents, l_printStream.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -450,19 +450,19 @@ and c_Email__m_init_8__pSOAAAASA = (jp_this, jp_p_server, jp_p_authenticator, jp
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addFrom_1__hA(c_Email__uget_msg(this.contents), l_addresses_from.contents))
+    ignore(jm_addFrom_1__hA__xInternetAddressA(c_Email__uget_msg(this.contents), l_addresses_from.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setRecipients_2__hSA(c_Email__uget_msg(this.contents), jgetf_TO(c_Message__sget_RecipientType()), l_addresses_to.contents))
+    ignore(jm_setRecipients_2__hSA__xString_InternetAddressA(c_Email__uget_msg(this.contents), jgetf_TO(c_Message__sget_RecipientType()), l_addresses_to.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setRecipients_2__hSA(c_Email__uget_msg(this.contents), jgetf_CC(c_Message__sget_RecipientType()), l_addresses_cc.contents))
+    ignore(jm_setRecipients_2__hSA__xString_InternetAddressA(c_Email__uget_msg(this.contents), jgetf_CC(c_Message__sget_RecipientType()), l_addresses_cc.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setRecipients_2__hSA(c_Email__uget_msg(this.contents), jgetf_BCC(c_Message__sget_RecipientType()), l_addresses_bcc.contents))
+    ignore(jm_setRecipients_2__hSA__xString_InternetAddressA(c_Email__uget_msg(this.contents), jgetf_BCC(c_Message__sget_RecipientType()), l_addresses_bcc.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -475,21 +475,21 @@ and c_Email__m_init_8__pSOAAAASA = (jp_this, jp_p_server, jp_p_authenticator, jp
       throw(JReturn(0.0))
     }
     l_i := 0.0
-    jfirst_N76035 := 1.0
-    if !((jfirst_N76035.contents != 0.0)) {
+    jfirst_N76150 := 1.0
+    if !((jfirst_N76150.contents != 0.0)) {
       l_i := ji((l_i.contents +. 1.0))
     }
-    jfirst_N76035 := 0.0
+    jfirst_N76150 := 0.0
     try {
       while !(!((l_i.contents < jr_alen(l_mimeBodyParts.contents)))) {
           ignore(jm_addBodyPart_1__hO(l_mimeMultipart.contents, jr_aget(l_mimeBodyParts.contents, l_i.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N76035.contents != 0.0)) {
+        if !((jfirst_N76150.contents != 0.0)) {
           l_i := ji((l_i.contents +. 1.0))
         }
-        jfirst_N76035 := 0.0
+        jfirst_N76150 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -497,7 +497,7 @@ and c_Email__m_init_8__pSOAAAASA = (jp_this, jp_p_server, jp_p_authenticator, jp
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setContent_1__hO(c_Email__uget_msg(this.contents), l_mimeMultipart.contents))
+    ignore(jm_setContent_1__hO__xMimeMultipart(c_Email__uget_msg(this.contents), l_mimeMultipart.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -527,19 +527,19 @@ and c_Email__m_toHashMap_0 = (jp_this) => {
   let l_hashMap = ref(0.0)
   let l_addresses = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N76853 = ref(0.0)
-  let jfirst_N77092 = ref(0.0)
-  let jfirst_N77331 = ref(0.0)
-  let jfirst_N77570 = ref(0.0)
+  let jfirst_N76968 = ref(0.0)
+  let jfirst_N77207 = ref(0.0)
+  let jfirst_N77446 = ref(0.0)
+  let jfirst_N77685 = ref(0.0)
   let l_mimeMultipart = ref(0.0)
-  let jfirst_N77859 = ref(0.0)
+  let jfirst_N77974 = ref(0.0)
   let l_content = ref(0.0)
   let l_e = ref(0.0)
   try {
     l_hashMap := jm_createHashMap_0(c_StdUtil__s_getInstance_0())
     try {
       while !((jexc.contents != 0.0)) {
-          ignore(jm_put_2__hSO(l_hashMap.contents, c_EmailData__sget_SERVER(), jm_get_1__hS(c_Email__uget_properties(this.contents), c_Email__sget_SMTP_HOST())))
+          ignore(jm_put_2__hSO__xString_String(l_hashMap.contents, c_EmailData__sget_SERVER(), jm_get_1__hS(c_Email__uget_properties(this.contents), c_Email__sget_SMTP_HOST())))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -549,21 +549,21 @@ and c_Email__m_toHashMap_0 = (jp_this) => {
           }
           if (l_addresses.contents != 0.0) {
             l_index := 0.0
-            jfirst_N76853 := 1.0
-            if !((jfirst_N76853.contents != 0.0)) {
+            jfirst_N76968 := 1.0
+            if !((jfirst_N76968.contents != 0.0)) {
               l_index := ji((l_index.contents +. 1.0))
             }
-            jfirst_N76853 := 0.0
+            jfirst_N76968 := 0.0
             try {
               while !(!((l_index.contents < jr_alen(l_addresses.contents)))) {
                   ignore(jm_put_2__hSS(l_hashMap.contents, c_EmailData__sget_FROM(), jm_toString_0(jr_aget(l_addresses.contents, l_index.contents))))
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
-                if !((jfirst_N76853.contents != 0.0)) {
+                if !((jfirst_N76968.contents != 0.0)) {
                   l_index := ji((l_index.contents +. 1.0))
                 }
-                jfirst_N76853 := 0.0
+                jfirst_N76968 := 0.0
               }
             } catch {
             | JBreak => ()
@@ -578,21 +578,21 @@ and c_Email__m_toHashMap_0 = (jp_this) => {
           }
           if (l_addresses.contents != 0.0) {
             l_index := 0.0
-            jfirst_N77092 := 1.0
-            if !((jfirst_N77092.contents != 0.0)) {
+            jfirst_N77207 := 1.0
+            if !((jfirst_N77207.contents != 0.0)) {
               l_index := ji((l_index.contents +. 1.0))
             }
-            jfirst_N77092 := 0.0
+            jfirst_N77207 := 0.0
             try {
               while !(!((l_index.contents < jr_alen(l_addresses.contents)))) {
                   ignore(jm_put_2__hSS(l_hashMap.contents, c_EmailData__sget_TO(), jm_toString_0(jr_aget(l_addresses.contents, l_index.contents))))
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
-                if !((jfirst_N77092.contents != 0.0)) {
+                if !((jfirst_N77207.contents != 0.0)) {
                   l_index := ji((l_index.contents +. 1.0))
                 }
-                jfirst_N77092 := 0.0
+                jfirst_N77207 := 0.0
               }
             } catch {
             | JBreak => ()
@@ -607,21 +607,21 @@ and c_Email__m_toHashMap_0 = (jp_this) => {
           }
           if (l_addresses.contents != 0.0) {
             l_index := 0.0
-            jfirst_N77331 := 1.0
-            if !((jfirst_N77331.contents != 0.0)) {
+            jfirst_N77446 := 1.0
+            if !((jfirst_N77446.contents != 0.0)) {
               l_index := ji((l_index.contents +. 1.0))
             }
-            jfirst_N77331 := 0.0
+            jfirst_N77446 := 0.0
             try {
               while !(!((l_index.contents < jr_alen(l_addresses.contents)))) {
                   ignore(jm_put_2__hSS(l_hashMap.contents, c_EmailData__sget_CC(), jm_toString_0(jr_aget(l_addresses.contents, l_index.contents))))
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
-                if !((jfirst_N77331.contents != 0.0)) {
+                if !((jfirst_N77446.contents != 0.0)) {
                   l_index := ji((l_index.contents +. 1.0))
                 }
-                jfirst_N77331 := 0.0
+                jfirst_N77446 := 0.0
               }
             } catch {
             | JBreak => ()
@@ -636,21 +636,21 @@ and c_Email__m_toHashMap_0 = (jp_this) => {
           }
           if (l_addresses.contents != 0.0) {
             l_index := 0.0
-            jfirst_N77570 := 1.0
-            if !((jfirst_N77570.contents != 0.0)) {
+            jfirst_N77685 := 1.0
+            if !((jfirst_N77685.contents != 0.0)) {
               l_index := ji((l_index.contents +. 1.0))
             }
-            jfirst_N77570 := 0.0
+            jfirst_N77685 := 0.0
             try {
               while !(!((l_index.contents < jr_alen(l_addresses.contents)))) {
                   ignore(jm_put_2__hSS(l_hashMap.contents, c_EmailData__sget_BCC(), jm_toString_0(jr_aget(l_addresses.contents, l_index.contents))))
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
-                if !((jfirst_N77570.contents != 0.0)) {
+                if !((jfirst_N77685.contents != 0.0)) {
                   l_index := ji((l_index.contents +. 1.0))
                 }
-                jfirst_N77570 := 0.0
+                jfirst_N77685 := 0.0
               }
             } catch {
             | JBreak => ()
@@ -669,11 +669,11 @@ and c_Email__m_toHashMap_0 = (jp_this) => {
           }
           if (l_mimeMultipart.contents != 0.0) {
             l_index := 0.0
-            jfirst_N77859 := 1.0
-            if !((jfirst_N77859.contents != 0.0)) {
+            jfirst_N77974 := 1.0
+            if !((jfirst_N77974.contents != 0.0)) {
               l_index := ji((l_index.contents +. 1.0))
             }
-            jfirst_N77859 := 0.0
+            jfirst_N77974 := 0.0
             try {
               while !(!((l_index.contents < jm_getCount_0(l_mimeMultipart.contents)))) {
                   l_content := jm_getContent_0(jm_getBodyPart_1__hI(l_mimeMultipart.contents, l_index.contents))
@@ -684,10 +684,10 @@ and c_Email__m_toHashMap_0 = (jp_this) => {
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
-                if !((jfirst_N77859.contents != 0.0)) {
+                if !((jfirst_N77974.contents != 0.0)) {
                   l_index := ji((l_index.contents +. 1.0))
                 }
-                jfirst_N77859 := 0.0
+                jfirst_N77974 := 0.0
               }
             } catch {
             | JBreak => ()
@@ -725,7 +725,7 @@ and c_Email__m_toHashMap_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_Email__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_Email__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)

@@ -163,7 +163,7 @@ and c_SVGAsJSONSimpleLoader__m_load_1__pS = (jp_this, jp_p_svgAsJson) => {
   let l_objectArray = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N70519 = ref(0.0)
+  let jfirst_N71140 = ref(0.0)
   let l_key = ref(0.0)
   let l_value = ref(0.0)
   let l_e = ref(0.0)
@@ -179,7 +179,7 @@ and c_SVGAsJSONSimpleLoader__m_load_1__pS = (jp_this, jp_p_svgAsJson) => {
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            l_svg := ((l_svgValue.contents == 0.0) ? l_root.contents : jm_asObject_2__hOS(this.contents, l_svgValue.contents, c_SVGAsJSONSimpleLoader__uget_KEY_SVG(this.contents)))
+            l_svg := ((l_svgValue.contents == 0.0) ? l_root.contents : jm_asObject_2__hOS__xAny_String(this.contents, l_svgValue.contents, c_SVGAsJSONSimpleLoader__uget_KEY_SVG(this.contents)))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -193,11 +193,11 @@ and c_SVGAsJSONSimpleLoader__m_load_1__pS = (jp_this, jp_p_svgAsJson) => {
             }
             l_size := jr_alen(l_objectArray.contents)
             l_index := 0.0
-            jfirst_N70519 := 1.0
-            if !((jfirst_N70519.contents != 0.0)) {
+            jfirst_N71140 := 1.0
+            if !((jfirst_N71140.contents != 0.0)) {
               l_index := ji((l_index.contents +. 1.0))
             }
-            jfirst_N70519 := 0.0
+            jfirst_N71140 := 0.0
             try {
               while !(!((l_index.contents < l_size.contents))) {
                   l_key := jr_aget(l_objectArray.contents, l_index.contents)
@@ -224,10 +224,10 @@ and c_SVGAsJSONSimpleLoader__m_load_1__pS = (jp_this, jp_p_svgAsJson) => {
                       throw(JBreak)
                     }
                   }
-                if !((jfirst_N70519.contents != 0.0)) {
+                if !((jfirst_N71140.contents != 0.0)) {
                   l_index := ji((l_index.contents +. 1.0))
                 }
-                jfirst_N70519 := 0.0
+                jfirst_N71140 := 0.0
               }
             } catch {
             | JBreak => ()
@@ -235,7 +235,7 @@ and c_SVGAsJSONSimpleLoader__m_load_1__pS = (jp_this, jp_p_svgAsJson) => {
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            throw(JReturn(jm_toPoints_1__hO(this.contents, l_pointVector.contents)))
+            throw(JReturn(jm_toPoints_1__hO__xBasicArrayList(this.contents, l_pointVector.contents)))
             throw(JBreak)
           l_root := c_JSONObject__new_1(l_svgAsJson.contents)
         }
@@ -259,7 +259,7 @@ and c_SVGAsJSONSimpleLoader__m_load_1__pS = (jp_this, jp_p_svgAsJson) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_SVGAsJSONSimpleLoader__m_addShapes_3__pOOO = (jp_this, jp_p_pointVector, jp_p_value, jp_p_shapeType) => {
+and c_SVGAsJSONSimpleLoader__m_addShapes_3__pOOO__xBasicArrayList_Any_ShapeType = (jp_this, jp_p_pointVector, jp_p_value, jp_p_shapeType) => {
   let this = ref(jp_this)
   let p_pointVector = ref(jp_p_pointVector)
   let p_value = ref(jp_p_value)
@@ -270,7 +270,7 @@ and c_SVGAsJSONSimpleLoader__m_addShapes_3__pOOO = (jp_this, jp_p_pointVector, j
   let l_array = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N71414 = ref(0.0)
+  let jfirst_N72035 = ref(0.0)
   try {
     l_pointVector := p_pointVector.contents
     l_value := p_value.contents
@@ -282,21 +282,21 @@ and c_SVGAsJSONSimpleLoader__m_addShapes_3__pOOO = (jp_this, jp_p_pointVector, j
         throw(JReturn(0.0))
       }
       l_index := 0.0
-      jfirst_N71414 := 1.0
-      if !((jfirst_N71414.contents != 0.0)) {
+      jfirst_N72035 := 1.0
+      if !((jfirst_N72035.contents != 0.0)) {
         l_index := ji((l_index.contents +. 1.0))
       }
-      jfirst_N71414 := 0.0
+      jfirst_N72035 := 0.0
       try {
         while !(!((l_index.contents < l_size.contents))) {
             ignore(jm_addShape_3__hOUO(this.contents, l_pointVector.contents, jm_opt_1__hI(l_array.contents, l_index.contents), l_shapeType.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-          if !((jfirst_N71414.contents != 0.0)) {
+          if !((jfirst_N72035.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N71414 := 0.0
+          jfirst_N72035 := 0.0
         }
       } catch {
       | JBreak => ()
@@ -305,7 +305,7 @@ and c_SVGAsJSONSimpleLoader__m_addShapes_3__pOOO = (jp_this, jp_p_pointVector, j
         throw(JReturn(0.0))
       }
     } else {
-      ignore(jm_addShape_3__hOOO(this.contents, l_pointVector.contents, l_value.contents, l_shapeType.contents))
+      ignore(jm_addShape_3__hOOO__xBasicArrayList_Any_ShapeType(this.contents, l_pointVector.contents, l_value.contents, l_shapeType.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -315,7 +315,7 @@ and c_SVGAsJSONSimpleLoader__m_addShapes_3__pOOO = (jp_this, jp_p_pointVector, j
   | JReturn(jrv) => jrv
   }
 }
-and c_SVGAsJSONSimpleLoader__m_addShape_3__pOOO = (jp_this, jp_p_pointVector, jp_p_value, jp_p_shapeType) => {
+and c_SVGAsJSONSimpleLoader__m_addShape_3__pOOO__xBasicArrayList_Any_ShapeType = (jp_this, jp_p_pointVector, jp_p_value, jp_p_shapeType) => {
   let this = ref(jp_this)
   let p_pointVector = ref(jp_p_pointVector)
   let p_value = ref(jp_p_value)
@@ -328,22 +328,22 @@ and c_SVGAsJSONSimpleLoader__m_addShape_3__pOOO = (jp_this, jp_p_pointVector, jp
     l_pointVector := p_pointVector.contents
     l_value := p_value.contents
     l_shapeType := p_shapeType.contents
-    l_shape := jm_asObject_2__hOS(this.contents, l_value.contents, jm_getName_0(l_shapeType.contents))
+    l_shape := jm_asObject_2__hOS__xAny_String(this.contents, l_value.contents, jm_getName_0(l_shapeType.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
     if (l_shapeType.contents == jgetf_LINE(c_SVGAsJSONSimpleLoader__uget_shapeTypeFactory(this.contents))) {
-      ignore(jm_addLine_2__hOO(this.contents, l_pointVector.contents, l_shape.contents))
+      ignore(jm_addLine_2__hOO__xBasicArrayList_JSONObject(this.contents, l_pointVector.contents, l_shape.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
     } else if (l_shapeType.contents == jgetf_CIRCLE(c_SVGAsJSONSimpleLoader__uget_shapeTypeFactory(this.contents))) {
-      ignore(jm_addCircle_2__hOO(this.contents, l_pointVector.contents, l_shape.contents))
+      ignore(jm_addCircle_2__hOO__xBasicArrayList_JSONObject(this.contents, l_pointVector.contents, l_shape.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
     } else {
-      ignore(jm_addRectangle_2__hOO(this.contents, l_pointVector.contents, l_shape.contents))
+      ignore(jm_addRectangle_2__hOO__xBasicArrayList_JSONObject(this.contents, l_pointVector.contents, l_shape.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -353,7 +353,7 @@ and c_SVGAsJSONSimpleLoader__m_addShape_3__pOOO = (jp_this, jp_p_pointVector, jp
   | JReturn(jrv) => jrv
   }
 }
-and c_SVGAsJSONSimpleLoader__m_addLine_2__pOO = (jp_this, jp_p_pointVector, jp_p_line) => {
+and c_SVGAsJSONSimpleLoader__m_addLine_2__pOO__xBasicArrayList_JSONObject = (jp_this, jp_p_pointVector, jp_p_line) => {
   let this = ref(jp_this)
   let p_pointVector = ref(jp_p_pointVector)
   let p_line = ref(jp_p_line)
@@ -362,15 +362,15 @@ and c_SVGAsJSONSimpleLoader__m_addLine_2__pOO = (jp_this, jp_p_pointVector, jp_p
   try {
     l_pointVector := p_pointVector.contents
     l_line := p_line.contents
-    ignore(jm_addPoint_3__hOII(this.contents, l_pointVector.contents, jm_readInt_2__hOS(this.contents, l_line.contents, c_SVGAsJSONSimpleLoader__uget_KEY_X1(this.contents)), jm_readInt_2__hOS(this.contents, l_line.contents, c_SVGAsJSONSimpleLoader__uget_KEY_Y1(this.contents))))
+    ignore(jm_addPoint_3__hOII__xBasicArrayList_int_int(this.contents, l_pointVector.contents, jm_readInt_2__hOS__xJSONObject_String(this.contents, l_line.contents, c_SVGAsJSONSimpleLoader__uget_KEY_X1(this.contents)), jm_readInt_2__hOS__xJSONObject_String(this.contents, l_line.contents, c_SVGAsJSONSimpleLoader__uget_KEY_Y1(this.contents))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addPoint_3__hOII(this.contents, l_pointVector.contents, jm_readInt_2__hOS(this.contents, l_line.contents, c_SVGAsJSONSimpleLoader__uget_KEY_X2(this.contents)), jm_readInt_2__hOS(this.contents, l_line.contents, c_SVGAsJSONSimpleLoader__uget_KEY_Y2(this.contents))))
+    ignore(jm_addPoint_3__hOII__xBasicArrayList_int_int(this.contents, l_pointVector.contents, jm_readInt_2__hOS__xJSONObject_String(this.contents, l_line.contents, c_SVGAsJSONSimpleLoader__uget_KEY_X2(this.contents)), jm_readInt_2__hOS__xJSONObject_String(this.contents, l_line.contents, c_SVGAsJSONSimpleLoader__uget_KEY_Y2(this.contents))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addSeparator_1__hO(this.contents, l_pointVector.contents))
+    ignore(jm_addSeparator_1__hO__xBasicArrayList(this.contents, l_pointVector.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -379,7 +379,7 @@ and c_SVGAsJSONSimpleLoader__m_addLine_2__pOO = (jp_this, jp_p_pointVector, jp_p
   | JReturn(jrv) => jrv
   }
 }
-and c_SVGAsJSONSimpleLoader__m_addCircle_2__pOO = (jp_this, jp_p_pointVector, jp_p_circle) => {
+and c_SVGAsJSONSimpleLoader__m_addCircle_2__pOO__xBasicArrayList_JSONObject = (jp_this, jp_p_pointVector, jp_p_circle) => {
   let this = ref(jp_this)
   let p_pointVector = ref(jp_p_pointVector)
   let p_circle = ref(jp_p_circle)
@@ -389,31 +389,31 @@ and c_SVGAsJSONSimpleLoader__m_addCircle_2__pOO = (jp_this, jp_p_pointVector, jp
   let l_cy = ref(0.0)
   let l_radius = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N72506 = ref(0.0)
+  let jfirst_N73127 = ref(0.0)
   let l_angle = ref(0.0)
   let l_x = ref(0.0)
   let l_y = ref(0.0)
   try {
     l_pointVector := p_pointVector.contents
     l_circle := p_circle.contents
-    l_cx := jm_readInt_2__hOS(this.contents, l_circle.contents, c_SVGAsJSONSimpleLoader__uget_KEY_CX(this.contents))
+    l_cx := jm_readInt_2__hOS__xJSONObject_String(this.contents, l_circle.contents, c_SVGAsJSONSimpleLoader__uget_KEY_CX(this.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_cy := jm_readInt_2__hOS(this.contents, l_circle.contents, c_SVGAsJSONSimpleLoader__uget_KEY_CY(this.contents))
+    l_cy := jm_readInt_2__hOS__xJSONObject_String(this.contents, l_circle.contents, c_SVGAsJSONSimpleLoader__uget_KEY_CY(this.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_radius := jm_readInt_2__hOS(this.contents, l_circle.contents, c_SVGAsJSONSimpleLoader__uget_KEY_R(this.contents))
+    l_radius := jm_readInt_2__hOS__xJSONObject_String(this.contents, l_circle.contents, c_SVGAsJSONSimpleLoader__uget_KEY_R(this.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N72506 := 1.0
-    if !((jfirst_N72506.contents != 0.0)) {
+    jfirst_N73127 := 1.0
+    if !((jfirst_N73127.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N72506 := 0.0
+    jfirst_N73127 := 0.0
     try {
       while !(!((l_index.contents <= c_SVGAsJSONSimpleLoader__uget_CIRCLE_SEGMENTS(this.contents)))) {
           l_angle := ((((c_Math__sget_PI() *. 2.0) *. l_index.contents)) /. c_SVGAsJSONSimpleLoader__uget_CIRCLE_SEGMENTS(this.contents))
@@ -425,14 +425,14 @@ and c_SVGAsJSONSimpleLoader__m_addCircle_2__pOO = (jp_this, jp_p_pointVector, jp
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_addPoint_3__hOII(this.contents, l_pointVector.contents, l_x.contents, l_y.contents))
+          ignore(jm_addPoint_3__hOII__xBasicArrayList_int_int(this.contents, l_pointVector.contents, l_x.contents, l_y.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N72506.contents != 0.0)) {
+        if !((jfirst_N73127.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N72506 := 0.0
+        jfirst_N73127 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -440,7 +440,7 @@ and c_SVGAsJSONSimpleLoader__m_addCircle_2__pOO = (jp_this, jp_p_pointVector, jp
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addSeparator_1__hO(this.contents, l_pointVector.contents))
+    ignore(jm_addSeparator_1__hO__xBasicArrayList(this.contents, l_pointVector.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -449,7 +449,7 @@ and c_SVGAsJSONSimpleLoader__m_addCircle_2__pOO = (jp_this, jp_p_pointVector, jp
   | JReturn(jrv) => jrv
   }
 }
-and c_SVGAsJSONSimpleLoader__m_addRectangle_2__pOO = (jp_this, jp_p_pointVector, jp_p_rectangle) => {
+and c_SVGAsJSONSimpleLoader__m_addRectangle_2__pOO__xBasicArrayList_JSONObject = (jp_this, jp_p_pointVector, jp_p_rectangle) => {
   let this = ref(jp_this)
   let p_pointVector = ref(jp_p_pointVector)
   let p_rectangle = ref(jp_p_rectangle)
@@ -462,43 +462,43 @@ and c_SVGAsJSONSimpleLoader__m_addRectangle_2__pOO = (jp_this, jp_p_pointVector,
   try {
     l_pointVector := p_pointVector.contents
     l_rectangle := p_rectangle.contents
-    l_x := jm_readInt_3__hOSI(this.contents, l_rectangle.contents, c_SVGAsJSONSimpleLoader__uget_KEY_X(this.contents), 0.0)
+    l_x := jm_readInt_3__hOSI__xJSONObject_String_int(this.contents, l_rectangle.contents, c_SVGAsJSONSimpleLoader__uget_KEY_X(this.contents), 0.0)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_y := jm_readInt_3__hOSI(this.contents, l_rectangle.contents, c_SVGAsJSONSimpleLoader__uget_KEY_Y(this.contents), 0.0)
+    l_y := jm_readInt_3__hOSI__xJSONObject_String_int(this.contents, l_rectangle.contents, c_SVGAsJSONSimpleLoader__uget_KEY_Y(this.contents), 0.0)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_width := jm_readInt_2__hOS(this.contents, l_rectangle.contents, jgetf_WIDTH(c_SVGAsJSONSimpleLoader__uget_graphicsStrings(this.contents)))
+    l_width := jm_readInt_2__hOS__xJSONObject_String(this.contents, l_rectangle.contents, jgetf_WIDTH(c_SVGAsJSONSimpleLoader__uget_graphicsStrings(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_height := jm_readInt_2__hOS(this.contents, l_rectangle.contents, jgetf_HEIGHT(c_SVGAsJSONSimpleLoader__uget_graphicsStrings(this.contents)))
+    l_height := jm_readInt_2__hOS__xJSONObject_String(this.contents, l_rectangle.contents, jgetf_HEIGHT(c_SVGAsJSONSimpleLoader__uget_graphicsStrings(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addPoint_3__hOII(this.contents, l_pointVector.contents, l_x.contents, l_y.contents))
+    ignore(jm_addPoint_3__hOII__xBasicArrayList_int_int(this.contents, l_pointVector.contents, l_x.contents, l_y.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addPoint_3__hOII(this.contents, l_pointVector.contents, ji((l_x.contents +. l_width.contents)), l_y.contents))
+    ignore(jm_addPoint_3__hOII__xBasicArrayList_int_int(this.contents, l_pointVector.contents, ji((l_x.contents +. l_width.contents)), l_y.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addPoint_3__hOII(this.contents, l_pointVector.contents, ji((l_x.contents +. l_width.contents)), ji((l_y.contents +. l_height.contents))))
+    ignore(jm_addPoint_3__hOII__xBasicArrayList_int_int(this.contents, l_pointVector.contents, ji((l_x.contents +. l_width.contents)), ji((l_y.contents +. l_height.contents))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addPoint_3__hOII(this.contents, l_pointVector.contents, l_x.contents, ji((l_y.contents +. l_height.contents))))
+    ignore(jm_addPoint_3__hOII__xBasicArrayList_int_int(this.contents, l_pointVector.contents, l_x.contents, ji((l_y.contents +. l_height.contents))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addPoint_3__hOII(this.contents, l_pointVector.contents, l_x.contents, l_y.contents))
+    ignore(jm_addPoint_3__hOII__xBasicArrayList_int_int(this.contents, l_pointVector.contents, l_x.contents, l_y.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addSeparator_1__hO(this.contents, l_pointVector.contents))
+    ignore(jm_addSeparator_1__hO__xBasicArrayList(this.contents, l_pointVector.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -507,7 +507,7 @@ and c_SVGAsJSONSimpleLoader__m_addRectangle_2__pOO = (jp_this, jp_p_pointVector,
   | JReturn(jrv) => jrv
   }
 }
-and c_SVGAsJSONSimpleLoader__m_addPoint_3__pOII = (jp_this, jp_p_pointVector, jp_p_x, jp_p_y) => {
+and c_SVGAsJSONSimpleLoader__m_addPoint_3__pOII__xBasicArrayList_int_int = (jp_this, jp_p_pointVector, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_pointVector = ref(jp_p_pointVector)
   let p_x = ref(jp_p_x)
@@ -519,7 +519,7 @@ and c_SVGAsJSONSimpleLoader__m_addPoint_3__pOII = (jp_this, jp_p_pointVector, jp
     l_pointVector := p_pointVector.contents
     l_x := p_x.contents
     l_y := p_y.contents
-    ignore(jm_add_1__hA(l_pointVector.contents, jr_arrayOfL([l_x.contents, l_y.contents])))
+    ignore(jm_add_1__hA__xintA(l_pointVector.contents, jr_arrayOfL([l_x.contents, l_y.contents])))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -528,13 +528,13 @@ and c_SVGAsJSONSimpleLoader__m_addPoint_3__pOII = (jp_this, jp_p_pointVector, jp
   | JReturn(jrv) => jrv
   }
 }
-and c_SVGAsJSONSimpleLoader__m_addSeparator_1__pO = (jp_this, jp_p_pointVector) => {
+and c_SVGAsJSONSimpleLoader__m_addSeparator_1__pO__xBasicArrayList = (jp_this, jp_p_pointVector) => {
   let this = ref(jp_this)
   let p_pointVector = ref(jp_p_pointVector)
   let l_pointVector = ref(0.0)
   try {
     l_pointVector := p_pointVector.contents
-    ignore(jm_add_1__hA(l_pointVector.contents, jr_arrayOfL([jr_aget(c_SVGAsJSONSimpleLoader__uget_SHAPE_SEPARATOR(this.contents), 0.0), jr_aget(c_SVGAsJSONSimpleLoader__uget_SHAPE_SEPARATOR(this.contents), 1.0)])))
+    ignore(jm_add_1__hA__xintA(l_pointVector.contents, jr_arrayOfL([jr_aget(c_SVGAsJSONSimpleLoader__uget_SHAPE_SEPARATOR(this.contents), 0.0), jr_aget(c_SVGAsJSONSimpleLoader__uget_SHAPE_SEPARATOR(this.contents), 1.0)])))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -543,7 +543,7 @@ and c_SVGAsJSONSimpleLoader__m_addSeparator_1__pO = (jp_this, jp_p_pointVector) 
   | JReturn(jrv) => jrv
   }
 }
-and c_SVGAsJSONSimpleLoader__m_readInt_2__pOS = (jp_this, jp_p_anyType, jp_p_key) => {
+and c_SVGAsJSONSimpleLoader__m_readInt_2__pOS__xJSONObject_String = (jp_this, jp_p_anyType, jp_p_key) => {
   let this = ref(jp_this)
   let p_anyType = ref(jp_p_anyType)
   let p_key = ref(jp_p_key)
@@ -563,12 +563,12 @@ and c_SVGAsJSONSimpleLoader__m_readInt_2__pOS = (jp_this, jp_p_anyType, jp_p_key
         throw(JReturn(0.0))
       }
     }
-    jm_toInt_2__hOS(this.contents, l_value.contents, l_key.contents)
+    jm_toInt_2__hOS__xAny_String(this.contents, l_value.contents, l_key.contents)
   } catch {
   | JReturn(jrv) => jrv
   }
 }
-and c_SVGAsJSONSimpleLoader__m_readInt_3__pOSI = (jp_this, jp_p_anyType, jp_p_key, jp_p_defaultValue) => {
+and c_SVGAsJSONSimpleLoader__m_readInt_3__pOSI__xJSONObject_String_int = (jp_this, jp_p_anyType, jp_p_key, jp_p_defaultValue) => {
   let this = ref(jp_this)
   let p_anyType = ref(jp_p_anyType)
   let p_key = ref(jp_p_key)
@@ -589,7 +589,7 @@ and c_SVGAsJSONSimpleLoader__m_readInt_3__pOSI = (jp_this, jp_p_anyType, jp_p_ke
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            throw(JReturn(jm_toInt_2__hOS(this.contents, l_value.contents, l_key.contents)))
+            throw(JReturn(jm_toInt_2__hOS__xAny_String(this.contents, l_value.contents, l_key.contents)))
           }
           throw(JBreak)
       }
@@ -612,7 +612,7 @@ and c_SVGAsJSONSimpleLoader__m_readInt_3__pOSI = (jp_this, jp_p_anyType, jp_p_ke
   | JReturn(jrv) => jrv
   }
 }
-and c_SVGAsJSONSimpleLoader__m_toInt_2__pOS = (jp_this, jp_p_value, jp_p_key) => {
+and c_SVGAsJSONSimpleLoader__m_toInt_2__pOS__xAny_String = (jp_this, jp_p_value, jp_p_key) => {
   let this = ref(jp_this)
   let p_value = ref(jp_p_value)
   let p_key = ref(jp_p_key)
@@ -625,7 +625,7 @@ and c_SVGAsJSONSimpleLoader__m_toInt_2__pOS = (jp_this, jp_p_value, jp_p_key) =>
       ji(c_Math__s_round_1(jm_doubleValue_0((l_value.contents))))
     } else {
       if (jisa(jclass(l_value.contents), jcid_String) != 0.0) {
-        ji(c_Math__s_round_1(c_Double__s_parseDouble_1__hO(l_value.contents)))
+        ji(c_Math__s_round_1(c_Double__s_parseDouble_1__hO__xString(l_value.contents)))
       } else {
         ignore(jthrow(c_IllegalArgumentException__new_1(jr_concat(c_SVGAsJSONSimpleLoader__uget_ERROR_INVALID_NUMBER_PREFIX(this.contents), l_key.contents))))
         if (jexc.contents != 0.0) {
@@ -638,7 +638,7 @@ and c_SVGAsJSONSimpleLoader__m_toInt_2__pOS = (jp_this, jp_p_value, jp_p_key) =>
   | JReturn(jrv) => jrv
   }
 }
-and c_SVGAsJSONSimpleLoader__m_asObject_2__pOS = (jp_this, jp_p_value, jp_p_name) => {
+and c_SVGAsJSONSimpleLoader__m_asObject_2__pOS__xAny_String = (jp_this, jp_p_value, jp_p_name) => {
   let this = ref(jp_this)
   let p_value = ref(jp_p_value)
   let p_name = ref(jp_p_name)
@@ -660,13 +660,13 @@ and c_SVGAsJSONSimpleLoader__m_asObject_2__pOS = (jp_this, jp_p_value, jp_p_name
   | JReturn(jrv) => jrv
   }
 }
-and c_SVGAsJSONSimpleLoader__m_toPoints_1__pO = (jp_this, jp_p_pointVector) => {
+and c_SVGAsJSONSimpleLoader__m_toPoints_1__pO__xBasicArrayList = (jp_this, jp_p_pointVector) => {
   let this = ref(jp_this)
   let p_pointVector = ref(jp_p_pointVector)
   let l_pointVector = ref(0.0)
   let l_points = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N75136 = ref(0.0)
+  let jfirst_N75757 = ref(0.0)
   let l_point = ref(0.0)
   try {
     l_pointVector := p_pointVector.contents
@@ -678,11 +678,11 @@ and c_SVGAsJSONSimpleLoader__m_toPoints_1__pO = (jp_this, jp_p_pointVector) => {
         throw(JReturn(0.0))
       }
       l_index := 0.0
-      jfirst_N75136 := 1.0
-      if !((jfirst_N75136.contents != 0.0)) {
+      jfirst_N75757 := 1.0
+      if !((jfirst_N75757.contents != 0.0)) {
         l_index := ji((l_index.contents +. 1.0))
       }
-      jfirst_N75136 := 0.0
+      jfirst_N75757 := 0.0
       try {
         while !(!((l_index.contents < jm_size_0(l_pointVector.contents)))) {
             l_point := jm_get_1__hI(l_pointVector.contents, l_index.contents)
@@ -693,10 +693,10 @@ and c_SVGAsJSONSimpleLoader__m_toPoints_1__pO = (jp_this, jp_p_pointVector) => {
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-          if !((jfirst_N75136.contents != 0.0)) {
+          if !((jfirst_N75757.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N75136 := 0.0
+          jfirst_N75757 := 0.0
         }
       } catch {
       | JBreak => ()
@@ -718,10 +718,10 @@ and c_SVGAsJSONSimpleLoader__s_main_1__pA = (jp_p_args) => {
   let l_stringBuilder = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N75695 = ref(0.0)
+  let jfirst_N76316 = ref(0.0)
   let l_size2 = ref(0.0)
   let l_index2 = ref(0.0)
-  let jfirst_N75761 = ref(0.0)
+  let jfirst_N76382 = ref(0.0)
   try {
     ignore(c_SVGAsJSONSimpleLoader__clinit())
     l_args := p_args.contents
@@ -736,11 +736,11 @@ and c_SVGAsJSONSimpleLoader__s_main_1__pA = (jp_p_args) => {
     }
     l_size := jr_alen(l_points.contents)
     l_index := 0.0
-    jfirst_N75695 := 1.0
-    if !((jfirst_N75695.contents != 0.0)) {
+    jfirst_N76316 := 1.0
+    if !((jfirst_N76316.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N75695 := 0.0
+    jfirst_N76316 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_size2 := jr_alen(jr_aget(l_points.contents, l_index.contents))
@@ -748,11 +748,11 @@ and c_SVGAsJSONSimpleLoader__s_main_1__pA = (jp_p_args) => {
             throw(JBreak)
           }
           l_index2 := 0.0
-          jfirst_N75761 := 1.0
-          if !((jfirst_N75761.contents != 0.0)) {
+          jfirst_N76382 := 1.0
+          if !((jfirst_N76382.contents != 0.0)) {
             l_index2 := ji((l_index2.contents +. 1.0))
           }
-          jfirst_N75761 := 0.0
+          jfirst_N76382 := 0.0
           try {
             while !(!((l_index2.contents < l_size2.contents))) {
                 ignore(jm_appendint_1__hU(l_stringBuilder.contents, ji(jr_aget(jr_aget(l_points.contents, l_index.contents), l_index2.contents))))
@@ -763,10 +763,10 @@ and c_SVGAsJSONSimpleLoader__s_main_1__pA = (jp_p_args) => {
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-              if !((jfirst_N75761.contents != 0.0)) {
+              if !((jfirst_N76382.contents != 0.0)) {
                 l_index2 := ji((l_index2.contents +. 1.0))
               }
-              jfirst_N75761 := 0.0
+              jfirst_N76382 := 0.0
             }
           } catch {
           | JBreak => ()
@@ -774,10 +774,10 @@ and c_SVGAsJSONSimpleLoader__s_main_1__pA = (jp_p_args) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N75695.contents != 0.0)) {
+        if !((jfirst_N76316.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N75695 := 0.0
+        jfirst_N76316 := 0.0
       }
     } catch {
     | JBreak => ()

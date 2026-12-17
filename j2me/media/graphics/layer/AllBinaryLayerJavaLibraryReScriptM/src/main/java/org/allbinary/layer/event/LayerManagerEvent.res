@@ -78,7 +78,7 @@ and c_LayerManagerEvent__m_getLayerInterface_0 = (jp_this) => {
   let this = ref(jp_this)
     c_LayerManagerEvent__uget_layerInterface(this.contents)
 }
-and c_LayerManagerEvent__m_setLayerInterface_1__pO = (jp_this, jp_p_layerInterface) => {
+and c_LayerManagerEvent__m_setLayerInterface_1__pO__xAllBinaryLayer = (jp_this, jp_p_layerInterface) => {
   let this = ref(jp_this)
   let p_layerInterface = ref(jp_p_layerInterface)
   let l_layerInterface = ref(0.0)

@@ -80,14 +80,14 @@ and c_LayerManager__new_1 = (jp_p_layerManagerLogging) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_LayerManager__m_contains_1__pO = (jp_this, jp_p_layerInterface) => {
+and c_LayerManager__m_contains_1__pO__xAllBinaryLayer = (jp_this, jp_p_layerInterface) => {
   let this = ref(jp_this)
   let p_layerInterface = ref(jp_p_layerInterface)
   let l_layerInterface = ref(0.0)
     l_layerInterface := p_layerInterface.contents
-    jm_contains_1__hO(c_LayerManager__uget_list(this.contents), l_layerInterface.contents)
+    jm_contains_1__hO__xAllBinaryLayer(c_LayerManager__uget_list(this.contents), l_layerInterface.contents)
 }
-and c_LayerManager__m_update_1__pO = (jp_this, jp_p_layerInterface) => {
+and c_LayerManager__m_update_1__pO__xAllBinaryLayer = (jp_this, jp_p_layerInterface) => {
   let this = ref(jp_this)
   let p_layerInterface = ref(jp_p_layerInterface)
   let l_layerInterface = ref(0.0)
@@ -95,10 +95,10 @@ and c_LayerManager__m_update_1__pO = (jp_this, jp_p_layerInterface) => {
   let l_nextLayerInterface = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N71513 = ref(0.0)
+  let jfirst_N71528 = ref(0.0)
   try {
     l_layerInterface := p_layerInterface.contents
-    l_had := jm_remove_1__hO(c_LayerManager__uget_list(this.contents), l_layerInterface.contents)
+    l_had := jm_remove_1__hO__xAllBinaryLayer(c_LayerManager__uget_list(this.contents), l_layerInterface.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -109,11 +109,11 @@ and c_LayerManager__m_update_1__pO = (jp_this, jp_p_layerInterface) => {
         throw(JReturn(0.0))
       }
       l_index := 0.0
-      jfirst_N71513 := 1.0
-      if !((jfirst_N71513.contents != 0.0)) {
+      jfirst_N71528 := 1.0
+      if !((jfirst_N71528.contents != 0.0)) {
         l_index := ji((l_index.contents +. 1.0))
       }
-      jfirst_N71513 := 0.0
+      jfirst_N71528 := 0.0
       try {
         while !(!((l_index.contents < l_size.contents))) {
             l_nextLayerInterface := jm_get_1__hI(c_LayerManager__uget_list(this.contents), l_index.contents)
@@ -121,16 +121,16 @@ and c_LayerManager__m_update_1__pO = (jp_this, jp_p_layerInterface) => {
               throw(JBreak)
             }
             if (jm_getZP_0(l_layerInterface.contents) > jm_getZP_0(l_nextLayerInterface.contents)) {
-              ignore(jm_addAt_2__hIO(c_LayerManager__uget_list(this.contents), l_index.contents, l_layerInterface.contents))
+              ignore(jm_addAt_2__hIO__xint_AllBinaryLayer(c_LayerManager__uget_list(this.contents), l_index.contents, l_layerInterface.contents))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
               throw(JReturn(0.0))
             }
-          if !((jfirst_N71513.contents != 0.0)) {
+          if !((jfirst_N71528.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N71513 := 0.0
+          jfirst_N71528 := 0.0
         }
       } catch {
       | JBreak => ()
@@ -138,7 +138,7 @@ and c_LayerManager__m_update_1__pO = (jp_this, jp_p_layerInterface) => {
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_add_1__hO(c_LayerManager__uget_list(this.contents), l_layerInterface.contents))
+      ignore(jm_add_1__hO__xAllBinaryLayer(c_LayerManager__uget_list(this.contents), l_layerInterface.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -148,14 +148,14 @@ and c_LayerManager__m_update_1__pO = (jp_this, jp_p_layerInterface) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_LayerManager__m_insert_1__pO = (jp_this, jp_p_layerInterface) => {
+and c_LayerManager__m_insert_1__pO__xAllBinaryLayer = (jp_this, jp_p_layerInterface) => {
   let this = ref(jp_this)
   let p_layerInterface = ref(jp_p_layerInterface)
   let l_layerInterface = ref(0.0)
   let l_nextLayerInterface = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N71915 = ref(0.0)
+  let jfirst_N71930 = ref(0.0)
   try {
     l_layerInterface := p_layerInterface.contents
     l_nextLayerInterface := 0.0
@@ -164,11 +164,11 @@ and c_LayerManager__m_insert_1__pO = (jp_this, jp_p_layerInterface) => {
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N71915 := 1.0
-    if !((jfirst_N71915.contents != 0.0)) {
+    jfirst_N71930 := 1.0
+    if !((jfirst_N71930.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N71915 := 0.0
+    jfirst_N71930 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_nextLayerInterface := jm_get_1__hI(c_LayerManager__uget_list(this.contents), l_index.contents)
@@ -176,16 +176,16 @@ and c_LayerManager__m_insert_1__pO = (jp_this, jp_p_layerInterface) => {
             throw(JBreak)
           }
           if (jm_getZP_0(l_layerInterface.contents) > jm_getZP_0(l_nextLayerInterface.contents)) {
-            ignore(jm_appendAt_2__hOI(this.contents, l_layerInterface.contents, l_index.contents))
+            ignore(jm_appendAt_2__hOI__xAllBinaryLayer_int(this.contents, l_layerInterface.contents, l_index.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
             throw(JReturn(0.0))
           }
-        if !((jfirst_N71915.contents != 0.0)) {
+        if !((jfirst_N71930.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N71915 := 0.0
+        jfirst_N71930 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -193,7 +193,7 @@ and c_LayerManager__m_insert_1__pO = (jp_this, jp_p_layerInterface) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_append_1__hO(this.contents, l_layerInterface.contents))
+    ignore(jm_append_1__hO__xAllBinaryLayer(this.contents, l_layerInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -202,17 +202,17 @@ and c_LayerManager__m_insert_1__pO = (jp_this, jp_p_layerInterface) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_LayerManager__m_append_1__pO = (jp_this, jp_p_layerInterface) => {
+and c_LayerManager__m_append_1__pO__xAllBinaryLayer = (jp_this, jp_p_layerInterface) => {
   let this = ref(jp_this)
   let p_layerInterface = ref(jp_p_layerInterface)
   let l_layerInterface = ref(0.0)
   try {
     l_layerInterface := p_layerInterface.contents
-    ignore(jm_append_1__hO(c_LayerManager__uget_layerManagerLogging(this.contents), l_layerInterface.contents))
+    ignore(jm_append_1__hO__xAllBinaryLayer(c_LayerManager__uget_layerManagerLogging(this.contents), l_layerInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_add_1__hO(c_LayerManager__uget_list(this.contents), l_layerInterface.contents))
+    ignore(jm_add_1__hO__xAllBinaryLayer(c_LayerManager__uget_list(this.contents), l_layerInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -221,7 +221,7 @@ and c_LayerManager__m_append_1__pO = (jp_this, jp_p_layerInterface) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_LayerManager__m_appendAt_2__pOI = (jp_this, jp_p_layerInterface, jp_p_index) => {
+and c_LayerManager__m_appendAt_2__pOI__xAllBinaryLayer_int = (jp_this, jp_p_layerInterface, jp_p_index) => {
   let this = ref(jp_this)
   let p_layerInterface = ref(jp_p_layerInterface)
   let p_index = ref(jp_p_index)
@@ -230,11 +230,11 @@ and c_LayerManager__m_appendAt_2__pOI = (jp_this, jp_p_layerInterface, jp_p_inde
   try {
     l_layerInterface := p_layerInterface.contents
     l_index := p_index.contents
-    ignore(jm_appendAt_2__hOI(c_LayerManager__uget_layerManagerLogging(this.contents), l_layerInterface.contents, l_index.contents))
+    ignore(jm_appendAt_2__hOI__xAllBinaryLayer_int(c_LayerManager__uget_layerManagerLogging(this.contents), l_layerInterface.contents, l_index.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addAt_2__hIO(c_LayerManager__uget_list(this.contents), l_index.contents, l_layerInterface.contents))
+    ignore(jm_addAt_2__hIO__xint_AllBinaryLayer(c_LayerManager__uget_list(this.contents), l_index.contents, l_layerInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -243,18 +243,18 @@ and c_LayerManager__m_appendAt_2__pOI = (jp_this, jp_p_layerInterface, jp_p_inde
   | JReturn(jrv) => jrv
   }
 }
-and c_LayerManager__m_remove_1__pO = (jp_this, jp_p_layerInterface) => {
+and c_LayerManager__m_remove_1__pO__xAllBinaryLayer = (jp_this, jp_p_layerInterface) => {
   let this = ref(jp_this)
   let p_layerInterface = ref(jp_p_layerInterface)
   let l_layerInterface = ref(0.0)
   let l_result = ref(0.0)
   try {
     l_layerInterface := p_layerInterface.contents
-    ignore(jm_remove_1__hO(c_LayerManager__uget_layerManagerLogging(this.contents), l_layerInterface.contents))
+    ignore(jm_remove_1__hO__xAllBinaryLayer(c_LayerManager__uget_layerManagerLogging(this.contents), l_layerInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_result := jm_remove_1__hO(c_LayerManager__uget_list(this.contents), l_layerInterface.contents)
+    l_result := jm_remove_1__hO__xAllBinaryLayer(c_LayerManager__uget_list(this.contents), l_layerInterface.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -302,7 +302,7 @@ and c_LayerManager__m_cleanup_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_LayerManager__m_paint_3__pOII = (jp_this, jp_p_g, jp_p_x, jp_p_y) => {
+and c_LayerManager__m_paint_3__pOII__xGraphics_int_int = (jp_this, jp_p_g, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_g = ref(jp_p_g)
   let p_x = ref(jp_p_x)
@@ -312,15 +312,15 @@ and c_LayerManager__m_paint_3__pOII = (jp_this, jp_p_g, jp_p_x, jp_p_y) => {
   let l_y = ref(0.0)
   let l_comp = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N73086 = ref(0.0)
+  let jfirst_N73101 = ref(0.0)
   try {
     l_g := p_g.contents
     l_x := p_x.contents
     l_y := p_y.contents
     l_comp := 0.0
     l_index := jm_size_0(c_LayerManager__uget_list(this.contents))
-    jfirst_N73086 := 1.0
-    jfirst_N73086 := 0.0
+    jfirst_N73101 := 1.0
+    jfirst_N73101 := 0.0
     try {
       while !(!((jr_predec(l_index) >= 0.0))) {
           l_comp := jr_aget(jgetf_objectArray(c_LayerManager__uget_list(this.contents)), l_index.contents)
@@ -328,12 +328,12 @@ and c_LayerManager__m_paint_3__pOII = (jp_this, jp_p_g, jp_p_x, jp_p_y) => {
             throw(JBreak)
           }
           if ((l_comp.contents != 0.0) && (jm_isVisible_0(l_comp.contents) != 0.0)) {
-            ignore(jm_paint_1__hO(l_comp.contents, l_g.contents))
+            ignore(jm_paint_1__hO__xGraphics(l_comp.contents, l_g.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
           }
-        jfirst_N73086 := 0.0
+        jfirst_N73101 := 0.0
       }
     } catch {
     | JBreak => ()

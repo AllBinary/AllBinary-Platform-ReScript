@@ -84,7 +84,7 @@ and c_ImageCompleteUtil__s_getInstance_0 = () => {
     ignore(c_ImageCompleteUtil__clinit())
     c_ImageCompleteUtil__sget_instance()
 }
-and c_ImageCompleteUtil__m_waitForImage_2__pOS = (jp_this, jp_p_image, jp_p_name) => {
+and c_ImageCompleteUtil__m_waitForImage_2__pOS__xImage_String = (jp_this, jp_p_image, jp_p_name) => {
   let this = ref(jp_this)
   let p_image = ref(jp_p_image)
   let p_name = ref(jp_p_name)
@@ -94,7 +94,7 @@ and c_ImageCompleteUtil__m_waitForImage_2__pOS = (jp_this, jp_p_image, jp_p_name
     l_name := p_name.contents
     0.0
 }
-and c_ImageCompleteUtil__m_isReady_3__pOSO = (jp_this, jp_p_image, jp_p_name, jp_p_timeDelayHelper) => {
+and c_ImageCompleteUtil__m_isReady_3__pOSO__xImage_String_TimeDelayHelper = (jp_this, jp_p_image, jp_p_name, jp_p_timeDelayHelper) => {
   let this = ref(jp_this)
   let p_image = ref(jp_p_image)
   let p_name = ref(jp_p_name)

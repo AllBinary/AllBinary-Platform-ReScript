@@ -88,7 +88,7 @@ and c_StoreFileGenerator__init_1 = (jp_this, jp_p_transformInfoInterface) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_fileName := jm_get_1__hU(jm_getPropertiesHashMap_0(l_httpTransformInfoInterface.contents), jgetf_FILE(c_InputOutputTypeData__s_getInstance_0()))
+    l_fileName := jm_get_1__hS(jm_getPropertiesHashMap_0(l_httpTransformInfoInterface.contents), jgetf_FILE(c_InputOutputTypeData__s_getInstance_0()))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

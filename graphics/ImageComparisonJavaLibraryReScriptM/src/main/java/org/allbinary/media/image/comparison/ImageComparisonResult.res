@@ -139,11 +139,11 @@ and c_ImageComparisonResult__init_6 = (jp_this, jp_p_name, jp_p_bufferedImage, j
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_putF_3__hSOS(c_ImageComparisonResult__uget_logUtil(this.contents), jr_concat(jr_str(jr_lit("jls_ff0b9da417c2a626")), jm_toString_1__hO(l_imageUtil.contents, l_bufferedImage.contents)), this.contents, jgetf_CONSTRUCTOR(c_ImageComparisonResult__uget_commonStrings(this.contents))))
+      ignore(jm_putF_3__hSOS(c_ImageComparisonResult__uget_logUtil(this.contents), jr_concat(jr_str(jr_lit("jls_ff0b9da417c2a626")), jm_toString_1__hO__xBufferedImage(l_imageUtil.contents, l_bufferedImage.contents)), this.contents, jgetf_CONSTRUCTOR(c_ImageComparisonResult__uget_commonStrings(this.contents))))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_putF_3__hSOS(c_ImageComparisonResult__uget_logUtil(this.contents), jr_concat(jr_str(jr_lit("jls_ffef5143d1b0528b")), jm_toString_1__hO(l_imageUtil.contents, l_bufferedImage2.contents)), this.contents, jgetf_CONSTRUCTOR(c_ImageComparisonResult__uget_commonStrings(this.contents))))
+      ignore(jm_putF_3__hSOS(c_ImageComparisonResult__uget_logUtil(this.contents), jr_concat(jr_str(jr_lit("jls_ffef5143d1b0528b")), jm_toString_1__hO__xBufferedImage(l_imageUtil.contents, l_bufferedImage2.contents)), this.contents, jgetf_CONSTRUCTOR(c_ImageComparisonResult__uget_commonStrings(this.contents))))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -180,13 +180,13 @@ and c_ImageComparisonResult__m_getMatchingPercent_0 = (jp_this) => {
     }
     c_ImageComparisonResult__uget_matchingPercent(this.contents)
 }
-and c_ImageComparisonResult__m_add_1__pO = (jp_this, jp_p_pixel) => {
+and c_ImageComparisonResult__m_add_1__pO__xPixelDelta = (jp_this, jp_p_pixel) => {
   let this = ref(jp_this)
   let p_pixel = ref(jp_p_pixel)
   let l_pixel = ref(0.0)
   try {
     l_pixel := p_pixel.contents
-    ignore(jm_add_1__hO(c_ImageComparisonResult__uget_nonMatchingPixelVector(this.contents), l_pixel.contents))
+    ignore(jm_add_1__hO__xPixelDelta(c_ImageComparisonResult__uget_nonMatchingPixelVector(this.contents), l_pixel.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

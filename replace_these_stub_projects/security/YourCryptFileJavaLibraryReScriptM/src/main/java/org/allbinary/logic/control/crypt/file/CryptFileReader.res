@@ -50,14 +50,14 @@ and c_CryptFileReader__new_2 = (jp_p_decryptedExtension, jp_p_encryptedExtension
   | JReturn(jrv) => jrv
   }
 }
-and c_CryptFileReader__m_get_1__pO = (jp_this, jp_p_fileAbPath) => {
+and c_CryptFileReader__m_get_1__pO__xAbPath = (jp_this, jp_p_fileAbPath) => {
   let this = ref(jp_this)
   let p_fileAbPath = ref(jp_p_fileAbPath)
   let l_fileAbPath = ref(0.0)
     l_fileAbPath := p_fileAbPath.contents
     0.0
 }
-and c_CryptFileReader__m_getInputStream_1__pO = (jp_this, jp_p_fileAbPath) => {
+and c_CryptFileReader__m_getInputStream_1__pO__xAbPath = (jp_this, jp_p_fileAbPath) => {
   let this = ref(jp_this)
   let p_fileAbPath = ref(jp_p_fileAbPath)
   let l_fileAbPath = ref(0.0)

@@ -85,7 +85,7 @@ and c_WaypointBehaviorBase__m_isRunning_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_WaypointBehaviorBase__m_processTick_1__pO = (jp_this, jp_p_allBinaryLayerManager) => {
+and c_WaypointBehaviorBase__m_processTick_1__pO__xAllBinaryLayerManager = (jp_this, jp_p_allBinaryLayerManager) => {
   let this = ref(jp_this)
   let p_allBinaryLayerManager = ref(jp_p_allBinaryLayerManager)
   let l_allBinaryLayerManager = ref(0.0)
@@ -100,7 +100,7 @@ and c_WaypointBehaviorBase__m_getWaypoint_0 = (jp_this) => {
   let this = ref(jp_this)
     c_WaypointBehaviorBase__uget_waypoint(this.contents)
 }
-and c_WaypointBehaviorBase__m_setWaypoint_1__pO = (jp_this, jp_p_waypoint) => {
+and c_WaypointBehaviorBase__m_setWaypoint_1__pO__xWaypointBase = (jp_this, jp_p_waypoint) => {
   let this = ref(jp_this)
   let p_waypoint = ref(jp_p_waypoint)
   let l_waypoint = ref(0.0)
@@ -136,7 +136,7 @@ and c_WaypointBehaviorBase__m_isWaypointListEmptyOrOnlyTargets_0 = (jp_this) => 
   | JReturn(jrv) => jrv
   }
 }
-and c_WaypointBehaviorBase__m_isInSensorRange_2__pOI = (jp_this, jp_p_layerInterface, jp_p_targetDistance) => {
+and c_WaypointBehaviorBase__m_isInSensorRange_2__pOI__xCollidableDestroyableDamageableLayer_int = (jp_this, jp_p_layerInterface, jp_p_targetDistance) => {
   let this = ref(jp_this)
   let p_layerInterface = ref(jp_p_layerInterface)
   let p_targetDistance = ref(jp_p_targetDistance)
@@ -242,7 +242,7 @@ and c_WaypointBehaviorBase__m_needToMove_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_WaypointBehaviorBase__m_setWaypointPathsList_1__pO = (jp_this, jp_p_waypointPathsList) => {
+and c_WaypointBehaviorBase__m_setWaypointPathsList_1__pO__xBasicArrayList = (jp_this, jp_p_waypointPathsList) => {
   let this = ref(jp_this)
   let p_waypointPathsList = ref(jp_p_waypointPathsList)
   let l_waypointPathsList = ref(0.0)
@@ -269,7 +269,7 @@ and c_WaypointBehaviorBase__m_getWaypointPathsList_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_WaypointBehaviorBase__m_setTarget_1__pO = (jp_this, jp_p_layerInterface) => {
+and c_WaypointBehaviorBase__m_setTarget_1__pO__xPathFindingLayerInterface = (jp_this, jp_p_layerInterface) => {
   let this = ref(jp_this)
   let p_layerInterface = ref(jp_p_layerInterface)
   let l_layerInterface = ref(0.0)
@@ -284,7 +284,7 @@ and c_WaypointBehaviorBase__m_setTarget_1__pO = (jp_this, jp_p_layerInterface) =
   | JReturn(jrv) => jrv
   }
 }
-and c_WaypointBehaviorBase__m_setTargetWithDistance_2__pOI = (jp_this, jp_p_layerInterface, jp_p_anotherTargetDistance) => {
+and c_WaypointBehaviorBase__m_setTargetWithDistance_2__pOI__xPathFindingLayerInterface_int = (jp_this, jp_p_layerInterface, jp_p_anotherTargetDistance) => {
   let this = ref(jp_this)
   let p_layerInterface = ref(jp_p_layerInterface)
   let p_anotherTargetDistance = ref(jp_p_anotherTargetDistance)

@@ -81,7 +81,7 @@ and c_PaymentTransactionInterfaceFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_PaymentTransactionInterfaceFactory__m_getInstance_1__pO = (jp_this, jp_p_orderReview) => {
+and c_PaymentTransactionInterfaceFactory__m_getInstance_1__pO__xOrderHistory = (jp_this, jp_p_orderReview) => {
   let this = ref(jp_this)
   let p_orderReview = ref(jp_p_orderReview)
   let l_orderReview = ref(0.0)
@@ -105,7 +105,7 @@ and c_PaymentTransactionInterfaceFactory__m_getInstance_1__pO = (jp_this, jp_p_o
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            l_paymentTransactionInterface := jm_getInstance_1__hO(l_paymentTransactionInterfaceFactoryInterface.contents, l_orderReview.contents)
+            l_paymentTransactionInterface := jm_getInstance_1__hO__xOrderHistory(l_paymentTransactionInterfaceFactoryInterface.contents, l_orderReview.contents)
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }

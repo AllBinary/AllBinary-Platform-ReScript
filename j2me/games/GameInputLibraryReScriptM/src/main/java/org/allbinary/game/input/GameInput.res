@@ -83,17 +83,17 @@ and c_GameInput__new_2 = (jp_p_gameKeyEventList, jp_p_removalGameKeyEventList) =
   | JReturn(jrv) => jrv
   }
 }
-and c_GameInput__m_add_1__pO = (jp_this, jp_p_gameKeyEvent) => {
+and c_GameInput__m_add_1__pO__xGameKeyEvent = (jp_this, jp_p_gameKeyEvent) => {
   let this = ref(jp_this)
   let p_gameKeyEvent = ref(jp_p_gameKeyEvent)
   let l_gameKeyEvent = ref(0.0)
   try {
     l_gameKeyEvent := p_gameKeyEvent.contents
-    if ((c_GameInput__uget_isRemoveDuplicateKeyPresses(this.contents) != 0.0) && (jm_contains_1__hO(c_GameInput__uget_gameKeyEventList(this.contents), l_gameKeyEvent.contents) != 0.0)) {
+    if ((c_GameInput__uget_isRemoveDuplicateKeyPresses(this.contents) != 0.0) && (jm_contains_1__hO__xGameKeyEvent(c_GameInput__uget_gameKeyEventList(this.contents), l_gameKeyEvent.contents) != 0.0)) {
       0.0
     } else {
       if (l_gameKeyEvent.contents != 0.0) {
-        ignore(jm_add_1__hO(c_GameInput__uget_gameKeyEventList(this.contents), l_gameKeyEvent.contents))
+        ignore(jm_add_1__hO__xGameKeyEvent(c_GameInput__uget_gameKeyEventList(this.contents), l_gameKeyEvent.contents))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
@@ -109,13 +109,13 @@ and c_GameInput__m_add_1__pO = (jp_this, jp_p_gameKeyEvent) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GameInput__m_addForRemoval_1__pO = (jp_this, jp_p_gameKeyEvent) => {
+and c_GameInput__m_addForRemoval_1__pO__xGameKeyEvent = (jp_this, jp_p_gameKeyEvent) => {
   let this = ref(jp_this)
   let p_gameKeyEvent = ref(jp_p_gameKeyEvent)
   let l_gameKeyEvent = ref(0.0)
   try {
     l_gameKeyEvent := p_gameKeyEvent.contents
-    ignore(jm_add_1__hO(c_GameInput__uget_removalGameKeyEventList(this.contents), l_gameKeyEvent.contents))
+    ignore(jm_add_1__hO__xGameKeyEvent(c_GameInput__uget_removalGameKeyEventList(this.contents), l_gameKeyEvent.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -124,12 +124,12 @@ and c_GameInput__m_addForRemoval_1__pO = (jp_this, jp_p_gameKeyEvent) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GameInput__m_isForRemoval_1__pO = (jp_this, jp_p_gameKeyEvent) => {
+and c_GameInput__m_isForRemoval_1__pO__xGameKeyEvent = (jp_this, jp_p_gameKeyEvent) => {
   let this = ref(jp_this)
   let p_gameKeyEvent = ref(jp_p_gameKeyEvent)
   let l_gameKeyEvent = ref(0.0)
     l_gameKeyEvent := p_gameKeyEvent.contents
-    jm_contains_1__hO(c_GameInput__uget_removalGameKeyEventList(this.contents), l_gameKeyEvent.contents)
+    jm_contains_1__hO__xGameKeyEvent(c_GameInput__uget_removalGameKeyEventList(this.contents), l_gameKeyEvent.contents)
 }
 and c_GameInput__m_clear_0 = (jp_this) => {
   let this = ref(jp_this)

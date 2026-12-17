@@ -89,7 +89,7 @@ and c_PathCacheFactory__m_getSize_0 = (jp_this) => {
   let this = ref(jp_this)
     jm_size_0(c_PathCacheFactory__uget_hashtable(this.contents))
 }
-and c_PathCacheFactory__m_add_2__pOO = (jp_this, jp_p_pathId, jp_p_list) => {
+and c_PathCacheFactory__m_add_2__pOO__xInteger_BasicArrayList = (jp_this, jp_p_pathId, jp_p_list) => {
   let this = ref(jp_this)
   let p_pathId = ref(jp_p_pathId)
   let p_list = ref(jp_p_list)
@@ -98,7 +98,7 @@ and c_PathCacheFactory__m_add_2__pOO = (jp_this, jp_p_pathId, jp_p_list) => {
   try {
     l_pathId := p_pathId.contents
     l_list := p_list.contents
-    ignore(jm_put_2__hOO(c_PathCacheFactory__uget_hashtable(this.contents), l_pathId.contents, l_list.contents))
+    ignore(jm_put_2__hOO__xInteger_BasicArrayList(c_PathCacheFactory__uget_hashtable(this.contents), l_pathId.contents, l_list.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -107,13 +107,13 @@ and c_PathCacheFactory__m_add_2__pOO = (jp_this, jp_p_pathId, jp_p_list) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_PathCacheFactory__m_remove_1__pO = (jp_this, jp_p_pathId) => {
+and c_PathCacheFactory__m_remove_1__pO__xInteger = (jp_this, jp_p_pathId) => {
   let this = ref(jp_this)
   let p_pathId = ref(jp_p_pathId)
   let l_pathId = ref(0.0)
   try {
     l_pathId := p_pathId.contents
-    ignore(jm_remove_1__hO(c_PathCacheFactory__uget_hashtable(this.contents), l_pathId.contents))
+    ignore(jm_remove_1__hO__xInteger(c_PathCacheFactory__uget_hashtable(this.contents), l_pathId.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -140,14 +140,14 @@ and c_PathCacheFactory__m_removeAll_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_PathCacheFactory__m_getOrCreate_1__pO = (jp_this, jp_p_pathIdInteger) => {
+and c_PathCacheFactory__m_getOrCreate_1__pO__xInteger = (jp_this, jp_p_pathIdInteger) => {
   let this = ref(jp_this)
   let p_pathIdInteger = ref(jp_p_pathIdInteger)
   let l_pathIdInteger = ref(0.0)
   let l_listCanBeNull = ref(0.0)
   try {
     l_pathIdInteger := p_pathIdInteger.contents
-    l_listCanBeNull := jm_get_1__hO(c_PathCacheFactory__uget_hashtable(this.contents), l_pathIdInteger.contents)
+    l_listCanBeNull := jm_get_1__hO__xInteger(c_PathCacheFactory__uget_hashtable(this.contents), l_pathIdInteger.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

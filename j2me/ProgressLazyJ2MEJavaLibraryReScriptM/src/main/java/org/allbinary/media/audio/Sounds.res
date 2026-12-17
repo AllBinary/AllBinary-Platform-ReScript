@@ -88,7 +88,7 @@ and c_Sounds__m_init_0 = (jp_this) => {
   let l_indexString = ref(0.0)
   let l_stringBuffer = ref(0.0)
   let l_i = ref(0.0)
-  let jfirst_N82500 = ref(0.0)
+  let jfirst_N82586 = ref(0.0)
   let l_soundInterface = ref(0.0)
   try {
     ignore(jm_putF_3__hSOS(c_Sounds__uget_logUtil(this.contents), jgetf_START(c_Sounds__uget_commonStrings(this.contents)), this.contents, jgetf_INIT(c_Sounds__uget_commonStrings(this.contents))))
@@ -122,11 +122,11 @@ and c_Sounds__m_init_0 = (jp_this) => {
       throw(JReturn(0.0))
     }
     l_i := 0.0
-    jfirst_N82500 := 1.0
-    if !((jfirst_N82500.contents != 0.0)) {
+    jfirst_N82586 := 1.0
+    if !((jfirst_N82586.contents != 0.0)) {
       l_i := ji((l_i.contents +. 1.0))
     }
-    jfirst_N82500 := 0.0
+    jfirst_N82586 := 0.0
     try {
       while !(!((l_i.contents < jr_alen(l_soundInterfaceArray.contents)))) {
           l_soundInterface := jr_aget(l_soundInterfaceArray.contents, l_i.contents)
@@ -175,10 +175,10 @@ and c_Sounds__m_init_0 = (jp_this) => {
               throw(JBreak)
             }
           }
-        if !((jfirst_N82500.contents != 0.0)) {
+        if !((jfirst_N82586.contents != 0.0)) {
           l_i := ji((l_i.contents +. 1.0))
         }
-        jfirst_N82500 := 0.0
+        jfirst_N82586 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -205,7 +205,7 @@ and c_Sounds__m_stopAll_0 = (jp_this) => {
   let l_progressCanvas = ref(0.0)
   let l_player = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N83457 = ref(0.0)
+  let jfirst_N83543 = ref(0.0)
   try {
     ignore(jm_putF_3__hSOS(c_Sounds__uget_logUtil(this.contents), jgetf_START(c_Sounds__uget_commonStrings(this.contents)), this.contents, jgetf_STOP_ALL(c_Sounds__uget_soundStrings(this.contents))))
     if (jexc.contents != 0.0) {
@@ -221,11 +221,11 @@ and c_Sounds__m_stopAll_0 = (jp_this) => {
     }
     l_player := 0.0
     l_index := 0.0
-    jfirst_N83457 := 1.0
-    if !((jfirst_N83457.contents != 0.0)) {
+    jfirst_N83543 := 1.0
+    if !((jfirst_N83543.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N83457 := 0.0
+    jfirst_N83543 := 0.0
     try {
       while !(!((l_index.contents < jr_alen(l_soundInterfaceArray.contents)))) {
           if (jr_aget(l_soundInterfaceArray.contents, l_index.contents) != 0.0) {
@@ -244,10 +244,10 @@ and c_Sounds__m_stopAll_0 = (jp_this) => {
               }
             }
           }
-        if !((jfirst_N83457.contents != 0.0)) {
+        if !((jfirst_N83543.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N83457 := 0.0
+        jfirst_N83543 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -266,7 +266,7 @@ and c_Sounds__m_closeAll_0 = (jp_this) => {
   let l_progressCanvas = ref(0.0)
   let l_player = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N83962 = ref(0.0)
+  let jfirst_N84048 = ref(0.0)
   try {
     ignore(jm_putF_3__hSOS(c_Sounds__uget_logUtil(this.contents), jgetf_START(c_Sounds__uget_commonStrings(this.contents)), this.contents, jgetf_CLOSE_ALL(c_Sounds__uget_soundStrings(this.contents))))
     if (jexc.contents != 0.0) {
@@ -282,11 +282,11 @@ and c_Sounds__m_closeAll_0 = (jp_this) => {
     }
     l_player := 0.0
     l_index := 0.0
-    jfirst_N83962 := 1.0
-    if !((jfirst_N83962.contents != 0.0)) {
+    jfirst_N84048 := 1.0
+    if !((jfirst_N84048.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N83962 := 0.0
+    jfirst_N84048 := 0.0
     try {
       while !(!((l_index.contents < jr_alen(l_soundInterfaceArray.contents)))) {
           if (jr_aget(l_soundInterfaceArray.contents, l_index.contents) != 0.0) {
@@ -305,10 +305,10 @@ and c_Sounds__m_closeAll_0 = (jp_this) => {
               }
             }
           }
-        if !((jfirst_N83962.contents != 0.0)) {
+        if !((jfirst_N84048.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N83962 := 0.0
+        jfirst_N84048 := 0.0
       }
     } catch {
     | JBreak => ()

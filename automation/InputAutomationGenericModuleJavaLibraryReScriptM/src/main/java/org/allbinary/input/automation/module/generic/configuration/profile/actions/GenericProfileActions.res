@@ -72,7 +72,7 @@ and c_GenericProfileActions__init_2 = (jp_this, jp_p_genericProfileActionsJPanel
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_init_1__hO(this.contents, l_genericProfileActionsJPanel.contents))
+    ignore(jm_init_1__hO__xGenericProfileActionsJPanel(this.contents, l_genericProfileActionsJPanel.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -122,7 +122,7 @@ and c_GenericProfileActions__init_3 = (jp_this, jp_p_genericProfileActionsJPanel
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_init_1__hO(this.contents, l_genericProfileActionsJPanel.contents))
+    ignore(jm_init_1__hO__xGenericProfileActionsJPanel(this.contents, l_genericProfileActionsJPanel.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -173,11 +173,11 @@ and c_GenericProfileActions__init_b_3 = (jp_this, jp_p_genericProfileActionsJPan
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_init_1__hO(this.contents, l_genericProfileActionsJPanel.contents))
+    ignore(jm_init_1__hO__xGenericProfileActionsJPanel(this.contents, l_genericProfileActionsJPanel.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_fileInit_1__hO(this.contents, l_fileInputStream.contents))
+    ignore(jm_fileInit_1__hO__xFileInputStream(this.contents, l_fileInputStream.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -203,13 +203,13 @@ and c_GenericProfileActions__new_b_3 = (jp_p_genericProfileActionsJPanel, jp_p_f
   | JReturn(jrv) => jrv
   }
 }
-and c_GenericProfileActions__m_init_1__pO = (jp_this, jp_p_genericProfileActionsJPanel) => {
+and c_GenericProfileActions__m_init_1__pO__xGenericProfileActionsJPanel = (jp_this, jp_p_genericProfileActionsJPanel) => {
   let this = ref(jp_this)
   let p_genericProfileActionsJPanel = ref(jp_p_genericProfileActionsJPanel)
   let l_genericProfileActionsJPanel = ref(0.0)
   try {
     l_genericProfileActionsJPanel := p_genericProfileActionsJPanel.contents
-    ignore(jm_setGenericProfileActionsJPanel_1__hO(this.contents, l_genericProfileActionsJPanel.contents))
+    ignore(jm_setGenericProfileActionsJPanel_1__hO__xGenericProfileActionsJPanel(this.contents, l_genericProfileActionsJPanel.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -217,7 +217,7 @@ and c_GenericProfileActions__m_init_1__pO = (jp_this, jp_p_genericProfileActions
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setHashMap_1__hO(this.contents, c_HashMap__new_0()))
+    ignore(jm_setHashMap_1__hO__xHashMap(this.contents, c_HashMap__new_0()))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -271,7 +271,7 @@ and c_GenericProfileActions__m_load_0 = (jp_this) => {
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_fileInit_1__hO(this.contents, l_idFile.contents))
+      ignore(jm_fileInit_1__hO__xFileInputStream(this.contents, l_idFile.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -286,7 +286,7 @@ and c_GenericProfileActions__m_load_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GenericProfileActions__m_fileInit_1__pO = (jp_this, jp_p_fileInputStream) => {
+and c_GenericProfileActions__m_fileInit_1__pO__xFileInputStream = (jp_this, jp_p_fileInputStream) => {
   let this = ref(jp_this)
   let p_fileInputStream = ref(jp_p_fileInputStream)
   let l_fileInputStream = ref(0.0)
@@ -297,7 +297,7 @@ and c_GenericProfileActions__m_fileInit_1__pO = (jp_this, jp_p_fileInputStream) 
   let l_document = ref(0.0)
   let l_nameNodeList = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N74138 = ref(0.0)
+  let jfirst_N75436 = ref(0.0)
   let l_node = ref(0.0)
   let l_nodeList = ref(0.0)
   try {
@@ -306,7 +306,7 @@ and c_GenericProfileActions__m_fileInit_1__pO = (jp_this, jp_p_fileInputStream) 
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_length := jm_read_1__hA(l_fileInputStream.contents, l_bytes.contents)
+    l_length := jm_read_1__hA__xbyteA(l_fileInputStream.contents, l_bytes.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -331,11 +331,11 @@ and c_GenericProfileActions__m_fileInit_1__pO = (jp_this, jp_p_fileInputStream) 
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N74138 := 1.0
-    if !((jfirst_N74138.contents != 0.0)) {
+    jfirst_N75436 := 1.0
+    if !((jfirst_N75436.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N74138 := 0.0
+    jfirst_N75436 := 0.0
     try {
       while !(!((l_index.contents < jm_getLength_0(l_nameNodeList.contents)))) {
           l_node := jm_item_1__hI(l_nameNodeList.contents, l_index.contents)
@@ -347,7 +347,7 @@ and c_GenericProfileActions__m_fileInit_1__pO = (jp_this, jp_p_fileInputStream) 
             throw(JBreak)
           }
           if (l_nodeList.contents != 0.0) {
-            ignore(jm_initActions_1__hO(this.contents, l_nodeList.contents))
+            ignore(jm_initActions_1__hO__xNodeList(this.contents, l_nodeList.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -357,10 +357,10 @@ and c_GenericProfileActions__m_fileInit_1__pO = (jp_this, jp_p_fileInputStream) 
               throw(JBreak)
             }
           }
-        if !((jfirst_N74138.contents != 0.0)) {
+        if !((jfirst_N75436.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N74138 := 0.0
+        jfirst_N75436 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -381,22 +381,22 @@ and c_GenericProfileActions__m_fileInit_1__pO = (jp_this, jp_p_fileInputStream) 
   | JReturn(jrv) => jrv
   }
 }
-and c_GenericProfileActions__m_initActions_1__pO = (jp_this, jp_p_nodeList) => {
+and c_GenericProfileActions__m_initActions_1__pO__xNodeList = (jp_this, jp_p_nodeList) => {
   let this = ref(jp_this)
   let p_nodeList = ref(jp_p_nodeList)
   let l_nodeList = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N74570 = ref(0.0)
+  let jfirst_N75868 = ref(0.0)
   let l_actionNode = ref(0.0)
   let l_genericConfigurationProfileAction = ref(0.0)
   try {
     l_nodeList := p_nodeList.contents
     l_index := 0.0
-    jfirst_N74570 := 1.0
-    if !((jfirst_N74570.contents != 0.0)) {
+    jfirst_N75868 := 1.0
+    if !((jfirst_N75868.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N74570 := 0.0
+    jfirst_N75868 := 0.0
     try {
       while !(!((l_index.contents < jm_getLength_0(l_nodeList.contents)))) {
           l_actionNode := jm_item_1__hI(l_nodeList.contents, l_index.contents)
@@ -408,7 +408,7 @@ and c_GenericProfileActions__m_initActions_1__pO = (jp_this, jp_p_nodeList) => {
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_put_2__hSO(jm_getHashMap_0(this.contents), jm_getName_0(l_genericConfigurationProfileAction.contents), l_genericConfigurationProfileAction.contents))
+            ignore(jm_put_2__hSO__xString_GenericProfileAction(jm_getHashMap_0(this.contents), jm_getName_0(l_genericConfigurationProfileAction.contents), l_genericConfigurationProfileAction.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -422,10 +422,10 @@ and c_GenericProfileActions__m_initActions_1__pO = (jp_this, jp_p_nodeList) => {
               throw(JBreak)
             }
           }
-        if !((jfirst_N74570.contents != 0.0)) {
+        if !((jfirst_N75868.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N74570 := 0.0
+        jfirst_N75868 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -460,7 +460,7 @@ and c_GenericProfileActions__m_add_1__pS = (jp_this, jp_p_name) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_put_2__hSO(jm_getHashMap_0(this.contents), jm_getName_0(l_genericProfileAction.contents), l_genericProfileAction.contents))
+    ignore(jm_put_2__hSO__xString_GenericProfileAction(jm_getHashMap_0(this.contents), jm_getName_0(l_genericProfileAction.contents), l_genericProfileAction.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -525,7 +525,7 @@ and c_GenericProfileActions__m_toHashMap_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GenericProfileActions__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_GenericProfileActions__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -534,7 +534,7 @@ and c_GenericProfileActions__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
   let l_actionNameArray = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N75904 = ref(0.0)
+  let jfirst_N77202 = ref(0.0)
   let l_nextActionName = ref(0.0)
   let l_nextGenericProfileAction = ref(0.0)
   try {
@@ -553,11 +553,11 @@ and c_GenericProfileActions__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
     }
     l_size := jr_alen(l_actionNameArray.contents)
     l_index := 0.0
-    jfirst_N75904 := 1.0
-    if !((jfirst_N75904.contents != 0.0)) {
+    jfirst_N77202 := 1.0
+    if !((jfirst_N77202.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N75904 := 0.0
+    jfirst_N77202 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_nextActionName := jr_aget(l_actionNameArray.contents, l_index.contents)
@@ -568,14 +568,14 @@ and c_GenericProfileActions__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_appendChild_1__hU(l_node.contents, jm_toXmlNode_1__hO(l_nextGenericProfileAction.contents, l_document.contents)))
+          ignore(jm_appendChild_1__hU(l_node.contents, jm_toXmlNode_1__hO__xDocument(l_nextGenericProfileAction.contents, l_document.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N75904.contents != 0.0)) {
+        if !((jfirst_N77202.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N75904 := 0.0
+        jfirst_N77202 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -597,11 +597,11 @@ and c_GenericProfileActions__m_toXmlDoc_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_node := jm_toXmlNode_1__hO(this.contents, l_document.contents)
+    l_node := jm_toXmlNode_1__hO__xDocument(this.contents, l_document.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hO(l_document.contents, l_node.contents))
+    ignore(jm_appendChild_1__hO__xNode(l_document.contents, l_node.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -614,7 +614,7 @@ and c_GenericProfileActions__m_getGenericProfileActionsJPanel_0 = (jp_this) => {
   let this = ref(jp_this)
     c_GenericProfileActions__uget_genericProfileActionsJPanel(this.contents)
 }
-and c_GenericProfileActions__m_setGenericProfileActionsJPanel_1__pO = (jp_this, jp_p_genericProfileActionsJPanel) => {
+and c_GenericProfileActions__m_setGenericProfileActionsJPanel_1__pO__xGenericProfileActionsJPanel = (jp_this, jp_p_genericProfileActionsJPanel) => {
   let this = ref(jp_this)
   let p_genericProfileActionsJPanel = ref(jp_p_genericProfileActionsJPanel)
   let l_genericProfileActionsJPanel = ref(0.0)
@@ -626,7 +626,7 @@ and c_GenericProfileActions__m_getHashMap_0 = (jp_this) => {
   let this = ref(jp_this)
     c_GenericProfileActions__uget_hashMap(this.contents)
 }
-and c_GenericProfileActions__m_setHashMap_1__pO = (jp_this, jp_p_hashMap) => {
+and c_GenericProfileActions__m_setHashMap_1__pO__xHashMap = (jp_this, jp_p_hashMap) => {
   let this = ref(jp_this)
   let p_hashMap = ref(jp_p_hashMap)
   let l_hashMap = ref(0.0)

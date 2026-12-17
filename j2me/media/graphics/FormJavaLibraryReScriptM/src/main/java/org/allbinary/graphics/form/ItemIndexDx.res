@@ -71,7 +71,7 @@ and c_ItemIndexDx__s_getInstance_0 = () => {
     ignore(c_ItemIndexDx__clinit())
     c_ItemIndexDx__sget_instance()
 }
-and c_ItemIndexDx__m_getDx_4__pIOII = (jp_this, jp_p_index, jp_p_item, jp_p_dx, jp_p_dy) => {
+and c_ItemIndexDx__m_getDx_4__pIOII__xint_ABCustomItem_int_int = (jp_this, jp_p_index, jp_p_item, jp_p_dx, jp_p_dy) => {
   let this = ref(jp_this)
   let p_index = ref(jp_p_index)
   let p_item = ref(jp_p_item)

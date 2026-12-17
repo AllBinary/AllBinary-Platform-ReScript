@@ -99,7 +99,7 @@ and c_CachingGeographicMapCellPositionFactory__m_createInstance_4__pIIII = (jp_t
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_put_2__hSO(l_hashtable.contents, l_cellPositionKey.contents, l_cellPositionCanBeNull.contents))
+      ignore(jm_put_2__hSO__xString_Any(l_hashtable.contents, l_cellPositionKey.contents, l_cellPositionCanBeNull.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }

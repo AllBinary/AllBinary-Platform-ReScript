@@ -60,7 +60,7 @@ and c_Special3GameInputProcessor__new_1 = (jp_p_collidableDestroyableDamageableL
   | JReturn(jrv) => jrv
   }
 }
-and c_Special3GameInputProcessor__m_processEvent_2__pOO = (jp_this, jp_p_allbinaryLayerManager, jp_p_gameKeyEvent) => {
+and c_Special3GameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent = (jp_this, jp_p_allbinaryLayerManager, jp_p_gameKeyEvent) => {
   let this = ref(jp_this)
   let p_allbinaryLayerManager = ref(jp_p_allbinaryLayerManager)
   let p_gameKeyEvent = ref(jp_p_gameKeyEvent)
@@ -69,7 +69,7 @@ and c_Special3GameInputProcessor__m_processEvent_2__pOO = (jp_this, jp_p_allbina
   try {
     l_allbinaryLayerManager := p_allbinaryLayerManager.contents
     l_gameKeyEvent := p_gameKeyEvent.contents
-    ignore(jm_special3_2__hOO(c_Special3GameInputProcessor__uget_collidableDestroyableDamageableLayer(this.contents), l_allbinaryLayerManager.contents, l_gameKeyEvent.contents))
+    ignore(jm_special3_2__hOO__xAllBinaryLayerManager_GameKeyEvent(c_Special3GameInputProcessor__uget_collidableDestroyableDamageableLayer(this.contents), l_allbinaryLayerManager.contents, l_gameKeyEvent.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

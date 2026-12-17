@@ -66,21 +66,21 @@ and c_ThreadObjectUtil__s_getInstance_0 = () => {
     ignore(c_ThreadObjectUtil__clinit())
     c_ThreadObjectUtil__sget_instance()
 }
-and c_ThreadObjectUtil__m_notifyObject_1__pO = (jp_this, jp_p_anyType) => {
+and c_ThreadObjectUtil__m_notifyObject_1__pO__xAny = (jp_this, jp_p_anyType) => {
   let this = ref(jp_this)
   let p_anyType = ref(jp_p_anyType)
   let l_anyType = ref(0.0)
     l_anyType := p_anyType.contents
     0.0
 }
-and c_ThreadObjectUtil__m_waitObject_1__pO = (jp_this, jp_p_anyType) => {
+and c_ThreadObjectUtil__m_waitObject_1__pO__xAny = (jp_this, jp_p_anyType) => {
   let this = ref(jp_this)
   let p_anyType = ref(jp_p_anyType)
   let l_anyType = ref(0.0)
     l_anyType := p_anyType.contents
     0.0
 }
-and c_ThreadObjectUtil__m_waitObjectFor_2__pOL = (jp_this, jp_p_anyType, jp_p_delay) => {
+and c_ThreadObjectUtil__m_waitObjectFor_2__pOL__xAny_long = (jp_this, jp_p_anyType, jp_p_delay) => {
   let this = ref(jp_this)
   let p_anyType = ref(jp_p_anyType)
   let p_delay = ref(jp_p_delay)
@@ -90,7 +90,7 @@ and c_ThreadObjectUtil__m_waitObjectFor_2__pOL = (jp_this, jp_p_anyType, jp_p_de
     l_delay := p_delay.contents
     0.0
 }
-and c_ThreadObjectUtil__m_processThread_1__pO = (jp_this, jp_p_runnable) => {
+and c_ThreadObjectUtil__m_processThread_1__pO__xRunnable = (jp_this, jp_p_runnable) => {
   let this = ref(jp_this)
   let p_runnable = ref(jp_p_runnable)
   let l_runnable = ref(0.0)

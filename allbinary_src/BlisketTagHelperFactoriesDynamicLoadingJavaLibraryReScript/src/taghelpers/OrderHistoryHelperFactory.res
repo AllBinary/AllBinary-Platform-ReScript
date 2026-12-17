@@ -88,7 +88,7 @@ and c_OrderHistoryHelperFactory__s_getInstance_2__pOO = (jp_p_hashMap, jp_p_page
     ignore(c_OrderHistoryHelperFactory__clinit())
     l_hashMap := p_hashMap.contents
     l_pageContext := p_pageContext.contents
-    c_HelperFactory__s_getInstance_4__hSSOO(c_OrderHistoryHelperFactory__uget_FACTORYNAME(0.0), c_OrderHistoryHelperFactory__uget_CLASSNAME(0.0), l_hashMap.contents, l_pageContext.contents)
+    c_HelperFactory__s_getInstance_4__hSSOO__xString_String_HashMap_PageContext(c_OrderHistoryHelperFactory__uget_FACTORYNAME(0.0), c_OrderHistoryHelperFactory__uget_CLASSNAME(0.0), l_hashMap.contents, l_pageContext.contents)
 }
 // The String literals (UTF-16 code units) of this file
 jr_deflit("jls_61cf5c5867590015", [116, 97, 103, 104, 101, 108, 112, 101, 114, 115, 46, 79, 114, 100, 101, 114, 72, 105, 115, 116, 111, 114, 121, 72, 101, 108, 112, 101, 114])

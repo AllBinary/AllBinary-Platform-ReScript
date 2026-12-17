@@ -56,7 +56,7 @@ and c_SensorGameUpdateProcessor__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_SensorGameUpdateProcessor__m_setInputSensor_1__pO = (jp_this, jp_p_inputSensor) => {
+and c_SensorGameUpdateProcessor__m_setInputSensor_1__pO__xAllBinarySensor = (jp_this, jp_p_inputSensor) => {
   let this = ref(jp_this)
   let p_inputSensor = ref(jp_p_inputSensor)
   let l_inputSensor = ref(0.0)
@@ -68,14 +68,14 @@ and c_SensorGameUpdateProcessor__m_getInputSensor_0 = (jp_this) => {
   let this = ref(jp_this)
     c_SensorGameUpdateProcessor__uget_inputSensor(this.contents)
 }
-and c_SensorGameUpdateProcessor__m_process_1__pO = (jp_this, jp_p_anyType) => {
+and c_SensorGameUpdateProcessor__m_process_1__pO__xAny = (jp_this, jp_p_anyType) => {
   let this = ref(jp_this)
   let p_anyType = ref(jp_p_anyType)
   let l_anyType = ref(0.0)
     l_anyType := p_anyType.contents
     0.0
 }
-and c_SensorGameUpdateProcessor__m_sendNotifications_1__pO = (jp_this, jp_p_anyType) => {
+and c_SensorGameUpdateProcessor__m_sendNotifications_1__pO__xAny = (jp_this, jp_p_anyType) => {
   let this = ref(jp_this)
   let p_anyType = ref(jp_p_anyType)
   let l_anyType = ref(0.0)

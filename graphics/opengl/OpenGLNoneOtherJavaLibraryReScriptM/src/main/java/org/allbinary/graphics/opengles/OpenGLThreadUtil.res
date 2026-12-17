@@ -57,7 +57,7 @@ and c_OpenGLThreadUtil__s_getInstance_0 = () => {
     ignore(c_OpenGLThreadUtil__clinit())
     c_OpenGLThreadUtil__sget_instance()
 }
-and c_OpenGLThreadUtil__m_set_1__pO = (jp_this, jp_p_glSurfaceView) => {
+and c_OpenGLThreadUtil__m_set_1__pO__xAny = (jp_this, jp_p_glSurfaceView) => {
   let this = ref(jp_this)
   let p_glSurfaceView = ref(jp_p_glSurfaceView)
   let l_glSurfaceView = ref(0.0)

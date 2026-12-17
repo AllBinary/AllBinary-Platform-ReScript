@@ -272,7 +272,7 @@ and c_Health__m_getHealth_0 = (jp_this) => {
   let this = ref(jp_this)
     c_Health__uget_health(this.contents)
 }
-and c_Health__m_addListener_1__pO = (jp_this, jp_p_healthGraphic) => {
+and c_Health__m_addListener_1__pO__xHealthListenerInterface = (jp_this, jp_p_healthGraphic) => {
   let this = ref(jp_this)
   let p_healthGraphic = ref(jp_p_healthGraphic)
   let l_healthGraphic = ref(0.0)

@@ -88,7 +88,7 @@ and c_TransformInfoRequestHelper__m_update_0 = (jp_this) => {
     l_hashMapData := jm_toHashMap_0(c_TransformInfoRequestHelper__uget_transformInfoInterface(this.contents))
     try {
       while !((jexc.contents != 0.0)) {
-          ignore(jm_update_1__hO(c_TransformInfoEntityBuilder__s_getInstance_0(), l_hashMapData.contents))
+          ignore(jm_update_1__hO__xHashMap(c_TransformInfoEntityBuilder__s_getInstance_0(), l_hashMapData.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -138,7 +138,7 @@ and c_TransformInfoRequestHelper__m_insert_0 = (jp_this) => {
     l_values := jm_toVector_0(c_TransformInfoRequestHelper__uget_transformInfoInterface(this.contents))
     try {
       while !((jexc.contents != 0.0)) {
-          ignore(jm_insert_1__hO(c_TransformInfoEntityBuilder__s_getInstance_0(), l_values.contents))
+          ignore(jm_insert_1__hO__xBasicArrayList(c_TransformInfoEntityBuilder__s_getInstance_0(), l_values.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -184,7 +184,7 @@ and c_TransformInfoRequestHelper__m_delete_0 = (jp_this) => {
   let l_error = ref(0.0)
   try {
     l_success := jr_str(jr_lit("jls_c4230c6bef3d55bd"))
-    ignore(jm_delete_1__hO(c_TransformInfoEntityBuilder__s_getInstance_0(), jm_getKey_0(c_TransformInfoRequestHelper__uget_transformInfoInterface(this.contents))))
+    ignore(jm_delete_1__hO__xString(c_TransformInfoEntityBuilder__s_getInstance_0(), jm_getKey_0(c_TransformInfoRequestHelper__uget_transformInfoInterface(this.contents))))
     try {
       while !((jexc.contents != 0.0)) {
           if (jm_contains_1__hU(c_LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(c_LogConfigTypeFactory__s_getInstance_0())) != 0.0) {
@@ -196,7 +196,7 @@ and c_TransformInfoRequestHelper__m_delete_0 = (jp_this) => {
           throw(JReturn(l_success.contents))
           throw(JBreak)
         l_success := jr_str(jr_lit("jls_c4230c6bef3d55bd"))
-        ignore(jm_delete_1__hO(c_TransformInfoEntityBuilder__s_getInstance_0(), jm_getKey_0(c_TransformInfoRequestHelper__uget_transformInfoInterface(this.contents))))
+        ignore(jm_delete_1__hO__xString(c_TransformInfoEntityBuilder__s_getInstance_0(), jm_getKey_0(c_TransformInfoRequestHelper__uget_transformInfoInterface(this.contents))))
       }
     } catch {
     | JBreak => ()

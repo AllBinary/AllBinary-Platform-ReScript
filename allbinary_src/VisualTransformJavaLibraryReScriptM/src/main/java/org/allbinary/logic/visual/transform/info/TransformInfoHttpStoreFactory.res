@@ -72,7 +72,7 @@ and c_TransformInfoHttpStoreFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_TransformInfoHttpStoreFactory__m_getInstance_3__pOOO = (jp_this, jp_p_databaseHashMap, jp_p_propertiesHashMap, jp_p_pageContext) => {
+and c_TransformInfoHttpStoreFactory__m_getInstance_3__pOOO__xHashMap_HashMap_PageContext = (jp_this, jp_p_databaseHashMap, jp_p_propertiesHashMap, jp_p_pageContext) => {
   let this = ref(jp_this)
   let p_databaseHashMap = ref(jp_p_databaseHashMap)
   let p_propertiesHashMap = ref(jp_p_propertiesHashMap)

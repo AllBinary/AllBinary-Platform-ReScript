@@ -81,13 +81,13 @@ and c_BasicColorCacheFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicColorCacheFactory__m_add_1__pO = (jp_this, jp_p_basicDefaultColor) => {
+and c_BasicColorCacheFactory__m_add_1__pO__xBasicColor = (jp_this, jp_p_basicDefaultColor) => {
   let this = ref(jp_this)
   let p_basicDefaultColor = ref(jp_p_basicDefaultColor)
   let l_basicDefaultColor = ref(0.0)
   try {
     l_basicDefaultColor := p_basicDefaultColor.contents
-    ignore(jm_put_2__hOO(c_BasicColorCacheFactory__uget_hashtable(this.contents), c_Integer__new_1(jm_intValue_0(l_basicDefaultColor.contents)), l_basicDefaultColor.contents))
+    ignore(jm_put_2__hOO__xInteger_BasicColor(c_BasicColorCacheFactory__uget_hashtable(this.contents), c_Integer__new_1(jm_intValue_0(l_basicDefaultColor.contents)), l_basicDefaultColor.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -96,14 +96,14 @@ and c_BasicColorCacheFactory__m_add_1__pO = (jp_this, jp_p_basicDefaultColor) =>
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicColorCacheFactory__m_getAndOrCreate_1__pO = (jp_this, jp_p_integer) => {
+and c_BasicColorCacheFactory__m_getAndOrCreate_1__pO__xInteger = (jp_this, jp_p_integer) => {
   let this = ref(jp_this)
   let p_integer = ref(jp_p_integer)
   let l_integer = ref(0.0)
   let l_basicColor = ref(0.0)
   try {
     l_integer := p_integer.contents
-    l_basicColor := jm_get_1__hO(c_BasicColorCacheFactory__uget_hashtable(this.contents), l_integer.contents)
+    l_basicColor := jm_get_1__hO__xInteger(c_BasicColorCacheFactory__uget_hashtable(this.contents), l_integer.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -112,7 +112,7 @@ and c_BasicColorCacheFactory__m_getAndOrCreate_1__pO = (jp_this, jp_p_integer) =
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_put_2__hOO(c_BasicColorCacheFactory__uget_hashtable(this.contents), l_integer.contents, l_basicColor.contents))
+      ignore(jm_put_2__hOO__xInteger_BasicColor(c_BasicColorCacheFactory__uget_hashtable(this.contents), l_integer.contents, l_basicColor.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }

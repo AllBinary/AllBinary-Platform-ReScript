@@ -115,7 +115,7 @@ and c_AllBinaryJ2SEImageRotationAnimation__init_5 = (jp_this, jp_p_originalImage
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jr_aset(c_AllBinaryJ2SEImageRotationAnimation__uget_twoImages(this.contents), 1.0, jm_createImageForRotation_1__hO(c_ImageCopyUtil__s_getInstance_0(), l_image.contents)))
+    ignore(jr_aset(c_AllBinaryJ2SEImageRotationAnimation__uget_twoImages(this.contents), 1.0, jm_createImageForRotation_1__hO__xImage(c_ImageCopyUtil__s_getInstance_0(), l_image.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -143,7 +143,7 @@ and c_AllBinaryJ2SEImageRotationAnimation__new_5 = (jp_p_originalImage, jp_p_ima
   | JReturn(jrv) => jrv
   }
 }
-and c_AllBinaryJ2SEImageRotationAnimation__m_setBasicColorP_1__pO = (jp_this, jp_p_basicColor) => {
+and c_AllBinaryJ2SEImageRotationAnimation__m_setBasicColorP_1__pO__xBasicColor = (jp_this, jp_p_basicColor) => {
   let this = ref(jp_this)
   let p_basicColor = ref(jp_p_basicColor)
   let l_basicColor = ref(0.0)
@@ -154,7 +154,7 @@ and c_AllBinaryJ2SEImageRotationAnimation__m_setBasicColorP_1__pO = (jp_this, jp
     if ((jm_getBasicColorP_0(this.contents) == 0.0) || (jm_intValue_0(jm_getBasicColorP_0(this.contents)) != jm_intValue_0(l_basicColor.contents))) {
       l_changed := 1.0
     }
-    ignore(c_ImageBaseRotationAnimation__m_setBasicColorP_1__hO(this.contents, l_basicColor.contents))
+    ignore(c_ImageBaseRotationAnimation__m_setBasicColorP_1__hO__xBasicColor(this.contents, l_basicColor.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -173,7 +173,7 @@ and c_AllBinaryJ2SEImageRotationAnimation__m_setBasicColorP_1__pO = (jp_this, jp
   | JReturn(jrv) => jrv
   }
 }
-and c_AllBinaryJ2SEImageRotationAnimation__m_changeBasicColor_1__pO = (jp_this, jp_p_basicColor) => {
+and c_AllBinaryJ2SEImageRotationAnimation__m_changeBasicColor_1__pO__xBasicColor = (jp_this, jp_p_basicColor) => {
   let this = ref(jp_this)
   let p_basicColor = ref(jp_p_basicColor)
   let l_basicColor = ref(0.0)
@@ -184,7 +184,7 @@ and c_AllBinaryJ2SEImageRotationAnimation__m_changeBasicColor_1__pO = (jp_this, 
     if ((jm_getChangeBasicColor_0(this.contents) == 0.0) || (jm_intValue_0(jm_getChangeBasicColor_0(this.contents)) != jm_intValue_0(l_basicColor.contents))) {
       l_changed := 1.0
     }
-    ignore(c_ImageBaseRotationAnimation__m_changeBasicColor_1__hO(this.contents, l_basicColor.contents))
+    ignore(c_ImageBaseRotationAnimation__m_changeBasicColor_1__hO__xBasicColor(this.contents, l_basicColor.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -381,7 +381,7 @@ and c_AllBinaryJ2SEImageRotationAnimation__m_swap_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AllBinaryJ2SEImageRotationAnimation__m_paintXY_3__pOII = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
+and c_AllBinaryJ2SEImageRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_x = ref(jp_p_x)
@@ -407,9 +407,9 @@ and c_AllBinaryJ2SEImageRotationAnimation__m_close_0 = (jp_this) => {
   let l_disposalUtil = ref(0.0)
   let l_size2 = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N77868 = ref(0.0)
+  let jfirst_N77895 = ref(0.0)
   let l_size = ref(0.0)
-  let jfirst_N78037 = ref(0.0)
+  let jfirst_N78064 = ref(0.0)
   try {
     ignore(c_ImageBaseRotationAnimation__m_close_0(this.contents))
     if (jexc.contents != 0.0) {
@@ -421,21 +421,21 @@ and c_AllBinaryJ2SEImageRotationAnimation__m_close_0 = (jp_this) => {
     }
     l_size2 := jr_alen(c_AllBinaryJ2SEImageRotationAnimation__uget_twoImages(this.contents))
     l_index := 0.0
-    jfirst_N77868 := 1.0
-    if !((jfirst_N77868.contents != 0.0)) {
+    jfirst_N77895 := 1.0
+    if !((jfirst_N77895.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N77868 := 0.0
+    jfirst_N77895 := 0.0
     try {
       while !(!((l_index.contents < l_size2.contents))) {
           ignore(jm_disposeImage_1__hO(l_disposalUtil.contents, jr_aget(c_AllBinaryJ2SEImageRotationAnimation__uget_twoImages(this.contents), l_index.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N77868.contents != 0.0)) {
+        if !((jfirst_N77895.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N77868 := 0.0
+        jfirst_N77895 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -445,21 +445,21 @@ and c_AllBinaryJ2SEImageRotationAnimation__m_close_0 = (jp_this) => {
     }
     l_size := jr_alen(c_AllBinaryJ2SEImageRotationAnimation__uget_originalImageArray(this.contents))
     l_index := 0.0
-    jfirst_N78037 := 1.0
-    if !((jfirst_N78037.contents != 0.0)) {
+    jfirst_N78064 := 1.0
+    if !((jfirst_N78064.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N78037 := 0.0
+    jfirst_N78064 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           ignore(jm_disposeImage_1__hO(l_disposalUtil.contents, jr_aget(c_AllBinaryJ2SEImageRotationAnimation__uget_originalImageArray(this.contents), l_index.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N78037.contents != 0.0)) {
+        if !((jfirst_N78064.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N78037 := 0.0
+        jfirst_N78064 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -485,9 +485,9 @@ and c_AllBinaryJ2SEImageRotationAnimation__m_finalize_0 = (jp_this) => {
   let l_disposalUtil = ref(0.0)
   let l_size2 = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N78386 = ref(0.0)
+  let jfirst_N78413 = ref(0.0)
   let l_size = ref(0.0)
-  let jfirst_N78555 = ref(0.0)
+  let jfirst_N78582 = ref(0.0)
   try {
     ignore(c_ImageBaseRotationAnimation__m_finalize_0(this.contents))
     if (jexc.contents != 0.0) {
@@ -499,21 +499,21 @@ and c_AllBinaryJ2SEImageRotationAnimation__m_finalize_0 = (jp_this) => {
     }
     l_size2 := jr_alen(c_AllBinaryJ2SEImageRotationAnimation__uget_twoImages(this.contents))
     l_index := 0.0
-    jfirst_N78386 := 1.0
-    if !((jfirst_N78386.contents != 0.0)) {
+    jfirst_N78413 := 1.0
+    if !((jfirst_N78413.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N78386 := 0.0
+    jfirst_N78413 := 0.0
     try {
       while !(!((l_index.contents < l_size2.contents))) {
           ignore(jm_disposeImage_1__hO(l_disposalUtil.contents, jr_aget(c_AllBinaryJ2SEImageRotationAnimation__uget_twoImages(this.contents), l_index.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N78386.contents != 0.0)) {
+        if !((jfirst_N78413.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N78386 := 0.0
+        jfirst_N78413 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -523,21 +523,21 @@ and c_AllBinaryJ2SEImageRotationAnimation__m_finalize_0 = (jp_this) => {
     }
     l_size := jr_alen(c_AllBinaryJ2SEImageRotationAnimation__uget_originalImageArray(this.contents))
     l_index := 0.0
-    jfirst_N78555 := 1.0
-    if !((jfirst_N78555.contents != 0.0)) {
+    jfirst_N78582 := 1.0
+    if !((jfirst_N78582.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N78555 := 0.0
+    jfirst_N78582 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           ignore(jm_disposeImage_1__hO(l_disposalUtil.contents, jr_aget(c_AllBinaryJ2SEImageRotationAnimation__uget_originalImageArray(this.contents), l_index.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N78555.contents != 0.0)) {
+        if !((jfirst_N78582.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N78555 := 0.0
+        jfirst_N78582 := 0.0
       }
     } catch {
     | JBreak => ()

@@ -91,7 +91,7 @@ and c_OpenGLVersionValidator__m_isAvailable_1__pS = (jp_this, jp_p_glVersionRequ
     l_glVersionRequired := p_glVersionRequired.contents
     0.0
 }
-and c_OpenGLVersionValidator__m_setShaderComposite_2__pOO = (jp_this, jp_p_shaderComposite, jp_p_anyType) => {
+and c_OpenGLVersionValidator__m_setShaderComposite_2__pOO__xShaderComposite_Any = (jp_this, jp_p_shaderComposite, jp_p_anyType) => {
   let this = ref(jp_this)
   let p_shaderComposite = ref(jp_p_shaderComposite)
   let p_anyType = ref(jp_p_anyType)

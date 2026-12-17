@@ -60,7 +60,7 @@ and c_GameInputMapping__init_2 = (jp_this, jp_p_name, jp_p_gameKey) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setGameKey_1__hO(this.contents, l_gameKey.contents))
+    ignore(jm_setGameKey_1__hO__xGameKey(this.contents, l_gameKey.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -85,7 +85,7 @@ and c_GameInputMapping__new_2 = (jp_p_name, jp_p_gameKey) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GameInputMapping__m_setGameKey_1__pO = (jp_this, jp_p_gameKey) => {
+and c_GameInputMapping__m_setGameKey_1__pO__xGameKey = (jp_this, jp_p_gameKey) => {
   let this = ref(jp_this)
   let p_gameKey = ref(jp_p_gameKey)
   let l_gameKey = ref(0.0)

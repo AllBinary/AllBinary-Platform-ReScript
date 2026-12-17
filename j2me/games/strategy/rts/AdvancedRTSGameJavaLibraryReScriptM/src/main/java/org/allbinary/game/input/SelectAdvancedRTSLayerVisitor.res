@@ -62,7 +62,7 @@ and c_SelectAdvancedRTSLayerVisitor__new_1 = (jp_p_selectedRTSLayersPlayerGameIn
   | JReturn(jrv) => jrv
   }
 }
-and c_SelectAdvancedRTSLayerVisitor__m_visit_1__pO = (jp_this, jp_p_anyType) => {
+and c_SelectAdvancedRTSLayerVisitor__m_visit_1__pO__xAny = (jp_this, jp_p_anyType) => {
   let this = ref(jp_this)
   let p_anyType = ref(jp_p_anyType)
   let l_anyType = ref(0.0)
@@ -73,7 +73,7 @@ and c_SelectAdvancedRTSLayerVisitor__m_visit_1__pO = (jp_this, jp_p_anyType) => 
   let l_currentRTSLayer = ref(0.0)
   let l_unitLayer = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N78922 = ref(0.0)
+  let jfirst_N78937 = ref(0.0)
   try {
     l_anyType := p_anyType.contents
     l_selectedLayer := l_anyType.contents
@@ -90,11 +90,11 @@ and c_SelectAdvancedRTSLayerVisitor__m_visit_1__pO = (jp_this, jp_p_anyType) => 
       l_currentRTSLayer := 0.0
       l_unitLayer := 0.0
       l_index := ji((jm_size_0(l_list.contents) -. 1.0))
-      jfirst_N78922 := 1.0
-      if !((jfirst_N78922.contents != 0.0)) {
+      jfirst_N78937 := 1.0
+      if !((jfirst_N78937.contents != 0.0)) {
         l_index := ji((l_index.contents -. 1.0))
       }
-      jfirst_N78922 := 0.0
+      jfirst_N78937 := 0.0
       try {
         while !(!((l_index.contents >= 0.0))) {
             l_currentRTSLayer := jm_get_1__hI(l_list.contents, l_index.contents)
@@ -103,19 +103,19 @@ and c_SelectAdvancedRTSLayerVisitor__m_visit_1__pO = (jp_this, jp_p_anyType) => 
             }
             if (jm_getType_0(l_currentRTSLayer.contents) == c_UnitLayer__s_getStaticType_0()) {
               l_unitLayer := l_currentRTSLayer.contents
-              ignore(jm_setParentLayer_1__hO(l_unitLayer.contents, l_rtsGameLayer.contents))
+              ignore(jm_setParentLayer_1__hO__xAdvancedRTSGameLayer(l_unitLayer.contents, l_rtsGameLayer.contents))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
-              ignore(jm_set_2__hOO(l_assignWaypointsUtil.contents, l_unitLayer.contents, l_rtsGameLayer.contents))
+              ignore(jm_set_2__hOO__xUnitLayer_AdvancedRTSGameLayer(l_assignWaypointsUtil.contents, l_unitLayer.contents, l_rtsGameLayer.contents))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
             }
-          if !((jfirst_N78922.contents != 0.0)) {
+          if !((jfirst_N78937.contents != 0.0)) {
             l_index := ji((l_index.contents -. 1.0))
           }
-          jfirst_N78922 := 0.0
+          jfirst_N78937 := 0.0
         }
       } catch {
       | JBreak => ()

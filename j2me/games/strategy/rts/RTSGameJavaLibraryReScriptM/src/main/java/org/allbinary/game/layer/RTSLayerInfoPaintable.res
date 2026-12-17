@@ -77,13 +77,13 @@ and c_RTSLayerInfoPaintable__m_update_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_RTSLayerInfoPaintable__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_RTSLayerInfoPaintable__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
   try {
     l_graphics := p_graphics.contents
-    ignore(jm_paint_1__hO(c_RTSLayerInfoPaintable__uget_initUpdatePaintable(this.contents), l_graphics.contents))
+    ignore(jm_paint_1__hO__xGraphics(c_RTSLayerInfoPaintable__uget_initUpdatePaintable(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -92,7 +92,7 @@ and c_RTSLayerInfoPaintable__m_paint_1__pO = (jp_this, jp_p_graphics) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_RTSLayerInfoPaintable__m_updateRTSLayerInfoInit_1__pO = (jp_this, jp_p_hudPaintable) => {
+and c_RTSLayerInfoPaintable__m_updateRTSLayerInfoInit_1__pO__xInitUpdatePaintable = (jp_this, jp_p_hudPaintable) => {
   let this = ref(jp_this)
   let p_hudPaintable = ref(jp_p_hudPaintable)
   let l_hudPaintable = ref(0.0)
@@ -100,7 +100,7 @@ and c_RTSLayerInfoPaintable__m_updateRTSLayerInfoInit_1__pO = (jp_this, jp_p_hud
     ignore(c_RTSLayerInfoPaintable__uset_initUpdatePaintable(this.contents, l_hudPaintable.contents))
     0.0
 }
-and c_RTSLayerInfoPaintable__m_updateRTSLayerInfoSelection_1__pO = (jp_this, jp_p_hudPaintable) => {
+and c_RTSLayerInfoPaintable__m_updateRTSLayerInfoSelection_1__pO__xSelectionHudPaintable = (jp_this, jp_p_hudPaintable) => {
   let this = ref(jp_this)
   let p_hudPaintable = ref(jp_p_hudPaintable)
   let l_hudPaintable = ref(0.0)

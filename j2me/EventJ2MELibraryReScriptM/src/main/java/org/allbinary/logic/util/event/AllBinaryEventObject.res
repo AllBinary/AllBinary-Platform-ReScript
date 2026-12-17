@@ -78,7 +78,7 @@ and c_AllBinaryEventObject__m_getSource_0 = (jp_this) => {
   let this = ref(jp_this)
     c_AllBinaryEventObject__uget_source(this.contents)
 }
-and c_AllBinaryEventObject__m_setSource_1__pO = (jp_this, jp_p_source) => {
+and c_AllBinaryEventObject__m_setSource_1__pO__xAny = (jp_this, jp_p_source) => {
   let this = ref(jp_this)
   let p_source = ref(jp_p_source)
   let l_source = ref(0.0)

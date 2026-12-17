@@ -173,7 +173,7 @@ and c_HtmlTable__new_4 = (jp_p_before, jp_p_cellpadding, jp_p_cellspacing, jp_p_
   | JReturn(jrv) => jrv
   }
 }
-and c_HtmlTable__m_addRow_1__pO = (jp_this, jp_p_htmlRow) => {
+and c_HtmlTable__m_addRow_1__pO__xHtmlRow = (jp_this, jp_p_htmlRow) => {
   let this = ref(jp_this)
   let p_htmlRow = ref(jp_p_htmlRow)
   let l_htmlRow = ref(0.0)
@@ -185,7 +185,7 @@ and c_HtmlTable__m_addRow_1__pO = (jp_this, jp_p_htmlRow) => {
         throw(JReturn(0.0))
       }
     }
-    ignore(jm_add_1__hO(c_HtmlTable__uget_htmlRowsVector(this.contents), l_htmlRow.contents))
+    ignore(jm_add_1__hO__xHtmlRow(c_HtmlTable__uget_htmlRowsVector(this.contents), l_htmlRow.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

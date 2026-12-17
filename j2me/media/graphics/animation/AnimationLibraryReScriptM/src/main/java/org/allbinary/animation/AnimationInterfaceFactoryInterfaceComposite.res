@@ -73,7 +73,7 @@ and c_AnimationInterfaceFactoryInterfaceComposite__m_getAnimationInterfaceFactor
   let this = ref(jp_this)
     c_AnimationInterfaceFactoryInterfaceComposite__uget_animationInterfaceFactoryInterfaceArray(this.contents)
 }
-and c_AnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO = (jp_this, jp_p_scaleProperties) => {
+and c_AnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO__xScaleProperties = (jp_this, jp_p_scaleProperties) => {
   let this = ref(jp_this)
   let p_scaleProperties = ref(jp_p_scaleProperties)
   let l_scaleProperties = ref(0.0)

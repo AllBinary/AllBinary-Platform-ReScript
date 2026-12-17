@@ -81,7 +81,7 @@ and c_TransformGeneratorUtil__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_TransformGeneratorUtil__m_generate_3__pOOO = (jp_this, jp_p_abeClientInformation, jp_p_transformInfoInterface, jp_p_ownerTransformInfoInterface) => {
+and c_TransformGeneratorUtil__m_generate_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_TransformInfoInterface = (jp_this, jp_p_abeClientInformation, jp_p_transformInfoInterface, jp_p_ownerTransformInfoInterface) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let p_transformInfoInterface = ref(jp_p_transformInfoInterface)
@@ -106,7 +106,7 @@ and c_TransformGeneratorUtil__m_generate_3__pOOO = (jp_this, jp_p_abeClientInfor
               throw(JBreak)
             }
           }
-          l_componentInterface := jm_getInstance_3__hOSO(c_TransformFactory__s_getInstance_0(), l_abeClientInformation.contents, jm_getName_0(l_transformInfoInterface.contents), l_ownerTransformInfoInterface.contents)
+          l_componentInterface := jm_getInstance_3__hOSO__xAbeClientInformationInterface_String_TransformInfoInterface(c_TransformFactory__s_getInstance_0(), l_abeClientInformation.contents, jm_getName_0(l_transformInfoInterface.contents), l_ownerTransformInfoInterface.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -164,7 +164,7 @@ and c_TransformGeneratorUtil__m_generate_3__pOOO = (jp_this, jp_p_abeClientInfor
   | JReturn(jrv) => jrv
   }
 }
-and c_TransformGeneratorUtil__m_generate_3__pOOO = (jp_this, jp_p_abeClientInformation, jp_p_transformInfoDomNode, jp_p_ownerTransformInfoInterface) => {
+and c_TransformGeneratorUtil__m_generate_3__pOOO__xAbeClientInformationInterface_TransformInfoDomNode_TransformInfoInterface = (jp_this, jp_p_abeClientInformation, jp_p_transformInfoDomNode, jp_p_ownerTransformInfoInterface) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let p_transformInfoDomNode = ref(jp_p_transformInfoDomNode)

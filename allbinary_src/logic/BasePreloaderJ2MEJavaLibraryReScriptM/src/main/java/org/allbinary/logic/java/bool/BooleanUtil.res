@@ -148,7 +148,7 @@ and c_BooleanUtil__m_isStringBoolean_1__pS = (jp_this, jp_p_booleanString) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BooleanUtil__m_toStringFromBooleanArray_1__pA = (jp_this, jp_p_booleanArray) => {
+and c_BooleanUtil__m_toStringFromBooleanArray_1__pA__xbooleanA = (jp_this, jp_p_booleanArray) => {
   let this = ref(jp_this)
   let p_booleanArray = ref(jp_p_booleanArray)
   let l_booleanArray = ref(0.0)

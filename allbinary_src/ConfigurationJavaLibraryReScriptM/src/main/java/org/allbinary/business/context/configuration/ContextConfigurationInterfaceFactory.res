@@ -72,7 +72,7 @@ and c_ContextConfigurationInterfaceFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ContextConfigurationInterfaceFactory__m_getInstance_1__pO = (jp_this, jp_p_document) => {
+and c_ContextConfigurationInterfaceFactory__m_getInstance_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -111,7 +111,7 @@ and c_ContextConfigurationInterfaceFactory__m_getInstance_1__pS = (jp_this, jp_p
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_documentString := jm_get_1__hO(c_CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(l_contextConfigurationData.contents), jgetf_ENCRYPTED_EXTENSION(l_contextConfigurationData.contents)), l_abPath.contents)
+    l_documentString := jm_get_1__hO__xAbPath(c_CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(l_contextConfigurationData.contents), jgetf_ENCRYPTED_EXTENSION(l_contextConfigurationData.contents)), l_abPath.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -119,7 +119,7 @@ and c_ContextConfigurationInterfaceFactory__m_getInstance_1__pS = (jp_this, jp_p
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    jm_getInstance_1__hO(this.contents, l_document.contents)
+    jm_getInstance_1__hO__xDocument(this.contents, l_document.contents)
   } catch {
   | JReturn(jrv) => jrv
   }

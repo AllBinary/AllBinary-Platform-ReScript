@@ -114,7 +114,7 @@ and c_RaceTrackGeographicMapCellTypeFactory__m_getEmptyType_0 = (jp_this) => {
   let this = ref(jp_this)
     jm_getType_0(c_RaceTrackGeographicMapCellTypeFactory__uget_EMPTY_CELL_TYPE(this.contents))
 }
-and c_RaceTrackGeographicMapCellTypeFactory__m_isPath_1__pO = (jp_this, jp_p_cellType) => {
+and c_RaceTrackGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType = (jp_this, jp_p_cellType) => {
   let this = ref(jp_this)
   let p_cellType = ref(jp_p_cellType)
   let l_cellType = ref(0.0)

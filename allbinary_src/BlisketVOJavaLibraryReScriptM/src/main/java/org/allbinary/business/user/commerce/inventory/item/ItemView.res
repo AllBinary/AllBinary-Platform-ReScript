@@ -67,7 +67,7 @@ and c_ItemView__new_2 = (jp_p_itemInterface, jp_p_vector) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ItemView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_ItemView__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -79,7 +79,7 @@ and c_ItemView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
   let l_nameArray = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N69586 = ref(0.0)
+  let jfirst_N70714 = ref(0.0)
   let l_name = ref(0.0)
   let l_value = ref(0.0)
   let l_shippingAddressNode = ref(0.0)
@@ -101,7 +101,7 @@ and c_ItemView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hU(l_node.contents, jm_toXmlNode_1__hO(l_basicItemView.contents, l_document.contents)))
+    ignore(jm_appendChild_1__hU(l_node.contents, jm_toXmlNode_1__hO__xDocument(l_basicItemView.contents, l_document.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -115,11 +115,11 @@ and c_ItemView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
     }
     l_size := jr_alen(l_nameArray.contents)
     l_index := 0.0
-    jfirst_N69586 := 1.0
-    if !((jfirst_N69586.contents != 0.0)) {
+    jfirst_N70714 := 1.0
+    if !((jfirst_N70714.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N69586 := 0.0
+    jfirst_N70714 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_name := jr_aget(l_nameArray.contents, l_index.contents)
@@ -134,14 +134,14 @@ and c_ItemView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_appendChild_1__hU(l_node.contents, c_ModDomHelper__s_createNameValueNodes_3__hOSS(l_document.contents, l_name.contents, l_value.contents)))
+          ignore(jm_appendChild_1__hU(l_node.contents, c_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document.contents, l_name.contents, l_value.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N69586.contents != 0.0)) {
+        if !((jfirst_N70714.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N69586 := 0.0
+        jfirst_N70714 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -153,7 +153,7 @@ and c_ItemView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hU(l_shippingAddressNode.contents, jm_toXmlNode_1__hO(jm_getShippingAddress_0(c_ItemView__uget_itemInterface(this.contents)), l_document.contents)))
+    ignore(jm_appendChild_1__hU(l_shippingAddressNode.contents, jm_toXmlNode_1__hO__xDocument(jm_getShippingAddress_0(c_ItemView__uget_itemInterface(this.contents)), l_document.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

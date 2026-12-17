@@ -165,11 +165,11 @@ and c_OrderStatusEmail__m_notifyStoreAdmin_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_receiveEmailInfo_2__hOO(l_storeAdminUserEmailEventHandler.contents, l_userEmailEventNameData.contents, l_storeAdminEmailInfo.contents))
+          ignore(jm_receiveEmailInfo_2__hOO__xUserEmailEventNameData_EmailInfo(l_storeAdminUserEmailEventHandler.contents, l_userEmailEventNameData.contents, l_storeAdminEmailInfo.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_receiveEmailInfo_2__hOO(l_adminUserEmailEventHandler.contents, l_userEmailEventNameData.contents, l_adminEmailInfo.contents))
+          ignore(jm_receiveEmailInfo_2__hOO__xUserEmailEventNameData_EmailInfo(l_adminUserEmailEventHandler.contents, l_userEmailEventNameData.contents, l_adminEmailInfo.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -238,7 +238,7 @@ and c_OrderStatusEmail__m_notifyUser_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_receiveEmailInfo_2__hOO(l_userEmailEventHandler.contents, l_userEmailEventNameData.contents, l_emailInfo.contents))
+          ignore(jm_receiveEmailInfo_2__hOO__xUserEmailEventNameData_EmailInfo(l_userEmailEventHandler.contents, l_userEmailEventNameData.contents, l_emailInfo.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

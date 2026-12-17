@@ -99,7 +99,7 @@ and c_RTSLayerCostAnimation__new_2 = (jp_p_image, jp_p_layerInterfaceFactoryInte
   | JReturn(jrv) => jrv
   }
 }
-and c_RTSLayerCostAnimation__m_updateMeasurement_1__pO = (jp_this, jp_p_graphics) => {
+and c_RTSLayerCostAnimation__m_updateMeasurement_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -127,7 +127,7 @@ and c_RTSLayerCostAnimation__m_updateMeasurement_1__pO = (jp_this, jp_p_graphics
   | JReturn(jrv) => jrv
   }
 }
-and c_RTSLayerCostAnimation__m_onEvent_1__pO = (jp_this, jp_p_event) => {
+and c_RTSLayerCostAnimation__m_onEvent_1__pO__xAllBinaryEventObject = (jp_this, jp_p_event) => {
   let this = ref(jp_this)
   let p_event = ref(jp_p_event)
   let l_event = ref(0.0)
@@ -142,7 +142,7 @@ and c_RTSLayerCostAnimation__m_onEvent_1__pO = (jp_this, jp_p_event) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_RTSLayerCostAnimation__m_onTechEvent_1__pO = (jp_this, jp_p_event) => {
+and c_RTSLayerCostAnimation__m_onTechEvent_1__pO__xAllBinaryEventObject = (jp_this, jp_p_event) => {
   let this = ref(jp_this)
   let p_event = ref(jp_p_event)
   let l_event = ref(0.0)
@@ -196,7 +196,7 @@ and c_RTSLayerCostAnimation__m_update_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_RTSLayerCostAnimation__m_paintXY_3__pOII = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
+and c_RTSLayerCostAnimation__m_paintXY_3__pOII__xGraphics_int_int = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_x = ref(jp_p_x)
@@ -210,11 +210,11 @@ and c_RTSLayerCostAnimation__m_paintXY_3__pOII = (jp_this, jp_p_graphics, jp_p_x
     l_graphics := p_graphics.contents
     l_x := p_x.contents
     l_y := p_y.contents
-    ignore(jm_process_1__hO(c_RTSLayerCostAnimation__uget_myFontProcessor(this.contents), l_graphics.contents))
+    ignore(jm_process_1__hO__xGraphics(c_RTSLayerCostAnimation__uget_myFontProcessor(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_Animation__m_paintXY_3__hOII(this.contents, l_graphics.contents, l_x.contents, l_y.contents))
+    ignore(c_Animation__m_paintXY_3__hOII__xGraphics_int_int(this.contents, l_graphics.contents, l_x.contents, l_y.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

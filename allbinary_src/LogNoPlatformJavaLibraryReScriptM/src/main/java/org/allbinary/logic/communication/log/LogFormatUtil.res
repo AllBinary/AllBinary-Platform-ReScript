@@ -72,7 +72,7 @@ and c_LogFormatUtil__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_LogFormatUtil__m_get_4__pSSSO = (jp_this, jp_p_className, jp_p_functionName, jp_p_specialMessage, jp_p_exception) => {
+and c_LogFormatUtil__m_get_4__pSSSO__xString_String_String_Any = (jp_this, jp_p_className, jp_p_functionName, jp_p_specialMessage, jp_p_exception) => {
   let this = ref(jp_this)
   let p_className = ref(jp_p_className)
   let p_functionName = ref(jp_p_functionName)
@@ -117,7 +117,7 @@ and c_LogFormatUtil__m_getS_3__pSSS = (jp_this, jp_p_className, jp_p_functionNam
   | JReturn(jrv) => jrv
   }
 }
-and c_LogFormatUtil__m_getO_1__pO = (jp_this, jp_p_exception) => {
+and c_LogFormatUtil__m_getO_1__pO__xAny = (jp_this, jp_p_exception) => {
   let this = ref(jp_this)
   let p_exception = ref(jp_p_exception)
   let l_exception = ref(0.0)

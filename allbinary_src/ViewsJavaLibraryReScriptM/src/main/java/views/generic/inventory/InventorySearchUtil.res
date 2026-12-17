@@ -92,7 +92,7 @@ and c_InventorySearchUtil__s_getInstance_0 = () => {
     ignore(c_InventorySearchUtil__clinit())
     c_InventorySearchUtil__sget_instance()
 }
-and c_InventorySearchUtil__m_getBasicItemIdColumn_1__pO = (jp_this, jp_p_searchRequest) => {
+and c_InventorySearchUtil__m_getBasicItemIdColumn_1__pO__xSearchRequest = (jp_this, jp_p_searchRequest) => {
   let this = ref(jp_this)
   let p_searchRequest = ref(jp_p_searchRequest)
   let l_searchRequest = ref(0.0)
@@ -103,7 +103,7 @@ and c_InventorySearchUtil__m_getBasicItemIdColumn_1__pO = (jp_this, jp_p_searchR
   let l_subStoreVector = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N78050 = ref(0.0)
+  let jfirst_N79178 = ref(0.0)
   let l_subStore = ref(0.0)
   let l_substoreIdColumn = ref(0.0)
   try {
@@ -120,7 +120,7 @@ and c_InventorySearchUtil__m_getBasicItemIdColumn_1__pO = (jp_this, jp_p_searchR
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_column := jm_getColumnWhereLike_3__hOSS(l_inventorySearchUtil.contents, l_inventoryEntityInterface.contents, jm_getCategoryPath_0(l_storeFrontInterface.contents), jgetf_ID(c_InventorySearchUtil__uget_basicItemData(this.contents)))
+    l_column := jm_getColumnWhereLike_3__hOSS__xInventoryEntity_String_String(l_inventorySearchUtil.contents, l_inventoryEntityInterface.contents, jm_getCategoryPath_0(l_storeFrontInterface.contents), jgetf_ID(c_InventorySearchUtil__uget_basicItemData(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -139,29 +139,29 @@ and c_InventorySearchUtil__m_getBasicItemIdColumn_1__pO = (jp_this, jp_p_searchR
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N78050 := 1.0
-    if !((jfirst_N78050.contents != 0.0)) {
+    jfirst_N79178 := 1.0
+    if !((jfirst_N79178.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N78050 := 0.0
+    jfirst_N79178 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_subStore := jm_get_1__hI(l_subStoreVector.contents, l_index.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_substoreIdColumn := jm_getColumnWhereLike_3__hOSS(l_inventorySearchUtil.contents, l_inventoryEntityInterface.contents, l_subStore.contents, jgetf_ID(c_InventorySearchUtil__uget_basicItemData(this.contents)))
+          l_substoreIdColumn := jm_getColumnWhereLike_3__hOSS__xInventoryEntity_String_String(l_inventorySearchUtil.contents, l_inventoryEntityInterface.contents, l_subStore.contents, jgetf_ID(c_InventorySearchUtil__uget_basicItemData(this.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_addAllList_1__hO(l_column.contents, l_substoreIdColumn.contents))
+          ignore(jm_addAllList_1__hO__xBasicArrayList(l_column.contents, l_substoreIdColumn.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N78050.contents != 0.0)) {
+        if !((jfirst_N79178.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N78050 := 0.0
+        jfirst_N79178 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -180,7 +180,7 @@ and c_InventorySearchUtil__m_getBasicItemIdColumn_1__pO = (jp_this, jp_p_searchR
   | JReturn(jrv) => jrv
   }
 }
-and c_InventorySearchUtil__m_getNoResults_2__pOO = (jp_this, jp_p_viewDocumentInterface, jp_p_inventoryNode) => {
+and c_InventorySearchUtil__m_getNoResults_2__pOO__xTransformDocumentInterface_Node = (jp_this, jp_p_viewDocumentInterface, jp_p_inventoryNode) => {
   let this = ref(jp_this)
   let p_viewDocumentInterface = ref(jp_p_viewDocumentInterface)
   let p_inventoryNode = ref(jp_p_inventoryNode)
@@ -213,7 +213,7 @@ and c_InventorySearchUtil__m_getNoResults_2__pOO = (jp_this, jp_p_viewDocumentIn
   | JReturn(jrv) => jrv
   }
 }
-and c_InventorySearchUtil__m_search_3__pOOO = (jp_this, jp_p_abeClientInformation, jp_p_searchRequest, jp_p_column) => {
+and c_InventorySearchUtil__m_search_3__pOOO__xAbeClientInformationInterface_SearchRequest_BasicArrayList = (jp_this, jp_p_abeClientInformation, jp_p_searchRequest, jp_p_column) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let p_searchRequest = ref(jp_p_searchRequest)
@@ -242,15 +242,15 @@ and c_InventorySearchUtil__m_search_3__pOOO = (jp_this, jp_p_abeClientInformatio
   let l_currentPage = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N80381 = ref(0.0)
+  let jfirst_N81509 = ref(0.0)
   let l_product = ref(0.0)
   let l_itemInterface = ref(0.0)
   let l_keywords = ref(0.0)
   let l_itemNode = ref(0.0)
-  let jfirst_N82343 = ref(0.0)
+  let jfirst_N83471 = ref(0.0)
   let l_tempDocument = ref(0.0)
   let l_pageIndex = ref(0.0)
-  let jfirst_N82658 = ref(0.0)
+  let jfirst_N83786 = ref(0.0)
   let l_success = ref(0.0)
   let l_result = ref(0.0)
   let l_e = ref(0.0)
@@ -282,7 +282,7 @@ and c_InventorySearchUtil__m_search_3__pOOO = (jp_this, jp_p_abeClientInformatio
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_keyword := jm_all_1__hO(c_Replace__new_2(jr_str(jr_lit("jls_910f29381ac9dd24")), jgetf_SPACE(c_CommonSeps__s_getInstance_0())), jm_get_1__hS(l_columnValueHashMap.contents, jgetf_KEYWORDS(c_InventorySearchUtil__uget_basicItemData(this.contents))))
+          l_keyword := jm_all_1__hO__xString(c_Replace__new_2(jr_str(jr_lit("jls_910f29381ac9dd24")), jgetf_SPACE(c_CommonSeps__s_getInstance_0())), jm_get_1__hS(l_columnValueHashMap.contents, jgetf_KEYWORDS(c_InventorySearchUtil__uget_basicItemData(this.contents))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -317,7 +317,7 @@ and c_InventorySearchUtil__m_search_3__pOOO = (jp_this, jp_p_abeClientInformatio
             l_lastPage := ((0.0 -. 1.0))
             l_numberOfResultsOnCurrentPage := 0.0
             l_numberOfResults := 0.0
-            l_viewDocumentInterface := c_TransformStoreDocumentFactory__s_getInstance_1__hO(l_searchRequest.contents)
+            l_viewDocumentInterface := c_TransformStoreDocumentFactory__s_getInstance_1__hO__xSearchRequest(l_searchRequest.contents)
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -325,7 +325,7 @@ and c_InventorySearchUtil__m_search_3__pOOO = (jp_this, jp_p_abeClientInformatio
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_appendChild_1__hO(jm_getBaseNode_0(l_viewDocumentInterface.contents), l_inventoryNode.contents))
+            ignore(jm_appendChild_1__hO__xNode(jm_getBaseNode_0(l_viewDocumentInterface.contents), l_inventoryNode.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -345,11 +345,11 @@ and c_InventorySearchUtil__m_search_3__pOOO = (jp_this, jp_p_abeClientInformatio
               throw(JBreak)
             }
             l_index := 0.0
-            jfirst_N80381 := 1.0
-            if !((jfirst_N80381.contents != 0.0)) {
+            jfirst_N81509 := 1.0
+            if !((jfirst_N81509.contents != 0.0)) {
               l_index := ji((l_index.contents +. 1.0))
             }
-            jfirst_N80381 := 0.0
+            jfirst_N81509 := 0.0
             try {
               while !(!((l_index.contents < l_size.contents))) {
                   l_product := jr_newString1(jm_get_1__hI(l_column.contents, l_index.contents))
@@ -400,7 +400,7 @@ and c_InventorySearchUtil__m_search_3__pOOO = (jp_this, jp_p_abeClientInformatio
                           throw(JBreak)
                         }
                         l_savedPagesInRange := ji((l_savedPagesInRange.contents +. 1.0))
-                        l_viewDocumentInterface := c_TransformStoreDocumentFactory__s_getInstance_1__hO(l_searchRequest.contents)
+                        l_viewDocumentInterface := c_TransformStoreDocumentFactory__s_getInstance_1__hO__xSearchRequest(l_searchRequest.contents)
                         if (jexc.contents != 0.0) {
                           throw(JBreak)
                         }
@@ -408,7 +408,7 @@ and c_InventorySearchUtil__m_search_3__pOOO = (jp_this, jp_p_abeClientInformatio
                         if (jexc.contents != 0.0) {
                           throw(JBreak)
                         }
-                        ignore(jm_appendChild_1__hO(jm_getBaseNode_0(l_viewDocumentInterface.contents), l_inventoryNode.contents))
+                        ignore(jm_appendChild_1__hO__xNode(jm_getBaseNode_0(l_viewDocumentInterface.contents), l_inventoryNode.contents))
                         if (jexc.contents != 0.0) {
                           throw(JBreak)
                         }
@@ -431,10 +431,10 @@ and c_InventorySearchUtil__m_search_3__pOOO = (jp_this, jp_p_abeClientInformatio
                       throw(JBreak)
                     }
                   }
-                if !((jfirst_N80381.contents != 0.0)) {
+                if !((jfirst_N81509.contents != 0.0)) {
                   l_index := ji((l_index.contents +. 1.0))
                 }
-                jfirst_N80381 := 0.0
+                jfirst_N81509 := 0.0
               }
             } catch {
             | JBreak => ()
@@ -464,11 +464,11 @@ and c_InventorySearchUtil__m_search_3__pOOO = (jp_this, jp_p_abeClientInformatio
               l_endPage := ji((l_MAXPAGES.contents -. 1.0))
             }
             l_index := l_startPage.contents
-            jfirst_N82343 := 1.0
-            if !((jfirst_N82343.contents != 0.0)) {
+            jfirst_N83471 := 1.0
+            if !((jfirst_N83471.contents != 0.0)) {
               l_index := ji((l_index.contents +. 1.0))
             }
-            jfirst_N82343 := 0.0
+            jfirst_N83471 := 0.0
             try {
               while !(!((l_index.contents <= l_endPage.contents))) {
                   if (l_index.contents <= l_lastPage.contents) {
@@ -476,20 +476,20 @@ and c_InventorySearchUtil__m_search_3__pOOO = (jp_this, jp_p_abeClientInformatio
                     if (jexc.contents != 0.0) {
                       throw(JBreak)
                     }
-                    ignore(jm_appendChild_1__hU(jr_aget(l_inventoryNodes.contents, l_index.contents), c_ModDomHelper__s_createNameValueNodes_3__hOSS(l_tempDocument.contents, c_SearchData__sget_TOTAL_NUMBER_PAGES(), jm_toString_0(c_Integer__new_1(ji((l_lastPage.contents +. 1.0)))))))
+                    ignore(jm_appendChild_1__hU(jr_aget(l_inventoryNodes.contents, l_index.contents), c_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_tempDocument.contents, c_SearchData__sget_TOTAL_NUMBER_PAGES(), jm_toString_0(c_Integer__new_1(ji((l_lastPage.contents +. 1.0)))))))
                     if (jexc.contents != 0.0) {
                       throw(JBreak)
                     }
-                    ignore(jm_appendChild_1__hU(jr_aget(l_inventoryNodes.contents, l_index.contents), c_ModDomHelper__s_createNameValueNodes_3__hOSS(l_tempDocument.contents, c_SearchData__sget_TOTAL_NUMBER_ITEMS(), jm_toString_0(c_Integer__new_1(l_numberOfResults.contents)))))
+                    ignore(jm_appendChild_1__hU(jr_aget(l_inventoryNodes.contents, l_index.contents), c_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_tempDocument.contents, c_SearchData__sget_TOTAL_NUMBER_ITEMS(), jm_toString_0(c_Integer__new_1(l_numberOfResults.contents)))))
                     if (jexc.contents != 0.0) {
                       throw(JBreak)
                     }
                     l_pageIndex := 0.0
-                    jfirst_N82658 := 1.0
-                    if !((jfirst_N82658.contents != 0.0)) {
+                    jfirst_N83786 := 1.0
+                    if !((jfirst_N83786.contents != 0.0)) {
                       l_pageIndex := ji((l_pageIndex.contents +. 1.0))
                     }
-                    jfirst_N82658 := 0.0
+                    jfirst_N83786 := 0.0
                     try {
                       while !(!((l_pageIndex.contents <= l_lastPage.contents))) {
                           ignore(jm_delete_2__hII(l_stringBuffer.contents, 0.0, jm_length_0(l_stringBuffer.contents)))
@@ -507,20 +507,20 @@ and c_InventorySearchUtil__m_search_3__pOOO = (jp_this, jp_p_abeClientInformatio
                                 throw(JBreak)
                               }
                             }
-                            ignore(jm_appendChild_1__hU(jr_aget(l_inventoryNodes.contents, l_index.contents), c_ModDomHelper__s_createNameValueNodes_4__hOSSS(l_tempDocument.contents, c_SearchData__sget_PAGE_INFO(), jr_strOfLong(l_pageIndex.contents), jm_toString_0(l_stringBuffer.contents))))
+                            ignore(jm_appendChild_1__hU(jr_aget(l_inventoryNodes.contents, l_index.contents), c_ModDomHelper__s_createNameValueNodes_4__hOSSS__xDocument_String_String_String(l_tempDocument.contents, c_SearchData__sget_PAGE_INFO(), jr_strOfLong(l_pageIndex.contents), jm_toString_0(l_stringBuffer.contents))))
                             if (jexc.contents != 0.0) {
                               throw(JBreak)
                             }
                           } else {
-                            ignore(jm_appendChild_1__hU(jr_aget(l_inventoryNodes.contents, l_index.contents), c_ModDomHelper__s_createNameValueNodes_4__hOSSS(l_tempDocument.contents, c_SearchData__sget_PAGE_INFO(), jr_strOfLong(l_pageIndex.contents), c_SearchData__sget_SEARCH())))
+                            ignore(jm_appendChild_1__hU(jr_aget(l_inventoryNodes.contents, l_index.contents), c_ModDomHelper__s_createNameValueNodes_4__hOSSS__xDocument_String_String_String(l_tempDocument.contents, c_SearchData__sget_PAGE_INFO(), jr_strOfLong(l_pageIndex.contents), c_SearchData__sget_SEARCH())))
                             if (jexc.contents != 0.0) {
                               throw(JBreak)
                             }
                           }
-                        if !((jfirst_N82658.contents != 0.0)) {
+                        if !((jfirst_N83786.contents != 0.0)) {
                           l_pageIndex := ji((l_pageIndex.contents +. 1.0))
                         }
-                        jfirst_N82658 := 0.0
+                        jfirst_N83786 := 0.0
                       }
                     } catch {
                     | JBreak => ()
@@ -528,7 +528,7 @@ and c_InventorySearchUtil__m_search_3__pOOO = (jp_this, jp_p_abeClientInformatio
                     if (jexc.contents != 0.0) {
                       throw(JBreak)
                     }
-                    l_success := c_XmlDocumentHelper__s_toString_1__hO(l_tempDocument.contents)
+                    l_success := c_XmlDocumentHelper__s_toString_1__hO__xDocument(l_tempDocument.contents)
                     if (jexc.contents != 0.0) {
                       throw(JBreak)
                     }
@@ -537,10 +537,10 @@ and c_InventorySearchUtil__m_search_3__pOOO = (jp_this, jp_p_abeClientInformatio
                       throw(JBreak)
                     }
                   }
-                if !((jfirst_N82343.contents != 0.0)) {
+                if !((jfirst_N83471.contents != 0.0)) {
                   l_index := ji((l_index.contents +. 1.0))
                 }
-                jfirst_N82343 := 0.0
+                jfirst_N83471 := 0.0
               }
             } catch {
             | JBreak => ()
@@ -549,7 +549,7 @@ and c_InventorySearchUtil__m_search_3__pOOO = (jp_this, jp_p_abeClientInformatio
               throw(JBreak)
             }
             if (l_savedPagesInRange.contents == 0.0) {
-              l_result := jm_getNoResults_2__hOO(this.contents, l_viewDocumentInterface.contents, l_inventoryNode.contents)
+              l_result := jm_getNoResults_2__hOO__xTransformDocumentInterface_Node(this.contents, l_viewDocumentInterface.contents, l_inventoryNode.contents)
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }

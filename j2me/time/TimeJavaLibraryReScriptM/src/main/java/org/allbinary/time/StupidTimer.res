@@ -62,7 +62,7 @@ and c_StupidTimer__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_StupidTimer__m_visitBool_1__pO = (jp_this, jp_p_visitorInterface) => {
+and c_StupidTimer__m_visitBool_1__pO__xVisitor = (jp_this, jp_p_visitorInterface) => {
   let this = ref(jp_this)
   let p_visitorInterface = ref(jp_p_visitorInterface)
   let l_visitorInterface = ref(0.0)
@@ -83,7 +83,7 @@ and c_StupidTimer__m_visitBool_1__pO = (jp_this, jp_p_visitorInterface) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_StupidTimer__m_visit_2__pOO = (jp_this, jp_p_visitorInterface, jp_p_timeDelayHelper) => {
+and c_StupidTimer__m_visit_2__pOO__xVisitor_TimeDelayHelper = (jp_this, jp_p_visitorInterface, jp_p_timeDelayHelper) => {
   let this = ref(jp_this)
   let p_visitorInterface = ref(jp_p_visitorInterface)
   let p_timeDelayHelper = ref(jp_p_timeDelayHelper)
@@ -97,13 +97,13 @@ and c_StupidTimer__m_visit_2__pOO = (jp_this, jp_p_visitorInterface, jp_p_timeDe
     l_timeDelayHelper := p_timeDelayHelper.contents
     l_tookTooLong := 0.0
     l_WAITING_FOR := jr_str(jr_lit("jls_cef04c44009862f2"))
-    ignore(c_PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), l_WAITING_FOR.contents), jm_toString_1__hO(c_StringUtil__s_getInstance_0(), l_visitorInterface.contents))), this.contents, jgetf_VISIT(c_StupidTimer__uget_commonStrings(this.contents))))
+    ignore(c_PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), l_WAITING_FOR.contents), jm_toString_1__hO__xVisitor(c_StringUtil__s_getInstance_0(), l_visitorInterface.contents))), this.contents, jgetf_VISIT(c_StupidTimer__uget_commonStrings(this.contents))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
     l_index := 0.0
     try {
-      while (jm_visitBool_1__hO(this.contents, l_visitorInterface.contents) != 0.0) {
+      while (jm_visitBool_1__hO__xVisitor(this.contents, l_visitorInterface.contents) != 0.0) {
           if (jirem(l_index.contents, 10.0) == 0.0) {
             ignore(c_PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(c_StringMaker__new_0(), l_WAITING_FOR.contents), l_index.contents)), this.contents, jgetf_VISIT(c_StupidTimer__uget_commonStrings(this.contents))))
             if (jexc.contents != 0.0) {
@@ -127,7 +127,7 @@ and c_StupidTimer__m_visit_2__pOO = (jp_this, jp_p_visitorInterface, jp_p_timeDe
       throw(JReturn(0.0))
     }
     if (l_tookTooLong.contents != 0.0) {
-      ignore(jm_put_4__hSOSO(c_StupidTimer__uget_logUtil(this.contents), jgetf_EXCEPTION(c_StupidTimer__uget_commonStrings(this.contents)), this.contents, jgetf_VISIT(c_StupidTimer__uget_commonStrings(this.contents)), c_Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jr_str(jr_lit("jls_eb1b8ec1ca8f491a"))), jm_toString_1__hO(c_StringUtil__s_getInstance_0(), l_visitorInterface.contents))))))
+      ignore(jm_put_4__hSOSO(c_StupidTimer__uget_logUtil(this.contents), jgetf_EXCEPTION(c_StupidTimer__uget_commonStrings(this.contents)), this.contents, jgetf_VISIT(c_StupidTimer__uget_commonStrings(this.contents)), c_Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jr_str(jr_lit("jls_eb1b8ec1ca8f491a"))), jm_toString_1__hO__xVisitor(c_StringUtil__s_getInstance_0(), l_visitorInterface.contents))))))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }

@@ -167,7 +167,7 @@ and c_InitInfo__m_set_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_InitInfo__m_set_1__pO = (jp_this, jp_p_hashMap) => {
+and c_InitInfo__m_set_1__pO__xHashMap = (jp_this, jp_p_hashMap) => {
   let this = ref(jp_this)
   let p_hashMap = ref(jp_p_hashMap)
   let l_hashMap = ref(0.0)
@@ -385,7 +385,7 @@ and c_InitInfo__m_setTesting_1__pS = (jp_this, jp_p_value) => {
     ignore(c_InitInfo__uset_testing(this.contents, l_value.contents))
     0.0
 }
-and c_InitInfo__m_setTestHtmlPath_1__pO = (jp_this, jp_p_value) => {
+and c_InitInfo__m_setTestHtmlPath_1__pO__xAbPath = (jp_this, jp_p_value) => {
   let this = ref(jp_this)
   let p_value = ref(jp_p_value)
   let l_value = ref(0.0)
@@ -393,7 +393,7 @@ and c_InitInfo__m_setTestHtmlPath_1__pO = (jp_this, jp_p_value) => {
     ignore(c_InitInfo__uset_testHtmlPath(this.contents, l_value.contents))
     0.0
 }
-and c_InitInfo__m_setMainPath_1__pO = (jp_this, jp_p_value) => {
+and c_InitInfo__m_setMainPath_1__pO__xAbPath = (jp_this, jp_p_value) => {
   let this = ref(jp_this)
   let p_value = ref(jp_p_value)
   let l_value = ref(0.0)
@@ -401,14 +401,14 @@ and c_InitInfo__m_setMainPath_1__pO = (jp_this, jp_p_value) => {
     ignore(c_InitInfo__uset_mainPath(this.contents, l_value.contents))
     0.0
 }
-and c_InitInfo__m_isMainPathValid_1__pO = (jp_this, jp_p_abPath) => {
+and c_InitInfo__m_isMainPathValid_1__pO__xAbPath = (jp_this, jp_p_abPath) => {
   let this = ref(jp_this)
   let p_abPath = ref(jp_p_abPath)
   let l_abPath = ref(0.0)
     l_abPath := p_abPath.contents
     1.0
 }
-and c_InitInfo__m_isTestHtmlPathValid_1__pO = (jp_this, jp_p_abPath) => {
+and c_InitInfo__m_isTestHtmlPathValid_1__pO__xAbPath = (jp_this, jp_p_abPath) => {
   let this = ref(jp_this)
   let p_abPath = ref(jp_p_abPath)
   let l_abPath = ref(0.0)

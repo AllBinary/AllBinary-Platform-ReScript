@@ -67,7 +67,7 @@ and c_HtmlMetaAttributeData__new_2 = (jp_p_id, jp_p_value) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_HtmlMetaAttributeData__m_equals_1__pO = (jp_this, jp_p_htmlMetaAttributeData) => {
+and c_HtmlMetaAttributeData__m_equals_1__pO__xHtmlMetaAttributeData = (jp_this, jp_p_htmlMetaAttributeData) => {
   let this = ref(jp_this)
   let p_htmlMetaAttributeData = ref(jp_p_htmlMetaAttributeData)
   let l_htmlMetaAttributeData = ref(0.0)

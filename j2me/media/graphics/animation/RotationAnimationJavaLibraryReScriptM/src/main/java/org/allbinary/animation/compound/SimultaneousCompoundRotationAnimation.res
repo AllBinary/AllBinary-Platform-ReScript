@@ -216,7 +216,7 @@ and c_SimultaneousCompoundRotationAnimation__m_nextRotation_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_SimultaneousCompoundRotationAnimation__m_setSequence_1__pA = (jp_this, jp_p_sequence) => {
+and c_SimultaneousCompoundRotationAnimation__m_setSequence_1__pA__xintA = (jp_this, jp_p_sequence) => {
   let this = ref(jp_this)
   let p_sequence = ref(jp_p_sequence)
   let l_sequence = ref(0.0)
@@ -227,7 +227,7 @@ and c_SimultaneousCompoundRotationAnimation__m_getSequence_0 = (jp_this) => {
   let this = ref(jp_this)
     c_PrimitiveIntUtil__s_getArrayInstance_0()
 }
-and c_SimultaneousCompoundRotationAnimation__m_paintXY_3__pOII = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
+and c_SimultaneousCompoundRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_x = ref(jp_p_x)
@@ -246,7 +246,7 @@ and c_SimultaneousCompoundRotationAnimation__m_paintXY_3__pOII = (jp_this, jp_p_
     jfirst_N70184 := 0.0
     try {
       while !(!((jr_predec(l_index) >= 0.0))) {
-          ignore(jm_paintXY_3__hOII(jr_aget(c_SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this.contents), l_index.contents), l_graphics.contents, l_x.contents, l_y.contents))
+          ignore(jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(c_SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this.contents), l_index.contents), l_graphics.contents, l_x.contents, l_y.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -263,7 +263,7 @@ and c_SimultaneousCompoundRotationAnimation__m_paintXY_3__pOII = (jp_this, jp_p_
   | JReturn(jrv) => jrv
   }
 }
-and c_SimultaneousCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII = (jp_this, jp_p_graphics, jp_p_x, jp_p_y, jp_p_z) => {
+and c_SimultaneousCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int = (jp_this, jp_p_graphics, jp_p_x, jp_p_y, jp_p_z) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_x = ref(jp_p_x)
@@ -285,7 +285,7 @@ and c_SimultaneousCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII = (jp_thi
     jfirst_N70423 := 0.0
     try {
       while !(!((jr_predec(l_index) >= 0.0))) {
-          ignore(jm_paintThreedXYZ_4__hOIII(jr_aget(c_SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this.contents), l_index.contents), l_graphics.contents, l_x.contents, l_y.contents, l_z.contents))
+          ignore(jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(jr_aget(c_SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this.contents), l_index.contents), l_graphics.contents, l_x.contents, l_y.contents, l_z.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -302,7 +302,7 @@ and c_SimultaneousCompoundRotationAnimation__m_paintThreedXYZ_4__pOIII = (jp_thi
   | JReturn(jrv) => jrv
   }
 }
-and c_SimultaneousCompoundRotationAnimation__m_setFrameByDirection_1__pO = (jp_this, jp_p_direction) => {
+and c_SimultaneousCompoundRotationAnimation__m_setFrameByDirection_1__pO__xDirection = (jp_this, jp_p_direction) => {
   let this = ref(jp_this)
   let p_direction = ref(jp_p_direction)
   let l_direction = ref(0.0)
@@ -315,7 +315,7 @@ and c_SimultaneousCompoundRotationAnimation__m_setFrameByDirection_1__pO = (jp_t
     jfirst_N70690 := 0.0
     try {
       while !(!((jr_predec(l_index) >= 0.0))) {
-          ignore(jm_setFrameByDirection_1__hO(jr_aget(c_SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this.contents), l_index.contents), l_direction.contents))
+          ignore(jm_setFrameByDirection_1__hO__xDirection(jr_aget(c_SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this.contents), l_index.contents), l_direction.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -332,7 +332,7 @@ and c_SimultaneousCompoundRotationAnimation__m_setFrameByDirection_1__pO = (jp_t
   | JReturn(jrv) => jrv
   }
 }
-and c_SimultaneousCompoundRotationAnimation__m_setFrameToAngle_1__pO = (jp_this, jp_p_angle) => {
+and c_SimultaneousCompoundRotationAnimation__m_setFrameToAngle_1__pO__xAngle = (jp_this, jp_p_angle) => {
   let this = ref(jp_this)
   let p_angle = ref(jp_p_angle)
   let l_angle = ref(0.0)
@@ -345,7 +345,7 @@ and c_SimultaneousCompoundRotationAnimation__m_setFrameToAngle_1__pO = (jp_this,
     jfirst_N70873 := 0.0
     try {
       while !(!((jr_predec(l_index) >= 0.0))) {
-          ignore(jm_setFrameToAngle_1__hO(jr_aget(c_SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this.contents), l_index.contents), l_angle.contents))
+          ignore(jm_setFrameToAngle_1__hO__xAngle(jr_aget(c_SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this.contents), l_index.contents), l_angle.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -362,7 +362,7 @@ and c_SimultaneousCompoundRotationAnimation__m_setFrameToAngle_1__pO = (jp_this,
   | JReturn(jrv) => jrv
   }
 }
-and c_SimultaneousCompoundRotationAnimation__m_adjustFrameToAngle_1__pO = (jp_this, jp_p_newAngle) => {
+and c_SimultaneousCompoundRotationAnimation__m_adjustFrameToAngle_1__pO__xAngle = (jp_this, jp_p_newAngle) => {
   let this = ref(jp_this)
   let p_newAngle = ref(jp_p_newAngle)
   let l_newAngle = ref(0.0)
@@ -415,7 +415,7 @@ and c_SimultaneousCompoundRotationAnimation__m_getAnimationInterfaceArray_0 = (j
   let this = ref(jp_this)
     c_SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this.contents)
 }
-and c_SimultaneousCompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA = (jp_this, jp_p_animationInterfaceArray) => {
+and c_SimultaneousCompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA__xRotationAnimationA = (jp_this, jp_p_animationInterfaceArray) => {
   let this = ref(jp_this)
   let p_animationInterfaceArray = ref(jp_p_animationInterfaceArray)
   let l_animationInterfaceArray = ref(0.0)
@@ -423,7 +423,7 @@ and c_SimultaneousCompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA 
     ignore(c_SimultaneousCompoundRotationAnimation__uset_animationInterfaceArray(this.contents, l_animationInterfaceArray.contents))
     0.0
 }
-and c_SimultaneousCompoundRotationAnimation__m_set_1__pO = (jp_this, jp_p_gl) => {
+and c_SimultaneousCompoundRotationAnimation__m_set_1__pO__xGL = (jp_this, jp_p_gl) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let l_gl = ref(0.0)
@@ -436,7 +436,7 @@ and c_SimultaneousCompoundRotationAnimation__m_set_1__pO = (jp_this, jp_p_gl) =>
     jfirst_N71547 := 0.0
     try {
       while !(!((jr_predec(l_index) >= 0.0))) {
-          ignore(jm_set_1__hO(jr_aget(c_SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this.contents), l_index.contents), l_gl.contents))
+          ignore(jm_set_1__hO__xGL(jr_aget(c_SimultaneousCompoundRotationAnimation__uget_animationInterfaceArray(this.contents), l_index.contents), l_gl.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

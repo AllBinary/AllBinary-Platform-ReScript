@@ -117,7 +117,7 @@ and c_BasicVelocityProperties__m_getVelocityZBasicDecimalP_0 = (jp_this) => {
   let this = ref(jp_this)
     c_BasicVelocityProperties__uget_velocityZBasicDecimal(this.contents)
 }
-and c_BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO = (jp_this, jp_p_magnitudeBasicDecimal, jp_p_direction, jp_p_otherDirection) => {
+and c_BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO__xBasicDecimal_Direction_Direction = (jp_this, jp_p_magnitudeBasicDecimal, jp_p_direction, jp_p_otherDirection) => {
   let this = ref(jp_this)
   let p_magnitudeBasicDecimal = ref(jp_p_magnitudeBasicDecimal)
   let p_direction = ref(jp_p_direction)
@@ -131,15 +131,15 @@ and c_BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO =
     l_magnitudeBasicDecimal := p_magnitudeBasicDecimal.contents
     l_direction := p_direction.contents
     l_otherDirection := p_otherDirection.contents
-    l_angle := jm_getAngle_1__hO(c_BasicVelocityProperties__uget_directionUtil(this.contents), l_direction.contents)
+    l_angle := jm_getAngle_1__hO__xDirection(c_BasicVelocityProperties__uget_directionUtil(this.contents), l_direction.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_otherAngle := jm_getAngle_1__hO(c_BasicVelocityProperties__uget_directionUtil(this.contents), l_otherDirection.contents)
+    l_otherAngle := jm_getAngle_1__hO__xDirection(c_BasicVelocityProperties__uget_directionUtil(this.contents), l_otherDirection.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setVelocityWithBigDecimal_3__hOOO(this.contents, l_magnitudeBasicDecimal.contents, l_angle.contents, l_otherAngle.contents))
+    ignore(jm_setVelocityWithBigDecimal_3__hOOO__xBasicDecimal_Angle_Angle(this.contents, l_magnitudeBasicDecimal.contents, l_angle.contents, l_otherAngle.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -148,7 +148,7 @@ and c_BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO =
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO = (jp_this, jp_p_magnitude, jp_p_direction, jp_p_otherDirection) => {
+and c_BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO__xlong_Direction_Direction = (jp_this, jp_p_magnitude, jp_p_direction, jp_p_otherDirection) => {
   let this = ref(jp_this)
   let p_magnitude = ref(jp_p_magnitude)
   let p_direction = ref(jp_p_direction)
@@ -162,15 +162,15 @@ and c_BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO = (jp_this, jp
     l_magnitude := p_magnitude.contents
     l_direction := p_direction.contents
     l_otherDirection := p_otherDirection.contents
-    l_angle := jm_getAngle_1__hO(c_BasicVelocityProperties__uget_directionUtil(this.contents), l_direction.contents)
+    l_angle := jm_getAngle_1__hO__xDirection(c_BasicVelocityProperties__uget_directionUtil(this.contents), l_direction.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_otherAngle := jm_getAngle_1__hO(c_BasicVelocityProperties__uget_directionUtil(this.contents), l_otherDirection.contents)
+    l_otherAngle := jm_getAngle_1__hO__xDirection(c_BasicVelocityProperties__uget_directionUtil(this.contents), l_otherDirection.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setVelocity_3__hLOO(this.contents, l_magnitude.contents, l_angle.contents, l_otherAngle.contents))
+    ignore(jm_setVelocity_3__hLOO__xlong_Angle_Angle(this.contents, l_magnitude.contents, l_angle.contents, l_otherAngle.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -179,7 +179,7 @@ and c_BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO = (jp_this, jp
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO = (jp_this, jp_p_magnitudeBasicDecimal, jp_p_direction, jp_p_otherDirection) => {
+and c_BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO__xBasicDecimal_Direction_Direction = (jp_this, jp_p_magnitudeBasicDecimal, jp_p_direction, jp_p_otherDirection) => {
   let this = ref(jp_this)
   let p_magnitudeBasicDecimal = ref(jp_p_magnitudeBasicDecimal)
   let p_direction = ref(jp_p_direction)
@@ -193,15 +193,15 @@ and c_BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO =
     l_magnitudeBasicDecimal := p_magnitudeBasicDecimal.contents
     l_direction := p_direction.contents
     l_otherDirection := p_otherDirection.contents
-    l_angle := jm_getAngle_1__hO(c_BasicVelocityProperties__uget_directionUtil(this.contents), l_direction.contents)
+    l_angle := jm_getAngle_1__hO__xDirection(c_BasicVelocityProperties__uget_directionUtil(this.contents), l_direction.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_otherAngle := jm_getAngle_1__hO(c_BasicVelocityProperties__uget_directionUtil(this.contents), l_otherDirection.contents)
+    l_otherAngle := jm_getAngle_1__hO__xDirection(c_BasicVelocityProperties__uget_directionUtil(this.contents), l_otherDirection.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addVelocityWithBigDecimal_3__hOOO(this.contents, l_magnitudeBasicDecimal.contents, l_angle.contents, l_otherAngle.contents))
+    ignore(jm_addVelocityWithBigDecimal_3__hOOO__xBasicDecimal_Angle_Angle(this.contents, l_magnitudeBasicDecimal.contents, l_angle.contents, l_otherAngle.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -210,7 +210,7 @@ and c_BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO =
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO = (jp_this, jp_p_magnitude, jp_p_direction, jp_p_otherDirection) => {
+and c_BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO__xlong_Direction_Direction = (jp_this, jp_p_magnitude, jp_p_direction, jp_p_otherDirection) => {
   let this = ref(jp_this)
   let p_magnitude = ref(jp_p_magnitude)
   let p_direction = ref(jp_p_direction)
@@ -224,15 +224,15 @@ and c_BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO = (jp_this, jp
     l_magnitude := p_magnitude.contents
     l_direction := p_direction.contents
     l_otherDirection := p_otherDirection.contents
-    l_angle := jm_getAngle_1__hO(c_BasicVelocityProperties__uget_directionUtil(this.contents), l_direction.contents)
+    l_angle := jm_getAngle_1__hO__xDirection(c_BasicVelocityProperties__uget_directionUtil(this.contents), l_direction.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_otherAngle := jm_getAngle_1__hO(c_BasicVelocityProperties__uget_directionUtil(this.contents), l_otherDirection.contents)
+    l_otherAngle := jm_getAngle_1__hO__xDirection(c_BasicVelocityProperties__uget_directionUtil(this.contents), l_otherDirection.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addVelocity_3__hLOO(this.contents, l_magnitude.contents, l_angle.contents, l_otherAngle.contents))
+    ignore(jm_addVelocity_3__hLOO__xlong_Angle_Angle(this.contents, l_magnitude.contents, l_angle.contents, l_otherAngle.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -241,7 +241,7 @@ and c_BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO = (jp_this, jp
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO = (jp_this, jp_p_magnitudeBasicDecimal, jp_p_angle, jp_p_otherAngle) => {
+and c_BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO__xBasicDecimal_Angle_Angle = (jp_this, jp_p_magnitudeBasicDecimal, jp_p_angle, jp_p_otherAngle) => {
   let this = ref(jp_this)
   let p_magnitudeBasicDecimal = ref(jp_p_magnitudeBasicDecimal)
   let p_angle = ref(jp_p_angle)
@@ -258,7 +258,7 @@ and c_BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO = (jp_this, j
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setVelocity_3__hLOO(this.contents, l_magnitude.contents, l_angle.contents, l_otherAngle.contents))
+    ignore(jm_setVelocity_3__hLOO__xlong_Angle_Angle(this.contents, l_magnitude.contents, l_angle.contents, l_otherAngle.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -267,7 +267,7 @@ and c_BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO = (jp_this, j
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO = (jp_this, jp_p_magnitudeBasicDecimal, jp_p_angle, jp_p_otherAngle) => {
+and c_BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO__xBasicDecimal_Angle_Angle = (jp_this, jp_p_magnitudeBasicDecimal, jp_p_angle, jp_p_otherAngle) => {
   let this = ref(jp_this)
   let p_magnitudeBasicDecimal = ref(jp_p_magnitudeBasicDecimal)
   let p_angle = ref(jp_p_angle)
@@ -284,7 +284,7 @@ and c_BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO = (jp_this, j
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addVelocity_3__hLOO(this.contents, l_magnitude.contents, l_angle.contents, l_otherAngle.contents))
+    ignore(jm_addVelocity_3__hLOO__xlong_Angle_Angle(this.contents, l_magnitude.contents, l_angle.contents, l_otherAngle.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -293,7 +293,7 @@ and c_BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO = (jp_this, j
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicVelocityProperties__m_setVelocity_3__pLOO = (jp_this, jp_p_magnitude, jp_p_angle, jp_p_otherAngle) => {
+and c_BasicVelocityProperties__m_setVelocity_3__pLOO__xlong_Angle_Angle = (jp_this, jp_p_magnitude, jp_p_angle, jp_p_otherAngle) => {
   let this = ref(jp_this)
   let p_magnitude = ref(jp_p_magnitude)
   let p_angle = ref(jp_p_angle)
@@ -314,7 +314,7 @@ and c_BasicVelocityProperties__m_setVelocity_3__pLOO = (jp_this, jp_p_magnitude,
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicVelocityProperties__m_addVelocity_3__pLOO = (jp_this, jp_p_magnitude, jp_p_angle, jp_p_otherAngle) => {
+and c_BasicVelocityProperties__m_addVelocity_3__pLOO__xlong_Angle_Angle = (jp_this, jp_p_magnitude, jp_p_angle, jp_p_otherAngle) => {
   let this = ref(jp_this)
   let p_magnitude = ref(jp_p_magnitude)
   let p_angle = ref(jp_p_angle)

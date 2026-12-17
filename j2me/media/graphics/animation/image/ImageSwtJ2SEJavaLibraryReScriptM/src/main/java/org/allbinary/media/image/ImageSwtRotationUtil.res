@@ -101,7 +101,7 @@ and c_ImageSwtRotationUtil__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageSwtRotationUtil__m_getRotatedImage_2__pOI = (jp_this, jp_p_bufferedImage, jp_p_totalAngle) => {
+and c_ImageSwtRotationUtil__m_getRotatedImage_2__pOI__xSwtGraphicsImage_int = (jp_this, jp_p_bufferedImage, jp_p_totalAngle) => {
   let this = ref(jp_this)
   let p_bufferedImage = ref(jp_p_bufferedImage)
   let p_totalAngle = ref(jp_p_totalAngle)
@@ -123,7 +123,7 @@ and c_ImageSwtRotationUtil__m_getRotatedImage_2__pOI = (jp_this, jp_p_bufferedIm
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageSwtRotationUtil__m_getRotatedImage2_4__pOOOD = (jp_this, jp_p_bufferedImage, jp_p_newBufferedImage, jp_p_gc, jp_p_angle) => {
+and c_ImageSwtRotationUtil__m_getRotatedImage2_4__pOOOD__xSwtGraphicsImage_SwtGraphicsImage_GC_float = (jp_this, jp_p_bufferedImage, jp_p_newBufferedImage, jp_p_gc, jp_p_angle) => {
   let this = ref(jp_this)
   let p_bufferedImage = ref(jp_p_bufferedImage)
   let p_newBufferedImage = ref(jp_p_newBufferedImage)
@@ -151,7 +151,7 @@ and c_ImageSwtRotationUtil__m_getRotatedImage2_4__pOOOD = (jp_this, jp_p_buffere
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageSwtRotationUtil__m_rotateImage_4__pOOOI = (jp_this, jp_p_originalSwtImage, jp_p_newSwtImage, jp_p_gc, jp_p_totalAngle) => {
+and c_ImageSwtRotationUtil__m_rotateImage_4__pOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int = (jp_this, jp_p_originalSwtImage, jp_p_newSwtImage, jp_p_gc, jp_p_totalAngle) => {
   let this = ref(jp_this)
   let p_originalSwtImage = ref(jp_p_originalSwtImage)
   let p_newSwtImage = ref(jp_p_newSwtImage)
@@ -165,9 +165,9 @@ and c_ImageSwtRotationUtil__m_rotateImage_4__pOOOI = (jp_this, jp_p_originalSwtI
     l_newSwtImage := p_newSwtImage.contents
     l_gc := p_gc.contents
     l_totalAngle := p_totalAngle.contents
-    jm_getRotatedImage2_4__hOOOI(this.contents, l_originalSwtImage.contents, l_newSwtImage.contents, l_gc.contents, l_totalAngle.contents)
+    jm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(this.contents, l_originalSwtImage.contents, l_newSwtImage.contents, l_gc.contents, l_totalAngle.contents)
 }
-and c_ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI = (jp_this, jp_p_bufferedImage, jp_p_newSwtImage, jp_p_gc, jp_p_totalAngle) => {
+and c_ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int = (jp_this, jp_p_bufferedImage, jp_p_newSwtImage, jp_p_gc, jp_p_totalAngle) => {
   let this = ref(jp_this)
   let p_bufferedImage = ref(jp_p_bufferedImage)
   let p_newSwtImage = ref(jp_p_newSwtImage)
@@ -181,9 +181,9 @@ and c_ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI = (jp_this, jp_p_buffe
     l_newSwtImage := p_newSwtImage.contents
     l_gc := p_gc.contents
     l_totalAngle := p_totalAngle.contents
-    jm_getRotatedImage2_4__hOOOI(this.contents, l_bufferedImage.contents, l_newSwtImage.contents, l_gc.contents, l_totalAngle.contents)
+    jm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(this.contents, l_bufferedImage.contents, l_newSwtImage.contents, l_gc.contents, l_totalAngle.contents)
 }
-and c_ImageSwtRotationUtil__m_getRotatedImages_3__pOII = (jp_this, jp_p_bufferedImage, jp_p_numberOfFrames, jp_p_totalAngle) => {
+and c_ImageSwtRotationUtil__m_getRotatedImages_3__pOII__xSwtGraphicsImage_int_int = (jp_this, jp_p_bufferedImage, jp_p_numberOfFrames, jp_p_totalAngle) => {
   let this = ref(jp_this)
   let p_bufferedImage = ref(jp_p_bufferedImage)
   let p_numberOfFrames = ref(jp_p_numberOfFrames)
@@ -195,7 +195,7 @@ and c_ImageSwtRotationUtil__m_getRotatedImages_3__pOII = (jp_this, jp_p_buffered
   let l_angle = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N76485 = ref(0.0)
+  let jfirst_N76648 = ref(0.0)
   try {
     l_bufferedImage := p_bufferedImage.contents
     l_numberOfFrames := p_numberOfFrames.contents
@@ -207,22 +207,22 @@ and c_ImageSwtRotationUtil__m_getRotatedImages_3__pOII = (jp_this, jp_p_buffered
     l_angle := 0.0
     l_size := jr_alen(l_bufferedImageArray.contents)
     l_index := 0.0
-    jfirst_N76485 := 1.0
-    if !((jfirst_N76485.contents != 0.0)) {
+    jfirst_N76648 := 1.0
+    if !((jfirst_N76648.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N76485 := 0.0
+    jfirst_N76648 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_angle := ji(jr_imul((jidiv(l_totalAngle.contents, l_size.contents)), l_index.contents))
-          ignore(jr_aset(l_bufferedImageArray.contents, l_index.contents, jm_getRotatedImage_2__hOI(this.contents, l_bufferedImage.contents, l_angle.contents)))
+          ignore(jr_aset(l_bufferedImageArray.contents, l_index.contents, jm_getRotatedImage_2__hOI__xSwtGraphicsImage_int(this.contents, l_bufferedImage.contents, l_angle.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N76485.contents != 0.0)) {
+        if !((jfirst_N76648.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N76485 := 0.0
+        jfirst_N76648 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -235,7 +235,7 @@ and c_ImageSwtRotationUtil__m_getRotatedImages_3__pOII = (jp_this, jp_p_buffered
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageSwtRotationUtil__m_createSpriteImage_1__pA = (jp_this, jp_p_bufferedImageArray) => {
+and c_ImageSwtRotationUtil__m_createSpriteImage_1__pA__xSwtGraphicsImageA = (jp_this, jp_p_bufferedImageArray) => {
   let this = ref(jp_this)
   let p_bufferedImageArray = ref(jp_p_bufferedImageArray)
   let l_bufferedImageArray = ref(0.0)
@@ -250,7 +250,7 @@ and c_ImageSwtRotationUtil__m_createSpriteImage_1__pA = (jp_this, jp_p_bufferedI
   let l_rowIndex = ref(0.0)
   let l_nextBufferedImage = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N77475 = ref(0.0)
+  let jfirst_N77638 = ref(0.0)
   try {
     l_bufferedImageArray := p_bufferedImageArray.contents
     l_columns := 9.0
@@ -291,11 +291,11 @@ and c_ImageSwtRotationUtil__m_createSpriteImage_1__pA = (jp_this, jp_p_bufferedI
     l_rowIndex := 0.0
     l_nextBufferedImage := 0.0
     l_index := 0.0
-    jfirst_N77475 := 1.0
-    if !((jfirst_N77475.contents != 0.0)) {
+    jfirst_N77638 := 1.0
+    if !((jfirst_N77638.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N77475 := 0.0
+    jfirst_N77638 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           if ((jidiv(l_index.contents, 9.0) != 0.0) && (jirem(l_index.contents, 9.0) == 0.0)) {
@@ -315,10 +315,10 @@ and c_ImageSwtRotationUtil__m_createSpriteImage_1__pA = (jp_this, jp_p_bufferedI
             throw(JBreak)
           }
           l_columnIndex := ji((l_columnIndex.contents +. 1.0))
-        if !((jfirst_N77475.contents != 0.0)) {
+        if !((jfirst_N77638.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N77475 := 0.0
+        jfirst_N77638 := 0.0
       }
     } catch {
     | JBreak => ()

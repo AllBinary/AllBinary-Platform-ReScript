@@ -80,7 +80,7 @@ and c_SpriteFactory__s_getInstance_0 = () => {
     ignore(c_SpriteFactory__clinit())
     c_SpriteFactory__sget_instance()
 }
-and c_SpriteFactory__m_createSprite_3__pOII = (jp_this, jp_p_image, jp_p_frameWidth, jp_p_frameHeight) => {
+and c_SpriteFactory__m_createSprite_3__pOII__xImage_int_int = (jp_this, jp_p_image, jp_p_frameWidth, jp_p_frameHeight) => {
   let this = ref(jp_this)
   let p_image = ref(jp_p_image)
   let p_frameWidth = ref(jp_p_frameWidth)

@@ -113,7 +113,7 @@ and c_JavaHelpUtil__m_getHelpSet_1__pS = (jp_this, jp_p_filePath) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          throw(JReturn(jm_getHelpSet_1__hO(this.contents, l_helpSetURL.contents)))
+          throw(JReturn(jm_getHelpSet_1__hO__xURL(this.contents, l_helpSetURL.contents)))
           throw(JBreak)
         l_helpSetURI := jm_toURI_0(c_File__new_1(l_filePath.contents))
       }
@@ -138,7 +138,7 @@ and c_JavaHelpUtil__m_getHelpSet_1__pS = (jp_this, jp_p_filePath) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_JavaHelpUtil__m_getHelpSet_1__pO = (jp_this, jp_p_url) => {
+and c_JavaHelpUtil__m_getHelpSet_1__pO__xURL = (jp_this, jp_p_url) => {
   let this = ref(jp_this)
   let p_url = ref(jp_p_url)
   let l_url = ref(0.0)
@@ -171,7 +171,7 @@ and c_JavaHelpUtil__m_getHelpSet_1__pO = (jp_this, jp_p_url) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_JavaHelpUtil__m_show_1__pO = (jp_this, jp_p_helpSet) => {
+and c_JavaHelpUtil__m_show_1__pO__xHelpSet = (jp_this, jp_p_helpSet) => {
   let this = ref(jp_this)
   let p_helpSet = ref(jp_p_helpSet)
   let l_helpSet = ref(0.0)

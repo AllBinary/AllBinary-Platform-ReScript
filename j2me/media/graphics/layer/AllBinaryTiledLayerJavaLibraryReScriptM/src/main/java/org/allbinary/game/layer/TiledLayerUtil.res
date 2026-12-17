@@ -71,7 +71,7 @@ and c_TiledLayerUtil__s_getInstance_0 = () => {
     ignore(c_TiledLayerUtil__clinit())
     c_TiledLayerUtil__sget_instance()
 }
-and c_TiledLayerUtil__m_keepOnBorderdMapX_4__pOIII = (jp_this, jp_p_terrainTiledLayer, jp_p_x, jp_p_width, jp_p_mapBorderBufferWidth) => {
+and c_TiledLayerUtil__m_keepOnBorderdMapX_4__pOIII__xAllBinaryTiledLayer_int_int_int = (jp_this, jp_p_terrainTiledLayer, jp_p_x, jp_p_width, jp_p_mapBorderBufferWidth) => {
   let this = ref(jp_this)
   let p_terrainTiledLayer = ref(jp_p_terrainTiledLayer)
   let p_x = ref(jp_p_x)
@@ -104,7 +104,7 @@ and c_TiledLayerUtil__m_keepOnBorderdMapX_4__pOIII = (jp_this, jp_p_terrainTiled
   | JReturn(jrv) => jrv
   }
 }
-and c_TiledLayerUtil__m_keepOnBorderdMapY_4__pOIII = (jp_this, jp_p_terrainTiledLayer, jp_p_y, jp_p_height, jp_p_mapBorderBufferHeight) => {
+and c_TiledLayerUtil__m_keepOnBorderdMapY_4__pOIII__xAllBinaryTiledLayer_int_int_int = (jp_this, jp_p_terrainTiledLayer, jp_p_y, jp_p_height, jp_p_mapBorderBufferHeight) => {
   let this = ref(jp_this)
   let p_terrainTiledLayer = ref(jp_p_terrainTiledLayer)
   let p_y = ref(jp_p_y)
@@ -137,7 +137,7 @@ and c_TiledLayerUtil__m_keepOnBorderdMapY_4__pOIII = (jp_this, jp_p_terrainTiled
   | JReturn(jrv) => jrv
   }
 }
-and c_TiledLayerUtil__m_keepOnMapX_3__pOII = (jp_this, jp_p_terrainTiledLayer, jp_p_x, jp_p_width) => {
+and c_TiledLayerUtil__m_keepOnMapX_3__pOII__xAllBinaryTiledLayer_int_int = (jp_this, jp_p_terrainTiledLayer, jp_p_x, jp_p_width) => {
   let this = ref(jp_this)
   let p_terrainTiledLayer = ref(jp_p_terrainTiledLayer)
   let p_x = ref(jp_p_x)
@@ -167,7 +167,7 @@ and c_TiledLayerUtil__m_keepOnMapX_3__pOII = (jp_this, jp_p_terrainTiledLayer, j
   | JReturn(jrv) => jrv
   }
 }
-and c_TiledLayerUtil__m_keepOnMapY_3__pOII = (jp_this, jp_p_terrainTiledLayer, jp_p_y, jp_p_height) => {
+and c_TiledLayerUtil__m_keepOnMapY_3__pOII__xAllBinaryTiledLayer_int_int = (jp_this, jp_p_terrainTiledLayer, jp_p_y, jp_p_height) => {
   let this = ref(jp_this)
   let p_terrainTiledLayer = ref(jp_p_terrainTiledLayer)
   let p_y = ref(jp_p_y)

@@ -144,11 +144,11 @@ and c_CssPropertyView__m_getProperty_0 = (jp_this) => {
   let this = ref(jp_this)
     c_CssPropertyView__uget_cssProperty(this.contents)
 }
-and c_CssPropertyView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_CssPropertyView__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
     l_document := p_document.contents
-    jm_toXmlNode_1__hO(c_CssPropertyView__uget_cssProperty(this.contents), l_document.contents)
+    jm_toXmlNode_1__hO__xDocument(c_CssPropertyView__uget_cssProperty(this.contents), l_document.contents)
 }
 

@@ -81,7 +81,7 @@ and c_MIDPUtil__m_createImageWH_2__pII = (jp_this, jp_p_width, jp_p_height) => {
     l_height := p_height.contents
     c_Image__s_createImageWH_2(l_width.contents, l_height.contents)
 }
-and c_MIDPUtil__m_createImageFromByteArray_3__pAII = (jp_this, jp_p_imageData, jp_p_imageOffset, jp_p_imageLength) => {
+and c_MIDPUtil__m_createImageFromByteArray_3__pAII__xbyteA_int_int = (jp_this, jp_p_imageData, jp_p_imageOffset, jp_p_imageLength) => {
   let this = ref(jp_this)
   let p_imageData = ref(jp_p_imageData)
   let p_imageOffset = ref(jp_p_imageOffset)
@@ -94,14 +94,14 @@ and c_MIDPUtil__m_createImageFromByteArray_3__pAII = (jp_this, jp_p_imageData, j
     l_imageLength := p_imageLength.contents
     c_Image__s_createImageFromByteArray_3(l_imageData.contents, l_imageOffset.contents, l_imageLength.contents)
 }
-and c_MIDPUtil__m_createImageFromInputStream_1__pO = (jp_this, jp_p_inputStream) => {
+and c_MIDPUtil__m_createImageFromInputStream_1__pO__xInputStream = (jp_this, jp_p_inputStream) => {
   let this = ref(jp_this)
   let p_inputStream = ref(jp_p_inputStream)
   let l_inputStream = ref(0.0)
     l_inputStream := p_inputStream.contents
     c_Image__s_createImageFromInputStream_1(l_inputStream.contents)
 }
-and c_MIDPUtil__m_createPlayerFromInputStream_2__pOS = (jp_this, jp_p_inputStream, jp_p_type) => {
+and c_MIDPUtil__m_createPlayerFromInputStream_2__pOS__xInputStream_String = (jp_this, jp_p_inputStream, jp_p_type) => {
   let this = ref(jp_this)
   let p_inputStream = ref(jp_p_inputStream)
   let p_type = ref(jp_p_type)
@@ -111,7 +111,7 @@ and c_MIDPUtil__m_createPlayerFromInputStream_2__pOS = (jp_this, jp_p_inputStrea
     l_type := p_type.contents
     c_Manager__s_createPlayerFromInputStream_2(l_inputStream.contents, l_type.contents)
 }
-and c_MIDPUtil__m_appendItem_2__pOO = (jp_this, jp_p_form, jp_p_item) => {
+and c_MIDPUtil__m_appendItem_2__pOO__xForm_LcduiItem = (jp_this, jp_p_form, jp_p_item) => {
   let this = ref(jp_this)
   let p_form = ref(jp_p_form)
   let p_item = ref(jp_p_item)

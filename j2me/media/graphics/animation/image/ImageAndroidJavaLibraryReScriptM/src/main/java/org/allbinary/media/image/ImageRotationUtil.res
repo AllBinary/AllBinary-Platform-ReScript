@@ -85,7 +85,7 @@ and c_ImageRotationUtil__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageRotationUtil__m_createRotatedImage_2__pOI = (jp_this, jp_p_originalImage, jp_p_rotationInDegrees) => {
+and c_ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int = (jp_this, jp_p_originalImage, jp_p_rotationInDegrees) => {
   let this = ref(jp_this)
   let p_originalImage = ref(jp_p_originalImage)
   let p_rotationInDegrees = ref(jp_p_rotationInDegrees)
@@ -128,7 +128,7 @@ and c_ImageRotationUtil__m_createRotatedImage_2__pOI = (jp_this, jp_p_originalIm
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_drawImage_4__hOIII(jm_getGraphics_0(l_image.contents), l_originalImage.contents, 0.0, 0.0, c_ImageRotationUtil__uget_anchor(this.contents)))
+      ignore(jm_drawImage_4__hOIII__xImage_int_int_int(jm_getGraphics_0(l_image.contents), l_originalImage.contents, 0.0, 0.0, c_ImageRotationUtil__uget_anchor(this.contents)))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }

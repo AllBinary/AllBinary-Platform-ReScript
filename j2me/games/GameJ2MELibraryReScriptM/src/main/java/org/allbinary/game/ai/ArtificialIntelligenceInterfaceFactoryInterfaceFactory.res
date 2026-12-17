@@ -92,7 +92,7 @@ and c_ArtificialIntelligenceInterfaceFactoryInterfaceFactory__s_getInstance_0 = 
     ignore(c_ArtificialIntelligenceInterfaceFactoryInterfaceFactory__clinit())
     c_ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sget_SINGLETON()
 }
-and c_ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollection_1__pO = (jp_this, jp_p_hashtable) => {
+and c_ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollection_1__pO__xABHashtable = (jp_this, jp_p_hashtable) => {
   let this = ref(jp_this)
   let p_hashtable = ref(jp_p_hashtable)
   let l_hashtable = ref(0.0)
@@ -101,7 +101,7 @@ and c_ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromC
   let l_artificialIntelligenceInterfaceFactoryInterface = ref(0.0)
   try {
     l_hashtable := p_hashtable.contents
-    l_typeInteger := jm_get_1__hO(l_hashtable.contents, c_BasicAI__sget_ID())
+    l_typeInteger := jm_get_1__hO__xAny(l_hashtable.contents, c_BasicAI__sget_ID())
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -118,13 +118,13 @@ and c_ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromC
   | JReturn(jrv) => jrv
   }
 }
-and c_ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO = (jp_this, jp_p_artificialIntelligenceInterfaceFactoryInterface) => {
+and c_ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO__xArtificialIntelligenceInterfaceFactoryInterface = (jp_this, jp_p_artificialIntelligenceInterfaceFactoryInterface) => {
   let this = ref(jp_this)
   let p_artificialIntelligenceInterfaceFactoryInterface = ref(jp_p_artificialIntelligenceInterfaceFactoryInterface)
   let l_artificialIntelligenceInterfaceFactoryInterface = ref(0.0)
   try {
     l_artificialIntelligenceInterfaceFactoryInterface := p_artificialIntelligenceInterfaceFactoryInterface.contents
-    ignore(jm_add_1__hO(c_ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list(this.contents), l_artificialIntelligenceInterfaceFactoryInterface.contents))
+    ignore(jm_add_1__hO__xArtificialIntelligenceInterfaceFactoryInterface(c_ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list(this.contents), l_artificialIntelligenceInterfaceFactoryInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

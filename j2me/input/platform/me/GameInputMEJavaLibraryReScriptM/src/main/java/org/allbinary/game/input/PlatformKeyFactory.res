@@ -88,60 +88,60 @@ and c_PlatformKeyFactory__m_getString_1__pI = (jp_this, jp_p_keyCode) => {
     l_keyCode := p_keyCode.contents
     c_J2MEGameKey__s_getString_1__hI(l_keyCode.contents)
 }
-and c_PlatformKeyFactory__m_isSubmission_1__pO = (jp_this, jp_p_input) => {
+and c_PlatformKeyFactory__m_isSubmission_1__pO__xInput = (jp_this, jp_p_input) => {
   let this = ref(jp_this)
   let p_input = ref(jp_p_input)
   let l_input = ref(0.0)
     l_input := p_input.contents
-    jm_isSubmission_1__hO(c_J2MEKeyFactory__s_getInstance_0(), l_input.contents)
+    jm_isSubmission_1__hO__xInput(c_J2MEKeyFactory__s_getInstance_0(), l_input.contents)
 }
-and c_PlatformKeyFactory__m_isDelete_1__pO = (jp_this, jp_p_input) => {
+and c_PlatformKeyFactory__m_isDelete_1__pO__xInput = (jp_this, jp_p_input) => {
   let this = ref(jp_this)
   let p_input = ref(jp_p_input)
   let l_input = ref(0.0)
     l_input := p_input.contents
-    jm_isDelete_1__hO(c_J2MEKeyFactory__s_getInstance_0(), l_input.contents)
+    jm_isDelete_1__hO__xInput(c_J2MEKeyFactory__s_getInstance_0(), l_input.contents)
 }
-and c_PlatformKeyFactory__m_isBackSpace_1__pO = (jp_this, jp_p_input) => {
+and c_PlatformKeyFactory__m_isBackSpace_1__pO__xInput = (jp_this, jp_p_input) => {
   let this = ref(jp_this)
   let p_input = ref(jp_p_input)
   let l_input = ref(0.0)
     l_input := p_input.contents
-    jm_isBackSpace_1__hO(c_J2MEKeyFactory__s_getInstance_0(), l_input.contents)
+    jm_isBackSpace_1__hO__xInput(c_J2MEKeyFactory__s_getInstance_0(), l_input.contents)
 }
-and c_PlatformKeyFactory__m_isLeft_1__pO = (jp_this, jp_p_input) => {
+and c_PlatformKeyFactory__m_isLeft_1__pO__xInput = (jp_this, jp_p_input) => {
   let this = ref(jp_this)
   let p_input = ref(jp_p_input)
   let l_input = ref(0.0)
     l_input := p_input.contents
-    jm_isLeft_1__hO(c_J2MEKeyFactory__s_getInstance_0(), l_input.contents)
+    jm_isLeft_1__hO__xInput(c_J2MEKeyFactory__s_getInstance_0(), l_input.contents)
 }
-and c_PlatformKeyFactory__m_isRight_1__pO = (jp_this, jp_p_input) => {
+and c_PlatformKeyFactory__m_isRight_1__pO__xInput = (jp_this, jp_p_input) => {
   let this = ref(jp_this)
   let p_input = ref(jp_p_input)
   let l_input = ref(0.0)
     l_input := p_input.contents
-    jm_isRight_1__hO(c_J2MEKeyFactory__s_getInstance_0(), l_input.contents)
+    jm_isRight_1__hO__xInput(c_J2MEKeyFactory__s_getInstance_0(), l_input.contents)
 }
-and c_PlatformKeyFactory__m_isUp_1__pO = (jp_this, jp_p_input) => {
+and c_PlatformKeyFactory__m_isUp_1__pO__xInput = (jp_this, jp_p_input) => {
   let this = ref(jp_this)
   let p_input = ref(jp_p_input)
   let l_input = ref(0.0)
     l_input := p_input.contents
-    jm_isUp_1__hO(c_J2MEKeyFactory__s_getInstance_0(), l_input.contents)
+    jm_isUp_1__hO__xInput(c_J2MEKeyFactory__s_getInstance_0(), l_input.contents)
 }
-and c_PlatformKeyFactory__m_isDown_1__pO = (jp_this, jp_p_input) => {
+and c_PlatformKeyFactory__m_isDown_1__pO__xInput = (jp_this, jp_p_input) => {
   let this = ref(jp_this)
   let p_input = ref(jp_p_input)
   let l_input = ref(0.0)
     l_input := p_input.contents
-    jm_isDown_1__hO(c_J2MEKeyFactory__s_getInstance_0(), l_input.contents)
+    jm_isDown_1__hO__xInput(c_J2MEKeyFactory__s_getInstance_0(), l_input.contents)
 }
-and c_PlatformKeyFactory__m_isEnter_1__pO = (jp_this, jp_p_input) => {
+and c_PlatformKeyFactory__m_isEnter_1__pO__xInput = (jp_this, jp_p_input) => {
   let this = ref(jp_this)
   let p_input = ref(jp_p_input)
   let l_input = ref(0.0)
     l_input := p_input.contents
-    jm_isEnter_1__hO(c_J2MEKeyFactory__s_getInstance_0(), l_input.contents)
+    jm_isEnter_1__hO__xInput(c_J2MEKeyFactory__s_getInstance_0(), l_input.contents)
 }
 

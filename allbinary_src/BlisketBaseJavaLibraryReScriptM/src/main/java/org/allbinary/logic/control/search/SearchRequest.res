@@ -86,7 +86,7 @@ and c_SearchRequest__new_6 = (jp_p_storeFront, jp_p_searchParams, jp_p_xslFile, 
   | JReturn(jrv) => jrv
   }
 }
-and c_SearchRequest__m_setStoreFront_1__pO = (jp_this, jp_p_storeFront) => {
+and c_SearchRequest__m_setStoreFront_1__pO__xStoreFrontInterface = (jp_this, jp_p_storeFront) => {
   let this = ref(jp_this)
   let p_storeFront = ref(jp_p_storeFront)
   let l_storeFront = ref(0.0)
@@ -94,7 +94,7 @@ and c_SearchRequest__m_setStoreFront_1__pO = (jp_this, jp_p_storeFront) => {
     ignore(c_SearchRequest__uset_storeFront(this.contents, l_storeFront.contents))
     0.0
 }
-and c_SearchRequest__m_setParams_1__pO = (jp_this, jp_p_searchParams) => {
+and c_SearchRequest__m_setParams_1__pO__xSearchParams = (jp_this, jp_p_searchParams) => {
   let this = ref(jp_this)
   let p_searchParams = ref(jp_p_searchParams)
   let l_searchParams = ref(0.0)
@@ -146,7 +146,7 @@ and c_SearchRequest__m_getContentType_0 = (jp_this) => {
   let this = ref(jp_this)
     c_SearchRequest__uget_contentType(this.contents)
 }
-and c_SearchRequest__m_getFileBaseNameNode_1__pO = (jp_this, jp_p_document) => {
+and c_SearchRequest__m_getFileBaseNameNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)

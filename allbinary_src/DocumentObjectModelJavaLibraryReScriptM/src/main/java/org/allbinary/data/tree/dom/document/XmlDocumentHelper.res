@@ -109,6 +109,7 @@ and c_XmlDocumentHelper__m_createTransformer_2__pIZ = (jp_this, jp_p_indent, jp_
   let l_ignoreDeclaration = ref(0.0)
   let l_booleanFactory = ref(0.0)
   let l_transformerFactory = ref(0.0)
+  let l_e = ref(0.0)
   let l_transformer = ref(0.0)
   try {
     l_indent := p_indent.contents
@@ -117,11 +118,23 @@ and c_XmlDocumentHelper__m_createTransformer_2__pIZ = (jp_this, jp_p_indent, jp_
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_transformerFactory := c_TransformerFactory__s_newInstance_0()
+    l_transformerFactory := jm_newTransformerFactory_0(c_XslHelper__s_getInstance_0())
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
     ignore(jm_setAttribute_2__hSI(l_transformerFactory.contents, c_XmlDocumentHelper__uget_INDENT_NUMBER(this.contents), l_indent.contents))
+    try {
+      while !((jexc.contents != 0.0)) {
+          throw(JBreak)
+        ignore(jm_setAttribute_2__hSI(l_transformerFactory.contents, c_XmlDocumentHelper__uget_INDENT_NUMBER(this.contents), l_indent.contents))
+      }
+    } catch {
+    | JBreak => ()
+    }
+    if ((jexc.contents != 0.0) && ((jr_catch(jcid_IllegalArgumentException)) != 0.0)) {
+      l_e := jexc.contents
+      jexc := 0.0
+    }
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -163,7 +176,7 @@ and c_XmlDocumentHelper__m_format_1__pS = (jp_this, jp_p_xmlString) => {
     l_xmlString := p_xmlString.contents
     jm_formatWithTransformer_2__hSO(this.contents, l_xmlString.contents, jm_createTransformer_0(this.contents))
 }
-and c_XmlDocumentHelper__m_formatWithTransformer_2__pSO = (jp_this, jp_p_xmlString, jp_p_transformer) => {
+and c_XmlDocumentHelper__m_formatWithTransformer_2__pSO__xString_Transformer = (jp_this, jp_p_xmlString, jp_p_transformer) => {
   let this = ref(jp_this)
   let p_xmlString = ref(jp_p_xmlString)
   let p_transformer = ref(jp_p_transformer)
@@ -179,7 +192,7 @@ and c_XmlDocumentHelper__m_formatWithTransformer_2__pSO = (jp_this, jp_p_xmlStri
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_document := jm_parse_1__hO(jm_newDocumentBuilder_0(c_DocumentBuilderFactory__s_newInstance_0()), l_src.contents)
+    l_document := jm_parse_1__hO__xInputSource(jm_newDocumentBuilder_0(c_DocumentBuilderFactory__s_newInstance_0()), l_src.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -187,7 +200,7 @@ and c_XmlDocumentHelper__m_formatWithTransformer_2__pSO = (jp_this, jp_p_xmlStri
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_transform_2__hOO(l_transformer.contents, c_DOMSource__new_1(l_document.contents), c_StreamResult__new_1(l_out.contents)))
+    ignore(jm_transform_2__hOO__xDOMSource_StreamResult(l_transformer.contents, c_DOMSource__new_1(l_document.contents), c_StreamResult__new_1(l_out.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -219,7 +232,7 @@ and c_XmlDocumentHelper__s_toString_1__pO = (jp_p_document) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_copyTransformerFactory := c_TransformerFactory__s_newInstance_0()
+          l_copyTransformerFactory := jm_newTransformerFactory_0(c_XslHelper__s_getInstance_0())
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -227,7 +240,7 @@ and c_XmlDocumentHelper__s_toString_1__pO = (jp_p_document) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_transform_2__hOO(l_copyTransformer.contents, l_domSource.contents, l_streamResult.contents))
+          ignore(jm_transform_2__hOO__xDOMSource_StreamResult(l_copyTransformer.contents, l_domSource.contents, l_streamResult.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

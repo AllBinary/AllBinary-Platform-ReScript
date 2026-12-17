@@ -71,7 +71,7 @@ and c_AnalogInputBuilder__s_getInstance_0 = () => {
     ignore(c_AnalogInputBuilder__clinit())
     c_AnalogInputBuilder__sget_instance()
 }
-and c_AnalogInputBuilder__m_disable_2__pAO = (jp_this, jp_p_inputProcessorArray, jp_p_collidableDestroyableDamageableLayer) => {
+and c_AnalogInputBuilder__m_disable_2__pAO__xGameInputProcessorA_CollidableDestroyableDamageableLayer = (jp_this, jp_p_inputProcessorArray, jp_p_collidableDestroyableDamageableLayer) => {
   let this = ref(jp_this)
   let p_inputProcessorArray = ref(jp_p_inputProcessorArray)
   let p_collidableDestroyableDamageableLayer = ref(jp_p_collidableDestroyableDamageableLayer)
@@ -109,7 +109,7 @@ and c_AnalogInputBuilder__m_disable_2__pAO = (jp_this, jp_p_inputProcessorArray,
   | JReturn(jrv) => jrv
   }
 }
-and c_AnalogInputBuilder__m_enable_2__pAO = (jp_this, jp_p_inputProcessorArray, jp_p_collidableDestroyableDamageableLayer) => {
+and c_AnalogInputBuilder__m_enable_2__pAO__xGameInputProcessorA_CollidableDestroyableDamageableLayer = (jp_this, jp_p_inputProcessorArray, jp_p_collidableDestroyableDamageableLayer) => {
   let this = ref(jp_this)
   let p_inputProcessorArray = ref(jp_p_inputProcessorArray)
   let p_collidableDestroyableDamageableLayer = ref(jp_p_collidableDestroyableDamageableLayer)

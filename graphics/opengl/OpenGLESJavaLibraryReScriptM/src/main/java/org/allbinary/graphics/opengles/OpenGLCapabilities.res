@@ -181,7 +181,7 @@ and c_OpenGLCapabilities__m_requireInitialization_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_OpenGLCapabilities__m_initCapabilities_1__pO = (jp_this, jp_p_gl) => {
+and c_OpenGLCapabilities__m_initCapabilities_1__pO__xGL10 = (jp_this, jp_p_gl) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let l_gl = ref(0.0)
@@ -343,7 +343,7 @@ and c_OpenGLCapabilities__m_initCapabilities_1__pO = (jp_this, jp_p_gl) => {
           }
           if (jm_isDefault_1__hU(l_features.contents, jgetf_OPENGL_AUTO_SELECT(l_openGLFeatureFactory.contents)) != 0.0) {
             if (c_OpenGLCapabilities__uget_vertexBufferObjectSupport(this.contents) != 0.0) {
-              ignore(jm_setImageFactory_1__hO(l_openGLImageSpecificFactory.contents, c_OpenGLESGL11VBOImageFactory__new_0()))
+              ignore(jm_setImageFactory_1__hO__xOpenGLESGL11VBOImageFactory(l_openGLImageSpecificFactory.contents, c_OpenGLESGL11VBOImageFactory__new_0()))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
@@ -364,7 +364,7 @@ and c_OpenGLCapabilities__m_initCapabilities_1__pO = (jp_this, jp_p_gl) => {
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
-              ignore(jm_setImageFactory_1__hO(l_openGLImageSpecificFactory.contents, c_OpenGLESGL10ImageFactory__new_0()))
+              ignore(jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory(l_openGLImageSpecificFactory.contents, c_OpenGLESGL10ImageFactory__new_0()))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
@@ -382,7 +382,7 @@ and c_OpenGLCapabilities__m_initCapabilities_1__pO = (jp_this, jp_p_gl) => {
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_setImageFactory_1__hO(l_openGLImageSpecificFactory.contents, c_OpenGLESGL10ImageFactory__new_0()))
+            ignore(jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory(l_openGLImageSpecificFactory.contents, c_OpenGLESGL10ImageFactory__new_0()))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -391,7 +391,7 @@ and c_OpenGLCapabilities__m_initCapabilities_1__pO = (jp_this, jp_p_gl) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_glGetIntegerv_3__hIAI(l_gl.contents, c_GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSizeArray.contents, 0.0))
+          ignore(jm_glGetIntegerv_3__hIAI__xint_intA_int(l_gl.contents, c_GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSizeArray.contents, 0.0))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -426,7 +426,7 @@ and c_OpenGLCapabilities__m_initCapabilities_1__pO = (jp_this, jp_p_gl) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_OpenGLCapabilities__m_isExtension_1__pO = (jp_this, jp_p_gameFeature) => {
+and c_OpenGLCapabilities__m_isExtension_1__pO__xOpenGLFeature = (jp_this, jp_p_gameFeature) => {
   let this = ref(jp_this)
   let p_gameFeature = ref(jp_p_gameFeature)
   let l_gameFeature = ref(0.0)
@@ -573,7 +573,7 @@ and c_OpenGLCapabilities__m_toString_0 = (jp_this) => {
   let l_list = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N79144 = ref(0.0)
+  let jfirst_N80327 = ref(0.0)
   let l_e = ref(0.0)
   let l_commonStrings = ref(0.0)
   try {
@@ -664,7 +664,7 @@ and c_OpenGLCapabilities__m_toString_0 = (jp_this) => {
     l_tokenizer := c_Tokenizer__new_1(jgetf_SPACE(l_commonSeps.contents))
     try {
       while !((jexc.contents != 0.0)) {
-          l_list := jm_getTokensFromString_2__hSO(l_tokenizer.contents, c_OpenGLCapabilities__uget_glExtensions(this.contents), c_BasicArrayListD__new_0())
+          l_list := jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_tokenizer.contents, c_OpenGLCapabilities__uget_glExtensions(this.contents), c_BasicArrayListD__new_0())
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -673,11 +673,11 @@ and c_OpenGLCapabilities__m_toString_0 = (jp_this) => {
             throw(JBreak)
           }
           l_index := 0.0
-          jfirst_N79144 := 1.0
-          if !((jfirst_N79144.contents != 0.0)) {
+          jfirst_N80327 := 1.0
+          if !((jfirst_N80327.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N79144 := 0.0
+          jfirst_N80327 := 0.0
           try {
             while !(!((l_index.contents < l_size.contents))) {
                 ignore(jm_append_1__hS(l_stringBuffer.contents, jgetf_NEW_LINE(l_commonSeps.contents)))
@@ -688,10 +688,10 @@ and c_OpenGLCapabilities__m_toString_0 = (jp_this) => {
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-              if !((jfirst_N79144.contents != 0.0)) {
+              if !((jfirst_N80327.contents != 0.0)) {
                 l_index := ji((l_index.contents +. 1.0))
               }
-              jfirst_N79144 := 0.0
+              jfirst_N80327 := 0.0
             }
           } catch {
           | JBreak => ()

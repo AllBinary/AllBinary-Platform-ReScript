@@ -215,13 +215,13 @@ and c_AllBinaryLayer__m_isVisible_0 = (jp_this) => {
   let this = ref(jp_this)
     c_Layer__m_isVisible_0(this.contents)
 }
-and c_AllBinaryLayer__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_AllBinaryLayer__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
   try {
     l_graphics := p_graphics.contents
-    ignore(c_Layer__m_paint_1__hO(this.contents, l_graphics.contents))
+    ignore(c_Layer__m_paint_1__hO__xGraphics(this.contents, l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -230,14 +230,14 @@ and c_AllBinaryLayer__m_paint_1__pO = (jp_this, jp_p_graphics) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AllBinaryLayer__m_onChangeEvent_1__pO = (jp_this, jp_p_layerManagerEvent) => {
+and c_AllBinaryLayer__m_onChangeEvent_1__pO__xViewPositionEvent = (jp_this, jp_p_layerManagerEvent) => {
   let this = ref(jp_this)
   let p_layerManagerEvent = ref(jp_p_layerManagerEvent)
   let l_layerManagerEvent = ref(0.0)
     l_layerManagerEvent := p_layerManagerEvent.contents
     0.0
 }
-and c_AllBinaryLayer__m_paintThreed_1__pO = (jp_this, jp_p_graphics) => {
+and c_AllBinaryLayer__m_paintThreed_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -292,7 +292,7 @@ and c_AllBinaryLayer__m_getViewPosition_0 = (jp_this) => {
   let this = ref(jp_this)
     c_AllBinaryLayer__uget_viewPosition(this.contents)
 }
-and c_AllBinaryLayer__m_setViewPosition_1__pO = (jp_this, jp_p_viewPosition) => {
+and c_AllBinaryLayer__m_setViewPosition_1__pO__xViewPositionBase = (jp_this, jp_p_viewPosition) => {
   let this = ref(jp_this)
   let p_viewPosition = ref(jp_p_viewPosition)
   let l_viewPosition = ref(0.0)
@@ -332,7 +332,7 @@ and c_AllBinaryLayer__m_getMultiPlayerType_0 = (jp_this) => {
   let this = ref(jp_this)
     ((0.0 -. 1.0))
 }
-and c_AllBinaryLayer__m_toStringAppend_1__pO = (jp_this, jp_p_stringBuffer) => {
+and c_AllBinaryLayer__m_toStringAppend_1__pO__xStringMaker = (jp_this, jp_p_stringBuffer) => {
   let this = ref(jp_this)
   let p_stringBuffer = ref(jp_p_stringBuffer)
   let l_stringBuffer = ref(0.0)
@@ -442,7 +442,7 @@ and c_AllBinaryLayer__m_toString_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_toStringAppend_1__hO(this.contents, l_stringBuffer.contents))
+    ignore(jm_toStringAppend_1__hO__xStringMaker(this.contents, l_stringBuffer.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

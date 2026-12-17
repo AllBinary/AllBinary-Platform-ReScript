@@ -104,13 +104,13 @@ and c_PathFindingInfo__m_getPathFinder_0 = (jp_this) => {
   let this = ref(jp_this)
     c_PathFindingInfo__uget_pathFinder(this.contents)
 }
-and c_PathFindingInfo__m_addStartPathFindingNode_1__pO = (jp_this, jp_p_startPathFindingNode) => {
+and c_PathFindingInfo__m_addStartPathFindingNode_1__pO__xPathFindingNode = (jp_this, jp_p_startPathFindingNode) => {
   let this = ref(jp_this)
   let p_startPathFindingNode = ref(jp_p_startPathFindingNode)
   let l_startPathFindingNode = ref(0.0)
   try {
     l_startPathFindingNode := p_startPathFindingNode.contents
-    ignore(jm_add_1__hO(c_PathFindingInfo__uget_startPathFindingNodeList(this.contents), l_startPathFindingNode.contents))
+    ignore(jm_add_1__hO__xPathFindingNode(c_PathFindingInfo__uget_startPathFindingNodeList(this.contents), l_startPathFindingNode.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -119,13 +119,13 @@ and c_PathFindingInfo__m_addStartPathFindingNode_1__pO = (jp_this, jp_p_startPat
   | JReturn(jrv) => jrv
   }
 }
-and c_PathFindingInfo__m_addEndPathFindingNode_1__pO = (jp_this, jp_p_endPathFindingNode) => {
+and c_PathFindingInfo__m_addEndPathFindingNode_1__pO__xPathFindingNode = (jp_this, jp_p_endPathFindingNode) => {
   let this = ref(jp_this)
   let p_endPathFindingNode = ref(jp_p_endPathFindingNode)
   let l_endPathFindingNode = ref(0.0)
   try {
     l_endPathFindingNode := p_endPathFindingNode.contents
-    ignore(jm_add_1__hO(c_PathFindingInfo__uget_endPathFindingNodeList(this.contents), l_endPathFindingNode.contents))
+    ignore(jm_add_1__hO__xPathFindingNode(c_PathFindingInfo__uget_endPathFindingNodeList(this.contents), l_endPathFindingNode.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -134,7 +134,7 @@ and c_PathFindingInfo__m_addEndPathFindingNode_1__pO = (jp_this, jp_p_endPathFin
   | JReturn(jrv) => jrv
   }
 }
-and c_PathFindingInfo__m_setPathFinder_1__pO = (jp_this, jp_p_pathFinder) => {
+and c_PathFindingInfo__m_setPathFinder_1__pO__xGeographicPathFinderBase = (jp_this, jp_p_pathFinder) => {
   let this = ref(jp_this)
   let p_pathFinder = ref(jp_p_pathFinder)
   let l_pathFinder = ref(0.0)

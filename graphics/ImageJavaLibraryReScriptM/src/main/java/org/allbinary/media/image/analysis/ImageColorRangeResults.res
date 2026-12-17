@@ -38,7 +38,7 @@ and c_ImageColorRangeResults__init_0 = (jp_this) => {
       throw(JReturn(0.0))
     }
     ignore(c_ImageColorRangeResults__initFields(this.contents))
-    ignore(jm_setColorRangeInterface_1__hO(this.contents, c_ColorRange__new_0()))
+    ignore(jm_setColorRangeInterface_1__hO__xColorRangeInterface(this.contents, c_ColorRange__new_0()))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -65,7 +65,7 @@ and c_ImageColorRangeResults__m_getColorRangeInterface_0 = (jp_this) => {
   let this = ref(jp_this)
     c_ImageColorRangeResults__uget_colorRangeInterface(this.contents)
 }
-and c_ImageColorRangeResults__m_setColorRangeInterface_1__pO = (jp_this, jp_p_colorRangeInterface) => {
+and c_ImageColorRangeResults__m_setColorRangeInterface_1__pO__xColorRangeInterface = (jp_this, jp_p_colorRangeInterface) => {
   let this = ref(jp_this)
   let p_colorRangeInterface = ref(jp_p_colorRangeInterface)
   let l_colorRangeInterface = ref(0.0)

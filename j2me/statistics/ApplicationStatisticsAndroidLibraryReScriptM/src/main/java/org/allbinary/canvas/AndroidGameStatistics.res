@@ -107,7 +107,7 @@ and c_AndroidGameStatistics__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AndroidGameStatistics__m_initView_1__pO = (jp_this, jp_p_view) => {
+and c_AndroidGameStatistics__m_initView_1__pO__xView = (jp_this, jp_p_view) => {
   let this = ref(jp_this)
   let p_view = ref(jp_p_view)
   let l_view = ref(0.0)

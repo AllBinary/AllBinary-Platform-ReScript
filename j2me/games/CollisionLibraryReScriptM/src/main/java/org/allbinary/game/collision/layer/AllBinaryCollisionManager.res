@@ -72,7 +72,7 @@ and c_AllBinaryCollisionManager__s_getInstance_0 = () => {
     ignore(c_AllBinaryCollisionManager__clinit())
     c_AllBinaryCollisionManager__sget_allBinaryCollisionManager()
 }
-and c_AllBinaryCollisionManager__m_process_3__pOOI = (jp_this, jp_p_layerManager, jp_p_collidableInterfaceCompositeInterface, jp_p_startIndex) => {
+and c_AllBinaryCollisionManager__m_process_3__pOOI__xLayerManager_CollidableInterfaceCompositeInterface_int = (jp_this, jp_p_layerManager, jp_p_collidableInterfaceCompositeInterface, jp_p_startIndex) => {
   let this = ref(jp_this)
   let p_layerManager = ref(jp_p_layerManager)
   let p_collidableInterfaceCompositeInterface = ref(jp_p_collidableInterfaceCompositeInterface)
@@ -82,7 +82,7 @@ and c_AllBinaryCollisionManager__m_process_3__pOOI = (jp_this, jp_p_layerManager
   let l_startIndex = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N69963 = ref(0.0)
+  let jfirst_N69978 = ref(0.0)
   let l_collidableInterfaceCompositeInterface2 = ref(0.0)
   try {
     l_layerManager := p_layerManager.contents
@@ -93,25 +93,25 @@ and c_AllBinaryCollisionManager__m_process_3__pOOI = (jp_this, jp_p_layerManager
       throw(JReturn(0.0))
     }
     l_index := ji((l_startIndex.contents +. 1.0))
-    jfirst_N69963 := 1.0
-    if !((jfirst_N69963.contents != 0.0)) {
+    jfirst_N69978 := 1.0
+    if !((jfirst_N69978.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N69963 := 0.0
+    jfirst_N69978 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_collidableInterfaceCompositeInterface2 := jm_getLayerAt_1__hI(l_layerManager.contents, l_index.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_collide_3__hOOO(this.contents, l_layerManager.contents, l_collidableInterfaceCompositeInterface.contents, l_collidableInterfaceCompositeInterface2.contents))
+          ignore(jm_collide_3__hOOO__xLayerManager_CollidableInterfaceCompositeInterface_CollidableInterfaceCompositeInterface(this.contents, l_layerManager.contents, l_collidableInterfaceCompositeInterface.contents, l_collidableInterfaceCompositeInterface2.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N69963.contents != 0.0)) {
+        if !((jfirst_N69978.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N69963 := 0.0
+        jfirst_N69978 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -124,7 +124,7 @@ and c_AllBinaryCollisionManager__m_process_3__pOOI = (jp_this, jp_p_layerManager
   | JReturn(jrv) => jrv
   }
 }
-and c_AllBinaryCollisionManager__m_collide_3__pOOO = (jp_this, jp_p_layerManager, jp_p_collidableInterfaceCompositeInterface, jp_p_collidableInterfaceCompositeInterface2) => {
+and c_AllBinaryCollisionManager__m_collide_3__pOOO__xLayerManager_CollidableInterfaceCompositeInterface_CollidableInterfaceCompositeInterface = (jp_this, jp_p_layerManager, jp_p_collidableInterfaceCompositeInterface, jp_p_collidableInterfaceCompositeInterface2) => {
   let this = ref(jp_this)
   let p_layerManager = ref(jp_p_layerManager)
   let p_collidableInterfaceCompositeInterface = ref(jp_p_collidableInterfaceCompositeInterface)
@@ -146,13 +146,13 @@ and c_AllBinaryCollisionManager__m_collide_3__pOOO = (jp_this, jp_p_layerManager
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    if (jm_isCollidable_1__hO(l_collidableBase2.contents, l_collidableInterfaceCompositeInterface.contents) != 0.0) {
-      if (jm_isCollisionInterface_2__hOO(l_collidableBase.contents, l_collidableInterfaceCompositeInterface.contents, l_collidableInterfaceCompositeInterface2.contents) != 0.0) {
-        ignore(jm_collideInterface_2__hOO(l_collidableBase.contents, l_collidableInterfaceCompositeInterface.contents, l_collidableInterfaceCompositeInterface2.contents))
+    if (jm_isCollidable_1__hO__xCollidableCompositeLayer(l_collidableBase2.contents, l_collidableInterfaceCompositeInterface.contents) != 0.0) {
+      if (jm_isCollisionInterface_2__hOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(l_collidableBase.contents, l_collidableInterfaceCompositeInterface.contents, l_collidableInterfaceCompositeInterface2.contents) != 0.0) {
+        ignore(jm_collideInterface_2__hOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(l_collidableBase.contents, l_collidableInterfaceCompositeInterface.contents, l_collidableInterfaceCompositeInterface2.contents))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
-        ignore(jm_collideInterface_2__hOO(l_collidableBase2.contents, l_collidableInterfaceCompositeInterface.contents, l_collidableInterfaceCompositeInterface.contents))
+        ignore(jm_collideInterface_2__hOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(l_collidableBase2.contents, l_collidableInterfaceCompositeInterface.contents, l_collidableInterfaceCompositeInterface.contents))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }

@@ -93,14 +93,14 @@ and c_VectorCenterGenerator__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_VectorCenterGenerator__m_calculate_1__pO = (jp_this, jp_p_hashMap) => {
+and c_VectorCenterGenerator__m_calculate_1__pO__xHashMap = (jp_this, jp_p_hashMap) => {
   let this = ref(jp_this)
   let p_hashMap = ref(jp_p_hashMap)
   let l_hashMap = ref(0.0)
   let l_graphicItemArray = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N69946 = ref(0.0)
+  let jfirst_N70048 = ref(0.0)
   let l_item = ref(0.0)
   let l_max = ref(0.0)
   let l_middle = ref(0.0)
@@ -116,11 +116,11 @@ and c_VectorCenterGenerator__m_calculate_1__pO = (jp_this, jp_p_hashMap) => {
     }
     l_size := jr_alen(l_graphicItemArray.contents)
     l_index := 0.0
-    jfirst_N69946 := 1.0
-    if !((jfirst_N69946.contents != 0.0)) {
+    jfirst_N70048 := 1.0
+    if !((jfirst_N70048.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N69946 := 0.0
+    jfirst_N70048 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_item := jm_get_1__hO(l_hashMap.contents, jr_aget(l_graphicItemArray.contents, l_index.contents))
@@ -133,10 +133,10 @@ and c_VectorCenterGenerator__m_calculate_1__pO = (jp_this, jp_p_hashMap) => {
               throw(JBreak)
             }
           }
-        if !((jfirst_N69946.contents != 0.0)) {
+        if !((jfirst_N70048.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N69946 := 0.0
+        jfirst_N70048 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -194,20 +194,20 @@ and c_VectorCenterGenerator__m_calculate_1__pO = (jp_this, jp_p_hashMap) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_VectorCenterGenerator__m_transform_1__pO = (jp_this, jp_p_hashMap) => {
+and c_VectorCenterGenerator__m_transform_1__pO__xHashMap = (jp_this, jp_p_hashMap) => {
   let this = ref(jp_this)
   let p_hashMap = ref(jp_p_hashMap)
   let l_hashMap = ref(0.0)
   let l_graphicItemArray = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N71412 = ref(0.0)
+  let jfirst_N71514 = ref(0.0)
   let l_item = ref(0.0)
   let l_list = ref(0.0)
   let l_newPoints = ref(0.0)
   try {
     l_hashMap := p_hashMap.contents
-    ignore(jm_calculate_1__hO(this.contents, l_hashMap.contents))
+    ignore(jm_calculate_1__hO__xHashMap(this.contents, l_hashMap.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -221,11 +221,11 @@ and c_VectorCenterGenerator__m_transform_1__pO = (jp_this, jp_p_hashMap) => {
     }
     l_size := jr_alen(l_graphicItemArray.contents)
     l_index := 0.0
-    jfirst_N71412 := 1.0
-    if !((jfirst_N71412.contents != 0.0)) {
+    jfirst_N71514 := 1.0
+    if !((jfirst_N71514.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N71412 := 0.0
+    jfirst_N71514 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_item := jm_get_1__hO(l_hashMap.contents, jr_aget(l_graphicItemArray.contents, l_index.contents))
@@ -240,18 +240,18 @@ and c_VectorCenterGenerator__m_transform_1__pO = (jp_this, jp_p_hashMap) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_addPoints_1__hO(l_newPoints.contents, l_list.contents))
+          ignore(jm_addPoints_1__hO__xBasicArrayList(l_newPoints.contents, l_list.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_setPointsInterface_1__hO(l_item.contents, l_newPoints.contents))
+          ignore(jm_setPointsInterface_1__hO__xPoints(l_item.contents, l_newPoints.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N71412.contents != 0.0)) {
+        if !((jfirst_N71514.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N71412 := 0.0
+        jfirst_N71514 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -264,13 +264,13 @@ and c_VectorCenterGenerator__m_transform_1__pO = (jp_this, jp_p_hashMap) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_VectorCenterGenerator__m_getInstance_1__pO = (jp_this, jp_p_pointVector) => {
+and c_VectorCenterGenerator__m_getInstance_1__pO__xBasicArrayList = (jp_this, jp_p_pointVector) => {
   let this = ref(jp_this)
   let p_pointVector = ref(jp_p_pointVector)
   let l_pointVector = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N71861 = ref(0.0)
+  let jfirst_N71963 = ref(0.0)
   let l_point = ref(0.0)
   let l_e = ref(0.0)
   try {
@@ -279,11 +279,11 @@ and c_VectorCenterGenerator__m_getInstance_1__pO = (jp_this, jp_p_pointVector) =
     try {
       while !((jexc.contents != 0.0)) {
           l_index := 0.0
-          jfirst_N71861 := 1.0
-          if !((jfirst_N71861.contents != 0.0)) {
+          jfirst_N71963 := 1.0
+          if !((jfirst_N71963.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N71861 := 0.0
+          jfirst_N71963 := 0.0
           try {
             while !(!((l_index.contents < l_size.contents))) {
                 l_point := jm_get_1__hI(l_pointVector.contents, l_index.contents)
@@ -314,10 +314,10 @@ and c_VectorCenterGenerator__m_getInstance_1__pO = (jp_this, jp_p_pointVector) =
                     throw(JBreak)
                   }
                 }
-              if !((jfirst_N71861.contents != 0.0)) {
+              if !((jfirst_N71963.contents != 0.0)) {
                 l_index := ji((l_index.contents +. 1.0))
               }
-              jfirst_N71861 := 0.0
+              jfirst_N71963 := 0.0
             }
           } catch {
           | JBreak => ()

@@ -68,33 +68,33 @@ and c_ABHashtable__m_elements_0 = (jp_this) => {
   let this = ref(jp_this)
     c_Hashtable__m_elements_0(this.contents)
 }
-and c_ABHashtable__m_contains_1__pO = (jp_this, jp_p_value) => {
+and c_ABHashtable__m_contains_1__pO__xAny = (jp_this, jp_p_value) => {
   let this = ref(jp_this)
   let p_value = ref(jp_p_value)
   let l_value = ref(0.0)
     l_value := p_value.contents
-    c_Hashtable__m_contains_1__hO(this.contents, l_value.contents)
+    c_Hashtable__m_contains_1__hO__xAny(this.contents, l_value.contents)
 }
-and c_ABHashtable__m_containsValue_1__pO = (jp_this, jp_p_value) => {
+and c_ABHashtable__m_containsValue_1__pO__xAny = (jp_this, jp_p_value) => {
   let this = ref(jp_this)
   let p_value = ref(jp_p_value)
   let l_value = ref(0.0)
     l_value := p_value.contents
-    c_Hashtable__m_containsValue_1__hO(this.contents, l_value.contents)
+    c_Hashtable__m_containsValue_1__hO__xAny(this.contents, l_value.contents)
 }
-and c_ABHashtable__m_containsKey_1__pO = (jp_this, jp_p_key) => {
+and c_ABHashtable__m_containsKey_1__pO__xAny = (jp_this, jp_p_key) => {
   let this = ref(jp_this)
   let p_key = ref(jp_p_key)
   let l_key = ref(0.0)
     l_key := p_key.contents
-    c_Hashtable__m_containsKey_1__hO(this.contents, l_key.contents)
+    c_Hashtable__m_containsKey_1__hO__xAny(this.contents, l_key.contents)
 }
-and c_ABHashtable__m_get_1__pO = (jp_this, jp_p_key) => {
+and c_ABHashtable__m_get_1__pO__xAny = (jp_this, jp_p_key) => {
   let this = ref(jp_this)
   let p_key = ref(jp_p_key)
   let l_key = ref(0.0)
     l_key := p_key.contents
-    c_Hashtable__m_get_1__hO(this.contents, l_key.contents)
+    c_Hashtable__m_get_1__hO__xAny(this.contents, l_key.contents)
 }
 and c_ABHashtable__m_clear_0 = (jp_this) => {
   let this = ref(jp_this)
@@ -116,12 +116,12 @@ and c_ABHashtable__m_toString_0 = (jp_this) => {
   let this = ref(jp_this)
     c_Hashtable__m_toString_0(this.contents)
 }
-and c_ABHashtable__m_equals_1__pO = (jp_this, jp_p_obj) => {
+and c_ABHashtable__m_equals_1__pO__xAny = (jp_this, jp_p_obj) => {
   let this = ref(jp_this)
   let p_obj = ref(jp_p_obj)
   let l_obj = ref(0.0)
     l_obj := p_obj.contents
-    c_Hashtable__m_equals_1__hO(this.contents, l_obj.contents)
+    c_Hashtable__m_equals_1__hO__xAny(this.contents, l_obj.contents)
 }
 and c_ABHashtable__m_hashCode_0 = (jp_this) => {
   let this = ref(jp_this)

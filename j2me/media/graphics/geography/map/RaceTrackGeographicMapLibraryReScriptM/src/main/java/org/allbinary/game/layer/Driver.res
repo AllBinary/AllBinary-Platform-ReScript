@@ -71,11 +71,11 @@ and c_Driver__init_3 = (jp_this, jp_p_turnSpeed, jp_p_trackPathSelectionSkill, j
       throw(JReturn(0.0))
     }
     ignore(c_Driver__initFields(this.contents))
-    ignore(jm_setTurnSpeed_1__hO(this.contents, l_turnSpeed.contents))
+    ignore(jm_setTurnSpeed_1__hO__xInteger(this.contents, l_turnSpeed.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setTrackPathSelectionSkill_1__hO(this.contents, l_trackPathSelectionSkill.contents))
+    ignore(jm_setTrackPathSelectionSkill_1__hO__xInteger(this.contents, l_trackPathSelectionSkill.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -106,7 +106,7 @@ and c_Driver__m_getTurnSpeed_0 = (jp_this) => {
   let this = ref(jp_this)
     c_Driver__uget_turnSpeed(this.contents)
 }
-and c_Driver__m_setTurnSpeed_1__pO = (jp_this, jp_p_turnSpeed) => {
+and c_Driver__m_setTurnSpeed_1__pO__xInteger = (jp_this, jp_p_turnSpeed) => {
   let this = ref(jp_this)
   let p_turnSpeed = ref(jp_p_turnSpeed)
   let l_turnSpeed = ref(0.0)
@@ -118,7 +118,7 @@ and c_Driver__m_getTrackPathSelectionSkill_0 = (jp_this) => {
   let this = ref(jp_this)
     c_Driver__uget_trackPathSelectionSkill(this.contents)
 }
-and c_Driver__m_setTrackPathSelectionSkill_1__pO = (jp_this, jp_p_trackPathSelectionSkill) => {
+and c_Driver__m_setTrackPathSelectionSkill_1__pO__xInteger = (jp_this, jp_p_trackPathSelectionSkill) => {
   let this = ref(jp_this)
   let p_trackPathSelectionSkill = ref(jp_p_trackPathSelectionSkill)
   let l_trackPathSelectionSkill = ref(0.0)
@@ -130,7 +130,7 @@ and c_Driver__m_getAggression_0 = (jp_this) => {
   let this = ref(jp_this)
     c_Driver__uget_aggression(this.contents)
 }
-and c_Driver__m_setAggression_1__pO = (jp_this, jp_p_aggression) => {
+and c_Driver__m_setAggression_1__pO__xAggression = (jp_this, jp_p_aggression) => {
   let this = ref(jp_this)
   let p_aggression = ref(jp_p_aggression)
   let l_aggression = ref(0.0)

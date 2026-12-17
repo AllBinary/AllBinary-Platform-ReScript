@@ -91,7 +91,7 @@ and c_BasicRandomAI__new_4 = (jp_p_ownerLayerInterface, jp_p_gameInput, jp_p_inp
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicRandomAI__m_processAI_1__pO = (jp_this, jp_p_allBinaryLayerManager) => {
+and c_BasicRandomAI__m_processAI_1__pO__xAllBinaryLayerManager = (jp_this, jp_p_allBinaryLayerManager) => {
   let this = ref(jp_this)
   let p_allBinaryLayerManager = ref(jp_p_allBinaryLayerManager)
   let l_allBinaryLayerManager = ref(0.0)
@@ -101,7 +101,7 @@ and c_BasicRandomAI__m_processAI_1__pO = (jp_this, jp_p_allBinaryLayerManager) =
   let l_size = ref(0.0)
   let l_likelyhoodIntegerKeyArray = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N78216 = ref(0.0)
+  let jfirst_N78309 = ref(0.0)
   let l_key = ref(0.0)
   try {
     l_allBinaryLayerManager := p_allBinaryLayerManager.contents
@@ -130,11 +130,11 @@ and c_BasicRandomAI__m_processAI_1__pO = (jp_this, jp_p_allBinaryLayerManager) =
         l_size := jr_alen(c_BasicRandomAI__uget_keyArray(this.contents))
         l_likelyhoodIntegerKeyArray := 0.0
         l_index := 0.0
-        jfirst_N78216 := 1.0
-        if !((jfirst_N78216.contents != 0.0)) {
+        jfirst_N78309 := 1.0
+        if !((jfirst_N78309.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N78216 := 0.0
+        jfirst_N78309 := 0.0
         try {
           while !(!((l_index.contents < l_size.contents))) {
               l_key := jr_aget(c_BasicRandomAI__uget_keyArray(this.contents), l_index.contents)
@@ -154,10 +154,10 @@ and c_BasicRandomAI__m_processAI_1__pO = (jp_this, jp_p_allBinaryLayerManager) =
                   throw(JBreak)
                 }
               }
-            if !((jfirst_N78216.contents != 0.0)) {
+            if !((jfirst_N78309.contents != 0.0)) {
               l_index := ji((l_index.contents +. 1.0))
             }
-            jfirst_N78216 := 0.0
+            jfirst_N78309 := 0.0
           }
         } catch {
         | JBreak => ()

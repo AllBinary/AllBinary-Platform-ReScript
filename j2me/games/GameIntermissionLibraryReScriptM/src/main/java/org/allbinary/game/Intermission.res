@@ -69,7 +69,7 @@ and c_Intermission__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_Intermission__m_setListener_1__pO = (jp_this, jp_p_enableListener) => {
+and c_Intermission__m_setListener_1__pO__xIntermissionEnableListenerInterface = (jp_this, jp_p_enableListener) => {
   let this = ref(jp_this)
   let p_enableListener = ref(jp_p_enableListener)
   let l_enableListener = ref(0.0)

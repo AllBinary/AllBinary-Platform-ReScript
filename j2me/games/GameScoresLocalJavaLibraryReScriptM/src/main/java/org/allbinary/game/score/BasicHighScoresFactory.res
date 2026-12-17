@@ -80,7 +80,7 @@ and c_BasicHighScoresFactory__new_2 = (jp_p_abeClientInformation, jp_p_softwareI
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicHighScoresFactory__m_fetchHighScores_2__pOO = (jp_this, jp_p_gameInfo, jp_p_highScoresResultsListener) => {
+and c_BasicHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener = (jp_this, jp_p_gameInfo, jp_p_highScoresResultsListener) => {
   let this = ref(jp_this)
   let p_gameInfo = ref(jp_p_gameInfo)
   let p_highScoresResultsListener = ref(jp_p_highScoresResultsListener)
@@ -93,7 +93,7 @@ and c_BasicHighScoresFactory__m_fetchHighScores_2__pOO = (jp_this, jp_p_gameInfo
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_fetchHighScoresPreload_3__hOOZ(this.contents, l_gameInfo.contents, l_highScoresResultsListener.contents, 1.0))
+    ignore(jm_fetchHighScoresPreload_3__hOOZ__xGameInfo_HighScoresResultsListener_boolean(this.contents, l_gameInfo.contents, l_highScoresResultsListener.contents, 1.0))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -102,7 +102,7 @@ and c_BasicHighScoresFactory__m_fetchHighScores_2__pOO = (jp_this, jp_p_gameInfo
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ = (jp_this, jp_p_gameInfo, jp_p_highScoresResultsListener, jp_p_preload) => {
+and c_BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ__xGameInfo_HighScoresResultsListener_boolean = (jp_this, jp_p_gameInfo, jp_p_highScoresResultsListener, jp_p_preload) => {
   let this = ref(jp_this)
   let p_gameInfo = ref(jp_p_gameInfo)
   let p_highScoresResultsListener = ref(jp_p_highScoresResultsListener)

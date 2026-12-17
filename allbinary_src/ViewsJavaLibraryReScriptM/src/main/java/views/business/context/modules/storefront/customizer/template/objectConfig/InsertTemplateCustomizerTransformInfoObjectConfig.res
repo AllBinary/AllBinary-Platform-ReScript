@@ -189,12 +189,12 @@ and c_InsertTemplateCustomizerTransformInfoObjectConfig__m_set_1__pS = (jp_this,
         throw(JReturn(0.0))
       }
       if (l_componentNode.contents != 0.0) {
-        ignore(jm_removeChild_1__hO(l_document.contents, l_componentNode.contents))
+        ignore(jm_removeChild_1__hO__xNode(l_document.contents, l_componentNode.contents))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
       }
-      ignore(jm_appendChild_1__hU(jm_item_1__hI(l_parentComponentsNodeList.contents, 0.0), jm_toXmlNode_1__hO(c_TransformInfoDomNodeView__new_1(l_aParentViewName.contents), l_document.contents)))
+      ignore(jm_appendChild_1__hU(jm_item_1__hI(l_parentComponentsNodeList.contents, 0.0), jm_toXmlNode_1__hO__xDocument(c_TransformInfoDomNodeView__new_1(l_aParentViewName.contents), l_document.contents)))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -213,7 +213,7 @@ and c_InsertTemplateCustomizerTransformInfoObjectConfig__m_set_1__pS = (jp_this,
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_appendChild_1__hO(l_objectConfigNode.contents, l_parentComponentsNode.contents))
+      ignore(jm_appendChild_1__hO__xNode(l_objectConfigNode.contents, l_parentComponentsNode.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -221,7 +221,7 @@ and c_InsertTemplateCustomizerTransformInfoObjectConfig__m_set_1__pS = (jp_this,
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_appendChild_1__hU(l_parentComponentsNode.contents, jm_toXmlNode_1__hO(l_transformInfoDomNodeView.contents, l_document.contents)))
+      ignore(jm_appendChild_1__hU(l_parentComponentsNode.contents, jm_toXmlNode_1__hO__xDocument(l_transformInfoDomNodeView.contents, l_document.contents)))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }

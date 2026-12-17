@@ -79,7 +79,7 @@ and c_HackRotationSpriteIndexedAnimation__m_getAnimationSize_0 = (jp_this) => {
   let this = ref(jp_this)
     jm_getSize_0(this.contents)
 }
-and c_HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII = (jp_this, jp_p_g, jp_p_frame, jp_p_x, jp_p_y) => {
+and c_HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII__xGraphics_int_int_int = (jp_this, jp_p_g, jp_p_frame, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_g = ref(jp_p_g)
   let p_frame = ref(jp_p_frame)
@@ -98,7 +98,7 @@ and c_HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII = (jp_this, jp_p
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_paintXY_3__hOII(this.contents, l_g.contents, l_x.contents, l_y.contents))
+    ignore(jm_paintXY_3__hOII__xGraphics_int_int(this.contents, l_g.contents, l_x.contents, l_y.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -107,7 +107,7 @@ and c_HackRotationSpriteIndexedAnimation__m_paintFrame_4__pOIII = (jp_this, jp_p
   | JReturn(jrv) => jrv
   }
 }
-and c_HackRotationSpriteIndexedAnimation__m_paintXY_3__pOII = (jp_this, jp_p_g, jp_p_x, jp_p_y) => {
+and c_HackRotationSpriteIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int = (jp_this, jp_p_g, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_g = ref(jp_p_g)
   let p_x = ref(jp_p_x)
@@ -123,7 +123,7 @@ and c_HackRotationSpriteIndexedAnimation__m_paintXY_3__pOII = (jp_this, jp_p_g, 
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_paint_1__hO(this.contents, l_g.contents))
+    ignore(jm_paint_1__hO__xGraphics(this.contents, l_g.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -132,13 +132,13 @@ and c_HackRotationSpriteIndexedAnimation__m_paintXY_3__pOII = (jp_this, jp_p_g, 
   | JReturn(jrv) => jrv
   }
 }
-and c_HackRotationSpriteIndexedAnimation__m_paint_1__pO = (jp_this, jp_p_g) => {
+and c_HackRotationSpriteIndexedAnimation__m_paint_1__pO__xGraphics = (jp_this, jp_p_g) => {
   let this = ref(jp_this)
   let p_g = ref(jp_p_g)
   let l_g = ref(0.0)
   try {
     l_g := p_g.contents
-    ignore(jm_paint_1__hO(c_HackRotationSpriteIndexedAnimation__uget_sprite(this.contents), l_g.contents))
+    ignore(jm_paint_1__hO__xGraphics(c_HackRotationSpriteIndexedAnimation__uget_sprite(this.contents), l_g.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -194,7 +194,7 @@ and c_HackRotationSpriteIndexedAnimation__m_getFrame_0 = (jp_this) => {
   let this = ref(jp_this)
     jm_getFrame_0(c_HackRotationSpriteIndexedAnimation__uget_sprite(this.contents))
 }
-and c_HackRotationSpriteIndexedAnimation__m_setSequence_1__pA = (jp_this, jp_p_sequence) => {
+and c_HackRotationSpriteIndexedAnimation__m_setSequence_1__pA__xintA = (jp_this, jp_p_sequence) => {
   let this = ref(jp_this)
   let p_sequence = ref(jp_p_sequence)
   let l_sequence = ref(0.0)

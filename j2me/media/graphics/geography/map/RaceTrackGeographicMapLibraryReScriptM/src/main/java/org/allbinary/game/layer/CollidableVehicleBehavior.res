@@ -69,7 +69,7 @@ and c_CollidableVehicleBehavior__new_1 = (jp_p_collidable) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CollidableVehicleBehavior__m_collide_2__pOO = (jp_this, jp_p_ownerLayer, jp_p_collidableInterfaceCompositeInterface) => {
+and c_CollidableVehicleBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer = (jp_this, jp_p_ownerLayer, jp_p_collidableInterfaceCompositeInterface) => {
   let this = ref(jp_this)
   let p_ownerLayer = ref(jp_p_ownerLayer)
   let p_collidableInterfaceCompositeInterface = ref(jp_p_collidableInterfaceCompositeInterface)
@@ -85,23 +85,23 @@ and c_CollidableVehicleBehavior__m_collide_2__pOO = (jp_this, jp_p_ownerLayer, j
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_collisionType := jm_getCollisionTypeWith_1__hO(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface.contents), l_ownerLayer.contents)
+    l_collisionType := jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface.contents), l_ownerLayer.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
     if (l_collisionType.contents == jgetf_PICKUP(l_collisionTypeFactory.contents)) {
       l_collidableDestroyableDamageableLayer := (l_ownerLayer.contents)
-      ignore(jm_doPickupLayer_1__hO(jm_getPickupBehavior_0(l_collidableDestroyableDamageableLayer.contents), l_collidableInterfaceCompositeInterface.contents))
+      ignore(jm_doPickupLayer_1__hO__xPickedUpLayerInterface(jm_getPickupBehavior_0(l_collidableDestroyableDamageableLayer.contents), l_collidableInterfaceCompositeInterface.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
     } else if (l_collisionType.contents == jgetf_COLLISION(l_collisionTypeFactory.contents)) {
-      ignore(c_CollidableDestroyableDamageableBehavior__m_collide_2__hOO(this.contents, l_ownerLayer.contents, l_collidableInterfaceCompositeInterface.contents))
+      ignore(c_CollidableDestroyableDamageableBehavior__m_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this.contents, l_ownerLayer.contents, l_collidableInterfaceCompositeInterface.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
     } else {
-      ignore(jm_collideVehicle_2__hOO(this.contents, l_ownerLayer.contents, l_collidableInterfaceCompositeInterface.contents))
+      ignore(jm_collideVehicle_2__hOO__xCollidableCompositeLayer_VehiclePropertiesCompositeInterface(this.contents, l_ownerLayer.contents, l_collidableInterfaceCompositeInterface.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -111,7 +111,7 @@ and c_CollidableVehicleBehavior__m_collide_2__pOO = (jp_this, jp_p_ownerLayer, j
   | JReturn(jrv) => jrv
   }
 }
-and c_CollidableVehicleBehavior__m_collideInterface_2__pOO = (jp_this, jp_p_ownerLayer, jp_p_collidableInterfaceCompositeInterface) => {
+and c_CollidableVehicleBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface = (jp_this, jp_p_ownerLayer, jp_p_collidableInterfaceCompositeInterface) => {
   let this = ref(jp_this)
   let p_ownerLayer = ref(jp_p_ownerLayer)
   let p_collidableInterfaceCompositeInterface = ref(jp_p_collidableInterfaceCompositeInterface)
@@ -129,7 +129,7 @@ and c_CollidableVehicleBehavior__m_collideInterface_2__pOO = (jp_this, jp_p_owne
   | JReturn(jrv) => jrv
   }
 }
-and c_CollidableVehicleBehavior__m_collideVehicle_2__pOO = (jp_this, jp_p_ownerLayer, jp_p_vehiclePropertiesCompositeInterface) => {
+and c_CollidableVehicleBehavior__m_collideVehicle_2__pOO__xCollidableCompositeLayer_VehiclePropertiesCompositeInterface = (jp_this, jp_p_ownerLayer, jp_p_vehiclePropertiesCompositeInterface) => {
   let this = ref(jp_this)
   let p_ownerLayer = ref(jp_p_ownerLayer)
   let p_vehiclePropertiesCompositeInterface = ref(jp_p_vehiclePropertiesCompositeInterface)
@@ -186,11 +186,11 @@ and c_CollidableVehicleBehavior__m_collideVehicle_2__pOO = (jp_this, jp_p_ownerL
     } else {
       ()
     }
-    ignore(jm_collideFriction_1__hO(this.contents, l_ownerVehicleLayerInterface.contents))
+    ignore(jm_collideFriction_1__hO__xVehiclePropertiesCompositeInterface(this.contents, l_ownerVehicleLayerInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_collideFriction_1__hO(this.contents, l_vehiclePropertiesCompositeInterface.contents))
+    ignore(jm_collideFriction_1__hO__xVehiclePropertiesCompositeInterface(this.contents, l_vehiclePropertiesCompositeInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -200,7 +200,7 @@ and c_CollidableVehicleBehavior__m_collideVehicle_2__pOO = (jp_this, jp_p_ownerL
   | JReturn(jrv) => jrv
   }
 }
-and c_CollidableVehicleBehavior__m_collideFriction_1__pO = (jp_this, jp_p_vehiclePropertiesCompositeInterface) => {
+and c_CollidableVehicleBehavior__m_collideFriction_1__pO__xVehiclePropertiesCompositeInterface = (jp_this, jp_p_vehiclePropertiesCompositeInterface) => {
   let this = ref(jp_this)
   let p_vehiclePropertiesCompositeInterface = ref(jp_p_vehiclePropertiesCompositeInterface)
   let l_vehiclePropertiesCompositeInterface = ref(0.0)

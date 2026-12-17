@@ -97,13 +97,13 @@ and c_HtmlRow__new_2 = (jp_p_before, jp_p_after) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_HtmlRow__m_addCell_1__pO = (jp_this, jp_p_htmlCell) => {
+and c_HtmlRow__m_addCell_1__pO__xHtmlCell = (jp_this, jp_p_htmlCell) => {
   let this = ref(jp_this)
   let p_htmlCell = ref(jp_p_htmlCell)
   let l_htmlCell = ref(0.0)
   try {
     l_htmlCell := p_htmlCell.contents
-    ignore(jm_add_1__hO(c_HtmlRow__uget_htmlCellsVector(this.contents), l_htmlCell.contents))
+    ignore(jm_add_1__hO__xHtmlCell(c_HtmlRow__uget_htmlCellsVector(this.contents), l_htmlCell.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

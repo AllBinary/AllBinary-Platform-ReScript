@@ -45,11 +45,11 @@ and c_CategoryHierarchy__init_2 = (jp_this, jp_p_rootCategoryInterface, jp_p_par
     }
     ignore(c_CategoryHierarchy__initFields(this.contents))
     ignore(c_CategoryHierarchy__uset_level(this.contents, 0.0))
-    ignore(jm_setRoot_1__hO(this.contents, l_rootCategoryInterface.contents))
+    ignore(jm_setRoot_1__hO__xCategoryInterface(this.contents, l_rootCategoryInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setParent_1__hO(this.contents, l_parentCategoryInterface.contents))
+    ignore(jm_setParent_1__hO__xCategoryInterface(this.contents, l_parentCategoryInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -92,11 +92,11 @@ and c_CategoryHierarchy__init_3 = (jp_this, jp_p_rootCategoryInterface, jp_p_par
     }
     ignore(c_CategoryHierarchy__initFields(this.contents))
     ignore(c_CategoryHierarchy__uset_level(this.contents, l_level.contents))
-    ignore(jm_setRoot_1__hO(this.contents, l_rootCategoryInterface.contents))
+    ignore(jm_setRoot_1__hO__xCategoryInterface(this.contents, l_rootCategoryInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setParent_1__hO(this.contents, l_parentCategoryInterface.contents))
+    ignore(jm_setParent_1__hO__xCategoryInterface(this.contents, l_parentCategoryInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -140,7 +140,7 @@ and c_CategoryHierarchy__init_b_3 = (jp_this, jp_p_rootCategoryInterface, jp_p_p
       throw(JReturn(0.0))
     }
     ignore(c_CategoryHierarchy__initFields(this.contents))
-    l_levelString := jm_getNonNull_1__hO(c_StringUtil__s_getInstance_0(), jm_get_1__hS(l_categoryPropertiesHashMap.contents, jgetf_LEVEL(c_CategoryData__s_getInstance_0())))
+    l_levelString := jm_getNonNull_1__hO__xString(c_StringUtil__s_getInstance_0(), jm_get_1__hS(l_categoryPropertiesHashMap.contents, jgetf_LEVEL(c_CategoryData__s_getInstance_0())))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -148,11 +148,11 @@ and c_CategoryHierarchy__init_b_3 = (jp_this, jp_p_rootCategoryInterface, jp_p_p
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setRoot_1__hO(this.contents, l_rootCategoryInterface.contents))
+    ignore(jm_setRoot_1__hO__xCategoryInterface(this.contents, l_rootCategoryInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setParent_1__hO(this.contents, l_parentCategoryInterface.contents))
+    ignore(jm_setParent_1__hO__xCategoryInterface(this.contents, l_parentCategoryInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -194,7 +194,7 @@ and c_CategoryHierarchy__m_setLevel_1__pI = (jp_this, jp_p_level) => {
     ignore(c_CategoryHierarchy__uset_level(this.contents, l_level.contents))
     0.0
 }
-and c_CategoryHierarchy__m_setParent_1__pO = (jp_this, jp_p_categoryInterface) => {
+and c_CategoryHierarchy__m_setParent_1__pO__xCategoryInterface = (jp_this, jp_p_categoryInterface) => {
   let this = ref(jp_this)
   let p_categoryInterface = ref(jp_p_categoryInterface)
   let l_categoryInterface = ref(0.0)
@@ -202,7 +202,7 @@ and c_CategoryHierarchy__m_setParent_1__pO = (jp_this, jp_p_categoryInterface) =
     ignore(c_CategoryHierarchy__uset_parentCategoryInterface(this.contents, l_categoryInterface.contents))
     0.0
 }
-and c_CategoryHierarchy__m_setRoot_1__pO = (jp_this, jp_p_categoryInterface) => {
+and c_CategoryHierarchy__m_setRoot_1__pO__xCategoryInterface = (jp_this, jp_p_categoryInterface) => {
   let this = ref(jp_this)
   let p_categoryInterface = ref(jp_p_categoryInterface)
   let l_categoryInterface = ref(0.0)

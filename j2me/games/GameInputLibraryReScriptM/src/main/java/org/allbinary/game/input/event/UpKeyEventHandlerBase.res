@@ -89,14 +89,14 @@ and c_UpKeyEventHandlerBase__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_UpKeyEventHandlerBase__m_addListener_1__pO = (jp_this, jp_p_playerGameInput) => {
+and c_UpKeyEventHandlerBase__m_addListener_1__pO__xPlayerGameInput = (jp_this, jp_p_playerGameInput) => {
   let this = ref(jp_this)
   let p_playerGameInput = ref(jp_p_playerGameInput)
   let l_playerGameInput = ref(0.0)
   try {
     l_playerGameInput := p_playerGameInput.contents
-    if (jnot(jm_contains_1__hO(c_UpKeyEventHandlerBase__uget_list(this.contents), l_playerGameInput.contents)) != 0.0) {
-      ignore(jm_add_1__hO(c_UpKeyEventHandlerBase__uget_list(this.contents), l_playerGameInput.contents))
+    if (jnot(jm_contains_1__hO__xPlayerGameInput(c_UpKeyEventHandlerBase__uget_list(this.contents), l_playerGameInput.contents)) != 0.0) {
+      ignore(jm_add_1__hO__xPlayerGameInput(c_UpKeyEventHandlerBase__uget_list(this.contents), l_playerGameInput.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -122,17 +122,17 @@ and c_UpKeyEventHandlerBase__m_removeAllListeners_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO = (jp_this, jp_p_eventListenerInterface) => {
+and c_UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface = (jp_this, jp_p_eventListenerInterface) => {
   let this = ref(jp_this)
   let p_eventListenerInterface = ref(jp_p_eventListenerInterface)
   let l_eventListenerInterface = ref(0.0)
   try {
     l_eventListenerInterface := p_eventListenerInterface.contents
-    ignore(jm_remove_1__hO(c_UpKeyEventHandlerBase__uget_list(this.contents), l_eventListenerInterface.contents))
+    ignore(jm_remove_1__hO__xEventListenerInterface(c_UpKeyEventHandlerBase__uget_list(this.contents), l_eventListenerInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_BasicEventHandler__m_removeListenerSingleThreaded_1__hO(this.contents, l_eventListenerInterface.contents))
+    ignore(c_BasicEventHandler__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface(this.contents, l_eventListenerInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -141,17 +141,17 @@ and c_UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO = (jp_this, jp
   | JReturn(jrv) => jrv
   }
 }
-and c_UpKeyEventHandlerBase__m_removeListener_1__pO = (jp_this, jp_p_eventListenerInterface) => {
+and c_UpKeyEventHandlerBase__m_removeListener_1__pO__xEventListenerInterface = (jp_this, jp_p_eventListenerInterface) => {
   let this = ref(jp_this)
   let p_eventListenerInterface = ref(jp_p_eventListenerInterface)
   let l_eventListenerInterface = ref(0.0)
   try {
     l_eventListenerInterface := p_eventListenerInterface.contents
-    ignore(jm_remove_1__hO(c_UpKeyEventHandlerBase__uget_list(this.contents), l_eventListenerInterface.contents))
+    ignore(jm_remove_1__hO__xEventListenerInterface(c_UpKeyEventHandlerBase__uget_list(this.contents), l_eventListenerInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_BasicEventHandler__m_removeListener_1__hO(this.contents, l_eventListenerInterface.contents))
+    ignore(c_BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this.contents, l_eventListenerInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -160,7 +160,7 @@ and c_UpKeyEventHandlerBase__m_removeListener_1__pO = (jp_this, jp_p_eventListen
   | JReturn(jrv) => jrv
   }
 }
-and c_UpKeyEventHandlerBase__m_fireEventForInteger_1__pO = (jp_this, jp_p_eventObject) => {
+and c_UpKeyEventHandlerBase__m_fireEventForInteger_1__pO__xInteger = (jp_this, jp_p_eventObject) => {
   let this = ref(jp_this)
   let p_eventObject = ref(jp_p_eventObject)
   let l_eventObject = ref(0.0)
@@ -179,7 +179,7 @@ and c_UpKeyEventHandlerBase__m_fireEventForInteger_1__pO = (jp_this, jp_p_eventO
           l_playerGameInput := jr_aget(jgetf_objectArray(c_UpKeyEventHandlerBase__uget_list(this.contents)), l_index.contents)
           try {
             while !((jexc.contents != 0.0)) {
-                ignore(jm_onUpKeyEvent_1__hO(l_playerGameInput.contents, l_eventObject.contents))
+                ignore(jm_onUpKeyEvent_1__hO__xInteger(l_playerGameInput.contents, l_eventObject.contents))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
@@ -215,7 +215,7 @@ and c_UpKeyEventHandlerBase__m_fireEventForInteger_1__pO = (jp_this, jp_p_eventO
           l_eventListenerInterface := jm_get_1__hI(c_UpKeyEventHandlerBase__uget_eventListenerInterfaceList(this.contents), l_index.contents)
           try {
             while !((jexc.contents != 0.0)) {
-                ignore(jm_processForInteger_2__hOO(this.contents, l_eventObject.contents, l_eventListenerInterface.contents))
+                ignore(jm_processForInteger_2__hOO__xInteger_EventListenerInterface(this.contents, l_eventObject.contents, l_eventListenerInterface.contents))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
@@ -249,7 +249,7 @@ and c_UpKeyEventHandlerBase__m_fireEventForInteger_1__pO = (jp_this, jp_p_eventO
   | JReturn(jrv) => jrv
   }
 }
-and c_UpKeyEventHandlerBase__m_processForInteger_2__pOO = (jp_this, jp_p_eventObject, jp_p_eventListenerInterface) => {
+and c_UpKeyEventHandlerBase__m_processForInteger_2__pOO__xInteger_EventListenerInterface = (jp_this, jp_p_eventObject, jp_p_eventListenerInterface) => {
   let this = ref(jp_this)
   let p_eventObject = ref(jp_p_eventObject)
   let p_eventListenerInterface = ref(jp_p_eventListenerInterface)
@@ -260,7 +260,7 @@ and c_UpKeyEventHandlerBase__m_processForInteger_2__pOO = (jp_this, jp_p_eventOb
     l_eventObject := p_eventObject.contents
     l_eventListenerInterface := p_eventListenerInterface.contents
     l_upKeyEventListenerInterface := l_eventListenerInterface.contents
-    ignore(jm_onUpKeyEvent_1__hO(l_upKeyEventListenerInterface.contents, l_eventObject.contents))
+    ignore(jm_onUpKeyEvent_1__hO__xInteger(l_upKeyEventListenerInterface.contents, l_eventObject.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

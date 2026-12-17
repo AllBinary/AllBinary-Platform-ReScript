@@ -80,14 +80,14 @@ and c_ABCustomItem__new_3 = (jp_p_label, jp_p_backgroundBasicColor, jp_p_foregro
   | JReturn(jrv) => jrv
   }
 }
-and c_ABCustomItem__m_setOwner_1__pO = (jp_this, jp_p_owner) => {
+and c_ABCustomItem__m_setOwner_1__pO__xScreen = (jp_this, jp_p_owner) => {
   let this = ref(jp_this)
   let p_owner = ref(jp_p_owner)
   let l_owner = ref(0.0)
     l_owner := p_owner.contents
     0.0
 }
-and c_ABCustomItem__m_paintXY_3__pOII = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
+and c_ABCustomItem__m_paintXY_3__pOII__xGraphics_int_int = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_x = ref(jp_p_x)
@@ -100,7 +100,7 @@ and c_ABCustomItem__m_paintXY_3__pOII = (jp_this, jp_p_graphics, jp_p_x, jp_p_y)
     l_y := p_y.contents
     0.0
 }
-and c_ABCustomItem__m_paintUnselected_3__pOII = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
+and c_ABCustomItem__m_paintUnselected_3__pOII__xGraphics_int_int = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_x = ref(jp_p_x)
@@ -158,7 +158,7 @@ and c_ABCustomItem__m_getMinimumHeight_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_ABCustomItem__m_preMeasurement_1__pO = (jp_this, jp_p_graphics) => {
+and c_ABCustomItem__m_preMeasurement_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)

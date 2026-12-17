@@ -202,7 +202,7 @@ and c_CustomTextBox__m_keyPressedByDevice_2__pII = (jp_this, jp_p_keyCode, jp_p_
   try {
     l_keyCode := p_keyCode.contents
     l_deviceId := p_deviceId.contents
-    ignore(jm_putF_3__hSOU(c_CustomTextBox__uget_logUtil(this.contents), jm_toString_0(jm_appendint_1__hI(jm_append_1__hU(c_StringMaker__new_0(), jgetf_SPACE(c_CommonSeps__s_getInstance_0())), l_keyCode.contents)), this.contents, jgetf_KEY_PRESSED(c_CustomTextBox__uget_gameInputStrings(this.contents))))
+    ignore(jm_putF_3__hSOU(c_CustomTextBox__uget_logUtil(this.contents), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(c_StringMaker__new_0(), jgetf_SPACE(c_CommonSeps__s_getInstance_0())), l_keyCode.contents)), this.contents, jgetf_KEY_PRESSED(c_CustomTextBox__uget_gameInputStrings(this.contents))))
     try {
       while !((jexc.contents != 0.0)) {
           l_platformKeyFactory := c_PlatformKeyFactory__s_getInstance_0()
@@ -213,7 +213,7 @@ and c_CustomTextBox__m_keyPressedByDevice_2__pII = (jp_this, jp_p_keyCode, jp_p_
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          if (jm_isSubmission_1__hO(l_platformKeyFactory.contents, l_input.contents) != 0.0) {
+          if (jm_isSubmission_1__hO__xInput(l_platformKeyFactory.contents, l_input.contents) != 0.0) {
             ignore(jm_submit_0(this.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
@@ -225,7 +225,7 @@ and c_CustomTextBox__m_keyPressedByDevice_2__pII = (jp_this, jp_p_keyCode, jp_p_
             }
           }
           throw(JBreak)
-        ignore(jm_putF_3__hSOU(c_CustomTextBox__uget_logUtil(this.contents), jm_toString_0(jm_appendint_1__hI(jm_append_1__hU(c_StringMaker__new_0(), jgetf_SPACE(c_CommonSeps__s_getInstance_0())), l_keyCode.contents)), this.contents, jgetf_KEY_PRESSED(c_CustomTextBox__uget_gameInputStrings(this.contents))))
+        ignore(jm_putF_3__hSOU(c_CustomTextBox__uget_logUtil(this.contents), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(c_StringMaker__new_0(), jgetf_SPACE(c_CommonSeps__s_getInstance_0())), l_keyCode.contents)), this.contents, jgetf_KEY_PRESSED(c_CustomTextBox__uget_gameInputStrings(this.contents))))
       }
     } catch {
     | JBreak => ()
@@ -256,7 +256,7 @@ and c_CustomTextBox__m_keyReleasedByDevice_2__pII = (jp_this, jp_p_keyCode, jp_p
     l_deviceId := p_deviceId.contents
     0.0
 }
-and c_CustomTextBox__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_CustomTextBox__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -280,11 +280,11 @@ and c_CustomTextBox__m_paint_1__pO = (jp_this, jp_p_graphics) => {
         throw(JReturn(0.0))
       }
     }
-    ignore(jm_paintXY_3__hOII(this.contents, l_graphics.contents, 8.0, ji((jm_getHeight_0(jm_getFont_0(l_graphics.contents)) +. 2.0))))
+    ignore(jm_paintXY_3__hOII__xGraphics_int_int(this.contents, l_graphics.contents, 8.0, ji((jm_getHeight_0(jm_getFont_0(l_graphics.contents)) +. 2.0))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_GameCommandCanvas__m_paint_1__hO(this.contents, l_graphics.contents))
+    ignore(c_GameCommandCanvas__m_paint_1__hO__xGraphics(this.contents, l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -293,7 +293,7 @@ and c_CustomTextBox__m_paint_1__pO = (jp_this, jp_p_graphics) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CustomTextBox__m_paintXY_3__pOII = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
+and c_CustomTextBox__m_paintXY_3__pOII__xGraphics_int_int = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_x = ref(jp_p_x)
@@ -305,7 +305,7 @@ and c_CustomTextBox__m_paintXY_3__pOII = (jp_this, jp_p_graphics, jp_p_x, jp_p_y
     l_graphics := p_graphics.contents
     l_x := p_x.contents
     l_y := p_y.contents
-    ignore(jm_paintXY_3__hOII(c_CustomTextBox__uget_textFieldItem(this.contents), l_graphics.contents, l_x.contents, l_y.contents))
+    ignore(jm_paintXY_3__hOII__xGraphics_int_int(c_CustomTextBox__uget_textFieldItem(this.contents), l_graphics.contents, l_x.contents, l_y.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

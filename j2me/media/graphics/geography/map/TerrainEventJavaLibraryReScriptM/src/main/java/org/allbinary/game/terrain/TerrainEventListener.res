@@ -50,7 +50,7 @@ and c_TerrainEventListener__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_TerrainEventListener__m_onEvent_1__pO = (jp_this, jp_p_eventObject) => {
+and c_TerrainEventListener__m_onEvent_1__pO__xAllBinaryEventObject = (jp_this, jp_p_eventObject) => {
   let this = ref(jp_this)
   let p_eventObject = ref(jp_p_eventObject)
   let l_eventObject = ref(0.0)
@@ -65,7 +65,7 @@ and c_TerrainEventListener__m_onEvent_1__pO = (jp_this, jp_p_eventObject) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_TerrainEventListener__m_onTerrainEvent_1__pO = (jp_this, jp_p_terrainEvent) => {
+and c_TerrainEventListener__m_onTerrainEvent_1__pO__xTerrainEvent = (jp_this, jp_p_terrainEvent) => {
   let this = ref(jp_this)
   let p_terrainEvent = ref(jp_p_terrainEvent)
   let l_terrainEvent = ref(0.0)
@@ -75,7 +75,7 @@ and c_TerrainEventListener__m_onTerrainEvent_1__pO = (jp_this, jp_p_terrainEvent
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_add_1__hO(c_TerrainEventListener__uget_list(this.contents), l_terrainEvent.contents))
+    ignore(jm_add_1__hO__xTerrainEvent(c_TerrainEventListener__uget_list(this.contents), l_terrainEvent.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

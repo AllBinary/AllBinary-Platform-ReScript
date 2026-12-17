@@ -126,7 +126,7 @@ and c_PathParser__s_tokenize_1__pS = (jp_p_d) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_toArrayType_1__hA(l_tokens.contents, l_res.contents))
+    ignore(jm_toArrayType_1__hA__xStringA(l_tokens.contents, l_res.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -305,7 +305,7 @@ and c_PathParser__s_parsePath_4__pSAAI = (jp_p_d, jp_p_outX, jp_p_outY, jp_p_max
               l_x3 := ji((l_x3.contents +. l_curX.contents))
               l_y3 := ji((l_y3.contents +. l_curY.contents))
             }
-            ignore(jm_flattenCubicBezier_12__hIIIIIIIIAAAI(c_PGUtil__s_getInstance_0(), l_curX.contents, l_curY.contents, l_x1.contents, l_y1.contents, l_x2.contents, l_y2.contents, l_x3.contents, l_y3.contents, l_outX.contents, l_outY.contents, l_count.contents, l_maxPoints.contents))
+            ignore(jm_flattenCubicBezier_12__hIIIIIIIIAAAI__xint_int_int_int_int_int_int_int_intA_intA_intA_int(c_PGUtil__s_getInstance_0(), l_curX.contents, l_curY.contents, l_x1.contents, l_y1.contents, l_x2.contents, l_y2.contents, l_x3.contents, l_y3.contents, l_outX.contents, l_outY.contents, l_count.contents, l_maxPoints.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }

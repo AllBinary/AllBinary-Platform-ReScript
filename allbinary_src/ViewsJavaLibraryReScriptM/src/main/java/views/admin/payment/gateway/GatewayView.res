@@ -69,13 +69,13 @@ and c_GatewayView__new_1 = (jp_p_transformInfoInterface) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GatewayView__m_getFormData_1__pO = (jp_this, jp_p_request) => {
+and c_GatewayView__m_getFormData_1__pO__xHttpServletRequest = (jp_this, jp_p_request) => {
   let this = ref(jp_this)
   let p_request = ref(jp_p_request)
   let l_request = ref(0.0)
   try {
     l_request := p_request.contents
-    ignore(c_PaymentGatewayViewAbstract__m_getFormData_1__hO(this.contents, l_request.contents))
+    ignore(c_PaymentGatewayViewAbstract__m_getFormData_1__hO__xHttpServletRequest(this.contents, l_request.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

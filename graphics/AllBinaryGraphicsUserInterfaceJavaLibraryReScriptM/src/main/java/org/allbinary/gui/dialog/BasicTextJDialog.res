@@ -92,7 +92,7 @@ and c_BasicTextJDialog__m_setText_1__pS = (jp_this, jp_p_text) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicTextJDialog__m_addCloseListener_1__pO = (jp_this, jp_p_closeListenerInterface) => {
+and c_BasicTextJDialog__m_addCloseListener_1__pO__xCloseJDialogListenerInterface = (jp_this, jp_p_closeListenerInterface) => {
   let this = ref(jp_this)
   let p_closeListenerInterface = ref(jp_p_closeListenerInterface)
   let l_closeListenerInterface = ref(0.0)
@@ -159,7 +159,7 @@ and c_BasicTextJDialog__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addActionListener_1__hO(c_BasicTextJDialog__uget_jButton1(this.contents), c_BasicTextJDialog_1__new_1(this.contents)))
+    ignore(jm_addActionListener_1__hO__xActionListener(c_BasicTextJDialog__uget_jButton1(this.contents), c_BasicTextJDialog_1__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -171,15 +171,15 @@ and c_BasicTextJDialog__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setLayout_1__hO(c_BasicTextJDialog__u_getContentPane_0(this.contents), l_layout.contents))
+    ignore(jm_setLayout_1__hO__xGroupLayout(c_BasicTextJDialog__u_getContentPane_0(this.contents), l_layout.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setHorizontalGroup_1__hU(l_layout.contents, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), jm_addContainerGap_0(jm_addGroup_1__hU(jm_createSequentialGroup_0(l_layout.contents), jm_addGroup_1__hU(jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), jm_addComponent_1__hO(jm_addGap_3__hIII(jm_createSequentialGroup_0(l_layout.contents), 80.0, 80.0, 80.0), c_BasicTextJDialog__uget_jButton1(this.contents))), jm_addComponent_4__hOUII(jm_addContainerGap_0(jm_createSequentialGroup_0(l_layout.contents)), c_BasicTextJDialog__uget_textJLabel(this.contents), c_GroupLayout__sget_DEFAULT_SIZE(), 184.0, c_Short__sget_MAX_VALUE())))))))
+    ignore(jm_setHorizontalGroup_1__hU(l_layout.contents, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), jm_addContainerGap_0(jm_addGroup_1__hU(jm_createSequentialGroup_0(l_layout.contents), jm_addGroup_1__hU(jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), jm_addComponent_1__hO__xJButton(jm_addGap_3__hIII(jm_createSequentialGroup_0(l_layout.contents), 80.0, 80.0, 80.0), c_BasicTextJDialog__uget_jButton1(this.contents))), jm_addComponent_4__hOUII(jm_addContainerGap_0(jm_createSequentialGroup_0(l_layout.contents)), c_BasicTextJDialog__uget_textJLabel(this.contents), c_GroupLayout__sget_DEFAULT_SIZE(), 184.0, c_Short__sget_MAX_VALUE())))))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setVerticalGroup_1__hU(l_layout.contents, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), jm_addComponent_1__hO(jm_addGap_3__hIII(jm_addComponent_4__hOUIU(jm_addGap_3__hIII(jm_createSequentialGroup_0(l_layout.contents), 20.0, 20.0, 20.0), c_BasicTextJDialog__uget_textJLabel(this.contents), c_GroupLayout__sget_PREFERRED_SIZE(), 20.0, c_GroupLayout__sget_PREFERRED_SIZE()), 30.0, 30.0, 30.0), c_BasicTextJDialog__uget_jButton1(this.contents)))))
+    ignore(jm_setVerticalGroup_1__hU(l_layout.contents, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), jm_addComponent_1__hO__xJButton(jm_addGap_3__hIII(jm_addComponent_4__hOUIU(jm_addGap_3__hIII(jm_createSequentialGroup_0(l_layout.contents), 20.0, 20.0, 20.0), c_BasicTextJDialog__uget_textJLabel(this.contents), c_GroupLayout__sget_PREFERRED_SIZE(), 20.0, c_GroupLayout__sget_PREFERRED_SIZE()), 30.0, 30.0, 30.0), c_BasicTextJDialog__uget_jButton1(this.contents)))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -192,7 +192,7 @@ and c_BasicTextJDialog__m_initComponents_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicTextJDialog__m_jButton1ActionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_BasicTextJDialog__m_jButton1ActionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -219,7 +219,7 @@ and c_BasicTextJDialog__s_main_1__pA = (jp_p_args) => {
   try {
     ignore(c_BasicTextJDialog__clinit())
     l_args := p_args.contents
-    ignore(c_EventQueue__s_invokeLater_1__hO(c_BasicTextJDialog_2__new_1(0.0)))
+    ignore(c_EventQueue__s_invokeLater_1__hO__xARunnable(c_BasicTextJDialog_2__new_1(0.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -257,13 +257,13 @@ and c_BasicTextJDialog_1__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicTextJDialog_1__m_actionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_BasicTextJDialog_1__m_actionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_BasicTextJDialog_1__u_jButton1ActionPerformed_1__hU(this.contents, l_evt.contents))
+    ignore(c_BasicTextJDialog_1__u_jButton1ActionPerformed_1__hU__xActionEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

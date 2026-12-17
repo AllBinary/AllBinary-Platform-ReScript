@@ -35,7 +35,7 @@ and c_AbFileOutputStream__s_createFromAbFile_1__pO = (jp_p_file) => {
   let l_file = ref(0.0)
     ignore(c_AbFileOutputStream__clinit())
     l_file := p_file.contents
-    c_AbFileOutputStream__new_1(c_FileOutputStream__new_1(c_AbFileNativeUtil__s_get_1__hO(l_file.contents)))
+    c_AbFileOutputStream__new_1(c_FileOutputStream__new_1(c_AbFileNativeUtil__s_get_1__hO__xAbFile(l_file.contents)))
 }
 and c_AbFileOutputStream__s_createFromAbFileAppend_2__pOZ = (jp_p_file, jp_p_append) => {
   let p_file = ref(jp_p_file)
@@ -112,13 +112,13 @@ and c_AbFileOutputStream__m_getChannel_0 = (jp_this) => {
   let this = ref(jp_this)
     jm_getChannel_0(c_AbFileOutputStream__uget_fileOutputStream(this.contents))
 }
-and c_AbFileOutputStream__m_write_1__pA = (jp_this, jp_p_buffer) => {
+and c_AbFileOutputStream__m_write_1__pA__xbyteA = (jp_this, jp_p_buffer) => {
   let this = ref(jp_this)
   let p_buffer = ref(jp_p_buffer)
   let l_buffer = ref(0.0)
   try {
     l_buffer := p_buffer.contents
-    ignore(jm_write_1__hA(c_AbFileOutputStream__uget_fileOutputStream(this.contents), l_buffer.contents))
+    ignore(jm_write_1__hA__xbyteA(c_AbFileOutputStream__uget_fileOutputStream(this.contents), l_buffer.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -127,7 +127,7 @@ and c_AbFileOutputStream__m_write_1__pA = (jp_this, jp_p_buffer) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AbFileOutputStream__m_write_3__pAII = (jp_this, jp_p_buffer, jp_p_offset, jp_p_count) => {
+and c_AbFileOutputStream__m_write_3__pAII__xbyteA_int_int = (jp_this, jp_p_buffer, jp_p_offset, jp_p_count) => {
   let this = ref(jp_this)
   let p_buffer = ref(jp_p_buffer)
   let p_offset = ref(jp_p_offset)
@@ -139,7 +139,7 @@ and c_AbFileOutputStream__m_write_3__pAII = (jp_this, jp_p_buffer, jp_p_offset, 
     l_buffer := p_buffer.contents
     l_offset := p_offset.contents
     l_count := p_count.contents
-    ignore(jm_write_3__hAII(c_AbFileOutputStream__uget_fileOutputStream(this.contents), l_buffer.contents, l_offset.contents, l_count.contents))
+    ignore(jm_write_3__hAII__xbyteA_int_int(c_AbFileOutputStream__uget_fileOutputStream(this.contents), l_buffer.contents, l_offset.contents, l_count.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

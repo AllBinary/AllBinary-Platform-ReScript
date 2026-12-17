@@ -56,14 +56,14 @@ and c_ItemFactoryUnused__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ItemFactoryUnused__s_getInstance_1__pO = (jp_p_hashMap) => {
+and c_ItemFactoryUnused__s_getInstance_1__pO__xHashMap = (jp_p_hashMap) => {
   let p_hashMap = ref(jp_p_hashMap)
   let l_hashMap = ref(0.0)
     ignore(c_ItemFactoryUnused__clinit())
     l_hashMap := p_hashMap.contents
     c_Item__new_1(l_hashMap.contents)
 }
-and c_ItemFactoryUnused__s_getInstance_1__pO = (jp_p_request) => {
+and c_ItemFactoryUnused__s_getInstance_1__pO__xHttpServletRequest = (jp_p_request) => {
   let p_request = ref(jp_p_request)
   let l_request = ref(0.0)
     ignore(c_ItemFactoryUnused__clinit())

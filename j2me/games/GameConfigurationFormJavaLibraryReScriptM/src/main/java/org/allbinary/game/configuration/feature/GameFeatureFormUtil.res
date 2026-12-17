@@ -84,7 +84,7 @@ and c_GameFeatureFormUtil__s_getInstance_0 = () => {
     ignore(c_GameFeatureFormUtil__clinit())
     c_GameFeatureFormUtil__sget_instance()
 }
-and c_GameFeatureFormUtil__m_getChoiceGroup_3__pOSI = (jp_this, jp_p_hashtable, jp_p_name, jp_p_option) => {
+and c_GameFeatureFormUtil__m_getChoiceGroup_3__pOSI__xABHashtable_String_int = (jp_this, jp_p_hashtable, jp_p_name, jp_p_option) => {
   let this = ref(jp_this)
   let p_hashtable = ref(jp_p_hashtable)
   let p_name = ref(jp_p_name)
@@ -100,7 +100,7 @@ and c_GameFeatureFormUtil__m_getChoiceGroup_3__pOSI = (jp_this, jp_p_hashtable, 
   let l_GET_CHOICE_GROUP = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N80676 = ref(0.0)
+  let jfirst_N81198 = ref(0.0)
   let l_gameFeature = ref(0.0)
   try {
     l_hashtable := p_hashtable.contents
@@ -114,7 +114,7 @@ and c_GameFeatureFormUtil__m_getChoiceGroup_3__pOSI = (jp_this, jp_p_hashtable, 
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_list := jm_get_1__hO(l_hashtable.contents, l_name.contents)
+    l_list := jm_get_1__hO__xAny(l_hashtable.contents, l_name.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -129,11 +129,11 @@ and c_GameFeatureFormUtil__m_getChoiceGroup_3__pOSI = (jp_this, jp_p_hashtable, 
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N80676 := 1.0
-    if !((jfirst_N80676.contents != 0.0)) {
+    jfirst_N81198 := 1.0
+    if !((jfirst_N81198.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N80676 := 0.0
+    jfirst_N81198 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_gameFeature := jr_aget(jgetf_objectArray(l_list.contents), l_index.contents)
@@ -152,16 +152,16 @@ and c_GameFeatureFormUtil__m_getChoiceGroup_3__pOSI = (jp_this, jp_p_hashtable, 
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          if (jm_isFeature_1__hO(l_features.contents, l_gameFeature.contents) != 0.0) {
+          if (jm_isFeature_1__hO__xFeature(l_features.contents, l_gameFeature.contents) != 0.0) {
             ignore(jm_setSelectedIndex_2__hIZ(l_choiceGroup.contents, l_index.contents, 1.0))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
           }
-        if !((jfirst_N80676.contents != 0.0)) {
+        if !((jfirst_N81198.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N80676 := 0.0
+        jfirst_N81198 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -174,7 +174,7 @@ and c_GameFeatureFormUtil__m_getChoiceGroup_3__pOSI = (jp_this, jp_p_hashtable, 
   | JReturn(jrv) => jrv
   }
 }
-and c_GameFeatureFormUtil__m_addChoiceGroup_3__pOOI = (jp_this, jp_p_form, jp_p_hashtable, jp_p_option) => {
+and c_GameFeatureFormUtil__m_addChoiceGroup_3__pOOI__xCommandForm_ABHashtable_int = (jp_this, jp_p_form, jp_p_hashtable, jp_p_option) => {
   let this = ref(jp_this)
   let p_form = ref(jp_p_form)
   let p_hashtable = ref(jp_p_hashtable)
@@ -189,7 +189,7 @@ and c_GameFeatureFormUtil__m_addChoiceGroup_3__pOOI = (jp_this, jp_p_form, jp_p_
   let l_objectArray = ref(0.0)
   let l_name = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N81493 = ref(0.0)
+  let jfirst_N82015 = ref(0.0)
   try {
     l_form := p_form.contents
     l_hashtable := p_hashtable.contents
@@ -204,17 +204,17 @@ and c_GameFeatureFormUtil__m_addChoiceGroup_3__pOOI = (jp_this, jp_p_form, jp_p_
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_objectArray := jm_getKeysAsArray_1__hO(c_HashtableUtil__s_getInstance_0(), l_hashtable.contents)
+    l_objectArray := jm_getKeysAsArray_1__hO__xABHashtable(c_HashtableUtil__s_getInstance_0(), l_hashtable.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
     l_name := 0.0
     l_index := 0.0
-    jfirst_N81493 := 1.0
-    if !((jfirst_N81493.contents != 0.0)) {
+    jfirst_N82015 := 1.0
+    if !((jfirst_N82015.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N81493 := 0.0
+    jfirst_N82015 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_name := jr_aget(l_objectArray.contents, l_index.contents)
@@ -229,14 +229,14 @@ and c_GameFeatureFormUtil__m_addChoiceGroup_3__pOOI = (jp_this, jp_p_form, jp_p_
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_appendItem_2__hOO(c_GameFeatureFormUtil__uget_meUtil(this.contents), l_form.contents, jm_getChoiceGroup_3__hOSI(this.contents, l_hashtable.contents, l_name.contents, l_option.contents)))
+          ignore(jm_appendItem_2__hOO(c_GameFeatureFormUtil__uget_meUtil(this.contents), l_form.contents, jm_getChoiceGroup_3__hOSI__xABHashtable_String_int(this.contents, l_hashtable.contents, l_name.contents, l_option.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N81493.contents != 0.0)) {
+        if !((jfirst_N82015.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N81493 := 0.0
+        jfirst_N82015 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -249,13 +249,13 @@ and c_GameFeatureFormUtil__m_addChoiceGroup_3__pOOI = (jp_this, jp_p_form, jp_p_
   | JReturn(jrv) => jrv
   }
 }
-and c_GameFeatureFormUtil__m_setDefault_1__pO = (jp_this, jp_p_form) => {
+and c_GameFeatureFormUtil__m_setDefault_1__pO__xCommandForm = (jp_this, jp_p_form) => {
   let this = ref(jp_this)
   let p_form = ref(jp_p_form)
   let l_form = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N81983 = ref(0.0)
+  let jfirst_N82505 = ref(0.0)
   let l_item = ref(0.0)
   try {
     l_form := p_form.contents
@@ -264,11 +264,11 @@ and c_GameFeatureFormUtil__m_setDefault_1__pO = (jp_this, jp_p_form) => {
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N81983 := 1.0
-    if !((jfirst_N81983.contents != 0.0)) {
+    jfirst_N82505 := 1.0
+    if !((jfirst_N82505.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N81983 := 0.0
+    jfirst_N82505 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_item := jm_get_1__hI(l_form.contents, l_index.contents)
@@ -276,20 +276,20 @@ and c_GameFeatureFormUtil__m_setDefault_1__pO = (jp_this, jp_p_form) => {
             throw(JBreak)
           }
           if (jisa(jclass(l_item.contents), jcid_GameConfigurationGauge) != 0.0) {
-            ignore(jm_setDefault_1__hO(c_GameConfigurationUtil__s_getInstance_0(), l_item.contents))
+            ignore(jm_setDefault_1__hO__xGameConfigurationGauge(c_GameConfigurationUtil__s_getInstance_0(), l_item.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
           } else if (jisa(jclass(l_item.contents), jcid_ChoiceGroup) != 0.0) {
-            ignore(jm_setDefault_1__hO(c_GameFeatureUtil__s_getInstance_0(), l_item.contents))
+            ignore(jm_setDefault_1__hO__xChoiceGroup(c_GameFeatureUtil__s_getInstance_0(), l_item.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
           }
-        if !((jfirst_N81983.contents != 0.0)) {
+        if !((jfirst_N82505.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N81983 := 0.0
+        jfirst_N82505 := 0.0
       }
     } catch {
     | JBreak => ()

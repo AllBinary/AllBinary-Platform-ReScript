@@ -161,7 +161,7 @@ and c_SimultaneousCompoundIndexedAnimation__m_previousFrame_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_SimultaneousCompoundIndexedAnimation__m_setSequence_1__pA = (jp_this, jp_p_sequence) => {
+and c_SimultaneousCompoundIndexedAnimation__m_setSequence_1__pA__xintA = (jp_this, jp_p_sequence) => {
   let this = ref(jp_this)
   let p_sequence = ref(jp_p_sequence)
   let l_sequence = ref(0.0)
@@ -199,7 +199,7 @@ and c_SimultaneousCompoundIndexedAnimation__m_nextFrame_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
+and c_SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_x = ref(jp_p_x)
@@ -223,7 +223,7 @@ and c_SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII = (jp_this, jp_p_g
     jfirst_N69127 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
-          ignore(jm_paintXY_3__hOII(jr_aget(c_SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this.contents), l_index.contents), l_graphics.contents, l_x.contents, l_y.contents))
+          ignore(jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(c_SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this.contents), l_index.contents), l_graphics.contents, l_x.contents, l_y.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -243,7 +243,7 @@ and c_SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII = (jp_this, jp_p_g
   | JReturn(jrv) => jrv
   }
 }
-and c_SimultaneousCompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII = (jp_this, jp_p_graphics, jp_p_x, jp_p_y, jp_p_z) => {
+and c_SimultaneousCompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int = (jp_this, jp_p_graphics, jp_p_x, jp_p_y, jp_p_z) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_x = ref(jp_p_x)
@@ -270,7 +270,7 @@ and c_SimultaneousCompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII = (jp_this
     jfirst_N69408 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
-          ignore(jm_paintThreedXYZ_4__hOIII(jr_aget(c_SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this.contents), l_index.contents), l_graphics.contents, l_x.contents, l_y.contents, l_z.contents))
+          ignore(jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(jr_aget(c_SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this.contents), l_index.contents), l_graphics.contents, l_x.contents, l_y.contents, l_z.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -294,7 +294,7 @@ and c_SimultaneousCompoundIndexedAnimation__m_getAnimationInterfaceArray_0 = (jp
   let this = ref(jp_this)
     c_SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this.contents)
 }
-and c_SimultaneousCompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA = (jp_this, jp_p_animationInterfaceArray) => {
+and c_SimultaneousCompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA__xAnimationA = (jp_this, jp_p_animationInterfaceArray) => {
   let this = ref(jp_this)
   let p_animationInterfaceArray = ref(jp_p_animationInterfaceArray)
   let l_animationInterfaceArray = ref(0.0)

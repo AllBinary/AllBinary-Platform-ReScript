@@ -65,7 +65,7 @@ and c_ImageActionScriptOutput__init_1 = (jp_this, jp_p_node) => {
   let l_actionNode = ref(0.0)
   let l_nodeList = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N70459 = ref(0.0)
+  let jfirst_N71757 = ref(0.0)
   let l_childNode = ref(0.0)
   let l_booleanString = ref(0.0)
   try {
@@ -89,11 +89,11 @@ and c_ImageActionScriptOutput__init_1 = (jp_this, jp_p_node) => {
         throw(JReturn(0.0))
       }
       l_index := 0.0
-      jfirst_N70459 := 1.0
-      if !((jfirst_N70459.contents != 0.0)) {
+      jfirst_N71757 := 1.0
+      if !((jfirst_N71757.contents != 0.0)) {
         l_index := ji((l_index.contents +. 1.0))
       }
-      jfirst_N70459 := 0.0
+      jfirst_N71757 := 0.0
       try {
         while !(!((l_index.contents < jm_getLength_0(l_nodeList.contents)))) {
             l_childNode := jm_item_1__hI(l_nodeList.contents, l_index.contents)
@@ -101,7 +101,7 @@ and c_ImageActionScriptOutput__init_1 = (jp_this, jp_p_node) => {
               throw(JBreak)
             }
             if (jm_compareTo_1__hS(jm_getNodeName_0(l_childNode.contents), c_ImageActionScriptOutputData__sget_SAVE()) == 0.0) {
-              l_booleanString := c_DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode.contents)
+              l_booleanString := c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode.contents)
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
@@ -110,7 +110,7 @@ and c_ImageActionScriptOutput__init_1 = (jp_this, jp_p_node) => {
                 throw(JBreak)
               }
             } else if (jm_compareTo_1__hS(jm_getNodeName_0(l_childNode.contents), c_ImageActionScriptOutputData__sget_DISPLAY()) == 0.0) {
-              l_booleanString := c_DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode.contents)
+              l_booleanString := c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_childNode.contents)
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
@@ -119,7 +119,7 @@ and c_ImageActionScriptOutput__init_1 = (jp_this, jp_p_node) => {
                 throw(JBreak)
               }
             } else if (jm_compareTo_1__hS(jm_getNodeName_0(l_childNode.contents), c_ImageActionScriptOutputData__sget_TYPES()) == 0.0) {
-              ignore(jm_setImageTypes_1__hO(this.contents, c_ImageTypes__new_1(l_childNode.contents)))
+              ignore(jm_setImageTypes_1__hO__xImageTypes(this.contents, c_ImageTypes__new_1(l_childNode.contents)))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
@@ -129,10 +129,10 @@ and c_ImageActionScriptOutput__init_1 = (jp_this, jp_p_node) => {
                 throw(JBreak)
               }
             }
-          if !((jfirst_N70459.contents != 0.0)) {
+          if !((jfirst_N71757.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N70459 := 0.0
+          jfirst_N71757 := 0.0
         }
       } catch {
       | JBreak => ()
@@ -182,7 +182,7 @@ and c_ImageActionScriptOutput__init_0 = (jp_this) => {
       throw(JReturn(0.0))
     }
     ignore(c_ImageActionScriptOutput__initFields(this.contents))
-    ignore(jm_setImageTypes_1__hO(this.contents, c_ImageTypes__new_0()))
+    ignore(jm_setImageTypes_1__hO__xImageTypes(this.contents, c_ImageTypes__new_0()))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -242,7 +242,7 @@ and c_ImageActionScriptOutput__m_toHashMap_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageActionScriptOutput__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_ImageActionScriptOutput__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -250,7 +250,7 @@ and c_ImageActionScriptOutput__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
   let l_newNode = ref(0.0)
   try {
     l_document := p_document.contents
-    l_node := c_BasicProfileActionScriptOutput__m_toXmlNode_1__hO(this.contents, l_document.contents)
+    l_node := c_BasicProfileActionScriptOutput__m_toXmlNode_1__hO__xDocument(this.contents, l_document.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -258,11 +258,11 @@ and c_ImageActionScriptOutput__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hU(l_newNode.contents, jm_toXmlNode_1__hO(jm_getImageTypes_0(this.contents), l_document.contents)))
+    ignore(jm_appendChild_1__hU(l_newNode.contents, jm_toXmlNode_1__hO__xDocument(jm_getImageTypes_0(this.contents), l_document.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hO(l_node.contents, l_newNode.contents))
+    ignore(jm_appendChild_1__hO__xNode(l_node.contents, l_newNode.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -271,7 +271,7 @@ and c_ImageActionScriptOutput__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageActionScriptOutput__m_process_1__pO = (jp_this, jp_p_frame) => {
+and c_ImageActionScriptOutput__m_process_1__pO__xLong = (jp_this, jp_p_frame) => {
   let this = ref(jp_this)
   let p_frame = ref(jp_p_frame)
   let l_frame = ref(0.0)
@@ -375,7 +375,7 @@ and c_ImageActionScriptOutput__m_getImageTypes_0 = (jp_this) => {
   let this = ref(jp_this)
     c_ImageActionScriptOutput__uget_imageTypes(this.contents)
 }
-and c_ImageActionScriptOutput__m_setImageTypes_1__pO = (jp_this, jp_p_imageTypes) => {
+and c_ImageActionScriptOutput__m_setImageTypes_1__pO__xImageTypes = (jp_this, jp_p_imageTypes) => {
   let this = ref(jp_this)
   let p_imageTypes = ref(jp_p_imageTypes)
   let l_imageTypes = ref(0.0)

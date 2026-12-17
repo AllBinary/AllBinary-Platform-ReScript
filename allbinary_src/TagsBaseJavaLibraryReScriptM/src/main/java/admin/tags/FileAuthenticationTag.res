@@ -97,7 +97,7 @@ and c_FileAuthenticationTag__m_setNewPassword_1__pS = (jp_this, jp_p_value) => {
     ignore(c_FileAuthenticationTag__uset_newPassword(this.contents, l_value.contents))
     0.0
 }
-and c_FileAuthenticationTag__m_setRoles_1__pO = (jp_this, jp_p_values) => {
+and c_FileAuthenticationTag__m_setRoles_1__pO__xBasicArrayList = (jp_this, jp_p_values) => {
   let this = ref(jp_this)
   let p_values = ref(jp_p_values)
   let l_values = ref(0.0)
@@ -105,7 +105,7 @@ and c_FileAuthenticationTag__m_setRoles_1__pO = (jp_this, jp_p_values) => {
     ignore(c_FileAuthenticationTag__uset_roles(this.contents, l_values.contents))
     0.0
 }
-and c_FileAuthenticationTag__m_makeSessionValid_2__pOS = (jp_this, jp_p_storedRole, jp_p_userName) => {
+and c_FileAuthenticationTag__m_makeSessionValid_2__pOS__xBasicUserRole_String = (jp_this, jp_p_storedRole, jp_p_userName) => {
   let this = ref(jp_this)
   let p_storedRole = ref(jp_p_storedRole)
   let p_userName = ref(jp_p_userName)
@@ -118,7 +118,7 @@ and c_FileAuthenticationTag__m_makeSessionValid_2__pOS = (jp_this, jp_p_storedRo
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setRole_1__hO(c_FileAuthenticationTag__uget_weblisketSession(this.contents), l_storedRole.contents))
+    ignore(jm_setRole_1__hO__xBasicUserRole(c_FileAuthenticationTag__uget_weblisketSession(this.contents), l_storedRole.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -171,12 +171,12 @@ and c_FileAuthenticationTag__m_nextAttempt_0 = (jp_this) => {
   let this = ref(jp_this)
   try {
     if ((c_FileAuthenticationTag__uget_attemptsInteger(this.contents) != 0.0) && (jm_intValue_0(c_FileAuthenticationTag__uget_attemptsInteger(this.contents)) > 0.0)) {
-      ignore(jm_setAttempts_1__hO(c_FileAuthenticationTag__uget_weblisketSession(this.contents), c_Integer__new_1(ji((jm_intValue_0(c_FileAuthenticationTag__uget_attemptsInteger(this.contents)) +. 1.0)))))
+      ignore(jm_setAttempts_1__hO__xInteger(c_FileAuthenticationTag__uget_weblisketSession(this.contents), c_Integer__new_1(ji((jm_intValue_0(c_FileAuthenticationTag__uget_attemptsInteger(this.contents)) +. 1.0)))))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
     } else {
-      ignore(jm_setAttempts_1__hO(c_FileAuthenticationTag__uget_weblisketSession(this.contents), c_Integer__new_1(1.0)))
+      ignore(jm_setAttempts_1__hO__xInteger(c_FileAuthenticationTag__uget_weblisketSession(this.contents), c_Integer__new_1(1.0)))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -626,7 +626,7 @@ and c_FileAuthenticationTag__m_isAuthenticationSessionValid_0 = (jp_this) => {
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
-                  if ((c_FileAuthenticationTag__uget_sessionUserName(this.contents) != 0.0) && (jm_equals_1__hO(c_FileAuthenticationTag__uget_role(this.contents), l_mustBeOfRole.contents) != 0.0)) {
+                  if ((c_FileAuthenticationTag__uget_sessionUserName(this.contents) != 0.0) && (jm_equals_1__hO__xBasicUserRole(c_FileAuthenticationTag__uget_role(this.contents), l_mustBeOfRole.contents) != 0.0)) {
                     throw(JReturn(jm_booleanValue_0(1.0)))
                   }
                 if !((jfirst_N76196.contents != 0.0)) {
@@ -694,7 +694,7 @@ and c_FileAuthenticationTag__m_processIfNewLogin_0 = (jp_this) => {
               l_login := c_GLOBALS2__sget_LOGINFAILED()
             }
             if (jm_compareTo_1__hS(l_login.contents, c_GLOBALS2__sget_LOGINSUCCESS()) == 0.0) {
-              ignore(jm_setAttempts_1__hO(c_FileAuthenticationTag__uget_weblisketSession(this.contents), c_Integer__new_1(0.0)))
+              ignore(jm_setAttempts_1__hO__xInteger(c_FileAuthenticationTag__uget_weblisketSession(this.contents), c_Integer__new_1(0.0)))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }

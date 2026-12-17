@@ -84,7 +84,7 @@ and c_WaypointRunnableSelectedLogHelper__s_getInstance_0 = () => {
     ignore(c_WaypointRunnableSelectedLogHelper__clinit())
     c_WaypointRunnableSelectedLogHelper__sget_instanceC()
 }
-and c_WaypointRunnableSelectedLogHelper__m_start_1__pO = (jp_this, jp_p_pathFindingLayerInterface) => {
+and c_WaypointRunnableSelectedLogHelper__m_start_1__pO__xPathFindingLayerInterface = (jp_this, jp_p_pathFindingLayerInterface) => {
   let this = ref(jp_this)
   let p_pathFindingLayerInterface = ref(jp_p_pathFindingLayerInterface)
   let l_pathFindingLayerInterface = ref(0.0)
@@ -99,7 +99,7 @@ and c_WaypointRunnableSelectedLogHelper__m_start_1__pO = (jp_this, jp_p_pathFind
   | JReturn(jrv) => jrv
   }
 }
-and c_WaypointRunnableSelectedLogHelper__m_end_1__pO = (jp_this, jp_p_pathFindingLayerInterface) => {
+and c_WaypointRunnableSelectedLogHelper__m_end_1__pO__xPathFindingLayerInterface = (jp_this, jp_p_pathFindingLayerInterface) => {
   let this = ref(jp_this)
   let p_pathFindingLayerInterface = ref(jp_p_pathFindingLayerInterface)
   let l_pathFindingLayerInterface = ref(0.0)

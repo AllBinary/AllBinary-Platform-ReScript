@@ -84,14 +84,14 @@ and c_RepaintBehavior__s_getInstance_0 = () => {
     ignore(c_RepaintBehavior__clinit())
     c_RepaintBehavior__sget_instance()
 }
-and c_RepaintBehavior__m_repaint_1__pO = (jp_this, jp_p_canvas) => {
+and c_RepaintBehavior__m_repaint_1__pO__xCanvas = (jp_this, jp_p_canvas) => {
   let this = ref(jp_this)
   let p_canvas = ref(jp_p_canvas)
   let l_canvas = ref(0.0)
     l_canvas := p_canvas.contents
     0.0
 }
-and c_RepaintBehavior__m_onChangeRepaint_1__pO = (jp_this, jp_p_canvas) => {
+and c_RepaintBehavior__m_onChangeRepaint_1__pO__xCanvas = (jp_this, jp_p_canvas) => {
   let this = ref(jp_this)
   let p_canvas = ref(jp_p_canvas)
   let l_canvas = ref(0.0)

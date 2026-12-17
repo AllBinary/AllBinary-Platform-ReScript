@@ -67,7 +67,7 @@ and c_BasicComponentView__init_1 = (jp_this, jp_p_transformInfoInterface) => {
         throw(JReturn(0.0))
       }
     }
-    ignore(jm_setTransformInfoInterface_1__hO(this.contents, l_transformInfoInterface.contents))
+    ignore(jm_setTransformInfoInterface_1__hO__xTransformInfoInterface(this.contents, l_transformInfoInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -103,7 +103,7 @@ and c_BasicComponentView__m_getTransformDocumentInterface_0 = (jp_this) => {
   let this = ref(jp_this)
     c_BasicComponentView__uget_transformDocumentInterface(this.contents)
 }
-and c_BasicComponentView__m_setTransformDocumentInterface_1__pO = (jp_this, jp_p_transformDocumentInterface) => {
+and c_BasicComponentView__m_setTransformDocumentInterface_1__pO__xTransformDocumentInterface = (jp_this, jp_p_transformDocumentInterface) => {
   let this = ref(jp_this)
   let p_transformDocumentInterface = ref(jp_p_transformDocumentInterface)
   let l_transformDocumentInterface = ref(0.0)
@@ -115,7 +115,7 @@ and c_BasicComponentView__m_getTransformInfoInterface_0 = (jp_this) => {
   let this = ref(jp_this)
     c_BasicComponentView__uget_transformInfoInterface(this.contents)
 }
-and c_BasicComponentView__m_setTransformInfoInterface_1__pO = (jp_this, jp_p_transformInfoInterface) => {
+and c_BasicComponentView__m_setTransformInfoInterface_1__pO__xTransformInfoInterface = (jp_this, jp_p_transformInfoInterface) => {
   let this = ref(jp_this)
   let p_transformInfoInterface = ref(jp_p_transformInfoInterface)
   let l_transformInfoInterface = ref(0.0)
@@ -141,7 +141,7 @@ and c_BasicComponentView__m_getDoc_0 = (jp_this) => {
       throw(JReturn(0.0))
     }
     if (l_dataNode.contents != 0.0) {
-      ignore(jm_appendChild_1__hO(jm_getBaseNode_0(jm_getTransformDocumentInterface_0(this.contents)), l_dataNode.contents))
+      ignore(jm_appendChild_1__hO__xNode(jm_getBaseNode_0(jm_getTransformDocumentInterface_0(this.contents)), l_dataNode.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }

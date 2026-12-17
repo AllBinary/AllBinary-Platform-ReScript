@@ -87,7 +87,7 @@ and c_TransactionEntity__m_remove_2__pSS = (jp_this, jp_p_userName, jp_p_orderNu
     l_whereHashMap := jm_createHashMap_0(c_StdUtil__s_getInstance_0())
     try {
       while !((jexc.contents != 0.0)) {
-          ignore(jm_put_2__hSO(l_whereHashMap.contents, c_OrderData__sget_ID(), l_orderNumber.contents))
+          ignore(jm_put_2__hSO__xString_String(l_whereHashMap.contents, c_OrderData__sget_ID(), l_orderNumber.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -95,7 +95,7 @@ and c_TransactionEntity__m_remove_2__pSS = (jp_this, jp_p_userName, jp_p_orderNu
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(c_AbSqlBean__m_deleteWhere_1__hO(this.contents, l_whereHashMap.contents))
+          ignore(c_AbSqlBean__m_deleteWhere_1__hO__xHashMap(this.contents, l_whereHashMap.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -129,7 +129,7 @@ and c_TransactionEntity__m_remove_2__pSS = (jp_this, jp_p_userName, jp_p_orderNu
   | JReturn(jrv) => jrv
   }
 }
-and c_TransactionEntity__m_add_3__pSSO = (jp_this, jp_p_userName, jp_p_orderNumber, jp_p_paymentTransactionInterface) => {
+and c_TransactionEntity__m_add_3__pSSO__xString_String_PaymentTransactionInterface = (jp_this, jp_p_userName, jp_p_orderNumber, jp_p_paymentTransactionInterface) => {
   let this = ref(jp_this)
   let p_userName = ref(jp_p_userName)
   let p_orderNumber = ref(jp_p_orderNumber)
@@ -176,7 +176,7 @@ and c_TransactionEntity__m_add_3__pSSO = (jp_this, jp_p_userName, jp_p_orderNumb
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(c_AbSqlBean__m_insert_1__hO(this.contents, l_values.contents))
+          ignore(c_AbSqlBean__m_insert_1__hO__xBasicArrayList(this.contents, l_values.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

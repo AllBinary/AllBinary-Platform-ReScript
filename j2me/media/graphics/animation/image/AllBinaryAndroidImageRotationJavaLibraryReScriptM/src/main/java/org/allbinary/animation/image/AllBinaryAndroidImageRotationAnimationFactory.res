@@ -255,11 +255,11 @@ and c_AllBinaryAndroidImageRotationAnimationFactory__m_getInstance_1__pI = (jp_t
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_scaledImage := jm_createImage_5__hOIIII(c_AllBinaryAndroidImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil(this.contents), l_canvasImage.contents, jgetf_width(c_AllBinaryAndroidImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this.contents)), jgetf_height(c_AllBinaryAndroidImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this.contents)), jgetf_scaleWidth(c_AllBinaryAndroidImageRotationAnimationFactory__uget_scaleProperties(this.contents)), jgetf_scaleHeight(c_AllBinaryAndroidImageRotationAnimationFactory__uget_scaleProperties(this.contents)))
+    l_scaledImage := jm_createImage_5__hOIIII__xImage_int_int_int_int(c_AllBinaryAndroidImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil(this.contents), l_canvasImage.contents, jgetf_width(c_AllBinaryAndroidImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this.contents)), jgetf_height(c_AllBinaryAndroidImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this.contents)), jgetf_scaleWidth(c_AllBinaryAndroidImageRotationAnimationFactory__uget_scaleProperties(this.contents)), jgetf_scaleHeight(c_AllBinaryAndroidImageRotationAnimationFactory__uget_scaleProperties(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_copyOfScaledImage := jm_createImage_1__hO(c_ImageCopyUtil__s_getInstance_0(), l_scaledImage.contents)
+    l_copyOfScaledImage := jm_createImage_1__hO__xImage(c_ImageCopyUtil__s_getInstance_0(), l_scaledImage.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

@@ -142,7 +142,7 @@ and c_InitializerDatabase__init_2 = (jp_this, jp_p_abeClientInformation, jp_p_ma
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_put_2__hOO(l_hashMap.contents, jr_newString1(l_key.contents), jr_newString1(jr_aget(l_values.contents, 0.0))))
+          ignore(jm_put_2__hOO__xString_String(l_hashMap.contents, jr_newString1(l_key.contents), jr_newString1(jr_aget(l_values.contents, 0.0))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -181,7 +181,7 @@ and c_InitializerDatabase__init_2 = (jp_this, jp_p_abeClientInformation, jp_p_ma
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_getFormData_2__hOO(this.contents, l_abeClientInformation.contents, l_hashMap.contents))
+    ignore(jm_getFormData_2__hOO__xAbeClientInformationInterface_HashMap(this.contents, l_abeClientInformation.contents, l_hashMap.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -220,7 +220,7 @@ and c_InitializerDatabase__init_b_2 = (jp_this, jp_p_abeClientInformation, jp_p_
       throw(JReturn(0.0))
     }
     ignore(c_InitializerDatabase__initFields(this.contents))
-    ignore(jm_getFormData_2__hOO(this.contents, l_abeClientInformation.contents, l_initHashMap.contents))
+    ignore(jm_getFormData_2__hOO__xAbeClientInformationInterface_HashMap(this.contents, l_abeClientInformation.contents, l_initHashMap.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -245,7 +245,7 @@ and c_InitializerDatabase__new_b_2 = (jp_p_abeClientInformation, jp_p_initHashMa
   | JReturn(jrv) => jrv
   }
 }
-and c_InitializerDatabase__m_getFormData_2__pOO = (jp_this, jp_p_abeClientInformation, jp_p_hashMap) => {
+and c_InitializerDatabase__m_getFormData_2__pOO__xAbeClientInformationInterface_HashMap = (jp_this, jp_p_abeClientInformation, jp_p_hashMap) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let p_hashMap = ref(jp_p_hashMap)
@@ -261,27 +261,27 @@ and c_InitializerDatabase__m_getFormData_2__pOO = (jp_this, jp_p_abeClientInform
     l_initializerData := c_InitializerData__s_getInstance_0()
     try {
       while !((jexc.contents != 0.0)) {
-          ignore(jm_setAdminDbUserName_1__hO(this.contents, jm_get_1__hS(l_hashMap.contents, jgetf_DBUSER(l_initializerData.contents))))
+          ignore(jm_setAdminDbUserName_1__hO__xString(this.contents, jm_get_1__hS(l_hashMap.contents, jgetf_DBUSER(l_initializerData.contents))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_setAdminDbPassword_1__hO(this.contents, jm_get_1__hS(l_hashMap.contents, jgetf_DBPASSWORD(l_initializerData.contents))))
+          ignore(jm_setAdminDbPassword_1__hO__xString(this.contents, jm_get_1__hS(l_hashMap.contents, jgetf_DBPASSWORD(l_initializerData.contents))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_setAdminJdbcDriver_1__hO(this.contents, jm_get_1__hS(l_hashMap.contents, jgetf_ADMINJDBCDRIVER(l_initializerData.contents))))
+          ignore(jm_setAdminJdbcDriver_1__hO__xString(this.contents, jm_get_1__hS(l_hashMap.contents, jgetf_ADMINJDBCDRIVER(l_initializerData.contents))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_setAdminSchema_1__hO(this.contents, jm_get_1__hS(l_hashMap.contents, jgetf_ADMINSCHEMA(l_initializerData.contents))))
+          ignore(jm_setAdminSchema_1__hO__xString(this.contents, jm_get_1__hS(l_hashMap.contents, jgetf_ADMINSCHEMA(l_initializerData.contents))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_setAdminServer_1__hO(this.contents, jm_get_1__hS(l_hashMap.contents, jgetf_ADMINSERVER(l_initializerData.contents))))
+          ignore(jm_setAdminServer_1__hO__xString(this.contents, jm_get_1__hS(l_hashMap.contents, jgetf_ADMINSERVER(l_initializerData.contents))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_setAdminPort_1__hO(this.contents, jm_get_1__hS(l_hashMap.contents, jgetf_ADMINPORT(l_initializerData.contents))))
+          ignore(jm_setAdminPort_1__hO__xString(this.contents, jm_get_1__hS(l_hashMap.contents, jgetf_ADMINPORT(l_initializerData.contents))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

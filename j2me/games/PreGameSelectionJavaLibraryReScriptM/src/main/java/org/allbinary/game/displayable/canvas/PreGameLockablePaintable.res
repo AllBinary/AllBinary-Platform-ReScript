@@ -70,7 +70,7 @@ and c_PreGameLockablePaintable__new_2 = (jp_p_paintableForm, jp_p_lockedIndex) =
   | JReturn(jrv) => jrv
   }
 }
-and c_PreGameLockablePaintable__m_paint_4__pOIII = (jp_this, jp_p_graphics, jp_p_currentIndex, jp_p_x, jp_p_y) => {
+and c_PreGameLockablePaintable__m_paint_4__pOIII__xGraphics_int_int_int = (jp_this, jp_p_graphics, jp_p_currentIndex, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_currentIndex = ref(jp_p_currentIndex)
@@ -86,7 +86,7 @@ and c_PreGameLockablePaintable__m_paint_4__pOIII = (jp_this, jp_p_graphics, jp_p
     l_x := p_x.contents
     l_y := p_y.contents
     if ((jm_isLocked_0(c_LockedUtil__s_getInstance_0()) != 0.0) && (jm_getSelectedIndex_0(jm_getPaintableForm_0(this.contents)) >= jm_getLockedIndex_0(this.contents))) {
-      ignore(jm_paintXY_3__hOII(jm_getAnimation_0(this.contents), l_graphics.contents, ji((jm_getDx_0(jm_getPaintableForm_0(this.contents)) -. c_PreGameLockablePaintable__uget_halfWidth(this.contents))), ji((jm_getDy_0(jm_getPaintableForm_0(this.contents)) +. 34.0))))
+      ignore(jm_paintXY_3__hOII__xGraphics_int_int(jm_getAnimation_0(this.contents), l_graphics.contents, ji((jm_getDx_0(jm_getPaintableForm_0(this.contents)) -. c_PreGameLockablePaintable__uget_halfWidth(this.contents))), ji((jm_getDy_0(jm_getPaintableForm_0(this.contents)) +. 34.0))))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }

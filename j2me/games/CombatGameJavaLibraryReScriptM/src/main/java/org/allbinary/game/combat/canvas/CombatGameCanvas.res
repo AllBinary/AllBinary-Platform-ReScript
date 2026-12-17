@@ -104,7 +104,7 @@ and c_CombatGameCanvas__m_CombatGameCanvas_init_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CombatGameCanvas__m_initApp_1__pO = (jp_this, jp_p_abeClientInformation) => {
+and c_CombatGameCanvas__m_initApp_1__pO__xAbeClientInformationInterface = (jp_this, jp_p_abeClientInformation) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let l_abeClientInformation = ref(0.0)
@@ -114,7 +114,7 @@ and c_CombatGameCanvas__m_initApp_1__pO = (jp_this, jp_p_abeClientInformation) =
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_AllBinaryGameCanvas__m_initApp_1__hO(this.contents, l_abeClientInformation.contents))
+    ignore(c_AllBinaryGameCanvas__m_initApp_1__hO__xAbeClientInformationInterface(this.contents, l_abeClientInformation.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -178,22 +178,22 @@ and c_CombatGameCanvas__m_initConfigurablePortion_1__pI = (jp_this, jp_p_portion
 and c_CombatGameCanvas__m_processPlayingGame_0 = (jp_this) => {
   let this = ref(jp_this)
   let l_index = ref(0.0)
-  let jfirst_N84425 = ref(0.0)
+  let jfirst_N84503 = ref(0.0)
   try {
     ignore(c_AllBinaryGameCanvas__m_processPlayingGame_0(this.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
     l_index := jr_alen(c_CombatGameCanvas__sget_basicLayerProcessor())
-    jfirst_N84425 := 1.0
-    jfirst_N84425 := 0.0
+    jfirst_N84503 := 1.0
+    jfirst_N84503 := 0.0
     try {
       while !(!((jr_predec(l_index) >= 0.0))) {
           ignore(jm_process_1__hU(jr_aget(c_CombatGameCanvas__sget_basicLayerProcessor(), l_index.contents), c_CombatGameCanvas__uget_gameLayerManager(this.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        jfirst_N84425 := 0.0
+        jfirst_N84503 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -209,22 +209,22 @@ and c_CombatGameCanvas__m_processPlayingGame_0 = (jp_this) => {
 and c_CombatGameCanvas__m_cleanupGame_0 = (jp_this) => {
   let this = ref(jp_this)
   let l_index = ref(0.0)
-  let jfirst_N84620 = ref(0.0)
+  let jfirst_N84698 = ref(0.0)
   try {
     ignore(c_AllBinaryGameCanvas__m_cleanupGame_0(this.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
     l_index := jr_alen(c_CombatGameCanvas__sget_basicLayerProcessor())
-    jfirst_N84620 := 1.0
-    jfirst_N84620 := 0.0
+    jfirst_N84698 := 1.0
+    jfirst_N84698 := 0.0
     try {
       while !(!((jr_predec(l_index) >= 0.0))) {
           ignore(jm_clear_0(jm_getList_0(jr_aget(c_CombatGameCanvas__sget_basicLayerProcessor(), l_index.contents))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        jfirst_N84620 := 0.0
+        jfirst_N84698 := 0.0
       }
     } catch {
     | JBreak => ()

@@ -128,7 +128,7 @@ and c_PooledImageArrayRotationAnimationFactory__init_7 = (jp_this, jp_p_image, j
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_imageArray := jm_generate_3__hOII(c_ImageToRotationImageArrayUtil__s_getInstance_0(), l_image.contents, l_angleIncrement.contents, l_totalAngle.contents)
+    l_imageArray := jm_generate_3__hOII__xImage_int_int(c_ImageToRotationImageArrayUtil__s_getInstance_0(), l_image.contents, l_angleIncrement.contents, l_totalAngle.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -169,7 +169,7 @@ and c_PooledImageArrayRotationAnimationFactory__m_getInstance_1__pI = (jp_this, 
     l_instanceId := p_instanceId.contents
     c_AdjustedImageArrayRotationAnimation__s_createAdjustedImageArrayRotationAnimationInfo_2__hOU(c_PooledImageArrayRotationAnimationFactory__uget_allBinaryImageRotationAnimationInfo(this.contents), jm_getOrCreateInstance_0(c_PooledImageArrayRotationAnimationFactory__uget_animationBehaviorFactory(this.contents)))
 }
-and c_PooledImageArrayRotationAnimationFactory__m_setInitialScale_1__pO = (jp_this, jp_p_scaleProperties) => {
+and c_PooledImageArrayRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties = (jp_this, jp_p_scaleProperties) => {
   let this = ref(jp_this)
   let p_scaleProperties = ref(jp_p_scaleProperties)
   let l_scaleProperties = ref(0.0)

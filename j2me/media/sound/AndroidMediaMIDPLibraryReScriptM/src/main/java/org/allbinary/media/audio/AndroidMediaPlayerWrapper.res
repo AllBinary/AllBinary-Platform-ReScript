@@ -115,7 +115,7 @@ and c_AndroidMediaPlayerWrapper__init_1 = (jp_this, jp_p_resource) => {
                 throw(JBreak)
               }
             }
-            ignore(jm_setMediaPlayer_1__hO(this.contents, l_mediaPlayer.contents))
+            ignore(jm_setMediaPlayer_1__hO__xMediaPlayer(this.contents, l_mediaPlayer.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -189,13 +189,13 @@ and c_AndroidMediaPlayerWrapper__m_setLoopCount_1__pI = (jp_this, jp_p_count) =>
   | JReturn(jrv) => jrv
   }
 }
-and c_AndroidMediaPlayerWrapper__m_addPlayerListener_1__pO = (jp_this, jp_p_playerListener) => {
+and c_AndroidMediaPlayerWrapper__m_addPlayerListener_1__pO__xPlayerListener = (jp_this, jp_p_playerListener) => {
   let this = ref(jp_this)
   let p_playerListener = ref(jp_p_playerListener)
   let l_playerListener = ref(0.0)
   try {
     l_playerListener := p_playerListener.contents
-    ignore(c_BasicPlayer__m_addPlayerListener_1__hO(this.contents, l_playerListener.contents))
+    ignore(c_BasicPlayer__m_addPlayerListener_1__hO__xPlayerListener(this.contents, l_playerListener.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -204,13 +204,13 @@ and c_AndroidMediaPlayerWrapper__m_addPlayerListener_1__pO = (jp_this, jp_p_play
   | JReturn(jrv) => jrv
   }
 }
-and c_AndroidMediaPlayerWrapper__m_removePlayerListener_1__pO = (jp_this, jp_p_playerListener) => {
+and c_AndroidMediaPlayerWrapper__m_removePlayerListener_1__pO__xPlayerListener = (jp_this, jp_p_playerListener) => {
   let this = ref(jp_this)
   let p_playerListener = ref(jp_p_playerListener)
   let l_playerListener = ref(0.0)
   try {
     l_playerListener := p_playerListener.contents
-    ignore(c_BasicPlayer__m_removePlayerListener_1__hO(this.contents, l_playerListener.contents))
+    ignore(c_BasicPlayer__m_removePlayerListener_1__hO__xPlayerListener(this.contents, l_playerListener.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -345,7 +345,7 @@ and c_AndroidMediaPlayerWrapper__m_update_1__pS = (jp_this, jp_p_event) => {
   let l_event = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N75437 = ref(0.0)
+  let jfirst_N75557 = ref(0.0)
   let l_listener = ref(0.0)
   try {
     l_event := p_event.contents
@@ -358,11 +358,11 @@ and c_AndroidMediaPlayerWrapper__m_update_1__pS = (jp_this, jp_p_event) => {
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N75437 := 1.0
-    if !((jfirst_N75437.contents != 0.0)) {
+    jfirst_N75557 := 1.0
+    if !((jfirst_N75557.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N75437 := 0.0
+    jfirst_N75557 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_listener := jr_aget(jgetf_objectArray(c_AndroidMediaPlayerWrapper__uget_listenersList(this.contents)), l_index.contents)
@@ -373,10 +373,10 @@ and c_AndroidMediaPlayerWrapper__m_update_1__pS = (jp_this, jp_p_event) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N75437.contents != 0.0)) {
+        if !((jfirst_N75557.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N75437 := 0.0
+        jfirst_N75557 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -411,7 +411,7 @@ and c_AndroidMediaPlayerWrapper__m_getDuration_0 = (jp_this) => {
   let this = ref(jp_this)
     jm_getDuration_0(c_AndroidMediaPlayerWrapper__uget_mediaPlayer(this.contents))
 }
-and c_AndroidMediaPlayerWrapper__m_setMediaPlayer_1__pO = (jp_this, jp_p_mediaPlayer) => {
+and c_AndroidMediaPlayerWrapper__m_setMediaPlayer_1__pO__xMediaPlayer = (jp_this, jp_p_mediaPlayer) => {
   let this = ref(jp_this)
   let p_mediaPlayer = ref(jp_p_mediaPlayer)
   let l_mediaPlayer = ref(0.0)

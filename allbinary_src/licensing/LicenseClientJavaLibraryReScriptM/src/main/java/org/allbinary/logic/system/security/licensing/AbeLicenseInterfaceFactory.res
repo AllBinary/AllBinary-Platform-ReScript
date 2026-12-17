@@ -101,18 +101,18 @@ and c_AbeLicenseInterfaceFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AbeLicenseInterfaceFactory__m_getLicenseInstance_1__pO = (jp_this, jp_p_abeClientInformation) => {
+and c_AbeLicenseInterfaceFactory__m_getLicenseInstance_1__pO__xAbeClientInformationInterface = (jp_this, jp_p_abeClientInformation) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let l_abeClientInformation = ref(0.0)
     l_abeClientInformation := p_abeClientInformation.contents
     if (c_AbeLicenseInterfaceFactory__u_isTimeToGetKey_0(this.contents) != 0.0) {
-      jm_get_1__hO(this.contents, l_abeClientInformation.contents)
+      jm_get_1__hO__xAbeClientInformationInterface(this.contents, l_abeClientInformation.contents)
     } else {
       c_AbeLicenseInterfaceFactory__uget_abeLicenseInterface(this.contents)
     }
 }
-and c_AbeLicenseInterfaceFactory__m_get_1__pO = (jp_this, jp_p_abeClientInformation) => {
+and c_AbeLicenseInterfaceFactory__m_get_1__pO__xAbeClientInformationInterface = (jp_this, jp_p_abeClientInformation) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let l_abeClientInformation = ref(0.0)
@@ -131,7 +131,7 @@ and c_AbeLicenseInterfaceFactory__m_get_1__pO = (jp_this, jp_p_abeClientInformat
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(c_AbeLicenseInterfaceFactory__uset_abeLicenseInterface(this.contents, jm_get_1__hO(l_licenseClient.contents, l_abeClientInformation.contents)))
+          ignore(c_AbeLicenseInterfaceFactory__uset_abeLicenseInterface(this.contents, jm_get_1__hO__xAbeClientInformationInterface(l_licenseClient.contents, l_abeClientInformation.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

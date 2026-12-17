@@ -112,7 +112,7 @@ and c_CurrentlyPressedTouchButtonSingletonDebug__s_getInstance_0 = () => {
     ignore(c_CurrentlyPressedTouchButtonSingletonDebug__clinit())
     c_CurrentlyPressedTouchButtonSingletonDebug__sget_instanceC()
 }
-and c_CurrentlyPressedTouchButtonSingletonDebug__m_appendTouchButtonInput_2__pSO = (jp_this, jp_p_append, jp_p_touchButtonInput) => {
+and c_CurrentlyPressedTouchButtonSingletonDebug__m_appendTouchButtonInput_2__pSO__xString_TouchButtonInput = (jp_this, jp_p_append, jp_p_touchButtonInput) => {
   let this = ref(jp_this)
   let p_append = ref(jp_p_append)
   let p_touchButtonInput = ref(jp_p_touchButtonInput)
@@ -204,13 +204,13 @@ and c_CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndNotFired_0 = (jp_th
   | JReturn(jrv) => jrv
   }
 }
-and c_CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired_1__pO = (jp_this, jp_p_touchButtonInput) => {
+and c_CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired_1__pO__xTouchButtonInput = (jp_this, jp_p_touchButtonInput) => {
   let this = ref(jp_this)
   let p_touchButtonInput = ref(jp_p_touchButtonInput)
   let l_touchButtonInput = ref(0.0)
   try {
     l_touchButtonInput := p_touchButtonInput.contents
-    ignore(jm_appendTouchButtonInput_2__hSO(this.contents, c_CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED(this.contents), l_touchButtonInput.contents))
+    ignore(jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(this.contents, c_CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED(this.contents), l_touchButtonInput.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -219,13 +219,13 @@ and c_CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired_1__pO = (jp_t
   | JReturn(jrv) => jrv
   }
 }
-and c_CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired2_1__pO = (jp_this, jp_p_touchButtonInput) => {
+and c_CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired2_1__pO__xTouchButtonInput = (jp_this, jp_p_touchButtonInput) => {
   let this = ref(jp_this)
   let p_touchButtonInput = ref(jp_p_touchButtonInput)
   let l_touchButtonInput = ref(0.0)
   try {
     l_touchButtonInput := p_touchButtonInput.contents
-    ignore(jm_appendTouchButtonInput_2__hSO(this.contents, c_CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED_2(this.contents), l_touchButtonInput.contents))
+    ignore(jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(this.contents, c_CurrentlyPressedTouchButtonSingletonDebug__uget_RELEASED_AND_FIRED_2(this.contents), l_touchButtonInput.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -234,13 +234,13 @@ and c_CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired2_1__pO = (jp_
   | JReturn(jrv) => jrv
   }
 }
-and c_CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFiredAssociated_1__pO = (jp_this, jp_p_touchButtonInput) => {
+and c_CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFiredAssociated_1__pO__xTouchButtonInput = (jp_this, jp_p_touchButtonInput) => {
   let this = ref(jp_this)
   let p_touchButtonInput = ref(jp_p_touchButtonInput)
   let l_touchButtonInput = ref(0.0)
   try {
     l_touchButtonInput := p_touchButtonInput.contents
-    ignore(jm_appendTouchButtonInput_2__hSO(this.contents, c_CurrentlyPressedTouchButtonSingletonDebug__uget_ASSOCIATED_RELEASED_AND_FIRED(this.contents), l_touchButtonInput.contents))
+    ignore(jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(this.contents, c_CurrentlyPressedTouchButtonSingletonDebug__uget_ASSOCIATED_RELEASED_AND_FIRED(this.contents), l_touchButtonInput.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -249,13 +249,13 @@ and c_CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFiredAssociated_1__
   | JReturn(jrv) => jrv
   }
 }
-and c_CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndFired_1__pO = (jp_this, jp_p_touchButtonInput) => {
+and c_CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndFired_1__pO__xTouchButtonInput = (jp_this, jp_p_touchButtonInput) => {
   let this = ref(jp_this)
   let p_touchButtonInput = ref(jp_p_touchButtonInput)
   let l_touchButtonInput = ref(0.0)
   try {
     l_touchButtonInput := p_touchButtonInput.contents
-    ignore(jm_appendTouchButtonInput_2__hSO(this.contents, c_CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_FIRED(this.contents), l_touchButtonInput.contents))
+    ignore(jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(this.contents, c_CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_FIRED(this.contents), l_touchButtonInput.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -264,13 +264,13 @@ and c_CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndFired_1__pO = (jp_t
   | JReturn(jrv) => jrv
   }
 }
-and c_CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndNotFired_1__pO = (jp_this, jp_p_touchButtonInput) => {
+and c_CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndNotFired_1__pO__xTouchButtonInput = (jp_this, jp_p_touchButtonInput) => {
   let this = ref(jp_this)
   let p_touchButtonInput = ref(jp_p_touchButtonInput)
   let l_touchButtonInput = ref(0.0)
   try {
     l_touchButtonInput := p_touchButtonInput.contents
-    ignore(jm_appendTouchButtonInput_2__hSO(this.contents, c_CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_NOT_FIRED(this.contents), l_touchButtonInput.contents))
+    ignore(jm_appendTouchButtonInput_2__hSO__xString_TouchButtonInput(this.contents, c_CurrentlyPressedTouchButtonSingletonDebug__uget_PRESSED_AND_NOT_FIRED(this.contents), l_touchButtonInput.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -303,14 +303,14 @@ and c_CurrentlyPressedTouchButtonSingletonDebug__m_removeAt_1__pI = (jp_this, jp
   | JReturn(jrv) => jrv
   }
 }
-and c_CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO = (jp_this, jp_p_touchButtonInput) => {
+and c_CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO__xTouchButtonInput = (jp_this, jp_p_touchButtonInput) => {
   let this = ref(jp_this)
   let p_touchButtonInput = ref(jp_p_touchButtonInput)
   let l_touchButtonInput = ref(0.0)
   let l_isRemoved = ref(0.0)
   try {
     l_touchButtonInput := p_touchButtonInput.contents
-    l_isRemoved := c_CurrentlyPressedTouchButtonSingleton__m_remove_1__hO(this.contents, l_touchButtonInput.contents)
+    l_isRemoved := c_CurrentlyPressedTouchButtonSingleton__m_remove_1__hO__xTouchButtonInput(this.contents, l_touchButtonInput.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -327,13 +327,13 @@ and c_CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO = (jp_this, jp_p
   | JReturn(jrv) => jrv
   }
 }
-and c_CurrentlyPressedTouchButtonSingletonDebug__m_add_1__pO = (jp_this, jp_p_touchButtonInput) => {
+and c_CurrentlyPressedTouchButtonSingletonDebug__m_add_1__pO__xTouchButtonInput = (jp_this, jp_p_touchButtonInput) => {
   let this = ref(jp_this)
   let p_touchButtonInput = ref(jp_p_touchButtonInput)
   let l_touchButtonInput = ref(0.0)
   try {
     l_touchButtonInput := p_touchButtonInput.contents
-    ignore(c_CurrentlyPressedTouchButtonSingleton__m_add_1__hO(this.contents, l_touchButtonInput.contents))
+    ignore(c_CurrentlyPressedTouchButtonSingleton__m_add_1__hO__xTouchButtonInput(this.contents, l_touchButtonInput.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

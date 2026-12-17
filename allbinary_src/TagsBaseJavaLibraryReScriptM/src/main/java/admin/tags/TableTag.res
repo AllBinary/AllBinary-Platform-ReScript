@@ -92,7 +92,7 @@ and c_TableTag__m_isEnabled_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_TableTag__m_setTagHelperFactory_1__pO = (jp_this, jp_p_tagHelperFactoryInterface) => {
+and c_TableTag__m_setTagHelperFactory_1__pO__xTagHelperFactoryInterface = (jp_this, jp_p_tagHelperFactoryInterface) => {
   let this = ref(jp_this)
   let p_tagHelperFactoryInterface = ref(jp_p_tagHelperFactoryInterface)
   let l_tagHelperFactoryInterface = ref(0.0)
@@ -104,7 +104,7 @@ and c_TableTag__m_getTagHelperFactoryInterface_0 = (jp_this) => {
   let this = ref(jp_this)
     c_TableTag__uget_tagHelperFactoryInterface(this.contents)
 }
-and c_TableTag__m_setTagRequestHelperFactory_1__pO = (jp_this, jp_p_tagHelperFactoryInterface) => {
+and c_TableTag__m_setTagRequestHelperFactory_1__pO__xTagHelperFactoryInterface = (jp_this, jp_p_tagHelperFactoryInterface) => {
   let this = ref(jp_this)
   let p_tagHelperFactoryInterface = ref(jp_p_tagHelperFactoryInterface)
   let l_tagHelperFactoryInterface = ref(0.0)
@@ -116,7 +116,7 @@ and c_TableTag__m_getTagRequestHelperFactoryInterface_0 = (jp_this) => {
   let this = ref(jp_this)
     c_TableTag__uget_tagRequestHelperFactoryInterface(this.contents)
 }
-and c_TableTag__m_setCurrent_1__pO = (jp_this, jp_p_current) => {
+and c_TableTag__m_setCurrent_1__pO__xInteger = (jp_this, jp_p_current) => {
   let this = ref(jp_this)
   let p_current = ref(jp_p_current)
   let l_current = ref(0.0)
@@ -128,7 +128,7 @@ and c_TableTag__m_getCurrent_0 = (jp_this) => {
   let this = ref(jp_this)
     c_TableTag__uget_current(this.contents)
 }
-and c_TableTag__m_setTotal_1__pO = (jp_this, jp_p_total) => {
+and c_TableTag__m_setTotal_1__pO__xInteger = (jp_this, jp_p_total) => {
   let this = ref(jp_this)
   let p_total = ref(jp_p_total)
   let l_total = ref(0.0)

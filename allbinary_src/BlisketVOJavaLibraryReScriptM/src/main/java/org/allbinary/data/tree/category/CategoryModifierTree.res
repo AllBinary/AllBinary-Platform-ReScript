@@ -83,7 +83,7 @@ and c_CategoryModifierTree__new_1 = (jp_p_categoryFactoryInterface) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CategoryModifierTree__m_insert_2__pOO = (jp_this, jp_p_parentCategoryInterface, jp_p_newChildCategoryInterface) => {
+and c_CategoryModifierTree__m_insert_2__pOO__xCategoryInterface_CategoryInterface = (jp_this, jp_p_parentCategoryInterface, jp_p_newChildCategoryInterface) => {
   let this = ref(jp_this)
   let p_parentCategoryInterface = ref(jp_p_parentCategoryInterface)
   let p_newChildCategoryInterface = ref(jp_p_newChildCategoryInterface)
@@ -103,7 +103,7 @@ and c_CategoryModifierTree__m_insert_2__pOO = (jp_this, jp_p_parentCategoryInter
             }
           }
           if (jm_booleanValue_0(jm_isValid_0(l_parentCategoryInterface.contents)) != 0.0) {
-            ignore(jm_addChild_1__hO(l_parentCategoryInterface.contents, l_newChildCategoryInterface.contents))
+            ignore(jm_addChild_1__hO__xCategoryInterface(l_parentCategoryInterface.contents, l_newChildCategoryInterface.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -111,7 +111,7 @@ and c_CategoryModifierTree__m_insert_2__pOO = (jp_this, jp_p_parentCategoryInter
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_create_1__hO(c_CategoryModifierTree__uget_directory(this.contents), l_directoryToBeCreatedAbPath.contents))
+            ignore(jm_create_1__hO__xAbPath(c_CategoryModifierTree__uget_directory(this.contents), l_directoryToBeCreatedAbPath.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -121,11 +121,11 @@ and c_CategoryModifierTree__m_insert_2__pOO = (jp_this, jp_p_parentCategoryInter
                 throw(JBreak)
               }
             }
-            ignore(jm_save_1__hO(this.contents, l_parentCategoryInterface.contents))
+            ignore(jm_save_1__hO__xCategoryInterface(this.contents, l_parentCategoryInterface.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_save_1__hO(this.contents, l_newChildCategoryInterface.contents))
+            ignore(jm_save_1__hO__xCategoryInterface(this.contents, l_newChildCategoryInterface.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -158,7 +158,7 @@ and c_CategoryModifierTree__m_insert_2__pOO = (jp_this, jp_p_parentCategoryInter
   | JReturn(jrv) => jrv
   }
 }
-and c_CategoryModifierTree__m_delete_2__pOO = (jp_this, jp_p_parentCategoryInterface, jp_p_existingChildCategoryInterface) => {
+and c_CategoryModifierTree__m_delete_2__pOO__xCategoryInterface_CategoryInterface = (jp_this, jp_p_parentCategoryInterface, jp_p_existingChildCategoryInterface) => {
   let this = ref(jp_this)
   let p_parentCategoryInterface = ref(jp_p_parentCategoryInterface)
   let p_existingChildCategoryInterface = ref(jp_p_existingChildCategoryInterface)
@@ -172,7 +172,7 @@ and c_CategoryModifierTree__m_delete_2__pOO = (jp_this, jp_p_parentCategoryInter
     try {
       while true {
           if (jm_booleanValue_0(jm_isValid_0(l_parentCategoryInterface.contents)) != 0.0) {
-            ignore(jm_addChild_1__hO(l_parentCategoryInterface.contents, l_existingChildCategoryInterface.contents))
+            ignore(jm_addChild_1__hO__xCategoryInterface(l_parentCategoryInterface.contents, l_existingChildCategoryInterface.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -180,19 +180,19 @@ and c_CategoryModifierTree__m_delete_2__pOO = (jp_this, jp_p_parentCategoryInter
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_delete_1__hO(this.contents, l_existingChildCategoryInterface.contents))
+            ignore(jm_delete_1__hO__xCategoryInterface(this.contents, l_existingChildCategoryInterface.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_removeChild_1__hO(l_parentCategoryInterface.contents, l_existingChildCategoryInterface.contents))
+            ignore(jm_removeChild_1__hO__xCategoryInterface(l_parentCategoryInterface.contents, l_existingChildCategoryInterface.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_save_1__hO(this.contents, l_parentCategoryInterface.contents))
+            ignore(jm_save_1__hO__xCategoryInterface(this.contents, l_parentCategoryInterface.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_remove_1__hO(c_CategoryModifierTree__uget_directory(this.contents), l_directoryToBeDeletedAbPath.contents))
+            ignore(jm_remove_1__hO__xAbPath(c_CategoryModifierTree__uget_directory(this.contents), l_directoryToBeDeletedAbPath.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }

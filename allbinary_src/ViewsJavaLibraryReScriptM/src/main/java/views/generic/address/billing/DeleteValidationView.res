@@ -81,7 +81,7 @@ and c_DeleteValidationView__m_isValid_0 = (jp_this) => {
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(c_DeleteValidationView__uset_streetAddress(this.contents, jm_get_1__hO(l_billingAddressesEntity.contents, c_Integer__new_1(c_DeleteValidationView__uget_value(this.contents)))))
+      ignore(c_DeleteValidationView__uset_streetAddress(this.contents, jm_get_1__hO__xInteger(l_billingAddressesEntity.contents, c_Integer__new_1(c_DeleteValidationView__uget_value(this.contents)))))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -103,7 +103,7 @@ and c_DeleteValidationView__m_toValidationInfoDoc_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_DeleteValidationView__m_toValidationInfoNode_1__pO = (jp_this, jp_p_document) => {
+and c_DeleteValidationView__m_toValidationInfoNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)

@@ -62,7 +62,7 @@ and c_FileDomDataModel__new_1 = (jp_p_file) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_FileDomDataModel__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_FileDomDataModel__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -78,7 +78,7 @@ and c_FileDomDataModel__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    c_ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document.contents, jr_str(jr_lit("jls_aca5337dca3de218")), l_hashMap.contents)
+    c_ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap(l_document.contents, jr_str(jr_lit("jls_aca5337dca3de218")), l_hashMap.contents)
   } catch {
   | JReturn(jrv) => jrv
   }

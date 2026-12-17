@@ -105,7 +105,7 @@ and c_ViewPosition__m_getZ2_0 = (jp_this) => {
   let this = ref(jp_this)
     ji((jladd(jm_getZ_0(this.contents), jm_getDepth_0(c_ViewPosition__uget_allbinaryLayer(this.contents)))))
 }
-and c_ViewPosition__m_setAllbinaryLayer_1__pO = (jp_this, jp_p_allbinaryLayer) => {
+and c_ViewPosition__m_setAllbinaryLayer_1__pO__xAny = (jp_this, jp_p_allbinaryLayer) => {
   let this = ref(jp_this)
   let p_allbinaryLayer = ref(jp_p_allbinaryLayer)
   let l_allbinaryLayer = ref(0.0)

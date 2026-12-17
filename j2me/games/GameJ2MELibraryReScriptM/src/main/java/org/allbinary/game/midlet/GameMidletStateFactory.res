@@ -75,13 +75,13 @@ and c_GameMidletStateFactory__m_getCurrentGameState_0 = (jp_this) => {
   let this = ref(jp_this)
     c_GameMidletStateFactory__uget_currentGameState(this.contents)
 }
-and c_GameMidletStateFactory__m_setCurrentGameState_1__pO = (jp_this, jp_p_currentGameState) => {
+and c_GameMidletStateFactory__m_setCurrentGameState_1__pO__xGameState = (jp_this, jp_p_currentGameState) => {
   let this = ref(jp_this)
   let p_currentGameState = ref(jp_p_currentGameState)
   let l_currentGameState = ref(0.0)
   try {
     l_currentGameState := p_currentGameState.contents
-    ignore(jm_putF_3__hSOS(c_GameMidletStateFactory__uget_logUtil(this.contents), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jgetf_CURRENT(c_CommonLabels__s_getInstance_0())), jr_str(jr_lit("jls_66492a62e57b884a"))), jm_toString_1__hO(c_StringUtil__s_getInstance_0(), l_currentGameState.contents))), this.contents, jr_str(jr_lit("jls_d8b0b105055045b7"))))
+    ignore(jm_putF_3__hSOS(c_GameMidletStateFactory__uget_logUtil(this.contents), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jgetf_CURRENT(c_CommonLabels__s_getInstance_0())), jr_str(jr_lit("jls_66492a62e57b884a"))), jm_toString_1__hO__xGameState(c_StringUtil__s_getInstance_0(), l_currentGameState.contents))), this.contents, jr_str(jr_lit("jls_d8b0b105055045b7"))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

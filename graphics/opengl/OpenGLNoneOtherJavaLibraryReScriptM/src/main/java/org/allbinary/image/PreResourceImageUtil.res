@@ -71,14 +71,14 @@ and c_PreResourceImageUtil__s_getInstance_0 = () => {
     ignore(c_PreResourceImageUtil__clinit())
     c_PreResourceImageUtil__sget_instance()
 }
-and c_PreResourceImageUtil__m_encapsulate_1__pO = (jp_this, jp_p_image) => {
+and c_PreResourceImageUtil__m_encapsulate_1__pO__xImage = (jp_this, jp_p_image) => {
   let this = ref(jp_this)
   let p_image = ref(jp_p_image)
   let l_image = ref(0.0)
     l_image := p_image.contents
     l_image.contents
 }
-and c_PreResourceImageUtil__m_updateGL_2__pOO = (jp_this, jp_p_gl, jp_p_image) => {
+and c_PreResourceImageUtil__m_updateGL_2__pOO__xGL_Image = (jp_this, jp_p_gl, jp_p_image) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let p_image = ref(jp_p_image)
@@ -88,7 +88,7 @@ and c_PreResourceImageUtil__m_updateGL_2__pOO = (jp_this, jp_p_gl, jp_p_image) =
     l_image := p_image.contents
     0.0
 }
-and c_PreResourceImageUtil__m_update_2__pOO = (jp_this, jp_p_graphics, jp_p_image) => {
+and c_PreResourceImageUtil__m_update_2__pOO__xGraphics_Image = (jp_this, jp_p_graphics, jp_p_image) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_image = ref(jp_p_image)

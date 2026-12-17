@@ -60,7 +60,7 @@ and c_StoreThemeCategoryView__new_1 = (jp_p_categoryInterface) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_StoreThemeCategoryView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_StoreThemeCategoryView__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -69,11 +69,11 @@ and c_StoreThemeCategoryView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
   let l_themeValidationArray = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N68743 = ref(0.0)
+  let jfirst_N69871 = ref(0.0)
   let l_themeValidation = ref(0.0)
   try {
     l_document := p_document.contents
-    l_node := c_CategoryView__m_toXmlNode_1__hO(this.contents, l_document.contents)
+    l_node := c_CategoryView__m_toXmlNode_1__hO__xDocument(this.contents, l_document.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -85,31 +85,31 @@ and c_StoreThemeCategoryView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_Arrays__s_sort_2__hAO(l_themeValidationArray.contents, c_ThemeComparator__new_0()))
+    ignore(c_Arrays__s_sort_2__hAO__xThemeValidationA_ThemeComparator(l_themeValidationArray.contents, c_ThemeComparator__new_0()))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
     l_size := jr_alen(l_themeValidationArray.contents)
     l_index := 0.0
-    jfirst_N68743 := 1.0
-    if !((jfirst_N68743.contents != 0.0)) {
+    jfirst_N69871 := 1.0
+    if !((jfirst_N69871.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N68743 := 0.0
+    jfirst_N69871 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_themeValidation := jr_aget(l_themeValidationArray.contents, l_index.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_appendChild_1__hU(l_node.contents, jm_toXmlNode_1__hO(l_themeValidation.contents, l_document.contents)))
+          ignore(jm_appendChild_1__hU(l_node.contents, jm_toXmlNode_1__hO__xDocument(l_themeValidation.contents, l_document.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N68743.contents != 0.0)) {
+        if !((jfirst_N69871.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N68743 := 0.0
+        jfirst_N69871 := 0.0
       }
     } catch {
     | JBreak => ()

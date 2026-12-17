@@ -107,18 +107,18 @@ and c_Features__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_Features__m_addDefault_1__pO = (jp_this, jp_p_gameFeature) => {
+and c_Features__m_addDefault_1__pO__xFeature = (jp_this, jp_p_gameFeature) => {
   let this = ref(jp_this)
   let p_gameFeature = ref(jp_p_gameFeature)
   let l_gameFeature = ref(0.0)
   try {
     l_gameFeature := p_gameFeature.contents
-    ignore(jm_add_1__hO(this.contents, l_gameFeature.contents))
+    ignore(jm_add_1__hO__xFeature(this.contents, l_gameFeature.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    if (jnot(jm_contains_1__hO(c_Features__uget_defaultList(this.contents), l_gameFeature.contents)) != 0.0) {
-      ignore(jm_add_1__hO(c_Features__uget_defaultList(this.contents), l_gameFeature.contents))
+    if (jnot(jm_contains_1__hO__xFeature(c_Features__uget_defaultList(this.contents), l_gameFeature.contents)) != 0.0) {
+      ignore(jm_add_1__hO__xFeature(c_Features__uget_defaultList(this.contents), l_gameFeature.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -128,22 +128,22 @@ and c_Features__m_addDefault_1__pO = (jp_this, jp_p_gameFeature) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_Features__m_add_1__pO = (jp_this, jp_p_gameFeature) => {
+and c_Features__m_add_1__pO__xFeature = (jp_this, jp_p_gameFeature) => {
   let this = ref(jp_this)
   let p_gameFeature = ref(jp_p_gameFeature)
   let l_gameFeature = ref(0.0)
   try {
     l_gameFeature := p_gameFeature.contents
-    if (jnot(jm_contains_1__hO(c_Features__uget_list(this.contents), l_gameFeature.contents)) != 0.0) {
+    if (jnot(jm_contains_1__hO__xFeature(c_Features__uget_list(this.contents), l_gameFeature.contents)) != 0.0) {
       ignore(jm_putF_3__hSOS(c_Features__uget_logUtil(this.contents), jm_toString_0(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jgetf_START_LABEL(c_CommonLabels__s_getInstance_0())), jm_toString_0(l_gameFeature.contents))), this.contents, jgetf_ADD(c_Features__uget_commonStrings(this.contents))))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_add_1__hO(c_Features__uget_list(this.contents), l_gameFeature.contents))
+      ignore(jm_add_1__hO__xFeature(c_Features__uget_list(this.contents), l_gameFeature.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_fireEvent_1__hO(c_GameFeatureEventHandler__s_getInstance_0(), c_GameFeatureEvent__new_2(l_gameFeature.contents, jm_toString_0(l_gameFeature.contents))))
+      ignore(jm_fireEvent_1__hO__xGameFeatureEvent(c_GameFeatureEventHandler__s_getInstance_0(), c_GameFeatureEvent__new_2(l_gameFeature.contents, jm_toString_0(l_gameFeature.contents))))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -153,7 +153,7 @@ and c_Features__m_add_1__pO = (jp_this, jp_p_gameFeature) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_Features__m_removeDefault_1__pO = (jp_this, jp_p_gameFeature) => {
+and c_Features__m_removeDefault_1__pO__xFeature = (jp_this, jp_p_gameFeature) => {
   let this = ref(jp_this)
   let p_gameFeature = ref(jp_p_gameFeature)
   let l_gameFeature = ref(0.0)
@@ -163,11 +163,11 @@ and c_Features__m_removeDefault_1__pO = (jp_this, jp_p_gameFeature) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_remove_1__hO(this.contents, l_gameFeature.contents))
+    ignore(jm_remove_1__hO__xFeature(this.contents, l_gameFeature.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_remove_1__hO(c_Features__uget_defaultList(this.contents), l_gameFeature.contents))
+    ignore(jm_remove_1__hO__xFeature(c_Features__uget_defaultList(this.contents), l_gameFeature.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -176,22 +176,22 @@ and c_Features__m_removeDefault_1__pO = (jp_this, jp_p_gameFeature) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_Features__m_remove_1__pO = (jp_this, jp_p_gameFeature) => {
+and c_Features__m_remove_1__pO__xFeature = (jp_this, jp_p_gameFeature) => {
   let this = ref(jp_this)
   let p_gameFeature = ref(jp_p_gameFeature)
   let l_gameFeature = ref(0.0)
   try {
     l_gameFeature := p_gameFeature.contents
-    if (jm_contains_1__hO(c_Features__uget_list(this.contents), l_gameFeature.contents) != 0.0) {
+    if (jm_contains_1__hO__xFeature(c_Features__uget_list(this.contents), l_gameFeature.contents) != 0.0) {
       ignore(jm_putF_3__hSOS(c_Features__uget_logUtil(this.contents), jgetf_START(c_Features__uget_commonStrings(this.contents)), this.contents, jgetf_REMOVE(c_Features__uget_commonStrings(this.contents))))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_remove_1__hO(c_Features__uget_list(this.contents), l_gameFeature.contents))
+      ignore(jm_remove_1__hO__xFeature(c_Features__uget_list(this.contents), l_gameFeature.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_fireEvent_1__hO(c_GameFeatureEventHandler__s_getInstance_0(), c_GameFeatureEvent__new_2(l_gameFeature.contents, jm_toString_0(l_gameFeature.contents))))
+      ignore(jm_fireEvent_1__hO__xGameFeatureEvent(c_GameFeatureEventHandler__s_getInstance_0(), c_GameFeatureEvent__new_2(l_gameFeature.contents, jm_toString_0(l_gameFeature.contents))))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -314,33 +314,33 @@ and c_Features__m_init_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_Features__m_isDefault_1__pO = (jp_this, jp_p_gameFeature) => {
+and c_Features__m_isDefault_1__pO__xFeature = (jp_this, jp_p_gameFeature) => {
   let this = ref(jp_this)
   let p_gameFeature = ref(jp_p_gameFeature)
   let l_gameFeature = ref(0.0)
     l_gameFeature := p_gameFeature.contents
-    jm_contains_1__hO(c_Features__uget_defaultList(this.contents), l_gameFeature.contents)
+    jm_contains_1__hO__xFeature(c_Features__uget_defaultList(this.contents), l_gameFeature.contents)
 }
-and c_Features__m_isFeature_1__pO = (jp_this, jp_p_gameFeature) => {
+and c_Features__m_isFeature_1__pO__xFeature = (jp_this, jp_p_gameFeature) => {
   let this = ref(jp_this)
   let p_gameFeature = ref(jp_p_gameFeature)
   let l_gameFeature = ref(0.0)
     l_gameFeature := p_gameFeature.contents
-    jm_contains_1__hO(c_Features__uget_list(this.contents), l_gameFeature.contents)
+    jm_contains_1__hO__xFeature(c_Features__uget_list(this.contents), l_gameFeature.contents)
 }
-and c_Features__m_toggle_1__pO = (jp_this, jp_p_gameFeature) => {
+and c_Features__m_toggle_1__pO__xFeature = (jp_this, jp_p_gameFeature) => {
   let this = ref(jp_this)
   let p_gameFeature = ref(jp_p_gameFeature)
   let l_gameFeature = ref(0.0)
   try {
     l_gameFeature := p_gameFeature.contents
-    if (jm_isFeature_1__hO(this.contents, l_gameFeature.contents) != 0.0) {
-      ignore(jm_remove_1__hO(this.contents, l_gameFeature.contents))
+    if (jm_isFeature_1__hO__xFeature(this.contents, l_gameFeature.contents) != 0.0) {
+      ignore(jm_remove_1__hO__xFeature(this.contents, l_gameFeature.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
     } else {
-      ignore(jm_add_1__hO(this.contents, l_gameFeature.contents))
+      ignore(jm_add_1__hO__xFeature(this.contents, l_gameFeature.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }

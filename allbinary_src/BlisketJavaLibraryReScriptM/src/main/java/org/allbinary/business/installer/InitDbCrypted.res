@@ -336,7 +336,7 @@ and c_InitDbCrypted__m_addDatabases_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_idOutData := jm_getInstanceForAbFile_1__hO(c_DataOutputStreamFactory__s_getInstance_0(), l_file.contents)
+          l_idOutData := jm_getInstanceForAbFile_1__hO__xAbFile(c_DataOutputStreamFactory__s_getInstance_0(), l_file.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

@@ -84,7 +84,7 @@ and c_ThreadUtil__s_getInstance_0 = () => {
     ignore(c_ThreadUtil__clinit())
     c_ThreadUtil__sget_instance()
 }
-and c_ThreadUtil__m_isRunning_1__pO = (jp_this, jp_p_thread) => {
+and c_ThreadUtil__m_isRunning_1__pO__xThread = (jp_this, jp_p_thread) => {
   let this = ref(jp_this)
   let p_thread = ref(jp_p_thread)
   let l_thread = ref(0.0)
@@ -95,13 +95,13 @@ and c_ThreadUtil__m_isRunning_1__pO = (jp_this, jp_p_thread) => {
       0.0
     }
 }
-and c_ThreadUtil__m_join_1__pO = (jp_this, jp_p_thread) => {
+and c_ThreadUtil__m_join_1__pO__xThread = (jp_this, jp_p_thread) => {
   let this = ref(jp_this)
   let p_thread = ref(jp_p_thread)
   let l_thread = ref(0.0)
   try {
     l_thread := p_thread.contents
-    if (jm_isRunning_1__hO(c_ThreadUtil__s_getInstance_0(), l_thread.contents) != 0.0) {
+    if (jm_isRunning_1__hO__xThread(c_ThreadUtil__s_getInstance_0(), l_thread.contents) != 0.0) {
       ignore(jm_putF_3__hSOS(c_ThreadUtil__uget_logUtil(this.contents), jr_str(jr_lit("jls_2c3e22031e8f6cc5")), this.contents, c_ThreadUtil__uget_JOIN(this.contents)))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))

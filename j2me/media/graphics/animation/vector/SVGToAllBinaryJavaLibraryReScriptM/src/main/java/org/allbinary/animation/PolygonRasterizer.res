@@ -57,7 +57,7 @@ and c_PolygonRasterizer__s_getInstance_0 = () => {
     ignore(c_PolygonRasterizer__clinit())
     c_PolygonRasterizer__sget_instance()
 }
-and c_PolygonRasterizer__m_getPixelBuffer_6__pSAAAII = (jp_this, jp_p_svgPath, jp_p_pathX, jp_p_pathY, jp_p_pixelBuffer, jp_p_width, jp_p_height) => {
+and c_PolygonRasterizer__m_getPixelBuffer_6__pSAAAII__xString_intA_intA_intA_int_int = (jp_this, jp_p_svgPath, jp_p_pathX, jp_p_pathY, jp_p_pixelBuffer, jp_p_width, jp_p_height) => {
   let this = ref(jp_this)
   let p_svgPath = ref(jp_p_svgPath)
   let p_pathX = ref(jp_p_pathX)
@@ -81,7 +81,7 @@ and c_PolygonRasterizer__m_getPixelBuffer_6__pSAAAII = (jp_this, jp_p_svgPath, j
     l_pixelBuffer := p_pixelBuffer.contents
     l_width := p_width.contents
     l_height := p_height.contents
-    l_pointCount := c_PathParser__s_parsePath_4__hSAAI(l_svgPath.contents, l_pathX.contents, l_pathY.contents, jr_alen(l_pathX.contents))
+    l_pointCount := c_PathParser__s_parsePath_4__hSAAI__xString_intA_intA_int(l_svgPath.contents, l_pathX.contents, l_pathY.contents, jr_alen(l_pathX.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -108,7 +108,7 @@ and c_PolygonRasterizer__m_getPixelBuffer_6__pSAAAII = (jp_this, jp_p_svgPath, j
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_fillPolygon_7__hAAIAIII(c_PolygonRasterizer__s_getInstance_0(), l_pathX.contents, l_pathY.contents, l_pointCount.contents, l_pixelBuffer.contents, l_width.contents, l_height.contents, ji(4294902015.0)))
+    ignore(jm_fillPolygon_7__hAAIAIII__xintA_intA_int_intA_int_int_int(c_PolygonRasterizer__s_getInstance_0(), l_pathX.contents, l_pathY.contents, l_pointCount.contents, l_pixelBuffer.contents, l_width.contents, l_height.contents, ji(4294902015.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -117,7 +117,7 @@ and c_PolygonRasterizer__m_getPixelBuffer_6__pSAAAII = (jp_this, jp_p_svgPath, j
   | JReturn(jrv) => jrv
   }
 }
-and c_PolygonRasterizer__m_fillPolygon_7__pAAIAIII = (jp_this, jp_p_polyX, jp_p_polyY, jp_p_numPoints, jp_p_buffer, jp_p_width, jp_p_height, jp_p_colorRGB) => {
+and c_PolygonRasterizer__m_fillPolygon_7__pAAIAIII__xintA_intA_int_intA_int_int_int = (jp_this, jp_p_polyX, jp_p_polyY, jp_p_numPoints, jp_p_buffer, jp_p_width, jp_p_height, jp_p_colorRGB) => {
   let this = ref(jp_this)
   let p_polyX = ref(jp_p_polyX)
   let p_polyY = ref(jp_p_polyY)
@@ -412,7 +412,7 @@ and c_PolygonRasterizer__m_fillPolygon_7__pAAIAIII = (jp_this, jp_p_polyX, jp_p_
   | JReturn(jrv) => jrv
   }
 }
-and c_PolygonRasterizer__m_main_1__pA = (jp_this, jp_p_args) => {
+and c_PolygonRasterizer__m_main_1__pA__xStringA = (jp_this, jp_p_args) => {
   let this = ref(jp_this)
   let p_args = ref(jp_p_args)
   let l_args = ref(0.0)
@@ -439,7 +439,7 @@ and c_PolygonRasterizer__m_main_1__pA = (jp_this, jp_p_args) => {
       throw(JReturn(0.0))
     }
     l_svgPath := jr_str(jr_lit("jls_a672600a2b3c2d68"))
-    ignore(jm_getPixelBuffer_6__hSAAAII(c_PolygonRasterizer__s_getInstance_0(), l_svgPath.contents, l_pathX.contents, l_pathY.contents, l_pixelBuffer.contents, l_width.contents, l_height.contents))
+    ignore(jm_getPixelBuffer_6__hSAAAII__xString_intA_intA_intA_int_int(c_PolygonRasterizer__s_getInstance_0(), l_svgPath.contents, l_pathX.contents, l_pathY.contents, l_pixelBuffer.contents, l_width.contents, l_height.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

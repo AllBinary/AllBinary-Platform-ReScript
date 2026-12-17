@@ -64,7 +64,7 @@ and c_DynamicRaceTracksPathPrinter__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_DynamicRaceTracksPathPrinter__m_printAllPaths_3__pOOI = (jp_this, jp_p_raceTrackGeographicMapInterfaceFactoryInterface, jp_p_pathFindingInfo, jp_p_size) => {
+and c_DynamicRaceTracksPathPrinter__m_printAllPaths_3__pOOI__xRaceTrackGeographicMapInterfaceFactoryInterface_PathFindingInfo_int = (jp_this, jp_p_raceTrackGeographicMapInterfaceFactoryInterface, jp_p_pathFindingInfo, jp_p_size) => {
   let this = ref(jp_this)
   let p_raceTrackGeographicMapInterfaceFactoryInterface = ref(jp_p_raceTrackGeographicMapInterfaceFactoryInterface)
   let p_pathFindingInfo = ref(jp_p_pathFindingInfo)
@@ -104,7 +104,7 @@ and c_DynamicRaceTracksPathPrinter__m_printAllPaths_3__pOOI = (jp_this, jp_p_rac
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                ignore(jm_printPaths_1__hO(this.contents, l_list.contents))
+                ignore(jm_printPaths_1__hO__xBasicArrayList(this.contents, l_list.contents))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }

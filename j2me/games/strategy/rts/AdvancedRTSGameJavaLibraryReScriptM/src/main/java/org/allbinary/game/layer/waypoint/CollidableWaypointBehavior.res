@@ -60,7 +60,7 @@ and c_CollidableWaypointBehavior__new_1 = (jp_p_collidable) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CollidableWaypointBehavior__m_isCollision_2__pOO = (jp_this, jp_p_ownerLayer, jp_p_collisionLayer) => {
+and c_CollidableWaypointBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer = (jp_this, jp_p_ownerLayer, jp_p_collisionLayer) => {
   let this = ref(jp_this)
   let p_ownerLayer = ref(jp_p_ownerLayer)
   let p_collisionLayer = ref(jp_p_collisionLayer)
@@ -70,7 +70,7 @@ and c_CollidableWaypointBehavior__m_isCollision_2__pOO = (jp_this, jp_p_ownerLay
     l_collisionLayer := p_collisionLayer.contents
     0.0
 }
-and c_CollidableWaypointBehavior__m_collide_2__pOO = (jp_this, jp_p_ownerLayer, jp_p_collisionLayer) => {
+and c_CollidableWaypointBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer = (jp_this, jp_p_ownerLayer, jp_p_collisionLayer) => {
   let this = ref(jp_this)
   let p_ownerLayer = ref(jp_p_ownerLayer)
   let p_collisionLayer = ref(jp_p_collisionLayer)
@@ -80,7 +80,7 @@ and c_CollidableWaypointBehavior__m_collide_2__pOO = (jp_this, jp_p_ownerLayer, 
     l_collisionLayer := p_collisionLayer.contents
     0.0
 }
-and c_CollidableWaypointBehavior__m_isCollisionInterface_2__pOO = (jp_this, jp_p_ownerLayer, jp_p_collidableInterface) => {
+and c_CollidableWaypointBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface = (jp_this, jp_p_ownerLayer, jp_p_collidableInterface) => {
   let this = ref(jp_this)
   let p_ownerLayer = ref(jp_p_ownerLayer)
   let p_collidableInterface = ref(jp_p_collidableInterface)
@@ -90,7 +90,7 @@ and c_CollidableWaypointBehavior__m_isCollisionInterface_2__pOO = (jp_this, jp_p
     l_collidableInterface := p_collidableInterface.contents
     0.0
 }
-and c_CollidableWaypointBehavior__m_collideInterface_2__pOO = (jp_this, jp_p_ownerLayer, jp_p_collidableInterface) => {
+and c_CollidableWaypointBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface = (jp_this, jp_p_ownerLayer, jp_p_collidableInterface) => {
   let this = ref(jp_this)
   let p_ownerLayer = ref(jp_p_ownerLayer)
   let p_collidableInterface = ref(jp_p_collidableInterface)

@@ -71,7 +71,7 @@ and c_LinePathRelativeAnimation__s_getInstance_0 = () => {
     ignore(c_LinePathRelativeAnimation__clinit())
     c_LinePathRelativeAnimation__sget_instanceC()
 }
-and c_LinePathRelativeAnimation__m_paint_4__pOOOO = (jp_this, jp_p_graphics, jp_p_point, jp_p_nextPoint, jp_p_tiledLayer) => {
+and c_LinePathRelativeAnimation__m_paint_4__pOOOO__xGraphics_GPoint_GPoint_Layer = (jp_this, jp_p_graphics, jp_p_point, jp_p_nextPoint, jp_p_tiledLayer) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_point = ref(jp_p_point)

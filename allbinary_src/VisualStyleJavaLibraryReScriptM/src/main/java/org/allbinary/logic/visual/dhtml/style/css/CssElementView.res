@@ -110,7 +110,7 @@ and c_CssElementView__init_1 = (jp_this, jp_p_node) => {
     l_valueNode := c_DomSearchHelper__s_getNode_2__hSU(c_DomData__sget_VALUE(), jm_getChildNodes_0(l_node.contents))
     try {
       while !((jexc.contents != 0.0)) {
-          ignore(c_CssElementView__uset_value(this.contents, c_DomNodeHelper__s_getTextNodeValue_1__hO(l_valueNode.contents)))
+          ignore(c_CssElementView__uset_value(this.contents, c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_valueNode.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -119,7 +119,7 @@ and c_CssElementView__init_1 = (jp_this, jp_p_node) => {
             throw(JBreak)
           }
           if (l_titleValueNode.contents != 0.0) {
-            ignore(c_CssElementView__uset_title(this.contents, c_DomNodeHelper__s_getTextNodeValue_1__hO(l_titleValueNode.contents)))
+            ignore(c_CssElementView__uset_title(this.contents, c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_titleValueNode.contents)))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -135,7 +135,7 @@ and c_CssElementView__init_1 = (jp_this, jp_p_node) => {
             throw(JBreak)
           }
           if (l_descriptionValueNode.contents != 0.0) {
-            ignore(c_CssElementView__uset_description(this.contents, c_DomNodeHelper__s_getTextNodeValue_1__hO(l_descriptionValueNode.contents)))
+            ignore(c_CssElementView__uset_description(this.contents, c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_descriptionValueNode.contents)))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -161,7 +161,7 @@ and c_CssElementView__init_1 = (jp_this, jp_p_node) => {
               throw(JBreak)
             }
           }
-          ignore(c_CssElementView__uset_cssElementVector(this.contents, c_CssElementsValidationFactory__s_getInstance_1__hO(l_cssElementStyleNodeVector.contents)))
+          ignore(c_CssElementView__uset_cssElementVector(this.contents, c_CssElementsValidationFactory__s_getInstance_1__hO__xBasicArrayList(l_cssElementStyleNodeVector.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -169,7 +169,7 @@ and c_CssElementView__init_1 = (jp_this, jp_p_node) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(c_CssElementView__uset_cssPropertyVector(this.contents, c_CssPropertiesValidationFactory__s_getInstance_1__hO(l_nodeList.contents)))
+          ignore(c_CssElementView__uset_cssPropertyVector(this.contents, c_CssPropertiesValidationFactory__s_getInstance_1__hO__xNodeList(l_nodeList.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -245,7 +245,7 @@ and c_CssElementView__m_toHashMap_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CssElementView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_CssElementView__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -253,10 +253,10 @@ and c_CssElementView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
   let l_node = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N73196 = ref(0.0)
+  let jfirst_N74494 = ref(0.0)
   let l_cssPropertyDomNodeInterface = ref(0.0)
   let l_size2 = ref(0.0)
-  let jfirst_N73438 = ref(0.0)
+  let jfirst_N74736 = ref(0.0)
   let l_cssElementDomNodeInterface = ref(0.0)
   try {
     l_document := p_document.contents
@@ -270,7 +270,7 @@ and c_CssElementView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
         throw(JReturn(0.0))
       }
     }
-    l_node := c_ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document.contents, jgetf_NAME(c_CssElementData__s_getInstance_0()), l_hashMap.contents)
+    l_node := c_ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap(l_document.contents, jgetf_NAME(c_CssElementData__s_getInstance_0()), l_hashMap.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -279,25 +279,25 @@ and c_CssElementView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N73196 := 1.0
-    if !((jfirst_N73196.contents != 0.0)) {
+    jfirst_N74494 := 1.0
+    if !((jfirst_N74494.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N73196 := 0.0
+    jfirst_N74494 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_cssPropertyDomNodeInterface := jm_get_1__hI(c_CssElementView__uget_cssPropertyVector(this.contents), l_index.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_appendChild_1__hU(l_node.contents, jm_toXmlNode_1__hO(l_cssPropertyDomNodeInterface.contents, l_document.contents)))
+          ignore(jm_appendChild_1__hU(l_node.contents, jm_toXmlNode_1__hO__xDocument(l_cssPropertyDomNodeInterface.contents, l_document.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N73196.contents != 0.0)) {
+        if !((jfirst_N74494.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N73196 := 0.0
+        jfirst_N74494 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -310,25 +310,25 @@ and c_CssElementView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N73438 := 1.0
-    if !((jfirst_N73438.contents != 0.0)) {
+    jfirst_N74736 := 1.0
+    if !((jfirst_N74736.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N73438 := 0.0
+    jfirst_N74736 := 0.0
     try {
       while !(!((l_index.contents < l_size2.contents))) {
           l_cssElementDomNodeInterface := jm_get_1__hI(c_CssElementView__uget_cssElementVector(this.contents), l_index.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_appendChild_1__hU(l_node.contents, jm_toXmlNode_1__hO(l_cssElementDomNodeInterface.contents, l_document.contents)))
+          ignore(jm_appendChild_1__hU(l_node.contents, jm_toXmlNode_1__hO__xDocument(l_cssElementDomNodeInterface.contents, l_document.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N73438.contents != 0.0)) {
+        if !((jfirst_N74736.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N73438 := 0.0
+        jfirst_N74736 := 0.0
       }
     } catch {
     | JBreak => ()

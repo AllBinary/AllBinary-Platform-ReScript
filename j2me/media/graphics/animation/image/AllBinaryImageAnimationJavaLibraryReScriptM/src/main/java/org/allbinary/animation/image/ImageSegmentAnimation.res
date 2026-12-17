@@ -131,7 +131,7 @@ and c_ImageSegmentAnimation__m_getSize_0 = (jp_this) => {
   let this = ref(jp_this)
     jm_getSize_0(c_ImageSegmentAnimation__uget_circularIndexUtil(this.contents))
 }
-and c_ImageSegmentAnimation__m_setSequence_1__pA = (jp_this, jp_p_sequenceArray) => {
+and c_ImageSegmentAnimation__m_setSequence_1__pA__xintA = (jp_this, jp_p_sequenceArray) => {
   let this = ref(jp_this)
   let p_sequenceArray = ref(jp_p_sequenceArray)
   let l_sequenceArray = ref(0.0)
@@ -143,7 +143,7 @@ and c_ImageSegmentAnimation__m_getSequence_0 = (jp_this) => {
   let this = ref(jp_this)
     c_ImageSegmentAnimation__uget_sequenceArray(this.contents)
 }
-and c_ImageSegmentAnimation__m_paintXY_3__pOII = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
+and c_ImageSegmentAnimation__m_paintXY_3__pOII__xGraphics_int_int = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_x = ref(jp_p_x)

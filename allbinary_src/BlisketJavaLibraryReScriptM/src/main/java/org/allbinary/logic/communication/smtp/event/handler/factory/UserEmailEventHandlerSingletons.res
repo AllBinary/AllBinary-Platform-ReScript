@@ -95,7 +95,7 @@ and c_UserEmailEventHandlerSingletons__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_UserEmailEventHandlerSingletons__m_getInstance_3__pOOO = (jp_this, jp_p_abeClientInformation, jp_p_userEmailEventNameData, jp_p_userInterface) => {
+and c_UserEmailEventHandlerSingletons__m_getInstance_3__pOOO__xAbeClientInformationInterface_UserEmailEventNameData_UserInterface = (jp_this, jp_p_abeClientInformation, jp_p_userEmailEventNameData, jp_p_userInterface) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let p_userEmailEventNameData = ref(jp_p_userEmailEventNameData)
@@ -116,7 +116,7 @@ and c_UserEmailEventHandlerSingletons__m_getInstance_3__pOOO = (jp_this, jp_p_ab
         throw(JReturn(0.0))
       }
     }
-    l_userEmailEventHandler := jm_get_1__hO(c_UserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap(this.contents), l_userEmailEventNameData.contents)
+    l_userEmailEventHandler := jm_get_1__hO__xUserEmailEventNameData(c_UserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap(this.contents), l_userEmailEventNameData.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -131,19 +131,19 @@ and c_UserEmailEventHandlerSingletons__m_getInstance_3__pOOO = (jp_this, jp_p_ab
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      l_vector := c_EmailEventHandlerUtil__s_getUserEmailEventListenerVector_3__hOOO(l_abeClientInformation.contents, l_userEmailEventNameData.contents, l_userInterface.contents)
+      l_vector := c_EmailEventHandlerUtil__s_getUserEmailEventListenerVector_3__hOOO__xAbeClientInformationInterface_UserEmailEventNameData_UserInterface(l_abeClientInformation.contents, l_userEmailEventNameData.contents, l_userInterface.contents)
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_addListener_1__hO(l_newUserEmailEventHandler.contents, l_vector.contents))
+      ignore(jm_addListener_1__hO__xBasicArrayList(l_newUserEmailEventHandler.contents, l_vector.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_addListener_1__hO(l_newUserEmailEventHandler.contents, c_LogUserEmailEventListenerModule__new_0()))
+      ignore(jm_addListener_1__hO__xLogUserEmailEventListenerModule(l_newUserEmailEventHandler.contents, c_LogUserEmailEventListenerModule__new_0()))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_put_2__hOO(c_UserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap(this.contents), l_userEmailEventNameData.contents, l_newUserEmailEventHandler.contents))
+      ignore(jm_put_2__hOO__xUserEmailEventNameData_UserEmailEventHandler(c_UserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap(this.contents), l_userEmailEventNameData.contents, l_newUserEmailEventHandler.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }

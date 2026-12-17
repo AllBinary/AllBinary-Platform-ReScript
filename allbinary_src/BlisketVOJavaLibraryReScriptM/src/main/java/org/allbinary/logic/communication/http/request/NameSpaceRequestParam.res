@@ -93,7 +93,7 @@ and c_NameSpaceRequestParam__init_2 = (jp_this, jp_p_nameSpace, jp_p_value) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_nameSpaceWithPropertiesVector := jm_getTokensFromString_2__hSO(l_sepTokenizer.contents, l_packages.contents, c_BasicArrayListD__new_0())
+    l_nameSpaceWithPropertiesVector := jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_sepTokenizer.contents, l_packages.contents, c_BasicArrayListD__new_0())
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -127,7 +127,7 @@ and c_NameSpaceRequestParam__init_2 = (jp_this, jp_p_nameSpace, jp_p_value) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_nameSpaceAndPropertiesVector := jm_getTokensFromString_2__hSO(l_nameSpaceAndPropertiesTokenizer.contents, l_nameSpaceWithProperties.contents, l_list.contents)
+          l_nameSpaceAndPropertiesVector := jm_getTokensFromString_2__hSO__xString_BasicArrayList(l_nameSpaceAndPropertiesTokenizer.contents, l_nameSpaceWithProperties.contents, l_list.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -161,7 +161,7 @@ and c_NameSpaceRequestParam__init_2 = (jp_this, jp_p_nameSpace, jp_p_value) => {
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
-              ignore(jm_put_2__hSO(c_NameSpaceRequestParam__uget_nameSpacePropertiesHashMap(this.contents), jr_strOfLong(l_packageIndex.contents), l_packagePropertiesHashMap.contents))
+              ignore(jm_put_2__hSO__xString_HashMap(c_NameSpaceRequestParam__uget_nameSpacePropertiesHashMap(this.contents), jr_strOfLong(l_packageIndex.contents), l_packagePropertiesHashMap.contents))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
@@ -284,7 +284,7 @@ and c_NameSpaceRequestParam__m_generatePackagePropertiesHashMap_1__pS = (jp_this
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_propertyVector := jm_getTokensFromString_2__hSO(l_propertiesTokenizer.contents, l_properties.contents, c_BasicArrayListD__new_0())
+    l_propertyVector := jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_propertiesTokenizer.contents, l_properties.contents, c_BasicArrayListD__new_0())
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -311,7 +311,7 @@ and c_NameSpaceRequestParam__m_generatePackagePropertiesHashMap_1__pS = (jp_this
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_propertyNameValueVector := jm_getTokensFromString_2__hSO(l_propertyTokenizer.contents, l_property.contents, l_list.contents)
+          l_propertyNameValueVector := jm_getTokensFromString_2__hSO__xString_BasicArrayList(l_propertyTokenizer.contents, l_property.contents, l_list.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

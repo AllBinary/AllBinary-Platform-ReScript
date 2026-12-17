@@ -65,7 +65,7 @@ and c_XmlRpcClient__m_setBasicAuthentication_2__pSS = (jp_this, jp_p_user, jp_p_
     l_password := p_password.contents
     0.0
 }
-and c_XmlRpcClient__m_execute_2__pSO = (jp_this, jp_p_method, jp_p_params) => {
+and c_XmlRpcClient__m_execute_2__pSO__xString_BasicArrayList = (jp_this, jp_p_method, jp_p_params) => {
   let this = ref(jp_this)
   let p_method = ref(jp_p_method)
   let p_params = ref(jp_p_params)
@@ -75,7 +75,7 @@ and c_XmlRpcClient__m_execute_2__pSO = (jp_this, jp_p_method, jp_p_params) => {
     l_params := p_params.contents
     jgetf_NULL_OBJECT(c_NullUtil__s_getInstance_0())
 }
-and c_XmlRpcClient__m_executeWithCrypt_3__pSOO = (jp_this, jp_p_method, jp_p_params, jp_p_cryptInterface) => {
+and c_XmlRpcClient__m_executeWithCrypt_3__pSOO__xString_BasicArrayList_CryptInterface = (jp_this, jp_p_method, jp_p_params, jp_p_cryptInterface) => {
   let this = ref(jp_this)
   let p_method = ref(jp_p_method)
   let p_params = ref(jp_p_params)

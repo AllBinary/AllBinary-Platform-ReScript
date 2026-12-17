@@ -82,14 +82,14 @@ and c_NoHardware__m_toString_0 = (jp_this) => {
   let this = ref(jp_this)
     jr_str(jr_lit("jls_fec765d995532428"))
 }
-and c_NoHardware__m_compareTo_1__pO = (jp_this, jp_p_hardwareInterface) => {
+and c_NoHardware__m_compareTo_1__pO__xHardwareInterface = (jp_this, jp_p_hardwareInterface) => {
   let this = ref(jp_this)
   let p_hardwareInterface = ref(jp_p_hardwareInterface)
   let l_hardwareInterface = ref(0.0)
     l_hardwareInterface := p_hardwareInterface.contents
     1.0
 }
-and c_NoHardware__m_difference_1__pO = (jp_this, jp_p_hardwareInterface) => {
+and c_NoHardware__m_difference_1__pO__xHardwareInterface = (jp_this, jp_p_hardwareInterface) => {
   let this = ref(jp_this)
   let p_hardwareInterface = ref(jp_p_hardwareInterface)
   let l_hardwareInterface = ref(0.0)

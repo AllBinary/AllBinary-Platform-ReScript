@@ -160,25 +160,25 @@ and c_MyCanvas__m_getCommandStack_0 = (jp_this) => {
   let this = ref(jp_this)
     c_MyCanvas__uget_commandStack(this.contents)
 }
-and c_MyCanvas__m_isCommand_1__pO = (jp_this, jp_p_command) => {
+and c_MyCanvas__m_isCommand_1__pO__xCommand = (jp_this, jp_p_command) => {
   let this = ref(jp_this)
   let p_command = ref(jp_p_command)
   let l_command = ref(0.0)
     l_command := p_command.contents
-    jm_contains_1__hO(c_MyCanvas__uget_commandStack(this.contents), l_command.contents)
+    jm_contains_1__hO__xCommand(c_MyCanvas__uget_commandStack(this.contents), l_command.contents)
 }
-and c_MyCanvas__m_addCommand_1__pO = (jp_this, jp_p_command) => {
+and c_MyCanvas__m_addCommand_1__pO__xCommand = (jp_this, jp_p_command) => {
   let this = ref(jp_this)
   let p_command = ref(jp_p_command)
   let l_command = ref(0.0)
   try {
     l_command := p_command.contents
-    if (jnot(jm_contains_1__hO(c_MyCanvas__uget_commandStack(this.contents), l_command.contents)) != 0.0) {
-      ignore(jm_push_1__hO(c_MyCanvas__uget_commandStack(this.contents), l_command.contents))
+    if (jnot(jm_contains_1__hO__xCommand(c_MyCanvas__uget_commandStack(this.contents), l_command.contents)) != 0.0) {
+      ignore(jm_push_1__hO__xCommand(c_MyCanvas__uget_commandStack(this.contents), l_command.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(c_Canvas__m_addCommand_1__hO(this.contents, l_command.contents))
+      ignore(c_Canvas__m_addCommand_1__hO__xCommand(this.contents, l_command.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -188,17 +188,17 @@ and c_MyCanvas__m_addCommand_1__pO = (jp_this, jp_p_command) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MyCanvas__m_removeCommand_1__pO = (jp_this, jp_p_command) => {
+and c_MyCanvas__m_removeCommand_1__pO__xCommand = (jp_this, jp_p_command) => {
   let this = ref(jp_this)
   let p_command = ref(jp_p_command)
   let l_command = ref(0.0)
   try {
     l_command := p_command.contents
-    ignore(jm_removeElement_1__hO(c_MyCanvas__uget_commandStack(this.contents), l_command.contents))
+    ignore(jm_removeElement_1__hO__xCommand(c_MyCanvas__uget_commandStack(this.contents), l_command.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_Canvas__m_removeCommand_1__hO(this.contents, l_command.contents))
+    ignore(c_Canvas__m_removeCommand_1__hO__xCommand(this.contents, l_command.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -211,28 +211,28 @@ and c_MyCanvas__m_removeAllCommands_0 = (jp_this) => {
   let this = ref(jp_this)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N80596 = ref(0.0)
+  let jfirst_N80708 = ref(0.0)
   try {
     l_size := jm_size_0(c_MyCanvas__uget_commandStack(this.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N80596 := 1.0
-    if !((jfirst_N80596.contents != 0.0)) {
+    jfirst_N80708 := 1.0
+    if !((jfirst_N80708.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N80596 := 0.0
+    jfirst_N80708 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
-          ignore(c_Canvas__m_removeCommand_1__hO(this.contents, jm_pop_0(c_MyCanvas__uget_commandStack(this.contents))))
+          ignore(c_Canvas__m_removeCommand_1__hO__xCommand(this.contents, jm_pop_0(c_MyCanvas__uget_commandStack(this.contents))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N80596.contents != 0.0)) {
+        if !((jfirst_N80708.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N80596 := 0.0
+        jfirst_N80708 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -245,13 +245,13 @@ and c_MyCanvas__m_removeAllCommands_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MyCanvas__m_setCommandListener_1__pO = (jp_this, jp_p_l) => {
+and c_MyCanvas__m_setCommandListener_1__pO__xCommandListener = (jp_this, jp_p_l) => {
   let this = ref(jp_this)
   let p_l = ref(jp_p_l)
   let l_l = ref(0.0)
   try {
     l_l := p_l.contents
-    ignore(c_Canvas__m_setCommandListener_1__hO(this.contents, l_l.contents))
+    ignore(c_Canvas__m_setCommandListener_1__hO__xCommandListener(this.contents, l_l.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -341,21 +341,21 @@ and c_MyCanvas__m_process_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MyCanvas__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_MyCanvas__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
     l_graphics := p_graphics.contents
     0.0
 }
-and c_MyCanvas__m_draw_1__pO = (jp_this, jp_p_graphics) => {
+and c_MyCanvas__m_draw_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
     l_graphics := p_graphics.contents
     0.0
 }
-and c_MyCanvas__m_hasChild_1__pO = (jp_this, jp_p_displayable) => {
+and c_MyCanvas__m_hasChild_1__pO__xMyCanvas = (jp_this, jp_p_displayable) => {
   let this = ref(jp_this)
   let p_displayable = ref(jp_p_displayable)
   let l_displayable = ref(0.0)
@@ -466,7 +466,7 @@ and c_MyCanvas__m_pointerReleased_2__pII = (jp_this, jp_p_x, jp_p_y) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MyCanvas__m_nextSong_3__pOII = (jp_this, jp_p_nextSongSound, jp_p_leftVolume, jp_p_rightVolume) => {
+and c_MyCanvas__m_nextSong_3__pOII__xSound_int_int = (jp_this, jp_p_nextSongSound, jp_p_leftVolume, jp_p_rightVolume) => {
   let this = ref(jp_this)
   let p_nextSongSound = ref(jp_p_nextSongSound)
   let p_leftVolume = ref(jp_p_leftVolume)

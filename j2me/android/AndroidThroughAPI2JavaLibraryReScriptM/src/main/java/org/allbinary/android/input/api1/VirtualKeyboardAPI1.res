@@ -84,13 +84,13 @@ and c_VirtualKeyboardAPI1__new_1 = (jp_p_activity) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_VirtualKeyboardAPI1__m_onVirtualKeyboardEvent_1__pO = (jp_this, jp_p_virtualKeyboardEvent) => {
+and c_VirtualKeyboardAPI1__m_onVirtualKeyboardEvent_1__pO__xVirtualKeyboardEvent = (jp_this, jp_p_virtualKeyboardEvent) => {
   let this = ref(jp_this)
   let p_virtualKeyboardEvent = ref(jp_p_virtualKeyboardEvent)
   let l_virtualKeyboardEvent = ref(0.0)
   try {
     l_virtualKeyboardEvent := p_virtualKeyboardEvent.contents
-    ignore(c_VirtualKeyboard__m_onVirtualKeyboardEvent_1__hO(this.contents, l_virtualKeyboardEvent.contents))
+    ignore(c_VirtualKeyboard__m_onVirtualKeyboardEvent_1__hO__xVirtualKeyboardEvent(this.contents, l_virtualKeyboardEvent.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -99,13 +99,13 @@ and c_VirtualKeyboardAPI1__m_onVirtualKeyboardEvent_1__pO = (jp_this, jp_p_virtu
   | JReturn(jrv) => jrv
   }
 }
-and c_VirtualKeyboardAPI1__m_onEvent_1__pO = (jp_this, jp_p_eventObject) => {
+and c_VirtualKeyboardAPI1__m_onEvent_1__pO__xAllBinaryEventObject = (jp_this, jp_p_eventObject) => {
   let this = ref(jp_this)
   let p_eventObject = ref(jp_p_eventObject)
   let l_eventObject = ref(0.0)
   try {
     l_eventObject := p_eventObject.contents
-    ignore(c_VirtualKeyboard__m_onEvent_1__hO(this.contents, l_eventObject.contents))
+    ignore(c_VirtualKeyboard__m_onEvent_1__hO__xAllBinaryEventObject(this.contents, l_eventObject.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

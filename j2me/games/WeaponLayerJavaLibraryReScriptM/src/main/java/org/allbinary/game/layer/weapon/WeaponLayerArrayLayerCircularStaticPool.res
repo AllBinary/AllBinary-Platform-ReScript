@@ -99,14 +99,14 @@ and c_WeaponLayerArrayLayerCircularStaticPool__s_getInstance_0 = () => {
 and c_WeaponLayerArrayLayerCircularStaticPool__m_init_0 = (jp_this) => {
   let this = ref(jp_this)
   let l_index = ref(0.0)
-  let jfirst_N72117 = ref(0.0)
+  let jfirst_N72132 = ref(0.0)
   try {
     l_index := 0.0
-    jfirst_N72117 := 1.0
-    if !((jfirst_N72117.contents != 0.0)) {
+    jfirst_N72132 := 1.0
+    if !((jfirst_N72132.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N72117 := 0.0
+    jfirst_N72132 := 0.0
     try {
       while !(!((l_index.contents < c_WeaponLayerArrayLayerCircularStaticPool__uget_MAX(this.contents)))) {
           ignore(jr_aset(c_WeaponLayerArrayLayerCircularStaticPool__uget_WEAPONLAYER_ARRAY(this.contents), l_index.contents, jr_newArray(1.0)))
@@ -121,10 +121,10 @@ and c_WeaponLayerArrayLayerCircularStaticPool__m_init_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N72117.contents != 0.0)) {
+        if !((jfirst_N72132.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N72117 := 0.0
+        jfirst_N72132 := 0.0
       }
     } catch {
     | JBreak => ()

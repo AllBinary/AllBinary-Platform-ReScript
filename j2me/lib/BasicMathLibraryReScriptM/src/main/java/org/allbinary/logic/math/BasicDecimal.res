@@ -129,7 +129,7 @@ and c_BasicDecimal__m_setlong_1__pL = (jp_this, jp_p_value) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicDecimal__m_set_1__pO = (jp_this, jp_p_bigDecimal) => {
+and c_BasicDecimal__m_set_1__pO__xBasicDecimal = (jp_this, jp_p_bigDecimal) => {
   let this = ref(jp_this)
   let p_bigDecimal = ref(jp_p_bigDecimal)
   let l_bigDecimal = ref(0.0)
@@ -180,7 +180,7 @@ and c_BasicDecimal__m_addlong_1__pL = (jp_this, jp_p_value) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicDecimal__m_add_1__pO = (jp_this, jp_p_bigDecimal) => {
+and c_BasicDecimal__m_add_1__pO__xBasicDecimal = (jp_this, jp_p_bigDecimal) => {
   let this = ref(jp_this)
   let p_bigDecimal = ref(jp_p_bigDecimal)
   let l_bigDecimal = ref(0.0)
@@ -231,7 +231,7 @@ and c_BasicDecimal__m_subtractlong_1__pL = (jp_this, jp_p_value) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicDecimal__m_subtract_1__pO = (jp_this, jp_p_bigDecimal) => {
+and c_BasicDecimal__m_subtract_1__pO__xBasicDecimal = (jp_this, jp_p_bigDecimal) => {
   let this = ref(jp_this)
   let p_bigDecimal = ref(jp_p_bigDecimal)
   let l_bigDecimal = ref(0.0)
@@ -282,7 +282,7 @@ and c_BasicDecimal__m_multiplylong_1__pL = (jp_this, jp_p_value) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicDecimal__m_multiply_1__pO = (jp_this, jp_p_bigDecimal) => {
+and c_BasicDecimal__m_multiply_1__pO__xBasicDecimal = (jp_this, jp_p_bigDecimal) => {
   let this = ref(jp_this)
   let p_bigDecimal = ref(jp_p_bigDecimal)
   let l_bigDecimal = ref(0.0)
@@ -333,7 +333,7 @@ and c_BasicDecimal__m_dividelong_1__pL = (jp_this, jp_p_value) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicDecimal__m_divide_1__pO = (jp_this, jp_p_bigDecimal) => {
+and c_BasicDecimal__m_divide_1__pO__xBasicDecimal = (jp_this, jp_p_bigDecimal) => {
   let this = ref(jp_this)
   let p_bigDecimal = ref(jp_p_bigDecimal)
   let l_bigDecimal = ref(0.0)

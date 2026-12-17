@@ -55,14 +55,14 @@ and c_PlatformImage__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_PlatformImage__m_getImage_1__pO = (jp_this, jp_p_graphicsSurface2) => {
+and c_PlatformImage__m_getImage_1__pO__xAny = (jp_this, jp_p_graphicsSurface2) => {
   let this = ref(jp_this)
   let p_graphicsSurface2 = ref(jp_p_graphicsSurface2)
   let l_graphicsSurface2 = ref(0.0)
     l_graphicsSurface2 := p_graphicsSurface2.contents
     c_NullImage__sget_NULL_IMAGE()
 }
-and c_PlatformImage__m_getSurfaceWidth_2__pOI = (jp_this, jp_p_graphicsSurface2, jp_p_width) => {
+and c_PlatformImage__m_getSurfaceWidth_2__pOI__xAny_int = (jp_this, jp_p_graphicsSurface2, jp_p_width) => {
   let this = ref(jp_this)
   let p_graphicsSurface2 = ref(jp_p_graphicsSurface2)
   let p_width = ref(jp_p_width)
@@ -72,7 +72,7 @@ and c_PlatformImage__m_getSurfaceWidth_2__pOI = (jp_this, jp_p_graphicsSurface2,
     l_width := p_width.contents
     l_width.contents
 }
-and c_PlatformImage__m_getSurfaceHeight_2__pOI = (jp_this, jp_p_graphicsSurface2, jp_p_height) => {
+and c_PlatformImage__m_getSurfaceHeight_2__pOI__xAny_int = (jp_this, jp_p_graphicsSurface2, jp_p_height) => {
   let this = ref(jp_this)
   let p_graphicsSurface2 = ref(jp_p_graphicsSurface2)
   let p_height = ref(jp_p_height)
@@ -82,7 +82,7 @@ and c_PlatformImage__m_getSurfaceHeight_2__pOI = (jp_this, jp_p_graphicsSurface2
     l_height := p_height.contents
     l_height.contents
 }
-and c_PlatformImage__m_getWidth_2__pOI = (jp_this, jp_p_image, jp_p_width) => {
+and c_PlatformImage__m_getWidth_2__pOI__xImage_int = (jp_this, jp_p_image, jp_p_width) => {
   let this = ref(jp_this)
   let p_image = ref(jp_p_image)
   let p_width = ref(jp_p_width)
@@ -92,7 +92,7 @@ and c_PlatformImage__m_getWidth_2__pOI = (jp_this, jp_p_image, jp_p_width) => {
     l_width := p_width.contents
     l_width.contents
 }
-and c_PlatformImage__m_getHeight_2__pOI = (jp_this, jp_p_image, jp_p_height) => {
+and c_PlatformImage__m_getHeight_2__pOI__xImage_int = (jp_this, jp_p_image, jp_p_height) => {
   let this = ref(jp_this)
   let p_image = ref(jp_p_image)
   let p_height = ref(jp_p_height)
@@ -102,7 +102,7 @@ and c_PlatformImage__m_getHeight_2__pOI = (jp_this, jp_p_image, jp_p_height) => 
     l_height := p_height.contents
     l_height.contents
 }
-and c_PlatformImage__m_getGraphics_4__pOIIO = (jp_this, jp_p_graphicsSurface, jp_p_width, jp_p_height, jp_p_image) => {
+and c_PlatformImage__m_getGraphics_4__pOIIO__xAny_int_int_Image = (jp_this, jp_p_graphicsSurface, jp_p_width, jp_p_height, jp_p_image) => {
   let this = ref(jp_this)
   let p_graphicsSurface = ref(jp_p_graphicsSurface)
   let p_width = ref(jp_p_width)
@@ -126,7 +126,7 @@ and c_PlatformImage__m_getGraphics_4__pOIIO = (jp_this, jp_p_graphicsSurface, jp
   | JReturn(jrv) => jrv
   }
 }
-and c_PlatformImage__m_drawImage_6__pOIIIOO = (jp_this, jp_p_image, jp_p_x, jp_p_y, jp_p_anchor, jp_p_g2, jp_p_g) => {
+and c_PlatformImage__m_drawImage_6__pOIIIOO__xImage_int_int_int_Graphics_Any = (jp_this, jp_p_image, jp_p_x, jp_p_y, jp_p_anchor, jp_p_g2, jp_p_g) => {
   let this = ref(jp_this)
   let p_image = ref(jp_p_image)
   let p_x = ref(jp_p_x)
@@ -148,7 +148,7 @@ and c_PlatformImage__m_drawImage_6__pOIIIOO = (jp_this, jp_p_image, jp_p_x, jp_p
     l_g := p_g.contents
     0.0
 }
-and c_PlatformImage__m_drawRegion_10__pOIIIIIIIIO = (jp_this, jp_p_image, jp_p_x_src, jp_p_y_src, jp_p_width, jp_p_height, jp_p_transform, jp_p_x_dst, jp_p_y_dst, jp_p_anchor, jp_p_g) => {
+and c_PlatformImage__m_drawRegion_10__pOIIIIIIIIO__xImage_int_int_int_int_int_int_int_int_Graphics = (jp_this, jp_p_image, jp_p_x_src, jp_p_y_src, jp_p_width, jp_p_height, jp_p_transform, jp_p_x_dst, jp_p_y_dst, jp_p_anchor, jp_p_g) => {
   let this = ref(jp_this)
   let p_image = ref(jp_p_image)
   let p_x_src = ref(jp_p_x_src)
@@ -182,7 +182,7 @@ and c_PlatformImage__m_drawRegion_10__pOIIIIIIIIO = (jp_this, jp_p_image, jp_p_x
     l_g := p_g.contents
     0.0
 }
-and c_PlatformImage__m_getRGB_8__pAIIIIIIO = (jp_this, jp_p_argb, jp_p_offset, jp_p_scanlength, jp_p_x, jp_p_y, jp_p_width, jp_p_height, jp_p_image) => {
+and c_PlatformImage__m_getRGB_8__pAIIIIIIO__xintA_int_int_int_int_int_int_Image = (jp_this, jp_p_argb, jp_p_offset, jp_p_scanlength, jp_p_x, jp_p_y, jp_p_width, jp_p_height, jp_p_image) => {
   let this = ref(jp_this)
   let p_argb = ref(jp_p_argb)
   let p_offset = ref(jp_p_offset)
@@ -210,7 +210,7 @@ and c_PlatformImage__m_getRGB_8__pAIIIIIIO = (jp_this, jp_p_argb, jp_p_offset, j
     l_image := p_image.contents
     0.0
 }
-and c_PlatformImage__m_setRGB_8__pAIIIIIIO = (jp_this, jp_p_argb, jp_p_offset, jp_p_scanlength, jp_p_x, jp_p_y, jp_p_width, jp_p_height, jp_p_image) => {
+and c_PlatformImage__m_setRGB_8__pAIIIIIIO__xintA_int_int_int_int_int_int_Image = (jp_this, jp_p_argb, jp_p_offset, jp_p_scanlength, jp_p_x, jp_p_y, jp_p_width, jp_p_height, jp_p_image) => {
   let this = ref(jp_this)
   let p_argb = ref(jp_p_argb)
   let p_offset = ref(jp_p_offset)
@@ -238,7 +238,7 @@ and c_PlatformImage__m_setRGB_8__pAIIIIIIO = (jp_this, jp_p_argb, jp_p_offset, j
     l_image := p_image.contents
     0.0
 }
-and c_PlatformImage__m_getData_1__pO = (jp_this, jp_p_image) => {
+and c_PlatformImage__m_getData_1__pO__xImage = (jp_this, jp_p_image) => {
   let this = ref(jp_this)
   let p_image = ref(jp_p_image)
   let l_image = ref(0.0)

@@ -66,7 +66,7 @@ and c_BufferedImageUtil2__s_getInstance_0 = () => {
     ignore(c_BufferedImageUtil2__clinit())
     c_BufferedImageUtil2__sget_instance()
 }
-and c_BufferedImageUtil2__m_createSpriteImage_1__pA = (jp_this, jp_p_bufferedImageArray) => {
+and c_BufferedImageUtil2__m_createSpriteImage_1__pA__xBufferedImageA = (jp_this, jp_p_bufferedImageArray) => {
   let this = ref(jp_this)
   let p_bufferedImageArray = ref(jp_p_bufferedImageArray)
   let l_bufferedImageArray = ref(0.0)

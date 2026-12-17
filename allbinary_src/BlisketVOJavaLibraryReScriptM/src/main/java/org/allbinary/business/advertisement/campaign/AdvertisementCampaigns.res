@@ -62,13 +62,13 @@ and c_AdvertisementCampaigns__new_1 = (jp_p_vector) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AdvertisementCampaigns__m_add_1__pO = (jp_this, jp_p_advertisementInterface) => {
+and c_AdvertisementCampaigns__m_add_1__pO__xAdvertisementInterface = (jp_this, jp_p_advertisementInterface) => {
   let this = ref(jp_this)
   let p_advertisementInterface = ref(jp_p_advertisementInterface)
   let l_advertisementInterface = ref(0.0)
   try {
     l_advertisementInterface := p_advertisementInterface.contents
-    ignore(jm_add_1__hO(c_AdvertisementCampaigns__uget_advertisementsVector(this.contents), l_advertisementInterface.contents))
+    ignore(jm_add_1__hO__xAdvertisementInterface(c_AdvertisementCampaigns__uget_advertisementsVector(this.contents), l_advertisementInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -92,7 +92,7 @@ and c_AdvertisementCampaigns__m_isEnabled_0 = (jp_this) => {
   let this = ref(jp_this)
     1.0
 }
-and c_AdvertisementCampaigns__m_search_1__pO = (jp_this, jp_p_advertisementSearchInterface) => {
+and c_AdvertisementCampaigns__m_search_1__pO__xAdvertisementSearchInterface = (jp_this, jp_p_advertisementSearchInterface) => {
   let this = ref(jp_this)
   let p_advertisementSearchInterface = ref(jp_p_advertisementSearchInterface)
   let l_advertisementSearchInterface = ref(0.0)

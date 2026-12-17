@@ -100,7 +100,7 @@ and c_StartIntermissionPaintable__init_4 = (jp_this, jp_p_gameCanvas, jp_p_strin
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setBasicColorP_1__hO(this.contents, l_basicColor.contents))
+    ignore(jm_setBasicColorP_1__hO__xBasicColor(this.contents, l_basicColor.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -136,7 +136,7 @@ and c_StartIntermissionPaintable__new_4 = (jp_p_gameCanvas, jp_p_stringArray, jp
   | JReturn(jrv) => jrv
   }
 }
-and c_StartIntermissionPaintable__m_updateMeasurement_1__pO = (jp_this, jp_p_graphics) => {
+and c_StartIntermissionPaintable__m_updateMeasurement_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -160,7 +160,7 @@ and c_StartIntermissionPaintable__m_updateMeasurement_1__pO = (jp_this, jp_p_gra
   | JReturn(jrv) => jrv
   }
 }
-and c_StartIntermissionPaintable__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_StartIntermissionPaintable__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -168,10 +168,10 @@ and c_StartIntermissionPaintable__m_paint_1__pO = (jp_this, jp_p_graphics) => {
   let l_displayInfo = ref(0.0)
   let l_beginWidth = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N83722 = ref(0.0)
+  let jfirst_N83800 = ref(0.0)
   try {
     l_graphics := p_graphics.contents
-    ignore(jm_process_1__hO(c_StartIntermissionPaintable__uget_myFontProcessor(this.contents), l_graphics.contents))
+    ignore(jm_process_1__hO__xGraphics(c_StartIntermissionPaintable__uget_myFontProcessor(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -193,11 +193,11 @@ and c_StartIntermissionPaintable__m_paint_1__pO = (jp_this, jp_p_graphics) => {
     }
     l_beginWidth := 0.0
     l_index := ji((jr_alen(c_StartIntermissionPaintable__uget_lineYOffsetArray(this.contents)) -. 1.0))
-    jfirst_N83722 := 1.0
-    if !((jfirst_N83722.contents != 0.0)) {
+    jfirst_N83800 := 1.0
+    if !((jfirst_N83800.contents != 0.0)) {
       l_index := ji((l_index.contents -. 1.0))
     }
-    jfirst_N83722 := 0.0
+    jfirst_N83800 := 0.0
     try {
       while !(!((l_index.contents >= 0.0))) {
           if (c_StartIntermissionPaintable__uget_hasChanged(this.contents) != 0.0) {
@@ -214,10 +214,10 @@ and c_StartIntermissionPaintable__m_paint_1__pO = (jp_this, jp_p_graphics) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N83722.contents != 0.0)) {
+        if !((jfirst_N83800.contents != 0.0)) {
           l_index := ji((l_index.contents -. 1.0))
         }
-        jfirst_N83722 := 0.0
+        jfirst_N83800 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -226,7 +226,7 @@ and c_StartIntermissionPaintable__m_paint_1__pO = (jp_this, jp_p_graphics) => {
       throw(JReturn(0.0))
     }
     ignore(c_StartIntermissionPaintable__uset_hasChanged(this.contents, 0.0))
-    ignore(jm_setFont_2__hOO(c_StartIntermissionPaintable__uget_fontDebugFactory(this.contents), l_existingFont.contents, l_graphics.contents))
+    ignore(jm_setFont_2__hOO__xFont_Graphics(c_StartIntermissionPaintable__uget_fontDebugFactory(this.contents), l_existingFont.contents, l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -239,7 +239,7 @@ and c_StartIntermissionPaintable__m_update_0 = (jp_this) => {
   let this = ref(jp_this)
   let l_level = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N84468 = ref(0.0)
+  let jfirst_N84546 = ref(0.0)
   try {
     l_level := jm_getCurrentLevel_0(jm_getGameInfo_0(jm_getLayerManager_0(c_StartIntermissionPaintable__uget_gameCanvas(this.contents))))
     if (jexc.contents != 0.0) {
@@ -250,21 +250,21 @@ and c_StartIntermissionPaintable__m_update_0 = (jp_this) => {
       throw(JReturn(0.0))
     }
     l_index := ji((jr_alen(c_StartIntermissionPaintable__uget_stringArray(this.contents)) -. 1.0))
-    jfirst_N84468 := 1.0
-    if !((jfirst_N84468.contents != 0.0)) {
+    jfirst_N84546 := 1.0
+    if !((jfirst_N84546.contents != 0.0)) {
       l_index := ji((l_index.contents -. 1.0))
     }
-    jfirst_N84468 := 0.0
+    jfirst_N84546 := 0.0
     try {
       while !(!((l_index.contents >= 1.0))) {
           ignore(jr_aset(c_StartIntermissionPaintable__uget_stringArray(this.contents), l_index.contents, c_StartIntermissionPaintable__uget_EMPTY_STRING(this.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N84468.contents != 0.0)) {
+        if !((jfirst_N84546.contents != 0.0)) {
           l_index := ji((l_index.contents -. 1.0))
         }
-        jfirst_N84468 := 0.0
+        jfirst_N84546 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -277,7 +277,7 @@ and c_StartIntermissionPaintable__m_update_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_StartIntermissionPaintable__m_setBasicColorP_1__pO = (jp_this, jp_p_basicColor) => {
+and c_StartIntermissionPaintable__m_setBasicColorP_1__pO__xBasicColor = (jp_this, jp_p_basicColor) => {
   let this = ref(jp_this)
   let p_basicColor = ref(jp_p_basicColor)
   let l_basicColor = ref(0.0)

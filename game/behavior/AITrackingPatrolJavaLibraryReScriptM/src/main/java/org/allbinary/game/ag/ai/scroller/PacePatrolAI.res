@@ -85,7 +85,7 @@ and c_PacePatrolAI__new_3 = (jp_p_hashtable, jp_p_ownerLayerInterface, jp_p_game
   | JReturn(jrv) => jrv
   }
 }
-and c_PacePatrolAI__m_processAI_1__pO = (jp_this, jp_p_allBinaryLayerManager) => {
+and c_PacePatrolAI__m_processAI_1__pO__xAllBinaryLayerManager = (jp_this, jp_p_allBinaryLayerManager) => {
   let this = ref(jp_this)
   let p_allBinaryLayerManager = ref(jp_p_allBinaryLayerManager)
   let l_allBinaryLayerManager = ref(0.0)
@@ -154,7 +154,7 @@ and c_PacePatrolAI__m_setFiringDirectionForTargetIfInRange_0 = (jp_this) => {
   let l_directionCompositeInterface = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N79276 = ref(0.0)
+  let jfirst_N79412 = ref(0.0)
   let l_x = ref(0.0)
   let l_y = ref(0.0)
   let l_yDistance = ref(0.0)
@@ -179,11 +179,11 @@ and c_PacePatrolAI__m_setFiringDirectionForTargetIfInRange_0 = (jp_this) => {
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N79276 := 1.0
-    if !((jfirst_N79276.contents != 0.0)) {
+    jfirst_N79412 := 1.0
+    if !((jfirst_N79412.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N79276 := 0.0
+    jfirst_N79412 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_lastTrackingEvent := jm_get_1__hI(c_PacePatrolAI__uget_trackingList(this.contents), 0.0)
@@ -231,10 +231,10 @@ and c_PacePatrolAI__m_setFiringDirectionForTargetIfInRange_0 = (jp_this) => {
               }
             }
           }
-        if !((jfirst_N79276.contents != 0.0)) {
+        if !((jfirst_N79412.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N79276 := 0.0
+        jfirst_N79412 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -251,7 +251,7 @@ and c_PacePatrolAI__m_disable_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_PacePatrolAI__m_onEvent_1__pO = (jp_this, jp_p_eventObject) => {
+and c_PacePatrolAI__m_onEvent_1__pO__xAllBinaryEventObject = (jp_this, jp_p_eventObject) => {
   let this = ref(jp_this)
   let p_eventObject = ref(jp_p_eventObject)
   let l_eventObject = ref(0.0)
@@ -266,7 +266,7 @@ and c_PacePatrolAI__m_onEvent_1__pO = (jp_this, jp_p_eventObject) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_PacePatrolAI__m_onMovement_1__pO = (jp_this, jp_p_trackingEvent) => {
+and c_PacePatrolAI__m_onMovement_1__pO__xTrackingEvent = (jp_this, jp_p_trackingEvent) => {
   let this = ref(jp_this)
   let p_trackingEvent = ref(jp_p_trackingEvent)
   let l_trackingEvent = ref(0.0)
@@ -276,7 +276,7 @@ and c_PacePatrolAI__m_onMovement_1__pO = (jp_this, jp_p_trackingEvent) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_add_1__hO(c_PacePatrolAI__uget_trackingList(this.contents), l_trackingEvent.contents))
+    ignore(jm_add_1__hO__xTrackingEvent(c_PacePatrolAI__uget_trackingList(this.contents), l_trackingEvent.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

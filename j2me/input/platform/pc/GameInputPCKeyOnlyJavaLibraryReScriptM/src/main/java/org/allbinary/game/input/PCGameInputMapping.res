@@ -56,7 +56,7 @@ and c_PCGameInputMapping__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_PCGameInputMapping__m_init_1__pO = (jp_this, jp_p_abeClientInformation) => {
+and c_PCGameInputMapping__m_init_1__pO__xAbeClientInformationInterface = (jp_this, jp_p_abeClientInformation) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let l_abeClientInformation = ref(0.0)
@@ -70,7 +70,7 @@ and c_PCGameInputMapping__m_init_1__pO = (jp_this, jp_p_abeClientInformation) =>
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_PersistentInputMapping__m_init_1__hO(this.contents, l_abeClientInformation.contents))
+    ignore(c_PersistentInputMapping__m_init_1__hO__xAbeClientInformationInterface(this.contents, l_abeClientInformation.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -79,7 +79,7 @@ and c_PCGameInputMapping__m_init_1__pO = (jp_this, jp_p_abeClientInformation) =>
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_save_1__hO(this.contents, l_abeClientInformation.contents))
+      ignore(jm_save_1__hO__xAbeClientInformationInterface(this.contents, l_abeClientInformation.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -89,7 +89,7 @@ and c_PCGameInputMapping__m_init_1__pO = (jp_this, jp_p_abeClientInformation) =>
   | JReturn(jrv) => jrv
   }
 }
-and c_PCGameInputMapping__m_isDelete_1__pO = (jp_this, jp_p_input) => {
+and c_PCGameInputMapping__m_isDelete_1__pO__xInput = (jp_this, jp_p_input) => {
   let this = ref(jp_this)
   let p_input = ref(jp_p_input)
   let l_input = ref(0.0)
@@ -100,7 +100,7 @@ and c_PCGameInputMapping__m_isDelete_1__pO = (jp_this, jp_p_input) => {
       0.0
     }
 }
-and c_PCGameInputMapping__m_isSystemInput_1__pO = (jp_this, jp_p_input) => {
+and c_PCGameInputMapping__m_isSystemInput_1__pO__xInput = (jp_this, jp_p_input) => {
   let this = ref(jp_this)
   let p_input = ref(jp_p_input)
   let l_input = ref(0.0)

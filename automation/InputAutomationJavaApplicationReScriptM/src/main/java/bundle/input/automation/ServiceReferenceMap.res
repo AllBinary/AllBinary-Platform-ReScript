@@ -70,28 +70,28 @@ and c_ServiceReferenceMap__m_isEmpty_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_ServiceReferenceMap__m_containsKey_1__pO = (jp_this, jp_p_key) => {
+and c_ServiceReferenceMap__m_containsKey_1__pO__xAny = (jp_this, jp_p_key) => {
   let this = ref(jp_this)
   let p_key = ref(jp_p_key)
   let l_key = ref(0.0)
     l_key := p_key.contents
     0.0
 }
-and c_ServiceReferenceMap__m_containsValue_1__pO = (jp_this, jp_p_value) => {
+and c_ServiceReferenceMap__m_containsValue_1__pO__xAny = (jp_this, jp_p_value) => {
   let this = ref(jp_this)
   let p_value = ref(jp_p_value)
   let l_value = ref(0.0)
     l_value := p_value.contents
     0.0
 }
-and c_ServiceReferenceMap__m_get_1__pO = (jp_this, jp_p_key) => {
+and c_ServiceReferenceMap__m_get_1__pO__xAny = (jp_this, jp_p_key) => {
   let this = ref(jp_this)
   let p_key = ref(jp_p_key)
   let l_key = ref(0.0)
     l_key := p_key.contents
-    jm_getProperty_1__hO(c_ServiceReferenceMap__uget_serviceReference(this.contents), l_key.contents)
+    jm_getProperty_1__hO__xString(c_ServiceReferenceMap__uget_serviceReference(this.contents), l_key.contents)
 }
-and c_ServiceReferenceMap__m_put_2__pOO = (jp_this, jp_p_key, jp_p_value) => {
+and c_ServiceReferenceMap__m_put_2__pOO__xAny_Any = (jp_this, jp_p_key, jp_p_value) => {
   let this = ref(jp_this)
   let p_key = ref(jp_p_key)
   let p_value = ref(jp_p_value)
@@ -101,14 +101,14 @@ and c_ServiceReferenceMap__m_put_2__pOO = (jp_this, jp_p_key, jp_p_value) => {
     l_value := p_value.contents
     0.0
 }
-and c_ServiceReferenceMap__m_remove_1__pO = (jp_this, jp_p_key) => {
+and c_ServiceReferenceMap__m_remove_1__pO__xAny = (jp_this, jp_p_key) => {
   let this = ref(jp_this)
   let p_key = ref(jp_p_key)
   let l_key = ref(0.0)
     l_key := p_key.contents
     0.0
 }
-and c_ServiceReferenceMap__m_putAll_1__pO = (jp_this, jp_p_m) => {
+and c_ServiceReferenceMap__m_putAll_1__pO__xMap = (jp_this, jp_p_m) => {
   let this = ref(jp_this)
   let p_m = ref(jp_p_m)
   let l_m = ref(0.0)

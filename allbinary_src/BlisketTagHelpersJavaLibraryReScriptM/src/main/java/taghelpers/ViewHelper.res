@@ -194,7 +194,7 @@ and c_ViewHelper__m_getTransformDocumentInterface_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_ViewHelper__m_setTransformDocumentInterface_1__pO = (jp_this, jp_p_viewDocumentInterface) => {
+and c_ViewHelper__m_setTransformDocumentInterface_1__pO__xTransformDocumentInterface = (jp_this, jp_p_viewDocumentInterface) => {
   let this = ref(jp_this)
   let p_viewDocumentInterface = ref(jp_p_viewDocumentInterface)
   let l_viewDocumentInterface = ref(0.0)

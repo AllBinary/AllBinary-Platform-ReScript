@@ -101,7 +101,7 @@ and c_RaceTrackInfo__m_getId_0 = (jp_this) => {
   let this = ref(jp_this)
     c_RaceTrackInfo__uget_id(this.contents)
 }
-and c_RaceTrackInfo__m_setId_1__pO = (jp_this, jp_p_id) => {
+and c_RaceTrackInfo__m_setId_1__pO__xInteger = (jp_this, jp_p_id) => {
   let this = ref(jp_this)
   let p_id = ref(jp_p_id)
   let l_id = ref(0.0)
@@ -161,7 +161,7 @@ and c_RaceTrackInfo__m_getForegroundBasicColor_0 = (jp_this) => {
   let this = ref(jp_this)
     c_RaceTrackInfo__uget_foregroundBasicColor(this.contents)
 }
-and c_RaceTrackInfo__m_setForegroundBasicColor_1__pO = (jp_this, jp_p_foregroundBasicColor) => {
+and c_RaceTrackInfo__m_setForegroundBasicColor_1__pO__xBasicColor = (jp_this, jp_p_foregroundBasicColor) => {
   let this = ref(jp_this)
   let p_foregroundBasicColor = ref(jp_p_foregroundBasicColor)
   let l_foregroundBasicColor = ref(0.0)
@@ -173,7 +173,7 @@ and c_RaceTrackInfo__m_getBackgroundBasicColor_0 = (jp_this) => {
   let this = ref(jp_this)
     c_RaceTrackInfo__uget_backgroundBasicColor(this.contents)
 }
-and c_RaceTrackInfo__m_setBackgroundBasicColor_1__pO = (jp_this, jp_p_backgroundBasicColor) => {
+and c_RaceTrackInfo__m_setBackgroundBasicColor_1__pO__xBasicColor = (jp_this, jp_p_backgroundBasicColor) => {
   let this = ref(jp_this)
   let p_backgroundBasicColor = ref(jp_p_backgroundBasicColor)
   let l_backgroundBasicColor = ref(0.0)
@@ -185,7 +185,7 @@ and c_RaceTrackInfo__m_getRaceTrackFrictionProperties_0 = (jp_this) => {
   let this = ref(jp_this)
     c_RaceTrackInfo__uget_raceTrackFrictionProperties(this.contents)
 }
-and c_RaceTrackInfo__m_setRaceTrackFrictionProperties_1__pO = (jp_this, jp_p_raceTrackFrictionProperties) => {
+and c_RaceTrackInfo__m_setRaceTrackFrictionProperties_1__pO__xRaceTrackFrictionProperties = (jp_this, jp_p_raceTrackFrictionProperties) => {
   let this = ref(jp_this)
   let p_raceTrackFrictionProperties = ref(jp_p_raceTrackFrictionProperties)
   let l_raceTrackFrictionProperties = ref(0.0)

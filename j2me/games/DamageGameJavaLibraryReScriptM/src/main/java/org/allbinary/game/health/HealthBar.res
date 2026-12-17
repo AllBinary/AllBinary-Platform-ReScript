@@ -96,13 +96,13 @@ and c_HealthBar__m_onHealthChange_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_HealthBar__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_HealthBar__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
   try {
     l_graphics := p_graphics.contents
-    ignore(jm_paintXY_3__hOII(c_HealthBar__uget_animationInterface(this.contents), l_graphics.contents, 0.0, 0.0))
+    ignore(jm_paintXY_3__hOII__xGraphics_int_int(c_HealthBar__uget_animationInterface(this.contents), l_graphics.contents, 0.0, 0.0))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -111,13 +111,13 @@ and c_HealthBar__m_paint_1__pO = (jp_this, jp_p_graphics) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_HealthBar__m_paintThreed_1__pO = (jp_this, jp_p_graphics) => {
+and c_HealthBar__m_paintThreed_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
   try {
     l_graphics := p_graphics.contents
-    ignore(jm_paintThreedXYZ_4__hOIII(c_HealthBar__uget_animationInterface(this.contents), l_graphics.contents, 0.0, 0.0, 0.0))
+    ignore(jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(c_HealthBar__uget_animationInterface(this.contents), l_graphics.contents, 0.0, 0.0, 0.0))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

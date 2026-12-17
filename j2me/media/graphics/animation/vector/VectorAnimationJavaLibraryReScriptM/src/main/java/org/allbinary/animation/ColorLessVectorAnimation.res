@@ -64,7 +64,7 @@ and c_ColorLessVectorAnimation__new_2 = (jp_p_currentPoints, jp_p_animationBehav
   | JReturn(jrv) => jrv
   }
 }
-and c_ColorLessVectorAnimation__m_paintXY_3__pOII = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
+and c_ColorLessVectorAnimation__m_paintXY_3__pOII__xGraphics_int_int = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_x = ref(jp_p_x)
@@ -76,7 +76,7 @@ and c_ColorLessVectorAnimation__m_paintXY_3__pOII = (jp_this, jp_p_graphics, jp_
     l_graphics := p_graphics.contents
     l_x := p_x.contents
     l_y := p_y.contents
-    ignore(jm_paintVectors_3__hOII(this.contents, l_graphics.contents, l_x.contents, l_y.contents))
+    ignore(jm_paintVectors_3__hOII__xGraphics_int_int(this.contents, l_graphics.contents, l_x.contents, l_y.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

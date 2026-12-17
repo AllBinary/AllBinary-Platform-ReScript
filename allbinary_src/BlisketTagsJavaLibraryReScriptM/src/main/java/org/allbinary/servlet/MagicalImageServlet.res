@@ -68,7 +68,7 @@ and c_MagicalImageServlet__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MagicalImageServlet__m_processRequest_2__pOO = (jp_this, jp_p_request, jp_p_response) => {
+and c_MagicalImageServlet__m_processRequest_2__pOO__xHttpServletRequest_HttpServletResponse = (jp_this, jp_p_request, jp_p_response) => {
   let this = ref(jp_this)
   let p_request = ref(jp_p_request)
   let p_response = ref(jp_p_response)
@@ -85,7 +85,7 @@ and c_MagicalImageServlet__m_processRequest_2__pOO = (jp_this, jp_p_request, jp_
     l_request := p_request.contents
     l_response := p_response.contents
     l_inputStream := 0.0
-    ignore(jm_init_1__hO(c_BlisketServletUtil__s_getInstance_0(), l_request.contents))
+    ignore(jm_init_1__hO__xHttpServletRequest(c_BlisketServletUtil__s_getInstance_0(), l_request.contents))
     try {
       while !((jexc.contents != 0.0)) {
           l_requestURI := jm_getRequestURI_0(l_request.contents)
@@ -96,7 +96,7 @@ and c_MagicalImageServlet__m_processRequest_2__pOO = (jp_this, jp_p_request, jp_
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_inputStream := jm_getFileAnyWhere_1__hO(c_CloudStreamUtil__s_getInstance_0(), l_file.contents)
+          l_inputStream := jm_getFileAnyWhere_1__hO__xAbFile(c_CloudStreamUtil__s_getInstance_0(), l_file.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -104,7 +104,7 @@ and c_MagicalImageServlet__m_processRequest_2__pOO = (jp_this, jp_p_request, jp_
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_byteArray := jm_getByteArray_3__hOOA(c_StreamUtil__s_getInstance_0(), l_inputStream.contents, l_outputStream.contents, jr_newArray(16384.0))
+          l_byteArray := jm_getByteArray_3__hOOA__xInputStream_ByteArrayOutputStream_byteA(c_StreamUtil__s_getInstance_0(), l_inputStream.contents, l_outputStream.contents, jr_newArray(16384.0))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -112,12 +112,12 @@ and c_MagicalImageServlet__m_processRequest_2__pOO = (jp_this, jp_p_request, jp_
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_write_1__hA(jm_getOutputStream_0(l_response.contents), l_byteArray.contents))
+          ignore(jm_write_1__hA__xbyteA(jm_getOutputStream_0(l_response.contents), l_byteArray.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
           throw(JBreak)
-        ignore(jm_init_1__hO(c_BlisketServletUtil__s_getInstance_0(), l_request.contents))
+        ignore(jm_init_1__hO__xHttpServletRequest(c_BlisketServletUtil__s_getInstance_0(), l_request.contents))
       }
     } catch {
     | JBreak => ()
@@ -138,7 +138,7 @@ and c_MagicalImageServlet__m_processRequest_2__pOO = (jp_this, jp_p_request, jp_
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    if (jnot(jm_close_1__hO(c_StreamUtil__s_getInstance_0(), l_inputStream.contents)) != 0.0) {
+    if (jnot(jm_close_1__hO__xInputStream(c_StreamUtil__s_getInstance_0(), l_inputStream.contents)) != 0.0) {
       ignore(jm_sendError_1__hU(l_response.contents, c_HttpServletResponse__sget_SC_NOT_FOUND()))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
@@ -155,7 +155,7 @@ and c_MagicalImageServlet__m_processRequest_2__pOO = (jp_this, jp_p_request, jp_
   | JReturn(jrv) => jrv
   }
 }
-and c_MagicalImageServlet__m_doGet_2__pOO = (jp_this, jp_p_request, jp_p_response) => {
+and c_MagicalImageServlet__m_doGet_2__pOO__xHttpServletRequest_HttpServletResponse = (jp_this, jp_p_request, jp_p_response) => {
   let this = ref(jp_this)
   let p_request = ref(jp_p_request)
   let p_response = ref(jp_p_response)
@@ -164,7 +164,7 @@ and c_MagicalImageServlet__m_doGet_2__pOO = (jp_this, jp_p_request, jp_p_respons
   try {
     l_request := p_request.contents
     l_response := p_response.contents
-    ignore(jm_processRequest_2__hOO(this.contents, l_request.contents, l_response.contents))
+    ignore(jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse(this.contents, l_request.contents, l_response.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -173,7 +173,7 @@ and c_MagicalImageServlet__m_doGet_2__pOO = (jp_this, jp_p_request, jp_p_respons
   | JReturn(jrv) => jrv
   }
 }
-and c_MagicalImageServlet__m_doPost_2__pOO = (jp_this, jp_p_request, jp_p_response) => {
+and c_MagicalImageServlet__m_doPost_2__pOO__xHttpServletRequest_HttpServletResponse = (jp_this, jp_p_request, jp_p_response) => {
   let this = ref(jp_this)
   let p_request = ref(jp_p_request)
   let p_response = ref(jp_p_response)
@@ -182,7 +182,7 @@ and c_MagicalImageServlet__m_doPost_2__pOO = (jp_this, jp_p_request, jp_p_respon
   try {
     l_request := p_request.contents
     l_response := p_response.contents
-    ignore(jm_processRequest_2__hOO(this.contents, l_request.contents, l_response.contents))
+    ignore(jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse(this.contents, l_request.contents, l_response.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

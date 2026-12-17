@@ -89,7 +89,7 @@ and c_GameKeyCompleteMotionGestureInputEvent__m_update_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO = (jp_this, jp_p_gameKeyEvent) => {
+and c_GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO__xGameKeyEvent = (jp_this, jp_p_gameKeyEvent) => {
   let this = ref(jp_this)
   let p_gameKeyEvent = ref(jp_p_gameKeyEvent)
   let l_gameKeyEvent = ref(0.0)
@@ -101,7 +101,7 @@ and c_GameKeyCompleteMotionGestureInputEvent__m_getGameKeyEvent_0 = (jp_this) =>
   let this = ref(jp_this)
     c_GameKeyCompleteMotionGestureInputEvent__uget_gameKeyEvent(this.contents)
 }
-and c_GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO = (jp_this, jp_p_gameKey) => {
+and c_GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO__xGameKey = (jp_this, jp_p_gameKey) => {
   let this = ref(jp_this)
   let p_gameKey = ref(jp_p_gameKey)
   let l_gameKey = ref(0.0)

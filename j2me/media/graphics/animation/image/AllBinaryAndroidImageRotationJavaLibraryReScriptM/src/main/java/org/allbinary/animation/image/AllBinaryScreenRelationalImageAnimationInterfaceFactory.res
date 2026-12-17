@@ -61,7 +61,7 @@ and c_AllBinaryScreenRelationalImageAnimationInterfaceFactory__init_2 = (jp_this
         throw(JReturn(0.0))
       }
     }
-    l_scale := jm_getScaleImage_1__hO(c_ScreenRelationalUtil__s_getInstance_0(), l_image.contents)
+    l_scale := jm_getScaleImage_1__hO__xImage(c_ScreenRelationalUtil__s_getInstance_0(), l_image.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

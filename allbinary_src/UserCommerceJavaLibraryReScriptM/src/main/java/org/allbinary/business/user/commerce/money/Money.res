@@ -184,7 +184,7 @@ and c_Money__m_isValid_0 = (jp_this) => {
       0.0
     }
 }
-and c_Money__m_add_1__pO = (jp_this, jp_p_moreMoney) => {
+and c_Money__m_add_1__pO__xMoney = (jp_this, jp_p_moreMoney) => {
   let this = ref(jp_this)
   let p_moreMoney = ref(jp_p_moreMoney)
   let l_moreMoney = ref(0.0)
@@ -229,7 +229,7 @@ and c_Money__m_subtract_1__pS = (jp_this, jp_p_usDollarStr) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_Money__m_multiply_1__pO = (jp_this, jp_p_multiplier) => {
+and c_Money__m_multiply_1__pO__xFloat = (jp_this, jp_p_multiplier) => {
   let this = ref(jp_this)
   let p_multiplier = ref(jp_p_multiplier)
   let l_multiplier = ref(0.0)

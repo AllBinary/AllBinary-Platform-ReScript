@@ -211,11 +211,11 @@ and c_UniqueIdGenerator__m_getNext_0 = (jp_this) => {
     } else {
       jsave_N73346 := jexc.contents
       jexc := 0.0
-      ignore(jm_close_1__hO(c_StreamUtil__s_getInstance_0(), l_idData.contents))
+      ignore(jm_close_1__hO__xAbDataInputStream(c_StreamUtil__s_getInstance_0(), l_idData.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_close_1__hO(c_StreamUtil__s_getInstance_0(), l_idOutData.contents))
+      ignore(jm_close_1__hO__xAbDataOutputStream(c_StreamUtil__s_getInstance_0(), l_idOutData.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }

@@ -81,13 +81,13 @@ and c_BasicPaymentTypeUtil__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicPaymentTypeUtil__m_add_1__pO = (jp_this, jp_p_paymentType) => {
+and c_BasicPaymentTypeUtil__m_add_1__pO__xBasicPaymentType = (jp_this, jp_p_paymentType) => {
   let this = ref(jp_this)
   let p_paymentType = ref(jp_p_paymentType)
   let l_paymentType = ref(0.0)
   try {
     l_paymentType := p_paymentType.contents
-    ignore(jm_add_1__hO(c_BasicPaymentTypeUtil__uget_paymentTypeVector(this.contents), l_paymentType.contents))
+    ignore(jm_add_1__hO__xBasicPaymentType(c_BasicPaymentTypeUtil__uget_paymentTypeVector(this.contents), l_paymentType.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -145,14 +145,14 @@ and c_BasicPaymentTypeUtil__m_get_1__pS = (jp_this, jp_p_paymentTypeString) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicPaymentTypeUtil__m_isContain_1__pO = (jp_this, jp_p_paymentType) => {
+and c_BasicPaymentTypeUtil__m_isContain_1__pO__xBasicPaymentType = (jp_this, jp_p_paymentType) => {
   let this = ref(jp_this)
   let p_paymentType = ref(jp_p_paymentType)
   let l_paymentType = ref(0.0)
     l_paymentType := p_paymentType.contents
-    jm_contains_1__hO(c_BasicPaymentTypeUtil__uget_paymentTypeVector(this.contents), l_paymentType.contents)
+    jm_contains_1__hO__xBasicPaymentType(c_BasicPaymentTypeUtil__uget_paymentTypeVector(this.contents), l_paymentType.contents)
 }
-and c_BasicPaymentTypeUtil__m_difference_1__pO = (jp_this, jp_p_a_PaymentTypeVector) => {
+and c_BasicPaymentTypeUtil__m_difference_1__pO__xBasicArrayList = (jp_this, jp_p_a_PaymentTypeVector) => {
   let this = ref(jp_this)
   let p_a_PaymentTypeVector = ref(jp_p_a_PaymentTypeVector)
   let l_a_PaymentTypeVector = ref(0.0)
@@ -183,8 +183,8 @@ and c_BasicPaymentTypeUtil__m_difference_1__pO = (jp_this, jp_p_a_PaymentTypeVec
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          if (jnot(jm_contains_1__hO(l_a_PaymentTypeVector.contents, l_paymentType.contents)) != 0.0) {
-            ignore(jm_add_1__hO(l_diff.contents, l_paymentType.contents))
+          if (jnot(jm_contains_1__hO__xBasicPaymentType(l_a_PaymentTypeVector.contents, l_paymentType.contents)) != 0.0) {
+            ignore(jm_add_1__hO__xBasicPaymentType(l_diff.contents, l_paymentType.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }

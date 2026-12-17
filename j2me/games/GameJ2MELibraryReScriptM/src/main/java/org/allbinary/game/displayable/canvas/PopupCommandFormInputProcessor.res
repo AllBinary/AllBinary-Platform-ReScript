@@ -83,13 +83,13 @@ and c_PopupCommandFormInputProcessor__m_processInput_1__pI = (jp_this, jp_p_key)
     l_key := p_key.contents
     c_CommandFormInputProcessor__m_processInput_1__hI(this.contents, l_key.contents)
 }
-and c_PopupCommandFormInputProcessor__m_processMotionInput_1__pO = (jp_this, jp_p_motionGestureEvent) => {
+and c_PopupCommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent = (jp_this, jp_p_motionGestureEvent) => {
   let this = ref(jp_this)
   let p_motionGestureEvent = ref(jp_p_motionGestureEvent)
   let l_motionGestureEvent = ref(0.0)
   try {
     l_motionGestureEvent := p_motionGestureEvent.contents
-    ignore(c_CommandFormInputProcessor__m_processMotionInput_1__hO(this.contents, l_motionGestureEvent.contents))
+    ignore(c_CommandFormInputProcessor__m_processMotionInput_1__hO__xMotionGestureEvent(this.contents, l_motionGestureEvent.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

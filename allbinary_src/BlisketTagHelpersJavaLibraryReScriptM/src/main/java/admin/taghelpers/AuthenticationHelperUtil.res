@@ -80,7 +80,7 @@ and c_AuthenticationHelperUtil__s_getInstance_0 = () => {
     ignore(c_AuthenticationHelperUtil__clinit())
     c_AuthenticationHelperUtil__sget_instance()
 }
-and c_AuthenticationHelperUtil__m_isAuthorized_2__pOS = (jp_this, jp_p_authenticationHelper, jp_p_filePath) => {
+and c_AuthenticationHelperUtil__m_isAuthorized_2__pOS__xAuthenticationHelper_String = (jp_this, jp_p_authenticationHelper, jp_p_filePath) => {
   let this = ref(jp_this)
   let p_authenticationHelper = ref(jp_p_authenticationHelper)
   let p_filePath = ref(jp_p_filePath)
@@ -125,7 +125,7 @@ and c_AuthenticationHelperUtil__m_isAuthorized_2__pOS = (jp_this, jp_p_authentic
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    if (jm_contains_1__hO(l_userRoles.contents, l_basicUserRole.contents) != 0.0) {
+    if (jm_contains_1__hO__xBasicUserRole(l_userRoles.contents, l_basicUserRole.contents) != 0.0) {
       if (jm_contains_1__hU(c_LogConfigTypes__sget_LOGGING(), jgetf_VIEW(c_LogConfigTypeFactory__s_getInstance_0())) != 0.0) {
         ignore(jm_putF_3__hSOS(c_AuthenticationHelperUtil__uget_logUtil(this.contents), jr_str(jr_lit("jls_48d5fde43c1cc3b2")), this.contents, jr_str(jr_lit("jls_5070f452bda2eb3c"))))
         if (jexc.contents != 0.0) {

@@ -66,13 +66,13 @@ and c_IIOImageCacheable__m_getKey_0 = (jp_this) => {
   let this = ref(jp_this)
     c_IIOImageCacheable__uget_key(this.contents)
 }
-and c_IIOImageCacheable__m_setBufferedImage_1__pO = (jp_this, jp_p_bufferedImage) => {
+and c_IIOImageCacheable__m_setBufferedImage_1__pO__xBufferedImage = (jp_this, jp_p_bufferedImage) => {
   let this = ref(jp_this)
   let p_bufferedImage = ref(jp_p_bufferedImage)
   let l_bufferedImage = ref(0.0)
   try {
     l_bufferedImage := p_bufferedImage.contents
-    ignore(jm_setIioImage_1__hO(this.contents, c_IIOImage__new_3(l_bufferedImage.contents, 0.0, 0.0)))
+    ignore(jm_setIioImage_1__hO__xIIOImage(this.contents, c_IIOImage__new_3(l_bufferedImage.contents, 0.0, 0.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -85,7 +85,7 @@ and c_IIOImageCacheable__m_getIioImage_0 = (jp_this) => {
   let this = ref(jp_this)
     c_IIOImageCacheable__uget_iioImage(this.contents)
 }
-and c_IIOImageCacheable__m_setIioImage_1__pO = (jp_this, jp_p_iioImage) => {
+and c_IIOImageCacheable__m_setIioImage_1__pO__xIIOImage = (jp_this, jp_p_iioImage) => {
   let this = ref(jp_this)
   let p_iioImage = ref(jp_p_iioImage)
   let l_iioImage = ref(0.0)

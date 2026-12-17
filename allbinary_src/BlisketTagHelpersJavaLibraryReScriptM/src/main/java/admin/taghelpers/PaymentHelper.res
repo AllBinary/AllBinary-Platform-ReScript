@@ -117,11 +117,11 @@ and c_PaymentHelper__m_insert_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_add_2__hSO(l_paymentEntity.contents, jm_getUserName_0(c_PaymentHelper__uget_weblisketSession(this.contents)), l_paymentInterface.contents))
+          ignore(jm_add_2__hSO__xString_PaymentInterface(l_paymentEntity.contents, jm_getUserName_0(c_PaymentHelper__uget_weblisketSession(this.contents)), l_paymentInterface.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_setDefault_2__hSO(l_paymentEntity.contents, jm_getUserName_0(c_PaymentHelper__uget_weblisketSession(this.contents)), c_Integer__new_1(jm_getLastId_1__hS(l_paymentEntity.contents, jm_getUserName_0(c_PaymentHelper__uget_weblisketSession(this.contents))))))
+          ignore(jm_setDefault_2__hSO__xString_Integer(l_paymentEntity.contents, jm_getUserName_0(c_PaymentHelper__uget_weblisketSession(this.contents)), c_Integer__new_1(jm_getLastId_1__hS(l_paymentEntity.contents, jm_getUserName_0(c_PaymentHelper__uget_weblisketSession(this.contents))))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -171,7 +171,7 @@ and c_PaymentHelper__m_select_0 = (jp_this) => {
     l_paymentEntity := jm_getPaymentEntityInstance_0(c_PaymentEntityFactory__s_getInstance_0())
     try {
       while !((jexc.contents != 0.0)) {
-          ignore(jm_setDefault_2__hSO(l_paymentEntity.contents, jm_getUserName_0(c_PaymentHelper__uget_weblisketSession(this.contents)), c_Integer__new_1(c_PaymentHelper__uget_value(this.contents))))
+          ignore(jm_setDefault_2__hSO__xString_Integer(l_paymentEntity.contents, jm_getUserName_0(c_PaymentHelper__uget_weblisketSession(this.contents)), c_Integer__new_1(c_PaymentHelper__uget_value(this.contents))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -222,7 +222,7 @@ and c_PaymentHelper__m_delete_0 = (jp_this) => {
     l_paymentEntity := jm_getPaymentEntityInstance_0(c_PaymentEntityFactory__s_getInstance_0())
     try {
       while !((jexc.contents != 0.0)) {
-          ignore(jm_remove_2__hSO(l_paymentEntity.contents, jm_getUserName_0(c_PaymentHelper__uget_weblisketSession(this.contents)), c_Integer__new_1(c_PaymentHelper__uget_value(this.contents))))
+          ignore(jm_remove_2__hSO__xString_Integer(l_paymentEntity.contents, jm_getUserName_0(c_PaymentHelper__uget_weblisketSession(this.contents)), c_Integer__new_1(c_PaymentHelper__uget_value(this.contents))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -231,7 +231,7 @@ and c_PaymentHelper__m_delete_0 = (jp_this) => {
             throw(JBreak)
           }
           if (l_paymentInterface.contents == 0.0) {
-            ignore(jm_setDefault_2__hSO(l_paymentEntity.contents, jm_getUserName_0(c_PaymentHelper__uget_weblisketSession(this.contents)), c_Integer__new_1(jm_getLastId_1__hS(l_paymentEntity.contents, jm_getUserName_0(c_PaymentHelper__uget_weblisketSession(this.contents))))))
+            ignore(jm_setDefault_2__hSO__xString_Integer(l_paymentEntity.contents, jm_getUserName_0(c_PaymentHelper__uget_weblisketSession(this.contents)), c_Integer__new_1(jm_getLastId_1__hS(l_paymentEntity.contents, jm_getUserName_0(c_PaymentHelper__uget_weblisketSession(this.contents))))))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }

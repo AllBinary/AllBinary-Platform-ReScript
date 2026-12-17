@@ -60,7 +60,7 @@ and c_NoImageComparatorConstraints__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_NoImageComparatorConstraints__m_isColorAllowed_3__pIOO = (jp_this, jp_p_frame, jp_p_point, jp_p_color) => {
+and c_NoImageComparatorConstraints__m_isColorAllowed_3__pIOO__xint_GPoint_Color = (jp_this, jp_p_frame, jp_p_point, jp_p_color) => {
   let this = ref(jp_this)
   let p_frame = ref(jp_p_frame)
   let p_point = ref(jp_p_point)
@@ -73,7 +73,7 @@ and c_NoImageComparatorConstraints__m_isColorAllowed_3__pIOO = (jp_this, jp_p_fr
     l_color := p_color.contents
     1.0
 }
-and c_NoImageComparatorConstraints__m_isImageValid_1__pO = (jp_this, jp_p_bufferedImage) => {
+and c_NoImageComparatorConstraints__m_isImageValid_1__pO__xBufferedImage = (jp_this, jp_p_bufferedImage) => {
   let this = ref(jp_this)
   let p_bufferedImage = ref(jp_p_bufferedImage)
   let l_bufferedImage = ref(0.0)

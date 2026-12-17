@@ -42,7 +42,7 @@ and c_BufferedImageCacheable__init_1 = (jp_this, jp_p_key) => {
     }
     ignore(c_BufferedImageCacheable__initFields(this.contents))
     ignore(c_BufferedImageCacheable__uset_key(this.contents, l_key.contents))
-    ignore(jm_setBufferedImage_1__hO(this.contents, c_BufferedImage__new_3(jm_getWidth_0(l_key.contents), jm_getHeight_0(l_key.contents), jm_getType_0(l_key.contents))))
+    ignore(jm_setBufferedImage_1__hO__xBufferedImage(this.contents, c_BufferedImage__new_3(jm_getWidth_0(l_key.contents), jm_getHeight_0(l_key.contents), jm_getType_0(l_key.contents))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -74,7 +74,7 @@ and c_BufferedImageCacheable__m_getBufferedImage_0 = (jp_this) => {
   let this = ref(jp_this)
     c_BufferedImageCacheable__uget_bufferedImage(this.contents)
 }
-and c_BufferedImageCacheable__m_setBufferedImage_1__pO = (jp_this, jp_p_bufferedImage) => {
+and c_BufferedImageCacheable__m_setBufferedImage_1__pO__xBufferedImage = (jp_this, jp_p_bufferedImage) => {
   let this = ref(jp_this)
   let p_bufferedImage = ref(jp_p_bufferedImage)
   let l_bufferedImage = ref(0.0)

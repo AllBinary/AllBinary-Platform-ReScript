@@ -71,11 +71,11 @@ and c_ChangedGameFeatureListener__s_getInstance_0 = () => {
     ignore(c_ChangedGameFeatureListener__clinit())
     c_ChangedGameFeatureListener__sget_gameFeatureListener()
 }
-and c_ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO = (jp_this, jp_p_gameConfiguration) => {
+and c_ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO__xGameConfiguration = (jp_this, jp_p_gameConfiguration) => {
   let this = ref(jp_this)
   let p_gameConfiguration = ref(jp_p_gameConfiguration)
   let l_gameConfiguration = ref(0.0)
     l_gameConfiguration := p_gameConfiguration.contents
-    jm_contains_1__hO(c_ChangedGameFeatureListener__uget_list(this.contents), l_gameConfiguration.contents)
+    jm_contains_1__hO__xGameConfiguration(c_ChangedGameFeatureListener__uget_list(this.contents), l_gameConfiguration.contents)
 }
 

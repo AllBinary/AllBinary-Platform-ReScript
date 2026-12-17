@@ -55,7 +55,7 @@ and c_SetLicenseInitInfo__init_1 = (jp_this, jp_p_options) => {
   let p_options = ref(jp_p_options)
   let l_options = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N68790 = ref(0.0)
+  let jfirst_N70439 = ref(0.0)
   try {
     l_options := p_options.contents
     ignore(c_Object__init_0(this.contents))
@@ -68,21 +68,21 @@ and c_SetLicenseInitInfo__init_1 = (jp_this, jp_p_options) => {
       throw(JReturn(0.0))
     }
     l_index := 1.0
-    jfirst_N68790 := 1.0
-    if !((jfirst_N68790.contents != 0.0)) {
+    jfirst_N70439 := 1.0
+    if !((jfirst_N70439.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N68790 := 0.0
+    jfirst_N70439 := 0.0
     try {
       while !(!((l_index.contents < jr_alen(l_options.contents)))) {
           ignore(jm_add_1__hS(c_SetLicenseInitInfo__uget_vector(this.contents), jr_aget(l_options.contents, l_index.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N68790.contents != 0.0)) {
+        if !((jfirst_N70439.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N68790 := 0.0
+        jfirst_N70439 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -127,7 +127,7 @@ and c_SetLicenseInitInfo__m_getLicenseInitInfo_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_SetLicenseInitInfo__m_createNewLicenseInitInfo_1__pO = (jp_this, jp_p_licenceServerVector) => {
+and c_SetLicenseInitInfo__m_createNewLicenseInitInfo_1__pO__xBasicArrayList = (jp_this, jp_p_licenceServerVector) => {
   let this = ref(jp_this)
   let p_licenceServerVector = ref(jp_p_licenceServerVector)
   let l_licenceServerVector = ref(0.0)
@@ -183,7 +183,7 @@ and c_SetLicenseInitInfo__m_createNewLicenseInitInfo_1__pO = (jp_this, jp_p_lice
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_write_1__hO(c_LicenseInitInfoUtil__s_getInstance_0(), l_licenseInitInfo.contents))
+          ignore(jm_write_1__hO__xLicenseInitInfo(c_LicenseInitInfoUtil__s_getInstance_0(), l_licenseInitInfo.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -227,7 +227,7 @@ and c_SetLicenseInitInfo__s_main_1__pA = (jp_p_args) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_createNewLicenseInitInfo_1__hO(l_initInfo.contents, c_BasicArrayListD__new_0()))
+    ignore(jm_createNewLicenseInitInfo_1__hO__xBasicArrayListD(l_initInfo.contents, c_BasicArrayListD__new_0()))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

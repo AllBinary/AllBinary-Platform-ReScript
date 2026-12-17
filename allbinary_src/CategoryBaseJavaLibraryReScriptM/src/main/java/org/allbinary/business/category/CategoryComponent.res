@@ -81,7 +81,7 @@ and c_CategoryComponent__m_getTransformInfoInterface_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_CategoryComponent__m_setTransformDocumentInterface_1__pO = (jp_this, jp_p_viewDocumentInterface) => {
+and c_CategoryComponent__m_setTransformDocumentInterface_1__pO__xTransformDocumentInterface = (jp_this, jp_p_viewDocumentInterface) => {
   let this = ref(jp_this)
   let p_viewDocumentInterface = ref(jp_p_viewDocumentInterface)
   let l_viewDocumentInterface = ref(0.0)
@@ -96,7 +96,7 @@ and c_CategoryComponent__m_toXmlDoc_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_appendChild_1__hU(l_document.contents, jm_toXmlNode_1__hO(c_CategoryView__new_1(jm_getCategoryInterface_0(this.contents)), l_document.contents)))
+    ignore(jm_appendChild_1__hU(l_document.contents, jm_toXmlNode_1__hO__xDocument(c_CategoryView__new_1(jm_getCategoryInterface_0(this.contents)), l_document.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

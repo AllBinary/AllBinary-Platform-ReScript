@@ -69,7 +69,7 @@ and c_ImageAnalysisResults__m_getImageColorRangeResults_0 = (jp_this) => {
   let this = ref(jp_this)
     c_ImageAnalysisResults__uget_imageColorRangeResults(this.contents)
 }
-and c_ImageAnalysisResults__m_setImageColorRangeResults_1__pO = (jp_this, jp_p_imageColorRangeResults) => {
+and c_ImageAnalysisResults__m_setImageColorRangeResults_1__pO__xImageColorRangeResults = (jp_this, jp_p_imageColorRangeResults) => {
   let this = ref(jp_this)
   let p_imageColorRangeResults = ref(jp_p_imageColorRangeResults)
   let l_imageColorRangeResults = ref(0.0)
@@ -93,7 +93,7 @@ and c_ImageAnalysisResults__m_getImageColorResults_0 = (jp_this) => {
   let this = ref(jp_this)
     c_ImageAnalysisResults__uget_imageColorResults(this.contents)
 }
-and c_ImageAnalysisResults__m_setImageColorResults_1__pO = (jp_this, jp_p_imageColorResults) => {
+and c_ImageAnalysisResults__m_setImageColorResults_1__pO__xImageColorResults = (jp_this, jp_p_imageColorResults) => {
   let this = ref(jp_this)
   let p_imageColorResults = ref(jp_p_imageColorResults)
   let l_imageColorResults = ref(0.0)

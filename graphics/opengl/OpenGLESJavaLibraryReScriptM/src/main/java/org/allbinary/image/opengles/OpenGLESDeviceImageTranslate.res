@@ -76,7 +76,7 @@ and c_OpenGLESDeviceImageTranslate__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_OpenGLESDeviceImageTranslate__m_translate_4__pOODD = (jp_this, jp_p_gl, jp_p_openGLESImage, jp_p_x, jp_p_y) => {
+and c_OpenGLESDeviceImageTranslate__m_translate_4__pOODD__xGL10_OpenGLESImage_float_float = (jp_this, jp_p_gl, jp_p_openGLESImage, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let p_openGLESImage = ref(jp_p_openGLESImage)
@@ -91,7 +91,7 @@ and c_OpenGLESDeviceImageTranslate__m_translate_4__pOODD = (jp_this, jp_p_gl, jp
     l_openGLESImage := p_openGLESImage.contents
     l_x := p_x.contents
     l_y := p_y.contents
-    ignore(jm_translate_3__hODD(jgetf_imageProcessor(l_openGLESImage.contents), l_gl.contents, jr_f32((c_OpenGLESDeviceImageTranslate__uget_translateX(this.contents) +. (jr_f32((jgetf_scaleX(jgetf_openGLESImageProperties(l_openGLESImage.contents)) *. l_x.contents))))), jr_f32((c_OpenGLESDeviceImageTranslate__uget_translateY(this.contents) +. (jr_f32((jgetf_scaleY(jgetf_openGLESImageProperties(l_openGLESImage.contents)) *. l_y.contents)))))))
+    ignore(jm_translate_3__hODD__xGL10_float_float(jgetf_imageProcessor(l_openGLESImage.contents), l_gl.contents, jr_f32((c_OpenGLESDeviceImageTranslate__uget_translateX(this.contents) +. (jr_f32((jgetf_scaleX(jgetf_openGLESImageProperties(l_openGLESImage.contents)) *. l_x.contents))))), jr_f32((c_OpenGLESDeviceImageTranslate__uget_translateY(this.contents) +. (jr_f32((jgetf_scaleY(jgetf_openGLESImageProperties(l_openGLESImage.contents)) *. l_y.contents)))))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -100,7 +100,7 @@ and c_OpenGLESDeviceImageTranslate__m_translate_4__pOODD = (jp_this, jp_p_gl, jp
   | JReturn(jrv) => jrv
   }
 }
-and c_OpenGLESDeviceImageTranslate__m_translate2_2__pOO = (jp_this, jp_p_gl, jp_p_openGLESImage) => {
+and c_OpenGLESDeviceImageTranslate__m_translate2_2__pOO__xGL10_OpenGLESImage = (jp_this, jp_p_gl, jp_p_openGLESImage) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let p_openGLESImage = ref(jp_p_openGLESImage)
@@ -109,7 +109,7 @@ and c_OpenGLESDeviceImageTranslate__m_translate2_2__pOO = (jp_this, jp_p_gl, jp_
   try {
     l_gl := p_gl.contents
     l_openGLESImage := p_openGLESImage.contents
-    ignore(jm_translate_3__hODD(jgetf_imageProcessor(l_openGLESImage.contents), l_gl.contents, c_OpenGLESDeviceImageTranslate__uget_translateX2(this.contents), c_OpenGLESDeviceImageTranslate__uget_translateY2(this.contents)))
+    ignore(jm_translate_3__hODD__xGL10_float_float(jgetf_imageProcessor(l_openGLESImage.contents), l_gl.contents, c_OpenGLESDeviceImageTranslate__uget_translateX2(this.contents), c_OpenGLESDeviceImageTranslate__uget_translateY2(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

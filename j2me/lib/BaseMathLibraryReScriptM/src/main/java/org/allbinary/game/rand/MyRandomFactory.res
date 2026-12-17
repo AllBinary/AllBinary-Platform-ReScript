@@ -127,13 +127,13 @@ and c_MyRandomFactory__m_getAbsoluteNextIntAllowZero_1__pI = (jp_this, jp_p_rang
       jm_abs_1__hI(c_MyRandomFactory__uget_mathUtil(this.contents), jm_getNextInt_1__hI(this.contents, l_range.contents))
     }
 }
-and c_MyRandomFactory__m_shuffle_1__pA = (jp_this, jp_p_intArray) => {
+and c_MyRandomFactory__m_shuffle_1__pA__xintA = (jp_this, jp_p_intArray) => {
   let this = ref(jp_this)
   let p_intArray = ref(jp_p_intArray)
   let l_intArray = ref(0.0)
   try {
     l_intArray := p_intArray.contents
-    ignore(jm_shuffleTotal_2__hAI(this.contents, l_intArray.contents, ji(jr_imul(jr_alen(l_intArray.contents), 7.0))))
+    ignore(jm_shuffleTotal_2__hAI__xintA_int(this.contents, l_intArray.contents, ji(jr_imul(jr_alen(l_intArray.contents), 7.0))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -142,7 +142,7 @@ and c_MyRandomFactory__m_shuffle_1__pA = (jp_this, jp_p_intArray) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MyRandomFactory__m_shuffleTotal_2__pAI = (jp_this, jp_p_intArray, jp_p_shuffleTotal) => {
+and c_MyRandomFactory__m_shuffleTotal_2__pAI__xintA_int = (jp_this, jp_p_intArray, jp_p_shuffleTotal) => {
   let this = ref(jp_this)
   let p_intArray = ref(jp_p_intArray)
   let p_shuffleTotal = ref(jp_p_shuffleTotal)
@@ -205,7 +205,7 @@ and c_MyRandomFactory__m_shuffleTotal_2__pAI = (jp_this, jp_p_intArray, jp_p_shu
   | JReturn(jrv) => jrv
   }
 }
-and c_MyRandomFactory__m_shuffle2_2__pAA = (jp_this, jp_p_intArray, jp_p_intArray2) => {
+and c_MyRandomFactory__m_shuffle2_2__pAA__xintA_intA = (jp_this, jp_p_intArray, jp_p_intArray2) => {
   let this = ref(jp_this)
   let p_intArray = ref(jp_p_intArray)
   let p_intArray2 = ref(jp_p_intArray2)
@@ -214,7 +214,7 @@ and c_MyRandomFactory__m_shuffle2_2__pAA = (jp_this, jp_p_intArray, jp_p_intArra
   try {
     l_intArray := p_intArray.contents
     l_intArray2 := p_intArray2.contents
-    ignore(jm_shuffle2Total_3__hAAI(this.contents, l_intArray.contents, l_intArray2.contents, ji(jr_imul(jr_alen(l_intArray.contents), 7.0))))
+    ignore(jm_shuffle2Total_3__hAAI__xintA_intA_int(this.contents, l_intArray.contents, l_intArray2.contents, ji(jr_imul(jr_alen(l_intArray.contents), 7.0))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -223,7 +223,7 @@ and c_MyRandomFactory__m_shuffle2_2__pAA = (jp_this, jp_p_intArray, jp_p_intArra
   | JReturn(jrv) => jrv
   }
 }
-and c_MyRandomFactory__m_shuffle2Total_3__pAAI = (jp_this, jp_p_intArray, jp_p_intArray2, jp_p_shuffleTotal) => {
+and c_MyRandomFactory__m_shuffle2Total_3__pAAI__xintA_intA_int = (jp_this, jp_p_intArray, jp_p_intArray2, jp_p_shuffleTotal) => {
   let this = ref(jp_this)
   let p_intArray = ref(jp_p_intArray)
   let p_intArray2 = ref(jp_p_intArray2)
@@ -405,7 +405,7 @@ and c_MyRandomFactory__s_main_1__pA = (jp_p_args) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_shuffle2_2__hAA(l_randomFactory.contents, l_intArray.contents, l_intArray2.contents))
+    ignore(jm_shuffle2_2__hAA__xintA_intA(l_randomFactory.contents, l_intArray.contents, l_intArray2.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

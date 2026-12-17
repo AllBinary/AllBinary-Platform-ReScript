@@ -72,7 +72,7 @@ and c_MultipartRequestParamForwardTag__m_setCommand_1__pS = (jp_this, jp_p_comma
     ignore(c_MultipartRequestParamForwardTag__uset_command(this.contents, l_command.contents))
     0.0
 }
-and c_MultipartRequestParamForwardTag__m_setParamVector_1__pO = (jp_this, jp_p_paramVector) => {
+and c_MultipartRequestParamForwardTag__m_setParamVector_1__pO__xBasicArrayList = (jp_this, jp_p_paramVector) => {
   let this = ref(jp_this)
   let p_paramVector = ref(jp_p_paramVector)
   let l_paramVector = ref(0.0)
@@ -98,7 +98,7 @@ and c_MultipartRequestParamForwardTag__m_doStartTag_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_put_2__hSO(l_hashMap.contents, c_AbTagData__sget_PARENT(), l_parentTag.contents))
+          ignore(jm_put_2__hSO__xString_HelperTag(l_hashMap.contents, c_AbTagData__sget_PARENT(), l_parentTag.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

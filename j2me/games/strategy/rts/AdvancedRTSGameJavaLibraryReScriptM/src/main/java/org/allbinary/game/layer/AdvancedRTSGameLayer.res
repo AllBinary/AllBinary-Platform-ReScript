@@ -126,14 +126,14 @@ and c_AdvancedRTSGameLayer__init_18 = (jp_this, jp_p_remoteInfo, jp_p_parentLaye
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setWaypointBehavior_1__hO(this.contents, c_WaypointBehaviorBase__new_0()))
+    ignore(jm_setWaypointBehavior_1__hO__xWaypointBehaviorBase(this.contents, c_WaypointBehaviorBase__new_0()))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
     ignore(c_AdvancedRTSGameLayer__uset_shakeListener(this.contents, jgetf_shakeListener(l_advancedRTSProperties.contents)))
     ignore(c_AdvancedRTSGameLayer__uset_vibration(this.contents, jgetf_vibration(l_advancedRTSProperties.contents)))
     ignore(c_AdvancedRTSGameLayer__uset_duration(this.contents, jgetf_duration(l_advancedRTSProperties.contents)))
-    ignore(jm_setParentLayer_1__hO(this.contents, l_parentLayer.contents))
+    ignore(jm_setParentLayer_1__hO__xPathFindingLayerInterface(this.contents, l_parentLayer.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -174,13 +174,13 @@ and c_AdvancedRTSGameLayer__new_18 = (jp_p_remoteInfo, jp_p_parentLayer, jp_p_ad
   | JReturn(jrv) => jrv
   }
 }
-and c_AdvancedRTSGameLayer__m_updateWaypointBehavior_1__pO = (jp_this, jp_p_geographicMapInterface) => {
+and c_AdvancedRTSGameLayer__m_updateWaypointBehavior_1__pO__xBasicGeographicMap = (jp_this, jp_p_geographicMapInterface) => {
   let this = ref(jp_this)
   let p_geographicMapInterface = ref(jp_p_geographicMapInterface)
   let l_geographicMapInterface = ref(0.0)
   try {
     l_geographicMapInterface := p_geographicMapInterface.contents
-    ignore(c_RTSLayer__m_updateWaypointBehavior_1__hO(this.contents, l_geographicMapInterface.contents))
+    ignore(c_RTSLayer__m_updateWaypointBehavior_1__hO__xBasicGeographicMap(this.contents, l_geographicMapInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -193,7 +193,7 @@ and c_AdvancedRTSGameLayer__m_updateWaypointBehavior_1__pO = (jp_this, jp_p_geog
   | JReturn(jrv) => jrv
   }
 }
-and c_AdvancedRTSGameLayer__m_initVisibility_1__pO = (jp_this, jp_p_rtsPlayerLayerInterface) => {
+and c_AdvancedRTSGameLayer__m_initVisibility_1__pO__xRTSPlayerLayerInterface = (jp_this, jp_p_rtsPlayerLayerInterface) => {
   let this = ref(jp_this)
   let p_rtsPlayerLayerInterface = ref(jp_p_rtsPlayerLayerInterface)
   let l_rtsPlayerLayerInterface = ref(0.0)
@@ -217,17 +217,17 @@ and c_AdvancedRTSGameLayer__m_initVisibility_1__pO = (jp_this, jp_p_rtsPlayerLay
   | JReturn(jrv) => jrv
   }
 }
-and c_AdvancedRTSGameLayer__m_construct_1__pO = (jp_this, jp_p_rtsPlayerLayerInterface) => {
+and c_AdvancedRTSGameLayer__m_construct_1__pO__xRTSPlayerLayerInterface = (jp_this, jp_p_rtsPlayerLayerInterface) => {
   let this = ref(jp_this)
   let p_rtsPlayerLayerInterface = ref(jp_p_rtsPlayerLayerInterface)
   let l_rtsPlayerLayerInterface = ref(0.0)
   try {
     l_rtsPlayerLayerInterface := p_rtsPlayerLayerInterface.contents
-    ignore(c_RTSLayer__m_construct_1__hO(this.contents, l_rtsPlayerLayerInterface.contents))
+    ignore(c_RTSLayer__m_construct_1__hO__xRTSPlayerLayerInterface(this.contents, l_rtsPlayerLayerInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_initVisibility_1__hO(this.contents, l_rtsPlayerLayerInterface.contents))
+    ignore(jm_initVisibility_1__hO__xRTSPlayerLayerInterface(this.contents, l_rtsPlayerLayerInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -277,7 +277,7 @@ and c_AdvancedRTSGameLayer__m_getParentLayer_0 = (jp_this) => {
   let this = ref(jp_this)
     c_AdvancedRTSGameLayer__uget_parentLayer(this.contents)
 }
-and c_AdvancedRTSGameLayer__m_setParentLayer_1__pO = (jp_this, jp_p_parentLayer) => {
+and c_AdvancedRTSGameLayer__m_setParentLayer_1__pO__xPathFindingLayerInterface = (jp_this, jp_p_parentLayer) => {
   let this = ref(jp_this)
   let p_parentLayer = ref(jp_p_parentLayer)
   let l_parentLayer = ref(0.0)
@@ -289,7 +289,7 @@ and c_AdvancedRTSGameLayer__m_getWaypointBehavior_0 = (jp_this) => {
   let this = ref(jp_this)
     c_AdvancedRTSGameLayer__uget_waypointBehaviorBase(this.contents)
 }
-and c_AdvancedRTSGameLayer__m_setWaypointBehavior_1__pO = (jp_this, jp_p_unitWaypointHelper) => {
+and c_AdvancedRTSGameLayer__m_setWaypointBehavior_1__pO__xWaypointBehaviorBase = (jp_this, jp_p_unitWaypointHelper) => {
   let this = ref(jp_this)
   let p_unitWaypointHelper = ref(jp_p_unitWaypointHelper)
   let l_unitWaypointHelper = ref(0.0)
@@ -332,7 +332,7 @@ and c_AdvancedRTSGameLayer__m_isWaypointListEmptyOrOnlyTargets_0 = (jp_this) => 
       0.0
     }
 }
-and c_AdvancedRTSGameLayer__m_buildingChase_2__pOO = (jp_this, jp_p_allbinaryLayer, jp_p_cellPosition) => {
+and c_AdvancedRTSGameLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition = (jp_this, jp_p_allbinaryLayer, jp_p_cellPosition) => {
   let this = ref(jp_this)
   let p_allbinaryLayer = ref(jp_p_allbinaryLayer)
   let p_cellPosition = ref(jp_p_cellPosition)
@@ -350,7 +350,7 @@ and c_AdvancedRTSGameLayer__m_buildingChase_2__pOO = (jp_this, jp_p_allbinaryLay
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_buildingDirection := jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO(c_GeographicMapDirectionUtil__s_getInstance_0(), l_geographicMapCellPosition.contents, l_cellPosition.contents)
+    l_buildingDirection := jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(c_GeographicMapDirectionUtil__s_getInstance_0(), l_geographicMapCellPosition.contents, l_cellPosition.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -504,7 +504,7 @@ and c_AdvancedRTSGameLayer__m_getSurroundingGeographicMapCellPositionList_0 = (j
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_update_1__hO(c_AdvancedRTSGameLayer__uget_geographicMapCellPositionAreaBase(this.contents), l_geographicMapInterface.contents))
+    ignore(jm_update_1__hO__xBasicGeographicMap(c_AdvancedRTSGameLayer__uget_geographicMapCellPositionAreaBase(this.contents), l_geographicMapInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -557,7 +557,7 @@ and c_AdvancedRTSGameLayer__m_setSelected_1__pZ = (jp_this, jp_p_selected) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AdvancedRTSGameLayer__m_onDestroyed_1__pO = (jp_this, jp_p_destroyedEvent) => {
+and c_AdvancedRTSGameLayer__m_onDestroyed_1__pO__xDestroyedEvent = (jp_this, jp_p_destroyedEvent) => {
   let this = ref(jp_this)
   let p_destroyedEvent = ref(jp_p_destroyedEvent)
   let l_destroyedEvent = ref(0.0)

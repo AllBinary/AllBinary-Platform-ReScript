@@ -66,13 +66,13 @@ and c_GameCanvasPaintHelper__m_process_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_GameCanvasPaintHelper__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_GameCanvasPaintHelper__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
   try {
     l_graphics := p_graphics.contents
-    ignore(jm_draw_1__hO(c_GameCanvasPaintHelper__uget_gameCanvas(this.contents), l_graphics.contents))
+    ignore(jm_draw_1__hO__xGraphics(c_GameCanvasPaintHelper__uget_gameCanvas(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

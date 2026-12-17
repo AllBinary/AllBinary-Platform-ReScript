@@ -56,7 +56,7 @@ and c_CollidableInterfaceLayerProcessor__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CollidableInterfaceLayerProcessor__m_processAt_3__pOOI = (jp_this, jp_p_allBinaryLayerManager, jp_p_layerInterface, jp_p_index) => {
+and c_CollidableInterfaceLayerProcessor__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int = (jp_this, jp_p_allBinaryLayerManager, jp_p_layerInterface, jp_p_index) => {
   let this = ref(jp_this)
   let p_allBinaryLayerManager = ref(jp_p_allBinaryLayerManager)
   let p_layerInterface = ref(jp_p_layerInterface)
@@ -70,7 +70,7 @@ and c_CollidableInterfaceLayerProcessor__m_processAt_3__pOOI = (jp_this, jp_p_al
     l_layerInterface := p_layerInterface.contents
     l_index := p_index.contents
     l_collidableInterfaceCompositeInterface := l_layerInterface.contents
-    if (jm_isCollidable_1__hO(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface.contents), l_collidableInterfaceCompositeInterface.contents) != 0.0) {
+    if (jm_isCollidable_1__hO__xCollidableCompositeLayer(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface.contents), l_collidableInterfaceCompositeInterface.contents) != 0.0) {
       ignore(jm_process_3__hUOI(c_AllBinaryCollisionManager__s_getInstance_0(), jm_getLayerManager_0(this.contents), l_collidableInterfaceCompositeInterface.contents, l_index.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
@@ -81,7 +81,7 @@ and c_CollidableInterfaceLayerProcessor__m_processAt_3__pOOI = (jp_this, jp_p_al
   | JReturn(jrv) => jrv
   }
 }
-and c_CollidableInterfaceLayerProcessor__m_isProcessorLayer_1__pO = (jp_this, jp_p_layerInterface) => {
+and c_CollidableInterfaceLayerProcessor__m_isProcessorLayer_1__pO__xAllBinaryLayer = (jp_this, jp_p_layerInterface) => {
   let this = ref(jp_this)
   let p_layerInterface = ref(jp_p_layerInterface)
   let l_layerInterface = ref(0.0)

@@ -87,7 +87,7 @@ and c_NewUserFactory__s_getInstance_1__pO = (jp_p_transformInfoInterface) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    c_CreateUserFactory__s_getInstance_1__hO(l_hashMap.contents)
+    c_CreateUserFactory__s_getInstance_1__hO__xHashMap(l_hashMap.contents)
   } catch {
   | JReturn(jrv) => jrv
   }
@@ -116,7 +116,7 @@ and c_NewUserFactory__s_getInstance_2__pOO = (jp_p_httpServletRequest, jp_p_prop
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      c_CreateUserFactory__s_getInstance_1__hO(l_requestHashMap.contents)
+      c_CreateUserFactory__s_getInstance_1__hO__xHashMap(l_requestHashMap.contents)
     } else {
       ignore(jthrow(c_Exception__new_1(jr_str(jr_lit("jls_4fade63a3607dc77")))))
       if (jexc.contents != 0.0) {

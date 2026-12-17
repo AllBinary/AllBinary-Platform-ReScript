@@ -69,7 +69,7 @@ and c_StatesView__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_StatesView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_StatesView__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -97,7 +97,7 @@ and c_StatesView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                ignore(jm_appendChild_1__hU(l_node.contents, c_ModDomHelper__s_createNameValueNodes_3__hOSS(l_document.contents, c_StreetAddressData__sget_STATE(), l_option.contents)))
+                ignore(jm_appendChild_1__hU(l_node.contents, c_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document.contents, c_StreetAddressData__sget_STATE(), l_option.contents)))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }

@@ -60,7 +60,7 @@ and c_SpecialAnalogUpGameInputProcessor__new_1 = (jp_p_collidableDestroyableDama
   | JReturn(jrv) => jrv
   }
 }
-and c_SpecialAnalogUpGameInputProcessor__m_processAnalog_3__pOOI = (jp_this, jp_p_allbinaryLayerManager, jp_p_gameKeyEvent, jp_p_yAnalogValue) => {
+and c_SpecialAnalogUpGameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int = (jp_this, jp_p_allbinaryLayerManager, jp_p_gameKeyEvent, jp_p_yAnalogValue) => {
   let this = ref(jp_this)
   let p_allbinaryLayerManager = ref(jp_p_allbinaryLayerManager)
   let p_gameKeyEvent = ref(jp_p_gameKeyEvent)

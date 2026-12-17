@@ -88,7 +88,7 @@ and c_BaseGameBehavior__m_init_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BaseGameBehavior__m_pause_1__pO = (jp_this, jp_p_allBinaryGameCanvas) => {
+and c_BaseGameBehavior__m_pause_1__pO__xAllBinaryGameCanvas = (jp_this, jp_p_allBinaryGameCanvas) => {
   let this = ref(jp_this)
   let p_allBinaryGameCanvas = ref(jp_p_allBinaryGameCanvas)
   let l_allBinaryGameCanvas = ref(0.0)
@@ -115,7 +115,7 @@ and c_BaseGameBehavior__m_pause_1__pO = (jp_this, jp_p_allBinaryGameCanvas) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BaseGameBehavior__m_unPause_1__pO = (jp_this, jp_p_allBinaryGameCanvas) => {
+and c_BaseGameBehavior__m_unPause_1__pO__xAllBinaryGameCanvas = (jp_this, jp_p_allBinaryGameCanvas) => {
   let this = ref(jp_this)
   let p_allBinaryGameCanvas = ref(jp_p_allBinaryGameCanvas)
   let l_allBinaryGameCanvas = ref(0.0)
@@ -131,7 +131,7 @@ and c_BaseGameBehavior__m_unPause_1__pO = (jp_this, jp_p_allBinaryGameCanvas) =>
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_setDisplayable_1__hO(l_currentDisplayableFactory.contents, l_allBinaryGameCanvas.contents))
+      ignore(jm_setDisplayable_1__hO__xAllBinaryGameCanvas(l_currentDisplayableFactory.contents, l_allBinaryGameCanvas.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -141,7 +141,7 @@ and c_BaseGameBehavior__m_unPause_1__pO = (jp_this, jp_p_allBinaryGameCanvas) =>
   | JReturn(jrv) => jrv
   }
 }
-and c_BaseGameBehavior__m_updateTouch_1__pO = (jp_this, jp_p_allBinaryGameCanvas) => {
+and c_BaseGameBehavior__m_updateTouch_1__pO__xAllBinaryGameCanvas = (jp_this, jp_p_allBinaryGameCanvas) => {
   let this = ref(jp_this)
   let p_allBinaryGameCanvas = ref(jp_p_allBinaryGameCanvas)
   let l_allBinaryGameCanvas = ref(0.0)
@@ -156,7 +156,7 @@ and c_BaseGameBehavior__m_updateTouch_1__pO = (jp_this, jp_p_allBinaryGameCanvas
   | JReturn(jrv) => jrv
   }
 }
-and c_BaseGameBehavior__m_updateScreenButtonPaintable_1__pO = (jp_this, jp_p_allBinaryGameCanvas) => {
+and c_BaseGameBehavior__m_updateScreenButtonPaintable_1__pO__xAllBinaryGameCanvas = (jp_this, jp_p_allBinaryGameCanvas) => {
   let this = ref(jp_this)
   let p_allBinaryGameCanvas = ref(jp_p_allBinaryGameCanvas)
   let l_allBinaryGameCanvas = ref(0.0)
@@ -171,7 +171,7 @@ and c_BaseGameBehavior__m_updateScreenButtonPaintable_1__pO = (jp_this, jp_p_all
   | JReturn(jrv) => jrv
   }
 }
-and c_BaseGameBehavior__m_setGameState_1__pO = (jp_this, jp_p_allBinaryGameCanvas) => {
+and c_BaseGameBehavior__m_setGameState_1__pO__xAllBinaryGameCanvas = (jp_this, jp_p_allBinaryGameCanvas) => {
   let this = ref(jp_this)
   let p_allBinaryGameCanvas = ref(jp_p_allBinaryGameCanvas)
   let l_allBinaryGameCanvas = ref(0.0)
@@ -186,7 +186,7 @@ and c_BaseGameBehavior__m_setGameState_1__pO = (jp_this, jp_p_allBinaryGameCanva
   | JReturn(jrv) => jrv
   }
 }
-and c_BaseGameBehavior__m_removeAllGameKeyInputListeners_1__pO = (jp_this, jp_p_allBinaryGameCanvas) => {
+and c_BaseGameBehavior__m_removeAllGameKeyInputListeners_1__pO__xAllBinaryGameCanvas = (jp_this, jp_p_allBinaryGameCanvas) => {
   let this = ref(jp_this)
   let p_allBinaryGameCanvas = ref(jp_p_allBinaryGameCanvas)
   let l_allBinaryGameCanvas = ref(0.0)
@@ -201,7 +201,7 @@ and c_BaseGameBehavior__m_removeAllGameKeyInputListeners_1__pO = (jp_this, jp_p_
   | JReturn(jrv) => jrv
   }
 }
-and c_BaseGameBehavior__m_updateEndGameProcessor_1__pO = (jp_this, jp_p_allBinaryGameCanvas) => {
+and c_BaseGameBehavior__m_updateEndGameProcessor_1__pO__xAllBinaryGameCanvas = (jp_this, jp_p_allBinaryGameCanvas) => {
   let this = ref(jp_this)
   let p_allBinaryGameCanvas = ref(jp_p_allBinaryGameCanvas)
   let l_allBinaryGameCanvas = ref(0.0)
@@ -216,7 +216,7 @@ and c_BaseGameBehavior__m_updateEndGameProcessor_1__pO = (jp_this, jp_p_allBinar
   | JReturn(jrv) => jrv
   }
 }
-and c_BaseGameBehavior__m_buildGame_1__pO = (jp_this, jp_p_allBinaryGameCanvas) => {
+and c_BaseGameBehavior__m_buildGame_1__pO__xAllBinaryGameCanvas = (jp_this, jp_p_allBinaryGameCanvas) => {
   let this = ref(jp_this)
   let p_allBinaryGameCanvas = ref(jp_p_allBinaryGameCanvas)
   let l_allBinaryGameCanvas = ref(0.0)
@@ -231,7 +231,7 @@ and c_BaseGameBehavior__m_buildGame_1__pO = (jp_this, jp_p_allBinaryGameCanvas) 
   | JReturn(jrv) => jrv
   }
 }
-and c_BaseGameBehavior__m_run_1__pO = (jp_this, jp_p_allBinaryGameCanvas) => {
+and c_BaseGameBehavior__m_run_1__pO__xAllBinaryGameCanvas = (jp_this, jp_p_allBinaryGameCanvas) => {
   let this = ref(jp_this)
   let p_allBinaryGameCanvas = ref(jp_p_allBinaryGameCanvas)
   let l_allBinaryGameCanvas = ref(0.0)
@@ -246,7 +246,7 @@ and c_BaseGameBehavior__m_run_1__pO = (jp_this, jp_p_allBinaryGameCanvas) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BaseGameBehavior__m_setHighScore_6__pOOSLZZ = (jp_this, jp_p_abeClientInformation, jp_p_allBinaryGameCanvas, jp_p_name, jp_p_score, jp_p_autoSubmit, jp_p_isLast) => {
+and c_BaseGameBehavior__m_setHighScore_6__pOOSLZZ__xAbeClientInformationInterface_AllBinaryGameCanvas_String_long_boolean_boolean = (jp_this, jp_p_abeClientInformation, jp_p_allBinaryGameCanvas, jp_p_name, jp_p_score, jp_p_autoSubmit, jp_p_isLast) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let p_allBinaryGameCanvas = ref(jp_p_allBinaryGameCanvas)
@@ -267,7 +267,7 @@ and c_BaseGameBehavior__m_setHighScore_6__pOOSLZZ = (jp_this, jp_p_abeClientInfo
     l_score := p_score.contents
     l_autoSubmit := p_autoSubmit.contents
     l_isLast := p_isLast.contents
-    ignore(jm_setHighScore2_5__hOSLZZ(l_allBinaryGameCanvas.contents, l_abeClientInformation.contents, l_name.contents, l_score.contents, l_autoSubmit.contents, l_isLast.contents))
+    ignore(jm_setHighScore2_5__hOSLZZ__xAbeClientInformationInterface_String_long_boolean_boolean(l_allBinaryGameCanvas.contents, l_abeClientInformation.contents, l_name.contents, l_score.contents, l_autoSubmit.contents, l_isLast.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

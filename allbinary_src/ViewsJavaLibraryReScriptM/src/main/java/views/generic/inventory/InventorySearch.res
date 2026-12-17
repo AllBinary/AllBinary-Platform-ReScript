@@ -99,7 +99,7 @@ and c_InventorySearch__m_searchSingleStaticPage_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_file := jm_getFile_2__hSS(c_StaticPagesEntity__new_0(), jm_getName_0(l_storeFront.contents), jm_all_1__hO(c_Replace__new_2(jr_str(jr_lit("jls_910f29381ac9dd24")), jgetf_SPACE(c_CommonSeps__s_getInstance_0())), jm_get_1__hS(l_columnValueHashMap.contents, jgetf_KEYWORDS(c_InventorySearch__uget_basicItemData(this.contents)))))
+          l_file := jm_getFile_2__hSS(c_StaticPagesEntity__new_0(), jm_getName_0(l_storeFront.contents), jm_all_1__hO__xString(c_Replace__new_2(jr_str(jr_lit("jls_910f29381ac9dd24")), jgetf_SPACE(c_CommonSeps__s_getInstance_0())), jm_get_1__hS(l_columnValueHashMap.contents, jgetf_KEYWORDS(c_InventorySearch__uget_basicItemData(this.contents)))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -227,7 +227,7 @@ and c_InventorySearch__m_search_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    jm_search_3__hOOO(l_inventorySearchUtil.contents, l_abeClientInformation.contents, c_InventorySearch__uget_searchRequest(this.contents), l_vector.contents)
+    jm_search_3__hOOO__xAbeClientInformationInterface_SearchRequest_BasicArrayList(l_inventorySearchUtil.contents, l_abeClientInformation.contents, c_InventorySearch__uget_searchRequest(this.contents), l_vector.contents)
   } catch {
   | JReturn(jrv) => jrv
   }

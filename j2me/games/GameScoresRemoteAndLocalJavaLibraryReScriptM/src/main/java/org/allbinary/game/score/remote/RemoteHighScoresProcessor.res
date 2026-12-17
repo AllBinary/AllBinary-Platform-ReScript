@@ -73,7 +73,7 @@ and c_RemoteHighScoresProcessor__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_RemoteHighScoresProcessor__m_process_3__pOOO = (jp_this, jp_p_remoteHighScores, jp_p_abeClientInformation, jp_p_gameInfo) => {
+and c_RemoteHighScoresProcessor__m_process_3__pOOO__xRemoteHighScores_AbeClientInformationInterface_GameInfo = (jp_this, jp_p_remoteHighScores, jp_p_abeClientInformation, jp_p_gameInfo) => {
   let this = ref(jp_this)
   let p_remoteHighScores = ref(jp_p_remoteHighScores)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
@@ -130,7 +130,7 @@ and c_RemoteHighScoresProcessor__m_process_3__pOOO = (jp_this, jp_p_remoteHighSc
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_update_1__hO(l_remoteHighScores.contents, l_resultHashtable.contents))
+      ignore(jm_update_1__hO__xABHashtable(l_remoteHighScores.contents, l_resultHashtable.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }

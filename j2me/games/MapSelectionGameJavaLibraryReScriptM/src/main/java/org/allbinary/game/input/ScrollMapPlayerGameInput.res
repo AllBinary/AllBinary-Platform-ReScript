@@ -366,14 +366,14 @@ and c_ScrollMapPlayerGameInput__m_processInputKey_1__pI = (jp_this, jp_p_key) =>
   | JReturn(jrv) => jrv
   }
 }
-and c_ScrollMapPlayerGameInput__m_processInput_1__pO = (jp_this, jp_p_layerManager) => {
+and c_ScrollMapPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager = (jp_this, jp_p_layerManager) => {
   let this = ref(jp_this)
   let p_layerManager = ref(jp_p_layerManager)
   let l_layerManager = ref(0.0)
   let l_size = ref(0.0)
   let l_key = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N81940 = ref(0.0)
+  let jfirst_N82018 = ref(0.0)
   let l_gameKeyEvent = ref(0.0)
   let l_e = ref(0.0)
   try {
@@ -383,11 +383,11 @@ and c_ScrollMapPlayerGameInput__m_processInput_1__pO = (jp_this, jp_p_layerManag
       while !((jexc.contents != 0.0)) {
           l_key := 0.0
           l_index := 0.0
-          jfirst_N81940 := 1.0
-          if !((jfirst_N81940.contents != 0.0)) {
+          jfirst_N82018 := 1.0
+          if !((jfirst_N82018.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N81940 := 0.0
+          jfirst_N82018 := 0.0
           try {
             while !(!((l_index.contents < l_size.contents))) {
                 l_gameKeyEvent := jm_get_1__hI(c_ScrollMapPlayerGameInput__uget_inputList(this.contents), l_index.contents)
@@ -402,10 +402,10 @@ and c_ScrollMapPlayerGameInput__m_processInput_1__pO = (jp_this, jp_p_layerManag
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-              if !((jfirst_N81940.contents != 0.0)) {
+              if !((jfirst_N82018.contents != 0.0)) {
                 l_index := ji((l_index.contents +. 1.0))
               }
-              jfirst_N81940 := 0.0
+              jfirst_N82018 := 0.0
             }
           } catch {
           | JBreak => ()

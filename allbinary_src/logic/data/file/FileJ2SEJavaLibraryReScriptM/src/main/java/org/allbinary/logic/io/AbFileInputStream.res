@@ -65,7 +65,7 @@ and c_AbFileInputStream__s_createFromAbFile_1__pO = (jp_p_file) => {
   let l_file = ref(0.0)
     ignore(c_AbFileInputStream__clinit())
     l_file := p_file.contents
-    c_AbFileInputStream__new_1(jm_getPath_0(c_AbFileNativeUtil__s_get_1__hO(l_file.contents)))
+    c_AbFileInputStream__new_1(jm_getPath_0(c_AbFileNativeUtil__s_get_1__hO__xAbFile(l_file.contents)))
 }
 and c_AbFileInputStream__s_createFromFile_1__pO = (jp_p_file) => {
   let p_file = ref(jp_p_file)

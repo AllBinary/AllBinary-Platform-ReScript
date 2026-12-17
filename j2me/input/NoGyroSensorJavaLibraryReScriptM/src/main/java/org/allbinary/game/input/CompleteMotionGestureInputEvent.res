@@ -66,11 +66,11 @@ and c_CompleteMotionGestureInputEvent__init_2 = (jp_this, jp_p_name, jp_p_motion
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setMotionGestureInput_1__hO(this.contents, l_motionGestureInput.contents))
+    ignore(jm_setMotionGestureInput_1__hO__xMotionGestureInput(this.contents, l_motionGestureInput.contents))
     try {
       while !((jexc.contents != 0.0)) {
           throw(JBreak)
-        ignore(jm_setMotionGestureInput_1__hO(this.contents, l_motionGestureInput.contents))
+        ignore(jm_setMotionGestureInput_1__hO__xMotionGestureInput(this.contents, l_motionGestureInput.contents))
       }
     } catch {
     | JBreak => ()
@@ -123,7 +123,7 @@ and c_CompleteMotionGestureInputEvent__m_getName_0 = (jp_this) => {
   let this = ref(jp_this)
     c_CompleteMotionGestureInputEvent__uget_name(this.contents)
 }
-and c_CompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO = (jp_this, jp_p_motionGestureInput) => {
+and c_CompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO__xMotionGestureInput = (jp_this, jp_p_motionGestureInput) => {
   let this = ref(jp_this)
   let p_motionGestureInput = ref(jp_p_motionGestureInput)
   let l_motionGestureInput = ref(0.0)

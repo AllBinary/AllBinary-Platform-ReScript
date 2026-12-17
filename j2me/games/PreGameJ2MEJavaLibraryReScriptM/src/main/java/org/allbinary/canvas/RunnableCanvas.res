@@ -140,7 +140,7 @@ and c_RunnableCanvas__init_3 = (jp_this, jp_p_commandListener, jp_p_childNameLis
       throw(JReturn(0.0))
     }
     if (l_commandListener.contents != 0.0) {
-      ignore(jm_initCommands_1__hO(this.contents, l_commandListener.contents))
+      ignore(jm_initCommands_1__hO__xCommandListener(this.contents, l_commandListener.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -172,7 +172,7 @@ and c_RunnableCanvas__new_3 = (jp_p_commandListener, jp_p_childNameList, jp_p_ha
   | JReturn(jrv) => jrv
   }
 }
-and c_RunnableCanvas__m_initCommands_1__pO = (jp_this, jp_p_cmdListener) => {
+and c_RunnableCanvas__m_initCommands_1__pO__xCommandListener = (jp_this, jp_p_cmdListener) => {
   let this = ref(jp_this)
   let p_cmdListener = ref(jp_p_cmdListener)
   let l_cmdListener = ref(0.0)
@@ -195,7 +195,7 @@ and c_RunnableCanvas__m_isMainCanvas_0 = (jp_this) => {
       0.0
     }
 }
-and c_RunnableCanvas__m_setThread_1__pO = (jp_this, jp_p_thread) => {
+and c_RunnableCanvas__m_setThread_1__pO__xThread = (jp_this, jp_p_thread) => {
   let this = ref(jp_this)
   let p_thread = ref(jp_p_thread)
   let l_thread = ref(0.0)

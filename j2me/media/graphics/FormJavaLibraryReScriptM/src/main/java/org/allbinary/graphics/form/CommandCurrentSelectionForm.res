@@ -72,7 +72,7 @@ and c_CommandCurrentSelectionForm__init_6 = (jp_this, jp_p_title, jp_p_items, jp
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addAll_1__hA(this.contents, l_items.contents))
+    ignore(jm_addAll_1__hA__xABCustomItemA(this.contents, l_items.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -101,7 +101,7 @@ and c_CommandCurrentSelectionForm__new_6 = (jp_p_title, jp_p_items, jp_p_border,
   | JReturn(jrv) => jrv
   }
 }
-and c_CommandCurrentSelectionForm__m_updateMeasurement_1__pO = (jp_this, jp_p_graphics) => {
+and c_CommandCurrentSelectionForm__m_updateMeasurement_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -111,7 +111,7 @@ and c_CommandCurrentSelectionForm__m_updateMeasurement_1__pO = (jp_this, jp_p_gr
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_ScrollCurrentSelectionForm__m_updateMeasurement_1__hO(this.contents, l_graphics.contents))
+    ignore(c_ScrollCurrentSelectionForm__m_updateMeasurement_1__hO__xGraphics(this.contents, l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -124,23 +124,23 @@ and c_CommandCurrentSelectionForm__m_initAnimations_0 = (jp_this) => {
   let this = ref(jp_this)
   let l_nullAnimation = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N75324 = ref(0.0)
-  let jfirst_N75438 = ref(0.0)
+  let jfirst_N75437 = ref(0.0)
+  let jfirst_N75551 = ref(0.0)
   try {
     l_nullAnimation := jm_getInstance_1__hI(c_NullAnimationFactory__s_getFactoryInstance_0(), 0.0)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
     l_index := jr_alen(c_CommandCurrentSelectionForm__uget_selectedAnimationArray(this.contents))
-    jfirst_N75324 := 1.0
-    jfirst_N75324 := 0.0
+    jfirst_N75437 := 1.0
+    jfirst_N75437 := 0.0
     try {
       while !(!((jr_predec(l_index) >= 0.0))) {
           ignore(jr_aset(c_CommandCurrentSelectionForm__uget_selectedAnimationArray(this.contents), l_index.contents, l_nullAnimation.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        jfirst_N75324 := 0.0
+        jfirst_N75437 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -149,15 +149,15 @@ and c_CommandCurrentSelectionForm__m_initAnimations_0 = (jp_this) => {
       throw(JReturn(0.0))
     }
     l_index := jr_alen(c_CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this.contents))
-    jfirst_N75438 := 1.0
-    jfirst_N75438 := 0.0
+    jfirst_N75551 := 1.0
+    jfirst_N75551 := 0.0
     try {
       while !(!((jr_predec(l_index) >= 0.0))) {
           ignore(jr_aset(c_CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this.contents), l_index.contents, l_nullAnimation.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        jfirst_N75438 := 0.0
+        jfirst_N75551 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -170,24 +170,24 @@ and c_CommandCurrentSelectionForm__m_initAnimations_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CommandCurrentSelectionForm__m_addAll_1__pA = (jp_this, jp_p_items) => {
+and c_CommandCurrentSelectionForm__m_addAll_1__pA__xABCustomItemA = (jp_this, jp_p_items) => {
   let this = ref(jp_this)
   let p_items = ref(jp_p_items)
   let l_items = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N75577 = ref(0.0)
+  let jfirst_N75690 = ref(0.0)
   try {
     l_items := p_items.contents
     l_index := jr_alen(l_items.contents)
-    jfirst_N75577 := 1.0
-    jfirst_N75577 := 0.0
+    jfirst_N75690 := 1.0
+    jfirst_N75690 := 0.0
     try {
       while !(!((jr_predec(l_index) >= 0.0))) {
           ignore(jm_addAt_2__hIO(this.contents, l_index.contents, jr_aget(l_items.contents, l_index.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        jfirst_N75577 := 0.0
+        jfirst_N75690 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -200,7 +200,7 @@ and c_CommandCurrentSelectionForm__m_addAll_1__pA = (jp_this, jp_p_items) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CommandCurrentSelectionForm__m_addAt_2__pIO = (jp_this, jp_p_index, jp_p_item) => {
+and c_CommandCurrentSelectionForm__m_addAt_2__pIO__xint_ABCustomItem = (jp_this, jp_p_index, jp_p_item) => {
   let this = ref(jp_this)
   let p_index = ref(jp_p_index)
   let p_item = ref(jp_p_item)
@@ -264,23 +264,23 @@ and c_CommandCurrentSelectionForm__m_addAt_2__pIO = (jp_this, jp_p_index, jp_p_i
   | JReturn(jrv) => jrv
   }
 }
-and c_CommandCurrentSelectionForm__m_updateAll_2__pOA = (jp_this, jp_p_graphics, jp_p_items) => {
+and c_CommandCurrentSelectionForm__m_updateAll_2__pOA__xGraphics_ABCustomItemA = (jp_this, jp_p_graphics, jp_p_items) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_items = ref(jp_p_items)
   let l_graphics = ref(0.0)
   let l_items = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N76762 = ref(0.0)
+  let jfirst_N76875 = ref(0.0)
   try {
     l_graphics := p_graphics.contents
     l_items := p_items.contents
     l_index := jr_alen(l_items.contents)
-    jfirst_N76762 := 1.0
-    jfirst_N76762 := 0.0
+    jfirst_N76875 := 1.0
+    jfirst_N76875 := 0.0
     try {
       while !(!((jr_predec(l_index) >= 0.0))) {
-          ignore(jm_preMeasurement_1__hO(jr_aget(l_items.contents, l_index.contents), l_graphics.contents))
+          ignore(jm_preMeasurement_1__hO__xGraphics(jr_aget(l_items.contents, l_index.contents), l_graphics.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -288,7 +288,7 @@ and c_CommandCurrentSelectionForm__m_updateAll_2__pOA = (jp_this, jp_p_graphics,
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        jfirst_N76762 := 0.0
+        jfirst_N76875 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -301,7 +301,7 @@ and c_CommandCurrentSelectionForm__m_updateAll_2__pOA = (jp_this, jp_p_graphics,
   | JReturn(jrv) => jrv
   }
 }
-and c_CommandCurrentSelectionForm__m_updateAt_2__pIO = (jp_this, jp_p_index, jp_p_item) => {
+and c_CommandCurrentSelectionForm__m_updateAt_2__pIO__xint_ABCustomItem = (jp_this, jp_p_index, jp_p_item) => {
   let this = ref(jp_this)
   let p_index = ref(jp_p_index)
   let p_item = ref(jp_p_item)
@@ -359,7 +359,7 @@ and c_CommandCurrentSelectionForm__m_updateAt_2__pIO = (jp_this, jp_p_index, jp_
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation.contents, l_selectedButtonColor.contents))
+      ignore(jm_setBasicColorP_1__hO__xBasicColor(l_rectangleAdjustedAnimation.contents, l_selectedButtonColor.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -384,7 +384,7 @@ and c_CommandCurrentSelectionForm__m_updateAt_2__pIO = (jp_this, jp_p_index, jp_
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation.contents, l_selectedButtonColor.contents))
+      ignore(jm_setBasicColorP_1__hO__xBasicColor(l_rectangleAdjustedAnimation.contents, l_selectedButtonColor.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -411,7 +411,7 @@ and c_CommandCurrentSelectionForm__m_updateAt_2__pIO = (jp_this, jp_p_index, jp_
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation.contents, l_buttonColor.contents))
+      ignore(jm_setBasicColorP_1__hO__xBasicColor(l_rectangleAdjustedAnimation.contents, l_buttonColor.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -436,7 +436,7 @@ and c_CommandCurrentSelectionForm__m_updateAt_2__pIO = (jp_this, jp_p_index, jp_
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation.contents, l_buttonColor.contents))
+      ignore(jm_setBasicColorP_1__hO__xBasicColor(l_rectangleAdjustedAnimation.contents, l_buttonColor.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -464,18 +464,18 @@ and c_CommandCurrentSelectionForm__m_getSelectedCommand_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CommandCurrentSelectionForm__m_append_1__pO = (jp_this, jp_p_item) => {
+and c_CommandCurrentSelectionForm__m_append_1__pO__xABCustomItem = (jp_this, jp_p_item) => {
   let this = ref(jp_this)
   let p_item = ref(jp_p_item)
   let l_item = ref(0.0)
   let l_result = ref(0.0)
   try {
     l_item := p_item.contents
-    l_result := c_ScrollCurrentSelectionForm__m_append_1__hO(this.contents, l_item.contents)
+    l_result := c_ScrollCurrentSelectionForm__m_append_1__hO__xABCustomItem(this.contents, l_item.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addAt_2__hIO(this.contents, l_result.contents, l_item.contents))
+    ignore(jm_addAt_2__hIO__xint_ABCustomItem(this.contents, l_result.contents, l_item.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -515,7 +515,7 @@ and c_CommandCurrentSelectionForm__m_deleteAll_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CommandCurrentSelectionForm__m_insert_2__pIO = (jp_this, jp_p_itemNum, jp_p_item) => {
+and c_CommandCurrentSelectionForm__m_insert_2__pIO__xint_ABCustomItem = (jp_this, jp_p_itemNum, jp_p_item) => {
   let this = ref(jp_this)
   let p_itemNum = ref(jp_p_itemNum)
   let p_item = ref(jp_p_item)
@@ -524,7 +524,7 @@ and c_CommandCurrentSelectionForm__m_insert_2__pIO = (jp_this, jp_p_itemNum, jp_
   try {
     l_itemNum := p_itemNum.contents
     l_item := p_item.contents
-    ignore(c_ScrollCurrentSelectionForm__m_insert_2__hIO(this.contents, l_itemNum.contents, l_item.contents))
+    ignore(c_ScrollCurrentSelectionForm__m_insert_2__hIO__xint_ABCustomItem(this.contents, l_itemNum.contents, l_item.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -533,7 +533,7 @@ and c_CommandCurrentSelectionForm__m_insert_2__pIO = (jp_this, jp_p_itemNum, jp_
   | JReturn(jrv) => jrv
   }
 }
-and c_CommandCurrentSelectionForm__m_set_2__pIO = (jp_this, jp_p_itemNum, jp_p_item) => {
+and c_CommandCurrentSelectionForm__m_set_2__pIO__xint_ABCustomItem = (jp_this, jp_p_itemNum, jp_p_item) => {
   let this = ref(jp_this)
   let p_itemNum = ref(jp_p_itemNum)
   let p_item = ref(jp_p_item)
@@ -542,7 +542,7 @@ and c_CommandCurrentSelectionForm__m_set_2__pIO = (jp_this, jp_p_itemNum, jp_p_i
   try {
     l_itemNum := p_itemNum.contents
     l_item := p_item.contents
-    ignore(c_ScrollCurrentSelectionForm__m_set_2__hIO(this.contents, l_itemNum.contents, l_item.contents))
+    ignore(c_ScrollCurrentSelectionForm__m_set_2__hIO__xint_ABCustomItem(this.contents, l_itemNum.contents, l_item.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -551,17 +551,17 @@ and c_CommandCurrentSelectionForm__m_set_2__pIO = (jp_this, jp_p_itemNum, jp_p_i
   | JReturn(jrv) => jrv
   }
 }
-and c_CommandCurrentSelectionForm__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_CommandCurrentSelectionForm__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
   try {
     l_graphics := p_graphics.contents
-    ignore(jm_process_1__hO(c_CommandCurrentSelectionForm__uget_myFontProcessor(this.contents), l_graphics.contents))
+    ignore(jm_process_1__hO__xGraphics(c_CommandCurrentSelectionForm__uget_myFontProcessor(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_ScrollCurrentSelectionForm__m_paint_1__hO(this.contents, l_graphics.contents))
+    ignore(c_ScrollCurrentSelectionForm__m_paint_1__hO__xGraphics(this.contents, l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -570,7 +570,7 @@ and c_CommandCurrentSelectionForm__m_paint_1__pO = (jp_this, jp_p_graphics) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CommandCurrentSelectionForm__m_paintItem_5__pOIOII = (jp_this, jp_p_graphics, jp_p_index, jp_p_item, jp_p_x, jp_p_y) => {
+and c_CommandCurrentSelectionForm__m_paintItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int = (jp_this, jp_p_graphics, jp_p_index, jp_p_item, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_index = ref(jp_p_index)
@@ -588,16 +588,16 @@ and c_CommandCurrentSelectionForm__m_paintItem_5__pOIOII = (jp_this, jp_p_graphi
     l_item := p_item.contents
     l_x := p_x.contents
     l_y := p_y.contents
-    ignore(jm_paintXY_3__hOII(jr_aget(c_CommandCurrentSelectionForm__uget_selectedAnimationArray(this.contents), l_index.contents), l_graphics.contents, l_x.contents, l_y.contents))
+    ignore(jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(c_CommandCurrentSelectionForm__uget_selectedAnimationArray(this.contents), l_index.contents), l_graphics.contents, l_x.contents, l_y.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    c_ScrollCurrentSelectionForm__m_paintItem_5__hOIOII(this.contents, l_graphics.contents, l_index.contents, l_item.contents, l_x.contents, l_y.contents)
+    c_ScrollCurrentSelectionForm__m_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this.contents, l_graphics.contents, l_index.contents, l_item.contents, l_x.contents, l_y.contents)
   } catch {
   | JReturn(jrv) => jrv
   }
 }
-and c_CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII = (jp_this, jp_p_graphics, jp_p_index, jp_p_item, jp_p_x, jp_p_y) => {
+and c_CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int = (jp_this, jp_p_graphics, jp_p_index, jp_p_item, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_index = ref(jp_p_index)
@@ -615,11 +615,11 @@ and c_CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII = (jp_this, j
     l_item := p_item.contents
     l_x := p_x.contents
     l_y := p_y.contents
-    ignore(jm_paintXY_3__hOII(jr_aget(c_CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this.contents), l_index.contents), l_graphics.contents, l_x.contents, l_y.contents))
+    ignore(jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(c_CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this.contents), l_index.contents), l_graphics.contents, l_x.contents, l_y.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    c_ScrollCurrentSelectionForm__m_paintUnselectedItem_5__hOIOII(this.contents, l_graphics.contents, l_index.contents, l_item.contents, l_x.contents, l_y.contents)
+    c_ScrollCurrentSelectionForm__m_paintUnselectedItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this.contents, l_graphics.contents, l_index.contents, l_item.contents, l_x.contents, l_y.contents)
   } catch {
   | JReturn(jrv) => jrv
   }

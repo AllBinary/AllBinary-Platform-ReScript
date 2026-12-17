@@ -78,7 +78,7 @@ and c_Sound__m_getPlayerP_0 = (jp_this) => {
   let this = ref(jp_this)
     c_Sound__uget_player(this.contents)
 }
-and c_Sound__m_setPlayerP_1__pO = (jp_this, jp_p_player) => {
+and c_Sound__m_setPlayerP_1__pO__xPlayer = (jp_this, jp_p_player) => {
   let this = ref(jp_this)
   let p_player = ref(jp_p_player)
   let l_player = ref(0.0)

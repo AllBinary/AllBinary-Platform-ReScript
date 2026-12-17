@@ -68,7 +68,7 @@ and c_InputAutomationGenericModuleBundleActivator__m_init_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setServiceFactory_1__hO(this.contents, l_inputAutomationGenericModuleServiceFactory.contents))
+    ignore(jm_setServiceFactory_1__hO__xInputAutomationGenericModuleServiceFactory(this.contents, l_inputAutomationGenericModuleServiceFactory.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

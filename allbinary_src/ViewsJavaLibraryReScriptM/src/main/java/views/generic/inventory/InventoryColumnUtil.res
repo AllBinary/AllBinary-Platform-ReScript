@@ -84,7 +84,7 @@ and c_InventoryColumnUtil__s_getInstance_0 = () => {
     ignore(c_InventoryColumnUtil__clinit())
     c_InventoryColumnUtil__sget_instance()
 }
-and c_InventoryColumnUtil__m_getColumnWhereLike_3__pOSS = (jp_this, jp_p_inventoryEntity, jp_p_category, jp_p_column) => {
+and c_InventoryColumnUtil__m_getColumnWhereLike_3__pOSS__xInventoryEntity_String_String = (jp_this, jp_p_inventoryEntity, jp_p_category, jp_p_column) => {
   let this = ref(jp_this)
   let p_inventoryEntity = ref(jp_p_inventoryEntity)
   let p_category = ref(jp_p_category)

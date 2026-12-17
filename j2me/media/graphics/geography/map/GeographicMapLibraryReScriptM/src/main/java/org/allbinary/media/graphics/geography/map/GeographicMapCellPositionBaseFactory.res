@@ -55,7 +55,7 @@ and c_GeographicMapCellPositionBaseFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GeographicMapCellPositionBaseFactory__m_getInstance_1__pO = (jp_this, jp_p_geographicMapInterface) => {
+and c_GeographicMapCellPositionBaseFactory__m_getInstance_1__pO__xBasicGeographicMap = (jp_this, jp_p_geographicMapInterface) => {
   let this = ref(jp_this)
   let p_geographicMapInterface = ref(jp_p_geographicMapInterface)
   let l_geographicMapInterface = ref(0.0)

@@ -71,7 +71,7 @@ and c_ModifierOpenGLESImageProcessor__s_getInstance_0 = () => {
     ignore(c_ModifierOpenGLESImageProcessor__clinit())
     c_ModifierOpenGLESImageProcessor__sget_instanceC()
 }
-and c_ModifierOpenGLESImageProcessor__m_colorMask_5__pODDDD = (jp_this, jp_p_gl, jp_p_red, jp_p_green, jp_p_blue, jp_p_alpha) => {
+and c_ModifierOpenGLESImageProcessor__m_colorMask_5__pODDDD__xGL10_float_float_float_float = (jp_this, jp_p_gl, jp_p_red, jp_p_green, jp_p_blue, jp_p_alpha) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let p_red = ref(jp_p_red)

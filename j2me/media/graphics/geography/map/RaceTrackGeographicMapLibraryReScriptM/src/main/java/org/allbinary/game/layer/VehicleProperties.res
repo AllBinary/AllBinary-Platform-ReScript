@@ -71,7 +71,7 @@ and c_VehicleProperties__m_getVehicleFrictionProperties_0 = (jp_this) => {
   let this = ref(jp_this)
     c_VehicleProperties__uget_vehicleFrictionProperties(this.contents)
 }
-and c_VehicleProperties__m_setVehicleFrictionProperties_1__pO = (jp_this, jp_p_vehicleFrictionProperties) => {
+and c_VehicleProperties__m_setVehicleFrictionProperties_1__pO__xVehicleFrictionProperties = (jp_this, jp_p_vehicleFrictionProperties) => {
   let this = ref(jp_this)
   let p_vehicleFrictionProperties = ref(jp_p_vehicleFrictionProperties)
   let l_vehicleFrictionProperties = ref(0.0)

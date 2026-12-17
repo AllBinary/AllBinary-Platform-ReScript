@@ -137,7 +137,7 @@ and c_GameConfigurationTextInput__s_update_1__pO = (jp_p_textField) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_gameConfigurationTextInput := jm_get_1__hO(c_GameConfigurationTextInput__sget_hashtable(), l_anyType.contents)
+    l_gameConfigurationTextInput := jm_get_1__hO__xAny(c_GameConfigurationTextInput__sget_hashtable(), l_anyType.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

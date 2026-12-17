@@ -55,7 +55,7 @@ and c_TileMapPlacementVisitor__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_TileMapPlacementVisitor__m_visit_2__pOA = (jp_this, jp_p_lastMap, jp_p_mapData) => {
+and c_TileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA = (jp_this, jp_p_lastMap, jp_p_mapData) => {
   let this = ref(jp_this)
   let p_lastMap = ref(jp_p_lastMap)
   let p_mapData = ref(jp_p_mapData)

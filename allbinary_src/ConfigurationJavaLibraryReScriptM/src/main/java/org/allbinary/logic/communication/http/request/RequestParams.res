@@ -159,7 +159,7 @@ and c_RequestParams__new_b_1 = (jp_p_pageContext) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_RequestParams__m_setMap_1__pO = (jp_this, jp_p_map) => {
+and c_RequestParams__m_setMap_1__pO__xMap = (jp_this, jp_p_map) => {
   let this = ref(jp_this)
   let p_map = ref(jp_p_map)
   let l_map = ref(0.0)
@@ -171,7 +171,7 @@ and c_RequestParams__m_getMap_0 = (jp_this) => {
   let this = ref(jp_this)
     c_RequestParams__uget_map(this.contents)
 }
-and c_RequestParams__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_RequestParams__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -181,7 +181,7 @@ and c_RequestParams__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
   let l_keyArray = ref(0.0)
   let l_size = ref(0.0)
   let l_i = ref(0.0)
-  let jfirst_N70374 = ref(0.0)
+  let jfirst_N71672 = ref(0.0)
   let l_key = ref(0.0)
   let l_values = ref(0.0)
   let l_e = ref(0.0)
@@ -204,11 +204,11 @@ and c_RequestParams__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
           }
           l_size := jr_alen(l_keyArray.contents)
           l_i := 0.0
-          jfirst_N70374 := 1.0
-          if !((jfirst_N70374.contents != 0.0)) {
+          jfirst_N71672 := 1.0
+          if !((jfirst_N71672.contents != 0.0)) {
             l_i := ji((l_i.contents +. 1.0))
           }
-          jfirst_N70374 := 0.0
+          jfirst_N71672 := 0.0
           try {
             while !(!((l_i.contents < l_size.contents))) {
                 l_key := jr_aget(l_keyArray.contents, l_i.contents)
@@ -243,14 +243,14 @@ and c_RequestParams__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                ignore(jm_appendChild_1__hU(l_node.contents, c_ModDomHelper__s_createNameValueNodes_4__hOSOO(l_document.contents, c_RequestData__sget_PARAMETER(), jr_newString1(l_key.contents), jr_newString1(jr_aget(l_values.contents, 0.0)))))
+                ignore(jm_appendChild_1__hU(l_node.contents, c_ModDomHelper__s_createNameValueNodes_4__hOSOO__xDocument_String_String_String(l_document.contents, c_RequestData__sget_PARAMETER(), jr_newString1(l_key.contents), jr_newString1(jr_aget(l_values.contents, 0.0)))))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-              if !((jfirst_N70374.contents != 0.0)) {
+              if !((jfirst_N71672.contents != 0.0)) {
                 l_i := ji((l_i.contents +. 1.0))
               }
-              jfirst_N70374 := 0.0
+              jfirst_N71672 := 0.0
             }
           } catch {
           | JBreak => ()
@@ -291,7 +291,7 @@ and c_RequestParams__m_toHashMap_0 = (jp_this) => {
   let l_size = ref(0.0)
   let l_stringBuffer = ref(0.0)
   let l_i = ref(0.0)
-  let jfirst_N71326 = ref(0.0)
+  let jfirst_N72624 = ref(0.0)
   let l_key = ref(0.0)
   let l_values = ref(0.0)
   try {
@@ -313,11 +313,11 @@ and c_RequestParams__m_toHashMap_0 = (jp_this) => {
       throw(JReturn(0.0))
     }
     l_i := 0.0
-    jfirst_N71326 := 1.0
-    if !((jfirst_N71326.contents != 0.0)) {
+    jfirst_N72624 := 1.0
+    if !((jfirst_N72624.contents != 0.0)) {
       l_i := ji((l_i.contents +. 1.0))
     }
-    jfirst_N71326 := 0.0
+    jfirst_N72624 := 0.0
     try {
       while !(!((l_i.contents < l_size.contents))) {
           l_key := jr_aget(l_keyArray.contents, l_i.contents)
@@ -328,14 +328,14 @@ and c_RequestParams__m_toHashMap_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_put_2__hOO(l_hashMap.contents, jr_newString1(l_key.contents), jr_newString1(jr_aget(l_values.contents, 0.0))))
+          ignore(jm_put_2__hOO__xString_String(l_hashMap.contents, jr_newString1(l_key.contents), jr_newString1(jr_aget(l_values.contents, 0.0))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N71326.contents != 0.0)) {
+        if !((jfirst_N72624.contents != 0.0)) {
           l_i := ji((l_i.contents +. 1.0))
         }
-        jfirst_N71326 := 0.0
+        jfirst_N72624 := 0.0
       }
     } catch {
     | JBreak => ()

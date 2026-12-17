@@ -62,7 +62,7 @@ and c_PreGameLockableFormPaintableFactory__new_1 = (jp_p_lockedIndex) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_PreGameLockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO = (jp_this, jp_p_paintableForm) => {
+and c_PreGameLockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO__xPaintableForm = (jp_this, jp_p_paintableForm) => {
   let this = ref(jp_this)
   let p_paintableForm = ref(jp_p_paintableForm)
   let l_paintableForm = ref(0.0)

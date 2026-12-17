@@ -55,7 +55,7 @@ and c_TiledLayerFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_TiledLayerFactory__m_getInstance_1__pO = (jp_this, jp_p_raceTrackData) => {
+and c_TiledLayerFactory__m_getInstance_1__pO__xRaceTrackData = (jp_this, jp_p_raceTrackData) => {
   let this = ref(jp_this)
   let p_raceTrackData = ref(jp_p_raceTrackData)
   let l_raceTrackData = ref(0.0)
@@ -71,7 +71,7 @@ and c_TiledLayerFactory__m_getInstance_1__pO = (jp_this, jp_p_raceTrackData) => 
   | JReturn(jrv) => jrv
   }
 }
-and c_TiledLayerFactory__m_getMiniInstance_1__pO = (jp_this, jp_p_raceTrackData) => {
+and c_TiledLayerFactory__m_getMiniInstance_1__pO__xRaceTrackData = (jp_this, jp_p_raceTrackData) => {
   let this = ref(jp_this)
   let p_raceTrackData = ref(jp_p_raceTrackData)
   let l_raceTrackData = ref(0.0)

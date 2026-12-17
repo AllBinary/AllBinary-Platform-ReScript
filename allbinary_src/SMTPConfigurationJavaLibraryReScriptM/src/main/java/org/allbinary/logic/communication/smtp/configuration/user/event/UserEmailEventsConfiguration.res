@@ -130,7 +130,7 @@ and c_UserEmailEventsConfiguration__m_getEventConfigurationHashMap_0 = (jp_this)
   let this = ref(jp_this)
     c_UserEmailEventsConfiguration__uget_emailEventHashMap(this.contents)
 }
-and c_UserEmailEventsConfiguration__m_addUserEmailEventConfiguration_1__pO = (jp_this, jp_p_userEmailEventConfigurationInterface) => {
+and c_UserEmailEventsConfiguration__m_addUserEmailEventConfiguration_1__pO__xUserEmailEventConfigurationInterface = (jp_this, jp_p_userEmailEventConfigurationInterface) => {
   let this = ref(jp_this)
   let p_userEmailEventConfigurationInterface = ref(jp_p_userEmailEventConfigurationInterface)
   let l_userEmailEventConfigurationInterface = ref(0.0)
@@ -142,7 +142,7 @@ and c_UserEmailEventsConfiguration__m_addUserEmailEventConfiguration_1__pO = (jp
         throw(JReturn(0.0))
       }
     }
-    ignore(jm_put_2__hSO(c_UserEmailEventsConfiguration__uget_emailEventHashMap(this.contents), jm_getName_0(l_userEmailEventConfigurationInterface.contents), l_userEmailEventConfigurationInterface.contents))
+    ignore(jm_put_2__hSO__xString_UserEmailEventConfigurationInterface(c_UserEmailEventsConfiguration__uget_emailEventHashMap(this.contents), jm_getName_0(l_userEmailEventConfigurationInterface.contents), l_userEmailEventConfigurationInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -151,7 +151,7 @@ and c_UserEmailEventsConfiguration__m_addUserEmailEventConfiguration_1__pO = (jp
   | JReturn(jrv) => jrv
   }
 }
-and c_UserEmailEventsConfiguration__m_getEventListener_3__pOOO = (jp_this, jp_p_abeClientInformation, jp_p_userEmailEventNameData, jp_p_userInterface) => {
+and c_UserEmailEventsConfiguration__m_getEventListener_3__pOOO__xAbeClientInformationInterface_UserEmailEventNameData_UserInterface = (jp_this, jp_p_abeClientInformation, jp_p_userEmailEventNameData, jp_p_userInterface) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let p_userEmailEventNameData = ref(jp_p_userEmailEventNameData)
@@ -168,7 +168,7 @@ and c_UserEmailEventsConfiguration__m_getEventListener_3__pOOO = (jp_this, jp_p_
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    c_UserEmailEventListenerFactory__s_getInstance_3__hOOO(l_abeClientInformation.contents, l_userEmailEventConfigurationInterface.contents, l_userInterface.contents)
+    c_UserEmailEventListenerFactory__s_getInstance_3__hOOO__xAbeClientInformationInterface_UserEmailEventConfigurationInterface_UserInterface(l_abeClientInformation.contents, l_userEmailEventConfigurationInterface.contents, l_userInterface.contents)
   } catch {
   | JReturn(jrv) => jrv
   }

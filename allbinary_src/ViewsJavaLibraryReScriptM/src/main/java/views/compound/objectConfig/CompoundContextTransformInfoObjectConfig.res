@@ -176,7 +176,7 @@ and c_CompoundContextTransformInfoObjectConfig__m_get_0 = (jp_this) => {
   let l_endXMLHeader = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N73973 = ref(0.0)
+  let jfirst_N75101 = ref(0.0)
   let l_objectConfigTransformInfoDomNode = ref(0.0)
   let l_templateKey = ref(0.0)
   let l_componentInterface = ref(0.0)
@@ -192,7 +192,7 @@ and c_CompoundContextTransformInfoObjectConfig__m_get_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_templateNameOverride := jm_getNonNull_1__hO(c_StringUtil__s_getInstance_0(), jm_get_1__hS(jm_getPropertiesHashMap_0(l_httpTransformInfoInterface.contents), jgetf_PARTIAL(c_TransformInfoData__s_getInstance_0())))
+    l_templateNameOverride := jm_getNonNull_1__hO__xString(c_StringUtil__s_getInstance_0(), jm_get_1__hS(jm_getPropertiesHashMap_0(l_httpTransformInfoInterface.contents), jgetf_PARTIAL(c_TransformInfoData__s_getInstance_0())))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -241,11 +241,11 @@ and c_CompoundContextTransformInfoObjectConfig__m_get_0 = (jp_this) => {
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N73973 := 1.0
-    if !((jfirst_N73973.contents != 0.0)) {
+    jfirst_N75101 := 1.0
+    if !((jfirst_N75101.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N73973 := 0.0
+    jfirst_N75101 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_objectConfigTransformInfoDomNode := jm_get_1__hI(l_viewVector.contents, l_index.contents)
@@ -322,10 +322,10 @@ and c_CompoundContextTransformInfoObjectConfig__m_get_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N73973.contents != 0.0)) {
+        if !((jfirst_N75101.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N73973 := 0.0
+        jfirst_N75101 := 0.0
       }
     } catch {
     | JBreak => ()

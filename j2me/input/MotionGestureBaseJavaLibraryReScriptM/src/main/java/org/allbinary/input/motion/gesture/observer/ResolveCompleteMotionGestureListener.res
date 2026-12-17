@@ -55,7 +55,7 @@ and c_ResolveCompleteMotionGestureListener__init_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addListener_1__hO(c_CompleteMotionGestureInputEventHandler__s_getInstance_0(), c_GameKeyFromMotionGestureEventListener__new_0()))
+    ignore(jm_addListener_1__hO__xGameKeyFromMotionGestureEventListener(c_CompleteMotionGestureInputEventHandler__s_getInstance_0(), c_GameKeyFromMotionGestureEventListener__new_0()))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -78,7 +78,7 @@ and c_ResolveCompleteMotionGestureListener__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO = (jp_this, jp_p_list) => {
+and c_ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO__xBasicArrayList = (jp_this, jp_p_list) => {
   let this = ref(jp_this)
   let p_list = ref(jp_p_list)
   let l_list = ref(0.0)
@@ -115,12 +115,12 @@ and c_ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO = (
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          if (jm_isMotionGestureArrayEquals_1__hO(l_association.contents, l_list.contents) == 1.0) {
+          if (jm_isMotionGestureArrayEquals_1__hO__xBasicArrayList(l_association.contents, l_list.contents) == 1.0) {
             l_completeMotionGestureInputEvent := jm_getCommandAction_0(l_association.contents)
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_fireEvent_1__hO(c_CompleteMotionGestureInputEventHandler__s_getInstance_0(), l_completeMotionGestureInputEvent.contents))
+            ignore(jm_fireEvent_1__hO__xGameKeyCompleteMotionGestureInputEvent(c_CompleteMotionGestureInputEventHandler__s_getInstance_0(), l_completeMotionGestureInputEvent.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }

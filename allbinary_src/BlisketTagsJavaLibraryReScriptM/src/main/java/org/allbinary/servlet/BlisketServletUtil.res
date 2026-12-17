@@ -71,7 +71,7 @@ and c_BlisketServletUtil__s_getInstance_0 = () => {
     ignore(c_BlisketServletUtil__clinit())
     c_BlisketServletUtil__sget_instance()
 }
-and c_BlisketServletUtil__m_init_1__pO = (jp_this, jp_p_request) => {
+and c_BlisketServletUtil__m_init_1__pO__xHttpServletRequest = (jp_this, jp_p_request) => {
   let this = ref(jp_this)
   let p_request = ref(jp_p_request)
   let l_request = ref(0.0)
@@ -86,7 +86,7 @@ and c_BlisketServletUtil__m_init_1__pO = (jp_this, jp_p_request) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_URLGLOBALS__s_init_1__hO(l_urlGlobals.contents))
+    ignore(c_URLGLOBALS__s_init_1__hO__xAppUrlGlobals(l_urlGlobals.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

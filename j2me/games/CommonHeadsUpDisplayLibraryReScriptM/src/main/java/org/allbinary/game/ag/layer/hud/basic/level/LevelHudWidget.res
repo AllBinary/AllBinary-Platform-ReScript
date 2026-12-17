@@ -107,7 +107,7 @@ and c_LevelHudWidget__new_3 = (jp_p_maxlevel, jp_p_location, jp_p_direction) => 
   | JReturn(jrv) => jrv
   }
 }
-and c_LevelHudWidget__m_updateMeasurement_1__pO = (jp_this, jp_p_graphics) => {
+and c_LevelHudWidget__m_updateMeasurement_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -126,7 +126,7 @@ and c_LevelHudWidget__m_updateMeasurement_1__pO = (jp_this, jp_p_graphics) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_BasicHud__m_updateMeasurement_1__hO(this.contents, l_graphics.contents))
+    ignore(c_BasicHud__m_updateMeasurement_1__hO__xGraphics(this.contents, l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -204,7 +204,7 @@ and c_LevelHudWidget__m_isComplete_0 = (jp_this) => {
       1.0
     }
 }
-and c_LevelHudWidget__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_LevelHudWidget__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -219,7 +219,7 @@ and c_LevelHudWidget__m_paint_1__pO = (jp_this, jp_p_graphics) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_LevelHudWidget__m_paintThreed_1__pO = (jp_this, jp_p_graphics) => {
+and c_LevelHudWidget__m_paintThreed_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)

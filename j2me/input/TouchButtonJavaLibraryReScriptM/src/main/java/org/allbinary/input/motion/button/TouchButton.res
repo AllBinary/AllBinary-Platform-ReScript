@@ -138,13 +138,13 @@ and c_TouchButton__new_7 = (jp_p_touchButtonInput, jp_p_animationInterface, jp_p
   | JReturn(jrv) => jrv
   }
 }
-and c_TouchButton__m_paintHint_1__pO = (jp_this, jp_p_graphics) => {
+and c_TouchButton__m_paintHint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
   try {
     l_graphics := p_graphics.contents
-    ignore(jm_paintXY_3__hOII(c_TouchButton__uget_hintAnimationInterface(this.contents), l_graphics.contents, c_TouchButton__uget_animationX(this.contents), c_TouchButton__uget_hintAnimationY(this.contents)))
+    ignore(jm_paintXY_3__hOII__xGraphics_int_int(c_TouchButton__uget_hintAnimationInterface(this.contents), l_graphics.contents, c_TouchButton__uget_animationX(this.contents), c_TouchButton__uget_hintAnimationY(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -153,13 +153,13 @@ and c_TouchButton__m_paintHint_1__pO = (jp_this, jp_p_graphics) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_TouchButton__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_TouchButton__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
   try {
     l_graphics := p_graphics.contents
-    ignore(jm_paintXY_3__hOII(c_TouchButton__uget_animationInterface(this.contents), l_graphics.contents, c_TouchButton__uget_animationX(this.contents), c_TouchButton__uget_animationY(this.contents)))
+    ignore(jm_paintXY_3__hOII__xGraphics_int_int(c_TouchButton__uget_animationInterface(this.contents), l_graphics.contents, c_TouchButton__uget_animationX(this.contents), c_TouchButton__uget_animationY(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

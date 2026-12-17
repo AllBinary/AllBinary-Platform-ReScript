@@ -153,7 +153,7 @@ and c_MirrorImageJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setLayout_1__hO(c_MirrorImageJPanel__uget_jPanel1(this.contents), l_jPanel1Layout.contents))
+    ignore(jm_setLayout_1__hO__xGroupLayout(c_MirrorImageJPanel__uget_jPanel1(this.contents), l_jPanel1Layout.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -189,7 +189,7 @@ and c_MirrorImageJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addActionListener_1__hO(c_MirrorImageJPanel__uget_generateJButton(this.contents), c_MirrorImageJPanel_3__new_1(this.contents)))
+    ignore(jm_addActionListener_1__hO__xActionListener(c_MirrorImageJPanel__uget_generateJButton(this.contents), c_MirrorImageJPanel_3__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -197,7 +197,7 @@ and c_MirrorImageJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addActionListener_1__hO(c_MirrorImageJPanel__uget_renameJRadioButton(this.contents), c_MirrorImageJPanel_4__new_1(this.contents)))
+    ignore(jm_addActionListener_1__hO__xActionListener(c_MirrorImageJPanel__uget_renameJRadioButton(this.contents), c_MirrorImageJPanel_4__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -209,15 +209,15 @@ and c_MirrorImageJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setLayout_1__hO(c_MirrorImageJPanel__uget_jPanel2(this.contents), l_jPanel2Layout.contents))
+    ignore(jm_setLayout_1__hO__xGroupLayout(c_MirrorImageJPanel__uget_jPanel2(this.contents), l_jPanel2Layout.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setHorizontalGroup_1__hU(l_jPanel2Layout.contents, jm_add_1__hU(jm_createParallelGroup_1__hU(l_jPanel2Layout.contents, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_add_3__hIII(jm_add_1__hO(jm_addPreferredGap_1__hU(jm_add_1__hO(jm_addPreferredGap_1__hU(jm_add_1__hO(jm_addPreferredGap_1__hU(jm_add_1__hO(jm_addPreferredGap_1__hU(jm_add_1__hO(jm_addContainerGap_2__hUI(jm_createSequentialGroup_0(l_jPanel2Layout.contents), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), c_Short__sget_MAX_VALUE()), c_MirrorImageJPanel__uget_verticleJCheckBox(this.contents)), jgetf_UNRELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), c_MirrorImageJPanel__uget_horizontalJCheckBox(this.contents)), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), c_MirrorImageJPanel__uget_writeOverOriginalJRadioButton(this.contents)), jgetf_UNRELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), c_MirrorImageJPanel__uget_renameJRadioButton(this.contents)), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), c_MirrorImageJPanel__uget_generateJButton(this.contents)), 37.0, 37.0, 37.0))))
+    ignore(jm_setHorizontalGroup_1__hU(l_jPanel2Layout.contents, jm_add_1__hU(jm_createParallelGroup_1__hU(l_jPanel2Layout.contents, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_add_3__hIII(jm_add_1__hO__xJButton(jm_addPreferredGap_1__hU(jm_add_1__hO__xJRadioButton(jm_addPreferredGap_1__hU(jm_add_1__hO__xJRadioButton(jm_addPreferredGap_1__hU(jm_add_1__hO__xJCheckBox(jm_addPreferredGap_1__hU(jm_add_1__hO__xJCheckBox(jm_addContainerGap_2__hUI(jm_createSequentialGroup_0(l_jPanel2Layout.contents), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), c_Short__sget_MAX_VALUE()), c_MirrorImageJPanel__uget_verticleJCheckBox(this.contents)), jgetf_UNRELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), c_MirrorImageJPanel__uget_horizontalJCheckBox(this.contents)), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), c_MirrorImageJPanel__uget_writeOverOriginalJRadioButton(this.contents)), jgetf_UNRELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), c_MirrorImageJPanel__uget_renameJRadioButton(this.contents)), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), c_MirrorImageJPanel__uget_generateJButton(this.contents)), 37.0, 37.0, 37.0))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setVerticalGroup_1__hU(l_jPanel2Layout.contents, jm_add_1__hU(jm_createParallelGroup_1__hU(l_jPanel2Layout.contents, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_addContainerGap_0(jm_add_1__hU(jm_createSequentialGroup_0(l_jPanel2Layout.contents), jm_add_1__hO(jm_add_1__hO(jm_add_1__hO(jm_add_1__hO(jm_add_1__hO(jm_createParallelGroup_1__hI(l_jPanel2Layout.contents, jgetf_BASELINE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), c_MirrorImageJPanel__uget_horizontalJCheckBox(this.contents)), c_MirrorImageJPanel__uget_verticleJCheckBox(this.contents)), c_MirrorImageJPanel__uget_writeOverOriginalJRadioButton(this.contents)), c_MirrorImageJPanel__uget_renameJRadioButton(this.contents)), c_MirrorImageJPanel__uget_generateJButton(this.contents)))))))
+    ignore(jm_setVerticalGroup_1__hU(l_jPanel2Layout.contents, jm_add_1__hU(jm_createParallelGroup_1__hU(l_jPanel2Layout.contents, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_addContainerGap_0(jm_add_1__hU(jm_createSequentialGroup_0(l_jPanel2Layout.contents), jm_add_1__hO__xJButton(jm_add_1__hO__xJRadioButton(jm_add_1__hO__xJRadioButton(jm_add_1__hO__xJCheckBox(jm_add_1__hO__xJCheckBox(jm_createParallelGroup_1__hI(l_jPanel2Layout.contents, jgetf_BASELINE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), c_MirrorImageJPanel__uget_horizontalJCheckBox(this.contents)), c_MirrorImageJPanel__uget_verticleJCheckBox(this.contents)), c_MirrorImageJPanel__uget_writeOverOriginalJRadioButton(this.contents)), c_MirrorImageJPanel__uget_renameJRadioButton(this.contents)), c_MirrorImageJPanel__uget_generateJButton(this.contents)))))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -229,15 +229,15 @@ and c_MirrorImageJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setLayout_1__hO(c_MirrorImageJPanel__uget_jPanel3(this.contents), l_jPanel3Layout.contents))
+    ignore(jm_setLayout_1__hO__xGroupLayout(c_MirrorImageJPanel__uget_jPanel3(this.contents), l_jPanel3Layout.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setHorizontalGroup_1__hU(l_jPanel3Layout.contents, jm_add_1__hU(jm_createParallelGroup_1__hU(l_jPanel3Layout.contents, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_addContainerGap_2__hII(jm_add_1__hO(jm_createSequentialGroup_0(l_jPanel3Layout.contents), c_MirrorImageJPanel__uget_jLabel2(this.contents)), 433.0, c_Short__sget_MAX_VALUE()))))
+    ignore(jm_setHorizontalGroup_1__hU(l_jPanel3Layout.contents, jm_add_1__hU(jm_createParallelGroup_1__hU(l_jPanel3Layout.contents, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_addContainerGap_2__hII(jm_add_1__hO__xJLabel(jm_createSequentialGroup_0(l_jPanel3Layout.contents), c_MirrorImageJPanel__uget_jLabel2(this.contents)), 433.0, c_Short__sget_MAX_VALUE()))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setVerticalGroup_1__hU(l_jPanel3Layout.contents, jm_add_1__hO(jm_createParallelGroup_1__hU(l_jPanel3Layout.contents, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), c_MirrorImageJPanel__uget_jLabel2(this.contents))))
+    ignore(jm_setVerticalGroup_1__hU(l_jPanel3Layout.contents, jm_add_1__hO__xJLabel(jm_createParallelGroup_1__hU(l_jPanel3Layout.contents, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), c_MirrorImageJPanel__uget_jLabel2(this.contents))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -245,7 +245,7 @@ and c_MirrorImageJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setLayout_1__hO(this.contents, l_layout.contents))
+    ignore(jm_setLayout_1__hO__xGroupLayout(this.contents, l_layout.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -262,7 +262,7 @@ and c_MirrorImageJPanel__m_initComponents_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MirrorImageJPanel__m_generateJButtonActionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_MirrorImageJPanel__m_generateJButtonActionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -277,7 +277,7 @@ and c_MirrorImageJPanel__m_generateJButtonActionPerformed_1__pO = (jp_this, jp_p
   | JReturn(jrv) => jrv
   }
 }
-and c_MirrorImageJPanel__m_renameJRadioButtonActionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_MirrorImageJPanel__m_renameJRadioButtonActionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -288,7 +288,7 @@ and c_MirrorImageJPanel__m_getImageProcessorInput_0 = (jp_this) => {
   let this = ref(jp_this)
     c_MirrorImageJPanel__uget_imageProcessorInput(this.contents)
 }
-and c_MirrorImageJPanel__m_setImageProcessorInput_1__pO = (jp_this, jp_p_imageProcessorInput) => {
+and c_MirrorImageJPanel__m_setImageProcessorInput_1__pO__xImageProcessorInput = (jp_this, jp_p_imageProcessorInput) => {
   let this = ref(jp_this)
   let p_imageProcessorInput = ref(jp_p_imageProcessorInput)
   let l_imageProcessorInput = ref(0.0)
@@ -389,7 +389,7 @@ and c_MirrorImageJPanel_1__m_run_0 = (jp_this) => {
                     throw(JBreak)
                   }
                 }
-                l_isWritten := c_ImageIO__s_write_3__hOSO(c_MirrorImageJPanel_1__uget_result(this.contents), jgetf_PNG(c_MirrorImageJPanel_1__uget_imageStrings(this.contents)), l_file.contents)
+                l_isWritten := c_ImageIO__s_write_3__hOSO__xRenderedImage_String_File(c_MirrorImageJPanel_1__uget_result(this.contents), jgetf_PNG(c_MirrorImageJPanel_1__uget_imageStrings(this.contents)), l_file.contents)
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
@@ -463,7 +463,7 @@ and c_MirrorImageJPanel_2__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MirrorImageJPanel_2__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_MirrorImageJPanel_2__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -509,13 +509,13 @@ and c_MirrorImageJPanel_3__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MirrorImageJPanel_3__m_actionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_MirrorImageJPanel_3__m_actionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_MirrorImageJPanel_3__u_generateJButtonActionPerformed_1__hU(this.contents, l_evt.contents))
+    ignore(c_MirrorImageJPanel_3__u_generateJButtonActionPerformed_1__hU__xActionEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -553,13 +553,13 @@ and c_MirrorImageJPanel_4__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MirrorImageJPanel_4__m_actionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_MirrorImageJPanel_4__m_actionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_MirrorImageJPanel_4__u_renameJRadioButtonActionPerformed_1__hU(this.contents, l_evt.contents))
+    ignore(c_MirrorImageJPanel_4__u_renameJRadioButtonActionPerformed_1__hU__xActionEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

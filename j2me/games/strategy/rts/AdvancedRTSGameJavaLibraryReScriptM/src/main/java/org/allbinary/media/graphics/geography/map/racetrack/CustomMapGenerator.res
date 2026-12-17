@@ -99,9 +99,9 @@ and c_CustomMapGenerator__m_copyMapIntoCustomMap_0 = (jp_this) => {
   let l_mapArray = ref(0.0)
   let l_startIndex2 = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N77438 = ref(0.0)
+  let jfirst_N77453 = ref(0.0)
   let l_index2 = ref(0.0)
-  let jfirst_N77446 = ref(0.0)
+  let jfirst_N77461 = ref(0.0)
   try {
     l_mapArray := jm_getMapArray_0(jm_getRaceTrackData_0(c_CustomMapGenerator__uget_raceTrackGeographicMap(this.contents)))
     if (jexc.contents != 0.0) {
@@ -112,29 +112,29 @@ and c_CustomMapGenerator__m_copyMapIntoCustomMap_0 = (jp_this) => {
       throw(JReturn(0.0))
     }
     l_index := ji((jr_alen(l_mapArray.contents) -. 1.0))
-    jfirst_N77438 := 1.0
-    if !((jfirst_N77438.contents != 0.0)) {
+    jfirst_N77453 := 1.0
+    if !((jfirst_N77453.contents != 0.0)) {
       l_index := ji((l_index.contents -. 1.0))
     }
-    jfirst_N77438 := 0.0
+    jfirst_N77453 := 0.0
     try {
       while !(!((l_index.contents >= 0.0))) {
           l_index2 := l_startIndex2.contents
-          jfirst_N77446 := 1.0
-          if !((jfirst_N77446.contents != 0.0)) {
+          jfirst_N77461 := 1.0
+          if !((jfirst_N77461.contents != 0.0)) {
             l_index2 := ji((l_index2.contents -. 1.0))
           }
-          jfirst_N77446 := 0.0
+          jfirst_N77461 := 0.0
           try {
             while !(!((l_index2.contents >= 0.0))) {
                 ignore(jr_aset(jr_aget(c_CustomMapGenerator__uget_customMapArray(this.contents), l_index.contents), l_index2.contents, jm_getCustomType_3__hIIU(this.contents, l_index2.contents, l_index.contents, jr_aget(jr_aget(l_mapArray.contents, l_index.contents), l_index2.contents))))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-              if !((jfirst_N77446.contents != 0.0)) {
+              if !((jfirst_N77461.contents != 0.0)) {
                 l_index2 := ji((l_index2.contents -. 1.0))
               }
-              jfirst_N77446 := 0.0
+              jfirst_N77461 := 0.0
             }
           } catch {
           | JBreak => ()
@@ -142,10 +142,10 @@ and c_CustomMapGenerator__m_copyMapIntoCustomMap_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N77438.contents != 0.0)) {
+        if !((jfirst_N77453.contents != 0.0)) {
           l_index := ji((l_index.contents -. 1.0))
         }
-        jfirst_N77438 := 0.0
+        jfirst_N77453 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -187,8 +187,8 @@ and c_CustomMapGenerator__m_getCustomType_3__pIII = (jp_this, jp_p_column, jp_p_
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    if (jm_isCellPositionWithDrop_1__hO(c_CustomMapGenerator__uget_dropCellPositionHistory(this.contents), l_cellPosition.contents) != 0.0) {
-      l_layer := jm_getLayerInterface_1__hO(c_CustomMapGenerator__uget_dropCellPositionHistory(this.contents), l_cellPosition.contents)
+    if (jm_isCellPositionWithDrop_1__hO__xCellPosition(c_CustomMapGenerator__uget_dropCellPositionHistory(this.contents), l_cellPosition.contents) != 0.0) {
+      l_layer := jm_getLayerInterface_1__hO__xCellPosition(c_CustomMapGenerator__uget_dropCellPositionHistory(this.contents), l_cellPosition.contents)
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }

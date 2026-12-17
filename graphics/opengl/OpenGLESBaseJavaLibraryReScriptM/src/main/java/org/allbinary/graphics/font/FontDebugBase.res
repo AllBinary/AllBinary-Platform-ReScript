@@ -66,7 +66,7 @@ and c_FontDebugBase__s_getInstance_0 = () => {
     ignore(c_FontDebugBase__clinit())
     c_FontDebugBase__sget_instanceBase()
 }
-and c_FontDebugBase__m_debugMetrics_4__pODOO = (jp_this, jp_p_currentFont, jp_p_convertedTextSize, jp_p_displayMetrics, jp_p_stringBuffer) => {
+and c_FontDebugBase__m_debugMetrics_4__pODOO__xFont_float_Any_StringMaker = (jp_this, jp_p_currentFont, jp_p_convertedTextSize, jp_p_displayMetrics, jp_p_stringBuffer) => {
   let this = ref(jp_this)
   let p_currentFont = ref(jp_p_currentFont)
   let p_convertedTextSize = ref(jp_p_convertedTextSize)
@@ -82,7 +82,7 @@ and c_FontDebugBase__m_debugMetrics_4__pODOO = (jp_this, jp_p_currentFont, jp_p_
     l_stringBuffer := p_stringBuffer.contents
     0.0
 }
-and c_FontDebugBase__m_debugDpi_2__pIO = (jp_this, jp_p_densityDpi, jp_p_stringBuffer) => {
+and c_FontDebugBase__m_debugDpi_2__pIO__xint_StringMaker = (jp_this, jp_p_densityDpi, jp_p_stringBuffer) => {
   let this = ref(jp_this)
   let p_densityDpi = ref(jp_p_densityDpi)
   let p_stringBuffer = ref(jp_p_stringBuffer)
@@ -92,7 +92,7 @@ and c_FontDebugBase__m_debugDpi_2__pIO = (jp_this, jp_p_densityDpi, jp_p_stringB
     l_stringBuffer := p_stringBuffer.contents
     0.0
 }
-and c_FontDebugBase__m_debugDimension_4__pODIO = (jp_this, jp_p_currentFont, jp_p_convertedTextSize, jp_p_longestDimensionTotalPixels, jp_p_stringBuffer) => {
+and c_FontDebugBase__m_debugDimension_4__pODIO__xFont_float_int_StringMaker = (jp_this, jp_p_currentFont, jp_p_convertedTextSize, jp_p_longestDimensionTotalPixels, jp_p_stringBuffer) => {
   let this = ref(jp_this)
   let p_currentFont = ref(jp_p_currentFont)
   let p_convertedTextSize = ref(jp_p_convertedTextSize)

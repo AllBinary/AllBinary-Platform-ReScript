@@ -72,11 +72,11 @@ and c_RTSGameLayerPositionFinder__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_RTSGameLayerPositionFinder__m_getLayerInterface_1__pO = (jp_this, jp_p_geographicMapCellPosition) => {
+and c_RTSGameLayerPositionFinder__m_getLayerInterface_1__pO__xGeographicMapCellPosition = (jp_this, jp_p_geographicMapCellPosition) => {
   let this = ref(jp_this)
   let p_geographicMapCellPosition = ref(jp_p_geographicMapCellPosition)
   let l_geographicMapCellPosition = ref(0.0)
     l_geographicMapCellPosition := p_geographicMapCellPosition.contents
-    jm_getLayerInterface_1__hO(c_DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition.contents)
+    jm_getLayerInterface_1__hO__xGeographicMapCellPosition(c_DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition.contents)
 }
 

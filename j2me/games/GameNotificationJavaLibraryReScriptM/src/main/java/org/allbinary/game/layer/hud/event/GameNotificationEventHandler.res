@@ -95,7 +95,7 @@ and c_GameNotificationEventHandler__m_removeAllListeners_0 = (jp_this) => {
       throw(JReturn(0.0))
     }
     if (l_eventListenerInterface.contents != c_NullEventListener__sget_NULL_EVENT_LISTENER()) {
-      ignore(jm_addListenerInterface_1__hO(this.contents, l_eventListenerInterface.contents))
+      ignore(jm_addListenerInterface_1__hO__xEventListenerInterface(this.contents, l_eventListenerInterface.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -109,7 +109,7 @@ and c_GameNotificationEventHandler__s_getInstance_0 = () => {
     ignore(c_GameNotificationEventHandler__clinit())
     c_GameNotificationEventHandler__sget_instance()
 }
-and c_GameNotificationEventHandler__m_process_2__pOO = (jp_this, jp_p_eventObject, jp_p_eventListenerInterface) => {
+and c_GameNotificationEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface = (jp_this, jp_p_eventObject, jp_p_eventListenerInterface) => {
   let this = ref(jp_this)
   let p_eventObject = ref(jp_p_eventObject)
   let p_eventListenerInterface = ref(jp_p_eventListenerInterface)
@@ -123,7 +123,7 @@ and c_GameNotificationEventHandler__m_process_2__pOO = (jp_this, jp_p_eventObjec
       0.0
     } else {
       l_gameNotificationListenerInterface := l_eventListenerInterface.contents
-      ignore(jm_onGameNotificationEvent_1__hO(l_gameNotificationListenerInterface.contents, l_eventObject.contents))
+      ignore(jm_onGameNotificationEvent_1__hO__xGameNotificationEvent(l_gameNotificationListenerInterface.contents, l_eventObject.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }

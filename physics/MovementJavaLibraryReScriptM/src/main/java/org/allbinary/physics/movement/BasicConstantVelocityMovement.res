@@ -56,7 +56,7 @@ and c_BasicConstantVelocityMovement__init_2 = (jp_this, jp_p_basicDecimal, jp_p_
       throw(JReturn(0.0))
     }
     ignore(c_BasicConstantVelocityMovement__initFields(this.contents))
-    ignore(jm_setSpeedBasicDecimal_1__hO(this.contents, l_basicDecimal.contents))
+    ignore(jm_setSpeedBasicDecimal_1__hO__xBasicDecimal(this.contents, l_basicDecimal.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -82,7 +82,7 @@ and c_BasicConstantVelocityMovement__new_2 = (jp_p_basicDecimal, jp_p_velocityPr
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicConstantVelocityMovement__m_init_3__pOII = (jp_this, jp_p_speedBasicDecimal, jp_p_angle, jp_p_otherAngle) => {
+and c_BasicConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int = (jp_this, jp_p_speedBasicDecimal, jp_p_angle, jp_p_otherAngle) => {
   let this = ref(jp_this)
   let p_speedBasicDecimal = ref(jp_p_speedBasicDecimal)
   let p_angle = ref(jp_p_angle)
@@ -109,7 +109,7 @@ and c_BasicConstantVelocityMovement__m_init_3__pOII = (jp_this, jp_p_speedBasicD
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII = (jp_this, jp_p_layer, jp_p_radius, jp_p_angle, jp_p_otherAngle) => {
+and c_BasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII__xAllBinaryLayer_long_int_int = (jp_this, jp_p_layer, jp_p_radius, jp_p_angle, jp_p_otherAngle) => {
   let this = ref(jp_this)
   let p_layer = ref(jp_p_layer)
   let p_radius = ref(jp_p_radius)
@@ -153,7 +153,7 @@ and c_BasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII = (jp_this, jp
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicConstantVelocityMovement__m_process_1__pO = (jp_this, jp_p_layer) => {
+and c_BasicConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer = (jp_this, jp_p_layer) => {
   let this = ref(jp_this)
   let p_layer = ref(jp_p_layer)
   let l_layer = ref(0.0)
@@ -188,7 +188,7 @@ and c_BasicConstantVelocityMovement__m_getVelocityProperties_0 = (jp_this) => {
   let this = ref(jp_this)
     c_BasicConstantVelocityMovement__uget_velocityProperties(this.contents)
 }
-and c_BasicConstantVelocityMovement__m_setVelocityProperties_1__pO = (jp_this, jp_p_velocityProperties) => {
+and c_BasicConstantVelocityMovement__m_setVelocityProperties_1__pO__xBasicVelocityProperties = (jp_this, jp_p_velocityProperties) => {
   let this = ref(jp_this)
   let p_velocityProperties = ref(jp_p_velocityProperties)
   let l_velocityProperties = ref(0.0)
@@ -196,7 +196,7 @@ and c_BasicConstantVelocityMovement__m_setVelocityProperties_1__pO = (jp_this, j
     ignore(c_BasicConstantVelocityMovement__uset_velocityProperties(this.contents, l_velocityProperties.contents))
     0.0
 }
-and c_BasicConstantVelocityMovement__m_setSpeedBasicDecimal_1__pO = (jp_this, jp_p_speedBasicDecimal) => {
+and c_BasicConstantVelocityMovement__m_setSpeedBasicDecimal_1__pO__xBasicDecimal = (jp_this, jp_p_speedBasicDecimal) => {
   let this = ref(jp_this)
   let p_speedBasicDecimal = ref(jp_p_speedBasicDecimal)
   let l_speedBasicDecimal = ref(0.0)

@@ -80,7 +80,7 @@ and c_SelectableTextItem__m_isFocusable_0 = (jp_this) => {
   let this = ref(jp_this)
     1.0
 }
-and c_SelectableTextItem__m_paintXY_3__pOII = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
+and c_SelectableTextItem__m_paintXY_3__pOII__xGraphics_int_int = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_x = ref(jp_p_x)
@@ -93,7 +93,7 @@ and c_SelectableTextItem__m_paintXY_3__pOII = (jp_this, jp_p_graphics, jp_p_x, j
     l_graphics := p_graphics.contents
     l_x := p_x.contents
     l_y := p_y.contents
-    ignore(jm_process_1__hO(c_SelectableTextItem__uget_myFontProcessor(this.contents), l_graphics.contents))
+    ignore(jm_process_1__hO__xGraphics(c_SelectableTextItem__uget_myFontProcessor(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

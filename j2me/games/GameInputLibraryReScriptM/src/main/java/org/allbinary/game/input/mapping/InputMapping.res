@@ -105,7 +105,7 @@ and c_InputMapping__m_removeAll_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_InputMapping__m_remove_2__pOO = (jp_this, jp_p_input, jp_p_mappedToInput) => {
+and c_InputMapping__m_remove_2__pOO__xInput_Input = (jp_this, jp_p_input, jp_p_mappedToInput) => {
   let this = ref(jp_this)
   let p_input = ref(jp_p_input)
   let p_mappedToInput = ref(jp_p_mappedToInput)
@@ -129,7 +129,7 @@ and c_InputMapping__m_remove_2__pOO = (jp_this, jp_p_input, jp_p_mappedToInput) 
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_append_1__hS(l_stringBuffer.contents, jm_toString_1__hO(l_stringUtil.contents, l_input.contents)))
+    ignore(jm_append_1__hS(l_stringBuffer.contents, jm_toString_1__hO__xInput(l_stringUtil.contents, l_input.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -137,7 +137,7 @@ and c_InputMapping__m_remove_2__pOO = (jp_this, jp_p_input, jp_p_mappedToInput) 
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_append_1__hS(l_stringBuffer.contents, jm_toString_1__hO(l_stringUtil.contents, l_mappedToInput.contents)))
+    ignore(jm_append_1__hS(l_stringBuffer.contents, jm_toString_1__hO__xInput(l_stringUtil.contents, l_mappedToInput.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -145,16 +145,16 @@ and c_InputMapping__m_remove_2__pOO = (jp_this, jp_p_input, jp_p_mappedToInput) 
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_list := jm_getMappedInput_1__hO(this.contents, l_input.contents)
+    l_list := jm_getMappedInput_1__hO__xInput(this.contents, l_input.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    if (jm_contains_1__hO(l_list.contents, l_mappedToInput.contents) != 0.0) {
-      ignore(jm_remove_1__hO(l_list.contents, l_mappedToInput.contents))
+    if (jm_contains_1__hO__xInput(l_list.contents, l_mappedToInput.contents) != 0.0) {
+      ignore(jm_remove_1__hO__xInput(l_list.contents, l_mappedToInput.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_remove_1__hO(c_InputMapping__uget_mappedList(this.contents), l_mappedToInput.contents))
+      ignore(jm_remove_1__hO__xInput(c_InputMapping__uget_mappedList(this.contents), l_mappedToInput.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -166,7 +166,7 @@ and c_InputMapping__m_remove_2__pOO = (jp_this, jp_p_input, jp_p_mappedToInput) 
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_append_1__hS(l_stringBuffer.contents, jm_toString_1__hO(l_stringUtil.contents, l_input.contents)))
+      ignore(jm_append_1__hS(l_stringBuffer.contents, jm_toString_1__hO__xInput(l_stringUtil.contents, l_input.contents)))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -174,7 +174,7 @@ and c_InputMapping__m_remove_2__pOO = (jp_this, jp_p_input, jp_p_mappedToInput) 
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_append_1__hS(l_stringBuffer.contents, jm_toString_1__hO(l_stringUtil.contents, l_mappedToInput.contents)))
+      ignore(jm_append_1__hS(l_stringBuffer.contents, jm_toString_1__hO__xInput(l_stringUtil.contents, l_mappedToInput.contents)))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -191,7 +191,7 @@ and c_InputMapping__m_remove_2__pOO = (jp_this, jp_p_input, jp_p_mappedToInput) 
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_append_1__hS(l_stringBuffer.contents, jm_toString_1__hO(l_stringUtil.contents, l_input.contents)))
+      ignore(jm_append_1__hS(l_stringBuffer.contents, jm_toString_1__hO__xInput(l_stringUtil.contents, l_input.contents)))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -199,7 +199,7 @@ and c_InputMapping__m_remove_2__pOO = (jp_this, jp_p_input, jp_p_mappedToInput) 
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_append_1__hS(l_stringBuffer.contents, jm_toString_1__hO(l_stringUtil.contents, l_mappedToInput.contents)))
+      ignore(jm_append_1__hS(l_stringBuffer.contents, jm_toString_1__hO__xInput(l_stringUtil.contents, l_mappedToInput.contents)))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -213,7 +213,7 @@ and c_InputMapping__m_remove_2__pOO = (jp_this, jp_p_input, jp_p_mappedToInput) 
   | JReturn(jrv) => jrv
   }
 }
-and c_InputMapping__m_addMapping_1__pO = (jp_this, jp_p_inputToGameKeyMapping) => {
+and c_InputMapping__m_addMapping_1__pO__xInputToGameKeyMapping = (jp_this, jp_p_inputToGameKeyMapping) => {
   let this = ref(jp_this)
   let p_inputToGameKeyMapping = ref(jp_p_inputToGameKeyMapping)
   let l_inputToGameKeyMapping = ref(0.0)
@@ -228,7 +228,7 @@ and c_InputMapping__m_addMapping_1__pO = (jp_this, jp_p_inputToGameKeyMapping) =
   | JReturn(jrv) => jrv
   }
 }
-and c_InputMapping__m_add_2__pOO = (jp_this, jp_p_input, jp_p_mappedToInput) => {
+and c_InputMapping__m_add_2__pOO__xInput_Input = (jp_this, jp_p_input, jp_p_mappedToInput) => {
   let this = ref(jp_this)
   let p_input = ref(jp_p_input)
   let p_mappedToInput = ref(jp_p_mappedToInput)
@@ -238,16 +238,16 @@ and c_InputMapping__m_add_2__pOO = (jp_this, jp_p_input, jp_p_mappedToInput) => 
   try {
     l_input := p_input.contents
     l_mappedToInput := p_mappedToInput.contents
-    l_list := jm_getMappedInput_1__hO(this.contents, l_input.contents)
+    l_list := jm_getMappedInput_1__hO__xInput(this.contents, l_input.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    if (jnot(jm_contains_1__hO(l_list.contents, l_mappedToInput.contents)) != 0.0) {
-      ignore(jm_add_1__hO(l_list.contents, l_mappedToInput.contents))
+    if (jnot(jm_contains_1__hO__xInput(l_list.contents, l_mappedToInput.contents)) != 0.0) {
+      ignore(jm_add_1__hO__xInput(l_list.contents, l_mappedToInput.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_add_1__hO(c_InputMapping__uget_mappedList(this.contents), l_mappedToInput.contents))
+      ignore(jm_add_1__hO__xInput(c_InputMapping__uget_mappedList(this.contents), l_mappedToInput.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -257,14 +257,14 @@ and c_InputMapping__m_add_2__pOO = (jp_this, jp_p_input, jp_p_mappedToInput) => 
   | JReturn(jrv) => jrv
   }
 }
-and c_InputMapping__m_isMapped_1__pO = (jp_this, jp_p_input) => {
+and c_InputMapping__m_isMapped_1__pO__xInput = (jp_this, jp_p_input) => {
   let this = ref(jp_this)
   let p_input = ref(jp_p_input)
   let l_input = ref(0.0)
     l_input := p_input.contents
-    jm_contains_1__hO(c_InputMapping__uget_mappedList(this.contents), l_input.contents)
+    jm_contains_1__hO__xInput(c_InputMapping__uget_mappedList(this.contents), l_input.contents)
 }
-and c_InputMapping__m_getMappedInput_1__pO = (jp_this, jp_p_id) => {
+and c_InputMapping__m_getMappedInput_1__pO__xInput = (jp_this, jp_p_id) => {
   let this = ref(jp_this)
   let p_id = ref(jp_p_id)
   let l_id = ref(0.0)
@@ -272,7 +272,7 @@ and c_InputMapping__m_getMappedInput_1__pO = (jp_this, jp_p_id) => {
   let l_list = ref(0.0)
   try {
     l_id := p_id.contents
-    l_mappingInputCanBeNullList := jm_get_1__hO(c_InputMapping__uget_hashtable(this.contents), l_id.contents)
+    l_mappingInputCanBeNullList := jm_get_1__hO__xInput(c_InputMapping__uget_hashtable(this.contents), l_id.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -281,7 +281,7 @@ and c_InputMapping__m_getMappedInput_1__pO = (jp_this, jp_p_id) => {
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_put_2__hOO(c_InputMapping__uget_hashtable(this.contents), l_id.contents, l_list.contents))
+      ignore(jm_put_2__hOO__xInput_BasicArrayList(c_InputMapping__uget_hashtable(this.contents), l_id.contents, l_list.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }

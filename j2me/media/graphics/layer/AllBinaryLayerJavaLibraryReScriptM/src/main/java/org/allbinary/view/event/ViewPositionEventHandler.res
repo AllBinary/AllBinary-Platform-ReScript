@@ -81,14 +81,14 @@ and c_ViewPositionEventHandler__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ViewPositionEventHandler__m_addListener_1__pO = (jp_this, jp_p_layerInterface) => {
+and c_ViewPositionEventHandler__m_addListener_1__pO__xAllBinaryLayer = (jp_this, jp_p_layerInterface) => {
   let this = ref(jp_this)
   let p_layerInterface = ref(jp_p_layerInterface)
   let l_layerInterface = ref(0.0)
   try {
     l_layerInterface := p_layerInterface.contents
-    if (jnot(jm_contains_1__hO(c_ViewPositionEventHandler__uget_list(this.contents), l_layerInterface.contents)) != 0.0) {
-      ignore(jm_add_1__hO(c_ViewPositionEventHandler__uget_list(this.contents), l_layerInterface.contents))
+    if (jnot(jm_contains_1__hO__xAllBinaryLayer(c_ViewPositionEventHandler__uget_list(this.contents), l_layerInterface.contents)) != 0.0) {
+      ignore(jm_add_1__hO__xAllBinaryLayer(c_ViewPositionEventHandler__uget_list(this.contents), l_layerInterface.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -114,17 +114,17 @@ and c_ViewPositionEventHandler__m_removeAllListeners_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ViewPositionEventHandler__m_removeListener_1__pO = (jp_this, jp_p_eventListenerInterface) => {
+and c_ViewPositionEventHandler__m_removeListener_1__pO__xEventListenerInterface = (jp_this, jp_p_eventListenerInterface) => {
   let this = ref(jp_this)
   let p_eventListenerInterface = ref(jp_p_eventListenerInterface)
   let l_eventListenerInterface = ref(0.0)
   try {
     l_eventListenerInterface := p_eventListenerInterface.contents
-    ignore(jm_remove_1__hO(c_ViewPositionEventHandler__uget_list(this.contents), l_eventListenerInterface.contents))
+    ignore(jm_remove_1__hO__xEventListenerInterface(c_ViewPositionEventHandler__uget_list(this.contents), l_eventListenerInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_BasicEventHandler__m_removeListener_1__hO(this.contents, l_eventListenerInterface.contents))
+    ignore(c_BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this.contents, l_eventListenerInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -133,25 +133,25 @@ and c_ViewPositionEventHandler__m_removeListener_1__pO = (jp_this, jp_p_eventLis
   | JReturn(jrv) => jrv
   }
 }
-and c_ViewPositionEventHandler__m_fireEvent_1__pO = (jp_this, jp_p_eventObject) => {
+and c_ViewPositionEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject = (jp_this, jp_p_eventObject) => {
   let this = ref(jp_this)
   let p_eventObject = ref(jp_p_eventObject)
   let l_eventObject = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N69686 = ref(0.0)
+  let jfirst_N69701 = ref(0.0)
   let l_layerInterface = ref(0.0)
   let l_e = ref(0.0)
   try {
     l_eventObject := p_eventObject.contents
     l_index := jm_size_0(c_ViewPositionEventHandler__uget_list(this.contents))
-    jfirst_N69686 := 1.0
-    jfirst_N69686 := 0.0
+    jfirst_N69701 := 1.0
+    jfirst_N69701 := 0.0
     try {
       while !(!((jr_predec(l_index) >= 0.0))) {
           l_layerInterface := jr_aget(jgetf_objectArray(c_ViewPositionEventHandler__uget_list(this.contents)), l_index.contents)
           try {
             while !((jexc.contents != 0.0)) {
-                ignore(jm_onChangeEvent_1__hO(l_layerInterface.contents, l_eventObject.contents))
+                ignore(jm_onChangeEvent_1__hO__xViewPositionEvent(l_layerInterface.contents, l_eventObject.contents))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
@@ -172,7 +172,7 @@ and c_ViewPositionEventHandler__m_fireEvent_1__pO = (jp_this, jp_p_eventObject) 
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        jfirst_N69686 := 0.0
+        jfirst_N69701 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -180,7 +180,7 @@ and c_ViewPositionEventHandler__m_fireEvent_1__pO = (jp_this, jp_p_eventObject) 
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_BasicEventHandler__m_fireEvent_1__hO(this.contents, l_eventObject.contents))
+    ignore(c_BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this.contents, l_eventObject.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -189,7 +189,7 @@ and c_ViewPositionEventHandler__m_fireEvent_1__pO = (jp_this, jp_p_eventObject) 
   | JReturn(jrv) => jrv
   }
 }
-and c_ViewPositionEventHandler__m_process_2__pOO = (jp_this, jp_p_eventObject, jp_p_eventListenerInterface) => {
+and c_ViewPositionEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface = (jp_this, jp_p_eventObject, jp_p_eventListenerInterface) => {
   let this = ref(jp_this)
   let p_eventObject = ref(jp_p_eventObject)
   let p_eventListenerInterface = ref(jp_p_eventListenerInterface)
@@ -200,7 +200,7 @@ and c_ViewPositionEventHandler__m_process_2__pOO = (jp_this, jp_p_eventObject, j
     l_eventObject := p_eventObject.contents
     l_eventListenerInterface := p_eventListenerInterface.contents
     l_viewPositionEventListenerInterface := (l_eventListenerInterface.contents)
-    ignore(jm_onChangeEvent_1__hO(l_viewPositionEventListenerInterface.contents, l_eventObject.contents))
+    ignore(jm_onChangeEvent_1__hO__xViewPositionEvent(l_viewPositionEventListenerInterface.contents, l_eventObject.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

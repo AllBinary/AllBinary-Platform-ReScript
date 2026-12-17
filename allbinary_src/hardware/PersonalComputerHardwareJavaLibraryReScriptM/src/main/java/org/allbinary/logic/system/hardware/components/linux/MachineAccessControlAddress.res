@@ -56,7 +56,7 @@ and c_MachineAccessControlAddress__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MachineAccessControlAddress__m_compareTo_1__pO = (jp_this, jp_p_componentInterface) => {
+and c_MachineAccessControlAddress__m_compareTo_1__pO__xHardwareComponentInterface = (jp_this, jp_p_componentInterface) => {
   let this = ref(jp_this)
   let p_componentInterface = ref(jp_p_componentInterface)
   let l_componentInterface = ref(0.0)

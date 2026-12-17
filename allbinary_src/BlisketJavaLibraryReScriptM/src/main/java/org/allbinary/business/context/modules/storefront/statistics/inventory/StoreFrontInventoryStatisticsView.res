@@ -62,7 +62,7 @@ and c_StoreFrontInventoryStatisticsView__new_1 = (jp_p_storeFrontInventoryStatis
   | JReturn(jrv) => jrv
   }
 }
-and c_StoreFrontInventoryStatisticsView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_StoreFrontInventoryStatisticsView__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -74,7 +74,7 @@ and c_StoreFrontInventoryStatisticsView__m_toXmlNode_1__pO = (jp_this, jp_p_docu
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_node := c_ModDomHelper__s_createNameValueNodes_3__hOSO(l_document.contents, jgetf_NAME(c_StoreFrontInventoryStatisticsData__s_getInstance_0()), l_hashMap.contents)
+    l_node := c_ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap(l_document.contents, jgetf_NAME(c_StoreFrontInventoryStatisticsData__s_getInstance_0()), l_hashMap.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

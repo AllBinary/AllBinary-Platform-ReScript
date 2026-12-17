@@ -114,24 +114,24 @@ and c_InputToGameKeyMapping__new_0 = () => {
 and c_InputToGameKeyMapping__m_clear_0 = (jp_this) => {
   let this = ref(jp_this)
   let l_index = ref(0.0)
-  let jfirst_N75509 = ref(0.0)
+  let jfirst_N75587 = ref(0.0)
   try {
     l_index := ji((jr_alen(c_InputToGameKeyMapping__uget_platformToGameKeyMapping(this.contents)) -. 1.0))
-    jfirst_N75509 := 1.0
-    if !((jfirst_N75509.contents != 0.0)) {
+    jfirst_N75587 := 1.0
+    if !((jfirst_N75587.contents != 0.0)) {
       l_index := ji((l_index.contents -. 1.0))
     }
-    jfirst_N75509 := 0.0
+    jfirst_N75587 := 0.0
     try {
       while !(!((l_index.contents >= 0.0))) {
           ignore(jr_aset(c_InputToGameKeyMapping__uget_platformToGameKeyMapping(this.contents), l_index.contents, jgetf_NONE(c_InputToGameKeyMapping__uget_gameKeyFactory(this.contents))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N75509.contents != 0.0)) {
+        if !((jfirst_N75587.contents != 0.0)) {
           l_index := ji((l_index.contents -. 1.0))
         }
-        jfirst_N75509 := 0.0
+        jfirst_N75587 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -160,21 +160,21 @@ and c_InputToGameKeyMapping__m_removeAll_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_InputToGameKeyMapping__m_addMapping_1__pO = (jp_this, jp_p_inputToGameKeyMapping) => {
+and c_InputToGameKeyMapping__m_addMapping_1__pO__xInputToGameKeyMapping = (jp_this, jp_p_inputToGameKeyMapping) => {
   let this = ref(jp_this)
   let p_inputToGameKeyMapping = ref(jp_p_inputToGameKeyMapping)
   let l_inputToGameKeyMapping = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N75745 = ref(0.0)
+  let jfirst_N75823 = ref(0.0)
   let l_input = ref(0.0)
   try {
     l_inputToGameKeyMapping := p_inputToGameKeyMapping.contents
     l_index := ji((jm_getMaxMappable_0(l_inputToGameKeyMapping.contents) -. 1.0))
-    jfirst_N75745 := 1.0
-    if !((jfirst_N75745.contents != 0.0)) {
+    jfirst_N75823 := 1.0
+    if !((jfirst_N75823.contents != 0.0)) {
       l_index := ji((l_index.contents -. 1.0))
     }
-    jfirst_N75745 := 0.0
+    jfirst_N75823 := 0.0
     try {
       while !(!((l_index.contents >= 0.0))) {
           l_input := jm_getInstance_1__hI(l_inputToGameKeyMapping.contents, l_index.contents)
@@ -182,15 +182,15 @@ and c_InputToGameKeyMapping__m_addMapping_1__pO = (jp_this, jp_p_inputToGameKeyM
             throw(JBreak)
           }
           if (l_input.contents != jgetf_NONE(c_InputToGameKeyMapping__uget_gameKeyFactory(this.contents))) {
-            ignore(jm_addAll_2__hOU(this.contents, l_input.contents, jm_getMappedInput_1__hO(l_inputToGameKeyMapping.contents, l_input.contents)))
+            ignore(jm_addAll_2__hOU(this.contents, l_input.contents, jm_getMappedInput_1__hO__xInput(l_inputToGameKeyMapping.contents, l_input.contents)))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
           }
-        if !((jfirst_N75745.contents != 0.0)) {
+        if !((jfirst_N75823.contents != 0.0)) {
           l_index := ji((l_index.contents -. 1.0))
         }
-        jfirst_N75745 := 0.0
+        jfirst_N75823 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -203,38 +203,38 @@ and c_InputToGameKeyMapping__m_addMapping_1__pO = (jp_this, jp_p_inputToGameKeyM
   | JReturn(jrv) => jrv
   }
 }
-and c_InputToGameKeyMapping__m_addAll_2__pOO = (jp_this, jp_p_input, jp_p_list) => {
+and c_InputToGameKeyMapping__m_addAll_2__pOO__xInput_BasicArrayList = (jp_this, jp_p_input, jp_p_list) => {
   let this = ref(jp_this)
   let p_input = ref(jp_p_input)
   let p_list = ref(jp_p_list)
   let l_input = ref(0.0)
   let l_list = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N76064 = ref(0.0)
+  let jfirst_N76142 = ref(0.0)
   let l_mappedToInput = ref(0.0)
   try {
     l_input := p_input.contents
     l_list := p_list.contents
     l_index := ji((jm_size_0(l_list.contents) -. 1.0))
-    jfirst_N76064 := 1.0
-    if !((jfirst_N76064.contents != 0.0)) {
+    jfirst_N76142 := 1.0
+    if !((jfirst_N76142.contents != 0.0)) {
       l_index := ji((l_index.contents -. 1.0))
     }
-    jfirst_N76064 := 0.0
+    jfirst_N76142 := 0.0
     try {
       while !(!((l_index.contents >= 0.0))) {
           l_mappedToInput := jr_aget(jgetf_objectArray(l_list.contents), l_index.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_add_2__hOO(this.contents, l_input.contents, l_mappedToInput.contents))
+          ignore(jm_add_2__hOO__xInput_Input(this.contents, l_input.contents, l_mappedToInput.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N76064.contents != 0.0)) {
+        if !((jfirst_N76142.contents != 0.0)) {
           l_index := ji((l_index.contents -. 1.0))
         }
-        jfirst_N76064 := 0.0
+        jfirst_N76142 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -247,7 +247,7 @@ and c_InputToGameKeyMapping__m_addAll_2__pOO = (jp_this, jp_p_input, jp_p_list) 
   | JReturn(jrv) => jrv
   }
 }
-and c_InputToGameKeyMapping__m_add_2__pOO = (jp_this, jp_p_input, jp_p_mappedToInput) => {
+and c_InputToGameKeyMapping__m_add_2__pOO__xInput_Input = (jp_this, jp_p_input, jp_p_mappedToInput) => {
   let this = ref(jp_this)
   let p_input = ref(jp_p_input)
   let p_mappedToInput = ref(jp_p_mappedToInput)
@@ -256,11 +256,11 @@ and c_InputToGameKeyMapping__m_add_2__pOO = (jp_this, jp_p_input, jp_p_mappedToI
   try {
     l_input := p_input.contents
     l_mappedToInput := p_mappedToInput.contents
-    ignore(c_InputMapping__m_add_2__hOO(this.contents, l_input.contents, l_mappedToInput.contents))
+    ignore(c_InputMapping__m_add_2__hOO__xInput_Input(this.contents, l_input.contents, l_mappedToInput.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_set_2__hOO(this.contents, l_input.contents, l_mappedToInput.contents))
+    ignore(jm_set_2__hOO__xInput_Input(this.contents, l_input.contents, l_mappedToInput.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -269,7 +269,7 @@ and c_InputToGameKeyMapping__m_add_2__pOO = (jp_this, jp_p_input, jp_p_mappedToI
   | JReturn(jrv) => jrv
   }
 }
-and c_InputToGameKeyMapping__m_remove_2__pOO = (jp_this, jp_p_input, jp_p_mappedToInput) => {
+and c_InputToGameKeyMapping__m_remove_2__pOO__xInput_Input = (jp_this, jp_p_input, jp_p_mappedToInput) => {
   let this = ref(jp_this)
   let p_input = ref(jp_p_input)
   let p_mappedToInput = ref(jp_p_mappedToInput)
@@ -278,11 +278,11 @@ and c_InputToGameKeyMapping__m_remove_2__pOO = (jp_this, jp_p_input, jp_p_mapped
   try {
     l_input := p_input.contents
     l_mappedToInput := p_mappedToInput.contents
-    ignore(jm_putF_3__hSOS(c_InputToGameKeyMapping__uget_logUtil(this.contents), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jgetf_START_LABEL(c_CommonLabels__s_getInstance_0())), jm_toString_1__hO(c_StringUtil__s_getInstance_0(), l_input.contents)), jr_str(jr_lit("jls_b94c0891000282f6"))), jm_toString_1__hO(c_StringUtil__s_getInstance_0(), l_mappedToInput.contents))), this.contents, jr_str(jr_lit("jls_bd716ea559e27a2a"))))
+    ignore(jm_putF_3__hSOS(c_InputToGameKeyMapping__uget_logUtil(this.contents), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jgetf_START_LABEL(c_CommonLabels__s_getInstance_0())), jm_toString_1__hO__xInput(c_StringUtil__s_getInstance_0(), l_input.contents)), jr_str(jr_lit("jls_b94c0891000282f6"))), jm_toString_1__hO__xInput(c_StringUtil__s_getInstance_0(), l_mappedToInput.contents))), this.contents, jr_str(jr_lit("jls_bd716ea559e27a2a"))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_InputMapping__m_remove_2__hOO(this.contents, l_input.contents, l_mappedToInput.contents))
+    ignore(c_InputMapping__m_remove_2__hOO__xInput_Input(this.contents, l_input.contents, l_mappedToInput.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -295,7 +295,7 @@ and c_InputToGameKeyMapping__m_remove_2__pOO = (jp_this, jp_p_input, jp_p_mapped
   | JReturn(jrv) => jrv
   }
 }
-and c_InputToGameKeyMapping__m_set_2__pOO = (jp_this, jp_p_input, jp_p_mappedToInput) => {
+and c_InputToGameKeyMapping__m_set_2__pOO__xInput_Input = (jp_this, jp_p_input, jp_p_mappedToInput) => {
   let this = ref(jp_this)
   let p_input = ref(jp_p_input)
   let p_mappedToInput = ref(jp_p_mappedToInput)
@@ -331,7 +331,7 @@ and c_InputToGameKeyMapping__m_getReverseInstance_1__pI = (jp_this, jp_p_id) => 
   let l_list = ref(0.0)
   let l_inputFactory = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N77178 = ref(0.0)
+  let jfirst_N77256 = ref(0.0)
   let l_input = ref(0.0)
   try {
     l_id := p_id.contents
@@ -344,11 +344,11 @@ and c_InputToGameKeyMapping__m_getReverseInstance_1__pI = (jp_this, jp_p_id) => 
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N77178 := 1.0
-    if !((jfirst_N77178.contents != 0.0)) {
+    jfirst_N77256 := 1.0
+    if !((jfirst_N77256.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N77178 := 0.0
+    jfirst_N77256 := 0.0
     try {
       while !(!((l_index.contents < jr_alen(c_InputToGameKeyMapping__uget_platformToGameKeyMapping(this.contents))))) {
           if (jm_getId_0(jr_aget(c_InputToGameKeyMapping__uget_platformToGameKeyMapping(this.contents), l_index.contents)) == l_id.contents) {
@@ -357,16 +357,16 @@ and c_InputToGameKeyMapping__m_getReverseInstance_1__pI = (jp_this, jp_p_id) => 
               throw(JBreak)
             }
             if (l_input.contents != 0.0) {
-              ignore(jm_add_1__hO(l_list.contents, l_input.contents))
+              ignore(jm_add_1__hO__xInput(l_list.contents, l_input.contents))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
             }
           }
-        if !((jfirst_N77178.contents != 0.0)) {
+        if !((jfirst_N77256.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N77178 := 0.0
+        jfirst_N77256 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -379,7 +379,7 @@ and c_InputToGameKeyMapping__m_getReverseInstance_1__pI = (jp_this, jp_p_id) => 
   | JReturn(jrv) => jrv
   }
 }
-and c_InputToGameKeyMapping__m_initGameKey_2__pOO = (jp_this, jp_p_canvas, jp_p_gameKey) => {
+and c_InputToGameKeyMapping__m_initGameKey_2__pOO__xCanvas_GameKey = (jp_this, jp_p_canvas, jp_p_gameKey) => {
   let this = ref(jp_this)
   let p_canvas = ref(jp_p_canvas)
   let p_gameKey = ref(jp_p_gameKey)
@@ -416,21 +416,21 @@ and c_InputToGameKeyMapping__m_initGameKey_2__pOO = (jp_this, jp_p_canvas, jp_p_
   | JReturn(jrv) => jrv
   }
 }
-and c_InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO = (jp_this, jp_p_canvas) => {
+and c_InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO__xCanvas = (jp_this, jp_p_canvas) => {
   let this = ref(jp_this)
   let p_canvas = ref(jp_p_canvas)
   let l_canvas = ref(0.0)
   let l_nextKey = ref(0.0)
   let l_smallestKey = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N78087 = ref(0.0)
+  let jfirst_N78165 = ref(0.0)
   try {
     l_canvas := p_canvas.contents
     l_nextKey := 0.0
     l_smallestKey := 0.0
     l_index := jr_alen(c_InputToGameKeyMapping__uget_mappedGameKeys(this.contents))
-    jfirst_N78087 := 1.0
-    jfirst_N78087 := 0.0
+    jfirst_N78165 := 1.0
+    jfirst_N78165 := 0.0
     try {
       while !(!((jr_predec(l_index) >= 0.0))) {
           l_nextKey := jm_getKeyCode_1__hI(l_canvas.contents, jm_getId_0(jr_aget(c_InputToGameKeyMapping__uget_mappedGameKeys(this.contents), l_index.contents)))
@@ -440,7 +440,7 @@ and c_InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO = (jp_this, jp
           if (l_nextKey.contents < l_smallestKey.contents) {
             l_smallestKey := l_nextKey.contents
           }
-        jfirst_N78087 := 0.0
+        jfirst_N78165 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -453,22 +453,22 @@ and c_InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO = (jp_this, jp
   | JReturn(jrv) => jrv
   }
 }
-and c_InputToGameKeyMapping__m_init_1__pO = (jp_this, jp_p_canvas) => {
+and c_InputToGameKeyMapping__m_init_1__pO__xCanvas = (jp_this, jp_p_canvas) => {
   let this = ref(jp_this)
   let p_canvas = ref(jp_p_canvas)
   let l_canvas = ref(0.0)
   let l_negativePlatformToGameKeyMapping = ref(0.0)
   let l_smallestKey = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N78612 = ref(0.0)
-  let jfirst_N78762 = ref(0.0)
+  let jfirst_N78690 = ref(0.0)
+  let jfirst_N78840 = ref(0.0)
   let l_t = ref(0.0)
   try {
     l_canvas := p_canvas.contents
     l_negativePlatformToGameKeyMapping := jr_newArray(0.0)
     try {
       while !((jexc.contents != 0.0)) {
-          l_smallestKey := jm_getSmallestCanvasGameKeyCode_1__hO(this.contents, l_canvas.contents)
+          l_smallestKey := jm_getSmallestCanvasGameKeyCode_1__hO__xCanvas(this.contents, l_canvas.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -482,15 +482,15 @@ and c_InputToGameKeyMapping__m_init_1__pO = (jp_this, jp_p_canvas) => {
               throw(JBreak)
             }
             l_index := jr_alen(l_negativePlatformToGameKeyMapping.contents)
-            jfirst_N78612 := 1.0
-            jfirst_N78612 := 0.0
+            jfirst_N78690 := 1.0
+            jfirst_N78690 := 0.0
             try {
               while !(!((jr_predec(l_index) >= 0.0))) {
                   ignore(jr_aset(l_negativePlatformToGameKeyMapping.contents, l_index.contents, jgetf_NONE(c_InputToGameKeyMapping__uget_gameKeyFactory(this.contents))))
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
-                jfirst_N78612 := 0.0
+                jfirst_N78690 := 0.0
               }
             } catch {
             | JBreak => ()
@@ -501,15 +501,15 @@ and c_InputToGameKeyMapping__m_init_1__pO = (jp_this, jp_p_canvas) => {
             ignore(c_InputToGameKeyMapping__uset_negativePlatformToGameKeyMapping(this.contents, l_negativePlatformToGameKeyMapping.contents))
           }
           l_index := jr_alen(c_InputToGameKeyMapping__uget_mappedGameKeys(this.contents))
-          jfirst_N78762 := 1.0
-          jfirst_N78762 := 0.0
+          jfirst_N78840 := 1.0
+          jfirst_N78840 := 0.0
           try {
             while !(!((jr_predec(l_index) >= 0.0))) {
                 ignore(jm_initGameKey_2__hOO(this.contents, l_canvas.contents, jr_aget(c_InputToGameKeyMapping__uget_mappedGameKeys(this.contents), l_index.contents)))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-              jfirst_N78762 := 0.0
+              jfirst_N78840 := 0.0
             }
           } catch {
           | JBreak => ()
@@ -539,7 +539,7 @@ and c_InputToGameKeyMapping__m_init_1__pO = (jp_this, jp_p_canvas) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_InputToGameKeyMapping__m_getInstanceForCanvas_2__pOI = (jp_this, jp_p_canvas, jp_p_id) => {
+and c_InputToGameKeyMapping__m_getInstanceForCanvas_2__pOI__xCanvas_int = (jp_this, jp_p_canvas, jp_p_id) => {
   let this = ref(jp_this)
   let p_canvas = ref(jp_p_canvas)
   let p_id = ref(jp_p_id)

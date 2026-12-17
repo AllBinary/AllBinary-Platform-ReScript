@@ -141,7 +141,7 @@ and c_ImageArraySpecialAnimation__m_isComplete_0 = (jp_this) => {
       1.0
     }
 }
-and c_ImageArraySpecialAnimation__m_paintXY_3__pOII = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
+and c_ImageArraySpecialAnimation__m_paintXY_3__pOII__xGraphics_int_int = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_x = ref(jp_p_x)
@@ -158,7 +158,7 @@ and c_ImageArraySpecialAnimation__m_paintXY_3__pOII = (jp_this, jp_p_graphics, j
       throw(JReturn(0.0))
     }
     l_y := 5.0
-    ignore(c_ImageArrayAnimation__m_paintXY_3__hOII(this.contents, l_graphics.contents, l_x.contents, l_y.contents))
+    ignore(c_ImageArrayAnimation__m_paintXY_3__hOII__xGraphics_int_int(this.contents, l_graphics.contents, l_x.contents, l_y.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

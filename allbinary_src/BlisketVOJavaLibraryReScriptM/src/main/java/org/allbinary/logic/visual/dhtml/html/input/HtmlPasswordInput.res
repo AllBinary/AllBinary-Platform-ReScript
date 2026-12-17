@@ -49,11 +49,11 @@ and c_HtmlPasswordInput__init_4 = (jp_this, jp_p_before, jp_p_name, jp_p_value, 
       throw(JReturn(0.0))
     }
     ignore(c_HtmlPasswordInput__initFields(this.contents))
-    ignore(c_HtmlPasswordInput__u_setSize_1__hO(this.contents, c_Integer__new_1(32.0)))
+    ignore(c_HtmlPasswordInput__u_setSize_1__hO__xInteger(this.contents, c_Integer__new_1(32.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_HtmlPasswordInput__u_setMaxLength_1__hO(this.contents, c_Integer__new_1(128.0)))
+    ignore(c_HtmlPasswordInput__u_setMaxLength_1__hO__xInteger(this.contents, c_Integer__new_1(128.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

@@ -154,14 +154,14 @@ and c_OverrideStoreTransformInfoObjectConfig__new_4 = (jp_p_abeClientInformation
   | JReturn(jrv) => jrv
   }
 }
-and c_OverrideStoreTransformInfoObjectConfig__m_generate_1__pO = (jp_this, jp_p_objectConfigDocument) => {
+and c_OverrideStoreTransformInfoObjectConfig__m_generate_1__pO__xDocument = (jp_this, jp_p_objectConfigDocument) => {
   let this = ref(jp_this)
   let p_objectConfigDocument = ref(jp_p_objectConfigDocument)
   let l_objectConfigDocument = ref(0.0)
   let l_newObjectConfigDocument = ref(0.0)
   try {
     l_objectConfigDocument := p_objectConfigDocument.contents
-    l_newObjectConfigDocument := c_GenericStoreTransformInfoObjectConfig__m_generate_1__hO(this.contents, l_objectConfigDocument.contents)
+    l_newObjectConfigDocument := c_GenericStoreTransformInfoObjectConfig__m_generate_1__hO__xDocument(this.contents, l_objectConfigDocument.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

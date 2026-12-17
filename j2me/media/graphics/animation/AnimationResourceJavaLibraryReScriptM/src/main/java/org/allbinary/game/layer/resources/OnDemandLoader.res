@@ -72,7 +72,7 @@ and c_OnDemandLoader__new_3 = (jp_p_onDemandResourcesFactory, jp_p_gameLayerPlac
   | JReturn(jrv) => jrv
   }
 }
-and c_OnDemandLoader__m_init_3__pOIS = (jp_this, jp_p_imageCache, jp_p_level, jp_p_loadingString) => {
+and c_OnDemandLoader__m_init_3__pOIS__xImageCache_int_String = (jp_this, jp_p_imageCache, jp_p_level, jp_p_loadingString) => {
   let this = ref(jp_this)
   let p_imageCache = ref(jp_p_imageCache)
   let p_level = ref(jp_p_level)
@@ -94,7 +94,7 @@ and c_OnDemandLoader__m_init_3__pOIS = (jp_this, jp_p_imageCache, jp_p_level, jp
       if (jm_isInitialized_0(c_OnDemandLoader__uget_resourceAnimationInterfaceFactoryInterfaceFactory(this.contents)) != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_initAll_2__hOS(this.contents, l_imageCache.contents, l_loadingString.contents))
+      ignore(jm_initAll_2__hOS__xImageCache_String(this.contents, l_imageCache.contents, l_loadingString.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -103,7 +103,7 @@ and c_OnDemandLoader__m_init_3__pOIS = (jp_this, jp_p_imageCache, jp_p_level, jp
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_initLevel_4__hOOIS(this.contents, l_layerPlacementInterfaceBasicArrayListFactoryInterface.contents, l_imageCache.contents, l_level.contents, l_loadingString.contents))
+      ignore(jm_initLevel_4__hOOIS__xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String(this.contents, l_layerPlacementInterfaceBasicArrayListFactoryInterface.contents, l_imageCache.contents, l_level.contents, l_loadingString.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -113,7 +113,7 @@ and c_OnDemandLoader__m_init_3__pOIS = (jp_this, jp_p_imageCache, jp_p_level, jp
   | JReturn(jrv) => jrv
   }
 }
-and c_OnDemandLoader__m_initAll_2__pOS = (jp_this, jp_p_imageCache, jp_p_loadingString) => {
+and c_OnDemandLoader__m_initAll_2__pOS__xImageCache_String = (jp_this, jp_p_imageCache, jp_p_loadingString) => {
   let this = ref(jp_this)
   let p_imageCache = ref(jp_p_imageCache)
   let p_loadingString = ref(jp_p_loadingString)
@@ -123,7 +123,7 @@ and c_OnDemandLoader__m_initAll_2__pOS = (jp_this, jp_p_imageCache, jp_p_loading
   let l_portion = ref(0.0)
   let l_onDemandResources = ref(0.0)
   let l_onDemandIndex = ref(0.0)
-  let jfirst_N70714 = ref(0.0)
+  let jfirst_N70819 = ref(0.0)
   try {
     l_imageCache := p_imageCache.contents
     l_loadingString := p_loadingString.contents
@@ -131,8 +131,8 @@ and c_OnDemandLoader__m_initAll_2__pOS = (jp_this, jp_p_imageCache, jp_p_loading
     l_portion := 120.0
     l_onDemandResources := 0.0
     l_onDemandIndex := jm_size_0(c_OnDemandLoader__uget_onDemandResourcesFactory(this.contents))
-    jfirst_N70714 := 1.0
-    jfirst_N70714 := 0.0
+    jfirst_N70819 := 1.0
+    jfirst_N70819 := 0.0
     try {
       while !(!((jr_predec(l_onDemandIndex) >= 0.0))) {
           l_onDemandResources := jm_removeAt_1(c_OnDemandLoader__uget_onDemandResourcesFactory(this.contents), l_onDemandIndex.contents)
@@ -145,7 +145,7 @@ and c_OnDemandLoader__m_initAll_2__pOS = (jp_this, jp_p_imageCache, jp_p_loading
               throw(JBreak)
             }
           }
-        jfirst_N70714 := 0.0
+        jfirst_N70819 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -158,7 +158,7 @@ and c_OnDemandLoader__m_initAll_2__pOS = (jp_this, jp_p_imageCache, jp_p_loading
   | JReturn(jrv) => jrv
   }
 }
-and c_OnDemandLoader__m_initLevel_4__pOOIS = (jp_this, jp_p_layerPlacementInterfaceBasicArrayListFactoryInterface, jp_p_imageCache, jp_p_level, jp_p_loadingString) => {
+and c_OnDemandLoader__m_initLevel_4__pOOIS__xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String = (jp_this, jp_p_layerPlacementInterfaceBasicArrayListFactoryInterface, jp_p_imageCache, jp_p_level, jp_p_loadingString) => {
   let this = ref(jp_this)
   let p_layerPlacementInterfaceBasicArrayListFactoryInterface = ref(jp_p_layerPlacementInterfaceBasicArrayListFactoryInterface)
   let p_imageCache = ref(jp_p_imageCache)
@@ -174,7 +174,7 @@ and c_OnDemandLoader__m_initLevel_4__pOOIS = (jp_this, jp_p_layerPlacementInterf
   let l_onDemandArray = ref(0.0)
   let l_onDemandResources = ref(0.0)
   let l_onDemandIndex = ref(0.0)
-  let jfirst_N71338 = ref(0.0)
+  let jfirst_N71443 = ref(0.0)
   try {
     l_layerPlacementInterfaceBasicArrayListFactoryInterface := p_layerPlacementInterfaceBasicArrayListFactoryInterface.contents
     l_imageCache := p_imageCache.contents
@@ -196,8 +196,8 @@ and c_OnDemandLoader__m_initLevel_4__pOOIS = (jp_this, jp_p_layerPlacementInterf
     }
     l_onDemandResources := 0.0
     l_onDemandIndex := jr_alen(l_onDemandArray.contents)
-    jfirst_N71338 := 1.0
-    jfirst_N71338 := 0.0
+    jfirst_N71443 := 1.0
+    jfirst_N71443 := 0.0
     try {
       while !(!((jr_predec(l_onDemandIndex) >= 0.0))) {
           l_onDemandResources := jm_removeAt_1(c_OnDemandLoader__uget_onDemandResourcesFactory(this.contents), jr_aget(l_onDemandArray.contents, l_onDemandIndex.contents))
@@ -210,7 +210,7 @@ and c_OnDemandLoader__m_initLevel_4__pOOIS = (jp_this, jp_p_layerPlacementInterf
               throw(JBreak)
             }
           }
-        jfirst_N71338 := 0.0
+        jfirst_N71443 := 0.0
       }
     } catch {
     | JBreak => ()

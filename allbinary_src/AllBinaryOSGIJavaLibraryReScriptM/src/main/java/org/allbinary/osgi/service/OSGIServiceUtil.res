@@ -81,7 +81,7 @@ and c_OSGIServiceUtil__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_OSGIServiceUtil__m_getServicesObjectVector_2__pOA = (jp_this, jp_p_bundleContext, jp_p_serviceReferences) => {
+and c_OSGIServiceUtil__m_getServicesObjectVector_2__pOA__xBundleContext_ServiceReferenceA = (jp_this, jp_p_bundleContext, jp_p_serviceReferences) => {
   let this = ref(jp_this)
   let p_bundleContext = ref(jp_p_bundleContext)
   let p_serviceReferences = ref(jp_p_serviceReferences)
@@ -119,7 +119,7 @@ and c_OSGIServiceUtil__m_getServicesObjectVector_2__pOA = (jp_this, jp_p_bundleC
               throw(JBreak)
             }
             if (l_serviceReference.contents != 0.0) {
-              l_osgiServiceInterface := jm_getService_1__hO(l_bundleContext.contents, l_serviceReference.contents)
+              l_osgiServiceInterface := jm_getService_1__hO__xServiceReference(l_bundleContext.contents, l_serviceReference.contents)
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
@@ -129,7 +129,7 @@ and c_OSGIServiceUtil__m_getServicesObjectVector_2__pOA = (jp_this, jp_p_bundleC
                   throw(JBreak)
                 }
               }
-              ignore(jm_add_1__hO(l_vector.contents, l_osgiServiceInterface.contents))
+              ignore(jm_add_1__hO__xOSGIServiceInterface(l_vector.contents, l_osgiServiceInterface.contents))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }

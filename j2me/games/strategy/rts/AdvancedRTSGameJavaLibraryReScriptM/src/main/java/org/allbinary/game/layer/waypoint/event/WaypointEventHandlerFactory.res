@@ -85,25 +85,25 @@ and c_WaypointEventHandlerFactory__s_getInstance_1__pO = (jp_p_groupInterface) =
 }
 and c_WaypointEventHandlerFactory__s_removeAll_0 = () => {
   let l_index = ref(0.0)
-  let jfirst_N67895 = ref(0.0)
+  let jfirst_N69105 = ref(0.0)
   try {
     ignore(c_WaypointEventHandlerFactory__clinit())
     l_index := ji((jr_alen(c_WaypointEventHandlerFactory__sget_eventHandlerArray()) -. 1.0))
-    jfirst_N67895 := 1.0
-    if !((jfirst_N67895.contents != 0.0)) {
+    jfirst_N69105 := 1.0
+    if !((jfirst_N69105.contents != 0.0)) {
       l_index := ji((l_index.contents -. 1.0))
     }
-    jfirst_N67895 := 0.0
+    jfirst_N69105 := 0.0
     try {
       while !(!((l_index.contents >= 0.0))) {
           ignore(jm_removeAllListeners_0(jr_aget(c_WaypointEventHandlerFactory__sget_eventHandlerArray(), l_index.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N67895.contents != 0.0)) {
+        if !((jfirst_N69105.contents != 0.0)) {
           l_index := ji((l_index.contents -. 1.0))
         }
-        jfirst_N67895 := 0.0
+        jfirst_N69105 := 0.0
       }
     } catch {
     | JBreak => ()

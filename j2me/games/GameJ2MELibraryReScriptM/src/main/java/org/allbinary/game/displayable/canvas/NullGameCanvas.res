@@ -219,7 +219,7 @@ and c_NullGameCanvas__m_unPause_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_NullGameCanvas__m_initCommands_1__pO = (jp_this, jp_p_cmdListener) => {
+and c_NullGameCanvas__m_initCommands_1__pO__xCommandListener = (jp_this, jp_p_cmdListener) => {
   let this = ref(jp_this)
   let p_cmdListener = ref(jp_p_cmdListener)
   let l_cmdListener = ref(0.0)
@@ -229,7 +229,7 @@ and c_NullGameCanvas__m_initCommands_1__pO = (jp_this, jp_p_cmdListener) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setCommandListener_1__hO(this.contents, l_cmdListener.contents))
+    ignore(jm_setCommandListener_1__hO__xCommandListener(this.contents, l_cmdListener.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -245,7 +245,7 @@ and c_NullGameCanvas__m_buildGameInit_1__pZ = (jp_this, jp_p_isProgress) => {
     l_isProgress := p_isProgress.contents
     0.0
 }
-and c_NullGameCanvas__m_draw_1__pO = (jp_this, jp_p_graphics) => {
+and c_NullGameCanvas__m_draw_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)

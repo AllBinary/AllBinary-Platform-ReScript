@@ -97,13 +97,13 @@ and c_Points30kPickedUpLayerInterfaceFactory__s_getInstance_0 = () => {
     ignore(c_Points30kPickedUpLayerInterfaceFactory__clinit())
     c_Points30kPickedUpLayerInterfaceFactory__sget_pickedUpLayerInterfaceFactoryInterface()
 }
-and c_Points30kPickedUpLayerInterfaceFactory__m_process_1__pO = (jp_this, jp_p_sourceLayerInterface) => {
+and c_Points30kPickedUpLayerInterfaceFactory__m_process_1__pO__xAllBinaryLayer = (jp_this, jp_p_sourceLayerInterface) => {
   let this = ref(jp_this)
   let p_sourceLayerInterface = ref(jp_p_sourceLayerInterface)
   let l_sourceLayerInterface = ref(0.0)
   try {
     l_sourceLayerInterface := p_sourceLayerInterface.contents
-    ignore(jm_visit_1__hO(c_Points30kPickedUpLayerInterfaceFactory__uget_pool(this.contents), l_sourceLayerInterface.contents))
+    ignore(jm_visit_1__hO__xAllBinaryLayer(c_Points30kPickedUpLayerInterfaceFactory__uget_pool(this.contents), l_sourceLayerInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

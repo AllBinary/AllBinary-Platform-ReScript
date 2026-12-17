@@ -64,7 +64,7 @@ and c_TransformInfoObjectConfigAndManipulatorFactoryBase__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO = (jp_this, jp_p_abeClientInformation, jp_p_transformInfoInterface, jp_p_objectConfigFileAbPath) => {
+and c_TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_AbPath = (jp_this, jp_p_abeClientInformation, jp_p_transformInfoInterface, jp_p_objectConfigFileAbPath) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let p_transformInfoInterface = ref(jp_p_transformInfoInterface)
@@ -85,7 +85,7 @@ and c_TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO 
   | JReturn(jrv) => jrv
   }
 }
-and c_TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_2__pOO = (jp_this, jp_p_abeClientInformation, jp_p_transformInfoInterface) => {
+and c_TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_2__pOO__xAbeClientInformationInterface_TransformInfoInterface = (jp_this, jp_p_abeClientInformation, jp_p_transformInfoInterface) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let p_transformInfoInterface = ref(jp_p_transformInfoInterface)
@@ -103,7 +103,7 @@ and c_TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_2__pOO =
   | JReturn(jrv) => jrv
   }
 }
-and c_TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO = (jp_this, jp_p_abeClientInformation, jp_p_transformInfoInterface, jp_p_document) => {
+and c_TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_Document = (jp_this, jp_p_abeClientInformation, jp_p_transformInfoInterface, jp_p_document) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let p_transformInfoInterface = ref(jp_p_transformInfoInterface)

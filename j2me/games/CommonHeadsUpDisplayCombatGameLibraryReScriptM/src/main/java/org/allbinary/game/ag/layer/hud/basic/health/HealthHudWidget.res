@@ -201,7 +201,7 @@ and c_HealthHudWidget__m_onHealthChange_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_HealthHudWidget__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_HealthHudWidget__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -209,7 +209,7 @@ and c_HealthHudWidget__m_paint_1__pO = (jp_this, jp_p_graphics) => {
   let jfirst_N71174 = ref(0.0)
   try {
     l_graphics := p_graphics.contents
-    ignore(jm_process_1__hO(c_HealthHudWidget__uget_myFontProcessor(this.contents), l_graphics.contents))
+    ignore(jm_process_1__hO__xGraphics(c_HealthHudWidget__uget_myFontProcessor(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -222,7 +222,7 @@ and c_HealthHudWidget__m_paint_1__pO = (jp_this, jp_p_graphics) => {
     try {
       while !(!((l_index.contents < c_HealthHudWidget__uget_max(this.contents)))) {
           if (jm_isTime_1__hL(c_HealthHudWidget__uget_timeDelayHelper(this.contents), jgetf_startTime(c_HealthHudWidget__uget_gameTickTimeDelayHelper(this.contents))) != 0.0) {
-            ignore(jm_paintXY_3__hOII(c_HealthHudWidget__uget_animationInterface(this.contents), l_graphics.contents, jr_aget(c_HealthHudWidget__uget_xArray(this.contents), l_index.contents), jm_getY_0(this.contents)))
+            ignore(jm_paintXY_3__hOII__xGraphics_int_int(c_HealthHudWidget__uget_animationInterface(this.contents), l_graphics.contents, jr_aget(c_HealthHudWidget__uget_xArray(this.contents), l_index.contents), jm_getY_0(this.contents)))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -243,7 +243,7 @@ and c_HealthHudWidget__m_paint_1__pO = (jp_this, jp_p_graphics) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_HealthHudWidget__m_paintThreed_1__pO = (jp_this, jp_p_graphics) => {
+and c_HealthHudWidget__m_paintThreed_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)

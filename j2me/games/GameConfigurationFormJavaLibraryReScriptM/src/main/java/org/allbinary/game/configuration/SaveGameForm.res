@@ -111,7 +111,7 @@ and c_SaveGameForm__init_4 = (jp_this, jp_p_commandListener, jp_p_title, jp_p_ba
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_initCommands_1__hO(this.contents, l_commandListener.contents))
+    ignore(jm_initCommands_1__hO__xCommandListener(this.contents, l_commandListener.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -138,7 +138,7 @@ and c_SaveGameForm__new_4 = (jp_p_commandListener, jp_p_title, jp_p_backgrounBas
   | JReturn(jrv) => jrv
   }
 }
-and c_SaveGameForm__m_initCommands_1__pO = (jp_this, jp_p_cmdListener) => {
+and c_SaveGameForm__m_initCommands_1__pO__xCommandListener = (jp_this, jp_p_cmdListener) => {
   let this = ref(jp_this)
   let p_cmdListener = ref(jp_p_cmdListener)
   let l_cmdListener = ref(0.0)
@@ -161,7 +161,7 @@ and c_SaveGameForm__m_initCommands_1__pO = (jp_this, jp_p_cmdListener) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setCommandListener_1__hO(this.contents, l_cmdListener.contents))
+    ignore(jm_setCommandListener_1__hO__xCommandListener(this.contents, l_cmdListener.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

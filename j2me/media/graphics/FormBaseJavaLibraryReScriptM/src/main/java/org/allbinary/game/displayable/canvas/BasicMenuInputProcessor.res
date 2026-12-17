@@ -82,13 +82,13 @@ and c_BasicMenuInputProcessor__new_3 = (jp_p_gameKeyEventList, jp_p_playerInputI
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO = (jp_this, jp_p_motionGestureEvent) => {
+and c_BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent = (jp_this, jp_p_motionGestureEvent) => {
   let this = ref(jp_this)
   let p_motionGestureEvent = ref(jp_p_motionGestureEvent)
   let l_motionGestureEvent = ref(0.0)
   try {
     l_motionGestureEvent := p_motionGestureEvent.contents
-    ignore(jm_add_1__hO(c_BasicMenuInputProcessor__uget_motionGestureEventList(this.contents), l_motionGestureEvent.contents))
+    ignore(jm_add_1__hO__xMotionGestureEvent(c_BasicMenuInputProcessor__uget_motionGestureEventList(this.contents), l_motionGestureEvent.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -97,14 +97,14 @@ and c_BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO = (jp_this, jp_p_mot
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicMenuInputProcessor__m_onScrolledMotionGestureEvent_1__pO = (jp_this, jp_p_motionGestureEvent) => {
+and c_BasicMenuInputProcessor__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent = (jp_this, jp_p_motionGestureEvent) => {
   let this = ref(jp_this)
   let p_motionGestureEvent = ref(jp_p_motionGestureEvent)
   let l_motionGestureEvent = ref(0.0)
     l_motionGestureEvent := p_motionGestureEvent.contents
     0.0
 }
-and c_BasicMenuInputProcessor__m_setCanvas_1__pO = (jp_this, jp_p_canvas) => {
+and c_BasicMenuInputProcessor__m_setCanvas_1__pO__xMyCanvas = (jp_this, jp_p_canvas) => {
   let this = ref(jp_this)
   let p_canvas = ref(jp_p_canvas)
   let l_canvas = ref(0.0)

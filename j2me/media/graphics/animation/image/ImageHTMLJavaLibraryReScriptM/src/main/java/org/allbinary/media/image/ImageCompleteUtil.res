@@ -84,7 +84,7 @@ and c_ImageCompleteUtil__s_getInstance_0 = () => {
     ignore(c_ImageCompleteUtil__clinit())
     c_ImageCompleteUtil__sget_instance()
 }
-and c_ImageCompleteUtil__m_waitForImage_2__pOS = (jp_this, jp_p_image, jp_p_name) => {
+and c_ImageCompleteUtil__m_waitForImage_2__pOS__xImage_String = (jp_this, jp_p_image, jp_p_name) => {
   let this = ref(jp_this)
   let p_image = ref(jp_p_image)
   let p_name = ref(jp_p_name)
@@ -106,7 +106,7 @@ and c_ImageCompleteUtil__m_waitForImage_2__pOS = (jp_this, jp_p_image, jp_p_name
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageCompleteUtil__m_isReady_3__pOSO = (jp_this, jp_p_image, jp_p_name, jp_p_timeDelayHelper) => {
+and c_ImageCompleteUtil__m_isReady_3__pOSO__xImage_String_TimeDelayHelper = (jp_this, jp_p_image, jp_p_name, jp_p_timeDelayHelper) => {
   let this = ref(jp_this)
   let p_image = ref(jp_p_image)
   let p_name = ref(jp_p_name)
@@ -135,7 +135,7 @@ and c_ImageCompleteUtil__m_isReady_3__pOSO = (jp_this, jp_p_image, jp_p_name, jp
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageCompleteUtil__m_waitForATime_3__pOSO = (jp_this, jp_p_image, jp_p_name, jp_p_timeDelayHelper) => {
+and c_ImageCompleteUtil__m_waitForATime_3__pOSO__xImage_String_TimeDelayHelper = (jp_this, jp_p_image, jp_p_name, jp_p_timeDelayHelper) => {
   let this = ref(jp_this)
   let p_image = ref(jp_p_image)
   let p_name = ref(jp_p_name)
@@ -175,7 +175,7 @@ and c_ImageCompleteUtil__m_waitForAll_0 = (jp_this) => {
   let l_objectArray = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N72891 = ref(0.0)
+  let jfirst_N72961 = ref(0.0)
   try {
     ignore(jm_setStartTime_0(c_ImageCompleteUtil__uget_allTimeDelayHelper(this.contents)))
     if (jexc.contents != 0.0) {
@@ -185,7 +185,7 @@ and c_ImageCompleteUtil__m_waitForAll_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_objectArray := jm_getKeysAsArray_1__hO(c_HashtableUtil__s_getInstance_0(), l_hashtable.contents)
+    l_objectArray := jm_getKeysAsArray_1__hO__xHashtable(c_HashtableUtil__s_getInstance_0(), l_hashtable.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -195,21 +195,21 @@ and c_ImageCompleteUtil__m_waitForAll_0 = (jp_this) => {
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N72891 := 1.0
-    if !((jfirst_N72891.contents != 0.0)) {
+    jfirst_N72961 := 1.0
+    if !((jfirst_N72961.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N72891 := 0.0
+    jfirst_N72961 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           ignore(jm_waitForATime_3__hOOO(this.contents, jm_get_1__hO(l_hashtable.contents, jr_aget(l_objectArray.contents, l_index.contents)), jr_aget(l_objectArray.contents, l_index.contents), c_ImageCompleteUtil__uget_allTimeDelayHelper(this.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N72891.contents != 0.0)) {
+        if !((jfirst_N72961.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N72891 := 0.0
+        jfirst_N72961 := 0.0
       }
     } catch {
     | JBreak => ()

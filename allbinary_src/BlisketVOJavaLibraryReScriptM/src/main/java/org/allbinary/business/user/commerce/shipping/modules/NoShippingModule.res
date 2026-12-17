@@ -73,7 +73,7 @@ and c_NoShippingModule__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_NoShippingModule__m_getCost_1__pO = (jp_this, jp_p_order) => {
+and c_NoShippingModule__m_getCost_1__pO__xOrderInterface = (jp_this, jp_p_order) => {
   let this = ref(jp_this)
   let p_order = ref(jp_p_order)
   let l_order = ref(0.0)

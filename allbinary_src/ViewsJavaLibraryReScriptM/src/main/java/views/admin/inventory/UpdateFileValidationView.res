@@ -164,7 +164,7 @@ and c_UpdateFileValidationView__m_isValid_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          if (jm_isValid_1__hO(c_HttpFileUploadUtil__s_getInstance_0(), l_anyType.contents) != 0.0) {
+          if (jm_isValid_1__hO__xAny(c_HttpFileUploadUtil__s_getInstance_0(), l_anyType.contents) != 0.0) {
             l_fileItem := l_anyType.contents
             l_size := jm_getSize_0(l_fileItem.contents)
             if (jexc.contents != 0.0) {
@@ -174,7 +174,7 @@ and c_UpdateFileValidationView__m_isValid_0 = (jp_this) => {
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(c_HttpFileUploadUtil__s_log_1__hO(l_fileItem.contents))
+            ignore(c_HttpFileUploadUtil__s_log_1__hO__xFileItem(l_fileItem.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -213,7 +213,7 @@ and c_UpdateFileValidationView__m_toValidationInfoDoc_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_UpdateFileValidationView__m_toValidationInfoNode_1__pO = (jp_this, jp_p_document) => {
+and c_UpdateFileValidationView__m_toValidationInfoNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -292,7 +292,7 @@ and c_UpdateFileValidationView__m_validationInfo_0 = (jp_this) => {
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      if (jm_isValid_1__hO(c_HttpFileUploadUtil__s_getInstance_0(), l_anyType.contents) != 0.0) {
+      if (jm_isValid_1__hO__xAny(c_HttpFileUploadUtil__s_getInstance_0(), l_anyType.contents) != 0.0) {
         l_fileItem := l_anyType.contents
         l_size := jm_getSize_0(l_fileItem.contents)
         if (jexc.contents != 0.0) {
@@ -306,7 +306,7 @@ and c_UpdateFileValidationView__m_validationInfo_0 = (jp_this) => {
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
-        ignore(jm_validationInfo_4__hOSSL(this.contents, l_stringBuffer.contents, l_fileName.contents, l_fileItemFieldName.contents, l_size.contents))
+        ignore(jm_validationInfo_4__hOSSL__xStringMaker_String_String_long(this.contents, l_stringBuffer.contents, l_fileName.contents, l_fileItemFieldName.contents, l_size.contents))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
@@ -376,7 +376,7 @@ and c_UpdateFileValidationView__m_isValid_2__pSL = (jp_this, jp_p_fileName, jp_p
   | JReturn(jrv) => jrv
   }
 }
-and c_UpdateFileValidationView__m_validationInfo_4__pOSSL = (jp_this, jp_p_stringBuffer, jp_p_fileName, jp_p_fileItemFieldName, jp_p_size) => {
+and c_UpdateFileValidationView__m_validationInfo_4__pOSSL__xStringMaker_String_String_long = (jp_this, jp_p_stringBuffer, jp_p_fileName, jp_p_fileItemFieldName, jp_p_size) => {
   let this = ref(jp_this)
   let p_stringBuffer = ref(jp_p_stringBuffer)
   let p_fileName = ref(jp_p_fileName)

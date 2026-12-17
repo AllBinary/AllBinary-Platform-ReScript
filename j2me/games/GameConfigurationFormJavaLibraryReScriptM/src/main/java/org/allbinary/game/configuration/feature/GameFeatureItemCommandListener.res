@@ -70,7 +70,7 @@ and c_GameFeatureItemCommandListener__new_1 = (jp_p_gameOptionsForm) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GameFeatureItemCommandListener__m_commandAction_2__pOO = (jp_this, jp_p_command, jp_p_item) => {
+and c_GameFeatureItemCommandListener__m_commandAction_2__pOO__xCommand_LcduiItem = (jp_this, jp_p_command, jp_p_item) => {
   let this = ref(jp_this)
   let p_command = ref(jp_p_command)
   let p_item = ref(jp_p_item)

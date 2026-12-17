@@ -72,7 +72,7 @@ and c_VectorAnimationUtil__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__pOI = (jp_this, jp_p_vector, jp_p_pointsPerFrame) => {
+and c_VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__pOI__xBasicArrayList_int = (jp_this, jp_p_vector, jp_p_pointsPerFrame) => {
   let this = ref(jp_this)
   let p_vector = ref(jp_p_vector)
   let p_pointsPerFrame = ref(jp_p_pointsPerFrame)
@@ -111,7 +111,7 @@ and c_VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFra
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_framePoints := jm_toFrameArrayFromPointBasicArrayList_1__hO(this.contents, l_nextBasicArrayList.contents)
+          l_framePoints := jm_toFrameArrayFromPointBasicArrayList_1__hO__xBasicArrayList(this.contents, l_nextBasicArrayList.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -158,7 +158,7 @@ and c_VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFra
   | JReturn(jrv) => jrv
   }
 }
-and c_VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO = (jp_this, jp_p_vector) => {
+and c_VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO__xBasicArrayList = (jp_this, jp_p_vector) => {
   let this = ref(jp_this)
   let p_vector = ref(jp_p_vector)
   let l_vector = ref(0.0)
@@ -194,7 +194,7 @@ and c_VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO = (jp_thi
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_framePoints := jm_toFrameArrayFromPointBasicArrayList_1__hO(this.contents, l_nextBasicArrayList.contents)
+          l_framePoints := jm_toFrameArrayFromPointBasicArrayList_1__hO__xBasicArrayList(this.contents, l_nextBasicArrayList.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -245,7 +245,7 @@ and c_VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO = (jp_thi
   | JReturn(jrv) => jrv
   }
 }
-and c_VectorAnimationUtil__m_toFrameArrayFromPointBasicArrayList_1__pO = (jp_this, jp_p_list) => {
+and c_VectorAnimationUtil__m_toFrameArrayFromPointBasicArrayList_1__pO__xBasicArrayList = (jp_this, jp_p_list) => {
   let this = ref(jp_this)
   let p_list = ref(jp_p_list)
   let l_list = ref(0.0)

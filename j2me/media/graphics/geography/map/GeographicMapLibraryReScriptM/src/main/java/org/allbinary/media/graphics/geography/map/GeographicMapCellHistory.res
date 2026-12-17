@@ -117,7 +117,7 @@ and c_GeographicMapCellHistory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GeographicMapCellHistory__m_updateMeasurement_1__pO = (jp_this, jp_p_graphics) => {
+and c_GeographicMapCellHistory__m_updateMeasurement_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -153,7 +153,7 @@ and c_GeographicMapCellHistory__m_getSize_0 = (jp_this) => {
   let this = ref(jp_this)
     jm_size_0(c_GeographicMapCellHistory__uget_list(this.contents))
 }
-and c_GeographicMapCellHistory__m_trackAll_1__pO = (jp_this, jp_p_list) => {
+and c_GeographicMapCellHistory__m_trackAll_1__pO__xBasicArrayList = (jp_this, jp_p_list) => {
   let this = ref(jp_this)
   let p_list = ref(jp_p_list)
   let l_list = ref(0.0)
@@ -188,7 +188,7 @@ and c_GeographicMapCellHistory__m_trackAll_1__pO = (jp_this, jp_p_list) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_track_1__hO(this.contents, l_geographicMapCellPosition.contents))
+          ignore(jm_track_1__hO__xGeographicMapCellPosition(this.contents, l_geographicMapCellPosition.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -208,14 +208,14 @@ and c_GeographicMapCellHistory__m_trackAll_1__pO = (jp_this, jp_p_list) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GeographicMapCellHistory__m_track_1__pO = (jp_this, jp_p_geographicMapCellPosition) => {
+and c_GeographicMapCellHistory__m_track_1__pO__xGeographicMapCellPosition = (jp_this, jp_p_geographicMapCellPosition) => {
   let this = ref(jp_this)
   let p_geographicMapCellPosition = ref(jp_p_geographicMapCellPosition)
   let l_geographicMapCellPosition = ref(0.0)
   try {
     l_geographicMapCellPosition := p_geographicMapCellPosition.contents
-    if (jnot(jm_contains_1__hO(c_GeographicMapCellHistory__uget_list(this.contents), l_geographicMapCellPosition.contents)) != 0.0) {
-      ignore(jm_add_1__hO(c_GeographicMapCellHistory__uget_list(this.contents), l_geographicMapCellPosition.contents))
+    if (jnot(jm_contains_1__hO__xGeographicMapCellPosition(c_GeographicMapCellHistory__uget_list(this.contents), l_geographicMapCellPosition.contents)) != 0.0) {
+      ignore(jm_add_1__hO__xGeographicMapCellPosition(c_GeographicMapCellHistory__uget_list(this.contents), l_geographicMapCellPosition.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -237,7 +237,7 @@ and c_GeographicMapCellHistory__m_getVisited_0 = (jp_this) => {
   let this = ref(jp_this)
     c_GeographicMapCellHistory__uget_visitedList(this.contents)
 }
-and c_GeographicMapCellHistory__m_getAfterIfNotLast_1__pO = (jp_this, jp_p_geographicMapCellPosition) => {
+and c_GeographicMapCellHistory__m_getAfterIfNotLast_1__pO__xGeographicMapCellPosition = (jp_this, jp_p_geographicMapCellPosition) => {
   let this = ref(jp_this)
   let p_geographicMapCellPosition = ref(jp_p_geographicMapCellPosition)
   let l_geographicMapCellPosition = ref(0.0)
@@ -246,7 +246,7 @@ and c_GeographicMapCellHistory__m_getAfterIfNotLast_1__pO = (jp_this, jp_p_geogr
   try {
     l_geographicMapCellPosition := p_geographicMapCellPosition.contents
     l_localList := c_GeographicMapCellHistory__uget_list(this.contents)
-    l_index := jm_indexOf_1__hO(l_localList.contents, l_geographicMapCellPosition.contents)
+    l_index := jm_indexOf_1__hO__xGeographicMapCellPosition(l_localList.contents, l_geographicMapCellPosition.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -351,7 +351,7 @@ and c_GeographicMapCellHistory__m_getFirstUnvisitedIndex_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GeographicMapCellHistory__m_getInPathButNotTracked_1__pO = (jp_this, jp_p_pathList) => {
+and c_GeographicMapCellHistory__m_getInPathButNotTracked_1__pO__xBasicArrayList = (jp_this, jp_p_pathList) => {
   let this = ref(jp_this)
   let p_pathList = ref(jp_p_pathList)
   let l_pathList = ref(0.0)
@@ -385,8 +385,8 @@ and c_GeographicMapCellHistory__m_getInPathButNotTracked_1__pO = (jp_this, jp_p_
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          if (jnot(jm_contains_1__hO(l_localList.contents, l_geographicMapCellPosition.contents)) != 0.0) {
-            ignore(jm_add_1__hO(l_inPathButNotTrackedList.contents, l_geographicMapCellPosition.contents))
+          if (jnot(jm_contains_1__hO__xGeographicMapCellPosition(l_localList.contents, l_geographicMapCellPosition.contents)) != 0.0) {
+            ignore(jm_add_1__hO__xGeographicMapCellPosition(l_inPathButNotTrackedList.contents, l_geographicMapCellPosition.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -407,7 +407,7 @@ and c_GeographicMapCellHistory__m_getInPathButNotTracked_1__pO = (jp_this, jp_p_
   | JReturn(jrv) => jrv
   }
 }
-and c_GeographicMapCellHistory__m_isVisited_1__pO = (jp_this, jp_p_geographicMapCellPosition) => {
+and c_GeographicMapCellHistory__m_isVisited_1__pO__xGeographicMapCellPosition = (jp_this, jp_p_geographicMapCellPosition) => {
   let this = ref(jp_this)
   let p_geographicMapCellPosition = ref(jp_p_geographicMapCellPosition)
   let l_geographicMapCellPosition = ref(0.0)
@@ -415,7 +415,7 @@ and c_GeographicMapCellHistory__m_isVisited_1__pO = (jp_this, jp_p_geographicMap
   let l_value = ref(0.0)
   try {
     l_geographicMapCellPosition := p_geographicMapCellPosition.contents
-    l_index := jm_indexOf_1__hO(c_GeographicMapCellHistory__uget_list(this.contents), l_geographicMapCellPosition.contents)
+    l_index := jm_indexOf_1__hO__xGeographicMapCellPosition(c_GeographicMapCellHistory__uget_list(this.contents), l_geographicMapCellPosition.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -435,7 +435,7 @@ and c_GeographicMapCellHistory__m_isVisited_1__pO = (jp_this, jp_p_geographicMap
   | JReturn(jrv) => jrv
   }
 }
-and c_GeographicMapCellHistory__m_visit_1__pO = (jp_this, jp_p_geographicMapCellPosition) => {
+and c_GeographicMapCellHistory__m_visit_1__pO__xGeographicMapCellPosition = (jp_this, jp_p_geographicMapCellPosition) => {
   let this = ref(jp_this)
   let p_geographicMapCellPosition = ref(jp_p_geographicMapCellPosition)
   let l_geographicMapCellPosition = ref(0.0)
@@ -444,7 +444,7 @@ and c_GeographicMapCellHistory__m_visit_1__pO = (jp_this, jp_p_geographicMapCell
   let l_TRUE = ref(0.0)
   try {
     l_geographicMapCellPosition := p_geographicMapCellPosition.contents
-    l_index := jm_indexOf_1__hO(c_GeographicMapCellHistory__uget_list(this.contents), l_geographicMapCellPosition.contents)
+    l_index := jm_indexOf_1__hO__xGeographicMapCellPosition(c_GeographicMapCellHistory__uget_list(this.contents), l_geographicMapCellPosition.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -456,7 +456,7 @@ and c_GeographicMapCellHistory__m_visit_1__pO = (jp_this, jp_p_geographicMapCell
       }
       l_TRUE := jgetf_TRUE(c_GeographicMapCellHistory__uget_booleanFactory(this.contents))
       if (l_value.contents != l_TRUE.contents) {
-        ignore(jm_set_2__hIO(c_GeographicMapCellHistory__uget_visitedList(this.contents), l_index.contents, l_TRUE.contents))
+        ignore(jm_set_2__hIO__xint_Boolean(c_GeographicMapCellHistory__uget_visitedList(this.contents), l_index.contents, l_TRUE.contents))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
@@ -487,7 +487,7 @@ and c_GeographicMapCellHistory__m_isAllVisited2_0 = (jp_this) => {
       0.0
     }
 }
-and c_GeographicMapCellHistory__m_isPortionVisited_1__pO = (jp_this, jp_p_basicDecimal) => {
+and c_GeographicMapCellHistory__m_isPortionVisited_1__pO__xBasicDecimal = (jp_this, jp_p_basicDecimal) => {
   let this = ref(jp_this)
   let p_basicDecimal = ref(jp_p_basicDecimal)
   let l_basicDecimal = ref(0.0)
@@ -539,7 +539,7 @@ and c_GeographicMapCellHistory__m_reset_0 = (jp_this) => {
     jfirst_N77356 := 0.0
     try {
       while !(!((l_index.contents >= 0.0))) {
-          ignore(jm_set_2__hIO(l_localVisitedList.contents, l_index.contents, l_localFalseBoolean.contents))
+          ignore(jm_set_2__hIO__xint_Boolean(l_localVisitedList.contents, l_index.contents, l_localFalseBoolean.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -560,7 +560,7 @@ and c_GeographicMapCellHistory__m_reset_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GeographicMapCellHistory__m_paintNotVisitedRelativeToPoint_3__pOOO = (jp_this, jp_p_graphics, jp_p_tiledLayer, jp_p_point) => {
+and c_GeographicMapCellHistory__m_paintNotVisitedRelativeToPoint_3__pOOO__xGraphics_AllBinaryTiledLayer_GPoint = (jp_this, jp_p_graphics, jp_p_tiledLayer, jp_p_point) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_tiledLayer = ref(jp_p_tiledLayer)
@@ -590,7 +590,7 @@ and c_GeographicMapCellHistory__m_paintNotVisitedRelativeToPoint_3__pOOO = (jp_t
       }
     }
     l_height := ji(jr_imul(2.0, c_GeographicMapCellHistory__uget_fontHeight(this.contents)))
-    ignore(jm_paintXY_3__hOII(c_GeographicMapCellHistory__uget_animation(this.contents), l_graphics.contents, ji((l_x.contents +. c_GeographicMapCellHistory__uget_halfWidth(this.contents))), ji((l_y.contents +. (l_height.contents)))))
+    ignore(jm_paintXY_3__hOII__xGraphics_int_int(c_GeographicMapCellHistory__uget_animation(this.contents), l_graphics.contents, ji((l_x.contents +. c_GeographicMapCellHistory__uget_halfWidth(this.contents))), ji((l_y.contents +. (l_height.contents)))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -599,7 +599,7 @@ and c_GeographicMapCellHistory__m_paintNotVisitedRelativeToPoint_3__pOOO = (jp_t
   | JReturn(jrv) => jrv
   }
 }
-and c_GeographicMapCellHistory__m_paintNotVisited_2__pOO = (jp_this, jp_p_graphics, jp_p_geographicMapInterface) => {
+and c_GeographicMapCellHistory__m_paintNotVisited_2__pOO__xGraphics_BasicGeographicMap = (jp_this, jp_p_graphics, jp_p_geographicMapInterface) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_geographicMapInterface = ref(jp_p_geographicMapInterface)
@@ -616,7 +616,7 @@ and c_GeographicMapCellHistory__m_paintNotVisited_2__pOO = (jp_this, jp_p_graphi
   try {
     l_graphics := p_graphics.contents
     l_geographicMapInterface := p_geographicMapInterface.contents
-    ignore(jm_process_1__hO(c_GeographicMapCellHistory__uget_myFontProcessor(this.contents), l_graphics.contents))
+    ignore(jm_process_1__hO__xGraphics(c_GeographicMapCellHistory__uget_myFontProcessor(this.contents), l_graphics.contents))
     try {
       while !((jexc.contents != 0.0)) {
           ignore(jm_setColor_1__hI(l_graphics.contents, c_GeographicMapCellHistory__uget_RED(this.contents)))
@@ -658,7 +658,7 @@ and c_GeographicMapCellHistory__m_paintNotVisited_2__pOO = (jp_this, jp_p_graphi
             throw(JBreak)
           }
           throw(JBreak)
-        ignore(jm_process_1__hO(c_GeographicMapCellHistory__uget_myFontProcessor(this.contents), l_graphics.contents))
+        ignore(jm_process_1__hO__xGraphics(c_GeographicMapCellHistory__uget_myFontProcessor(this.contents), l_graphics.contents))
       }
     } catch {
     | JBreak => ()

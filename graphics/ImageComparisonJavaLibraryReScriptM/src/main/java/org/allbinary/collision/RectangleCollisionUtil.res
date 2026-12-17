@@ -56,7 +56,7 @@ and c_RectangleCollisionUtil__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_RectangleCollisionUtil__s_isCollision_2__pOO = (jp_p_rectangle, jp_p_point) => {
+and c_RectangleCollisionUtil__s_isCollision_2__pOO__xRectangle_GPoint = (jp_p_rectangle, jp_p_point) => {
   let p_rectangle = ref(jp_p_rectangle)
   let p_point = ref(jp_p_point)
   let l_rectangle = ref(0.0)
@@ -70,7 +70,7 @@ and c_RectangleCollisionUtil__s_isCollision_2__pOO = (jp_p_rectangle, jp_p_point
       1.0
     }
 }
-and c_RectangleCollisionUtil__s_isCollision_2__pOO = (jp_p_rectangle1, jp_p_rectangle2) => {
+and c_RectangleCollisionUtil__s_isCollision_2__pOO__xRectangle_Rectangle = (jp_p_rectangle1, jp_p_rectangle2) => {
   let p_rectangle1 = ref(jp_p_rectangle1)
   let p_rectangle2 = ref(jp_p_rectangle2)
   let l_rectangle1 = ref(0.0)

@@ -79,7 +79,7 @@ and c_KeyValueDrawCharArray__new_2 = (jp_p_label, jp_p_x) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_KeyValueDrawCharArray__m_updateMeasurement_1__pO = (jp_this, jp_p_graphics) => {
+and c_KeyValueDrawCharArray__m_updateMeasurement_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -100,7 +100,7 @@ and c_KeyValueDrawCharArray__m_updateMeasurement_1__pO = (jp_this, jp_p_graphics
   | JReturn(jrv) => jrv
   }
 }
-and c_KeyValueDrawCharArray__m_paint_2__pOI = (jp_this, jp_p_graphics, jp_p_y) => {
+and c_KeyValueDrawCharArray__m_paint_2__pOI__xGraphics_int = (jp_this, jp_p_graphics, jp_p_y) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_y = ref(jp_p_y)
@@ -109,7 +109,7 @@ and c_KeyValueDrawCharArray__m_paint_2__pOI = (jp_this, jp_p_graphics, jp_p_y) =
   try {
     l_graphics := p_graphics.contents
     l_y := p_y.contents
-    ignore(jm_process_1__hO(c_KeyValueDrawCharArray__uget_myFontProcessor(this.contents), l_graphics.contents))
+    ignore(jm_process_1__hO__xGraphics(c_KeyValueDrawCharArray__uget_myFontProcessor(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -126,7 +126,7 @@ and c_KeyValueDrawCharArray__m_paint_2__pOI = (jp_this, jp_p_graphics, jp_p_y) =
   | JReturn(jrv) => jrv
   }
 }
-and c_KeyValueDrawCharArray__m_update_2__pAI = (jp_this, jp_p_value, jp_p_len) => {
+and c_KeyValueDrawCharArray__m_update_2__pAI__xcharA_int = (jp_this, jp_p_value, jp_p_len) => {
   let this = ref(jp_this)
   let p_value = ref(jp_p_value)
   let p_len = ref(jp_p_len)

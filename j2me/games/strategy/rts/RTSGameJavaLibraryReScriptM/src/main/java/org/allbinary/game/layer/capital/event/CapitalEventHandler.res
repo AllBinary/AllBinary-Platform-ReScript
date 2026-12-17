@@ -55,7 +55,7 @@ and c_CapitalEventHandler__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CapitalEventHandler__m_process_2__pOO = (jp_this, jp_p_eventObject, jp_p_eventListenerInterface) => {
+and c_CapitalEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface = (jp_this, jp_p_eventObject, jp_p_eventListenerInterface) => {
   let this = ref(jp_this)
   let p_eventObject = ref(jp_p_eventObject)
   let p_eventListenerInterface = ref(jp_p_eventListenerInterface)
@@ -66,7 +66,7 @@ and c_CapitalEventHandler__m_process_2__pOO = (jp_this, jp_p_eventObject, jp_p_e
     l_eventObject := p_eventObject.contents
     l_eventListenerInterface := p_eventListenerInterface.contents
     l_capitalEventListenerInterface := (l_eventListenerInterface.contents)
-    ignore(jm_onCapitalChangeEvent_1__hO(l_capitalEventListenerInterface.contents, l_eventObject.contents))
+    ignore(jm_onCapitalChangeEvent_1__hO__xCapitalEvent(l_capitalEventListenerInterface.contents, l_eventObject.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

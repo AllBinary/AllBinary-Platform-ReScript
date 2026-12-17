@@ -76,7 +76,7 @@ and c_ImagePersistanceUtil__s_getInstance_0 = () => {
     ignore(c_ImagePersistanceUtil__clinit())
     c_ImagePersistanceUtil__sget_instance()
 }
-and c_ImagePersistanceUtil__m_saveWithBatik_2__pOO = (jp_this, jp_p_file, jp_p_bufferedImage) => {
+and c_ImagePersistanceUtil__m_saveWithBatik_2__pOO__xAbFile_BufferedImage = (jp_this, jp_p_file, jp_p_bufferedImage) => {
   let this = ref(jp_this)
   let p_file = ref(jp_p_file)
   let p_bufferedImage = ref(jp_p_bufferedImage)
@@ -84,7 +84,7 @@ and c_ImagePersistanceUtil__m_saveWithBatik_2__pOO = (jp_this, jp_p_file, jp_p_b
   let l_bufferedImage = ref(0.0)
   let l_batikPNGImageWriter = ref(0.0)
   let l_fileOutputStream = ref(0.0)
-  let jsave_N69321 = ref(0.0)
+  let jsave_N69347 = ref(0.0)
   try {
     l_file := p_file.contents
     l_bufferedImage := p_bufferedImage.contents
@@ -92,31 +92,31 @@ and c_ImagePersistanceUtil__m_saveWithBatik_2__pOO = (jp_this, jp_p_file, jp_p_b
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_fileOutputStream := c_AbFileOutputStream__s_createFromAbFile_1__hO(l_file.contents)
+    l_fileOutputStream := c_AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile(l_file.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_writeImage_2__hOO(l_batikPNGImageWriter.contents, l_bufferedImage.contents, l_fileOutputStream.contents))
+    ignore(jm_writeImage_2__hOO__xBufferedImage_AbFileOutputStream(l_batikPNGImageWriter.contents, l_bufferedImage.contents, l_fileOutputStream.contents))
     try {
       while !((jexc.contents != 0.0)) {
           throw(JBreak)
-        ignore(jm_writeImage_2__hOO(l_batikPNGImageWriter.contents, l_bufferedImage.contents, l_fileOutputStream.contents))
+        ignore(jm_writeImage_2__hOO__xBufferedImage_AbFileOutputStream(l_batikPNGImageWriter.contents, l_bufferedImage.contents, l_fileOutputStream.contents))
       }
     } catch {
     | JBreak => ()
     }
-    jsave_N69321 := jexc.contents
+    jsave_N69347 := jexc.contents
     jexc := 0.0
     ignore(jm_flush_0(l_fileOutputStream.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_close_1__hO(c_StreamUtil__s_getInstance_0(), l_fileOutputStream.contents))
+    ignore(jm_close_1__hO__xAbFileOutputStream(c_StreamUtil__s_getInstance_0(), l_fileOutputStream.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
     if (jexc.contents == 0.0) {
-      jexc := jsave_N69321.contents
+      jexc := jsave_N69347.contents
     }
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
@@ -130,7 +130,7 @@ and c_ImagePersistanceUtil__m_saveWithBatik_2__pOO = (jp_this, jp_p_file, jp_p_b
   | JReturn(jrv) => jrv
   }
 }
-and c_ImagePersistanceUtil__m_saveWithImageIO_2__pSO = (jp_this, jp_p_filePath, jp_p_bufferedImage) => {
+and c_ImagePersistanceUtil__m_saveWithImageIO_2__pSO__xString_BufferedImage = (jp_this, jp_p_filePath, jp_p_bufferedImage) => {
   let this = ref(jp_this)
   let p_filePath = ref(jp_p_filePath)
   let p_bufferedImage = ref(jp_p_bufferedImage)
@@ -139,7 +139,7 @@ and c_ImagePersistanceUtil__m_saveWithImageIO_2__pSO = (jp_this, jp_p_filePath, 
   try {
     l_filePath := p_filePath.contents
     l_bufferedImage := p_bufferedImage.contents
-    ignore(jm_saveWithImageIO_2__hOO(this.contents, c_File__new_1(l_filePath.contents), l_bufferedImage.contents))
+    ignore(jm_saveWithImageIO_2__hOO__xFile_BufferedImage(this.contents, c_File__new_1(l_filePath.contents), l_bufferedImage.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -148,7 +148,7 @@ and c_ImagePersistanceUtil__m_saveWithImageIO_2__pSO = (jp_this, jp_p_filePath, 
   | JReturn(jrv) => jrv
   }
 }
-and c_ImagePersistanceUtil__m_saveWithImageIO_2__pOO = (jp_this, jp_p_file, jp_p_bufferedImage) => {
+and c_ImagePersistanceUtil__m_saveWithImageIO_2__pOO__xFile_BufferedImage = (jp_this, jp_p_file, jp_p_bufferedImage) => {
   let this = ref(jp_this)
   let p_file = ref(jp_p_file)
   let p_bufferedImage = ref(jp_p_bufferedImage)
@@ -159,7 +159,7 @@ and c_ImagePersistanceUtil__m_saveWithImageIO_2__pOO = (jp_this, jp_p_file, jp_p
   let l_iter = ref(0.0)
   let l_iwp = ref(0.0)
   let l_e = ref(0.0)
-  let jsave_N69786 = ref(0.0)
+  let jsave_N69812 = ref(0.0)
   let l_e2 = ref(0.0)
   try {
     l_file := p_file.contents
@@ -180,11 +180,11 @@ and c_ImagePersistanceUtil__m_saveWithImageIO_2__pOO = (jp_this, jp_p_file, jp_p
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_ios := c_ImageIO__s_createImageOutputStream_1__hO(l_file.contents)
+          l_ios := c_ImageIO__s_createImageOutputStream_1__hO__xFile(l_file.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_setOutput_1__hO(l_writer.contents, l_ios.contents))
+          ignore(jm_setOutput_1__hO__xImageOutputStream(l_writer.contents, l_ios.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -222,7 +222,7 @@ and c_ImagePersistanceUtil__m_saveWithImageIO_2__pOO = (jp_this, jp_p_file, jp_p
         throw(JReturn(0.0))
       }
     }
-    jsave_N69786 := jexc.contents
+    jsave_N69812 := jexc.contents
     jexc := 0.0
     try {
       while true {
@@ -234,7 +234,7 @@ and c_ImagePersistanceUtil__m_saveWithImageIO_2__pOO = (jp_this, jp_p_file, jp_p
             try {
               while true {
                   if (l_ios.contents != 0.0) {
-                    ignore(jm_putF_3__hSOS(c_ImagePersistanceUtil__uget_logUtil(this.contents), jm_toString_0(l_ios.contents), l_ios.contents, jgetf_CLOSE(c_ImagePersistanceUtil__uget_commonStrings(this.contents))))
+                    ignore(jm_putF_3__hSOS__xString_ImageOutputStream_String(c_ImagePersistanceUtil__uget_logUtil(this.contents), jm_toString_0(l_ios.contents), l_ios.contents, jgetf_CLOSE(c_ImagePersistanceUtil__uget_commonStrings(this.contents))))
                     if (jexc.contents != 0.0) {
                       throw(JBreak)
                     }
@@ -283,7 +283,7 @@ and c_ImagePersistanceUtil__m_saveWithImageIO_2__pOO = (jp_this, jp_p_file, jp_p
       throw(JReturn(0.0))
     }
     if (jexc.contents == 0.0) {
-      jexc := jsave_N69786.contents
+      jexc := jsave_N69812.contents
     }
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))

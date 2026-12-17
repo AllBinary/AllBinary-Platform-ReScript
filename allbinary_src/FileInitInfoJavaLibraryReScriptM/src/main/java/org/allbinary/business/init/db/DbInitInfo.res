@@ -144,7 +144,7 @@ and c_DbInitInfo__m_write_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_create_1__hO(c_DbInitInfo__uget_directory(this.contents), l_PATH.contents))
+    ignore(jm_create_1__hO__xAbPath(c_DbInitInfo__uget_directory(this.contents), l_PATH.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -152,14 +152,14 @@ and c_DbInitInfo__m_write_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_newFile := c_AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH.contents)
+    l_newFile := c_AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH.contents)
     try {
       while !((jexc.contents != 0.0)) {
           ignore(jm_createNewFile_0(l_newFile.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_dataOutputStream := jm_getInstanceForAbFile_1__hO(c_DataOutputStreamFactory__s_getInstance_0(), l_newFile.contents)
+          l_dataOutputStream := jm_getInstanceForAbFile_1__hO__xAbFile(c_DataOutputStreamFactory__s_getInstance_0(), l_newFile.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -190,31 +190,31 @@ and c_DbInitInfo__m_write_0 = (jp_this) => {
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                ignore(jm_writeUTF_1__hS(l_dataOutputStream.contents, c_DatabaseEncoder__s_encode_1__hA(l_cryptedJdbcDriver.contents)))
+                ignore(jm_writeUTF_1__hS(l_dataOutputStream.contents, c_DatabaseEncoder__s_encode_1__hA__xbyteA(l_cryptedJdbcDriver.contents)))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                ignore(jm_writeUTF_1__hS(l_dataOutputStream.contents, c_DatabaseEncoder__s_encode_1__hA(l_cryptedName.contents)))
+                ignore(jm_writeUTF_1__hS(l_dataOutputStream.contents, c_DatabaseEncoder__s_encode_1__hA__xbyteA(l_cryptedName.contents)))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                ignore(jm_writeUTF_1__hS(l_dataOutputStream.contents, c_DatabaseEncoder__s_encode_1__hA(l_cryptedUserName.contents)))
+                ignore(jm_writeUTF_1__hS(l_dataOutputStream.contents, c_DatabaseEncoder__s_encode_1__hA__xbyteA(l_cryptedUserName.contents)))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                ignore(jm_writeUTF_1__hS(l_dataOutputStream.contents, c_DatabaseEncoder__s_encode_1__hA(l_cryptedPassword.contents)))
+                ignore(jm_writeUTF_1__hS(l_dataOutputStream.contents, c_DatabaseEncoder__s_encode_1__hA__xbyteA(l_cryptedPassword.contents)))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                ignore(jm_writeUTF_1__hS(l_dataOutputStream.contents, c_DatabaseEncoder__s_encode_1__hA(l_cryptedSchema.contents)))
+                ignore(jm_writeUTF_1__hS(l_dataOutputStream.contents, c_DatabaseEncoder__s_encode_1__hA__xbyteA(l_cryptedSchema.contents)))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                ignore(jm_writeUTF_1__hS(l_dataOutputStream.contents, c_DatabaseEncoder__s_encode_1__hA(l_cryptedServer.contents)))
+                ignore(jm_writeUTF_1__hS(l_dataOutputStream.contents, c_DatabaseEncoder__s_encode_1__hA__xbyteA(l_cryptedServer.contents)))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                ignore(jm_writeUTF_1__hS(l_dataOutputStream.contents, c_DatabaseEncoder__s_encode_1__hA(l_cryptedPort.contents)))
+                ignore(jm_writeUTF_1__hS(l_dataOutputStream.contents, c_DatabaseEncoder__s_encode_1__hA__xbyteA(l_cryptedPort.contents)))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
@@ -227,7 +227,7 @@ and c_DbInitInfo__m_write_0 = (jp_this) => {
           }
           jsave_N73701 := jexc.contents
           jexc := 0.0
-          ignore(jm_close_1__hO(c_StreamUtil__s_getInstance_0(), l_dataOutputStream.contents))
+          ignore(jm_close_1__hO__xAbDataOutputStream(c_StreamUtil__s_getInstance_0(), l_dataOutputStream.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -238,7 +238,7 @@ and c_DbInitInfo__m_write_0 = (jp_this) => {
             throw(JBreak)
           }
           throw(JBreak)
-        l_newFile := c_AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH.contents)
+        l_newFile := c_AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH.contents)
       }
     } catch {
     | JBreak => ()
@@ -282,11 +282,11 @@ and c_DbInitInfo__m_load_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_file := c_AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH.contents)
+    l_file := c_AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH.contents)
     try {
       while !((jexc.contents != 0.0)) {
           if (jm_isFile_0(l_file.contents) != 0.0) {
-            l_iFile := c_AbFileInputStream__s_createFromAbFile_1__hO(l_file.contents)
+            l_iFile := c_AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_file.contents)
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -361,7 +361,7 @@ and c_DbInitInfo__m_load_0 = (jp_this) => {
             }
             jsave_N75381 := jexc.contents
             jexc := 0.0
-            ignore(jm_close_1__hO(c_StreamUtil__s_getInstance_0(), l_iData.contents))
+            ignore(jm_close_1__hO__xAbDataInputStream(c_StreamUtil__s_getInstance_0(), l_iData.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -381,7 +381,7 @@ and c_DbInitInfo__m_load_0 = (jp_this) => {
             }
           }
           throw(JBreak)
-        l_file := c_AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH.contents)
+        l_file := c_AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH.contents)
       }
     } catch {
     | JBreak => ()

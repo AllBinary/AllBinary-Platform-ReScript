@@ -73,14 +73,14 @@ and c_EmailsNotUsed__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_EmailsNotUsed__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_EmailsNotUsed__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
   let l_node = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N70765 = ref(0.0)
+  let jfirst_N72063 = ref(0.0)
   let l_email = ref(0.0)
   let l_emailNode = ref(0.0)
   let l_e = ref(0.0)
@@ -104,31 +104,31 @@ and c_EmailsNotUsed__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
             throw(JBreak)
           }
           l_index := 0.0
-          jfirst_N70765 := 1.0
-          if !((jfirst_N70765.contents != 0.0)) {
+          jfirst_N72063 := 1.0
+          if !((jfirst_N72063.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N70765 := 0.0
+          jfirst_N72063 := 0.0
           try {
             while !(!((l_index.contents < l_size.contents))) {
                 l_email := jm_get_1__hI(c_EmailsNotUsed__uget_emailInfoVector(this.contents), l_index.contents)
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-                l_emailNode := jm_toXmlNode_1__hO(l_email.contents, l_document.contents)
+                l_emailNode := jm_toXmlNode_1__hO__xDocument(l_email.contents, l_document.contents)
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
                 if (l_emailNode.contents != 0.0) {
-                  ignore(jm_appendChild_1__hO(l_node.contents, l_emailNode.contents))
+                  ignore(jm_appendChild_1__hO__xNode(l_node.contents, l_emailNode.contents))
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
                 }
-              if !((jfirst_N70765.contents != 0.0)) {
+              if !((jfirst_N72063.contents != 0.0)) {
                 l_index := ji((l_index.contents +. 1.0))
               }
-              jfirst_N70765 := 0.0
+              jfirst_N72063 := 0.0
             }
           } catch {
           | JBreak => ()
@@ -158,7 +158,7 @@ and c_EmailsNotUsed__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
         }
       }
       l_error := jr_str(jr_lit("jls_35e801f25e335d1d"))
-      c_BasicErrorNodeUtil__s_get_2__hOS(l_document.contents, l_error.contents)
+      c_BasicErrorNodeUtil__s_get_2__hOS__xDocument_String(l_document.contents, l_error.contents)
     } else {
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))

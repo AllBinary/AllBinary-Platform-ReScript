@@ -62,7 +62,7 @@ and c_PCI__new_1 = (jp_p_data) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_PCI__m_compareTo_1__pO = (jp_this, jp_p_componentInterface) => {
+and c_PCI__m_compareTo_1__pO__xHardwareComponentInterface = (jp_this, jp_p_componentInterface) => {
   let this = ref(jp_this)
   let p_componentInterface = ref(jp_p_componentInterface)
   let l_componentInterface = ref(0.0)

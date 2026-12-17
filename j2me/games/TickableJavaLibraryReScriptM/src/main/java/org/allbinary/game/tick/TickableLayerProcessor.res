@@ -56,7 +56,7 @@ and c_TickableLayerProcessor__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_TickableLayerProcessor__m_processAt_3__pOOI = (jp_this, jp_p_allBinaryLayerManager, jp_p_layerInterface, jp_p_index) => {
+and c_TickableLayerProcessor__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int = (jp_this, jp_p_allBinaryLayerManager, jp_p_layerInterface, jp_p_index) => {
   let this = ref(jp_this)
   let p_allBinaryLayerManager = ref(jp_p_allBinaryLayerManager)
   let p_layerInterface = ref(jp_p_layerInterface)
@@ -70,7 +70,7 @@ and c_TickableLayerProcessor__m_processAt_3__pOOI = (jp_this, jp_p_allBinaryLaye
     l_layerInterface := p_layerInterface.contents
     l_index := p_index.contents
     l_tickableInterface := l_layerInterface.contents
-    ignore(jm_processTick_1__hO(l_tickableInterface.contents, l_allBinaryLayerManager.contents))
+    ignore(jm_processTick_1__hO__xAllBinaryLayerManager(l_tickableInterface.contents, l_allBinaryLayerManager.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -79,7 +79,7 @@ and c_TickableLayerProcessor__m_processAt_3__pOOI = (jp_this, jp_p_allBinaryLaye
   | JReturn(jrv) => jrv
   }
 }
-and c_TickableLayerProcessor__m_isProcessorLayer_1__pO = (jp_this, jp_p_layerInterface) => {
+and c_TickableLayerProcessor__m_isProcessorLayer_1__pO__xAllBinaryLayer = (jp_this, jp_p_layerInterface) => {
   let this = ref(jp_this)
   let p_layerInterface = ref(jp_p_layerInterface)
   let l_layerInterface = ref(0.0)

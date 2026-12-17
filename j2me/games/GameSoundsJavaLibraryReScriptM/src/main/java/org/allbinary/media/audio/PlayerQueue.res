@@ -86,7 +86,7 @@ and c_PlayerQueue__new_1 = (jp_p_max) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_PlayerQueue__m_add_1__pO = (jp_this, jp_p_sound) => {
+and c_PlayerQueue__m_add_1__pO__xSound = (jp_this, jp_p_sound) => {
   let this = ref(jp_this)
   let p_sound = ref(jp_p_sound)
   let l_sound = ref(0.0)
@@ -95,8 +95,8 @@ and c_PlayerQueue__m_add_1__pO = (jp_this, jp_p_sound) => {
     l_sound := p_sound.contents
     try {
       while true {
-          if (jnot(jm_contains_1__hO(c_PlayerQueue__uget_list(this.contents), l_sound.contents)) != 0.0) {
-            ignore(jm_add_1__hO(c_PlayerQueue__uget_list(this.contents), l_sound.contents))
+          if (jnot(jm_contains_1__hO__xSound(c_PlayerQueue__uget_list(this.contents), l_sound.contents)) != 0.0) {
+            ignore(jm_add_1__hO__xSound(c_PlayerQueue__uget_list(this.contents), l_sound.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }

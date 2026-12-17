@@ -94,7 +94,7 @@ and c_TimeStampUtil__m_getAsString_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    jm_format_1__hO(c_TimeStampUtil__uget_simpleDataFormat(this.contents), l_date.contents)
+    jm_format_1__hO__xDate(c_TimeStampUtil__uget_simpleDataFormat(this.contents), l_date.contents)
   } catch {
   | JReturn(jrv) => jrv
   }

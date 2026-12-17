@@ -147,7 +147,7 @@ and c_StoreThemeCategory__init_b_4 = (jp_this, jp_p_transformInfoInterface, jp_p
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addThemes_1__hO(this.contents, l_node.contents))
+    ignore(jm_addThemes_1__hO__xNode(this.contents, l_node.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -202,7 +202,7 @@ and c_StoreThemeCategory__init_5 = (jp_this, jp_p_transformInfoInterface, jp_p_n
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addThemes_1__hO(this.contents, l_node.contents))
+    ignore(jm_addThemes_1__hO__xNode(this.contents, l_node.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -234,14 +234,14 @@ and c_StoreThemeCategory__m_getTransformInfoInterface_0 = (jp_this) => {
   let this = ref(jp_this)
     c_StoreThemeCategory__uget_transformInfoInterface(this.contents)
 }
-and c_StoreThemeCategory__m_addThemes_1__pO = (jp_this, jp_p_node) => {
+and c_StoreThemeCategory__m_addThemes_1__pO__xNode = (jp_this, jp_p_node) => {
   let this = ref(jp_this)
   let p_node = ref(jp_p_node)
   let l_node = ref(0.0)
   let l_themesNode = ref(0.0)
   let l_nodeList = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N71278 = ref(0.0)
+  let jfirst_N72576 = ref(0.0)
   let l_themeNode = ref(0.0)
   try {
     l_node := p_node.contents
@@ -254,11 +254,11 @@ and c_StoreThemeCategory__m_addThemes_1__pO = (jp_this, jp_p_node) => {
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N71278 := 1.0
-    if !((jfirst_N71278.contents != 0.0)) {
+    jfirst_N72576 := 1.0
+    if !((jfirst_N72576.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N71278 := 0.0
+    jfirst_N72576 := 0.0
     try {
       while !(!((l_index.contents < jm_getLength_0(l_nodeList.contents)))) {
           l_themeNode := jm_item_1__hI(l_nodeList.contents, l_index.contents)
@@ -266,15 +266,15 @@ and c_StoreThemeCategory__m_addThemes_1__pO = (jp_this, jp_p_node) => {
             throw(JBreak)
           }
           if (jm_compareTo_1__hS(jm_getNodeName_0(l_themeNode.contents), jgetf_NAME(c_ThemeData__s_getInstance_0())) == 0.0) {
-            ignore(jm_add_1__hO(c_StoreThemeCategory__uget_themeVector(this.contents), c_ThemeValidation__new_2(this.contents, l_themeNode.contents)))
+            ignore(jm_add_1__hO__xThemeValidation(c_StoreThemeCategory__uget_themeVector(this.contents), c_ThemeValidation__new_2(this.contents, l_themeNode.contents)))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
           }
-        if !((jfirst_N71278.contents != 0.0)) {
+        if !((jfirst_N72576.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N71278 := 0.0
+        jfirst_N72576 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -287,13 +287,13 @@ and c_StoreThemeCategory__m_addThemes_1__pO = (jp_this, jp_p_node) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_StoreThemeCategory__m_addTheme_1__pO = (jp_this, jp_p_themeValidation) => {
+and c_StoreThemeCategory__m_addTheme_1__pO__xThemeValidation = (jp_this, jp_p_themeValidation) => {
   let this = ref(jp_this)
   let p_themeValidation = ref(jp_p_themeValidation)
   let l_themeValidation = ref(0.0)
   try {
     l_themeValidation := p_themeValidation.contents
-    ignore(jm_add_1__hO(c_StoreThemeCategory__uget_themeVector(this.contents), l_themeValidation.contents))
+    ignore(jm_add_1__hO__xThemeValidation(c_StoreThemeCategory__uget_themeVector(this.contents), l_themeValidation.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

@@ -97,7 +97,7 @@ and c_RaceTrackDropCellPositionGenerator__m_init_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO = (jp_this, jp_p_geographicMapCellPosition) => {
+and c_RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO__xGeographicMapCellPosition = (jp_this, jp_p_geographicMapCellPosition) => {
   let this = ref(jp_this)
   let p_geographicMapCellPosition = ref(jp_p_geographicMapCellPosition)
   let l_geographicMapCellPosition = ref(0.0)
@@ -105,7 +105,7 @@ and c_RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO = (jp_this, jp
   let l_raceTrackGeographicMapCellTypeFactory = ref(0.0)
   try {
     l_geographicMapCellPosition := p_geographicMapCellPosition.contents
-    l_raceTrackGeographicMapCellType := jm_getCellTypeAt_1__hO(c_RaceTrackDropCellPositionGenerator__uget_raceTrackGeographicMap(this.contents), l_geographicMapCellPosition.contents)
+    l_raceTrackGeographicMapCellType := jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(c_RaceTrackDropCellPositionGenerator__uget_raceTrackGeographicMap(this.contents), l_geographicMapCellPosition.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -119,7 +119,7 @@ and c_RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO = (jp_this, jp
   | JReturn(jrv) => jrv
   }
 }
-and c_RaceTrackDropCellPositionGenerator__m_update_2__pOO = (jp_this, jp_p_allBinaryGameLayerManager, jp_p_geographicMapInterface) => {
+and c_RaceTrackDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap = (jp_this, jp_p_allBinaryGameLayerManager, jp_p_geographicMapInterface) => {
   let this = ref(jp_this)
   let p_allBinaryGameLayerManager = ref(jp_p_allBinaryGameLayerManager)
   let p_geographicMapInterface = ref(jp_p_geographicMapInterface)
@@ -179,10 +179,10 @@ and c_RaceTrackDropCellPositionGenerator__m_update_2__pOO = (jp_this, jp_p_allBi
           l_total := 0.0
           l_ahead := l_index.contents
           try {
-            while (jm_isDropAllowedAt_1__hO(this.contents, jm_get_1__hI(l_trackedList.contents, l_ahead.contents)) != 0.0) {
+            while (jm_isDropAllowedAt_1__hO__xGeographicMapCellPosition(this.contents, jm_get_1__hI(l_trackedList.contents, l_ahead.contents)) != 0.0) {
                 l_total := ji((l_total.contents +. 1.0))
                 if (l_total.contents > c_RaceTrackDropCellPositionGenerator__uget_STRAIGHTAWAY(this.contents)) {
-                  ignore(jm_add_1__hO(c_RaceTrackDropCellPositionGenerator__uget_list(this.contents), l_geographicMapCellPosition.contents))
+                  ignore(jm_add_1__hO__xGeographicMapCellPosition(c_RaceTrackDropCellPositionGenerator__uget_list(this.contents), l_geographicMapCellPosition.contents))
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
@@ -222,7 +222,7 @@ and c_RaceTrackDropCellPositionGenerator__m_update_2__pOO = (jp_this, jp_p_allBi
     jfirst_N73353 := 0.0
     try {
       while !(!((l_index.contents >= 0.0))) {
-          ignore(jm_drop_2__hOI(this.contents, l_allBinaryGameLayerManager.contents, l_index.contents))
+          ignore(jm_drop_2__hOI__xAllBinaryGameLayerManager_int(this.contents, l_allBinaryGameLayerManager.contents, l_index.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -242,7 +242,7 @@ and c_RaceTrackDropCellPositionGenerator__m_update_2__pOO = (jp_this, jp_p_allBi
   | JReturn(jrv) => jrv
   }
 }
-and c_RaceTrackDropCellPositionGenerator__m_processTick_1__pO = (jp_this, jp_p_allBinaryLayerManager) => {
+and c_RaceTrackDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager = (jp_this, jp_p_allBinaryLayerManager) => {
   let this = ref(jp_this)
   let p_allBinaryLayerManager = ref(jp_p_allBinaryLayerManager)
   let l_allBinaryLayerManager = ref(0.0)
@@ -254,7 +254,7 @@ and c_RaceTrackDropCellPositionGenerator__m_processTick_1__pO = (jp_this, jp_p_a
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_drop_2__hOI(this.contents, l_allBinaryLayerManager.contents, l_index.contents))
+      ignore(jm_drop_2__hOI__xAllBinaryLayerManager_int(this.contents, l_allBinaryLayerManager.contents, l_index.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -264,7 +264,7 @@ and c_RaceTrackDropCellPositionGenerator__m_processTick_1__pO = (jp_this, jp_p_a
   | JReturn(jrv) => jrv
   }
 }
-and c_RaceTrackDropCellPositionGenerator__m_drop_2__pOI = (jp_this, jp_p_allBinaryLayerManager, jp_p_index) => {
+and c_RaceTrackDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_int = (jp_this, jp_p_allBinaryLayerManager, jp_p_index) => {
   let this = ref(jp_this)
   let p_allBinaryLayerManager = ref(jp_p_allBinaryLayerManager)
   let p_index = ref(jp_p_index)

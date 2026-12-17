@@ -214,7 +214,7 @@ and c_RootStoreThemeCategoryProperties__m_initPath_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setRootFilePath_1__hO(this.contents, c_AbPath__new_2(jr_concat(c_URLGLOBALS__s_getMainPath_0(), jm_toString_0(l_abPath.contents)), jgetf_EMPTY_STRING(c_StringUtil__s_getInstance_0()))))
+    ignore(jm_setRootFilePath_1__hO__xAbPath(this.contents, c_AbPath__new_2(jr_concat(c_URLGLOBALS__s_getMainPath_0(), jm_toString_0(l_abPath.contents)), jgetf_EMPTY_STRING(c_StringUtil__s_getInstance_0()))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

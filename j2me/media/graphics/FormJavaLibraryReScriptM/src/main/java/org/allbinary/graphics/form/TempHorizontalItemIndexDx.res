@@ -62,7 +62,7 @@ and c_TempHorizontalItemIndexDx__new_1 = (jp_p_scrollCurrentSelectionForm) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_TempHorizontalItemIndexDx__m_getDx_4__pIOII = (jp_this, jp_p_index, jp_p_item, jp_p_dx, jp_p_dy) => {
+and c_TempHorizontalItemIndexDx__m_getDx_4__pIOII__xint_ABCustomItem_int_int = (jp_this, jp_p_index, jp_p_item, jp_p_dx, jp_p_dy) => {
   let this = ref(jp_this)
   let p_index = ref(jp_p_index)
   let p_item = ref(jp_p_item)
@@ -76,6 +76,6 @@ and c_TempHorizontalItemIndexDx__m_getDx_4__pIOII = (jp_this, jp_p_index, jp_p_i
     l_item := p_item.contents
     l_dx := p_dx.contents
     l_dy := p_dy.contents
-    jm_getXTempHorizontalForm_4__hIOII(c_TempHorizontalItemIndexDx__uget_scrollCurrentSelectionForm(this.contents), l_index.contents, l_item.contents, l_dx.contents, l_dy.contents)
+    jm_getXTempHorizontalForm_4__hIOII__xint_ABCustomItem_int_int(c_TempHorizontalItemIndexDx__uget_scrollCurrentSelectionForm(this.contents), l_index.contents, l_item.contents, l_dx.contents, l_dy.contents)
 }
 

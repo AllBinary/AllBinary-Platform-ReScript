@@ -121,11 +121,11 @@ and c_LinuxHardware__init_0 = (jp_this) => {
       throw(JReturn(0.0))
     }
     if (l_cpu.contents != 0.0) {
-      ignore(jm_add_1__hO(c_LinuxHardware__uget_cpuInterfaceVector(this.contents), l_cpu.contents))
+      ignore(jm_add_1__hO__xCpu(c_LinuxHardware__uget_cpuInterfaceVector(this.contents), l_cpu.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_add_1__hO(c_LinuxHardware__uget_componentInterfaceVector(this.contents), l_cpu.contents))
+      ignore(jm_add_1__hO__xCpu(c_LinuxHardware__uget_componentInterfaceVector(this.contents), l_cpu.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -164,11 +164,11 @@ and c_LinuxHardware__m_init_1__pS = (jp_this, jp_p_filePath) => {
   try {
     l_filePath := p_filePath.contents
     l_lineNumberReader := 0.0
-    ignore(jm_init_2__hOS(this.contents, l_lineNumberReader.contents, l_filePath.contents))
+    ignore(jm_init_2__hOS__xLineNumberReader_String(this.contents, l_lineNumberReader.contents, l_filePath.contents))
     try {
       while !((jexc.contents != 0.0)) {
           throw(JBreak)
-        ignore(jm_init_2__hOS(this.contents, l_lineNumberReader.contents, l_filePath.contents))
+        ignore(jm_init_2__hOS__xLineNumberReader_String(this.contents, l_lineNumberReader.contents, l_filePath.contents))
       }
     } catch {
     | JBreak => ()
@@ -195,7 +195,7 @@ and c_LinuxHardware__m_init_1__pS = (jp_this, jp_p_filePath) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_LinuxHardware__m_init_2__pOS = (jp_this, jp_p_lineNumberReader, jp_p_filePath) => {
+and c_LinuxHardware__m_init_2__pOS__xLineNumberReader_String = (jp_this, jp_p_lineNumberReader, jp_p_filePath) => {
   let this = ref(jp_this)
   let p_lineNumberReader = ref(jp_p_lineNumberReader)
   let p_filePath = ref(jp_p_filePath)
@@ -208,7 +208,7 @@ and c_LinuxHardware__m_init_2__pOS = (jp_this, jp_p_lineNumberReader, jp_p_fileP
   let l_componentData = ref(0.0)
   let l_componentType = ref(0.0)
   let l_componentInterface = ref(0.0)
-  let jsave_N91296 = ref(0.0)
+  let jsave_N91345 = ref(0.0)
   try {
     l_lineNumberReader := p_lineNumberReader.contents
     l_filePath := p_filePath.contents
@@ -373,7 +373,7 @@ and c_LinuxHardware__m_init_2__pOS = (jp_this, jp_p_lineNumberReader, jp_p_fileP
                     throw(JBreak)
                   }
                   if (l_componentInterface.contents != 0.0) {
-                    ignore(jm_add_1__hO(c_LinuxHardware__uget_componentInterfaceVector(this.contents), l_componentInterface.contents))
+                    ignore(jm_add_1__hO__xHardwareComponentInterface(c_LinuxHardware__uget_componentInterfaceVector(this.contents), l_componentInterface.contents))
                     if (jexc.contents != 0.0) {
                       throw(JBreak)
                     }
@@ -401,7 +401,7 @@ and c_LinuxHardware__m_init_2__pOS = (jp_this, jp_p_lineNumberReader, jp_p_fileP
     } catch {
     | JBreak => ()
     }
-    jsave_N91296 := jexc.contents
+    jsave_N91345 := jexc.contents
     jexc := 0.0
     if (l_lineNumberReader.contents != 0.0) {
       ignore(jm_close_0(l_lineNumberReader.contents))
@@ -410,7 +410,7 @@ and c_LinuxHardware__m_init_2__pOS = (jp_this, jp_p_lineNumberReader, jp_p_fileP
       }
     }
     if (jexc.contents == 0.0) {
-      jexc := jsave_N91296.contents
+      jexc := jsave_N91345.contents
     }
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
@@ -509,7 +509,7 @@ and c_LinuxHardware__m_toString_0 = (jp_this) => {
   let l_hardwareBuffer = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N94618 = ref(0.0)
+  let jfirst_N94667 = ref(0.0)
   let l_componentInterface = ref(0.0)
   try {
     l_hardwareBuffer := c_StringMaker__new_0()
@@ -521,11 +521,11 @@ and c_LinuxHardware__m_toString_0 = (jp_this) => {
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N94618 := 1.0
-    if !((jfirst_N94618.contents != 0.0)) {
+    jfirst_N94667 := 1.0
+    if !((jfirst_N94667.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N94618 := 0.0
+    jfirst_N94667 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_componentInterface := jm_get_1__hI(c_LinuxHardware__uget_componentInterfaceVector(this.contents), l_index.contents)
@@ -552,10 +552,10 @@ and c_LinuxHardware__m_toString_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N94618.contents != 0.0)) {
+        if !((jfirst_N94667.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N94618 := 0.0
+        jfirst_N94667 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -568,14 +568,14 @@ and c_LinuxHardware__m_toString_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_LinuxHardware__m_compareTo_1__pO = (jp_this, jp_p_hardwareInterface) => {
+and c_LinuxHardware__m_compareTo_1__pO__xHardwareInterface = (jp_this, jp_p_hardwareInterface) => {
   let this = ref(jp_this)
   let p_hardwareInterface = ref(jp_p_hardwareInterface)
   let l_hardwareInterface = ref(0.0)
     l_hardwareInterface := p_hardwareInterface.contents
     1.0
 }
-and c_LinuxHardware__m_difference_1__pO = (jp_this, jp_p_hardwareInterface) => {
+and c_LinuxHardware__m_difference_1__pO__xHardwareInterface = (jp_this, jp_p_hardwareInterface) => {
   let this = ref(jp_this)
   let p_hardwareInterface = ref(jp_p_hardwareInterface)
   let l_hardwareInterface = ref(0.0)

@@ -96,7 +96,7 @@ and c_TouchButtonRecognizer__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_TouchButtonRecognizer__m_processRelease_2__pOI = (jp_this, jp_p_touchButtonInput, jp_p_deviceId) => {
+and c_TouchButtonRecognizer__m_processRelease_2__pOI__xTouchButtonInput_int = (jp_this, jp_p_touchButtonInput, jp_p_deviceId) => {
   let this = ref(jp_this)
   let p_touchButtonInput = ref(jp_p_touchButtonInput)
   let p_deviceId = ref(jp_p_deviceId)
@@ -106,7 +106,7 @@ and c_TouchButtonRecognizer__m_processRelease_2__pOI = (jp_this, jp_p_touchButto
   try {
     l_touchButtonInput := p_touchButtonInput.contents
     l_deviceId := p_deviceId.contents
-    ignore(jm_release_2__hOI(c_TouchButtonRecognizer__uget_releaseHelper(this.contents), l_touchButtonInput.contents, l_deviceId.contents))
+    ignore(jm_release_2__hOI__xTouchButtonInput_int(c_TouchButtonRecognizer__uget_releaseHelper(this.contents), l_touchButtonInput.contents, l_deviceId.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -114,15 +114,15 @@ and c_TouchButtonRecognizer__m_processRelease_2__pOI = (jp_this, jp_p_touchButto
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_fireEvent_1__hO(c_TouchButtonRecognizer__uget_upGameKeyEventHandler(this.contents), l_gameKeyEvent.contents))
+    ignore(jm_fireEvent_1__hO__xGameKeyEvent(c_TouchButtonRecognizer__uget_upGameKeyEventHandler(this.contents), l_gameKeyEvent.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(c_TouchButtonRecognizer__uget_upGameKeyEventHandler(this.contents), l_deviceId.contents), l_gameKeyEvent.contents))
+    ignore(jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(c_TouchButtonRecognizer__uget_upGameKeyEventHandler(this.contents), l_deviceId.contents), l_gameKeyEvent.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_remove_1__hO(c_TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton(this.contents), l_touchButtonInput.contents))
+    ignore(jm_remove_1__hO__xTouchButtonInput(c_TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton(this.contents), l_touchButtonInput.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -145,18 +145,18 @@ and c_TouchButtonRecognizer__m_releaseTouchButtonInput_3__pIII = (jp_this, jp_p_
   let l_point = ref(0.0)
   let l_touchButton = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N70813 = ref(0.0)
+  let jfirst_N70825 = ref(0.0)
   try {
     l_x := p_x.contents
     l_y := p_y.contents
     l_deviceId := p_deviceId.contents
     l_touchButtonInput := c_TouchButtonRecognizer__uget_lastPressedTouchButtonInput(this.contents)
-    if (jm_contains_1__hO(c_TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton(this.contents), l_touchButtonInput.contents) != 0.0) {
+    if (jm_contains_1__hO__xTouchButtonInput(c_TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton(this.contents), l_touchButtonInput.contents) != 0.0) {
       ignore(c_TouchButtonRecognizer__uset_lastPressedTouchButtonInput(this.contents, jgetf_NONE(c_BasicTouchInputFactory__s_getInstance_0())))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_processRelease_2__hOI(this.contents, l_touchButtonInput.contents, l_deviceId.contents))
+      ignore(jm_processRelease_2__hOI__xTouchButtonInput_int(this.contents, l_touchButtonInput.contents, l_deviceId.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -170,11 +170,11 @@ and c_TouchButtonRecognizer__m_releaseTouchButtonInput_3__pIII = (jp_this, jp_p_
       l_point := 0.0
       l_touchButton := 0.0
       l_index := ji((jm_size_0(l_list.contents) -. 1.0))
-      jfirst_N70813 := 1.0
-      if !((jfirst_N70813.contents != 0.0)) {
+      jfirst_N70825 := 1.0
+      if !((jfirst_N70825.contents != 0.0)) {
         l_index := ji((l_index.contents -. 1.0))
       }
-      jfirst_N70813 := 0.0
+      jfirst_N70825 := 0.0
       try {
         while !(!((l_index.contents >= 0.0))) {
             l_touchButton := jr_aget(jgetf_objectArray(l_list.contents), l_index.contents)
@@ -194,16 +194,16 @@ and c_TouchButtonRecognizer__m_releaseTouchButtonInput_3__pIII = (jp_this, jp_p_
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
-              ignore(jm_processRelease_2__hOI(this.contents, l_touchButtonInput.contents, l_deviceId.contents))
+              ignore(jm_processRelease_2__hOI__xTouchButtonInput_int(this.contents, l_touchButtonInput.contents, l_deviceId.contents))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
               throw(JReturn(1.0))
             }
-          if !((jfirst_N70813.contents != 0.0)) {
+          if !((jfirst_N70825.contents != 0.0)) {
             l_index := ji((l_index.contents -. 1.0))
           }
-          jfirst_N70813 := 0.0
+          jfirst_N70825 := 0.0
         }
       } catch {
       | JBreak => ()
@@ -232,7 +232,7 @@ and c_TouchButtonRecognizer__m_pressTouchButtonInput_3__pIII = (jp_this, jp_p_x,
   let l_touchButtonInput = ref(0.0)
   let l_gameKeyEvent = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N71611 = ref(0.0)
+  let jfirst_N71623 = ref(0.0)
   try {
     l_x := p_x.contents
     l_y := p_y.contents
@@ -247,11 +247,11 @@ and c_TouchButtonRecognizer__m_pressTouchButtonInput_3__pIII = (jp_this, jp_p_x,
     l_touchButtonInput := 0.0
     l_gameKeyEvent := 0.0
     l_index := ji((jm_size_0(l_list.contents) -. 1.0))
-    jfirst_N71611 := 1.0
-    if !((jfirst_N71611.contents != 0.0)) {
+    jfirst_N71623 := 1.0
+    if !((jfirst_N71623.contents != 0.0)) {
       l_index := ji((l_index.contents -. 1.0))
     }
-    jfirst_N71611 := 0.0
+    jfirst_N71623 := 0.0
     try {
       while !(!((l_index.contents >= 0.0))) {
           l_touchButton := jr_aget(jgetf_objectArray(l_list.contents), l_index.contents)
@@ -271,13 +271,13 @@ and c_TouchButtonRecognizer__m_pressTouchButtonInput_3__pIII = (jp_this, jp_p_x,
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            if (jnot(jm_contains_1__hO(c_TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton(this.contents), l_touchButtonInput.contents)) != 0.0) {
-              ignore(jm_release_2__hOI(c_TouchButtonRecognizer__uget_releaseHelper(this.contents), l_touchButtonInput.contents, l_deviceId.contents))
+            if (jnot(jm_contains_1__hO__xTouchButtonInput(c_TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton(this.contents), l_touchButtonInput.contents)) != 0.0) {
+              ignore(jm_release_2__hOI__xTouchButtonInput_int(c_TouchButtonRecognizer__uget_releaseHelper(this.contents), l_touchButtonInput.contents, l_deviceId.contents))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
               ignore(c_TouchButtonRecognizer__uset_lastPressedTouchButtonInput(this.contents, l_touchButtonInput.contents))
-              ignore(jm_add_1__hO(c_TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton(this.contents), l_touchButtonInput.contents))
+              ignore(jm_add_1__hO__xTouchButtonInput(c_TouchButtonRecognizer__uget_currentlyPressedTouchButtonSingleton(this.contents), l_touchButtonInput.contents))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
@@ -285,21 +285,21 @@ and c_TouchButtonRecognizer__m_pressTouchButtonInput_3__pIII = (jp_this, jp_p_x,
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
-              ignore(jm_fireEvent_1__hO(c_TouchButtonRecognizer__uget_downGameKeyEventHandler(this.contents), l_gameKeyEvent.contents))
+              ignore(jm_fireEvent_1__hO__xGameKeyEvent(c_TouchButtonRecognizer__uget_downGameKeyEventHandler(this.contents), l_gameKeyEvent.contents))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
-              ignore(jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(c_TouchButtonRecognizer__uget_downGameKeyEventHandler(this.contents), l_deviceId.contents), l_gameKeyEvent.contents))
+              ignore(jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(c_TouchButtonRecognizer__uget_downGameKeyEventHandler(this.contents), l_deviceId.contents), l_gameKeyEvent.contents))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
             }
             throw(JReturn(1.0))
           }
-        if !((jfirst_N71611.contents != 0.0)) {
+        if !((jfirst_N71623.contents != 0.0)) {
           l_index := ji((l_index.contents -. 1.0))
         }
-        jfirst_N71611 := 0.0
+        jfirst_N71623 := 0.0
       }
     } catch {
     | JBreak => ()

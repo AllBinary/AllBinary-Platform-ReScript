@@ -153,7 +153,7 @@ and c_UpKeyEventHandler__m_removeAllListeners_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_UpKeyEventHandler__m_removeListenerSingleThreaded_1__pO = (jp_this, jp_p_eventListenerInterface) => {
+and c_UpKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface = (jp_this, jp_p_eventListenerInterface) => {
   let this = ref(jp_this)
   let p_eventListenerInterface = ref(jp_p_eventListenerInterface)
   let l_eventListenerInterface = ref(0.0)
@@ -161,7 +161,7 @@ and c_UpKeyEventHandler__m_removeListenerSingleThreaded_1__pO = (jp_this, jp_p_e
   let jfirst_N67640 = ref(0.0)
   try {
     l_eventListenerInterface := p_eventListenerInterface.contents
-    ignore(c_UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO(this.contents, l_eventListenerInterface.contents))
+    ignore(c_UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface(this.contents, l_eventListenerInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -173,7 +173,7 @@ and c_UpKeyEventHandler__m_removeListenerSingleThreaded_1__pO = (jp_this, jp_p_e
     jfirst_N67640 := 0.0
     try {
       while !(!((l_index.contents >= 0.0))) {
-          ignore(jm_removeListenerSingleThreaded_1__hO(jr_aget(c_UpKeyEventHandler__sget_instanceArray(), l_index.contents), l_eventListenerInterface.contents))
+          ignore(jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface(jr_aget(c_UpKeyEventHandler__sget_instanceArray(), l_index.contents), l_eventListenerInterface.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -193,7 +193,7 @@ and c_UpKeyEventHandler__m_removeListenerSingleThreaded_1__pO = (jp_this, jp_p_e
   | JReturn(jrv) => jrv
   }
 }
-and c_UpKeyEventHandler__m_removeListener_1__pO = (jp_this, jp_p_eventListenerInterface) => {
+and c_UpKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface = (jp_this, jp_p_eventListenerInterface) => {
   let this = ref(jp_this)
   let p_eventListenerInterface = ref(jp_p_eventListenerInterface)
   let l_eventListenerInterface = ref(0.0)
@@ -201,7 +201,7 @@ and c_UpKeyEventHandler__m_removeListener_1__pO = (jp_this, jp_p_eventListenerIn
   let jfirst_N67872 = ref(0.0)
   try {
     l_eventListenerInterface := p_eventListenerInterface.contents
-    ignore(c_UpKeyEventHandlerBase__m_removeListener_1__hO(this.contents, l_eventListenerInterface.contents))
+    ignore(c_UpKeyEventHandlerBase__m_removeListener_1__hO__xEventListenerInterface(this.contents, l_eventListenerInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -213,7 +213,7 @@ and c_UpKeyEventHandler__m_removeListener_1__pO = (jp_this, jp_p_eventListenerIn
     jfirst_N67872 := 0.0
     try {
       while !(!((l_index.contents >= 0.0))) {
-          ignore(jm_removeListener_1__hO(jr_aget(c_UpKeyEventHandler__sget_instanceArray(), l_index.contents), l_eventListenerInterface.contents))
+          ignore(jm_removeListener_1__hO__xEventListenerInterface(jr_aget(c_UpKeyEventHandler__sget_instanceArray(), l_index.contents), l_eventListenerInterface.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

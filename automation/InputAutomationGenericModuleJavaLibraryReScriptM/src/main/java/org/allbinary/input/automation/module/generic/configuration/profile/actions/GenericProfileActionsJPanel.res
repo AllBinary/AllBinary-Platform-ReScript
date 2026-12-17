@@ -124,7 +124,7 @@ and c_GenericProfileActionsJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setMinimumSize_1__hO(c_GenericProfileActionsJPanel__uget_newProfileActionJDialog(this.contents), c_Dimension__new_2(250.0, 150.0)))
+    ignore(jm_setMinimumSize_1__hO__xDimension(c_GenericProfileActionsJPanel__uget_newProfileActionJDialog(this.contents), c_Dimension__new_2(250.0, 150.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -140,7 +140,7 @@ and c_GenericProfileActionsJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addActionListener_1__hO(c_GenericProfileActionsJPanel__uget_okNewProfileActionJButton(this.contents), c_GenericProfileActionsJPanel_1__new_1(this.contents)))
+    ignore(jm_addActionListener_1__hO__xActionListener(c_GenericProfileActionsJPanel__uget_okNewProfileActionJButton(this.contents), c_GenericProfileActionsJPanel_1__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -148,23 +148,23 @@ and c_GenericProfileActionsJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setLayout_1__hO(jm_getContentPane_0(c_GenericProfileActionsJPanel__uget_newProfileActionJDialog(this.contents)), l_newProfileActionJDialogLayout.contents))
+    ignore(jm_setLayout_1__hO__xGroupLayout(jm_getContentPane_0(c_GenericProfileActionsJPanel__uget_newProfileActionJDialog(this.contents)), l_newProfileActionJDialogLayout.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setHorizontalGroup_1__hU(l_newProfileActionJDialogLayout.contents, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_newProfileActionJDialogLayout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), jm_addContainerGap_2__hII(jm_addGroup_1__hU(jm_createSequentialGroup_0(l_newProfileActionJDialogLayout.contents), jm_addGroup_1__hU(jm_addGroup_1__hU(jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_newProfileActionJDialogLayout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), jm_addComponent_1__hO(jm_addGap_3__hIII(jm_createSequentialGroup_0(l_newProfileActionJDialogLayout.contents), 93.0, 93.0, 93.0), c_GenericProfileActionsJPanel__uget_okNewProfileActionJButton(this.contents))), jm_addComponent_1__hO(jm_addGap_3__hIII(jm_createSequentialGroup_0(l_newProfileActionJDialogLayout.contents), 75.0, 75.0, 75.0), c_GenericProfileActionsJPanel__uget_newProfileActionJLabel(this.contents))), jm_addComponent_4__hOUIU(jm_addGap_3__hIII(jm_createSequentialGroup_0(l_newProfileActionJDialogLayout.contents), 29.0, 29.0, 29.0), c_GenericProfileActionsJPanel__uget_newProfileActionJTextField(this.contents), c_GroupLayout__sget_PREFERRED_SIZE(), 178.0, c_GroupLayout__sget_PREFERRED_SIZE()))), 34.0, c_Short__sget_MAX_VALUE()))))
+    ignore(jm_setHorizontalGroup_1__hU(l_newProfileActionJDialogLayout.contents, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_newProfileActionJDialogLayout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), jm_addContainerGap_2__hII(jm_addGroup_1__hU(jm_createSequentialGroup_0(l_newProfileActionJDialogLayout.contents), jm_addGroup_1__hU(jm_addGroup_1__hU(jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_newProfileActionJDialogLayout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), jm_addComponent_1__hO__xJButton(jm_addGap_3__hIII(jm_createSequentialGroup_0(l_newProfileActionJDialogLayout.contents), 93.0, 93.0, 93.0), c_GenericProfileActionsJPanel__uget_okNewProfileActionJButton(this.contents))), jm_addComponent_1__hO__xJLabel(jm_addGap_3__hIII(jm_createSequentialGroup_0(l_newProfileActionJDialogLayout.contents), 75.0, 75.0, 75.0), c_GenericProfileActionsJPanel__uget_newProfileActionJLabel(this.contents))), jm_addComponent_4__hOUIU(jm_addGap_3__hIII(jm_createSequentialGroup_0(l_newProfileActionJDialogLayout.contents), 29.0, 29.0, 29.0), c_GenericProfileActionsJPanel__uget_newProfileActionJTextField(this.contents), c_GroupLayout__sget_PREFERRED_SIZE(), 178.0, c_GroupLayout__sget_PREFERRED_SIZE()))), 34.0, c_Short__sget_MAX_VALUE()))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setVerticalGroup_1__hU(l_newProfileActionJDialogLayout.contents, jm_addGroup_2__hUU(jm_createParallelGroup_1__hU(l_newProfileActionJDialogLayout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), jgetf_TRAILING(c_GroupLayout__sget_Alignment()), jm_addContainerGap_0(jm_addComponent_1__hO(jm_addPreferredGap_3__hUII(jm_addComponent_4__hOUUU(jm_addGap_3__hIII(jm_addComponent_1__hO(jm_addContainerGap_0(jm_createSequentialGroup_0(l_newProfileActionJDialogLayout.contents)), c_GenericProfileActionsJPanel__uget_newProfileActionJLabel(this.contents)), 21.0, 21.0, 21.0), c_GenericProfileActionsJPanel__uget_newProfileActionJTextField(this.contents), c_GroupLayout__sget_PREFERRED_SIZE(), c_GroupLayout__sget_DEFAULT_SIZE(), c_GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(c_LayoutStyle__sget_ComponentPlacement()), 20.0, c_Short__sget_MAX_VALUE()), c_GenericProfileActionsJPanel__uget_okNewProfileActionJButton(this.contents))))))
+    ignore(jm_setVerticalGroup_1__hU(l_newProfileActionJDialogLayout.contents, jm_addGroup_2__hUU(jm_createParallelGroup_1__hU(l_newProfileActionJDialogLayout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), jgetf_TRAILING(c_GroupLayout__sget_Alignment()), jm_addContainerGap_0(jm_addComponent_1__hO__xJButton(jm_addPreferredGap_3__hUII(jm_addComponent_4__hOUUU(jm_addGap_3__hIII(jm_addComponent_1__hO__xJLabel(jm_addContainerGap_0(jm_createSequentialGroup_0(l_newProfileActionJDialogLayout.contents)), c_GenericProfileActionsJPanel__uget_newProfileActionJLabel(this.contents)), 21.0, 21.0, 21.0), c_GenericProfileActionsJPanel__uget_newProfileActionJTextField(this.contents), c_GroupLayout__sget_PREFERRED_SIZE(), c_GroupLayout__sget_DEFAULT_SIZE(), c_GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(c_LayoutStyle__sget_ComponentPlacement()), 20.0, c_Short__sget_MAX_VALUE()), c_GenericProfileActionsJPanel__uget_okNewProfileActionJButton(this.contents))))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setPreferredSize_1__hO(c_GenericProfileActionsJPanel__uget_genericProfileActionsJPanel(this.contents), c_Dimension__new_2(10000.0, 10000.0)))
+    ignore(jm_setPreferredSize_1__hO__xDimension(c_GenericProfileActionsJPanel__uget_genericProfileActionsJPanel(this.contents), c_Dimension__new_2(10000.0, 10000.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addListSelectionListener_1__hO(c_GenericProfileActionsJPanel__uget_genericProfileActionsJList(this.contents), c_GenericProfileActionsJPanel_2__new_1(this.contents)))
+    ignore(jm_addListSelectionListener_1__hO__xListSelectionListener(c_GenericProfileActionsJPanel__uget_genericProfileActionsJList(this.contents), c_GenericProfileActionsJPanel_2__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -176,7 +176,7 @@ and c_GenericProfileActionsJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addActionListener_1__hO(c_GenericProfileActionsJPanel__uget_newActionJButton(this.contents), c_GenericProfileActionsJPanel_3__new_1(this.contents)))
+    ignore(jm_addActionListener_1__hO__xActionListener(c_GenericProfileActionsJPanel__uget_newActionJButton(this.contents), c_GenericProfileActionsJPanel_3__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -184,7 +184,7 @@ and c_GenericProfileActionsJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addActionListener_1__hO(c_GenericProfileActionsJPanel__uget_deleteActionJButton(this.contents), c_GenericProfileActionsJPanel_4__new_1(this.contents)))
+    ignore(jm_addActionListener_1__hO__xActionListener(c_GenericProfileActionsJPanel__uget_deleteActionJButton(this.contents), c_GenericProfileActionsJPanel_4__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -192,11 +192,11 @@ and c_GenericProfileActionsJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addActionListener_1__hO(c_GenericProfileActionsJPanel__uget_saveJButton(this.contents), c_GenericProfileActionsJPanel_5__new_1(this.contents)))
+    ignore(jm_addActionListener_1__hO__xActionListener(c_GenericProfileActionsJPanel__uget_saveJButton(this.contents), c_GenericProfileActionsJPanel_5__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setMinimumSize_1__hO(c_GenericProfileActionsJPanel__uget_blankGenericProfileActionJPanel(this.contents), c_Dimension__new_2(500.0, 300.0)))
+    ignore(jm_setMinimumSize_1__hO__xDimension(c_GenericProfileActionsJPanel__uget_blankGenericProfileActionJPanel(this.contents), c_Dimension__new_2(500.0, 300.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -204,7 +204,7 @@ and c_GenericProfileActionsJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setLayout_1__hO(c_GenericProfileActionsJPanel__uget_blankGenericProfileActionJPanel(this.contents), l_blankGenericProfileActionJPanelLayout.contents))
+    ignore(jm_setLayout_1__hO__xGroupLayout(c_GenericProfileActionsJPanel__uget_blankGenericProfileActionJPanel(this.contents), l_blankGenericProfileActionJPanelLayout.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -220,15 +220,15 @@ and c_GenericProfileActionsJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setLayout_1__hO(c_GenericProfileActionsJPanel__uget_genericProfileActionsJPanel(this.contents), l_genericProfileActionsJPanelLayout.contents))
+    ignore(jm_setLayout_1__hO__xGroupLayout(c_GenericProfileActionsJPanel__uget_genericProfileActionsJPanel(this.contents), l_genericProfileActionsJPanelLayout.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setHorizontalGroup_1__hU(l_genericProfileActionsJPanelLayout.contents, jm_addGroup_1__hU(jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_genericProfileActionsJPanelLayout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), jm_addComponent_4__hOUUI(jm_addPreferredGap_1__hU(jm_addComponent_4__hOUIU(jm_createSequentialGroup_0(l_genericProfileActionsJPanelLayout.contents), c_GenericProfileActionsJPanel__uget_genericProfileActionsJScrollPane(this.contents), c_GroupLayout__sget_PREFERRED_SIZE(), 95.0, c_GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(c_LayoutStyle__sget_ComponentPlacement())), c_GenericProfileActionsJPanel__uget_blankGenericProfileActionJPanel(this.contents), c_GroupLayout__sget_DEFAULT_SIZE(), c_GroupLayout__sget_DEFAULT_SIZE(), c_Short__sget_MAX_VALUE())), jm_addContainerGap_0(jm_addComponent_1__hO(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_createSequentialGroup_0(l_genericProfileActionsJPanelLayout.contents), c_GenericProfileActionsJPanel__uget_newActionJButton(this.contents)), jgetf_RELATED(c_LayoutStyle__sget_ComponentPlacement())), c_GenericProfileActionsJPanel__uget_deleteActionJButton(this.contents)), jgetf_RELATED(c_LayoutStyle__sget_ComponentPlacement())), c_GenericProfileActionsJPanel__uget_saveJButton(this.contents))))))
+    ignore(jm_setHorizontalGroup_1__hU(l_genericProfileActionsJPanelLayout.contents, jm_addGroup_1__hU(jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_genericProfileActionsJPanelLayout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), jm_addComponent_4__hOUUI(jm_addPreferredGap_1__hU(jm_addComponent_4__hOUIU(jm_createSequentialGroup_0(l_genericProfileActionsJPanelLayout.contents), c_GenericProfileActionsJPanel__uget_genericProfileActionsJScrollPane(this.contents), c_GroupLayout__sget_PREFERRED_SIZE(), 95.0, c_GroupLayout__sget_PREFERRED_SIZE()), jgetf_RELATED(c_LayoutStyle__sget_ComponentPlacement())), c_GenericProfileActionsJPanel__uget_blankGenericProfileActionJPanel(this.contents), c_GroupLayout__sget_DEFAULT_SIZE(), c_GroupLayout__sget_DEFAULT_SIZE(), c_Short__sget_MAX_VALUE())), jm_addContainerGap_0(jm_addComponent_1__hO__xJButton(jm_addPreferredGap_1__hU(jm_addComponent_1__hO__xJButton(jm_addPreferredGap_1__hU(jm_addComponent_1__hO__xJButton(jm_createSequentialGroup_0(l_genericProfileActionsJPanelLayout.contents), c_GenericProfileActionsJPanel__uget_newActionJButton(this.contents)), jgetf_RELATED(c_LayoutStyle__sget_ComponentPlacement())), c_GenericProfileActionsJPanel__uget_deleteActionJButton(this.contents)), jgetf_RELATED(c_LayoutStyle__sget_ComponentPlacement())), c_GenericProfileActionsJPanel__uget_saveJButton(this.contents))))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setVerticalGroup_1__hU(l_genericProfileActionsJPanelLayout.contents, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_genericProfileActionsJPanelLayout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), jm_addContainerGap_2__hUI(jm_addGroup_1__hU(jm_addPreferredGap_1__hU(jm_addGroup_1__hU(jm_createSequentialGroup_0(l_genericProfileActionsJPanelLayout.contents), jm_addComponent_1__hO(jm_addComponent_1__hO(jm_addComponent_1__hO(jm_createParallelGroup_1__hU(l_genericProfileActionsJPanelLayout.contents, jgetf_BASELINE(c_GroupLayout__sget_Alignment())), c_GenericProfileActionsJPanel__uget_newActionJButton(this.contents)), c_GenericProfileActionsJPanel__uget_deleteActionJButton(this.contents)), c_GenericProfileActionsJPanel__uget_saveJButton(this.contents))), jgetf_RELATED(c_LayoutStyle__sget_ComponentPlacement())), jm_addComponent_4__hOUII(jm_addComponent_4__hOIII(jm_createParallelGroup_2__hUZ(l_genericProfileActionsJPanelLayout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment()), 0.0), c_GenericProfileActionsJPanel__uget_blankGenericProfileActionJPanel(this.contents), 0.0, 296.0, c_Short__sget_MAX_VALUE()), c_GenericProfileActionsJPanel__uget_genericProfileActionsJScrollPane(this.contents), c_GroupLayout__sget_DEFAULT_SIZE(), 296.0, c_Short__sget_MAX_VALUE())), c_GroupLayout__sget_DEFAULT_SIZE(), c_Short__sget_MAX_VALUE()))))
+    ignore(jm_setVerticalGroup_1__hU(l_genericProfileActionsJPanelLayout.contents, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_genericProfileActionsJPanelLayout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), jm_addContainerGap_2__hUI(jm_addGroup_1__hU(jm_addPreferredGap_1__hU(jm_addGroup_1__hU(jm_createSequentialGroup_0(l_genericProfileActionsJPanelLayout.contents), jm_addComponent_1__hO__xJButton(jm_addComponent_1__hO__xJButton(jm_addComponent_1__hO__xJButton(jm_createParallelGroup_1__hU(l_genericProfileActionsJPanelLayout.contents, jgetf_BASELINE(c_GroupLayout__sget_Alignment())), c_GenericProfileActionsJPanel__uget_newActionJButton(this.contents)), c_GenericProfileActionsJPanel__uget_deleteActionJButton(this.contents)), c_GenericProfileActionsJPanel__uget_saveJButton(this.contents))), jgetf_RELATED(c_LayoutStyle__sget_ComponentPlacement())), jm_addComponent_4__hOUII(jm_addComponent_4__hOIII__xJPanel_int_int_short(jm_createParallelGroup_2__hUZ(l_genericProfileActionsJPanelLayout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment()), 0.0), c_GenericProfileActionsJPanel__uget_blankGenericProfileActionJPanel(this.contents), 0.0, 296.0, c_Short__sget_MAX_VALUE()), c_GenericProfileActionsJPanel__uget_genericProfileActionsJScrollPane(this.contents), c_GroupLayout__sget_DEFAULT_SIZE(), 296.0, c_Short__sget_MAX_VALUE())), c_GroupLayout__sget_DEFAULT_SIZE(), c_Short__sget_MAX_VALUE()))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -236,7 +236,7 @@ and c_GenericProfileActionsJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setLayout_1__hO(this.contents, l_layout.contents))
+    ignore(jm_setLayout_1__hO__xGroupLayout(this.contents, l_layout.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -272,7 +272,7 @@ and c_GenericProfileActionsJPanel__m_setModel_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GenericProfileActionsJPanel__m_saveJButtonActionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_GenericProfileActionsJPanel__m_saveJButtonActionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -321,11 +321,11 @@ and c_GenericProfileActionsJPanel__m_updateProfileActionUI_1__pS = (jp_this, jp_
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_setGenericProfileActionJPanel_1__hO(this.contents, c_GenericProfileActionJPanel__new_0()))
+      ignore(jm_setGenericProfileActionJPanel_1__hO__xGenericProfileActionJPanel(this.contents, c_GenericProfileActionJPanel__new_0()))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_setGenericProfileAction_1__hO(jm_getGenericProfileActionJPanel_0(this.contents), l_genericProfileAction.contents))
+      ignore(jm_setGenericProfileAction_1__hO__xGenericProfileAction(jm_getGenericProfileActionJPanel_0(this.contents), l_genericProfileAction.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -355,7 +355,7 @@ and c_GenericProfileActionsJPanel__m_updateProfileActionUI_1__pS = (jp_this, jp_
   | JReturn(jrv) => jrv
   }
 }
-and c_GenericProfileActionsJPanel__m_genericProfileActionsJListValueChanged_1__pO = (jp_this, jp_p_evt) => {
+and c_GenericProfileActionsJPanel__m_genericProfileActionsJListValueChanged_1__pO__xListSelectionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -392,7 +392,7 @@ and c_GenericProfileActionsJPanel__m_genericProfileActionsJListValueChanged_1__p
   | JReturn(jrv) => jrv
   }
 }
-and c_GenericProfileActionsJPanel__m_okNewProfileActionJButtonActionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_GenericProfileActionsJPanel__m_okNewProfileActionJButtonActionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -445,13 +445,13 @@ and c_GenericProfileActionsJPanel__m_okNewProfileActionJButtonActionPerformed_1_
   | JReturn(jrv) => jrv
   }
 }
-and c_GenericProfileActionsJPanel__m_deleteActionJButtonActionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_GenericProfileActionsJPanel__m_deleteActionJButtonActionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   let l_anyType = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N75673 = ref(0.0)
+  let jfirst_N75775 = ref(0.0)
   let l_nextSelectedValueString = ref(0.0)
   let l_e = ref(0.0)
   try {
@@ -460,11 +460,11 @@ and c_GenericProfileActionsJPanel__m_deleteActionJButtonActionPerformed_1__pO = 
     try {
       while !((jexc.contents != 0.0)) {
           l_index := 0.0
-          jfirst_N75673 := 1.0
-          if !((jfirst_N75673.contents != 0.0)) {
+          jfirst_N75775 := 1.0
+          if !((jfirst_N75775.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N75673 := 0.0
+          jfirst_N75775 := 0.0
           try {
             while !(!((l_index.contents < jr_alen(l_anyType.contents)))) {
                 l_nextSelectedValueString := jr_aget(l_anyType.contents, l_index.contents)
@@ -475,10 +475,10 @@ and c_GenericProfileActionsJPanel__m_deleteActionJButtonActionPerformed_1__pO = 
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-              if !((jfirst_N75673.contents != 0.0)) {
+              if !((jfirst_N75775.contents != 0.0)) {
                 l_index := ji((l_index.contents +. 1.0))
               }
-              jfirst_N75673 := 0.0
+              jfirst_N75775 := 0.0
             }
           } catch {
           | JBreak => ()
@@ -524,7 +524,7 @@ and c_GenericProfileActionsJPanel__m_selectFirstElement_0 = (jp_this) => {
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_updateProfileActionUI_1__hO(this.contents, jm_getElementAt_1__hI(jm_getModel_0(c_GenericProfileActionsJPanel__uget_genericProfileActionsJList(this.contents)), 0.0)))
+      ignore(jm_updateProfileActionUI_1__hO__xString(this.contents, jm_getElementAt_1__hI(jm_getModel_0(c_GenericProfileActionsJPanel__uget_genericProfileActionsJList(this.contents)), 0.0)))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -547,7 +547,7 @@ and c_GenericProfileActionsJPanel__m_getGenericProfileActionJPanel_0 = (jp_this)
   let this = ref(jp_this)
     c_GenericProfileActionsJPanel__uget_genericProfileActionJPanel(this.contents)
 }
-and c_GenericProfileActionsJPanel__m_setGenericProfileActionJPanel_1__pO = (jp_this, jp_p_genericProfileActionJPanel) => {
+and c_GenericProfileActionsJPanel__m_setGenericProfileActionJPanel_1__pO__xGenericProfileActionJPanel = (jp_this, jp_p_genericProfileActionJPanel) => {
   let this = ref(jp_this)
   let p_genericProfileActionJPanel = ref(jp_p_genericProfileActionJPanel)
   let l_genericProfileActionJPanel = ref(0.0)
@@ -559,7 +559,7 @@ and c_GenericProfileActionsJPanel__m_getGenericProfileActions_0 = (jp_this) => {
   let this = ref(jp_this)
     c_GenericProfileActionsJPanel__uget_genericProfileActions(this.contents)
 }
-and c_GenericProfileActionsJPanel__m_setGenericProfileActions_1__pO = (jp_this, jp_p_genericProfileActions) => {
+and c_GenericProfileActionsJPanel__m_setGenericProfileActions_1__pO__xGenericProfileActions = (jp_this, jp_p_genericProfileActions) => {
   let this = ref(jp_this)
   let p_genericProfileActions = ref(jp_p_genericProfileActions)
   let l_genericProfileActions = ref(0.0)
@@ -567,7 +567,7 @@ and c_GenericProfileActionsJPanel__m_setGenericProfileActions_1__pO = (jp_this, 
     ignore(c_GenericProfileActionsJPanel__uset_genericProfileActions(this.contents, l_genericProfileActions.contents))
     0.0
 }
-and c_GenericProfileActionsJPanel__m_newActionJButtonActionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_GenericProfileActionsJPanel__m_newActionJButtonActionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -611,13 +611,13 @@ and c_GenericProfileActionsJPanel_1__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GenericProfileActionsJPanel_1__m_actionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_GenericProfileActionsJPanel_1__m_actionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_GenericProfileActionsJPanel_1__u_okNewProfileActionJButtonActionPerformed_1__hU(this.contents, l_evt.contents))
+    ignore(c_GenericProfileActionsJPanel_1__u_okNewProfileActionJButtonActionPerformed_1__hU__xActionEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -655,13 +655,13 @@ and c_GenericProfileActionsJPanel_2__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GenericProfileActionsJPanel_2__m_valueChanged_1__pO = (jp_this, jp_p_evt) => {
+and c_GenericProfileActionsJPanel_2__m_valueChanged_1__pO__xListSelectionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_GenericProfileActionsJPanel_2__u_genericProfileActionsJListValueChanged_1__hU(this.contents, l_evt.contents))
+    ignore(c_GenericProfileActionsJPanel_2__u_genericProfileActionsJListValueChanged_1__hU__xActionEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -699,13 +699,13 @@ and c_GenericProfileActionsJPanel_3__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GenericProfileActionsJPanel_3__m_actionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_GenericProfileActionsJPanel_3__m_actionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_GenericProfileActionsJPanel_3__u_newActionJButtonActionPerformed_1__hU(this.contents, l_evt.contents))
+    ignore(c_GenericProfileActionsJPanel_3__u_newActionJButtonActionPerformed_1__hU__xActionEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -743,13 +743,13 @@ and c_GenericProfileActionsJPanel_4__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GenericProfileActionsJPanel_4__m_actionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_GenericProfileActionsJPanel_4__m_actionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_GenericProfileActionsJPanel_4__u_deleteActionJButtonActionPerformed_1__hU(this.contents, l_evt.contents))
+    ignore(c_GenericProfileActionsJPanel_4__u_deleteActionJButtonActionPerformed_1__hU__xActionEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -787,13 +787,13 @@ and c_GenericProfileActionsJPanel_5__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GenericProfileActionsJPanel_5__m_actionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_GenericProfileActionsJPanel_5__m_actionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_GenericProfileActionsJPanel_5__u_saveJButtonActionPerformed_1__hU(this.contents, l_evt.contents))
+    ignore(c_GenericProfileActionsJPanel_5__u_saveJButtonActionPerformed_1__hU__xActionEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

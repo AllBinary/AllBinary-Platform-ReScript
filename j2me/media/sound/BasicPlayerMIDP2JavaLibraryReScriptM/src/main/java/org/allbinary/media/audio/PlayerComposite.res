@@ -87,13 +87,13 @@ and c_PlayerComposite__new_2 = (jp_p_player, jp_p_repeatTime) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_PlayerComposite__m_addPlayerListener_1__pO = (jp_this, jp_p_playerListener) => {
+and c_PlayerComposite__m_addPlayerListener_1__pO__xPlayerListener = (jp_this, jp_p_playerListener) => {
   let this = ref(jp_this)
   let p_playerListener = ref(jp_p_playerListener)
   let l_playerListener = ref(0.0)
   try {
     l_playerListener := p_playerListener.contents
-    ignore(jm_addPlayerListener_1__hO(c_PlayerComposite__uget_player(this.contents), l_playerListener.contents))
+    ignore(jm_addPlayerListener_1__hO__xPlayerListener(c_PlayerComposite__uget_player(this.contents), l_playerListener.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -102,13 +102,13 @@ and c_PlayerComposite__m_addPlayerListener_1__pO = (jp_this, jp_p_playerListener
   | JReturn(jrv) => jrv
   }
 }
-and c_PlayerComposite__m_removePlayerListener_1__pO = (jp_this, jp_p_playerListener) => {
+and c_PlayerComposite__m_removePlayerListener_1__pO__xPlayerListener = (jp_this, jp_p_playerListener) => {
   let this = ref(jp_this)
   let p_playerListener = ref(jp_p_playerListener)
   let l_playerListener = ref(0.0)
   try {
     l_playerListener := p_playerListener.contents
-    ignore(jm_removePlayerListener_1__hO(c_PlayerComposite__uget_player(this.contents), l_playerListener.contents))
+    ignore(jm_removePlayerListener_1__hO__xPlayerListener(c_PlayerComposite__uget_player(this.contents), l_playerListener.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -157,13 +157,13 @@ and c_PlayerComposite__m_getTimeBase_0 = (jp_this) => {
   let this = ref(jp_this)
     jm_getTimeBase_0((c_PlayerComposite__uget_player(this.contents)))
 }
-and c_PlayerComposite__m_setTimeBase_1__pO = (jp_this, jp_p_timeBase) => {
+and c_PlayerComposite__m_setTimeBase_1__pO__xTimeBase = (jp_this, jp_p_timeBase) => {
   let this = ref(jp_this)
   let p_timeBase = ref(jp_p_timeBase)
   let l_timeBase = ref(0.0)
   try {
     l_timeBase := p_timeBase.contents
-    ignore(jm_setTimeBase_1__hO((c_PlayerComposite__uget_player(this.contents)), l_timeBase.contents))
+    ignore(jm_setTimeBase_1__hO__xTimeBase((c_PlayerComposite__uget_player(this.contents)), l_timeBase.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

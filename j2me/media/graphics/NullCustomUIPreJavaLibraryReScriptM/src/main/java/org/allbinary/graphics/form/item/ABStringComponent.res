@@ -70,7 +70,7 @@ and c_ABStringComponent__m_getForegroundBasicColor_0 = (jp_this) => {
   let this = ref(jp_this)
     jgetf_WHITE(c_BasicColorFactory__s_getInstance_0())
 }
-and c_ABStringComponent__m_setForegroundBasicColor_1__pO = (jp_this, jp_p_foregroundBasicColor) => {
+and c_ABStringComponent__m_setForegroundBasicColor_1__pO__xBasicColor = (jp_this, jp_p_foregroundBasicColor) => {
   let this = ref(jp_this)
   let p_foregroundBasicColor = ref(jp_p_foregroundBasicColor)
   let l_foregroundBasicColor = ref(0.0)

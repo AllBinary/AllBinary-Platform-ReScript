@@ -76,7 +76,7 @@ and c_OrientationToGameKeyEvent__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_OrientationToGameKeyEvent__m_setAllBinaryGyroSensor_1__pO = (jp_this, jp_p_allBinaryGyroSensor) => {
+and c_OrientationToGameKeyEvent__m_setAllBinaryGyroSensor_1__pO__xAllBinaryOrientationSensor = (jp_this, jp_p_allBinaryGyroSensor) => {
   let this = ref(jp_this)
   let p_allBinaryGyroSensor = ref(jp_p_allBinaryGyroSensor)
   let l_allBinaryGyroSensor = ref(0.0)
@@ -92,7 +92,7 @@ and c_OrientationToGameKeyEvent__m_process_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_OrientationToGameKeyEvent__m_updateGameKeyEvents_4__pOIII = (jp_this, jp_p_orientation, jp_p_yaw, jp_p_pitch, jp_p_roll) => {
+and c_OrientationToGameKeyEvent__m_updateGameKeyEvents_4__pOIII__xOrientation_int_int_int = (jp_this, jp_p_orientation, jp_p_yaw, jp_p_pitch, jp_p_roll) => {
   let this = ref(jp_this)
   let p_orientation = ref(jp_p_orientation)
   let p_yaw = ref(jp_p_yaw)

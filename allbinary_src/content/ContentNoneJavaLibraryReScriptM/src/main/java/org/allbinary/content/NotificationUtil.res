@@ -71,7 +71,7 @@ and c_NotificationUtil__s_getInstance_0 = () => {
     ignore(c_NotificationUtil__clinit())
     c_NotificationUtil__sget_SINGLETON()
 }
-and c_NotificationUtil__m_notify_3__pOSS = (jp_this, jp_p_command, jp_p_resource, jp_p_message) => {
+and c_NotificationUtil__m_notify_3__pOSS__xCommand_String_String = (jp_this, jp_p_command, jp_p_resource, jp_p_message) => {
   let this = ref(jp_this)
   let p_command = ref(jp_p_command)
   let p_resource = ref(jp_p_resource)

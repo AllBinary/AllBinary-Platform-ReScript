@@ -79,7 +79,7 @@ and c_InputAutomationModuleFactoryFactory__init_2 = (jp_this, jp_p_inputAutomati
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_add_1__hO(this.contents, l_inputAutomationModuleConfiguration.contents))
+          ignore(jm_add_1__hO__xInputAutomationModuleConfiguration(this.contents, l_inputAutomationModuleConfiguration.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -119,7 +119,7 @@ and c_InputAutomationModuleFactoryFactory__new_2 = (jp_p_inputAutomationModuleCo
   | JReturn(jrv) => jrv
   }
 }
-and c_InputAutomationModuleFactoryFactory__m_add_1__pO = (jp_this, jp_p_inputAutomationModuleConfiguration) => {
+and c_InputAutomationModuleFactoryFactory__m_add_1__pO__xInputAutomationModuleConfiguration = (jp_this, jp_p_inputAutomationModuleConfiguration) => {
   let this = ref(jp_this)
   let p_inputAutomationModuleConfiguration = ref(jp_p_inputAutomationModuleConfiguration)
   let l_inputAutomationModuleConfiguration = ref(0.0)
@@ -132,7 +132,7 @@ and c_InputAutomationModuleFactoryFactory__m_add_1__pO = (jp_this, jp_p_inputAut
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_put_2__hSO(c_InputAutomationModuleFactoryFactory__uget_hashMap(this.contents), jm_getName_0(l_inputAutomationModuleConfiguration.contents), l_inputAutomationModuleInterface.contents))
+    ignore(jm_put_2__hSO__xString_InputAutomationModuleFactoryInterface(c_InputAutomationModuleFactoryFactory__uget_hashMap(this.contents), jm_getName_0(l_inputAutomationModuleConfiguration.contents), l_inputAutomationModuleInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -144,12 +144,12 @@ and c_InputAutomationModuleFactoryFactory__m_add_1__pO = (jp_this, jp_p_inputAut
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    if (jnot(c_JavaHelpSetNotifier__s_isNotified_1__hO(l_helpSet.contents)) != 0.0) {
+    if (jnot(c_JavaHelpSetNotifier__s_isNotified_1__hO__xHelpSet(l_helpSet.contents)) != 0.0) {
       l_helpSetEvent := c_HelpSetEvent__new_3(this.contents, l_helpSet.contents, c_HelpSetEvent__sget_HELPSET_ADDED())
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_helpSetAdded_1__hO(c_InputAutomationModuleFactoryFactory__uget_helpSetListenerInterface(this.contents), l_helpSetEvent.contents))
+      ignore(jm_helpSetAdded_1__hO__xHelpSetEvent(c_InputAutomationModuleFactoryFactory__uget_helpSetListenerInterface(this.contents), l_helpSetEvent.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }

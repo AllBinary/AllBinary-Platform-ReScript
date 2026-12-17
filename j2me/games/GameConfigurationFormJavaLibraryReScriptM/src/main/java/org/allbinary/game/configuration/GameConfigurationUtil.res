@@ -100,7 +100,7 @@ and c_GameConfigurationUtil__s_getInstance_0 = () => {
     ignore(c_GameConfigurationUtil__clinit())
     c_GameConfigurationUtil__sget_instance()
 }
-and c_GameConfigurationUtil__m_change_2__pOO = (jp_this, jp_p_gameOptionsForm, jp_p_gauge) => {
+and c_GameConfigurationUtil__m_change_2__pOO__xGameOptionsForm_GameConfigurationGauge = (jp_this, jp_p_gameOptionsForm, jp_p_gauge) => {
   let this = ref(jp_this)
   let p_gameOptionsForm = ref(jp_p_gameOptionsForm)
   let p_gauge = ref(jp_p_gauge)
@@ -111,7 +111,7 @@ and c_GameConfigurationUtil__m_change_2__pOO = (jp_this, jp_p_gameOptionsForm, j
   try {
     l_gameOptionsForm := p_gameOptionsForm.contents
     l_gauge := p_gauge.contents
-    ignore(jm_update_1__hO(this.contents, l_gauge.contents))
+    ignore(jm_update_1__hO__xGameConfigurationGauge(this.contents, l_gauge.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -123,7 +123,7 @@ and c_GameConfigurationUtil__m_change_2__pOO = (jp_this, jp_p_gameOptionsForm, j
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_updateChallange_2__hOO(this.contents, l_gameOptionsForm.contents, l_gameConfiguration.contents))
+    ignore(jm_updateChallange_2__hOO__xGameOptionsForm_GameConfiguration(this.contents, l_gameOptionsForm.contents, l_gameConfiguration.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -132,7 +132,7 @@ and c_GameConfigurationUtil__m_change_2__pOO = (jp_this, jp_p_gameOptionsForm, j
   | JReturn(jrv) => jrv
   }
 }
-and c_GameConfigurationUtil__m_update_1__pO = (jp_this, jp_p_gauge) => {
+and c_GameConfigurationUtil__m_update_1__pO__xGameConfigurationGauge = (jp_this, jp_p_gauge) => {
   let this = ref(jp_this)
   let p_gauge = ref(jp_p_gauge)
   let l_gauge = ref(0.0)
@@ -191,7 +191,7 @@ and c_GameConfigurationUtil__m_update_1__pO = (jp_this, jp_p_gauge) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setValue_1__hO(l_gameConfiguration.contents, l_value.contents))
+    ignore(jm_setValue_1__hO__xInteger(l_gameConfiguration.contents, l_value.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -200,7 +200,7 @@ and c_GameConfigurationUtil__m_update_1__pO = (jp_this, jp_p_gauge) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GameConfigurationUtil__m_setDefault_1__pO = (jp_this, jp_p_gauge) => {
+and c_GameConfigurationUtil__m_setDefault_1__pO__xGameConfigurationGauge = (jp_this, jp_p_gauge) => {
   let this = ref(jp_this)
   let p_gauge = ref(jp_p_gauge)
   let l_gauge = ref(0.0)
@@ -254,7 +254,7 @@ and c_GameConfigurationUtil__m_setDefault_1__pO = (jp_this, jp_p_gauge) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GameConfigurationUtil__m_updateChallange_2__pOO = (jp_this, jp_p_gameOptionsForm, jp_p_gameConfiguration) => {
+and c_GameConfigurationUtil__m_updateChallange_2__pOO__xGameOptionsForm_GameConfiguration = (jp_this, jp_p_gameOptionsForm, jp_p_gameConfiguration) => {
   let this = ref(jp_this)
   let p_gameOptionsForm = ref(jp_p_gameOptionsForm)
   let p_gameConfiguration = ref(jp_p_gameConfiguration)
@@ -264,7 +264,7 @@ and c_GameConfigurationUtil__m_updateChallange_2__pOO = (jp_this, jp_p_gameOptio
   let l_gameConfigurationCentral = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N79827 = ref(0.0)
+  let jfirst_N81035 = ref(0.0)
   let l_item = ref(0.0)
   let l_gauge = ref(0.0)
   let l_name = ref(0.0)
@@ -306,11 +306,11 @@ and c_GameConfigurationUtil__m_updateChallange_2__pOO = (jp_this, jp_p_gameOptio
         throw(JReturn(0.0))
       }
       l_index := 0.0
-      jfirst_N79827 := 1.0
-      if !((jfirst_N79827.contents != 0.0)) {
+      jfirst_N81035 := 1.0
+      if !((jfirst_N81035.contents != 0.0)) {
         l_index := ji((l_index.contents +. 1.0))
       }
-      jfirst_N79827 := 0.0
+      jfirst_N81035 := 0.0
       try {
         while !(!((l_index.contents < l_size.contents))) {
             l_item := jm_get_1__hI(l_gameOptionsForm.contents, l_index.contents)
@@ -349,10 +349,10 @@ and c_GameConfigurationUtil__m_updateChallange_2__pOO = (jp_this, jp_p_gameOptio
                 }
               }
             }
-          if !((jfirst_N79827.contents != 0.0)) {
+          if !((jfirst_N81035.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N79827 := 0.0
+          jfirst_N81035 := 0.0
         }
       } catch {
       | JBreak => ()

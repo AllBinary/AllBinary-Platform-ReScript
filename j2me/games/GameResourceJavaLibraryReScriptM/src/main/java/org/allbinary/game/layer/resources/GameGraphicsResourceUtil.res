@@ -153,12 +153,12 @@ and c_GameGraphicsResourceUtil__m_getString_0 = (jp_this) => {
     } else if (jm_isFeature_1__hU(l_features.contents, jgetf_IMAGE_ROTATION_ON_THE_FLY(l_graphicsFeatureFactory.contents)) != 0.0) {
       l_graphicsFeature := jgetf_IMAGE_ROTATION_ON_THE_FLY(l_graphicsFeatureFactory.contents)
     }
-    jm_getStringForFeature_1__hO(this.contents, l_graphicsFeature.contents)
+    jm_getStringForFeature_1__hO__xGraphicsFeature(this.contents, l_graphicsFeature.contents)
   } catch {
   | JReturn(jrv) => jrv
   }
 }
-and c_GameGraphicsResourceUtil__m_getStringForFeature_1__pO = (jp_this, jp_p_graphicsFeature) => {
+and c_GameGraphicsResourceUtil__m_getStringForFeature_1__pO__xGraphicsFeature = (jp_this, jp_p_graphicsFeature) => {
   let this = ref(jp_this)
   let p_graphicsFeature = ref(jp_p_graphicsFeature)
   let l_graphicsFeature = ref(0.0)

@@ -55,7 +55,7 @@ and c_HighScoresCanvasChangeLevelInputProcessorFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_HighScoresCanvasChangeLevelInputProcessorFactory__m_getInstance_1__pO = (jp_this, jp_p_highScoresCanvas) => {
+and c_HighScoresCanvasChangeLevelInputProcessorFactory__m_getInstance_1__pO__xHighScoresCanvas = (jp_this, jp_p_highScoresCanvas) => {
   let this = ref(jp_this)
   let p_highScoresCanvas = ref(jp_p_highScoresCanvas)
   let l_highScoresCanvas = ref(0.0)

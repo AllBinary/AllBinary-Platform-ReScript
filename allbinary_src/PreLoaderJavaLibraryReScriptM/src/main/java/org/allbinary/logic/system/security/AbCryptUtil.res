@@ -81,7 +81,7 @@ and c_AbCryptUtil__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AbCryptUtil__m_decrypt_2__pOS = (jp_this, jp_p_inputStream, jp_p_key) => {
+and c_AbCryptUtil__m_decrypt_2__pOS__xInputStream_String = (jp_this, jp_p_inputStream, jp_p_key) => {
   let this = ref(jp_this)
   let p_inputStream = ref(jp_p_inputStream)
   let p_key = ref(jp_p_key)
@@ -94,7 +94,7 @@ and c_AbCryptUtil__m_decrypt_2__pOS = (jp_this, jp_p_inputStream, jp_p_key) => {
     l_inputStream := p_inputStream.contents
     l_key := p_key.contents
     l_outputStream := 0.0
-    l_outputStream := jm_get_3__hOOA(c_AbCryptUtil__uget_streamUtil(this.contents), l_inputStream.contents, c_ByteArrayOutputStream__new_0(), jr_newArray(16384.0))
+    l_outputStream := jm_get_3__hOOA__xInputStream_ByteArrayOutputStream_byteA(c_AbCryptUtil__uget_streamUtil(this.contents), l_inputStream.contents, c_ByteArrayOutputStream__new_0(), jr_newArray(16384.0))
     try {
       while !((jexc.contents != 0.0)) {
           l_abCrypt := c_AbCrypt__new_1(jgetf_DESEDE(c_KeySpecFactory__s_getInstance_0()))
@@ -107,18 +107,18 @@ and c_AbCryptUtil__m_decrypt_2__pOS = (jp_this, jp_p_inputStream, jp_p_key) => {
           }
           throw(JReturn(jm_decrypt_1__hU(l_abCrypt.contents, jm_toByteArray_0(l_outputStream.contents))))
           throw(JBreak)
-        l_outputStream := jm_get_3__hOOA(c_AbCryptUtil__uget_streamUtil(this.contents), l_inputStream.contents, c_ByteArrayOutputStream__new_0(), jr_newArray(16384.0))
+        l_outputStream := jm_get_3__hOOA__xInputStream_ByteArrayOutputStream_byteA(c_AbCryptUtil__uget_streamUtil(this.contents), l_inputStream.contents, c_ByteArrayOutputStream__new_0(), jr_newArray(16384.0))
       }
     } catch {
     | JBreak => ()
     }
     jsave_N68465 := jexc.contents
     jexc := 0.0
-    ignore(jm_close_1__hO(c_AbCryptUtil__uget_streamUtil(this.contents), l_outputStream.contents))
+    ignore(jm_close_1__hO__xByteArrayOutputStream(c_AbCryptUtil__uget_streamUtil(this.contents), l_outputStream.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_close_1__hO(c_AbCryptUtil__uget_streamUtil(this.contents), l_inputStream.contents))
+    ignore(jm_close_1__hO__xInputStream(c_AbCryptUtil__uget_streamUtil(this.contents), l_inputStream.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

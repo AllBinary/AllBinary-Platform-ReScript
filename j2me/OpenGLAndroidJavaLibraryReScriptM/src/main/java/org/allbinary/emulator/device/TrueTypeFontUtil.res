@@ -155,7 +155,7 @@ and c_TrueTypeFontUtil__m_saveFontAtlasAsFile_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO = (jp_this, jp_p_gl, jp_p_filename, jp_p_cellSize, jp_p_basicColor) => {
+and c_TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor = (jp_this, jp_p_gl, jp_p_filename, jp_p_cellSize, jp_p_basicColor) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let p_filename = ref(jp_p_filename)
@@ -181,7 +181,7 @@ and c_TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO = (jp_this, jp_p_gl, jp_p_fil
   let l_x = ref(0.0)
   let l_y = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N84472 = ref(0.0)
+  let jfirst_N84697 = ref(0.0)
   let l_image = ref(0.0)
   try {
     l_gl := p_gl.contents
@@ -212,7 +212,7 @@ and c_TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO = (jp_this, jp_p_gl, jp_p_fil
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_setTypeface_1__hO(l_paint.contents, l_typeface.contents))
+      ignore(jm_setTypeface_1__hO__xTypeface(l_paint.contents, l_typeface.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -236,11 +236,11 @@ and c_TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO = (jp_this, jp_p_gl, jp_p_fil
       l_x := 0.0
       l_y := 0.0
       l_index := 0.0
-      jfirst_N84472 := 1.0
-      if !((jfirst_N84472.contents != 0.0)) {
+      jfirst_N84697 := 1.0
+      if !((jfirst_N84697.contents != 0.0)) {
         l_index := ji((l_index.contents +. 1.0))
       }
-      jfirst_N84472 := 0.0
+      jfirst_N84697 := 0.0
       try {
         while !(!((l_index.contents < c_TrueTypeFontUtil__uget_size(this.contents)))) {
             ignore(jr_aset(c_TrueTypeFontUtil__uget_characterArray(this.contents), 0.0, jm_charAt_1__hI(c_TrueTypeFontUtil__uget_pattern(this.contents), l_index.contents)))
@@ -292,10 +292,10 @@ and c_TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO = (jp_this, jp_p_gl, jp_p_fil
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-          if !((jfirst_N84472.contents != 0.0)) {
+          if !((jfirst_N84697.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N84472 := 0.0
+          jfirst_N84697 := 0.0
         }
       } catch {
       | JBreak => ()
@@ -307,11 +307,11 @@ and c_TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO = (jp_this, jp_p_gl, jp_p_fil
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      l_image := c_AndroidImmutableImage__s_create_1__hO(l_bitmap.contents)
+      l_image := c_AndroidImmutableImage__s_create_1__hO__xBitmap(l_bitmap.contents)
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(c_TrueTypeFontUtil__uset_fontImage(this.contents, jm_encapsulate_1__hO(c_TrueTypeFontUtil__uget_preResourceImageUtil(this.contents), l_image.contents)))
+      ignore(c_TrueTypeFontUtil__uset_fontImage(this.contents, jm_encapsulate_1__hO__xImage(c_TrueTypeFontUtil__uget_preResourceImageUtil(this.contents), l_image.contents)))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -333,7 +333,7 @@ and c_TrueTypeFontUtil__m_getFontWidths_2__pSI = (jp_this, jp_p_filename, jp_p_f
   let l_paint = ref(0.0)
   let l_bounds = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N86100 = ref(0.0)
+  let jfirst_N86325 = ref(0.0)
   try {
     l_filename := p_filename.contents
     l_fontSize := p_fontSize.contents
@@ -342,7 +342,7 @@ and c_TrueTypeFontUtil__m_getFontWidths_2__pSI = (jp_this, jp_p_filename, jp_p_f
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setTypeface_1__hO(l_paint.contents, l_typeface.contents))
+    ignore(jm_setTypeface_1__hO__xTypeface(l_paint.contents, l_typeface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -359,11 +359,11 @@ and c_TrueTypeFontUtil__m_getFontWidths_2__pSI = (jp_this, jp_p_filename, jp_p_f
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N86100 := 1.0
-    if !((jfirst_N86100.contents != 0.0)) {
+    jfirst_N86325 := 1.0
+    if !((jfirst_N86325.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N86100 := 0.0
+    jfirst_N86325 := 0.0
     try {
       while !(!((l_index.contents < c_TrueTypeFontUtil__uget_size(this.contents)))) {
           ignore(jr_aset(c_TrueTypeFontUtil__uget_characterArray(this.contents), 0.0, jm_charAt_1__hI(c_TrueTypeFontUtil__uget_pattern(this.contents), l_index.contents)))
@@ -457,10 +457,10 @@ and c_TrueTypeFontUtil__m_getFontWidths_2__pSI = (jp_this, jp_p_filename, jp_p_f
               throw(JBreak)
             }
           }
-        if !((jfirst_N86100.contents != 0.0)) {
+        if !((jfirst_N86325.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N86100 := 0.0
+        jfirst_N86325 := 0.0
       }
     } catch {
     | JBreak => ()

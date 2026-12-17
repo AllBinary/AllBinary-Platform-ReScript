@@ -55,7 +55,7 @@ and c_LicenseCheckRunnableFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_LicenseCheckRunnableFactory__m_getInstance_1__pO = (jp_this, jp_p_specialDemoGameMidlet) => {
+and c_LicenseCheckRunnableFactory__m_getInstance_1__pO__xSpecialDemoGameMidlet = (jp_this, jp_p_specialDemoGameMidlet) => {
   let this = ref(jp_this)
   let p_specialDemoGameMidlet = ref(jp_p_specialDemoGameMidlet)
   let l_specialDemoGameMidlet = ref(0.0)

@@ -112,7 +112,7 @@ and c_GenericCssStyleValidation__init_b_1 = (jp_this, jp_p_hashMap) => {
       throw(JReturn(0.0))
     }
     ignore(c_GenericCssStyleValidation__initFields(this.contents))
-    ignore(jm_getFormData_1__hO(this.contents, l_hashMap.contents))
+    ignore(jm_getFormData_1__hO__xHashMap(this.contents, l_hashMap.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -136,7 +136,7 @@ and c_GenericCssStyleValidation__new_b_1 = (jp_p_hashMap) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GenericCssStyleValidation__m_getFormData_1__pO = (jp_this, jp_p_hashMap) => {
+and c_GenericCssStyleValidation__m_getFormData_1__pO__xHashMap = (jp_this, jp_p_hashMap) => {
   let this = ref(jp_this)
   let p_hashMap = ref(jp_p_hashMap)
   let l_hashMap = ref(0.0)
@@ -228,21 +228,21 @@ and c_GenericCssStyleValidation__m_toValidationInfoDoc_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_GenericCssStyleValidation__m_toValidationInfoNode_1__pO = (jp_this, jp_p_document) => {
+and c_GenericCssStyleValidation__m_toValidationInfoNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
     l_document := p_document.contents
     0.0
 }
-and c_GenericCssStyleValidation__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_GenericCssStyleValidation__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
   let l_node = ref(0.0)
   try {
     l_document := p_document.contents
-    l_node := c_ModDomHelper__s_createNameValueNodes_3__hOSS(l_document.contents, jgetf_NAME(c_BodyData__s_getInstance_0()), jgetf_EMPTY_STRING(c_StringUtil__s_getInstance_0()))
+    l_node := c_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document.contents, jgetf_NAME(c_BodyData__s_getInstance_0()), jgetf_EMPTY_STRING(c_StringUtil__s_getInstance_0()))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

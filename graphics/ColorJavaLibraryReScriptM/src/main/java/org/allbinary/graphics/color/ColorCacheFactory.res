@@ -48,19 +48,19 @@ and c_ColorCacheFactory__clinit = () => {
         throw(JReturn(0.0))
       }
       l_STATIC_BLOCK := jr_str(jr_lit("jls_f42c51e765af93c8"))
-      ignore(jm_putF_3__hSUS(l_logUtil.contents, jgetf_START(l_commonStrings.contents), jr_str(jr_lit("jls_fab3c2445f7d7ce4")), l_STATIC_BLOCK.contents))
+      ignore(jm_putF_3__hSUS__xString_Class_String(l_logUtil.contents, jgetf_START(l_commonStrings.contents), jr_str(jr_lit("jls_fab3c2445f7d7ce4")), l_STATIC_BLOCK.contents))
       try {
         while !((jexc.contents != 0.0)) {
             ignore(c_ColorCacheFactory__sset_cacheInterface(c_AutomaticCacheInterfaceFactory__s_getInstance_3__hOUU(c_ColorCacheableFactory__new_0(), jgetf_CACHE(c_CacheTypeFactory__s_getInstance_0()), jgetf_THIRTY_MINUTES_TEN_THOUSAND_MAX(c_CachePolicyFactory__s_getInstance_0()))))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_putF_3__hSUS(l_logUtil.contents, jgetf_END(l_commonStrings.contents), jr_str(jr_lit("jls_fab3c2445f7d7ce4")), l_STATIC_BLOCK.contents))
+            ignore(jm_putF_3__hSUS__xString_Class_String(l_logUtil.contents, jgetf_END(l_commonStrings.contents), jr_str(jr_lit("jls_fab3c2445f7d7ce4")), l_STATIC_BLOCK.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
             throw(JBreak)
-          ignore(jm_putF_3__hSUS(l_logUtil.contents, jgetf_START(l_commonStrings.contents), jr_str(jr_lit("jls_fab3c2445f7d7ce4")), l_STATIC_BLOCK.contents))
+          ignore(jm_putF_3__hSUS__xString_Class_String(l_logUtil.contents, jgetf_START(l_commonStrings.contents), jr_str(jr_lit("jls_fab3c2445f7d7ce4")), l_STATIC_BLOCK.contents))
         }
       } catch {
       | JBreak => ()

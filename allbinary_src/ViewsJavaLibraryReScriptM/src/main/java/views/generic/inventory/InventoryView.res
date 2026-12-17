@@ -69,7 +69,7 @@ and c_InventoryView__new_1 = (jp_p_transformInfoInterface) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_InventoryView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_InventoryView__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -78,7 +78,7 @@ and c_InventoryView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
   let l_itemVector = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N75994 = ref(0.0)
+  let jfirst_N77122 = ref(0.0)
   let l_itemInterface = ref(0.0)
   let l_node = ref(0.0)
   let l_e = ref(0.0)
@@ -104,7 +104,7 @@ and c_InventoryView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_appendChild_1__hU(l_inventoryNode.contents, c_ModDomHelper__s_createNameValueNodes_3__hOSS(l_document.contents, c_SearchData__sget_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE(), jm_toString_0(c_Integer__new_1(jm_size_0(l_itemVector.contents))))))
+          ignore(jm_appendChild_1__hU(l_inventoryNode.contents, c_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document.contents, c_SearchData__sget_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE(), jm_toString_0(c_Integer__new_1(jm_size_0(l_itemVector.contents))))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -113,11 +113,11 @@ and c_InventoryView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
             throw(JBreak)
           }
           l_index := 0.0
-          jfirst_N75994 := 1.0
-          if !((jfirst_N75994.contents != 0.0)) {
+          jfirst_N77122 := 1.0
+          if !((jfirst_N77122.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N75994 := 0.0
+          jfirst_N77122 := 0.0
           try {
             while !(!((l_index.contents < l_size.contents))) {
                 l_itemInterface := jm_get_1__hI(l_itemVector.contents, l_index.contents)
@@ -125,11 +125,11 @@ and c_InventoryView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
                   throw(JBreak)
                 }
                 if (l_itemInterface.contents != 0.0) {
-                  l_node := jm_toXmlNode_1__hO(c_BasicItemView__new_2(l_itemInterface.contents, c_BasicArrayListD__new_0()), l_document.contents)
+                  l_node := jm_toXmlNode_1__hO__xDocument(c_BasicItemView__new_2(l_itemInterface.contents, c_BasicArrayListD__new_0()), l_document.contents)
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
-                  ignore(jm_appendChild_1__hO(l_inventoryNode.contents, l_node.contents))
+                  ignore(jm_appendChild_1__hO__xNode(l_inventoryNode.contents, l_node.contents))
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
@@ -139,10 +139,10 @@ and c_InventoryView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
                     throw(JBreak)
                   }
                 }
-              if !((jfirst_N75994.contents != 0.0)) {
+              if !((jfirst_N77122.contents != 0.0)) {
                 l_index := ji((l_index.contents +. 1.0))
               }
-              jfirst_N75994 := 0.0
+              jfirst_N77122 := 0.0
             }
           } catch {
           | JBreak => ()
@@ -181,7 +181,7 @@ and c_InventoryView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
 and c_InventoryView__m_addDomNodeInterfaces_0 = (jp_this) => {
   let this = ref(jp_this)
   try {
-    ignore(jm_addDomNodeInterface_1__hO(this.contents, this.contents))
+    ignore(jm_addDomNodeInterface_1__hO__xDomNodeInterface(this.contents, this.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

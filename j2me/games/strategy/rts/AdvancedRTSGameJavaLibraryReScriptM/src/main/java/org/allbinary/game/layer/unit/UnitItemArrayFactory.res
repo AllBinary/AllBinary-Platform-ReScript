@@ -86,7 +86,7 @@ and c_UnitItemArrayFactory__new_1 = (jp_p_resources) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_UnitItemArrayFactory__m_createFlagItem_2__pOO = (jp_this, jp_p_flagResources, jp_p_layerInterfaceFactoryInterface) => {
+and c_UnitItemArrayFactory__m_createFlagItem_2__pOO__xFlagGameResources_LayerInterfaceFactoryInterface = (jp_this, jp_p_flagResources, jp_p_layerInterfaceFactoryInterface) => {
   let this = ref(jp_this)
   let p_flagResources = ref(jp_p_flagResources)
   let p_layerInterfaceFactoryInterface = ref(jp_p_layerInterfaceFactoryInterface)
@@ -108,12 +108,12 @@ and c_UnitItemArrayFactory__m_createFlagItem_2__pOO = (jp_this, jp_p_flagResourc
         throw(JReturn(0.0))
       }
     }
-    jm_createNamedFlagItem_3__hOSO(this.contents, l_flagResources.contents, l_name.contents, l_layerInterfaceFactoryInterface.contents)
+    jm_createNamedFlagItem_3__hOSO__xFlagGameResources_String_LayerInterfaceFactoryInterface(this.contents, l_flagResources.contents, l_name.contents, l_layerInterfaceFactoryInterface.contents)
   } catch {
   | JReturn(jrv) => jrv
   }
 }
-and c_UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO = (jp_this, jp_p_flagResources, jp_p_name, jp_p_layerInterfaceFactoryInterface) => {
+and c_UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO__xFlagGameResources_String_LayerInterfaceFactoryInterface = (jp_this, jp_p_flagResources, jp_p_name, jp_p_layerInterfaceFactoryInterface) => {
   let this = ref(jp_this)
   let p_flagResources = ref(jp_p_flagResources)
   let p_name = ref(jp_p_name)
@@ -153,28 +153,28 @@ and c_UnitItemArrayFactory__m_getResources_0 = (jp_this) => {
   let this = ref(jp_this)
     c_UnitItemArrayFactory__uget_resources(this.contents)
 }
-and c_UnitItemArrayFactory__m_indexOf_1__pO = (jp_this, jp_p_basicGameResources) => {
+and c_UnitItemArrayFactory__m_indexOf_1__pO__xBasicGameResources = (jp_this, jp_p_basicGameResources) => {
   let this = ref(jp_this)
   let p_basicGameResources = ref(jp_p_basicGameResources)
   let l_basicGameResources = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N78789 = ref(0.0)
+  let jfirst_N79033 = ref(0.0)
   try {
     l_basicGameResources := p_basicGameResources.contents
     l_index := ji((jr_alen(c_UnitItemArrayFactory__uget_resources(this.contents)) -. 1.0))
-    jfirst_N78789 := 1.0
-    if !((jfirst_N78789.contents != 0.0)) {
+    jfirst_N79033 := 1.0
+    if !((jfirst_N79033.contents != 0.0)) {
       l_index := ji((l_index.contents -. 1.0))
     }
-    jfirst_N78789 := 0.0
+    jfirst_N79033 := 0.0
     while !(!((l_index.contents >= 0.0))) {
           if (jr_aget(c_UnitItemArrayFactory__uget_resources(this.contents), l_index.contents) == l_basicGameResources.contents) {
             throw(JReturn(l_index.contents))
           }
-        if !((jfirst_N78789.contents != 0.0)) {
+        if !((jfirst_N79033.contents != 0.0)) {
           l_index := ji((l_index.contents -. 1.0))
         }
-        jfirst_N78789 := 0.0
+        jfirst_N79033 := 0.0
     }
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))

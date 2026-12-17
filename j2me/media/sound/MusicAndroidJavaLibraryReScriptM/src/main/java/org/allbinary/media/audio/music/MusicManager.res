@@ -125,7 +125,7 @@ and c_MusicManager__new_2 = (jp_p_musicServiceClass, jp_p_songList) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MusicManager__m_nextSong_3__pOII = (jp_this, jp_p_nextSongSound, jp_p_leftVolume, jp_p_rightVolume) => {
+and c_MusicManager__m_nextSong_3__pOII__xSound_int_int = (jp_this, jp_p_nextSongSound, jp_p_leftVolume, jp_p_rightVolume) => {
   let this = ref(jp_this)
   let p_nextSongSound = ref(jp_p_nextSongSound)
   let p_leftVolume = ref(jp_p_leftVolume)
@@ -193,13 +193,13 @@ and c_MusicManager__m_process_0 = (jp_this) => {
 and c_MusicManager__m_show_0 = (jp_this) => {
   let this = ref(jp_this)
   let l_index = ref(0.0)
-  let jfirst_N71307 = ref(0.0)
+  let jfirst_N72810 = ref(0.0)
   let l_sound = ref(0.0)
   let l_duration = ref(0.0)
   try {
     l_index := jm_size_0(c_MusicManager__uget_songList(this.contents))
-    jfirst_N71307 := 1.0
-    jfirst_N71307 := 0.0
+    jfirst_N72810 := 1.0
+    jfirst_N72810 := 0.0
     try {
       while !(!((jr_predec(l_index) >= 0.0))) {
           l_sound := jm_get_1__hI(c_MusicManager__uget_songList(this.contents), l_index.contents)
@@ -214,7 +214,7 @@ and c_MusicManager__m_show_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        jfirst_N71307 := 0.0
+        jfirst_N72810 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -340,7 +340,7 @@ and c_MusicManager__s_pause_2__pOO = (jp_p_activity, jp_p_musicServiceClass) => 
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_startService_1__hO(l_activity.contents, l_musicPauseIntent.contents))
+    ignore(jm_startService_1__hO__xIntent(l_activity.contents, l_musicPauseIntent.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -373,7 +373,7 @@ and c_MusicManager__s_resume_2__pOO = (jp_p_activity, jp_p_musicServiceClass) =>
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
-      ignore(jm_startService_1__hO(l_activity.contents, l_musicResumeIntent.contents))
+      ignore(jm_startService_1__hO__xIntent(l_activity.contents, l_musicResumeIntent.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }

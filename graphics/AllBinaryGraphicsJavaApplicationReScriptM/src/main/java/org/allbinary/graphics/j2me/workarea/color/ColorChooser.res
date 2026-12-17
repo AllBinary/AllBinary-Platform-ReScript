@@ -68,7 +68,7 @@ and c_ColorChooser__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_ColorChooser__u_setLayout_1__hO(this.contents, c_BorderLayout__new_0()))
+    ignore(c_ColorChooser__u_setLayout_1__hO__xBorderLayout(this.contents, c_BorderLayout__new_0()))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

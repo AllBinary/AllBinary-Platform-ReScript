@@ -89,7 +89,7 @@ and c_TaxFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_TaxFactory__m_getInstance_2__pOO = (jp_this, jp_p_abeClientInformation, jp_p_storeFrontInterface) => {
+and c_TaxFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_StoreFrontInterface = (jp_this, jp_p_abeClientInformation, jp_p_storeFrontInterface) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let p_storeFrontInterface = ref(jp_p_storeFrontInterface)
@@ -102,7 +102,7 @@ and c_TaxFactory__m_getInstance_2__pOO = (jp_this, jp_p_abeClientInformation, jp
   let l_document = ref(0.0)
   let l_taxNameNodeList = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N73078 = ref(0.0)
+  let jfirst_N74206 = ref(0.0)
   let l_node = ref(0.0)
   let l_nodeList = ref(0.0)
   let l_classNameNode = ref(0.0)
@@ -154,7 +154,7 @@ and c_TaxFactory__m_getInstance_2__pOO = (jp_this, jp_p_abeClientInformation, jp
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_data := jm_get_1__hO(c_CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(l_transformInfoObjectConfigData.contents), jgetf_ENCRYPTED_EXTENSION(l_transformInfoObjectConfigData.contents)), l_abPath.contents)
+    l_data := jm_get_1__hO__xAbPath(c_CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(l_transformInfoObjectConfigData.contents), jgetf_ENCRYPTED_EXTENSION(l_transformInfoObjectConfigData.contents)), l_abPath.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -167,11 +167,11 @@ and c_TaxFactory__m_getInstance_2__pOO = (jp_this, jp_p_abeClientInformation, jp
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N73078 := 1.0
-    if !((jfirst_N73078.contents != 0.0)) {
+    jfirst_N74206 := 1.0
+    if !((jfirst_N74206.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N73078 := 0.0
+    jfirst_N74206 := 0.0
     try {
       while !(!((l_index.contents < jm_getLength_0(l_taxNameNodeList.contents)))) {
           l_node := jm_item_1__hI(l_taxNameNodeList.contents, l_index.contents)
@@ -183,16 +183,16 @@ and c_TaxFactory__m_getInstance_2__pOO = (jp_this, jp_p_abeClientInformation, jp
             throw(JBreak)
           }
           if (l_nodeList.contents != 0.0) {
-            l_classNameNode := c_DomSearchHelper__s_getNode_2__hSO(c_DynamicObjectData__sget_NAME(), l_nodeList.contents)
+            l_classNameNode := c_DomSearchHelper__s_getNode_2__hSO__xString_NodeList(c_DynamicObjectData__sget_NAME(), l_nodeList.contents)
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
             if (l_classNameNode.contents != 0.0) {
-              l_className := c_DomNodeHelper__s_getTextNodeValue_1__hO(l_classNameNode.contents)
+              l_className := c_DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_classNameNode.contents)
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
-              throw(JReturn(jm_getInstance_2__hOS(c_AbeFactory__s_getInstance_0(), l_abeClientInformation.contents, l_className.contents)))
+              throw(JReturn(jm_getInstance_2__hOS__xAbeClientInformationInterface_String(c_AbeFactory__s_getInstance_0(), l_abeClientInformation.contents, l_className.contents)))
             } else if (jm_contains_1__hU(c_LogConfigTypes__sget_LOGGING(), jgetf_TAX(c_LogConfigTypeFactory__s_getInstance_0())) != 0.0) {
               ignore(jm_putF_3__hSOS(c_TaxFactory__uget_logUtil(this.contents), jr_str(jr_lit("jls_6cc8399f78cc23ac")), this.contents, jgetf_GET_INSTANCE(c_TaxFactory__uget_commonStrings(this.contents))))
               if (jexc.contents != 0.0) {
@@ -205,10 +205,10 @@ and c_TaxFactory__m_getInstance_2__pOO = (jp_this, jp_p_abeClientInformation, jp
               throw(JBreak)
             }
           }
-        if !((jfirst_N73078.contents != 0.0)) {
+        if !((jfirst_N74206.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N73078 := 0.0
+        jfirst_N74206 := 0.0
       }
     } catch {
     | JBreak => ()

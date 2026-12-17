@@ -72,7 +72,7 @@ and c_DisplayChangeEventHandler__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_DisplayChangeEventHandler__m_process_2__pOO = (jp_this, jp_p_eventObject, jp_p_eventListenerInterface) => {
+and c_DisplayChangeEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface = (jp_this, jp_p_eventObject, jp_p_eventListenerInterface) => {
   let this = ref(jp_this)
   let p_eventObject = ref(jp_p_eventObject)
   let p_eventListenerInterface = ref(jp_p_eventListenerInterface)
@@ -83,7 +83,7 @@ and c_DisplayChangeEventHandler__m_process_2__pOO = (jp_this, jp_p_eventObject, 
     l_eventObject := p_eventObject.contents
     l_eventListenerInterface := p_eventListenerInterface.contents
     l_displayChangeEventListener := (l_eventListenerInterface.contents)
-    ignore(jm_onDisplayChangeEvent_1__hO(l_displayChangeEventListener.contents, l_eventObject.contents))
+    ignore(jm_onDisplayChangeEvent_1__hO__xDisplayChangeEvent(l_displayChangeEventListener.contents, l_eventObject.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

@@ -85,7 +85,7 @@ and c_OpenGLImageCache__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_OpenGLImageCache__m_addListener_1__pO = (jp_this, jp_p_renderer) => {
+and c_OpenGLImageCache__m_addListener_1__pO__xAny = (jp_this, jp_p_renderer) => {
   let this = ref(jp_this)
   let p_renderer = ref(jp_p_renderer)
   let l_renderer = ref(0.0)
@@ -93,22 +93,22 @@ and c_OpenGLImageCache__m_addListener_1__pO = (jp_this, jp_p_renderer) => {
     ignore(c_OpenGLImageCache__uset_renderer(this.contents, l_renderer.contents))
     0.0
 }
-and c_OpenGLImageCache__m_update_1__pO = (jp_this, jp_p_gl) => {
+and c_OpenGLImageCache__m_update_1__pO__xGL10 = (jp_this, jp_p_gl) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let l_gl = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N77471 = ref(0.0)
+  let jfirst_N77576 = ref(0.0)
   let l_openGLESImage = ref(0.0)
   try {
     l_gl := p_gl.contents
     ignore(c_OpenGLImageCache__uset_gl(this.contents, l_gl.contents))
     l_index := ji((jm_size_0(c_OpenGLImageCache__uget_list(this.contents)) -. 1.0))
-    jfirst_N77471 := 1.0
-    if !((jfirst_N77471.contents != 0.0)) {
+    jfirst_N77576 := 1.0
+    if !((jfirst_N77576.contents != 0.0)) {
       l_index := ji((l_index.contents -. 1.0))
     }
-    jfirst_N77471 := 0.0
+    jfirst_N77576 := 0.0
     try {
       while !(!((l_index.contents >= 0.0))) {
           l_openGLESImage := (jr_aget(jgetf_objectArray(c_OpenGLImageCache__uget_list(this.contents)), l_index.contents))
@@ -116,15 +116,15 @@ and c_OpenGLImageCache__m_update_1__pO = (jp_this, jp_p_gl) => {
             throw(JBreak)
           }
           if (l_openGLESImage.contents != c_OpenGLESImage__sget_NULL_OPENGL_IMAGE()) {
-            ignore(jm_set_1__hO(l_openGLESImage.contents, l_gl.contents))
+            ignore(jm_set_1__hO__xGL10(l_openGLESImage.contents, l_gl.contents))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
           }
-        if !((jfirst_N77471.contents != 0.0)) {
+        if !((jfirst_N77576.contents != 0.0)) {
           l_index := ji((l_index.contents -. 1.0))
         }
-        jfirst_N77471 := 0.0
+        jfirst_N77576 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -165,12 +165,12 @@ and c_OpenGLImageCache__m_createImage_3__pSII = (jp_this, jp_p_caller, jp_p_widt
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_image := jm_encapsulate_1__hO(c_OpenGLImageCache__uget_preResourceImageUtil(this.contents), l_image2.contents)
+    l_image := jm_encapsulate_1__hO__xImage(c_OpenGLImageCache__uget_preResourceImageUtil(this.contents), l_image2.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
     if (l_image.contents != c_NullImage__sget_NULL_IMAGE()) {
-      ignore(jm_add_1__hO(c_OpenGLImageCache__uget_list(this.contents), l_image.contents))
+      ignore(jm_add_1__hO__xImage(c_OpenGLImageCache__uget_list(this.contents), l_image.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -180,7 +180,7 @@ and c_OpenGLImageCache__m_createImage_3__pSII = (jp_this, jp_p_caller, jp_p_widt
   | JReturn(jrv) => jrv
   }
 }
-and c_OpenGLImageCache__m_createImageFromInputStream_2__pOO = (jp_this, jp_p_key, jp_p_inputStream) => {
+and c_OpenGLImageCache__m_createImageFromInputStream_2__pOO__xAny_InputStream = (jp_this, jp_p_key, jp_p_inputStream) => {
   let this = ref(jp_this)
   let p_key = ref(jp_p_key)
   let p_inputStream = ref(jp_p_inputStream)
@@ -191,16 +191,16 @@ and c_OpenGLImageCache__m_createImageFromInputStream_2__pOO = (jp_this, jp_p_key
   try {
     l_key := p_key.contents
     l_inputStream := p_inputStream.contents
-    l_cachedImage := jm_getWithKey_1__hO(c_OpenGLImageCache__uget_imageCache(this.contents), l_key.contents)
+    l_cachedImage := jm_getWithKey_1__hO__xAny(c_OpenGLImageCache__uget_imageCache(this.contents), l_key.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_image := jm_encapsulate_1__hO(c_OpenGLImageCache__uget_preResourceImageUtil(this.contents), l_cachedImage.contents)
+    l_image := jm_encapsulate_1__hO__xImage(c_OpenGLImageCache__uget_preResourceImageUtil(this.contents), l_cachedImage.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
     if (l_image.contents != c_NullImage__sget_NULL_IMAGE()) {
-      ignore(jm_add_1__hO(c_OpenGLImageCache__uget_list(this.contents), l_image.contents))
+      ignore(jm_add_1__hO__xImage(c_OpenGLImageCache__uget_list(this.contents), l_image.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -214,7 +214,7 @@ and c_OpenGLImageCache__m_getGlP_0 = (jp_this) => {
   let this = ref(jp_this)
     c_OpenGLImageCache__uget_gl(this.contents)
 }
-and c_OpenGLImageCache__m_init_1__pO = (jp_this, jp_p_image) => {
+and c_OpenGLImageCache__m_init_1__pO__xImage = (jp_this, jp_p_image) => {
   let this = ref(jp_this)
   let p_image = ref(jp_p_image)
   let l_image = ref(0.0)
@@ -223,17 +223,17 @@ and c_OpenGLImageCache__m_init_1__pO = (jp_this, jp_p_image) => {
     l_image := p_image.contents
     try {
       while true {
-          if (jm_contains_1__hO(c_OpenGLImageCache__uget_list(this.contents), l_image.contents) != 0.0) {
+          if (jm_contains_1__hO__xImage(c_OpenGLImageCache__uget_list(this.contents), l_image.contents) != 0.0) {
             ignore(jthrow(c_RuntimeException__new_0()))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
           }
-          ignore(jm_add_1__hO(c_OpenGLImageCache__uget_list(this.contents), l_image.contents))
+          ignore(jm_add_1__hO__xImage(c_OpenGLImageCache__uget_list(this.contents), l_image.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_add_1__hO(c_OpenGLImageCache__uget_renderer(this.contents), l_image.contents))
+          ignore(jm_add_1__hO__xImage(c_OpenGLImageCache__uget_renderer(this.contents), l_image.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

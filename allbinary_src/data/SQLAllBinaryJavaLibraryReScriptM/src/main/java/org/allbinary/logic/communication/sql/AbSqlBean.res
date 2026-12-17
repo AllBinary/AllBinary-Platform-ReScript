@@ -210,7 +210,7 @@ and c_AbSqlBean__m_getField_3__pSSS = (jp_this, jp_p_key, jp_p_value, jp_p_reque
   | JReturn(jrv) => jrv
   }
 }
-and c_AbSqlBean__m_getField_2__pOS = (jp_this, jp_p_keysAndValues, jp_p_requestedField) => {
+and c_AbSqlBean__m_getField_2__pOS__xHashMap_String = (jp_this, jp_p_keysAndValues, jp_p_requestedField) => {
   let this = ref(jp_this)
   let p_keysAndValues = ref(jp_p_keysAndValues)
   let p_requestedField = ref(jp_p_requestedField)
@@ -395,7 +395,7 @@ and c_AbSqlBean__m_getField_2__pOS = (jp_this, jp_p_keysAndValues, jp_p_requeste
   | JReturn(jrv) => jrv
   }
 }
-and c_AbSqlBean__m_isSubsetOfEntry_3__pSSO = (jp_this, jp_p_key, jp_p_value, jp_p_columnsAndValues) => {
+and c_AbSqlBean__m_isSubsetOfEntry_3__pSSO__xString_String_HashMap = (jp_this, jp_p_key, jp_p_value, jp_p_columnsAndValues) => {
   let this = ref(jp_this)
   let p_key = ref(jp_p_key)
   let p_value = ref(jp_p_value)
@@ -528,7 +528,7 @@ and c_AbSqlBean__m_isSubsetOfEntry_3__pSSO = (jp_this, jp_p_key, jp_p_value, jp_
                       if (jexc.contents != 0.0) {
                         throw(JBreak)
                       }
-                      if (jm_compareTo_1__hO(l_field.contents, jm_get_1__hS(l_columnsAndValues.contents, l_columnName.contents)) != 0.0) {
+                      if (jm_compareTo_1__hO__xString(l_field.contents, jm_get_1__hS(l_columnsAndValues.contents, l_columnName.contents)) != 0.0) {
                         throw(JReturn(c_GLOBALS2__sget_NOTASUBSET()))
                       }
                     if !((jfirst_N75537.contents != 0.0)) {

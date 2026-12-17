@@ -153,22 +153,22 @@ and c_CurrentDisplayableFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_CurrentDisplayableFactory__m_setMyCanvas_1__pO = (jp_this, jp_p_displayable) => {
+and c_CurrentDisplayableFactory__m_setMyCanvas_1__pO__xMyCanvas = (jp_this, jp_p_displayable) => {
   let this = ref(jp_this)
   let p_displayable = ref(jp_p_displayable)
   let l_displayable = ref(0.0)
   try {
     l_displayable := p_displayable.contents
     if (jisa(jclass(c_CurrentDisplayableFactory__uget_displayable(this.contents)), jcid_MyCanvas) != 0.0) {
-      if (jm_hasChild_1__hO(l_displayable.contents, c_CurrentDisplayableFactory__uget_displayable(this.contents)) != 0.0) {
-        ignore(c_PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jr_str(jr_lit("jls_2e212364d0b7485d"))), jm_toString_1__hO(c_CurrentDisplayableFactory__uget_stringUtil(this.contents), l_displayable.contents))), this.contents, c_CurrentDisplayableFactory__uget_SET_DISPLAYABLE(this.contents)))
+      if (jm_hasChild_1__hO__xMyCanvas(l_displayable.contents, c_CurrentDisplayableFactory__uget_displayable(this.contents)) != 0.0) {
+        ignore(c_PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), jr_str(jr_lit("jls_2e212364d0b7485d"))), jm_toString_1__hO__xMyCanvas(c_CurrentDisplayableFactory__uget_stringUtil(this.contents), l_displayable.contents))), this.contents, c_CurrentDisplayableFactory__uget_SET_DISPLAYABLE(this.contents)))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
         throw(JReturn(0.0))
       }
     }
-    ignore(jm_setDisplayable_1__hO(this.contents, l_displayable.contents))
+    ignore(jm_setDisplayable_1__hO__xMyCanvas(this.contents, l_displayable.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -177,14 +177,14 @@ and c_CurrentDisplayableFactory__m_setMyCanvas_1__pO = (jp_this, jp_p_displayabl
   | JReturn(jrv) => jrv
   }
 }
-and c_CurrentDisplayableFactory__m_setDisplayable_1__pO = (jp_this, jp_p_displayable) => {
+and c_CurrentDisplayableFactory__m_setDisplayable_1__pO__xDisplayable = (jp_this, jp_p_displayable) => {
   let this = ref(jp_this)
   let p_displayable = ref(jp_p_displayable)
   let l_displayable = ref(0.0)
   try {
     l_displayable := p_displayable.contents
     ignore(c_CurrentDisplayableFactory__uset_displayable(this.contents, l_displayable.contents))
-    ignore(jm_setOpenGlReadydisplayable_1__hO(this.contents, l_displayable.contents))
+    ignore(jm_setOpenGlReadydisplayable_1__hO__xDisplayable(this.contents, l_displayable.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -193,7 +193,7 @@ and c_CurrentDisplayableFactory__m_setDisplayable_1__pO = (jp_this, jp_p_display
   | JReturn(jrv) => jrv
   }
 }
-and c_CurrentDisplayableFactory__m_setOpenGlReadydisplayable_1__pO = (jp_this, jp_p_openGlReadydisplayable) => {
+and c_CurrentDisplayableFactory__m_setOpenGlReadydisplayable_1__pO__xDisplayable = (jp_this, jp_p_openGlReadydisplayable) => {
   let this = ref(jp_this)
   let p_openGlReadydisplayable = ref(jp_p_openGlReadydisplayable)
   let l_openGlReadydisplayable = ref(0.0)
@@ -213,13 +213,13 @@ and c_CurrentDisplayableFactory__m_getOpenGlReadydisplayable_0 = (jp_this) => {
   let this = ref(jp_this)
     c_CurrentDisplayableFactory__uget_openGlReadydisplayable(this.contents)
 }
-and c_CurrentDisplayableFactory__m_setRunnable_1__pO = (jp_this, jp_p_runnable) => {
+and c_CurrentDisplayableFactory__m_setRunnable_1__pO__xGameRunnable = (jp_this, jp_p_runnable) => {
   let this = ref(jp_this)
   let p_runnable = ref(jp_p_runnable)
   let l_runnable = ref(0.0)
   try {
     l_runnable := p_runnable.contents
-    ignore(c_PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), c_CurrentDisplayableFactory__uget_RUNNABLE(this.contents)), jm_toString_1__hO(c_CurrentDisplayableFactory__uget_stringUtil(this.contents), l_runnable.contents))), this.contents, c_CurrentDisplayableFactory__uget_SET_RUNNABLE(this.contents)))
+    ignore(c_PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), c_CurrentDisplayableFactory__uget_RUNNABLE(this.contents)), jm_toString_1__hO__xGameRunnable(c_CurrentDisplayableFactory__uget_stringUtil(this.contents), l_runnable.contents))), this.contents, c_CurrentDisplayableFactory__uget_SET_RUNNABLE(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -230,7 +230,7 @@ and c_CurrentDisplayableFactory__m_setRunnable_1__pO = (jp_this, jp_p_runnable) 
         throw(JReturn(0.0))
       }
     } else {
-      ignore(c_PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), c_CurrentDisplayableFactory__uget_RUNNABLE_WAS_ALREADY_IN_USE(this.contents)), jm_toString_1__hO(c_CurrentDisplayableFactory__uget_stringUtil(this.contents), l_runnable.contents))), this.contents, c_CurrentDisplayableFactory__uget_SET_RUNNABLE(this.contents)))
+      ignore(c_PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), c_CurrentDisplayableFactory__uget_RUNNABLE_WAS_ALREADY_IN_USE(this.contents)), jm_toString_1__hO__xGameRunnable(c_CurrentDisplayableFactory__uget_stringUtil(this.contents), l_runnable.contents))), this.contents, c_CurrentDisplayableFactory__uget_SET_RUNNABLE(this.contents)))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -328,13 +328,13 @@ and c_CurrentDisplayableFactory__m_getUsedRunnable_0 = (jp_this) => {
   let this = ref(jp_this)
     c_CurrentDisplayableFactory__uget_usedRunnable(this.contents)
 }
-and c_CurrentDisplayableFactory__m_setUsedRunnable_1__pO = (jp_this, jp_p_usedRunnable) => {
+and c_CurrentDisplayableFactory__m_setUsedRunnable_1__pO__xGameRunnable = (jp_this, jp_p_usedRunnable) => {
   let this = ref(jp_this)
   let p_usedRunnable = ref(jp_p_usedRunnable)
   let l_usedRunnable = ref(0.0)
   try {
     l_usedRunnable := p_usedRunnable.contents
-    ignore(c_PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), c_CurrentDisplayableFactory__uget_RUNNABLE(this.contents)), jm_toString_1__hO(c_CurrentDisplayableFactory__uget_stringUtil(this.contents), c_CurrentDisplayableFactory__uget_runnable(this.contents))), jgetf_COLON_SEP(c_CommonSeps__s_getInstance_0())), jm_toString_1__hO(c_CurrentDisplayableFactory__uget_stringUtil(this.contents), l_usedRunnable.contents))), this.contents, c_CurrentDisplayableFactory__uget_SET_USED_RUNNABLE(this.contents)))
+    ignore(c_PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(c_StringMaker__new_0(), c_CurrentDisplayableFactory__uget_RUNNABLE(this.contents)), jm_toString_1__hO(c_CurrentDisplayableFactory__uget_stringUtil(this.contents), c_CurrentDisplayableFactory__uget_runnable(this.contents))), jgetf_COLON_SEP(c_CommonSeps__s_getInstance_0())), jm_toString_1__hO__xGameRunnable(c_CurrentDisplayableFactory__uget_stringUtil(this.contents), l_usedRunnable.contents))), this.contents, c_CurrentDisplayableFactory__uget_SET_USED_RUNNABLE(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

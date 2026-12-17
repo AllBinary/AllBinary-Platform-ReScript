@@ -138,7 +138,7 @@ and c_EmailInfo__new_3 = (jp_p_basicEmailInfo, jp_p_htmlAttachment, jp_p_content
   | JReturn(jrv) => jrv
   }
 }
-and c_EmailInfo__m_init_3__pOSS = (jp_this, jp_p_basicEmailInfo, jp_p_htmlAttachment, jp_p_contentBase) => {
+and c_EmailInfo__m_init_3__pOSS__xBasicEmailInfo_String_String = (jp_this, jp_p_basicEmailInfo, jp_p_htmlAttachment, jp_p_contentBase) => {
   let this = ref(jp_this)
   let p_basicEmailInfo = ref(jp_p_basicEmailInfo)
   let p_htmlAttachment = ref(jp_p_htmlAttachment)

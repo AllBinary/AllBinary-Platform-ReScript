@@ -84,7 +84,7 @@ and c_EndLevelNoBuildingSelectedTouchButtonsBuilder__m_getList_0 = (jp_this) => 
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_addList_1__hO(this.contents, l_list.contents))
+          ignore(jm_addList_1__hO__xBasicArrayList(this.contents, l_list.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

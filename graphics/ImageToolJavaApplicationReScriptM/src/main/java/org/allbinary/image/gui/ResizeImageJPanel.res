@@ -93,7 +93,7 @@ and c_ResizeImageJPanel__init_1 = (jp_this, jp_p_imageProcessorInput) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setModel_1__hO(c_ResizeImageJPanel__uget_jComboBox1(this.contents), c_DefaultComboBoxModel__new_1(l_numberStringArray.contents)))
+    ignore(jm_setModel_1__hO__xDefaultComboBoxModel(c_ResizeImageJPanel__uget_jComboBox1(this.contents), c_DefaultComboBoxModel__new_1(l_numberStringArray.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -184,7 +184,7 @@ and c_ResizeImageJPanel__m_getImageProcessorInput_0 = (jp_this) => {
   let this = ref(jp_this)
     c_ResizeImageJPanel__uget_imageProcessorInput(this.contents)
 }
-and c_ResizeImageJPanel__m_setImageProcessorInput_1__pO = (jp_this, jp_p_imageProcessorInput) => {
+and c_ResizeImageJPanel__m_setImageProcessorInput_1__pO__xImageProcessorInput = (jp_this, jp_p_imageProcessorInput) => {
   let this = ref(jp_this)
   let p_imageProcessorInput = ref(jp_p_imageProcessorInput)
   let l_imageProcessorInput = ref(0.0)
@@ -244,7 +244,7 @@ and c_ResizeImageJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setModel_1__hO(c_ResizeImageJPanel__uget_jComboBox1(this.contents), c_DefaultComboBoxModel__new_1(jr_arrayOfL([jr_str(jr_lit("jls_fbd538429d17b082")), jr_str(jr_lit("jls_e6bef603c90655f6")), jr_str(jr_lit("jls_6adf74834431084d")), jr_str(jr_lit("jls_ce109074177af84d"))]))))
+    ignore(jm_setModel_1__hO__xDefaultComboBoxModel(c_ResizeImageJPanel__uget_jComboBox1(this.contents), c_DefaultComboBoxModel__new_1(jr_arrayOfL([jr_str(jr_lit("jls_fbd538429d17b082")), jr_str(jr_lit("jls_e6bef603c90655f6")), jr_str(jr_lit("jls_6adf74834431084d")), jr_str(jr_lit("jls_ce109074177af84d"))]))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -252,7 +252,7 @@ and c_ResizeImageJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addActionListener_1__hO(c_ResizeImageJPanel__uget_aboveJButton(this.contents), c_ResizeImageJPanel_5__new_1(this.contents)))
+    ignore(jm_addActionListener_1__hO__xActionListener(c_ResizeImageJPanel__uget_aboveJButton(this.contents), c_ResizeImageJPanel_5__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -268,7 +268,7 @@ and c_ResizeImageJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addActionListener_1__hO(c_ResizeImageJPanel__uget_updateJButton(this.contents), c_ResizeImageJPanel_6__new_1(this.contents)))
+    ignore(jm_addActionListener_1__hO__xActionListener(c_ResizeImageJPanel__uget_updateJButton(this.contents), c_ResizeImageJPanel_6__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -276,7 +276,7 @@ and c_ResizeImageJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setMinimumSize_1__hO(c_ResizeImageJPanel__uget_floatPercentJTextField(this.contents), c_Dimension__new_2(120.0, 22.0)))
+    ignore(jm_setMinimumSize_1__hO__xDimension(c_ResizeImageJPanel__uget_floatPercentJTextField(this.contents), c_Dimension__new_2(120.0, 22.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -284,7 +284,7 @@ and c_ResizeImageJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addActionListener_1__hO(c_ResizeImageJPanel__uget_adjustFor16AboveJButton(this.contents), c_ResizeImageJPanel_7__new_1(this.contents)))
+    ignore(jm_addActionListener_1__hO__xActionListener(c_ResizeImageJPanel__uget_adjustFor16AboveJButton(this.contents), c_ResizeImageJPanel_7__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -292,7 +292,7 @@ and c_ResizeImageJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addActionListener_1__hO(c_ResizeImageJPanel__uget_adjustFor16BelowJButton(this.contents), c_ResizeImageJPanel_8__new_1(this.contents)))
+    ignore(jm_addActionListener_1__hO__xActionListener(c_ResizeImageJPanel__uget_adjustFor16BelowJButton(this.contents), c_ResizeImageJPanel_8__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -300,15 +300,15 @@ and c_ResizeImageJPanel__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setLayout_1__hO(this.contents, l_layout.contents))
+    ignore(jm_setLayout_1__hO__xGroupLayout(this.contents, l_layout.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setHorizontalGroup_1__hU(l_layout.contents, jm_addGroup_1__hU(jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), jm_addContainerGap_2__hUI(jm_addGroup_1__hU(jm_addPreferredGap_1__hU(jm_addGroup_1__hU(jm_addPreferredGap_1__hU(jm_addGroup_1__hU(jm_addContainerGap_0(jm_createSequentialGroup_0(l_layout.contents)), jm_addComponent_1__hO(jm_addComponent_1__hO(jm_addComponent_1__hO(jm_createParallelGroup_1__hU(l_layout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), c_ResizeImageJPanel__uget_jLabel1(this.contents)), c_ResizeImageJPanel__uget_jLabel2(this.contents)), c_ResizeImageJPanel__uget_jLabel3(this.contents))), jgetf_RELATED(c_LayoutStyle__sget_ComponentPlacement())), jm_addComponent_1__hO(jm_addComponent_1__hO(jm_addComponent_4__hOIUI(jm_createParallelGroup_2__hUZ(l_layout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment()), 0.0), c_ResizeImageJPanel__uget_jComboBox1(this.contents), 0.0, c_GroupLayout__sget_DEFAULT_SIZE(), c_Short__sget_MAX_VALUE()), c_ResizeImageJPanel__uget_jTextField1(this.contents)), c_ResizeImageJPanel__uget_jTextField2(this.contents))), jgetf_UNRELATED(c_LayoutStyle__sget_ComponentPlacement())), jm_addComponent_1__hO(jm_addComponent_1__hO(jm_addComponent_4__hOUUU(jm_createParallelGroup_1__hU(l_layout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), c_ResizeImageJPanel__uget_floatPercentJTextField(this.contents), c_GroupLayout__sget_PREFERRED_SIZE(), c_GroupLayout__sget_DEFAULT_SIZE(), c_GroupLayout__sget_PREFERRED_SIZE()), c_ResizeImageJPanel__uget_adjustFor16AboveJButton(this.contents)), c_ResizeImageJPanel__uget_adjustFor16BelowJButton(this.contents))), c_GroupLayout__sget_DEFAULT_SIZE(), c_Short__sget_MAX_VALUE())), jm_addGap_3__hIII(jm_addComponent_1__hO(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_createSequentialGroup_0(l_layout.contents), c_ResizeImageJPanel__uget_updateJButton(this.contents)), jgetf_RELATED(c_LayoutStyle__sget_ComponentPlacement())), c_ResizeImageJPanel__uget_aboveJButton(this.contents)), 0.0, 250.0, c_Short__sget_MAX_VALUE()))))
+    ignore(jm_setHorizontalGroup_1__hU(l_layout.contents, jm_addGroup_1__hU(jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), jm_addContainerGap_2__hUI(jm_addGroup_1__hU(jm_addPreferredGap_1__hU(jm_addGroup_1__hU(jm_addPreferredGap_1__hU(jm_addGroup_1__hU(jm_addContainerGap_0(jm_createSequentialGroup_0(l_layout.contents)), jm_addComponent_1__hO__xJLabel(jm_addComponent_1__hO__xJLabel(jm_addComponent_1__hO__xJLabel(jm_createParallelGroup_1__hU(l_layout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), c_ResizeImageJPanel__uget_jLabel1(this.contents)), c_ResizeImageJPanel__uget_jLabel2(this.contents)), c_ResizeImageJPanel__uget_jLabel3(this.contents))), jgetf_RELATED(c_LayoutStyle__sget_ComponentPlacement())), jm_addComponent_1__hO__xJTextField(jm_addComponent_1__hO__xJTextField(jm_addComponent_4__hOIUI(jm_createParallelGroup_2__hUZ(l_layout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment()), 0.0), c_ResizeImageJPanel__uget_jComboBox1(this.contents), 0.0, c_GroupLayout__sget_DEFAULT_SIZE(), c_Short__sget_MAX_VALUE()), c_ResizeImageJPanel__uget_jTextField1(this.contents)), c_ResizeImageJPanel__uget_jTextField2(this.contents))), jgetf_UNRELATED(c_LayoutStyle__sget_ComponentPlacement())), jm_addComponent_1__hO__xJButton(jm_addComponent_1__hO__xJButton(jm_addComponent_4__hOUUU(jm_createParallelGroup_1__hU(l_layout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), c_ResizeImageJPanel__uget_floatPercentJTextField(this.contents), c_GroupLayout__sget_PREFERRED_SIZE(), c_GroupLayout__sget_DEFAULT_SIZE(), c_GroupLayout__sget_PREFERRED_SIZE()), c_ResizeImageJPanel__uget_adjustFor16AboveJButton(this.contents)), c_ResizeImageJPanel__uget_adjustFor16BelowJButton(this.contents))), c_GroupLayout__sget_DEFAULT_SIZE(), c_Short__sget_MAX_VALUE())), jm_addGap_3__hIII(jm_addComponent_1__hO__xJButton(jm_addPreferredGap_1__hU(jm_addComponent_1__hO__xJButton(jm_createSequentialGroup_0(l_layout.contents), c_ResizeImageJPanel__uget_updateJButton(this.contents)), jgetf_RELATED(c_LayoutStyle__sget_ComponentPlacement())), c_ResizeImageJPanel__uget_aboveJButton(this.contents)), 0.0, 250.0, c_Short__sget_MAX_VALUE()))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setVerticalGroup_1__hU(l_layout.contents, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), jm_addContainerGap_2__hII(jm_addGroup_1__hU(jm_addGap_3__hIII(jm_addGroup_1__hU(jm_addPreferredGap_1__hU(jm_addGroup_1__hU(jm_addPreferredGap_1__hU(jm_addGroup_1__hU(jm_addContainerGap_0(jm_createSequentialGroup_0(l_layout.contents)), jm_addComponent_4__hOUUU(jm_addComponent_4__hOUUU(jm_addComponent_1__hO(jm_createParallelGroup_1__hU(l_layout.contents, jgetf_BASELINE(c_GroupLayout__sget_Alignment())), c_ResizeImageJPanel__uget_jLabel1(this.contents)), c_ResizeImageJPanel__uget_jComboBox1(this.contents), c_GroupLayout__sget_PREFERRED_SIZE(), c_GroupLayout__sget_DEFAULT_SIZE(), c_GroupLayout__sget_PREFERRED_SIZE()), c_ResizeImageJPanel__uget_floatPercentJTextField(this.contents), c_GroupLayout__sget_PREFERRED_SIZE(), c_GroupLayout__sget_DEFAULT_SIZE(), c_GroupLayout__sget_PREFERRED_SIZE())), jgetf_RELATED(c_LayoutStyle__sget_ComponentPlacement())), jm_addComponent_1__hO(jm_addComponent_1__hO(jm_addComponent_4__hOUUU(jm_createParallelGroup_1__hU(l_layout.contents, jgetf_BASELINE(c_GroupLayout__sget_Alignment())), c_ResizeImageJPanel__uget_jTextField1(this.contents), c_GroupLayout__sget_PREFERRED_SIZE(), c_GroupLayout__sget_DEFAULT_SIZE(), c_GroupLayout__sget_PREFERRED_SIZE()), c_ResizeImageJPanel__uget_jLabel2(this.contents)), c_ResizeImageJPanel__uget_adjustFor16AboveJButton(this.contents))), jgetf_RELATED(c_LayoutStyle__sget_ComponentPlacement())), jm_addComponent_1__hO(jm_addComponent_4__hOUUU(jm_addComponent_1__hO(jm_createParallelGroup_1__hU(l_layout.contents, jgetf_BASELINE(c_GroupLayout__sget_Alignment())), c_ResizeImageJPanel__uget_jLabel3(this.contents)), c_ResizeImageJPanel__uget_jTextField2(this.contents), c_GroupLayout__sget_PREFERRED_SIZE(), c_GroupLayout__sget_DEFAULT_SIZE(), c_GroupLayout__sget_PREFERRED_SIZE()), c_ResizeImageJPanel__uget_adjustFor16BelowJButton(this.contents))), 18.0, 18.0, 18.0), jm_addComponent_1__hO(jm_addComponent_1__hO(jm_createParallelGroup_1__hU(l_layout.contents, jgetf_BASELINE(c_GroupLayout__sget_Alignment())), c_ResizeImageJPanel__uget_aboveJButton(this.contents)), c_ResizeImageJPanel__uget_updateJButton(this.contents))), 175.0, c_Short__sget_MAX_VALUE()))))
+    ignore(jm_setVerticalGroup_1__hU(l_layout.contents, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout.contents, jgetf_LEADING(c_GroupLayout__sget_Alignment())), jm_addContainerGap_2__hII(jm_addGroup_1__hU(jm_addGap_3__hIII(jm_addGroup_1__hU(jm_addPreferredGap_1__hU(jm_addGroup_1__hU(jm_addPreferredGap_1__hU(jm_addGroup_1__hU(jm_addContainerGap_0(jm_createSequentialGroup_0(l_layout.contents)), jm_addComponent_4__hOUUU(jm_addComponent_4__hOUUU(jm_addComponent_1__hO__xJLabel(jm_createParallelGroup_1__hU(l_layout.contents, jgetf_BASELINE(c_GroupLayout__sget_Alignment())), c_ResizeImageJPanel__uget_jLabel1(this.contents)), c_ResizeImageJPanel__uget_jComboBox1(this.contents), c_GroupLayout__sget_PREFERRED_SIZE(), c_GroupLayout__sget_DEFAULT_SIZE(), c_GroupLayout__sget_PREFERRED_SIZE()), c_ResizeImageJPanel__uget_floatPercentJTextField(this.contents), c_GroupLayout__sget_PREFERRED_SIZE(), c_GroupLayout__sget_DEFAULT_SIZE(), c_GroupLayout__sget_PREFERRED_SIZE())), jgetf_RELATED(c_LayoutStyle__sget_ComponentPlacement())), jm_addComponent_1__hO__xJButton(jm_addComponent_1__hO__xJLabel(jm_addComponent_4__hOUUU(jm_createParallelGroup_1__hU(l_layout.contents, jgetf_BASELINE(c_GroupLayout__sget_Alignment())), c_ResizeImageJPanel__uget_jTextField1(this.contents), c_GroupLayout__sget_PREFERRED_SIZE(), c_GroupLayout__sget_DEFAULT_SIZE(), c_GroupLayout__sget_PREFERRED_SIZE()), c_ResizeImageJPanel__uget_jLabel2(this.contents)), c_ResizeImageJPanel__uget_adjustFor16AboveJButton(this.contents))), jgetf_RELATED(c_LayoutStyle__sget_ComponentPlacement())), jm_addComponent_1__hO__xJButton(jm_addComponent_4__hOUUU(jm_addComponent_1__hO__xJLabel(jm_createParallelGroup_1__hU(l_layout.contents, jgetf_BASELINE(c_GroupLayout__sget_Alignment())), c_ResizeImageJPanel__uget_jLabel3(this.contents)), c_ResizeImageJPanel__uget_jTextField2(this.contents), c_GroupLayout__sget_PREFERRED_SIZE(), c_GroupLayout__sget_DEFAULT_SIZE(), c_GroupLayout__sget_PREFERRED_SIZE()), c_ResizeImageJPanel__uget_adjustFor16BelowJButton(this.contents))), 18.0, 18.0, 18.0), jm_addComponent_1__hO__xJButton(jm_addComponent_1__hO__xJButton(jm_createParallelGroup_1__hU(l_layout.contents, jgetf_BASELINE(c_GroupLayout__sget_Alignment())), c_ResizeImageJPanel__uget_aboveJButton(this.contents)), c_ResizeImageJPanel__uget_updateJButton(this.contents))), 175.0, c_Short__sget_MAX_VALUE()))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -317,7 +317,7 @@ and c_ResizeImageJPanel__m_initComponents_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ResizeImageJPanel__m_aboveJButtonActionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_ResizeImageJPanel__m_aboveJButtonActionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -332,7 +332,7 @@ and c_ResizeImageJPanel__m_aboveJButtonActionPerformed_1__pO = (jp_this, jp_p_ev
   | JReturn(jrv) => jrv
   }
 }
-and c_ResizeImageJPanel__m_updateJButtonActionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_ResizeImageJPanel__m_updateJButtonActionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -347,7 +347,7 @@ and c_ResizeImageJPanel__m_updateJButtonActionPerformed_1__pO = (jp_this, jp_p_e
   | JReturn(jrv) => jrv
   }
 }
-and c_ResizeImageJPanel__m_adjustFor16AboveJButtonActionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_ResizeImageJPanel__m_adjustFor16AboveJButtonActionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -362,7 +362,7 @@ and c_ResizeImageJPanel__m_adjustFor16AboveJButtonActionPerformed_1__pO = (jp_th
   | JReturn(jrv) => jrv
   }
 }
-and c_ResizeImageJPanel__m_adjustFor16BelowJButtonActionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_ResizeImageJPanel__m_adjustFor16BelowJButtonActionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -430,7 +430,7 @@ and c_ResizeImageJPanel_1__m_run_0 = (jp_this) => {
     l_imageUtil := c_ImageUtil__s_getInstance_0()
     try {
       while !((jexc.contents != 0.0)) {
-          l_percent := c_Integer__s_valueOf_1__hO(jm_getSelectedItem_0(c_ResizeImageJPanel_1__uget_jComboBox1(this.contents)))
+          l_percent := c_Integer__s_valueOf_1__hO__xString(jm_getSelectedItem_0(c_ResizeImageJPanel_1__uget_jComboBox1(this.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -458,11 +458,11 @@ and c_ResizeImageJPanel_1__m_run_0 = (jp_this) => {
               throw(JBreak)
             }
           } else {
-            l_width := c_Integer__s_valueOf_1__hO(jm_getText_0(c_ResizeImageJPanel_1__uget_jTextField1(this.contents)))
+            l_width := c_Integer__s_valueOf_1__hO__xString(jm_getText_0(c_ResizeImageJPanel_1__uget_jTextField1(this.contents)))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            l_height := c_Integer__s_valueOf_1__hO(jm_getText_0(c_ResizeImageJPanel_1__uget_jTextField2(this.contents)))
+            l_height := c_Integer__s_valueOf_1__hO__xString(jm_getText_0(c_ResizeImageJPanel_1__uget_jTextField2(this.contents)))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -907,13 +907,13 @@ and c_ResizeImageJPanel_5__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ResizeImageJPanel_5__m_actionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_ResizeImageJPanel_5__m_actionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_ResizeImageJPanel_5__u_aboveJButtonActionPerformed_1__hU(this.contents, l_evt.contents))
+    ignore(c_ResizeImageJPanel_5__u_aboveJButtonActionPerformed_1__hU__xActionEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -951,13 +951,13 @@ and c_ResizeImageJPanel_6__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ResizeImageJPanel_6__m_actionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_ResizeImageJPanel_6__m_actionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_ResizeImageJPanel_6__u_updateJButtonActionPerformed_1__hU(this.contents, l_evt.contents))
+    ignore(c_ResizeImageJPanel_6__u_updateJButtonActionPerformed_1__hU__xActionEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -995,13 +995,13 @@ and c_ResizeImageJPanel_7__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ResizeImageJPanel_7__m_actionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_ResizeImageJPanel_7__m_actionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_ResizeImageJPanel_7__u_adjustFor16AboveJButtonActionPerformed_1__hU(this.contents, l_evt.contents))
+    ignore(c_ResizeImageJPanel_7__u_adjustFor16AboveJButtonActionPerformed_1__hU__xActionEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -1039,13 +1039,13 @@ and c_ResizeImageJPanel_8__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ResizeImageJPanel_8__m_actionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_ResizeImageJPanel_8__m_actionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_ResizeImageJPanel_8__u_adjustFor16BelowJButtonActionPerformed_1__hU(this.contents, l_evt.contents))
+    ignore(c_ResizeImageJPanel_8__u_adjustFor16BelowJButtonActionPerformed_1__hU__xActionEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

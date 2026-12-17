@@ -81,14 +81,14 @@ and c_GeographicMapCellPositionEventHandler__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GeographicMapCellPositionEventHandler__m_addListener_1__pO = (jp_this, jp_p_miniMapLayer) => {
+and c_GeographicMapCellPositionEventHandler__m_addListener_1__pO__xMiniMapLayer = (jp_this, jp_p_miniMapLayer) => {
   let this = ref(jp_this)
   let p_miniMapLayer = ref(jp_p_miniMapLayer)
   let l_miniMapLayer = ref(0.0)
   try {
     l_miniMapLayer := p_miniMapLayer.contents
-    if (jnot(jm_contains_1__hO(c_GeographicMapCellPositionEventHandler__uget_list(this.contents), l_miniMapLayer.contents)) != 0.0) {
-      ignore(jm_add_1__hO(c_GeographicMapCellPositionEventHandler__uget_list(this.contents), l_miniMapLayer.contents))
+    if (jnot(jm_contains_1__hO__xMiniMapLayer(c_GeographicMapCellPositionEventHandler__uget_list(this.contents), l_miniMapLayer.contents)) != 0.0) {
+      ignore(jm_add_1__hO__xMiniMapLayer(c_GeographicMapCellPositionEventHandler__uget_list(this.contents), l_miniMapLayer.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -114,17 +114,17 @@ and c_GeographicMapCellPositionEventHandler__m_removeAllListeners_0 = (jp_this) 
   | JReturn(jrv) => jrv
   }
 }
-and c_GeographicMapCellPositionEventHandler__m_removeListener_1__pO = (jp_this, jp_p_eventListenerInterface) => {
+and c_GeographicMapCellPositionEventHandler__m_removeListener_1__pO__xEventListenerInterface = (jp_this, jp_p_eventListenerInterface) => {
   let this = ref(jp_this)
   let p_eventListenerInterface = ref(jp_p_eventListenerInterface)
   let l_eventListenerInterface = ref(0.0)
   try {
     l_eventListenerInterface := p_eventListenerInterface.contents
-    ignore(jm_remove_1__hO(c_GeographicMapCellPositionEventHandler__uget_list(this.contents), l_eventListenerInterface.contents))
+    ignore(jm_remove_1__hO__xEventListenerInterface(c_GeographicMapCellPositionEventHandler__uget_list(this.contents), l_eventListenerInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_BasicEventHandler__m_removeListener_1__hO(this.contents, l_eventListenerInterface.contents))
+    ignore(c_BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this.contents, l_eventListenerInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -133,25 +133,25 @@ and c_GeographicMapCellPositionEventHandler__m_removeListener_1__pO = (jp_this, 
   | JReturn(jrv) => jrv
   }
 }
-and c_GeographicMapCellPositionEventHandler__m_fireEvent_1__pO = (jp_this, jp_p_eventObject) => {
+and c_GeographicMapCellPositionEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject = (jp_this, jp_p_eventObject) => {
   let this = ref(jp_this)
   let p_eventObject = ref(jp_p_eventObject)
   let l_eventObject = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N70512 = ref(0.0)
+  let jfirst_N70527 = ref(0.0)
   let l_miniMapLayer = ref(0.0)
   let l_e = ref(0.0)
   try {
     l_eventObject := p_eventObject.contents
     l_index := jm_size_0(c_GeographicMapCellPositionEventHandler__uget_list(this.contents))
-    jfirst_N70512 := 1.0
-    jfirst_N70512 := 0.0
+    jfirst_N70527 := 1.0
+    jfirst_N70527 := 0.0
     try {
       while !(!((jr_predec(l_index) >= 0.0))) {
           l_miniMapLayer := jm_get_1__hI(c_GeographicMapCellPositionEventHandler__uget_list(this.contents), l_index.contents)
           try {
             while !((jexc.contents != 0.0)) {
-                ignore(jm_onGeographicMapCellPositionEvent_1__hO(l_miniMapLayer.contents, l_eventObject.contents))
+                ignore(jm_onGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent(l_miniMapLayer.contents, l_eventObject.contents))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
@@ -172,7 +172,7 @@ and c_GeographicMapCellPositionEventHandler__m_fireEvent_1__pO = (jp_this, jp_p_
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        jfirst_N70512 := 0.0
+        jfirst_N70527 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -180,7 +180,7 @@ and c_GeographicMapCellPositionEventHandler__m_fireEvent_1__pO = (jp_this, jp_p_
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_BasicEventHandler__m_fireEvent_1__hO(this.contents, l_eventObject.contents))
+    ignore(c_BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this.contents, l_eventObject.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -189,31 +189,31 @@ and c_GeographicMapCellPositionEventHandler__m_fireEvent_1__pO = (jp_this, jp_p_
   | JReturn(jrv) => jrv
   }
 }
-and c_GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO = (jp_this, jp_p_eventObject) => {
+and c_GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO__xAllBinaryEventObject = (jp_this, jp_p_eventObject) => {
   let this = ref(jp_this)
   let p_eventObject = ref(jp_p_eventObject)
   let l_eventObject = ref(0.0)
   let l_list = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N70951 = ref(0.0)
+  let jfirst_N70966 = ref(0.0)
   let l_miniMapLayer = ref(0.0)
   let l_e = ref(0.0)
   let l_eventListenerInterface = ref(0.0)
   let l_geographicMapCellPositionEventListenerInterface = ref(0.0)
   let l_size = ref(0.0)
-  let jfirst_N71359 = ref(0.0)
+  let jfirst_N71374 = ref(0.0)
   try {
     l_eventObject := p_eventObject.contents
     l_list := c_GeographicMapCellPositionEventHandler__uget_eventListenerInterfaceList(this.contents)
     l_index := jm_size_0(c_GeographicMapCellPositionEventHandler__uget_list(this.contents))
-    jfirst_N70951 := 1.0
-    jfirst_N70951 := 0.0
+    jfirst_N70966 := 1.0
+    jfirst_N70966 := 0.0
     try {
       while !(!((jr_predec(l_index) >= 0.0))) {
           l_miniMapLayer := jm_get_1__hI(c_GeographicMapCellPositionEventHandler__uget_list(this.contents), l_index.contents)
           try {
             while !((jexc.contents != 0.0)) {
-                ignore(jm_onRemoveGeographicMapCellPositionEvent_1__hO(l_miniMapLayer.contents, l_eventObject.contents))
+                ignore(jm_onRemoveGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent(l_miniMapLayer.contents, l_eventObject.contents))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
@@ -234,7 +234,7 @@ and c_GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO = (jp_this,
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        jfirst_N70951 := 0.0
+        jfirst_N70966 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -249,18 +249,18 @@ and c_GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO = (jp_this,
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N71359 := 1.0
-    if !((jfirst_N71359.contents != 0.0)) {
+    jfirst_N71374 := 1.0
+    if !((jfirst_N71374.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N71359 := 0.0
+    jfirst_N71374 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_eventListenerInterface := jm_get_1__hI(l_list.contents, l_index.contents)
           try {
             while !((jexc.contents != 0.0)) {
                 l_geographicMapCellPositionEventListenerInterface := (l_eventListenerInterface.contents)
-                ignore(jm_onRemoveGeographicMapCellPositionEvent_1__hO(l_geographicMapCellPositionEventListenerInterface.contents, l_eventObject.contents))
+                ignore(jm_onRemoveGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent(l_geographicMapCellPositionEventListenerInterface.contents, l_eventObject.contents))
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
@@ -281,10 +281,10 @@ and c_GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO = (jp_this,
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N71359.contents != 0.0)) {
+        if !((jfirst_N71374.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N71359 := 0.0
+        jfirst_N71374 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -297,7 +297,7 @@ and c_GeographicMapCellPositionEventHandler__m_fireRemoveEvent_1__pO = (jp_this,
   | JReturn(jrv) => jrv
   }
 }
-and c_GeographicMapCellPositionEventHandler__m_process_2__pOO = (jp_this, jp_p_eventObject, jp_p_eventListenerInterface) => {
+and c_GeographicMapCellPositionEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface = (jp_this, jp_p_eventObject, jp_p_eventListenerInterface) => {
   let this = ref(jp_this)
   let p_eventObject = ref(jp_p_eventObject)
   let p_eventListenerInterface = ref(jp_p_eventListenerInterface)
@@ -308,7 +308,7 @@ and c_GeographicMapCellPositionEventHandler__m_process_2__pOO = (jp_this, jp_p_e
     l_eventObject := p_eventObject.contents
     l_eventListenerInterface := p_eventListenerInterface.contents
     l_geographicMapCellPositionEventListenerInterface := (l_eventListenerInterface.contents)
-    ignore(jm_onGeographicMapCellPositionEvent_1__hO(l_geographicMapCellPositionEventListenerInterface.contents, l_eventObject.contents))
+    ignore(jm_onGeographicMapCellPositionEvent_1__hO__xGeographicMapCellPositionEvent(l_geographicMapCellPositionEventListenerInterface.contents, l_eventObject.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

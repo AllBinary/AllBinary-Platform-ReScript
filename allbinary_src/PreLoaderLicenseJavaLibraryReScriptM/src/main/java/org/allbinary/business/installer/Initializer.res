@@ -139,7 +139,7 @@ and c_Initializer__init_1 = (jp_this, jp_p_map) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_put_2__hOO(l_hashMap.contents, jr_newString1(l_key.contents), jr_newString1(jr_aget(l_values.contents, 0.0))))
+          ignore(jm_put_2__hOO__xString_String(l_hashMap.contents, jr_newString1(l_key.contents), jr_newString1(jr_aget(l_values.contents, 0.0))))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -178,7 +178,7 @@ and c_Initializer__init_1 = (jp_this, jp_p_map) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_getFormData_1__hO(this.contents, l_hashMap.contents))
+    ignore(jm_getFormData_1__hO__xHashMap(this.contents, l_hashMap.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -213,7 +213,7 @@ and c_Initializer__init_b_1 = (jp_this, jp_p_initHashMap) => {
       throw(JReturn(0.0))
     }
     ignore(c_Initializer__initFields(this.contents))
-    ignore(jm_getFormData_1__hO(this.contents, l_initHashMap.contents))
+    ignore(jm_getFormData_1__hO__xHashMap(this.contents, l_initHashMap.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -237,7 +237,7 @@ and c_Initializer__new_b_1 = (jp_p_initHashMap) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_Initializer__m_getFormData_1__pO = (jp_this, jp_p_hashMap) => {
+and c_Initializer__m_getFormData_1__pO__xHashMap = (jp_this, jp_p_hashMap) => {
   let this = ref(jp_this)
   let p_hashMap = ref(jp_p_hashMap)
   let l_hashMap = ref(0.0)

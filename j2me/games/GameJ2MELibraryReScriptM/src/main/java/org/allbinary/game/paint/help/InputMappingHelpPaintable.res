@@ -163,7 +163,7 @@ and c_InputMappingHelpPaintable__new_3 = (jp_p_gameInputMappingArray, jp_p_backg
   | JReturn(jrv) => jrv
   }
 }
-and c_InputMappingHelpPaintable__m_updateMeasurement_1__pO = (jp_this, jp_p_graphics) => {
+and c_InputMappingHelpPaintable__m_updateMeasurement_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -242,7 +242,7 @@ and c_InputMappingHelpPaintable__m_updateMeasurement_1__pO = (jp_this, jp_p_grap
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_keyMappings := jm_get_1__hO(this.contents, l_list.contents)
+          l_keyMappings := jm_get_1__hO__xBasicArrayList(this.contents, l_list.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -353,7 +353,7 @@ and c_InputMappingHelpPaintable__m_updateMeasurement_1__pO = (jp_this, jp_p_grap
       throw(JReturn(0.0))
     }
     ignore(c_InputMappingHelpPaintable__uset_updateMyFontProperties(this.contents, l_updateMyFontProperties.contents))
-    ignore(c_HelpPaintable__m_updateMeasurement_1__hO(this.contents, l_graphics.contents))
+    ignore(c_HelpPaintable__m_updateMeasurement_1__hO__xGraphics(this.contents, l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -362,7 +362,7 @@ and c_InputMappingHelpPaintable__m_updateMeasurement_1__pO = (jp_this, jp_p_grap
   | JReturn(jrv) => jrv
   }
 }
-and c_InputMappingHelpPaintable__m_update_2__pOO = (jp_this, jp_p_selectedGameKey, jp_p_selectedInput) => {
+and c_InputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input = (jp_this, jp_p_selectedGameKey, jp_p_selectedInput) => {
   let this = ref(jp_this)
   let p_selectedGameKey = ref(jp_p_selectedGameKey)
   let p_selectedInput = ref(jp_p_selectedInput)
@@ -391,7 +391,7 @@ and c_InputMappingHelpPaintable__m_update_2__pOO = (jp_this, jp_p_selectedGameKe
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_putF_3__hSOS(c_InputMappingHelpPaintable__uget_logUtil(this.contents), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker.contents, jgetf_START_LABEL(c_CommonLabels__s_getInstance_0())), jr_str(jr_lit("jls_57a7651715cc2aa9"))), jm_toString_1__hO(c_InputMappingHelpPaintable__uget_stringUtil(this.contents), l_selectedGameKey.contents)), jr_str(jr_lit("jls_585714383829d4ee"))), jm_toString_1__hO(c_InputMappingHelpPaintable__uget_stringUtil(this.contents), l_selectedInput.contents))), this.contents, jgetf_UPDATE(c_InputMappingHelpPaintable__uget_commonStrings(this.contents))))
+    ignore(jm_putF_3__hSOS(c_InputMappingHelpPaintable__uget_logUtil(this.contents), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker.contents, jgetf_START_LABEL(c_CommonLabels__s_getInstance_0())), jr_str(jr_lit("jls_57a7651715cc2aa9"))), jm_toString_1__hO__xGameKey(c_InputMappingHelpPaintable__uget_stringUtil(this.contents), l_selectedGameKey.contents)), jr_str(jr_lit("jls_585714383829d4ee"))), jm_toString_1__hO__xInput(c_InputMappingHelpPaintable__uget_stringUtil(this.contents), l_selectedInput.contents))), this.contents, jgetf_UPDATE(c_InputMappingHelpPaintable__uget_commonStrings(this.contents))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -435,7 +435,7 @@ and c_InputMappingHelpPaintable__m_update_2__pOO = (jp_this, jp_p_selectedGameKe
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_list := jm_getMappedInput_1__hO(jm_getInputMapping_0(l_gameKeyMapping.contents), l_gameKey.contents)
+          l_list := jm_getMappedInput_1__hO__xGameKey(jm_getInputMapping_0(l_gameKeyMapping.contents), l_gameKey.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -475,7 +475,7 @@ and c_InputMappingHelpPaintable__m_update_2__pOO = (jp_this, jp_p_selectedGameKe
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            ignore(jm_putF_3__hSOS(c_InputMappingHelpPaintable__uget_logUtil(this.contents), jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker.contents, jr_str(jr_lit("jls_d6ed514c794b536e"))), jm_toString_1__hO(c_InputMappingHelpPaintable__uget_stringUtil(this.contents), l_selectedGameKey.contents))), this.contents, jgetf_UPDATE(c_InputMappingHelpPaintable__uget_commonStrings(this.contents))))
+            ignore(jm_putF_3__hSOS(c_InputMappingHelpPaintable__uget_logUtil(this.contents), jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker.contents, jr_str(jr_lit("jls_d6ed514c794b536e"))), jm_toString_1__hO__xGameKey(c_InputMappingHelpPaintable__uget_stringUtil(this.contents), l_selectedGameKey.contents))), this.contents, jgetf_UPDATE(c_InputMappingHelpPaintable__uget_commonStrings(this.contents))))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -483,7 +483,7 @@ and c_InputMappingHelpPaintable__m_update_2__pOO = (jp_this, jp_p_selectedGameKe
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
-            l_indexOfSelectedInput := jm_indexOf_1__hO(l_list.contents, l_selectedInput.contents)
+            l_indexOfSelectedInput := jm_indexOf_1__hO__xInput(l_list.contents, l_selectedInput.contents)
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -492,7 +492,7 @@ and c_InputMappingHelpPaintable__m_update_2__pOO = (jp_this, jp_p_selectedGameKe
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
-              ignore(jm_putF_3__hSOS(c_InputMappingHelpPaintable__uget_logUtil(this.contents), jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker.contents, jr_str(jr_lit("jls_915838030b0ada29"))), jm_toString_1__hO(c_InputMappingHelpPaintable__uget_stringUtil(this.contents), l_selectedInput.contents))), this.contents, jgetf_UPDATE(c_InputMappingHelpPaintable__uget_commonStrings(this.contents))))
+              ignore(jm_putF_3__hSOS(c_InputMappingHelpPaintable__uget_logUtil(this.contents), jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker.contents, jr_str(jr_lit("jls_915838030b0ada29"))), jm_toString_1__hO__xInput(c_InputMappingHelpPaintable__uget_stringUtil(this.contents), l_selectedInput.contents))), this.contents, jgetf_UPDATE(c_InputMappingHelpPaintable__uget_commonStrings(this.contents))))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
@@ -529,7 +529,7 @@ and c_InputMappingHelpPaintable__m_update_2__pOO = (jp_this, jp_p_selectedGameKe
     ignore(c_InputMappingHelpPaintable__uset_keyMappingArray(this.contents, l_keyMappingArray.contents))
     ignore(c_InputMappingHelpPaintable__uset_actionBasicColor(this.contents, l_actionBasicColor.contents))
     ignore(c_InputMappingHelpPaintable__uset_inputBasicColorArray(this.contents, l_inputBasicColorArray.contents))
-    ignore(c_HelpPaintable__m_setInputInfoP_1__hA(this.contents, l_keyInfo.contents))
+    ignore(c_HelpPaintable__m_setInputInfoP_1__hA__xStringA(this.contents, l_keyInfo.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -539,7 +539,7 @@ and c_InputMappingHelpPaintable__m_update_2__pOO = (jp_this, jp_p_selectedGameKe
   | JReturn(jrv) => jrv
   }
 }
-and c_InputMappingHelpPaintable__m_get_1__pO = (jp_this, jp_p_keyList) => {
+and c_InputMappingHelpPaintable__m_get_1__pO__xBasicArrayList = (jp_this, jp_p_keyList) => {
   let this = ref(jp_this)
   let p_keyList = ref(jp_p_keyList)
   let l_keyList = ref(0.0)
@@ -609,7 +609,7 @@ and c_InputMappingHelpPaintable__m_get_1__pO = (jp_this, jp_p_keyList) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_InputMappingHelpPaintable__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_InputMappingHelpPaintable__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -630,7 +630,7 @@ and c_InputMappingHelpPaintable__m_paint_1__pO = (jp_this, jp_p_graphics) => {
   let jfirst_N79208 = ref(0.0)
   try {
     l_graphics := p_graphics.contents
-    ignore(jm_process_1__hO(c_InputMappingHelpPaintable__uget_myFontProcessor(this.contents), l_graphics.contents))
+    ignore(jm_process_1__hO__xGraphics(c_InputMappingHelpPaintable__uget_myFontProcessor(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

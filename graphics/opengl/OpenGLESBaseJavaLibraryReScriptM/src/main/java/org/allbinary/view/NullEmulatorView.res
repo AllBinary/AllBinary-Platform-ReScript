@@ -67,21 +67,21 @@ and c_NullEmulatorView__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_NullEmulatorView__m_setMidlet_1__pO = (jp_this, jp_p_midlet) => {
+and c_NullEmulatorView__m_setMidlet_1__pO__xMIDlet = (jp_this, jp_p_midlet) => {
   let this = ref(jp_this)
   let p_midlet = ref(jp_p_midlet)
   let l_midlet = ref(0.0)
     l_midlet := p_midlet.contents
     0.0
 }
-and c_NullEmulatorView__m_onEmulatorInitComplete_1__pO = (jp_this, jp_p_midletActivity) => {
+and c_NullEmulatorView__m_onEmulatorInitComplete_1__pO__xAny = (jp_this, jp_p_midletActivity) => {
   let this = ref(jp_this)
   let p_midletActivity = ref(jp_p_midletActivity)
   let l_midletActivity = ref(0.0)
     l_midletActivity := p_midletActivity.contents
     0.0
 }
-and c_NullEmulatorView__m_onSetDisplayable_1__pO = (jp_this, jp_p_displayable) => {
+and c_NullEmulatorView__m_onSetDisplayable_1__pO__xDisplayable = (jp_this, jp_p_displayable) => {
   let this = ref(jp_this)
   let p_displayable = ref(jp_p_displayable)
   let l_displayable = ref(0.0)

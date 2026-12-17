@@ -249,7 +249,7 @@ and c_ImageToolJFrame__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setMinimumSize_1__hO(c_ImageToolJFrame__uget_analysisActionJDialog(this.contents), c_Dimension__new_2(350.0, 250.0)))
+    ignore(jm_setMinimumSize_1__hO__xDimension(c_ImageToolJFrame__uget_analysisActionJDialog(this.contents), c_Dimension__new_2(350.0, 250.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -285,7 +285,7 @@ and c_ImageToolJFrame__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addActionListener_1__hO(c_ImageToolJFrame__uget_okJButton(this.contents), c_ImageToolJFrame_1__new_1(this.contents)))
+    ignore(jm_addActionListener_1__hO__xActionListener(c_ImageToolJFrame__uget_okJButton(this.contents), c_ImageToolJFrame_1__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -293,15 +293,15 @@ and c_ImageToolJFrame__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setLayout_1__hO(jm_getContentPane_0(c_ImageToolJFrame__uget_analysisActionJDialog(this.contents)), l_analysisActionJDialogLayout.contents))
+    ignore(jm_setLayout_1__hO__xGroupLayout(jm_getContentPane_0(c_ImageToolJFrame__uget_analysisActionJDialog(this.contents)), l_analysisActionJDialogLayout.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setHorizontalGroup_1__hU(l_analysisActionJDialogLayout.contents, jm_add_1__hU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout.contents, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_add_1__hU(jm_addContainerGap_0(jm_createSequentialGroup_0(l_analysisActionJDialogLayout.contents)), jm_add_2__hUU(jm_add_1__hU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout.contents, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_addContainerGap_0(jm_add_1__hU(jm_addPreferredGap_1__hU(jm_add_1__hU(jm_add_3__hIII(jm_add_1__hU(jm_createSequentialGroup_0(l_analysisActionJDialogLayout.contents), jm_add_1__hO(jm_add_1__hO(jm_add_1__hO(jm_add_1__hO(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout.contents, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), c_ImageToolJFrame__uget_blueJLabel(this.contents)), c_ImageToolJFrame__uget_greenJLabel(this.contents)), c_ImageToolJFrame__uget_redJLabel(this.contents)), c_ImageToolJFrame__uget_colorRangeJLabel(this.contents))), 29.0, 29.0, 29.0), jm_add_1__hU(jm_add_5__hUOUII(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout.contents, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), c_ImageToolJFrame__uget_minJLabel(this.contents), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), 58.0, c_Short__sget_MAX_VALUE()), jm_add_2__hUO(jm_add_5__hUOUII(jm_add_2__hUO(jm_add_2__hUO(jm_createParallelGroup_2__hUZ(l_analysisActionJDialogLayout.contents, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), 0.0), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), c_ImageToolJFrame__uget_minBlueJTextField(this.contents)), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), c_ImageToolJFrame__uget_minGreenJTextField(this.contents)), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), c_ImageToolJFrame__uget_minRedJTextField(this.contents), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), 42.0, c_Short__sget_MAX_VALUE()), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), c_ImageToolJFrame__uget_okJButton(this.contents)))), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), jm_add_5__hUOUII(jm_add_2__hUU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout.contents, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jm_addPreferredGap_3__hUII(jm_add_1__hU(jm_createSequentialGroup_0(l_analysisActionJDialogLayout.contents), jm_add_2__hUU(jm_add_2__hUO(jm_createParallelGroup_2__hUZ(l_analysisActionJDialogLayout.contents, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), 0.0), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), c_ImageToolJFrame__uget_maxRedJTextField(this.contents)), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jm_add_1__hU(jm_add_3__hIII(jm_createSequentialGroup_0(l_analysisActionJDialogLayout.contents), 1.0, 1.0, 1.0), jm_add_4__hOUIU(jm_add_1__hO(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout.contents, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), c_ImageToolJFrame__uget_maxBlueJTextField(this.contents)), c_ImageToolJFrame__uget_maxGreenJTextField(this.contents), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), 43.0, jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))))))), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop()))), 17.0, c_Short__sget_MAX_VALUE())), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), c_ImageToolJFrame__uget_maxJLabel(this.contents), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), 61.0, c_Short__sget_MAX_VALUE())))), jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jm_add_3__hIII(jm_add_1__hO(jm_createSequentialGroup_0(l_analysisActionJDialogLayout.contents), c_ImageToolJFrame__uget_titleJLabel(this.contents)), 25.0, 25.0, 25.0))))))
+    ignore(jm_setHorizontalGroup_1__hU(l_analysisActionJDialogLayout.contents, jm_add_1__hU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout.contents, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_add_1__hU(jm_addContainerGap_0(jm_createSequentialGroup_0(l_analysisActionJDialogLayout.contents)), jm_add_2__hUU(jm_add_1__hU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout.contents, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_addContainerGap_0(jm_add_1__hU(jm_addPreferredGap_1__hU(jm_add_1__hU(jm_add_3__hIII(jm_add_1__hU(jm_createSequentialGroup_0(l_analysisActionJDialogLayout.contents), jm_add_1__hO__xJLabel(jm_add_1__hO__xJLabel(jm_add_1__hO__xJLabel(jm_add_1__hO__xJLabel(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout.contents, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), c_ImageToolJFrame__uget_blueJLabel(this.contents)), c_ImageToolJFrame__uget_greenJLabel(this.contents)), c_ImageToolJFrame__uget_redJLabel(this.contents)), c_ImageToolJFrame__uget_colorRangeJLabel(this.contents))), 29.0, 29.0, 29.0), jm_add_1__hU(jm_add_5__hUOUII(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout.contents, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), c_ImageToolJFrame__uget_minJLabel(this.contents), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), 58.0, c_Short__sget_MAX_VALUE()), jm_add_2__hUO(jm_add_5__hUOUII(jm_add_2__hUO(jm_add_2__hUO(jm_createParallelGroup_2__hUZ(l_analysisActionJDialogLayout.contents, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), 0.0), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), c_ImageToolJFrame__uget_minBlueJTextField(this.contents)), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), c_ImageToolJFrame__uget_minGreenJTextField(this.contents)), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), c_ImageToolJFrame__uget_minRedJTextField(this.contents), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), 42.0, c_Short__sget_MAX_VALUE()), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), c_ImageToolJFrame__uget_okJButton(this.contents)))), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), jm_add_5__hUOUII(jm_add_2__hUU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout.contents, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jm_addPreferredGap_3__hUII(jm_add_1__hU(jm_createSequentialGroup_0(l_analysisActionJDialogLayout.contents), jm_add_2__hUU(jm_add_2__hUO(jm_createParallelGroup_2__hUZ(l_analysisActionJDialogLayout.contents, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), 0.0), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), c_ImageToolJFrame__uget_maxRedJTextField(this.contents)), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jm_add_1__hU(jm_add_3__hIII(jm_createSequentialGroup_0(l_analysisActionJDialogLayout.contents), 1.0, 1.0, 1.0), jm_add_4__hOUIU(jm_add_1__hO__xJTextField(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout.contents, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), c_ImageToolJFrame__uget_maxBlueJTextField(this.contents)), c_ImageToolJFrame__uget_maxGreenJTextField(this.contents), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), 43.0, jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))))))), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop()))), 17.0, c_Short__sget_MAX_VALUE())), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), c_ImageToolJFrame__uget_maxJLabel(this.contents), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), 61.0, c_Short__sget_MAX_VALUE())))), jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jm_add_3__hIII(jm_add_1__hO__xJLabel(jm_createSequentialGroup_0(l_analysisActionJDialogLayout.contents), c_ImageToolJFrame__uget_titleJLabel(this.contents)), 25.0, 25.0, 25.0))))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setVerticalGroup_1__hU(l_analysisActionJDialogLayout.contents, jm_add_1__hU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout.contents, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_addContainerGap_2__hUI(jm_add_1__hO(jm_add_3__hIII(jm_add_1__hU(jm_addPreferredGap_1__hU(jm_add_1__hU(jm_addPreferredGap_1__hU(jm_add_1__hU(jm_addPreferredGap_1__hU(jm_add_1__hU(jm_addPreferredGap_1__hU(jm_add_1__hO(jm_createSequentialGroup_0(l_analysisActionJDialogLayout.contents), c_ImageToolJFrame__uget_titleJLabel(this.contents)), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), jm_add_1__hO(jm_add_1__hO(jm_add_1__hO(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout.contents, jgetf_BASELINE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), c_ImageToolJFrame__uget_minJLabel(this.contents)), c_ImageToolJFrame__uget_colorRangeJLabel(this.contents)), c_ImageToolJFrame__uget_maxJLabel(this.contents))), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), jm_add_1__hU(jm_add_1__hO(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout.contents, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), c_ImageToolJFrame__uget_redJLabel(this.contents)), jm_add_4__hOUUU(jm_add_4__hOUUU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout.contents, jgetf_BASELINE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), c_ImageToolJFrame__uget_minRedJTextField(this.contents), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), c_ImageToolJFrame__uget_maxRedJTextField(this.contents), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))))), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), jm_add_1__hU(jm_add_1__hO(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout.contents, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), c_ImageToolJFrame__uget_greenJLabel(this.contents)), jm_add_4__hOUUU(jm_add_4__hOUUU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout.contents, jgetf_BASELINE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), c_ImageToolJFrame__uget_minGreenJTextField(this.contents), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), c_ImageToolJFrame__uget_maxGreenJTextField(this.contents), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))))), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), jm_add_1__hU(jm_add_1__hO(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout.contents, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), c_ImageToolJFrame__uget_blueJLabel(this.contents)), jm_add_4__hOUUU(jm_add_4__hOUUU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout.contents, jgetf_BASELINE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), c_ImageToolJFrame__uget_minBlueJTextField(this.contents), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), c_ImageToolJFrame__uget_maxBlueJTextField(this.contents), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))))), 16.0, 16.0, 16.0), c_ImageToolJFrame__uget_okJButton(this.contents)), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), c_Short__sget_MAX_VALUE()))))
+    ignore(jm_setVerticalGroup_1__hU(l_analysisActionJDialogLayout.contents, jm_add_1__hU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout.contents, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_addContainerGap_2__hUI(jm_add_1__hO__xJButton(jm_add_3__hIII(jm_add_1__hU(jm_addPreferredGap_1__hU(jm_add_1__hU(jm_addPreferredGap_1__hU(jm_add_1__hU(jm_addPreferredGap_1__hU(jm_add_1__hU(jm_addPreferredGap_1__hU(jm_add_1__hO__xJLabel(jm_createSequentialGroup_0(l_analysisActionJDialogLayout.contents), c_ImageToolJFrame__uget_titleJLabel(this.contents)), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), jm_add_1__hO__xJLabel(jm_add_1__hO__xJLabel(jm_add_1__hO__xJLabel(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout.contents, jgetf_BASELINE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), c_ImageToolJFrame__uget_minJLabel(this.contents)), c_ImageToolJFrame__uget_colorRangeJLabel(this.contents)), c_ImageToolJFrame__uget_maxJLabel(this.contents))), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), jm_add_1__hU(jm_add_1__hO__xJLabel(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout.contents, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), c_ImageToolJFrame__uget_redJLabel(this.contents)), jm_add_4__hOUUU(jm_add_4__hOUUU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout.contents, jgetf_BASELINE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), c_ImageToolJFrame__uget_minRedJTextField(this.contents), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), c_ImageToolJFrame__uget_maxRedJTextField(this.contents), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))))), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), jm_add_1__hU(jm_add_1__hO__xJLabel(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout.contents, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), c_ImageToolJFrame__uget_greenJLabel(this.contents)), jm_add_4__hOUUU(jm_add_4__hOUUU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout.contents, jgetf_BASELINE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), c_ImageToolJFrame__uget_minGreenJTextField(this.contents), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), c_ImageToolJFrame__uget_maxGreenJTextField(this.contents), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))))), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), jm_add_1__hU(jm_add_1__hO__xJLabel(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout.contents, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), c_ImageToolJFrame__uget_blueJLabel(this.contents)), jm_add_4__hOUUU(jm_add_4__hOUUU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout.contents, jgetf_BASELINE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), c_ImageToolJFrame__uget_minBlueJTextField(this.contents), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), c_ImageToolJFrame__uget_maxBlueJTextField(this.contents), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))))), 16.0, 16.0, 16.0), c_ImageToolJFrame__uget_okJButton(this.contents)), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), c_Short__sget_MAX_VALUE()))))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -309,11 +309,11 @@ and c_ImageToolJFrame__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setLayout_1__hO(c_ImageToolJFrame__u_getContentPane_0(this.contents), c_GridLayout__new_2(1.0, 0.0)))
+    ignore(jm_setLayout_1__hO__xGridLayout(c_ImageToolJFrame__u_getContentPane_0(this.contents), c_GridLayout__new_2(1.0, 0.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setLayout_1__hO(c_ImageToolJFrame__uget_jPanel1(this.contents), c_GridLayout__new_2(1.0, 0.0)))
+    ignore(jm_setLayout_1__hO__xGridLayout(c_ImageToolJFrame__uget_jPanel1(this.contents), c_GridLayout__new_2(1.0, 0.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -325,7 +325,7 @@ and c_ImageToolJFrame__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addActionListener_1__hO(c_ImageToolJFrame__uget_fileJMenu(this.contents), c_ImageToolJFrame_2__new_1(this.contents)))
+    ignore(jm_addActionListener_1__hO__xActionListener(c_ImageToolJFrame__uget_fileJMenu(this.contents), c_ImageToolJFrame_2__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -333,7 +333,7 @@ and c_ImageToolJFrame__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addActionListener_1__hO(c_ImageToolJFrame__uget_openImageJMenuItem(this.contents), c_ImageToolJFrame_3__new_1(this.contents)))
+    ignore(jm_addActionListener_1__hO__xActionListener(c_ImageToolJFrame__uget_openImageJMenuItem(this.contents), c_ImageToolJFrame_3__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -349,7 +349,7 @@ and c_ImageToolJFrame__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addActionListener_1__hO(c_ImageToolJFrame__uget_processingJMenu(this.contents), c_ImageToolJFrame_4__new_1(this.contents)))
+    ignore(jm_addActionListener_1__hO__xActionListener(c_ImageToolJFrame__uget_processingJMenu(this.contents), c_ImageToolJFrame_4__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -357,7 +357,7 @@ and c_ImageToolJFrame__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addActionListener_1__hO(c_ImageToolJFrame__uget_analyzeJMenuItem(this.contents), c_ImageToolJFrame_5__new_1(this.contents)))
+    ignore(jm_addActionListener_1__hO__xActionListener(c_ImageToolJFrame__uget_analyzeJMenuItem(this.contents), c_ImageToolJFrame_5__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -369,7 +369,7 @@ and c_ImageToolJFrame__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addActionListener_1__hO(c_ImageToolJFrame__uget_generateMirrorSpriteMenuItem(this.contents), c_ImageToolJFrame_6__new_1(this.contents)))
+    ignore(jm_addActionListener_1__hO__xActionListener(c_ImageToolJFrame__uget_generateMirrorSpriteMenuItem(this.contents), c_ImageToolJFrame_6__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -381,7 +381,7 @@ and c_ImageToolJFrame__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addActionListener_1__hO(c_ImageToolJFrame__uget_generateRotationSpriteJMenuItem(this.contents), c_ImageToolJFrame_7__new_1(this.contents)))
+    ignore(jm_addActionListener_1__hO__xActionListener(c_ImageToolJFrame__uget_generateRotationSpriteJMenuItem(this.contents), c_ImageToolJFrame_7__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -393,7 +393,7 @@ and c_ImageToolJFrame__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addActionListener_1__hO(c_ImageToolJFrame__uget_generateSpriteSplitterMenuItem(this.contents), c_ImageToolJFrame_8__new_1(this.contents)))
+    ignore(jm_addActionListener_1__hO__xActionListener(c_ImageToolJFrame__uget_generateSpriteSplitterMenuItem(this.contents), c_ImageToolJFrame_8__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -405,7 +405,7 @@ and c_ImageToolJFrame__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addActionListener_1__hO(c_ImageToolJFrame__uget_generateRotationMenuItem(this.contents), c_ImageToolJFrame_9__new_1(this.contents)))
+    ignore(jm_addActionListener_1__hO__xActionListener(c_ImageToolJFrame__uget_generateRotationMenuItem(this.contents), c_ImageToolJFrame_9__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -417,7 +417,7 @@ and c_ImageToolJFrame__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addActionListener_1__hO(c_ImageToolJFrame__uget_createStripImageJMenuItem(this.contents), c_ImageToolJFrame_10__new_1(this.contents)))
+    ignore(jm_addActionListener_1__hO__xActionListener(c_ImageToolJFrame__uget_createStripImageJMenuItem(this.contents), c_ImageToolJFrame_10__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -429,7 +429,7 @@ and c_ImageToolJFrame__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addActionListener_1__hO(c_ImageToolJFrame__uget_mirrorJMenuItem(this.contents), c_ImageToolJFrame_11__new_1(this.contents)))
+    ignore(jm_addActionListener_1__hO__xActionListener(c_ImageToolJFrame__uget_mirrorJMenuItem(this.contents), c_ImageToolJFrame_11__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -441,7 +441,7 @@ and c_ImageToolJFrame__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addActionListener_1__hO(c_ImageToolJFrame__uget_scaleImagesJMenuItem(this.contents), c_ImageToolJFrame_12__new_1(this.contents)))
+    ignore(jm_addActionListener_1__hO__xActionListener(c_ImageToolJFrame__uget_scaleImagesJMenuItem(this.contents), c_ImageToolJFrame_12__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -453,7 +453,7 @@ and c_ImageToolJFrame__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addActionListener_1__hO(c_ImageToolJFrame__uget_canvasImagesJMenuItem(this.contents), c_ImageToolJFrame_13__new_1(this.contents)))
+    ignore(jm_addActionListener_1__hO__xActionListener(c_ImageToolJFrame__uget_canvasImagesJMenuItem(this.contents), c_ImageToolJFrame_13__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -465,7 +465,7 @@ and c_ImageToolJFrame__m_initComponents_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_addActionListener_1__hO(c_ImageToolJFrame__uget_createIconImagesJMenuItem(this.contents), c_ImageToolJFrame_14__new_1(this.contents)))
+    ignore(jm_addActionListener_1__hO__xActionListener(c_ImageToolJFrame__uget_createIconImagesJMenuItem(this.contents), c_ImageToolJFrame_14__new_1(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -490,7 +490,7 @@ and c_ImageToolJFrame__m_initComponents_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageToolJFrame__m_createStripImageJMenuItemActionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_ImageToolJFrame__m_createStripImageJMenuItemActionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -505,7 +505,7 @@ and c_ImageToolJFrame__m_createStripImageJMenuItemActionPerformed_1__pO = (jp_th
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_add_1__hO(c_ImageToolJFrame__uget_jPanel1(this.contents), l_imageUnifierJPanel.contents))
+          ignore(jm_add_1__hO__xImageUnifierJPanel(c_ImageToolJFrame__uget_jPanel1(this.contents), l_imageUnifierJPanel.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -536,7 +536,7 @@ and c_ImageToolJFrame__m_createStripImageJMenuItemActionPerformed_1__pO = (jp_th
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageToolJFrame__m_okJButtonActionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_ImageToolJFrame__m_okJButtonActionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -555,7 +555,7 @@ and c_ImageToolJFrame__m_okJButtonActionPerformed_1__pO = (jp_this, jp_p_evt) =>
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_add_1__hO(c_ImageToolJFrame__uget_jPanel1(this.contents), c_ImageAnalysisResultsJPanel__new_1(l_imageAnalysisResultsArray.contents)))
+          ignore(jm_add_1__hO__xImageAnalysisResultsJPanel(c_ImageToolJFrame__uget_jPanel1(this.contents), c_ImageAnalysisResultsJPanel__new_1(l_imageAnalysisResultsArray.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -590,14 +590,14 @@ and c_ImageToolJFrame__m_okJButtonActionPerformed_1__pO = (jp_this, jp_p_evt) =>
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageToolJFrame__m_processingJMenuActionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_ImageToolJFrame__m_processingJMenuActionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
     l_evt := p_evt.contents
     0.0
 }
-and c_ImageToolJFrame__m_openImageJMenuItemActionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_ImageToolJFrame__m_openImageJMenuItemActionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -633,7 +633,7 @@ and c_ImageToolJFrame__m_openImageJMenuItemActionPerformed_1__pO = (jp_this, jp_
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageToolJFrame__m_onFiles_1__pA = (jp_this, jp_p_files) => {
+and c_ImageToolJFrame__m_onFiles_1__pA__xFileA = (jp_this, jp_p_files) => {
   let this = ref(jp_this)
   let p_files = ref(jp_p_files)
   let l_files = ref(0.0)
@@ -646,7 +646,7 @@ and c_ImageToolJFrame__m_onFiles_1__pA = (jp_this, jp_p_files) => {
     ignore(jm_putF_3__hSOS(c_ImageToolJFrame__uget_logUtil(this.contents), jr_concat(jr_concat(jr_str(jr_lit("jls_670eceefeaac07f9")), jr_strOfLong(jr_alen(l_files.contents))), jr_str(jr_lit("jls_141ff13a7e027b3b"))), this.contents, jr_str(jr_lit("jls_ffa9ee3828a1071e"))))
     try {
       while !((jexc.contents != 0.0)) {
-          ignore(c_Arrays__s_sort_2__hAO(l_files.contents, c_ImageToolJFrame_15__new_1(this.contents)))
+          ignore(c_Arrays__s_sort_2__hAO__xFileA_Comparator(l_files.contents, c_ImageToolJFrame_15__new_1(this.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -719,14 +719,14 @@ and c_ImageToolJFrame__m_onFiles_1__pA = (jp_this, jp_p_files) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageToolJFrame__m_fileJMenuActionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_ImageToolJFrame__m_fileJMenuActionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
     l_evt := p_evt.contents
     0.0
 }
-and c_ImageToolJFrame__m_analyzeJMenuItemActionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_ImageToolJFrame__m_analyzeJMenuItemActionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -762,7 +762,7 @@ and c_ImageToolJFrame__m_analyzeJMenuItemActionPerformed_1__pO = (jp_this, jp_p_
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageToolJFrame__m_generateRotationSpriteJMenuItemActionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_ImageToolJFrame__m_generateRotationSpriteJMenuItemActionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -781,7 +781,7 @@ and c_ImageToolJFrame__m_generateRotationSpriteJMenuItemActionPerformed_1__pO = 
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_add_1__hO(c_ImageToolJFrame__uget_jPanel1(this.contents), l_spriteImageJPanel.contents))
+          ignore(jm_add_1__hO__xRotationSpriteImageJPanel(c_ImageToolJFrame__uget_jPanel1(this.contents), l_spriteImageJPanel.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -812,7 +812,7 @@ and c_ImageToolJFrame__m_generateRotationSpriteJMenuItemActionPerformed_1__pO = 
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageToolJFrame__m_generateSpriteSplitterMenuItemActionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_ImageToolJFrame__m_generateSpriteSplitterMenuItemActionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -831,7 +831,7 @@ and c_ImageToolJFrame__m_generateSpriteSplitterMenuItemActionPerformed_1__pO = (
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_add_1__hO(c_ImageToolJFrame__uget_jPanel1(this.contents), l_imageJPanel.contents))
+          ignore(jm_add_1__hO__xSpriteSplitterImageJPanel(c_ImageToolJFrame__uget_jPanel1(this.contents), l_imageJPanel.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -862,7 +862,7 @@ and c_ImageToolJFrame__m_generateSpriteSplitterMenuItemActionPerformed_1__pO = (
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageToolJFrame__m_generateRotationMenuItemActionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_ImageToolJFrame__m_generateRotationMenuItemActionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -881,7 +881,7 @@ and c_ImageToolJFrame__m_generateRotationMenuItemActionPerformed_1__pO = (jp_thi
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_add_1__hO(c_ImageToolJFrame__uget_jPanel1(this.contents), l_rotationImageJPanel.contents))
+          ignore(jm_add_1__hO__xRotationImageJPanel(c_ImageToolJFrame__uget_jPanel1(this.contents), l_rotationImageJPanel.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -912,7 +912,7 @@ and c_ImageToolJFrame__m_generateRotationMenuItemActionPerformed_1__pO = (jp_thi
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageToolJFrame__m_scaleImagesJMenuItemActionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_ImageToolJFrame__m_scaleImagesJMenuItemActionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -931,7 +931,7 @@ and c_ImageToolJFrame__m_scaleImagesJMenuItemActionPerformed_1__pO = (jp_this, j
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_add_1__hO(c_ImageToolJFrame__uget_jPanel1(this.contents), l_resizeImageJPanel.contents))
+          ignore(jm_add_1__hO__xResizeImageJPanel(c_ImageToolJFrame__uget_jPanel1(this.contents), l_resizeImageJPanel.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -962,7 +962,7 @@ and c_ImageToolJFrame__m_scaleImagesJMenuItemActionPerformed_1__pO = (jp_this, j
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageToolJFrame__m_createIconsJMenuItemActionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_ImageToolJFrame__m_createIconsJMenuItemActionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -981,7 +981,7 @@ and c_ImageToolJFrame__m_createIconsJMenuItemActionPerformed_1__pO = (jp_this, j
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_add_1__hO(c_ImageToolJFrame__uget_jPanel1(this.contents), l_createIconImagesJPanel.contents))
+          ignore(jm_add_1__hO__xCreateIconImagesJPanel(c_ImageToolJFrame__uget_jPanel1(this.contents), l_createIconImagesJPanel.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -1012,7 +1012,7 @@ and c_ImageToolJFrame__m_createIconsJMenuItemActionPerformed_1__pO = (jp_this, j
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageToolJFrame__m_canvasImagesJMenuItemActionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_ImageToolJFrame__m_canvasImagesJMenuItemActionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -1031,7 +1031,7 @@ and c_ImageToolJFrame__m_canvasImagesJMenuItemActionPerformed_1__pO = (jp_this, 
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_add_1__hO(c_ImageToolJFrame__uget_jPanel1(this.contents), l_resizeImageJPanel.contents))
+          ignore(jm_add_1__hO__xCanvasImageJPanel(c_ImageToolJFrame__uget_jPanel1(this.contents), l_resizeImageJPanel.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -1062,7 +1062,7 @@ and c_ImageToolJFrame__m_canvasImagesJMenuItemActionPerformed_1__pO = (jp_this, 
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageToolJFrame__m_generateMirrorSpriteMenuItemActionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_ImageToolJFrame__m_generateMirrorSpriteMenuItemActionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -1081,7 +1081,7 @@ and c_ImageToolJFrame__m_generateMirrorSpriteMenuItemActionPerformed_1__pO = (jp
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_add_1__hO(c_ImageToolJFrame__uget_jPanel1(this.contents), l_spriteImageJPanel.contents))
+          ignore(jm_add_1__hO__xMirrorSpriteImageJPanel(c_ImageToolJFrame__uget_jPanel1(this.contents), l_spriteImageJPanel.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -1112,7 +1112,7 @@ and c_ImageToolJFrame__m_generateMirrorSpriteMenuItemActionPerformed_1__pO = (jp
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageToolJFrame__m_mirrorJMenuItemActionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_ImageToolJFrame__m_mirrorJMenuItemActionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
@@ -1131,7 +1131,7 @@ and c_ImageToolJFrame__m_mirrorJMenuItemActionPerformed_1__pO = (jp_this, jp_p_e
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_add_1__hO(c_ImageToolJFrame__uget_jPanel1(this.contents), l_mirrorImageJPanel.contents))
+          ignore(jm_add_1__hO__xMirrorImageJPanel(c_ImageToolJFrame__uget_jPanel1(this.contents), l_mirrorImageJPanel.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -1203,7 +1203,7 @@ and c_ImageToolJFrame__m_getMaxBlueJTextField_0 = (jp_this) => {
   let this = ref(jp_this)
     c_ImageToolJFrame__uget_maxBlueJTextField(this.contents)
 }
-and c_ImageToolJFrame__m_setMaxBlueJTextField_1__pO = (jp_this, jp_p_maxBlueJTextField) => {
+and c_ImageToolJFrame__m_setMaxBlueJTextField_1__pO__xJTextField = (jp_this, jp_p_maxBlueJTextField) => {
   let this = ref(jp_this)
   let p_maxBlueJTextField = ref(jp_p_maxBlueJTextField)
   let l_maxBlueJTextField = ref(0.0)
@@ -1215,7 +1215,7 @@ and c_ImageToolJFrame__m_getMaxGreenJTextField_0 = (jp_this) => {
   let this = ref(jp_this)
     c_ImageToolJFrame__uget_maxGreenJTextField(this.contents)
 }
-and c_ImageToolJFrame__m_setMaxGreenJTextField_1__pO = (jp_this, jp_p_maxGreenJTextField) => {
+and c_ImageToolJFrame__m_setMaxGreenJTextField_1__pO__xJTextField = (jp_this, jp_p_maxGreenJTextField) => {
   let this = ref(jp_this)
   let p_maxGreenJTextField = ref(jp_p_maxGreenJTextField)
   let l_maxGreenJTextField = ref(0.0)
@@ -1227,7 +1227,7 @@ and c_ImageToolJFrame__m_getMaxRedJTextField_0 = (jp_this) => {
   let this = ref(jp_this)
     c_ImageToolJFrame__uget_maxRedJTextField(this.contents)
 }
-and c_ImageToolJFrame__m_setMaxRedJTextField_1__pO = (jp_this, jp_p_maxRedJTextField) => {
+and c_ImageToolJFrame__m_setMaxRedJTextField_1__pO__xJTextField = (jp_this, jp_p_maxRedJTextField) => {
   let this = ref(jp_this)
   let p_maxRedJTextField = ref(jp_p_maxRedJTextField)
   let l_maxRedJTextField = ref(0.0)
@@ -1239,7 +1239,7 @@ and c_ImageToolJFrame__m_getMinBlueJTextField_0 = (jp_this) => {
   let this = ref(jp_this)
     c_ImageToolJFrame__uget_minBlueJTextField(this.contents)
 }
-and c_ImageToolJFrame__m_setMinBlueJTextField_1__pO = (jp_this, jp_p_minBlueJTextField) => {
+and c_ImageToolJFrame__m_setMinBlueJTextField_1__pO__xJTextField = (jp_this, jp_p_minBlueJTextField) => {
   let this = ref(jp_this)
   let p_minBlueJTextField = ref(jp_p_minBlueJTextField)
   let l_minBlueJTextField = ref(0.0)
@@ -1251,7 +1251,7 @@ and c_ImageToolJFrame__m_getMinGreenJTextField_0 = (jp_this) => {
   let this = ref(jp_this)
     c_ImageToolJFrame__uget_minGreenJTextField(this.contents)
 }
-and c_ImageToolJFrame__m_setMinGreenJTextField_1__pO = (jp_this, jp_p_minGreenJTextField) => {
+and c_ImageToolJFrame__m_setMinGreenJTextField_1__pO__xJTextField = (jp_this, jp_p_minGreenJTextField) => {
   let this = ref(jp_this)
   let p_minGreenJTextField = ref(jp_p_minGreenJTextField)
   let l_minGreenJTextField = ref(0.0)
@@ -1263,7 +1263,7 @@ and c_ImageToolJFrame__m_getMinRedJTextField_0 = (jp_this) => {
   let this = ref(jp_this)
     c_ImageToolJFrame__uget_minRedJTextField(this.contents)
 }
-and c_ImageToolJFrame__m_setMinRedJTextField_1__pO = (jp_this, jp_p_minRedJTextField) => {
+and c_ImageToolJFrame__m_setMinRedJTextField_1__pO__xJTextField = (jp_this, jp_p_minRedJTextField) => {
   let this = ref(jp_this)
   let p_minRedJTextField = ref(jp_p_minRedJTextField)
   let l_minRedJTextField = ref(0.0)
@@ -1300,13 +1300,13 @@ and c_ImageToolJFrame_1__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageToolJFrame_1__m_actionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_ImageToolJFrame_1__m_actionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_ImageToolJFrame_1__u_okJButtonActionPerformed_1__hU(this.contents, l_evt.contents))
+    ignore(c_ImageToolJFrame_1__u_okJButtonActionPerformed_1__hU__xActionEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -1344,13 +1344,13 @@ and c_ImageToolJFrame_2__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageToolJFrame_2__m_actionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_ImageToolJFrame_2__m_actionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_ImageToolJFrame_2__u_fileJMenuActionPerformed_1__hU(this.contents, l_evt.contents))
+    ignore(c_ImageToolJFrame_2__u_fileJMenuActionPerformed_1__hU__xActionEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -1388,13 +1388,13 @@ and c_ImageToolJFrame_3__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageToolJFrame_3__m_actionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_ImageToolJFrame_3__m_actionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_ImageToolJFrame_3__u_openImageJMenuItemActionPerformed_1__hU(this.contents, l_evt.contents))
+    ignore(c_ImageToolJFrame_3__u_openImageJMenuItemActionPerformed_1__hU__xActionEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -1432,13 +1432,13 @@ and c_ImageToolJFrame_4__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageToolJFrame_4__m_actionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_ImageToolJFrame_4__m_actionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_ImageToolJFrame_4__u_processingJMenuActionPerformed_1__hU(this.contents, l_evt.contents))
+    ignore(c_ImageToolJFrame_4__u_processingJMenuActionPerformed_1__hU__xActionEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -1476,13 +1476,13 @@ and c_ImageToolJFrame_5__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageToolJFrame_5__m_actionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_ImageToolJFrame_5__m_actionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_ImageToolJFrame_5__u_analyzeJMenuItemActionPerformed_1__hU(this.contents, l_evt.contents))
+    ignore(c_ImageToolJFrame_5__u_analyzeJMenuItemActionPerformed_1__hU__xActionEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -1520,13 +1520,13 @@ and c_ImageToolJFrame_6__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageToolJFrame_6__m_actionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_ImageToolJFrame_6__m_actionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_ImageToolJFrame_6__u_generateMirrorSpriteMenuItemActionPerformed_1__hU(this.contents, l_evt.contents))
+    ignore(c_ImageToolJFrame_6__u_generateMirrorSpriteMenuItemActionPerformed_1__hU__xActionEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -1564,13 +1564,13 @@ and c_ImageToolJFrame_7__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageToolJFrame_7__m_actionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_ImageToolJFrame_7__m_actionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_ImageToolJFrame_7__u_generateRotationSpriteJMenuItemActionPerformed_1__hU(this.contents, l_evt.contents))
+    ignore(c_ImageToolJFrame_7__u_generateRotationSpriteJMenuItemActionPerformed_1__hU__xActionEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -1608,13 +1608,13 @@ and c_ImageToolJFrame_8__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageToolJFrame_8__m_actionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_ImageToolJFrame_8__m_actionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_ImageToolJFrame_8__u_generateSpriteSplitterMenuItemActionPerformed_1__hU(this.contents, l_evt.contents))
+    ignore(c_ImageToolJFrame_8__u_generateSpriteSplitterMenuItemActionPerformed_1__hU__xActionEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -1652,13 +1652,13 @@ and c_ImageToolJFrame_9__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageToolJFrame_9__m_actionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_ImageToolJFrame_9__m_actionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_ImageToolJFrame_9__u_generateRotationMenuItemActionPerformed_1__hU(this.contents, l_evt.contents))
+    ignore(c_ImageToolJFrame_9__u_generateRotationMenuItemActionPerformed_1__hU__xActionEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -1696,13 +1696,13 @@ and c_ImageToolJFrame_10__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageToolJFrame_10__m_actionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_ImageToolJFrame_10__m_actionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_ImageToolJFrame_10__u_createStripImageJMenuItemActionPerformed_1__hU(this.contents, l_evt.contents))
+    ignore(c_ImageToolJFrame_10__u_createStripImageJMenuItemActionPerformed_1__hU__xActionEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -1740,13 +1740,13 @@ and c_ImageToolJFrame_11__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageToolJFrame_11__m_actionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_ImageToolJFrame_11__m_actionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_ImageToolJFrame_11__u_mirrorJMenuItemActionPerformed_1__hU(this.contents, l_evt.contents))
+    ignore(c_ImageToolJFrame_11__u_mirrorJMenuItemActionPerformed_1__hU__xActionEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -1784,13 +1784,13 @@ and c_ImageToolJFrame_12__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageToolJFrame_12__m_actionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_ImageToolJFrame_12__m_actionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_ImageToolJFrame_12__u_scaleImagesJMenuItemActionPerformed_1__hU(this.contents, l_evt.contents))
+    ignore(c_ImageToolJFrame_12__u_scaleImagesJMenuItemActionPerformed_1__hU__xActionEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -1828,13 +1828,13 @@ and c_ImageToolJFrame_13__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageToolJFrame_13__m_actionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_ImageToolJFrame_13__m_actionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_ImageToolJFrame_13__u_canvasImagesJMenuItemActionPerformed_1__hU(this.contents, l_evt.contents))
+    ignore(c_ImageToolJFrame_13__u_canvasImagesJMenuItemActionPerformed_1__hU__xActionEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -1872,13 +1872,13 @@ and c_ImageToolJFrame_14__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageToolJFrame_14__m_actionPerformed_1__pO = (jp_this, jp_p_evt) => {
+and c_ImageToolJFrame_14__m_actionPerformed_1__pO__xActionEvent = (jp_this, jp_p_evt) => {
   let this = ref(jp_this)
   let p_evt = ref(jp_p_evt)
   let l_evt = ref(0.0)
   try {
     l_evt := p_evt.contents
-    ignore(c_ImageToolJFrame_14__u_createIconsJMenuItemActionPerformed_1__hU(this.contents, l_evt.contents))
+    ignore(c_ImageToolJFrame_14__u_createIconsJMenuItemActionPerformed_1__hU__xActionEvent(this.contents, l_evt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -1916,7 +1916,7 @@ and c_ImageToolJFrame_15__new_1 = (jp_p_jouter) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ImageToolJFrame_15__m_compare_2__pOO = (jp_this, jp_p_file1, jp_p_file2) => {
+and c_ImageToolJFrame_15__m_compare_2__pOO__xFile_File = (jp_this, jp_p_file1, jp_p_file2) => {
   let this = ref(jp_this)
   let p_file1 = ref(jp_p_file1)
   let p_file2 = ref(jp_p_file2)

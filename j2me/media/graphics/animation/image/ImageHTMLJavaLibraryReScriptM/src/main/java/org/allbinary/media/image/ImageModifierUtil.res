@@ -71,7 +71,7 @@ and c_ImageModifierUtil__s_getInstanceOrCreate_0 = () => {
     ignore(c_ImageModifierUtil__clinit())
     c_ImageModifierUtil__sget_instance()
 }
-and c_ImageModifierUtil__m_setColor_4__pOOIO = (jp_this, jp_p_unusedOriginalImage, jp_p_image, jp_p_imageIndex, jp_p_basicColor) => {
+and c_ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor = (jp_this, jp_p_unusedOriginalImage, jp_p_image, jp_p_imageIndex, jp_p_basicColor) => {
   let this = ref(jp_this)
   let p_unusedOriginalImage = ref(jp_p_unusedOriginalImage)
   let p_image = ref(jp_p_image)
@@ -87,7 +87,7 @@ and c_ImageModifierUtil__m_setColor_4__pOOIO = (jp_this, jp_p_unusedOriginalImag
     l_basicColor := p_basicColor.contents
     0.0
 }
-and c_ImageModifierUtil__m_changeColor_4__pOOIO = (jp_this, jp_p_unusedOriginalImage, jp_p_image, jp_p_imageIndex, jp_p_basicColor) => {
+and c_ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor = (jp_this, jp_p_unusedOriginalImage, jp_p_image, jp_p_imageIndex, jp_p_basicColor) => {
   let this = ref(jp_this)
   let p_unusedOriginalImage = ref(jp_p_unusedOriginalImage)
   let p_image = ref(jp_p_image)
@@ -103,7 +103,7 @@ and c_ImageModifierUtil__m_changeColor_4__pOOIO = (jp_this, jp_p_unusedOriginalI
     l_basicColor := p_basicColor.contents
     0.0
 }
-and c_ImageModifierUtil__m_setAlpha_4__pOOII = (jp_this, jp_p_originalImage, jp_p_image, jp_p_imageIndex, jp_p_alphaInt) => {
+and c_ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int = (jp_this, jp_p_originalImage, jp_p_image, jp_p_imageIndex, jp_p_alphaInt) => {
   let this = ref(jp_this)
   let p_originalImage = ref(jp_p_originalImage)
   let p_image = ref(jp_p_image)
@@ -119,14 +119,14 @@ and c_ImageModifierUtil__m_setAlpha_4__pOOII = (jp_this, jp_p_originalImage, jp_
     l_alphaInt := p_alphaInt.contents
     0.0
 }
-and c_ImageModifierUtil__m_getImageArray_1__pA = (jp_this, jp_p_originalImageArray) => {
+and c_ImageModifierUtil__m_getImageArray_1__pA__xImageA = (jp_this, jp_p_originalImageArray) => {
   let this = ref(jp_this)
   let p_originalImageArray = ref(jp_p_originalImageArray)
   let l_originalImageArray = ref(0.0)
     l_originalImageArray := p_originalImageArray.contents
     l_originalImageArray.contents
 }
-and c_ImageModifierUtil__m_handleImage_3__pAIO = (jp_this, jp_p_imageArray, jp_p_index, jp_p_image) => {
+and c_ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image = (jp_this, jp_p_imageArray, jp_p_index, jp_p_image) => {
   let this = ref(jp_this)
   let p_imageArray = ref(jp_p_imageArray)
   let p_index = ref(jp_p_index)

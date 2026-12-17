@@ -129,7 +129,7 @@ and c_CollidableCompositeLayer__m_getCollidableInferface_0 = (jp_this) => {
   let this = ref(jp_this)
     c_CollidableCompositeLayer__uget_collidableInferface(this.contents)
 }
-and c_CollidableCompositeLayer__m_setCollidableInferface_1__pO = (jp_this, jp_p_collidableInferface) => {
+and c_CollidableCompositeLayer__m_setCollidableInferface_1__pO__xCollidableBaseBehavior = (jp_this, jp_p_collidableInferface) => {
   let this = ref(jp_this)
   let p_collidableInferface = ref(jp_p_collidableInferface)
   let l_collidableInferface = ref(0.0)
@@ -141,7 +141,7 @@ and c_CollidableCompositeLayer__m_implmentsCollidableInterface_0 = (jp_this) => 
   let this = ref(jp_this)
     1.0
 }
-and c_CollidableCompositeLayer__m_toStringAppend_1__pO = (jp_this, jp_p_stringBuffer) => {
+and c_CollidableCompositeLayer__m_toStringAppend_1__pO__xStringMaker = (jp_this, jp_p_stringBuffer) => {
   let this = ref(jp_this)
   let p_stringBuffer = ref(jp_p_stringBuffer)
   let l_stringBuffer = ref(0.0)
@@ -152,7 +152,7 @@ and c_CollidableCompositeLayer__m_toStringAppend_1__pO = (jp_this, jp_p_stringBu
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_AllBinaryGameLayer__m_toStringAppend_1__hO(this.contents, l_stringBuffer.contents))
+    ignore(c_AllBinaryGameLayer__m_toStringAppend_1__hO__xStringMaker(this.contents, l_stringBuffer.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -177,7 +177,7 @@ and c_CollidableCompositeLayer__m_toString_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_toStringAppend_1__hO(this.contents, l_stringBuffer.contents))
+    ignore(jm_toStringAppend_1__hO__xStringMaker(this.contents, l_stringBuffer.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

@@ -71,7 +71,7 @@ and c_AllBinaryRenderer__s_getInstance_0 = () => {
     ignore(c_AllBinaryRenderer__clinit())
     c_AllBinaryRenderer__sget_instance()
 }
-and c_AllBinaryRenderer__m_setRunnable_1__pO = (jp_this, jp_p_runnable) => {
+and c_AllBinaryRenderer__m_setRunnable_1__pO__xRunnable = (jp_this, jp_p_runnable) => {
   let this = ref(jp_this)
   let p_runnable = ref(jp_p_runnable)
   let l_runnable = ref(0.0)

@@ -81,7 +81,7 @@ and c_StoreCustomizerComponentUtil__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_StoreCustomizerComponentUtil__m_generate_2__pOO = (jp_this, jp_p_abeClientInformation, jp_p_transformInfoInterface) => {
+and c_StoreCustomizerComponentUtil__m_generate_2__pOO__xAbeClientInformationInterface_TransformInfoInterface = (jp_this, jp_p_abeClientInformation, jp_p_transformInfoInterface) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let p_transformInfoInterface = ref(jp_p_transformInfoInterface)
@@ -91,7 +91,7 @@ and c_StoreCustomizerComponentUtil__m_generate_2__pOO = (jp_this, jp_p_abeClient
   let l_allCustomizedViews = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N70557 = ref(0.0)
+  let jfirst_N70659 = ref(0.0)
   let l_nextTransformInfoInterface = ref(0.0)
   let l_allViewsToBeModified = ref(0.0)
   try {
@@ -107,7 +107,7 @@ and c_StoreCustomizerComponentUtil__m_generate_2__pOO = (jp_this, jp_p_abeClient
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_allCustomizedViews := jm_getTransformInfoObjectConfigGroupComponentNodes_1__hO(l_customizerUtil.contents, l_transformInfoInterface.contents)
+    l_allCustomizedViews := jm_getTransformInfoObjectConfigGroupComponentNodes_1__hO__xTransformInfoInterface(l_customizerUtil.contents, l_transformInfoInterface.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -116,18 +116,18 @@ and c_StoreCustomizerComponentUtil__m_generate_2__pOO = (jp_this, jp_p_abeClient
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N70557 := 1.0
-    if !((jfirst_N70557.contents != 0.0)) {
+    jfirst_N70659 := 1.0
+    if !((jfirst_N70659.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N70557 := 0.0
+    jfirst_N70659 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_nextTransformInfoInterface := jm_get_1__hI(l_allCustomizedViews.contents, l_index.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_allViewsToBeModified := jm_getTransformInfoObjectConfigComponentNodesToCustomize_2__hOO(l_customizerUtil.contents, l_transformInfoInterface.contents, l_nextTransformInfoInterface.contents)
+          l_allViewsToBeModified := jm_getTransformInfoObjectConfigComponentNodesToCustomize_2__hOO__xTransformInfoInterface_TransformInfo(l_customizerUtil.contents, l_transformInfoInterface.contents, l_nextTransformInfoInterface.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -137,14 +137,14 @@ and c_StoreCustomizerComponentUtil__m_generate_2__pOO = (jp_this, jp_p_abeClient
               throw(JBreak)
             }
           }
-          ignore(jm_generate_3__hOOO(this.contents, l_abeClientInformation.contents, l_transformInfoInterface.contents, l_allViewsToBeModified.contents))
+          ignore(jm_generate_3__hOOO__xAbeClientInformationInterface_TransformInfoInterface_BasicArrayList(this.contents, l_abeClientInformation.contents, l_transformInfoInterface.contents, l_allViewsToBeModified.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N70557.contents != 0.0)) {
+        if !((jfirst_N70659.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N70557 := 0.0
+        jfirst_N70659 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -157,7 +157,7 @@ and c_StoreCustomizerComponentUtil__m_generate_2__pOO = (jp_this, jp_p_abeClient
   | JReturn(jrv) => jrv
   }
 }
-and c_StoreCustomizerComponentUtil__m_generate_3__pOOO = (jp_this, jp_p_abeClientInformation, jp_p_transformInfoInterface, jp_p_allViewsToBeModifiedVector) => {
+and c_StoreCustomizerComponentUtil__m_generate_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_BasicArrayList = (jp_this, jp_p_abeClientInformation, jp_p_transformInfoInterface, jp_p_allViewsToBeModifiedVector) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let p_transformInfoInterface = ref(jp_p_transformInfoInterface)
@@ -168,7 +168,7 @@ and c_StoreCustomizerComponentUtil__m_generate_3__pOOO = (jp_this, jp_p_abeClien
   let l_customizerUtil = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N71134 = ref(0.0)
+  let jfirst_N71236 = ref(0.0)
   let l_nextTransformInfoInterface = ref(0.0)
   let l_specifiedTransformInfoInterface = ref(0.0)
   try {
@@ -184,18 +184,18 @@ and c_StoreCustomizerComponentUtil__m_generate_3__pOOO = (jp_this, jp_p_abeClien
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N71134 := 1.0
-    if !((jfirst_N71134.contents != 0.0)) {
+    jfirst_N71236 := 1.0
+    if !((jfirst_N71236.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N71134 := 0.0
+    jfirst_N71236 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_nextTransformInfoInterface := jm_get_1__hI(l_allViewsToBeModifiedVector.contents, l_index.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_specifiedTransformInfoInterface := jm_getTransformInfoInterfaceToCustomize_2__hOO(l_customizerUtil.contents, l_transformInfoInterface.contents, l_nextTransformInfoInterface.contents)
+          l_specifiedTransformInfoInterface := jm_getTransformInfoInterfaceToCustomize_2__hOO__xTransformInfoInterface_TransformInfo(l_customizerUtil.contents, l_transformInfoInterface.contents, l_nextTransformInfoInterface.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -205,14 +205,14 @@ and c_StoreCustomizerComponentUtil__m_generate_3__pOOO = (jp_this, jp_p_abeClien
               throw(JBreak)
             }
           }
-          ignore(jm_generate_3__hOOO(c_TransformGeneratorUtil__s_getInstance_0(), l_abeClientInformation.contents, l_nextTransformInfoInterface.contents, l_specifiedTransformInfoInterface.contents))
+          ignore(jm_generate_3__hOOO__xAbeClientInformationInterface_TransformInfo_TransformInfoInterface(c_TransformGeneratorUtil__s_getInstance_0(), l_abeClientInformation.contents, l_nextTransformInfoInterface.contents, l_specifiedTransformInfoInterface.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N71134.contents != 0.0)) {
+        if !((jfirst_N71236.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N71134 := 0.0
+        jfirst_N71236 := 0.0
       }
     } catch {
     | JBreak => ()

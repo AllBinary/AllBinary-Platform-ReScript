@@ -55,14 +55,14 @@ and c_ThirdPartyInApplicationPurchase__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ThirdPartyInApplicationPurchase__m_isPurchased_1__pO = (jp_this, jp_p_lockableFeature) => {
+and c_ThirdPartyInApplicationPurchase__m_isPurchased_1__pO__xLockableFeature = (jp_this, jp_p_lockableFeature) => {
   let this = ref(jp_this)
   let p_lockableFeature = ref(jp_p_lockableFeature)
   let l_lockableFeature = ref(0.0)
     l_lockableFeature := p_lockableFeature.contents
     0.0
 }
-and c_ThirdPartyInApplicationPurchase__m_onCreate_2__pOO = (jp_this, jp_p_anyType, jp_p_stateObject) => {
+and c_ThirdPartyInApplicationPurchase__m_onCreate_2__pOO__xAny_Any = (jp_this, jp_p_anyType, jp_p_stateObject) => {
   let this = ref(jp_this)
   let p_anyType = ref(jp_p_anyType)
   let p_stateObject = ref(jp_p_stateObject)
@@ -80,7 +80,7 @@ and c_ThirdPartyInApplicationPurchase__m_onStart_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_ThirdPartyInApplicationPurchase__m_onActivityResult_3__pIIO = (jp_this, jp_p_requestCode, jp_p_resultCode, jp_p_dataObject) => {
+and c_ThirdPartyInApplicationPurchase__m_onActivityResult_3__pIIO__xint_int_Any = (jp_this, jp_p_requestCode, jp_p_resultCode, jp_p_dataObject) => {
   let this = ref(jp_this)
   let p_requestCode = ref(jp_p_requestCode)
   let p_resultCode = ref(jp_p_resultCode)
@@ -93,7 +93,7 @@ and c_ThirdPartyInApplicationPurchase__m_onActivityResult_3__pIIO = (jp_this, jp
     l_dataObject := p_dataObject.contents
     0.0
 }
-and c_ThirdPartyInApplicationPurchase__m_onSaveInstanceState_1__pO = (jp_this, jp_p_anyType) => {
+and c_ThirdPartyInApplicationPurchase__m_onSaveInstanceState_1__pO__xAny = (jp_this, jp_p_anyType) => {
   let this = ref(jp_this)
   let p_anyType = ref(jp_p_anyType)
   let l_anyType = ref(0.0)
@@ -104,7 +104,7 @@ and c_ThirdPartyInApplicationPurchase__m_onStop_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_ThirdPartyInApplicationPurchase__m_requestPurchase_1__pO = (jp_this, jp_p_lockableFeature) => {
+and c_ThirdPartyInApplicationPurchase__m_requestPurchase_1__pO__xLockableFeature = (jp_this, jp_p_lockableFeature) => {
   let this = ref(jp_this)
   let p_lockableFeature = ref(jp_p_lockableFeature)
   let l_lockableFeature = ref(0.0)
@@ -115,7 +115,7 @@ and c_ThirdPartyInApplicationPurchase__m_requestReceipts_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_ThirdPartyInApplicationPurchase__m_add_1__pO = (jp_this, jp_p_lockableFeature) => {
+and c_ThirdPartyInApplicationPurchase__m_add_1__pO__xLockableFeature = (jp_this, jp_p_lockableFeature) => {
   let this = ref(jp_this)
   let p_lockableFeature = ref(jp_p_lockableFeature)
   let l_lockableFeature = ref(0.0)

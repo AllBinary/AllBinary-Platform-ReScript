@@ -72,7 +72,7 @@ and c_BasicColorSetUtil__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicColorSetUtil__m_setBasicColorP_2__pOO = (jp_this, jp_p_graphics, jp_p_basicColor) => {
+and c_BasicColorSetUtil__m_setBasicColorP_2__pOO__xGraphics_BasicColor = (jp_this, jp_p_graphics, jp_p_basicColor) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_basicColor = ref(jp_p_basicColor)
@@ -90,7 +90,7 @@ and c_BasicColorSetUtil__m_setBasicColorP_2__pOO = (jp_this, jp_p_graphics, jp_p
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicColorSetUtil__m_setBasicColorP3_3__pOOI = (jp_this, jp_p_graphics, jp_p_basicColor, jp_p_value) => {
+and c_BasicColorSetUtil__m_setBasicColorP3_3__pOOI__xGraphics_BasicColor_int = (jp_this, jp_p_graphics, jp_p_basicColor, jp_p_value) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_basicColor = ref(jp_p_basicColor)

@@ -150,7 +150,7 @@ and c_PixelDeltaFactory__s_getInstance_4__pIIII = (jp_p_x, jp_p_y, jp_p_rgb1, jp
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_pixelDelta := jm_get_1__hU(c_PixelDeltaFactory__sget_cacheInterface(), c_PixelDelta__s_getKey_2__hOO(l_point.contents, l_colorDelta.contents))
+    l_pixelDelta := jm_get_1__hU(c_PixelDeltaFactory__sget_cacheInterface(), c_PixelDelta__s_getKey_2__hOO__xGPoint_ColorDelta(l_point.contents, l_colorDelta.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

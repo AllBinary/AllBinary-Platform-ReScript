@@ -97,7 +97,7 @@ and c_RaceTrackRandomDropCellPositionGenerator__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO = (jp_this, jp_p_allBinaryGameLayerManager, jp_p_geographicMapInterface) => {
+and c_RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap = (jp_this, jp_p_allBinaryGameLayerManager, jp_p_geographicMapInterface) => {
   let this = ref(jp_this)
   let p_allBinaryGameLayerManager = ref(jp_p_allBinaryGameLayerManager)
   let p_geographicMapInterface = ref(jp_p_geographicMapInterface)
@@ -107,7 +107,7 @@ and c_RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO = (jp_this, jp_p
   try {
     l_allBinaryGameLayerManager := p_allBinaryGameLayerManager.contents
     l_geographicMapInterface := p_geographicMapInterface.contents
-    ignore(c_RaceTrackDropCellPositionGenerator__m_update_2__hOO(this.contents, l_allBinaryGameLayerManager.contents, l_geographicMapInterface.contents))
+    ignore(c_RaceTrackDropCellPositionGenerator__m_update_2__hOO__xAllBinaryGameLayerManager_BasicGeographicMap(this.contents, l_allBinaryGameLayerManager.contents, l_geographicMapInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -128,7 +128,7 @@ and c_RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO = (jp_this, jp_p
   | JReturn(jrv) => jrv
   }
 }
-and c_RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI = (jp_this, jp_p_allBinaryLayerManager, jp_p_index) => {
+and c_RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_int = (jp_this, jp_p_allBinaryLayerManager, jp_p_index) => {
   let this = ref(jp_this)
   let p_allBinaryLayerManager = ref(jp_p_allBinaryLayerManager)
   let p_index = ref(jp_p_index)
@@ -183,11 +183,11 @@ and c_RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI = (jp_this, jp_p_a
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_pickupLayer := jm_getInstanceXYZ_4__hOIII(c_PickupLayerCircularStaticPool__s_getInstance_0(), l_pickedUpLayerInterfaceFactory.contents, l_x.contents, l_y.contents, ji((jm_getZP_0(l_tiledLayer.contents) +. 3.0)))
+    l_pickupLayer := jm_getInstanceXYZ_4__hOIII__xPickedUpLayerInterfaceFactoryInterface_int_int_int(c_PickupLayerCircularStaticPool__s_getInstance_0(), l_pickedUpLayerInterfaceFactory.contents, l_x.contents, l_y.contents, ji((jm_getZP_0(l_tiledLayer.contents) +. 3.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setTiledLayer_1__hO(l_pickupLayer.contents, l_tiledLayer.contents))
+    ignore(jm_setTiledLayer_1__hO__xAllBinaryTiledLayer(l_pickupLayer.contents, l_tiledLayer.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

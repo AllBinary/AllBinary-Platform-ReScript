@@ -85,7 +85,7 @@ and c_Animation__m_nextFrame_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_Animation__m_paintXY_3__pOII = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
+and c_Animation__m_paintXY_3__pOII__xGraphics_int_int = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_x = ref(jp_p_x)
@@ -106,7 +106,7 @@ and c_Animation__m_paintXY_3__pOII = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) =>
   | JReturn(jrv) => jrv
   }
 }
-and c_Animation__m_paintThreedXYZ_4__pOIII = (jp_this, jp_p_graphics, jp_p_x, jp_p_y, jp_p_z) => {
+and c_Animation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int = (jp_this, jp_p_graphics, jp_p_x, jp_p_y, jp_p_z) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_x = ref(jp_p_x)
@@ -130,7 +130,7 @@ and c_Animation__m_getBasicColorP_0 = (jp_this) => {
   let this = ref(jp_this)
     c_Animation__uget_basicColor(this.contents)
 }
-and c_Animation__m_setBasicColorP_1__pO = (jp_this, jp_p_basicColor) => {
+and c_Animation__m_setBasicColorP_1__pO__xBasicColor = (jp_this, jp_p_basicColor) => {
   let this = ref(jp_this)
   let p_basicColor = ref(jp_p_basicColor)
   let l_basicColor = ref(0.0)
@@ -146,7 +146,7 @@ and c_Animation__m_setBasicColorP_1__pO = (jp_this, jp_p_basicColor) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_Animation__m_setBackgroundBasicColorP_1__pO = (jp_this, jp_p_basicColor) => {
+and c_Animation__m_setBackgroundBasicColorP_1__pO__xBasicColor = (jp_this, jp_p_basicColor) => {
   let this = ref(jp_this)
   let p_basicColor = ref(jp_p_basicColor)
   let l_basicColor = ref(0.0)
@@ -157,7 +157,7 @@ and c_Animation__m_getChangeBasicColor_0 = (jp_this) => {
   let this = ref(jp_this)
     c_Animation__uget_changeBasicColorP(this.contents)
 }
-and c_Animation__m_changeBasicColor_1__pO = (jp_this, jp_p_basicColor) => {
+and c_Animation__m_changeBasicColor_1__pO__xBasicColor = (jp_this, jp_p_basicColor) => {
   let this = ref(jp_this)
   let p_basicColor = ref(jp_p_basicColor)
   let l_basicColor = ref(0.0)
@@ -201,7 +201,7 @@ and c_Animation__m_setMaxScale_2__pDD = (jp_this, jp_p_maxScaleX, jp_p_maxScaleY
     l_maxScaleY := p_maxScaleY.contents
     0.0
 }
-and c_Animation__m_set_1__pO = (jp_this, jp_p_gl) => {
+and c_Animation__m_set_1__pO__xGL = (jp_this, jp_p_gl) => {
   let this = ref(jp_this)
   let p_gl = ref(jp_p_gl)
   let l_gl = ref(0.0)

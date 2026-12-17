@@ -67,7 +67,7 @@ and c_NullXmlRpcHandler__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_NullXmlRpcHandler__m_execute_2__pSO = (jp_this, jp_p_method, jp_p_params) => {
+and c_NullXmlRpcHandler__m_execute_2__pSO__xString_BasicArrayList = (jp_this, jp_p_method, jp_p_params) => {
   let this = ref(jp_this)
   let p_method = ref(jp_p_method)
   let p_params = ref(jp_p_params)

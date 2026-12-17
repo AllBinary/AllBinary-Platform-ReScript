@@ -79,7 +79,7 @@ and c_SpecialGameInput__m_strafeRight_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_SpecialGameInput__m_fire_2__pOO = (jp_this, jp_p_layerManager, jp_p_gameKeyEvent) => {
+and c_SpecialGameInput__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent = (jp_this, jp_p_layerManager, jp_p_gameKeyEvent) => {
   let this = ref(jp_this)
   let p_layerManager = ref(jp_p_layerManager)
   let p_gameKeyEvent = ref(jp_p_gameKeyEvent)
@@ -89,7 +89,7 @@ and c_SpecialGameInput__m_fire_2__pOO = (jp_this, jp_p_layerManager, jp_p_gameKe
     l_gameKeyEvent := p_gameKeyEvent.contents
     0.0
 }
-and c_SpecialGameInput__m_special1_2__pOO = (jp_this, jp_p_layerManager, jp_p_gameKeyEvent) => {
+and c_SpecialGameInput__m_special1_2__pOO__xAllBinaryLayerManager_GameKeyEvent = (jp_this, jp_p_layerManager, jp_p_gameKeyEvent) => {
   let this = ref(jp_this)
   let p_layerManager = ref(jp_p_layerManager)
   let p_gameKeyEvent = ref(jp_p_gameKeyEvent)
@@ -99,7 +99,7 @@ and c_SpecialGameInput__m_special1_2__pOO = (jp_this, jp_p_layerManager, jp_p_ga
     l_gameKeyEvent := p_gameKeyEvent.contents
     0.0
 }
-and c_SpecialGameInput__m_special2_2__pOO = (jp_this, jp_p_layerManager, jp_p_gameKeyEvent) => {
+and c_SpecialGameInput__m_special2_2__pOO__xAllBinaryLayerManager_GameKeyEvent = (jp_this, jp_p_layerManager, jp_p_gameKeyEvent) => {
   let this = ref(jp_this)
   let p_layerManager = ref(jp_p_layerManager)
   let p_gameKeyEvent = ref(jp_p_gameKeyEvent)
@@ -109,7 +109,7 @@ and c_SpecialGameInput__m_special2_2__pOO = (jp_this, jp_p_layerManager, jp_p_ga
     l_gameKeyEvent := p_gameKeyEvent.contents
     0.0
 }
-and c_SpecialGameInput__m_special3_2__pOO = (jp_this, jp_p_layerManager, jp_p_gameKeyEvent) => {
+and c_SpecialGameInput__m_special3_2__pOO__xAllBinaryLayerManager_GameKeyEvent = (jp_this, jp_p_layerManager, jp_p_gameKeyEvent) => {
   let this = ref(jp_this)
   let p_layerManager = ref(jp_p_layerManager)
   let p_gameKeyEvent = ref(jp_p_gameKeyEvent)
@@ -119,7 +119,7 @@ and c_SpecialGameInput__m_special3_2__pOO = (jp_this, jp_p_layerManager, jp_p_ga
     l_gameKeyEvent := p_gameKeyEvent.contents
     0.0
 }
-and c_SpecialGameInput__m_special4_2__pOO = (jp_this, jp_p_layerManager, jp_p_gameKeyEvent) => {
+and c_SpecialGameInput__m_special4_2__pOO__xAllBinaryLayerManager_GameKeyEvent = (jp_this, jp_p_layerManager, jp_p_gameKeyEvent) => {
   let this = ref(jp_this)
   let p_layerManager = ref(jp_p_layerManager)
   let p_gameKeyEvent = ref(jp_p_gameKeyEvent)
@@ -129,7 +129,7 @@ and c_SpecialGameInput__m_special4_2__pOO = (jp_this, jp_p_layerManager, jp_p_ga
     l_gameKeyEvent := p_gameKeyEvent.contents
     0.0
 }
-and c_SpecialGameInput__m_special5_2__pOO = (jp_this, jp_p_layerManager, jp_p_gameKeyEvent) => {
+and c_SpecialGameInput__m_special5_2__pOO__xAllBinaryLayerManager_GameKeyEvent = (jp_this, jp_p_layerManager, jp_p_gameKeyEvent) => {
   let this = ref(jp_this)
   let p_layerManager = ref(jp_p_layerManager)
   let p_gameKeyEvent = ref(jp_p_gameKeyEvent)
@@ -139,14 +139,14 @@ and c_SpecialGameInput__m_special5_2__pOO = (jp_this, jp_p_layerManager, jp_p_ga
     l_gameKeyEvent := p_gameKeyEvent.contents
     0.0
 }
-and c_SpecialGameInput__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_SpecialGameInput__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
     l_graphics := p_graphics.contents
     0.0
 }
-and c_SpecialGameInput__m_paintThreed_1__pO = (jp_this, jp_p_graphics) => {
+and c_SpecialGameInput__m_paintThreed_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)

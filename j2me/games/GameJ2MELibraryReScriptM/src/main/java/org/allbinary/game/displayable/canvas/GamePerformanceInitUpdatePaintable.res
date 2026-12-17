@@ -80,7 +80,7 @@ and c_GamePerformanceInitUpdatePaintable__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GamePerformanceInitUpdatePaintable__m_updateMeasurement_1__pO = (jp_this, jp_p_graphics) => {
+and c_GamePerformanceInitUpdatePaintable__m_updateMeasurement_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -91,7 +91,7 @@ and c_GamePerformanceInitUpdatePaintable__m_updateMeasurement_1__pO = (jp_this, 
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_GamePerformanceInitUpdatePaintable__uset_defaultStringWidth(this.contents, c_MyFontProcessor__s_defaultStringWidth_2__hOI(l_font.contents, 2.0)))
+    ignore(c_GamePerformanceInitUpdatePaintable__uset_defaultStringWidth(this.contents, c_MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font.contents, 2.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -120,7 +120,7 @@ and c_GamePerformanceInitUpdatePaintable__m_update_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_GamePerformanceInitUpdatePaintable__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_GamePerformanceInitUpdatePaintable__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -133,7 +133,7 @@ and c_GamePerformanceInitUpdatePaintable__m_paint_1__pO = (jp_this, jp_p_graphic
   let jfirst_N71240 = ref(0.0)
   try {
     l_graphics := p_graphics.contents
-    ignore(jm_process_1__hO(c_GamePerformanceInitUpdatePaintable__uget_myFontProcessor(this.contents), l_graphics.contents))
+    ignore(jm_process_1__hO__xGraphics(c_GamePerformanceInitUpdatePaintable__uget_myFontProcessor(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -164,11 +164,11 @@ and c_GamePerformanceInitUpdatePaintable__m_paint_1__pO = (jp_this, jp_p_graphic
           }
           l_size2 := jr_alen(l_charArray.contents)
           l_size3 := jr_alen(l_charArray2.contents)
-          ignore(jm_drawChars_6__hAIIIII(l_graphics.contents, l_charArray.contents, 0.0, l_size2.contents, 0.0, jr_aget(c_GamePerformanceInitUpdatePaintable__uget_yArray(this.contents), l_index.contents), 0.0))
+          ignore(jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics.contents, l_charArray.contents, 0.0, l_size2.contents, 0.0, jr_aget(c_GamePerformanceInitUpdatePaintable__uget_yArray(this.contents), l_index.contents), 0.0))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_drawChars_6__hAIIIII(l_graphics.contents, l_charArray2.contents, 0.0, l_size3.contents, ji(jr_imul(l_size2.contents, c_GamePerformanceInitUpdatePaintable__uget_defaultStringWidth(this.contents))), jr_aget(c_GamePerformanceInitUpdatePaintable__uget_yArray(this.contents), ji((l_index.contents +. 1.0))), 0.0))
+          ignore(jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics.contents, l_charArray2.contents, 0.0, l_size3.contents, ji(jr_imul(l_size2.contents, c_GamePerformanceInitUpdatePaintable__uget_defaultStringWidth(this.contents))), jr_aget(c_GamePerformanceInitUpdatePaintable__uget_yArray(this.contents), ji((l_index.contents +. 1.0))), 0.0))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

@@ -238,7 +238,7 @@ and c_MultipassWaypointPathRunnable__m_processFirstRunnable_0 = (jp_this) => {
               throw(JBreak)
             }
           }
-          ignore(c_MultipassWaypointPathRunnable__uset_pathFindingInfo(this.contents, jm_getPathFindingInfo_1__hO(jm_getWaypoint_0(jm_getWaypointBehavior_0(c_MultipassWaypointPathRunnable__uget_targetPathFindingLayer(this.contents))), l_geographicMapCellPosition.contents)))
+          ignore(c_MultipassWaypointPathRunnable__uset_pathFindingInfo(this.contents, jm_getPathFindingInfo_1__hO__xGeographicMapCellPosition(jm_getWaypoint_0(jm_getWaypointBehavior_0(c_MultipassWaypointPathRunnable__uget_targetPathFindingLayer(this.contents))), l_geographicMapCellPosition.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -395,7 +395,7 @@ and c_MultipassWaypointPathRunnable__m_processEndRunnable_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-// jclass FirstRunnable extends WaypointPathRunnableBase
+// jclass FirstRunnable extends ARunnable
 // jfield FirstRunnable jouter multipassWaypointPathRunnable
 // jouter FirstRunnable MultipassWaypointPathRunnable
 let c_FirstRunnable__sinit = ref(0.0)
@@ -404,7 +404,7 @@ and c_FirstRunnable__clinit = () => {
       0.0
     } else {
       c_FirstRunnable__sinit := 1.0
-      ignore(c_WaypointPathRunnableBase__clinit())
+      ignore(c_ARunnable__clinit())
       0.0
     }
 }
@@ -412,30 +412,33 @@ and c_FirstRunnable__initFields = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_MultipassWaypointPathRunnable__init_1 = (jp_this, jp_p_multipassWaypointPathRunnable) => {
+and c_FirstRunnable__init_2 = (jp_this, jp_p_jouter, jp_p_multipassWaypointPathRunnable) => {
   let this = ref(jp_this)
+  let p_jouter = ref(jp_p_jouter)
   let p_multipassWaypointPathRunnable = ref(jp_p_multipassWaypointPathRunnable)
   let l_multipassWaypointPathRunnable = ref(0.0)
   try {
+    ignore(c_FirstRunnable__uset_jouter(this.contents, p_jouter.contents))
     l_multipassWaypointPathRunnable := p_multipassWaypointPathRunnable.contents
-    ignore(c_WaypointPathRunnableBase__init_0(this.contents))
+    ignore(c_ARunnable__init_0(this.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_MultipassWaypointPathRunnable__initFields(this.contents))
-    ignore(c_MultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable(this.contents, l_multipassWaypointPathRunnable.contents))
+    ignore(c_FirstRunnable__initFields(this.contents))
+    ignore(c_FirstRunnable__uset_multipassWaypointPathRunnable(this.contents, l_multipassWaypointPathRunnable.contents))
     0.0
   } catch {
   | JReturn(jrv) => jrv
   }
 }
-and c_MultipassWaypointPathRunnable__new_1 = (jp_p_multipassWaypointPathRunnable) => {
+and c_FirstRunnable__new_2 = (jp_p_jouter, jp_p_multipassWaypointPathRunnable) => {
+  let p_jouter = ref(jp_p_jouter)
   let p_multipassWaypointPathRunnable = ref(jp_p_multipassWaypointPathRunnable)
   let this = ref(0.0)
   try {
-    ignore(c_MultipassWaypointPathRunnable__clinit())
-    this := jnew(jcid_MultipassWaypointPathRunnable, jsize_MultipassWaypointPathRunnable)
-    ignore(c_MultipassWaypointPathRunnable__init_1(this.contents, p_multipassWaypointPathRunnable.contents))
+    ignore(c_FirstRunnable__clinit())
+    this := jnew(jcid_FirstRunnable, jsize_FirstRunnable)
+    ignore(c_FirstRunnable__init_2(this.contents, p_jouter.contents, p_multipassWaypointPathRunnable.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -444,10 +447,10 @@ and c_MultipassWaypointPathRunnable__new_1 = (jp_p_multipassWaypointPathRunnable
   | JReturn(jrv) => jrv
   }
 }
-and c_MultipassWaypointPathRunnable__m_run_0 = (jp_this) => {
+and c_FirstRunnable__m_run_0 = (jp_this) => {
   let this = ref(jp_this)
   try {
-    ignore(jm_processFirstRunnable_0(c_MultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable(this.contents)))
+    ignore(jm_processFirstRunnable_0(c_FirstRunnable__uget_multipassWaypointPathRunnable(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -456,7 +459,7 @@ and c_MultipassWaypointPathRunnable__m_run_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-// jclass SecondRunnable extends WaypointPathRunnableBase
+// jclass SecondRunnable extends ARunnable
 // jfield SecondRunnable jouter multipassWaypointPathRunnable
 // jouter SecondRunnable MultipassWaypointPathRunnable
 let c_SecondRunnable__sinit = ref(0.0)
@@ -465,7 +468,7 @@ and c_SecondRunnable__clinit = () => {
       0.0
     } else {
       c_SecondRunnable__sinit := 1.0
-      ignore(c_WaypointPathRunnableBase__clinit())
+      ignore(c_ARunnable__clinit())
       0.0
     }
 }
@@ -473,30 +476,33 @@ and c_SecondRunnable__initFields = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_MultipassWaypointPathRunnable__init_1 = (jp_this, jp_p_multipassWaypointPathRunnable) => {
+and c_SecondRunnable__init_2 = (jp_this, jp_p_jouter, jp_p_multipassWaypointPathRunnable) => {
   let this = ref(jp_this)
+  let p_jouter = ref(jp_p_jouter)
   let p_multipassWaypointPathRunnable = ref(jp_p_multipassWaypointPathRunnable)
   let l_multipassWaypointPathRunnable = ref(0.0)
   try {
+    ignore(c_SecondRunnable__uset_jouter(this.contents, p_jouter.contents))
     l_multipassWaypointPathRunnable := p_multipassWaypointPathRunnable.contents
-    ignore(c_WaypointPathRunnableBase__init_0(this.contents))
+    ignore(c_ARunnable__init_0(this.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_MultipassWaypointPathRunnable__initFields(this.contents))
-    ignore(c_MultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable(this.contents, l_multipassWaypointPathRunnable.contents))
+    ignore(c_SecondRunnable__initFields(this.contents))
+    ignore(c_SecondRunnable__uset_multipassWaypointPathRunnable(this.contents, l_multipassWaypointPathRunnable.contents))
     0.0
   } catch {
   | JReturn(jrv) => jrv
   }
 }
-and c_MultipassWaypointPathRunnable__new_1 = (jp_p_multipassWaypointPathRunnable) => {
+and c_SecondRunnable__new_2 = (jp_p_jouter, jp_p_multipassWaypointPathRunnable) => {
+  let p_jouter = ref(jp_p_jouter)
   let p_multipassWaypointPathRunnable = ref(jp_p_multipassWaypointPathRunnable)
   let this = ref(0.0)
   try {
-    ignore(c_MultipassWaypointPathRunnable__clinit())
-    this := jnew(jcid_MultipassWaypointPathRunnable, jsize_MultipassWaypointPathRunnable)
-    ignore(c_MultipassWaypointPathRunnable__init_1(this.contents, p_multipassWaypointPathRunnable.contents))
+    ignore(c_SecondRunnable__clinit())
+    this := jnew(jcid_SecondRunnable, jsize_SecondRunnable)
+    ignore(c_SecondRunnable__init_2(this.contents, p_jouter.contents, p_multipassWaypointPathRunnable.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -505,10 +511,10 @@ and c_MultipassWaypointPathRunnable__new_1 = (jp_p_multipassWaypointPathRunnable
   | JReturn(jrv) => jrv
   }
 }
-and c_MultipassWaypointPathRunnable__m_run_0 = (jp_this) => {
+and c_SecondRunnable__m_run_0 = (jp_this) => {
   let this = ref(jp_this)
   try {
-    ignore(jm_processSecondRunnable_0(c_MultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable(this.contents)))
+    ignore(jm_processSecondRunnable_0(c_SecondRunnable__uget_multipassWaypointPathRunnable(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -517,7 +523,7 @@ and c_MultipassWaypointPathRunnable__m_run_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-// jclass EndRunnable extends WaypointPathRunnableBase
+// jclass EndRunnable extends ARunnable
 // jfield EndRunnable jouter multipassWaypointPathRunnable
 // jouter EndRunnable MultipassWaypointPathRunnable
 let c_EndRunnable__sinit = ref(0.0)
@@ -526,7 +532,7 @@ and c_EndRunnable__clinit = () => {
       0.0
     } else {
       c_EndRunnable__sinit := 1.0
-      ignore(c_WaypointPathRunnableBase__clinit())
+      ignore(c_ARunnable__clinit())
       0.0
     }
 }
@@ -534,30 +540,33 @@ and c_EndRunnable__initFields = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_MultipassWaypointPathRunnable__init_1 = (jp_this, jp_p_multipassWaypointPathRunnable) => {
+and c_EndRunnable__init_2 = (jp_this, jp_p_jouter, jp_p_multipassWaypointPathRunnable) => {
   let this = ref(jp_this)
+  let p_jouter = ref(jp_p_jouter)
   let p_multipassWaypointPathRunnable = ref(jp_p_multipassWaypointPathRunnable)
   let l_multipassWaypointPathRunnable = ref(0.0)
   try {
+    ignore(c_EndRunnable__uset_jouter(this.contents, p_jouter.contents))
     l_multipassWaypointPathRunnable := p_multipassWaypointPathRunnable.contents
-    ignore(c_WaypointPathRunnableBase__init_0(this.contents))
+    ignore(c_ARunnable__init_0(this.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(c_MultipassWaypointPathRunnable__initFields(this.contents))
-    ignore(c_MultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable(this.contents, l_multipassWaypointPathRunnable.contents))
+    ignore(c_EndRunnable__initFields(this.contents))
+    ignore(c_EndRunnable__uset_multipassWaypointPathRunnable(this.contents, l_multipassWaypointPathRunnable.contents))
     0.0
   } catch {
   | JReturn(jrv) => jrv
   }
 }
-and c_MultipassWaypointPathRunnable__new_1 = (jp_p_multipassWaypointPathRunnable) => {
+and c_EndRunnable__new_2 = (jp_p_jouter, jp_p_multipassWaypointPathRunnable) => {
+  let p_jouter = ref(jp_p_jouter)
   let p_multipassWaypointPathRunnable = ref(jp_p_multipassWaypointPathRunnable)
   let this = ref(0.0)
   try {
-    ignore(c_MultipassWaypointPathRunnable__clinit())
-    this := jnew(jcid_MultipassWaypointPathRunnable, jsize_MultipassWaypointPathRunnable)
-    ignore(c_MultipassWaypointPathRunnable__init_1(this.contents, p_multipassWaypointPathRunnable.contents))
+    ignore(c_EndRunnable__clinit())
+    this := jnew(jcid_EndRunnable, jsize_EndRunnable)
+    ignore(c_EndRunnable__init_2(this.contents, p_jouter.contents, p_multipassWaypointPathRunnable.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -566,10 +575,10 @@ and c_MultipassWaypointPathRunnable__new_1 = (jp_p_multipassWaypointPathRunnable
   | JReturn(jrv) => jrv
   }
 }
-and c_MultipassWaypointPathRunnable__m_run_0 = (jp_this) => {
+and c_EndRunnable__m_run_0 = (jp_this) => {
   let this = ref(jp_this)
   try {
-    ignore(jm_processEndRunnable_0(c_MultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable(this.contents)))
+    ignore(jm_processEndRunnable_0(c_EndRunnable__uget_multipassWaypointPathRunnable(this.contents)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

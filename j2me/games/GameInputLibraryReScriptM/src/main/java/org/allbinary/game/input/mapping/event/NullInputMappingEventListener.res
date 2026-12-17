@@ -67,14 +67,14 @@ and c_NullInputMappingEventListener__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_NullInputMappingEventListener__m_onInputMappingEvent_1__pO = (jp_this, jp_p_inputMappingEvent) => {
+and c_NullInputMappingEventListener__m_onInputMappingEvent_1__pO__xInputMappingEvent = (jp_this, jp_p_inputMappingEvent) => {
   let this = ref(jp_this)
   let p_inputMappingEvent = ref(jp_p_inputMappingEvent)
   let l_inputMappingEvent = ref(0.0)
     l_inputMappingEvent := p_inputMappingEvent.contents
     0.0
 }
-and c_NullInputMappingEventListener__m_onEvent_1__pO = (jp_this, jp_p_eventObject) => {
+and c_NullInputMappingEventListener__m_onEvent_1__pO__xAllBinaryEventObject = (jp_this, jp_p_eventObject) => {
   let this = ref(jp_this)
   let p_eventObject = ref(jp_p_eventObject)
   let l_eventObject = ref(0.0)

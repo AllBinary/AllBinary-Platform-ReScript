@@ -56,14 +56,14 @@ and c_HealLayer__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_HealLayer__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_HealLayer__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
     l_graphics := p_graphics.contents
     0.0
 }
-and c_HealLayer__m_visit_1__pO = (jp_this, jp_p_healthInterface) => {
+and c_HealLayer__m_visit_1__pO__xHealthInterface = (jp_this, jp_p_healthInterface) => {
   let this = ref(jp_this)
   let p_healthInterface = ref(jp_p_healthInterface)
   let l_healthInterface = ref(0.0)

@@ -78,7 +78,7 @@ and c_TechRTSFormInput__new_1 = (jp_p_groupInterface) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO = (jp_this, jp_p_allBinaryGameLayerManager) => {
+and c_TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager = (jp_this, jp_p_allBinaryGameLayerManager) => {
   let this = ref(jp_this)
   let p_allBinaryGameLayerManager = ref(jp_p_allBinaryGameLayerManager)
   let l_allBinaryGameLayerManager = ref(0.0)
@@ -86,7 +86,7 @@ and c_TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO = (jp_this, jp_p_al
   let l_geographicMapInterface = ref(0.0)
   try {
     l_allBinaryGameLayerManager := p_allBinaryGameLayerManager.contents
-    ignore(c_RTSFormInput__m_setAllBinaryGameLayerManager_1__hO(this.contents, l_allBinaryGameLayerManager.contents))
+    ignore(c_RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this.contents, l_allBinaryGameLayerManager.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -104,7 +104,7 @@ and c_TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO = (jp_this, jp_p_al
   | JReturn(jrv) => jrv
   }
 }
-and c_TechRTSFormInput__m_processGameSpecific_5__pOOOOI = (jp_this, jp_p_associatedRtsLayer, jp_p_rtsPlayerLayerInterface, jp_p_layerManager, jp_p_item, jp_p_itemIndex) => {
+and c_TechRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int = (jp_this, jp_p_associatedRtsLayer, jp_p_rtsPlayerLayerInterface, jp_p_layerManager, jp_p_item, jp_p_itemIndex) => {
   let this = ref(jp_this)
   let p_associatedRtsLayer = ref(jp_p_associatedRtsLayer)
   let p_rtsPlayerLayerInterface = ref(jp_p_rtsPlayerLayerInterface)
@@ -128,7 +128,7 @@ and c_TechRTSFormInput__m_processGameSpecific_5__pOOOOI = (jp_this, jp_p_associa
     l_layerManager := p_layerManager.contents
     l_item := p_item.contents
     l_itemIndex := p_itemIndex.contents
-    ignore(c_RTSFormInput__m_process_1__hO(this.contents, l_layerManager.contents))
+    ignore(c_RTSFormInput__m_process_1__hO__xAllBinaryLayerManager(this.contents, l_layerManager.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

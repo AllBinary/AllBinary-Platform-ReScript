@@ -65,7 +65,7 @@ and c_TextItemUserIdentifierVisitor__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_TextItemUserIdentifierVisitor__m_visit_1__pO = (jp_this, jp_p_anyType) => {
+and c_TextItemUserIdentifierVisitor__m_visit_1__pO__xAny = (jp_this, jp_p_anyType) => {
   let this = ref(jp_this)
   let p_anyType = ref(jp_p_anyType)
   let l_anyType = ref(0.0)

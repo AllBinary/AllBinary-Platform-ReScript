@@ -71,7 +71,7 @@ and c_AboutCommandProcessor__s_getInstance_0 = () => {
     ignore(c_AboutCommandProcessor__clinit())
     c_AboutCommandProcessor__sget_instance()
 }
-and c_AboutCommandProcessor__m_process_3__pOOO = (jp_this, jp_p_midletCommandListener, jp_p_command, jp_p_canvas) => {
+and c_AboutCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas = (jp_this, jp_p_midletCommandListener, jp_p_command, jp_p_canvas) => {
   let this = ref(jp_this)
   let p_midletCommandListener = ref(jp_p_midletCommandListener)
   let p_command = ref(jp_p_command)
@@ -83,7 +83,7 @@ and c_AboutCommandProcessor__m_process_3__pOOO = (jp_this, jp_p_midletCommandLis
     l_midletCommandListener := p_midletCommandListener.contents
     l_command := p_command.contents
     l_canvas := p_canvas.contents
-    ignore(jm_commandAction_2__hOO(l_midletCommandListener.contents, l_command.contents, l_canvas.contents))
+    ignore(jm_commandAction_2__hOO__xCommand_Canvas(l_midletCommandListener.contents, l_command.contents, l_canvas.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

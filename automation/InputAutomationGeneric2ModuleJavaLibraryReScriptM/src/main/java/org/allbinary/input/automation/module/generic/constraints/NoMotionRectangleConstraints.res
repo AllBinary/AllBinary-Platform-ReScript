@@ -37,7 +37,7 @@ and c_NoMotionRectangleConstraints__init_0 = (jp_this) => {
       throw(JReturn(0.0))
     }
     ignore(c_NoMotionRectangleConstraints__initFields(this.contents))
-    ignore(jm_setMinDimension_1__hO(this.contents, c_Dimension__new_2(0.0, 0.0)))
+    ignore(jm_setMinDimension_1__hO__xDimension(this.contents, c_Dimension__new_2(0.0, 0.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -45,7 +45,7 @@ and c_NoMotionRectangleConstraints__init_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setMaxDimension_1__hO(this.contents, c_Dimension__new_2(c_Integer__sget_MAX_VALUE(), c_Integer__sget_MAX_VALUE())))
+    ignore(jm_setMaxDimension_1__hO__xDimension(this.contents, c_Dimension__new_2(c_Integer__sget_MAX_VALUE(), c_Integer__sget_MAX_VALUE())))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -72,7 +72,7 @@ and c_NoMotionRectangleConstraints__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_NoMotionRectangleConstraints__m_isValid_3__pOOO = (jp_this, jp_p_frame, jp_p_bufferedImage, jp_p_rectangle) => {
+and c_NoMotionRectangleConstraints__m_isValid_3__pOOO__xLong_BufferedImage_Rectangle = (jp_this, jp_p_frame, jp_p_bufferedImage, jp_p_rectangle) => {
   let this = ref(jp_this)
   let p_frame = ref(jp_p_frame)
   let p_bufferedImage = ref(jp_p_bufferedImage)

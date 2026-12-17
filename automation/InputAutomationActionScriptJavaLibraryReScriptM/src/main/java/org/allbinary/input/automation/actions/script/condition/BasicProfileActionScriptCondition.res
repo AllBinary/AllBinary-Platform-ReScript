@@ -46,7 +46,7 @@ and c_BasicProfileActionScriptCondition__init_2 = (jp_this, jp_p_label, jp_p_nod
   let l_node = ref(0.0)
   let l_nodeList = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N72305 = ref(0.0)
+  let jfirst_N73433 = ref(0.0)
   let l_actionItemNode = ref(0.0)
   try {
     l_label := p_label.contents
@@ -65,11 +65,11 @@ and c_BasicProfileActionScriptCondition__init_2 = (jp_this, jp_p_label, jp_p_nod
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N72305 := 1.0
-    if !((jfirst_N72305.contents != 0.0)) {
+    jfirst_N73433 := 1.0
+    if !((jfirst_N73433.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N72305 := 0.0
+    jfirst_N73433 := 0.0
     try {
       while !(!((l_index.contents < jm_getLength_0(l_nodeList.contents)))) {
           l_actionItemNode := jm_item_1__hI(l_nodeList.contents, l_index.contents)
@@ -78,26 +78,26 @@ and c_BasicProfileActionScriptCondition__init_2 = (jp_this, jp_p_label, jp_p_nod
           }
           if (jm_getNodeType_0(l_actionItemNode.contents) == c_Node__sget_ELEMENT_NODE()) {
             if (jm_compareTo_1__hS(jm_getNodeName_0(l_actionItemNode.contents), c_GenericProfileActionScriptConditionData__sget_NAME()) == 0.0) {
-              ignore(jm_addCondition_1__hU(this.contents, c_ProfileActionScriptConditionFactory__s_getInstance_1__hO(l_actionItemNode.contents)))
+              ignore(jm_addCondition_1__hU(this.contents, c_ProfileActionScriptConditionFactory__s_getInstance_1__hO__xNode(l_actionItemNode.contents)))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
             } else if (jm_compareTo_1__hS(jm_getNodeName_0(l_actionItemNode.contents), c_GenericProfileActionScriptInputData__sget_NAME()) == 0.0) {
-              ignore(jm_addProcessor_1__hU(this.contents, c_ProfileActionScriptInputFactory__s_getInstance_1__hO(l_actionItemNode.contents)))
+              ignore(jm_addProcessor_1__hU(this.contents, c_ProfileActionScriptInputFactory__s_getInstance_1__hO__xNode(l_actionItemNode.contents)))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
             } else if (jm_compareTo_1__hS(jm_getNodeName_0(l_actionItemNode.contents), c_GenericProfileActionScriptOutputData__sget_NAME()) == 0.0) {
-              ignore(jm_addProcessor_1__hU(this.contents, c_ProfileActionScriptOutputFactory__s_getInstance_1__hO(l_actionItemNode.contents)))
+              ignore(jm_addProcessor_1__hU(this.contents, c_ProfileActionScriptOutputFactory__s_getInstance_1__hO__xNode(l_actionItemNode.contents)))
               if (jexc.contents != 0.0) {
                 throw(JBreak)
               }
             }
           }
-        if !((jfirst_N72305.contents != 0.0)) {
+        if !((jfirst_N73433.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N72305 := 0.0
+        jfirst_N73433 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -126,13 +126,13 @@ and c_BasicProfileActionScriptCondition__new_2 = (jp_p_label, jp_p_node) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicProfileActionScriptCondition__m_addProcessorNodes_1__pO = (jp_this, jp_p_node) => {
+and c_BasicProfileActionScriptCondition__m_addProcessorNodes_1__pO__xNode = (jp_this, jp_p_node) => {
   let this = ref(jp_this)
   let p_node = ref(jp_p_node)
   let l_node = ref(0.0)
   let l_nodeList = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N72930 = ref(0.0)
+  let jfirst_N74058 = ref(0.0)
   let l_processorActionItemNode = ref(0.0)
   try {
     l_node := p_node.contents
@@ -141,11 +141,11 @@ and c_BasicProfileActionScriptCondition__m_addProcessorNodes_1__pO = (jp_this, j
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N72930 := 1.0
-    if !((jfirst_N72930.contents != 0.0)) {
+    jfirst_N74058 := 1.0
+    if !((jfirst_N74058.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N72930 := 0.0
+    jfirst_N74058 := 0.0
     try {
       while !(!((l_index.contents < jm_getLength_0(l_nodeList.contents)))) {
           l_processorActionItemNode := jm_item_1__hI(l_nodeList.contents, l_index.contents)
@@ -153,20 +153,20 @@ and c_BasicProfileActionScriptCondition__m_addProcessorNodes_1__pO = (jp_this, j
             throw(JBreak)
           }
           if (jm_compareTo_1__hS(jm_getNodeName_0(l_processorActionItemNode.contents), c_GenericProfileActionScriptInputData__sget_NAME()) == 0.0) {
-            ignore(jm_addProcessor_1__hU(this.contents, c_ProfileActionScriptInputFactory__s_getInstance_1__hO(l_processorActionItemNode.contents)))
+            ignore(jm_addProcessor_1__hU(this.contents, c_ProfileActionScriptInputFactory__s_getInstance_1__hO__xNode(l_processorActionItemNode.contents)))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
           } else if (jm_compareTo_1__hS(jm_getNodeName_0(l_processorActionItemNode.contents), c_GenericProfileActionScriptOutputData__sget_NAME()) == 0.0) {
-            ignore(jm_addProcessor_1__hU(this.contents, c_ProfileActionScriptOutputFactory__s_getInstance_1__hO(l_processorActionItemNode.contents)))
+            ignore(jm_addProcessor_1__hU(this.contents, c_ProfileActionScriptOutputFactory__s_getInstance_1__hO__xNode(l_processorActionItemNode.contents)))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
           }
-        if !((jfirst_N72930.contents != 0.0)) {
+        if !((jfirst_N74058.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N72930 := 0.0
+        jfirst_N74058 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -217,11 +217,11 @@ and c_BasicProfileActionScriptCondition__new_1 = (jp_p_label) => {
 and c_BasicProfileActionScriptCondition__m_init_0 = (jp_this) => {
   let this = ref(jp_this)
   try {
-    ignore(jm_setProfileActionProcessorInterfaceVector_1__hO(this.contents, c_BasicArrayListD__new_0()))
+    ignore(jm_setProfileActionProcessorInterfaceVector_1__hO__xBasicArrayListD(this.contents, c_BasicArrayListD__new_0()))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setProfileActionConditionInterfaceVector_1__hO(this.contents, c_BasicArrayListD__new_0()))
+    ignore(jm_setProfileActionConditionInterfaceVector_1__hO__xBasicArrayListD(this.contents, c_BasicArrayListD__new_0()))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -277,15 +277,15 @@ and c_BasicProfileActionScriptCondition__m_getConditionJPopupMenu_0 = (jp_this) 
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_add_1__hO(l_jMenu.contents, l_jMenuItemColorAt.contents))
+    ignore(jm_add_1__hO__xJMenuItem(l_jMenu.contents, l_jMenuItemColorAt.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_add_1__hO(l_jMenu.contents, l_jMenuItemAlways.contents))
+    ignore(jm_add_1__hO__xJMenuItem(l_jMenu.contents, l_jMenuItemAlways.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_add_1__hO(l_jMenu.contents, l_jMenuItemTimeInterval.contents))
+    ignore(jm_add_1__hO__xJMenuItem(l_jMenu.contents, l_jMenuItemTimeInterval.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -329,15 +329,15 @@ and c_BasicProfileActionScriptCondition__m_getInputJPopupMenu_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_add_1__hO(l_jMenu.contents, l_jMenuItemKey.contents))
+    ignore(jm_add_1__hO__xJMenuItem(l_jMenu.contents, l_jMenuItemKey.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_add_1__hO(l_jMenu.contents, l_jMenuItemMouse.contents))
+    ignore(jm_add_1__hO__xJMenuItem(l_jMenu.contents, l_jMenuItemMouse.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_add_1__hO(l_jMenu.contents, l_jMenuItemJoystick.contents))
+    ignore(jm_add_1__hO__xJMenuItem(l_jMenu.contents, l_jMenuItemJoystick.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -363,7 +363,7 @@ and c_BasicProfileActionScriptCondition__m_getOutputJPopupMenu_0 = (jp_this) => 
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_add_1__hO(l_jMenu.contents, l_jMenuItemImage.contents))
+    ignore(jm_add_1__hO__xJMenuItem(l_jMenu.contents, l_jMenuItemImage.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -372,7 +372,7 @@ and c_BasicProfileActionScriptCondition__m_getOutputJPopupMenu_0 = (jp_this) => 
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicProfileActionScriptCondition__m_addProcessor_1__pO = (jp_this, jp_p_profileActionProcessorInterface) => {
+and c_BasicProfileActionScriptCondition__m_addProcessor_1__pO__xProfileActionScriptProcessorInterface = (jp_this, jp_p_profileActionProcessorInterface) => {
   let this = ref(jp_this)
   let p_profileActionProcessorInterface = ref(jp_p_profileActionProcessorInterface)
   let l_profileActionProcessorInterface = ref(0.0)
@@ -382,11 +382,11 @@ and c_BasicProfileActionScriptCondition__m_addProcessor_1__pO = (jp_this, jp_p_p
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_add_1__hO(jm_getProfileActionProcessorInterfaceVector_0(this.contents), l_profileActionProcessorInterface.contents))
+    ignore(jm_add_1__hO__xProfileActionScriptProcessorInterface(jm_getProfileActionProcessorInterfaceVector_0(this.contents), l_profileActionProcessorInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_add_1__hO(this.contents, l_profileActionProcessorInterface.contents))
+    ignore(jm_add_1__hO__xProfileActionScriptProcessorInterface(this.contents, l_profileActionProcessorInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -395,7 +395,7 @@ and c_BasicProfileActionScriptCondition__m_addProcessor_1__pO = (jp_this, jp_p_p
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicProfileActionScriptCondition__m_removeProcessor_1__pO = (jp_this, jp_p_profileActionProcessorInterface) => {
+and c_BasicProfileActionScriptCondition__m_removeProcessor_1__pO__xProfileActionScriptProcessorInterface = (jp_this, jp_p_profileActionProcessorInterface) => {
   let this = ref(jp_this)
   let p_profileActionProcessorInterface = ref(jp_p_profileActionProcessorInterface)
   let l_profileActionProcessorInterface = ref(0.0)
@@ -405,11 +405,11 @@ and c_BasicProfileActionScriptCondition__m_removeProcessor_1__pO = (jp_this, jp_
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_remove_1__hO(jm_getProfileActionProcessorInterfaceVector_0(this.contents), l_profileActionProcessorInterface.contents))
+    ignore(jm_remove_1__hO__xProfileActionScriptProcessorInterface(jm_getProfileActionProcessorInterfaceVector_0(this.contents), l_profileActionProcessorInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_remove_1__hO(this.contents, l_profileActionProcessorInterface.contents))
+    ignore(jm_remove_1__hO__xProfileActionScriptProcessorInterface(this.contents, l_profileActionProcessorInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -418,7 +418,7 @@ and c_BasicProfileActionScriptCondition__m_removeProcessor_1__pO = (jp_this, jp_
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicProfileActionScriptCondition__m_removeCondition_1__pO = (jp_this, jp_p_profileActionScriptNodeInterface) => {
+and c_BasicProfileActionScriptCondition__m_removeCondition_1__pO__xProfileActionScriptNodeInterface = (jp_this, jp_p_profileActionScriptNodeInterface) => {
   let this = ref(jp_this)
   let p_profileActionScriptNodeInterface = ref(jp_p_profileActionScriptNodeInterface)
   let l_profileActionScriptNodeInterface = ref(0.0)
@@ -428,11 +428,11 @@ and c_BasicProfileActionScriptCondition__m_removeCondition_1__pO = (jp_this, jp_
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_remove_1__hO(jm_getProfileActionConditionInterfaceVector_0(this.contents), l_profileActionScriptNodeInterface.contents))
+    ignore(jm_remove_1__hO__xProfileActionScriptNodeInterface(jm_getProfileActionConditionInterfaceVector_0(this.contents), l_profileActionScriptNodeInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_remove_1__hO(this.contents, l_profileActionScriptNodeInterface.contents))
+    ignore(jm_remove_1__hO__xProfileActionScriptNodeInterface(this.contents, l_profileActionScriptNodeInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -441,7 +441,7 @@ and c_BasicProfileActionScriptCondition__m_removeCondition_1__pO = (jp_this, jp_
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicProfileActionScriptCondition__m_addCondition_1__pO = (jp_this, jp_p_profileActionScriptNodeInterface) => {
+and c_BasicProfileActionScriptCondition__m_addCondition_1__pO__xProfileActionScriptNodeInterface = (jp_this, jp_p_profileActionScriptNodeInterface) => {
   let this = ref(jp_this)
   let p_profileActionScriptNodeInterface = ref(jp_p_profileActionScriptNodeInterface)
   let l_profileActionScriptNodeInterface = ref(0.0)
@@ -451,11 +451,11 @@ and c_BasicProfileActionScriptCondition__m_addCondition_1__pO = (jp_this, jp_p_p
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_add_1__hO(jm_getProfileActionConditionInterfaceVector_0(this.contents), l_profileActionScriptNodeInterface.contents))
+    ignore(jm_add_1__hO__xProfileActionScriptNodeInterface(jm_getProfileActionConditionInterfaceVector_0(this.contents), l_profileActionScriptNodeInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_add_1__hO(this.contents, l_profileActionScriptNodeInterface.contents))
+    ignore(jm_add_1__hO__xProfileActionScriptNodeInterface(this.contents, l_profileActionScriptNodeInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -464,7 +464,7 @@ and c_BasicProfileActionScriptCondition__m_addCondition_1__pO = (jp_this, jp_p_p
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicProfileActionScriptCondition__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_BasicProfileActionScriptCondition__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -472,11 +472,11 @@ and c_BasicProfileActionScriptCondition__m_toXmlNode_1__pO = (jp_this, jp_p_docu
   let l_profileActionConditionInterfaceVector = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N75417 = ref(0.0)
+  let jfirst_N76545 = ref(0.0)
   let l_profileActionConditionInterface = ref(0.0)
   let l_profileActionProcessorInterfaceVector = ref(0.0)
   let l_size2 = ref(0.0)
-  let jfirst_N75698 = ref(0.0)
+  let jfirst_N76826 = ref(0.0)
   let l_profileActionProcessorInterface = ref(0.0)
   try {
     l_document := p_document.contents
@@ -493,25 +493,25 @@ and c_BasicProfileActionScriptCondition__m_toXmlNode_1__pO = (jp_this, jp_p_docu
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N75417 := 1.0
-    if !((jfirst_N75417.contents != 0.0)) {
+    jfirst_N76545 := 1.0
+    if !((jfirst_N76545.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N75417 := 0.0
+    jfirst_N76545 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_profileActionConditionInterface := jm_get_1__hI(l_profileActionConditionInterfaceVector.contents, l_index.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_appendChild_1__hU(l_node.contents, jm_toXmlNode_1__hO(l_profileActionConditionInterface.contents, l_document.contents)))
+          ignore(jm_appendChild_1__hU(l_node.contents, jm_toXmlNode_1__hO__xDocument(l_profileActionConditionInterface.contents, l_document.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N75417.contents != 0.0)) {
+        if !((jfirst_N76545.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N75417 := 0.0
+        jfirst_N76545 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -528,25 +528,25 @@ and c_BasicProfileActionScriptCondition__m_toXmlNode_1__pO = (jp_this, jp_p_docu
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N75698 := 1.0
-    if !((jfirst_N75698.contents != 0.0)) {
+    jfirst_N76826 := 1.0
+    if !((jfirst_N76826.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N75698 := 0.0
+    jfirst_N76826 := 0.0
     try {
       while !(!((l_index.contents < l_size2.contents))) {
           l_profileActionProcessorInterface := jm_get_1__hI(l_profileActionProcessorInterfaceVector.contents, l_index.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_appendChild_1__hU(l_node.contents, jm_toXmlNode_1__hO(l_profileActionProcessorInterface.contents, l_document.contents)))
+          ignore(jm_appendChild_1__hU(l_node.contents, jm_toXmlNode_1__hO__xDocument(l_profileActionProcessorInterface.contents, l_document.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N75698.contents != 0.0)) {
+        if !((jfirst_N76826.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N75698 := 0.0
+        jfirst_N76826 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -563,7 +563,7 @@ and c_BasicProfileActionScriptCondition__m_getProfileActionConditionInterfaceVec
   let this = ref(jp_this)
     c_BasicProfileActionScriptCondition__uget_profileActionConditionInterfaceVector(this.contents)
 }
-and c_BasicProfileActionScriptCondition__m_setProfileActionConditionInterfaceVector_1__pO = (jp_this, jp_p_profileActionConditionInterfaceVector) => {
+and c_BasicProfileActionScriptCondition__m_setProfileActionConditionInterfaceVector_1__pO__xBasicArrayList = (jp_this, jp_p_profileActionConditionInterfaceVector) => {
   let this = ref(jp_this)
   let p_profileActionConditionInterfaceVector = ref(jp_p_profileActionConditionInterfaceVector)
   let l_profileActionConditionInterfaceVector = ref(0.0)
@@ -571,7 +571,7 @@ and c_BasicProfileActionScriptCondition__m_setProfileActionConditionInterfaceVec
     ignore(c_BasicProfileActionScriptCondition__uset_profileActionConditionInterfaceVector(this.contents, l_profileActionConditionInterfaceVector.contents))
     0.0
 }
-and c_BasicProfileActionScriptCondition__m_actionPerformed_1__pO = (jp_this, jp_p_actionEvent) => {
+and c_BasicProfileActionScriptCondition__m_actionPerformed_1__pO__xActionEvent = (jp_this, jp_p_actionEvent) => {
   let this = ref(jp_this)
   let p_actionEvent = ref(jp_p_actionEvent)
   let l_actionEvent = ref(0.0)
@@ -579,7 +579,7 @@ and c_BasicProfileActionScriptCondition__m_actionPerformed_1__pO = (jp_this, jp_
   let l_e = ref(0.0)
   try {
     l_actionEvent := p_actionEvent.contents
-    ignore(c_ProfileActionScriptItem__m_actionPerformed_1__hO(this.contents, l_actionEvent.contents))
+    ignore(c_ProfileActionScriptItem__m_actionPerformed_1__hO__xActionEvent(this.contents, l_actionEvent.contents))
     try {
       while !((jexc.contents != 0.0)) {
           if (jm_compareTo_1__hU(jm_getActionCommand_0(l_actionEvent.contents), c_BasicProfileActionScriptCondition__uget_DELETE(this.contents)) == 0.0) {
@@ -598,7 +598,7 @@ and c_BasicProfileActionScriptCondition__m_actionPerformed_1__pO = (jp_this, jp_
               }
             }
           } else if (jm_compareTo_1__hU(jm_getActionCommand_0(l_actionEvent.contents), c_BasicProfileActionScriptCondition__uget_NEW_COLOR_AT(this.contents)) == 0.0) {
-            ignore(jm_addCondition_1__hO(this.contents, c_ColorAtActionScriptCondition__new_0()))
+            ignore(jm_addCondition_1__hO__xColorAtActionScriptCondition(this.contents, c_ColorAtActionScriptCondition__new_0()))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -607,7 +607,7 @@ and c_BasicProfileActionScriptCondition__m_actionPerformed_1__pO = (jp_this, jp_
               throw(JBreak)
             }
           } else if (jm_compareTo_1__hU(jm_getActionCommand_0(l_actionEvent.contents), c_BasicProfileActionScriptCondition__uget_NEW_ALWAYS(this.contents)) == 0.0) {
-            ignore(jm_addCondition_1__hO(this.contents, c_AlwaysActionScriptCondition__new_0()))
+            ignore(jm_addCondition_1__hO__xAlwaysActionScriptCondition(this.contents, c_AlwaysActionScriptCondition__new_0()))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -616,7 +616,7 @@ and c_BasicProfileActionScriptCondition__m_actionPerformed_1__pO = (jp_this, jp_
               throw(JBreak)
             }
           } else if (jm_compareTo_1__hU(jm_getActionCommand_0(l_actionEvent.contents), c_BasicProfileActionScriptCondition__uget_NEW_TIME_INTERVAL(this.contents)) == 0.0) {
-            ignore(jm_addCondition_1__hO(this.contents, c_TimeIntervalActionScriptCondition__new_0()))
+            ignore(jm_addCondition_1__hO__xTimeIntervalActionScriptCondition(this.contents, c_TimeIntervalActionScriptCondition__new_0()))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -625,7 +625,7 @@ and c_BasicProfileActionScriptCondition__m_actionPerformed_1__pO = (jp_this, jp_
               throw(JBreak)
             }
           } else if (jm_compareTo_1__hU(jm_getActionCommand_0(l_actionEvent.contents), c_BasicProfileActionScriptCondition__uget_NEW_KEY_INPUT(this.contents)) == 0.0) {
-            ignore(jm_addProcessor_1__hO(this.contents, c_KeyboardActionScriptInput__new_0()))
+            ignore(jm_addProcessor_1__hO__xKeyboardActionScriptInput(this.contents, c_KeyboardActionScriptInput__new_0()))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -634,7 +634,7 @@ and c_BasicProfileActionScriptCondition__m_actionPerformed_1__pO = (jp_this, jp_
               throw(JBreak)
             }
           } else if (jm_compareTo_1__hU(jm_getActionCommand_0(l_actionEvent.contents), c_BasicProfileActionScriptCondition__uget_NEW_MOUSE_INPUT(this.contents)) == 0.0) {
-            ignore(jm_addProcessor_1__hO(this.contents, c_MouseActionScriptInput__new_0()))
+            ignore(jm_addProcessor_1__hO__xMouseActionScriptInput(this.contents, c_MouseActionScriptInput__new_0()))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -643,7 +643,7 @@ and c_BasicProfileActionScriptCondition__m_actionPerformed_1__pO = (jp_this, jp_
               throw(JBreak)
             }
           } else if (jm_compareTo_1__hU(jm_getActionCommand_0(l_actionEvent.contents), c_BasicProfileActionScriptCondition__uget_NEW_IMAGE_OUTPUT(this.contents)) == 0.0) {
-            ignore(jm_addProcessor_1__hO(this.contents, c_ImageActionScriptOutput__new_0()))
+            ignore(jm_addProcessor_1__hO__xImageActionScriptOutput(this.contents, c_ImageActionScriptOutput__new_0()))
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -653,7 +653,7 @@ and c_BasicProfileActionScriptCondition__m_actionPerformed_1__pO = (jp_this, jp_
             }
           }
           throw(JBreak)
-        ignore(c_ProfileActionScriptItem__m_actionPerformed_1__hO(this.contents, l_actionEvent.contents))
+        ignore(c_ProfileActionScriptItem__m_actionPerformed_1__hO__xActionEvent(this.contents, l_actionEvent.contents))
       }
     } catch {
     | JBreak => ()
@@ -678,7 +678,7 @@ and c_BasicProfileActionScriptCondition__m_getProfileActionProcessorInterfaceVec
   let this = ref(jp_this)
     c_BasicProfileActionScriptCondition__uget_profileActionProcessorInterfaceVector(this.contents)
 }
-and c_BasicProfileActionScriptCondition__m_setProfileActionProcessorInterfaceVector_1__pO = (jp_this, jp_p_profileActionProcessorInterfaceVector) => {
+and c_BasicProfileActionScriptCondition__m_setProfileActionProcessorInterfaceVector_1__pO__xBasicArrayList = (jp_this, jp_p_profileActionProcessorInterfaceVector) => {
   let this = ref(jp_this)
   let p_profileActionProcessorInterfaceVector = ref(jp_p_profileActionProcessorInterfaceVector)
   let l_profileActionProcessorInterfaceVector = ref(0.0)
@@ -698,7 +698,7 @@ and c_BasicProfileActionScriptCondition__m_updateTree_0 = (jp_this) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_expandPath_1__hO(jm_getActionScriptJTree_0(jm_getJTreeInterface_0(c_JTreeInterfaceFactory__s_getInstance_0())), l_treePath.contents))
+    ignore(jm_expandPath_1__hO__xTreePath(jm_getActionScriptJTree_0(jm_getJTreeInterface_0(c_JTreeInterfaceFactory__s_getInstance_0())), l_treePath.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -707,14 +707,14 @@ and c_BasicProfileActionScriptCondition__m_updateTree_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicProfileActionScriptCondition__m_shouldProcess_1__pO = (jp_this, jp_p_frame) => {
+and c_BasicProfileActionScriptCondition__m_shouldProcess_1__pO__xLong = (jp_this, jp_p_frame) => {
   let this = ref(jp_this)
   let p_frame = ref(jp_p_frame)
   let l_frame = ref(0.0)
   let l_profileActionConditionInterfaceVector = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N77408 = ref(0.0)
+  let jfirst_N78536 = ref(0.0)
   let l_profileActionScriptConditionInterface = ref(0.0)
   try {
     l_frame := p_frame.contents
@@ -727,24 +727,24 @@ and c_BasicProfileActionScriptCondition__m_shouldProcess_1__pO = (jp_this, jp_p_
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N77408 := 1.0
-    if !((jfirst_N77408.contents != 0.0)) {
+    jfirst_N78536 := 1.0
+    if !((jfirst_N78536.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N77408 := 0.0
+    jfirst_N78536 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_profileActionScriptConditionInterface := jm_get_1__hI(l_profileActionConditionInterfaceVector.contents, l_index.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          if (jnot(jm_shouldProcess_1__hO(l_profileActionScriptConditionInterface.contents, l_frame.contents)) != 0.0) {
+          if (jnot(jm_shouldProcess_1__hO__xLong(l_profileActionScriptConditionInterface.contents, l_frame.contents)) != 0.0) {
             throw(JReturn(0.0))
           }
-        if !((jfirst_N77408.contents != 0.0)) {
+        if !((jfirst_N78536.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N77408 := 0.0
+        jfirst_N78536 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -757,14 +757,14 @@ and c_BasicProfileActionScriptCondition__m_shouldProcess_1__pO = (jp_this, jp_p_
   | JReturn(jrv) => jrv
   }
 }
-and c_BasicProfileActionScriptCondition__m_process_1__pO = (jp_this, jp_p_frame) => {
+and c_BasicProfileActionScriptCondition__m_process_1__pO__xLong = (jp_this, jp_p_frame) => {
   let this = ref(jp_this)
   let p_frame = ref(jp_p_frame)
   let l_frame = ref(0.0)
   let l_profileActionProcessorInterfaceVector = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N77883 = ref(0.0)
+  let jfirst_N79011 = ref(0.0)
   let l_profileActionScriptProcessorInterface = ref(0.0)
   try {
     l_frame := p_frame.contents
@@ -781,25 +781,25 @@ and c_BasicProfileActionScriptCondition__m_process_1__pO = (jp_this, jp_p_frame)
       throw(JReturn(0.0))
     }
     l_index := 0.0
-    jfirst_N77883 := 1.0
-    if !((jfirst_N77883.contents != 0.0)) {
+    jfirst_N79011 := 1.0
+    if !((jfirst_N79011.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N77883 := 0.0
+    jfirst_N79011 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_profileActionScriptProcessorInterface := jm_get_1__hI(l_profileActionProcessorInterfaceVector.contents, l_index.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_process_1__hO(l_profileActionScriptProcessorInterface.contents, l_frame.contents))
+          ignore(jm_process_1__hO__xLong(l_profileActionScriptProcessorInterface.contents, l_frame.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-        if !((jfirst_N77883.contents != 0.0)) {
+        if !((jfirst_N79011.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N77883 := 0.0
+        jfirst_N79011 := 0.0
       }
     } catch {
     | JBreak => ()

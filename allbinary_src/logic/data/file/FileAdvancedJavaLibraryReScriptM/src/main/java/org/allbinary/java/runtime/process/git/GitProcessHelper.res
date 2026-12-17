@@ -122,7 +122,7 @@ and c_GitProcessHelper__m_trackedFiles_3__pSSS = (jp_this, jp_p_rootAsString, jp
   let l_start = ref(0.0)
   let l_relativePath = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N78428 = ref(0.0)
+  let jfirst_N78436 = ref(0.0)
   try {
     l_rootAsString := p_rootAsString.contents
     l_pathspec := p_pathspec.contents
@@ -152,11 +152,11 @@ and c_GitProcessHelper__m_trackedFiles_3__pSSS = (jp_this, jp_p_rootAsString, jp
     l_start := 0.0
     l_relativePath := 0.0
     l_index := 0.0
-    jfirst_N78428 := 1.0
-    if !((jfirst_N78428.contents != 0.0)) {
+    jfirst_N78436 := 1.0
+    if !((jfirst_N78436.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N78428 := 0.0
+    jfirst_N78436 := 0.0
     try {
       while !(!((l_index.contents < jr_alen(l_output.contents)))) {
           if (jr_aget(l_output.contents, l_index.contents) == 0.0) {
@@ -172,10 +172,10 @@ and c_GitProcessHelper__m_trackedFiles_3__pSSS = (jp_this, jp_p_rootAsString, jp
             }
             l_start := ji((l_index.contents +. 1.0))
           }
-        if !((jfirst_N78428.contents != 0.0)) {
+        if !((jfirst_N78436.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N78428 := 0.0
+        jfirst_N78436 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -188,7 +188,7 @@ and c_GitProcessHelper__m_trackedFiles_3__pSSS = (jp_this, jp_p_rootAsString, jp
   | JReturn(jrv) => jrv
   }
 }
-and c_GitProcessHelper__m_isTracked_1__pO = (jp_this, jp_p_file) => {
+and c_GitProcessHelper__m_isTracked_1__pO__xAbFile = (jp_this, jp_p_file) => {
   let this = ref(jp_this)
   let p_file = ref(jp_p_file)
   let l_file = ref(0.0)
@@ -198,7 +198,7 @@ and c_GitProcessHelper__m_isTracked_1__pO = (jp_this, jp_p_file) => {
   let l_e = ref(0.0)
   try {
     l_file := p_file.contents
-    l_nativeFile := c_AbFileNativeUtil__s_get_1__hO(l_file.contents)
+    l_nativeFile := c_AbFileNativeUtil__s_get_1__hO__xAbFile(l_file.contents)
     try {
       while !((jexc.contents != 0.0)) {
           l_parentFile := jm_getParentFile_0(l_nativeFile.contents)
@@ -215,7 +215,7 @@ and c_GitProcessHelper__m_isTracked_1__pO = (jp_this, jp_p_file) => {
           }
           throw(JReturn(((jm_waitFor_0(l_process.contents) == 0.0) ? 1.0 : 0.0)))
           throw(JBreak)
-        l_nativeFile := c_AbFileNativeUtil__s_get_1__hO(l_file.contents)
+        l_nativeFile := c_AbFileNativeUtil__s_get_1__hO__xAbFile(l_file.contents)
       }
     } catch {
     | JBreak => ()

@@ -101,7 +101,7 @@ and c_UniqueIdGenerator__m_initialize_1__pI = (jp_this, jp_p_value) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_insert_1__hO(c_UniqueIdGenerator__uget_idGeneratorEntity(this.contents), l_vector.contents))
+          ignore(jm_insert_1__hO__xBasicArrayList(c_UniqueIdGenerator__uget_idGeneratorEntity(this.contents), l_vector.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -158,7 +158,7 @@ and c_UniqueIdGenerator__m_getNext_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_update_2__hSO(c_UniqueIdGenerator__uget_idGeneratorEntity(this.contents), c_UniqueIdGenerator__uget_name(this.contents), l_newValue.contents))
+          ignore(jm_update_2__hSO__xString_Long(c_UniqueIdGenerator__uget_idGeneratorEntity(this.contents), c_UniqueIdGenerator__uget_name(this.contents), l_newValue.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

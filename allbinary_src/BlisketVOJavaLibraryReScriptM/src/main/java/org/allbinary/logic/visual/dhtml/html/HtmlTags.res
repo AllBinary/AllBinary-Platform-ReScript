@@ -68,13 +68,13 @@ and c_HtmlTags__m_get_1__pI = (jp_this, jp_p_index) => {
     l_index := p_index.contents
     jm_get_1__hI(c_HtmlTags__uget_htmlTagVector(this.contents), l_index.contents)
 }
-and c_HtmlTags__m_add_1__pO = (jp_this, jp_p_htmlTag) => {
+and c_HtmlTags__m_add_1__pO__xHtmlTag = (jp_this, jp_p_htmlTag) => {
   let this = ref(jp_this)
   let p_htmlTag = ref(jp_p_htmlTag)
   let l_htmlTag = ref(0.0)
   try {
     l_htmlTag := p_htmlTag.contents
-    ignore(jm_add_1__hO(c_HtmlTags__uget_htmlTagVector(this.contents), l_htmlTag.contents))
+    ignore(jm_add_1__hO__xHtmlTag(c_HtmlTags__uget_htmlTagVector(this.contents), l_htmlTag.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

@@ -89,7 +89,7 @@ and c_TrackballGameInputMotionEventProcessor__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_TrackballGameInputMotionEventProcessor__m_process_1__pO = (jp_this, jp_p_motionEvent) => {
+and c_TrackballGameInputMotionEventProcessor__m_process_1__pO__xMotionEvent = (jp_this, jp_p_motionEvent) => {
   let this = ref(jp_this)
   let p_motionEvent = ref(jp_p_motionEvent)
   let l_motionEvent = ref(0.0)

@@ -67,7 +67,7 @@ and c_CustomCustomItem__new_3 = (jp_p_label, jp_p_backgroundBasicColor, jp_p_for
   | JReturn(jrv) => jrv
   }
 }
-and c_CustomCustomItem__m_updateMeasurement_1__pO = (jp_this, jp_p_graphics) => {
+and c_CustomCustomItem__m_updateMeasurement_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)

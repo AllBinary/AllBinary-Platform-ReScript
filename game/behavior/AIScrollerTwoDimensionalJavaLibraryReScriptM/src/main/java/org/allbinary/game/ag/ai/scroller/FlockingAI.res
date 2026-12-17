@@ -78,7 +78,7 @@ and c_FlockingAI__new_3 = (jp_p_hashtable, jp_p_ownerLayerInterface, jp_p_gameIn
   | JReturn(jrv) => jrv
   }
 }
-and c_FlockingAI__m_processAI_1__pO = (jp_this, jp_p_allBinaryLayerManager) => {
+and c_FlockingAI__m_processAI_1__pO__xAllBinaryLayerManager = (jp_this, jp_p_allBinaryLayerManager) => {
   let this = ref(jp_this)
   let p_allBinaryLayerManager = ref(jp_p_allBinaryLayerManager)
   let l_allBinaryLayerManager = ref(0.0)
@@ -90,7 +90,7 @@ and c_FlockingAI__m_processAI_1__pO = (jp_this, jp_p_allBinaryLayerManager) => {
   let l_allBinaryLayer = ref(0.0)
   let l_ownerLayerInterface = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N80771 = ref(0.0)
+  let jfirst_N80907 = ref(0.0)
   let l_distance = ref(0.0)
   try {
     l_allBinaryLayerManager := p_allBinaryLayerManager.contents
@@ -111,11 +111,11 @@ and c_FlockingAI__m_processAI_1__pO = (jp_this, jp_p_allBinaryLayerManager) => {
     l_allBinaryLayer := 0.0
     l_ownerLayerInterface := 0.0
     l_index := 0.0
-    jfirst_N80771 := 1.0
-    if !((jfirst_N80771.contents != 0.0)) {
+    jfirst_N80907 := 1.0
+    if !((jfirst_N80907.contents != 0.0)) {
       l_index := ji((l_index.contents +. 1.0))
     }
-    jfirst_N80771 := 0.0
+    jfirst_N80907 := 0.0
     try {
       while !(!((l_index.contents < l_size.contents))) {
           l_allBinaryLayer := jm_get_1__hI(l_list.contents, l_index.contents)
@@ -123,7 +123,7 @@ and c_FlockingAI__m_processAI_1__pO = (jp_this, jp_p_allBinaryLayerManager) => {
             throw(JBreak)
           }
           if (jm_getType_0(l_allBinaryLayer.contents) != c_WeaponLayer__s_getStaticType_0()) {
-            l_distance := jm_getXYDistance_1__hO(this.contents, l_allBinaryLayer.contents)
+            l_distance := jm_getXYDistance_1__hO__xAllBinaryLayer(this.contents, l_allBinaryLayer.contents)
             if (jexc.contents != 0.0) {
               throw(JBreak)
             }
@@ -135,10 +135,10 @@ and c_FlockingAI__m_processAI_1__pO = (jp_this, jp_p_allBinaryLayerManager) => {
               }
             }
           }
-        if !((jfirst_N80771.contents != 0.0)) {
+        if !((jfirst_N80907.contents != 0.0)) {
           l_index := ji((l_index.contents +. 1.0))
         }
-        jfirst_N80771 := 0.0
+        jfirst_N80907 := 0.0
       }
     } catch {
     | JBreak => ()
@@ -180,7 +180,7 @@ and c_FlockingAI__m_processAI_1__pO = (jp_this, jp_p_allBinaryLayerManager) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_FlockingAI__m_getXYDistance_1__pO = (jp_this, jp_p_allBinaryLayer) => {
+and c_FlockingAI__m_getXYDistance_1__pO__xAllBinaryLayer = (jp_this, jp_p_allBinaryLayer) => {
   let this = ref(jp_this)
   let p_allBinaryLayer = ref(jp_p_allBinaryLayer)
   let l_allBinaryLayer = ref(0.0)

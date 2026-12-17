@@ -77,7 +77,7 @@ and c_Unit1DecalGameResources__init_0 = (jp_this) => {
     l_SIZE_FIVE := l_SMALL.contents
     l_SIZE_SIX := l_SMALL.contents
     l_SIZE := jr_arrayOfL([l_SMALL.contents, l_MEDIUM.contents, l_SIZE_FOUR.contents, l_SIZE_FIVE.contents, l_SIZE_SIX.contents])
-    ignore(c_BasicGameResources__m_init_2__hSA(this.contents, l_ROOT.contents, l_SIZE.contents))
+    ignore(c_BasicGameResources__m_init_2__hSA__xString_StringA(this.contents, l_ROOT.contents, l_SIZE.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

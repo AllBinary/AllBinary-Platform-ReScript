@@ -98,7 +98,7 @@ and c_BasicEmailInfo__m_getEmailServerConfigurationInterface_0 = (jp_this) => {
   let this = ref(jp_this)
     c_BasicEmailInfo__uget_emailServerConfigurationInterface(this.contents)
 }
-and c_BasicEmailInfo__m_setEmailServerConfigurationInterface_1__pO = (jp_this, jp_p_emailServerConfigurationInterface) => {
+and c_BasicEmailInfo__m_setEmailServerConfigurationInterface_1__pO__xEmailServerConfigurationInterface = (jp_this, jp_p_emailServerConfigurationInterface) => {
   let this = ref(jp_this)
   let p_emailServerConfigurationInterface = ref(jp_p_emailServerConfigurationInterface)
   let l_emailServerConfigurationInterface = ref(0.0)

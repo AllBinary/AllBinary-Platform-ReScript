@@ -79,7 +79,7 @@ and c_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_init_1__pI
   | JReturn(jrv) => jrv
   }
 }
-and c_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI = (jp_this, jp_p_imageCache, jp_p_level) => {
+and c_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int = (jp_this, jp_p_imageCache, jp_p_level) => {
   let this = ref(jp_this)
   let p_imageCache = ref(jp_p_imageCache)
   let p_level = ref(jp_p_level)

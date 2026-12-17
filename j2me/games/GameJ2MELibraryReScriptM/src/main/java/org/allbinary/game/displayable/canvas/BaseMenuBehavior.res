@@ -71,7 +71,7 @@ and c_BaseMenuBehavior__s_getInstance_0 = () => {
     ignore(c_BaseMenuBehavior__clinit())
     c_BaseMenuBehavior__sget_instance()
 }
-and c_BaseMenuBehavior__m_onDisplayChangeEvent_2__pOO = (jp_this, jp_p_allBinaryGameCanvas, jp_p_displayChangeEvent) => {
+and c_BaseMenuBehavior__m_onDisplayChangeEvent_2__pOO__xAllBinaryGameCanvas_DisplayChangeEvent = (jp_this, jp_p_allBinaryGameCanvas, jp_p_displayChangeEvent) => {
   let this = ref(jp_this)
   let p_allBinaryGameCanvas = ref(jp_p_allBinaryGameCanvas)
   let p_displayChangeEvent = ref(jp_p_displayChangeEvent)
@@ -81,7 +81,7 @@ and c_BaseMenuBehavior__m_onDisplayChangeEvent_2__pOO = (jp_this, jp_p_allBinary
     l_displayChangeEvent := p_displayChangeEvent.contents
     0.0
 }
-and c_BaseMenuBehavior__m_initSpecialPaint_1__pO = (jp_this, jp_p_allBinaryGameCanvas) => {
+and c_BaseMenuBehavior__m_initSpecialPaint_1__pO__xAllBinaryGameCanvas = (jp_this, jp_p_allBinaryGameCanvas) => {
   let this = ref(jp_this)
   let p_allBinaryGameCanvas = ref(jp_p_allBinaryGameCanvas)
   let l_allBinaryGameCanvas = ref(0.0)
@@ -96,28 +96,28 @@ and c_BaseMenuBehavior__m_initSpecialPaint_1__pO = (jp_this, jp_p_allBinaryGameC
   | JReturn(jrv) => jrv
   }
 }
-and c_BaseMenuBehavior__m_initMenu_1__pO = (jp_this, jp_p_allBinaryGameCanvas) => {
+and c_BaseMenuBehavior__m_initMenu_1__pO__xAllBinaryGameCanvas = (jp_this, jp_p_allBinaryGameCanvas) => {
   let this = ref(jp_this)
   let p_allBinaryGameCanvas = ref(jp_p_allBinaryGameCanvas)
   let l_allBinaryGameCanvas = ref(0.0)
     l_allBinaryGameCanvas := p_allBinaryGameCanvas.contents
     0.0
 }
-and c_BaseMenuBehavior__m_updateMenu_1__pO = (jp_this, jp_p_allBinaryGameCanvas) => {
+and c_BaseMenuBehavior__m_updateMenu_1__pO__xAllBinaryGameCanvas = (jp_this, jp_p_allBinaryGameCanvas) => {
   let this = ref(jp_this)
   let p_allBinaryGameCanvas = ref(jp_p_allBinaryGameCanvas)
   let l_allBinaryGameCanvas = ref(0.0)
     l_allBinaryGameCanvas := p_allBinaryGameCanvas.contents
     0.0
 }
-and c_BaseMenuBehavior__m_popupMenu_1__pO = (jp_this, jp_p_allBinaryGameCanvas) => {
+and c_BaseMenuBehavior__m_popupMenu_1__pO__xAllBinaryGameCanvas = (jp_this, jp_p_allBinaryGameCanvas) => {
   let this = ref(jp_this)
   let p_allBinaryGameCanvas = ref(jp_p_allBinaryGameCanvas)
   let l_allBinaryGameCanvas = ref(0.0)
     l_allBinaryGameCanvas := p_allBinaryGameCanvas.contents
     0.0
 }
-and c_BaseMenuBehavior__m_closeMenu_1__pO = (jp_this, jp_p_allBinaryGameCanvas) => {
+and c_BaseMenuBehavior__m_closeMenu_1__pO__xAllBinaryGameCanvas = (jp_this, jp_p_allBinaryGameCanvas) => {
   let this = ref(jp_this)
   let p_allBinaryGameCanvas = ref(jp_p_allBinaryGameCanvas)
   let l_allBinaryGameCanvas = ref(0.0)

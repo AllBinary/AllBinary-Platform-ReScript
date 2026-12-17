@@ -80,7 +80,7 @@ and c_DisposalUtil__s_getInstance_0 = () => {
     ignore(c_DisposalUtil__clinit())
     c_DisposalUtil__sget_instance()
 }
-and c_DisposalUtil__m_disposeImage_1__pO = (jp_this, jp_p_image) => {
+and c_DisposalUtil__m_disposeImage_1__pO__xImage = (jp_this, jp_p_image) => {
   let this = ref(jp_this)
   let p_image = ref(jp_p_image)
   let l_image = ref(0.0)
@@ -92,7 +92,7 @@ and c_DisposalUtil__m_disposeImage_1__pO = (jp_this, jp_p_image) => {
     } else {
       if (jm_isMutable_0(l_image.contents) != 0.0) {
         l_mutableImage := l_image.contents
-        ignore(jm_disposeResource_1__hO(this.contents, jm_getImage_0(l_mutableImage.contents)))
+        ignore(jm_disposeResource_1__hO__xResource(this.contents, jm_getImage_0(l_mutableImage.contents)))
         if (jexc.contents != 0.0) {
           throw(JReturn(0.0))
         }
@@ -105,7 +105,7 @@ and c_DisposalUtil__m_disposeImage_1__pO = (jp_this, jp_p_image) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_DisposalUtil__m_disposeResource_1__pO = (jp_this, jp_p_resource) => {
+and c_DisposalUtil__m_disposeResource_1__pO__xResource = (jp_this, jp_p_resource) => {
   let this = ref(jp_this)
   let p_resource = ref(jp_p_resource)
   let l_resource = ref(0.0)

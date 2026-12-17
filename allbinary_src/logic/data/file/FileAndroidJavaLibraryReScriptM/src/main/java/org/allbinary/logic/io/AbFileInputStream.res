@@ -117,14 +117,14 @@ and c_AbFileInputStream__m_read_0 = (jp_this) => {
   let this = ref(jp_this)
     jm_read_0(c_AbFileInputStream__uget_fileInputStream(this.contents))
 }
-and c_AbFileInputStream__m_read_1__pA = (jp_this, jp_p_b) => {
+and c_AbFileInputStream__m_read_1__pA__xbyteA = (jp_this, jp_p_b) => {
   let this = ref(jp_this)
   let p_b = ref(jp_p_b)
   let l_b = ref(0.0)
     l_b := p_b.contents
-    jm_read_1__hA(c_AbFileInputStream__uget_fileInputStream(this.contents), l_b.contents)
+    jm_read_1__hA__xbyteA(c_AbFileInputStream__uget_fileInputStream(this.contents), l_b.contents)
 }
-and c_AbFileInputStream__m_read_3__pAII = (jp_this, jp_p_buffer, jp_p_offset, jp_p_count) => {
+and c_AbFileInputStream__m_read_3__pAII__xbyteA_int_int = (jp_this, jp_p_buffer, jp_p_offset, jp_p_count) => {
   let this = ref(jp_this)
   let p_buffer = ref(jp_p_buffer)
   let p_offset = ref(jp_p_offset)
@@ -135,7 +135,7 @@ and c_AbFileInputStream__m_read_3__pAII = (jp_this, jp_p_buffer, jp_p_offset, jp
     l_buffer := p_buffer.contents
     l_offset := p_offset.contents
     l_count := p_count.contents
-    jm_read_3__hAII(c_AbFileInputStream__uget_fileInputStream(this.contents), l_buffer.contents, l_offset.contents, l_count.contents)
+    jm_read_3__hAII__xbyteA_int_int(c_AbFileInputStream__uget_fileInputStream(this.contents), l_buffer.contents, l_offset.contents, l_count.contents)
 }
 and c_AbFileInputStream__m_skip_1__pL = (jp_this, jp_p_n) => {
   let this = ref(jp_this)

@@ -109,7 +109,7 @@ and c_AboutPaintable__new_2 = (jp_p_info, jp_p_developers) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_AboutPaintable__m_updateMeasurement_1__pO = (jp_this, jp_p_graphics) => {
+and c_AboutPaintable__m_updateMeasurement_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -194,7 +194,7 @@ and c_AboutPaintable__m_getPaintableArrayInstance_0 = (jp_this) => {
   let this = ref(jp_this)
     c_AboutPaintable__uget_paintableArray(this.contents)
 }
-and c_AboutPaintable__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_AboutPaintable__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -206,7 +206,7 @@ and c_AboutPaintable__m_paint_1__pO = (jp_this, jp_p_graphics) => {
   let jfirst_N71377 = ref(0.0)
   try {
     l_graphics := p_graphics.contents
-    ignore(jm_process_1__hO(c_AboutPaintable__uget_myFontProcessor(this.contents), l_graphics.contents))
+    ignore(jm_process_1__hO__xGraphics(c_AboutPaintable__uget_myFontProcessor(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

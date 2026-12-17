@@ -84,7 +84,7 @@ and c_RandomRotationFactory__s_getInstance_0 = () => {
     ignore(c_RandomRotationFactory__clinit())
     c_RandomRotationFactory__sget_instance()
 }
-and c_RandomRotationFactory__m_getInstanceList_2__pOI = (jp_this, jp_p_vector, jp_p_howMuch) => {
+and c_RandomRotationFactory__m_getInstanceList_2__pOI__xBasicArrayList_int = (jp_this, jp_p_vector, jp_p_howMuch) => {
   let this = ref(jp_this)
   let p_vector = ref(jp_p_vector)
   let p_howMuch = ref(jp_p_howMuch)

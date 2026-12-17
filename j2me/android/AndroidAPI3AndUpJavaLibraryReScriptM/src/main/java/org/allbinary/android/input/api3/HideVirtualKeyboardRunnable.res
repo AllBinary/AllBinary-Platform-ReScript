@@ -108,7 +108,7 @@ and c_HideVirtualKeyboardRunnable__m_run_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_hideSoftInputFromWindow_2__hOI(l_inputMethodManager.contents, l_token.contents, 0.0))
+          ignore(jm_hideSoftInputFromWindow_2__hOI__xIBinder_int(l_inputMethodManager.contents, l_token.contents, 0.0))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }

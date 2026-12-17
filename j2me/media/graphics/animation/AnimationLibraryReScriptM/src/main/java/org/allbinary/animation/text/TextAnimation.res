@@ -101,7 +101,7 @@ and c_TextAnimation__new_2 = (jp_p_text, jp_p_animationBehavior) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_TextAnimation__m_updateMeasurement_1__pO = (jp_this, jp_p_graphics) => {
+and c_TextAnimation__m_updateMeasurement_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
@@ -143,7 +143,7 @@ and c_TextAnimation__m_nextFrame_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_TextAnimation__m_paintXY_3__pOII = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
+and c_TextAnimation__m_paintXY_3__pOII__xGraphics_int_int = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_x = ref(jp_p_x)
@@ -155,11 +155,11 @@ and c_TextAnimation__m_paintXY_3__pOII = (jp_this, jp_p_graphics, jp_p_x, jp_p_y
     l_graphics := p_graphics.contents
     l_x := p_x.contents
     l_y := p_y.contents
-    ignore(jm_process_1__hO(c_TextAnimation__uget_myFontProcessor(this.contents), l_graphics.contents))
+    ignore(jm_process_1__hO__xGraphics(c_TextAnimation__uget_myFontProcessor(this.contents), l_graphics.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_paintXYNoUpdate_3__hOII(this.contents, l_graphics.contents, l_x.contents, l_y.contents))
+    ignore(jm_paintXYNoUpdate_3__hOII__xGraphics_int_int(this.contents, l_graphics.contents, l_x.contents, l_y.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -168,7 +168,7 @@ and c_TextAnimation__m_paintXY_3__pOII = (jp_this, jp_p_graphics, jp_p_x, jp_p_y
   | JReturn(jrv) => jrv
   }
 }
-and c_TextAnimation__m_paintXYNoUpdate_3__pOII = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
+and c_TextAnimation__m_paintXYNoUpdate_3__pOII__xGraphics_int_int = (jp_this, jp_p_graphics, jp_p_x, jp_p_y) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let p_x = ref(jp_p_x)
@@ -216,7 +216,7 @@ and c_TextAnimation__m_paintXYNoUpdate_3__pOII = (jp_this, jp_p_graphics, jp_p_x
   | JReturn(jrv) => jrv
   }
 }
-and c_TextAnimation__m_setTextWithOnMeasure_2__pSO = (jp_this, jp_p_text, jp_p_textChangeListener) => {
+and c_TextAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener = (jp_this, jp_p_text, jp_p_textChangeListener) => {
   let this = ref(jp_this)
   let p_text = ref(jp_p_text)
   let p_textChangeListener = ref(jp_p_textChangeListener)

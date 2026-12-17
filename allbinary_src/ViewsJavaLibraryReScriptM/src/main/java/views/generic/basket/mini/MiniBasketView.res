@@ -69,7 +69,7 @@ and c_MiniBasketView__new_1 = (jp_p_transformInfoInterface) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_MiniBasketView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_MiniBasketView__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -99,7 +99,7 @@ and c_MiniBasketView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_appendChild_1__hO(l_totalNumberNode.contents, l_totalNumberTextNode.contents))
+          ignore(jm_appendChild_1__hO__xNode(l_totalNumberNode.contents, l_totalNumberTextNode.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -111,7 +111,7 @@ and c_MiniBasketView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_appendChild_1__hO(l_totalWeightNode.contents, l_totalWeightTextNode.contents))
+          ignore(jm_appendChild_1__hO__xNode(l_totalWeightNode.contents, l_totalWeightTextNode.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -123,19 +123,19 @@ and c_MiniBasketView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_appendChild_1__hO(l_subTotalNode.contents, l_subTotalTextNode.contents))
+          ignore(jm_appendChild_1__hO__xNode(l_subTotalNode.contents, l_subTotalTextNode.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_appendChild_1__hO(l_basketNode.contents, l_totalNumberNode.contents))
+          ignore(jm_appendChild_1__hO__xNode(l_basketNode.contents, l_totalNumberNode.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_appendChild_1__hO(l_basketNode.contents, l_totalWeightNode.contents))
+          ignore(jm_appendChild_1__hO__xNode(l_basketNode.contents, l_totalWeightNode.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_appendChild_1__hO(l_basketNode.contents, l_subTotalNode.contents))
+          ignore(jm_appendChild_1__hO__xNode(l_basketNode.contents, l_subTotalNode.contents))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -171,7 +171,7 @@ and c_MiniBasketView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
 and c_MiniBasketView__m_addDomNodeInterfaces_0 = (jp_this) => {
   let this = ref(jp_this)
   try {
-    ignore(jm_addDomNodeInterface_1__hO(this.contents, this.contents))
+    ignore(jm_addDomNodeInterface_1__hO__xDomNodeInterface(this.contents, this.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

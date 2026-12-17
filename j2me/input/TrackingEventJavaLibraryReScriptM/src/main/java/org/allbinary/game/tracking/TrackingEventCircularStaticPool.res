@@ -83,7 +83,7 @@ and c_TrackingEventCircularStaticPool__s_getInstance_0 = () => {
 and c_TrackingEventCircularStaticPool__m_init_0 = (jp_this) => {
   let this = ref(jp_this)
   try {
-    ignore(jm_initAllBinaryEventCircularPool_1__hO(c_TrackingEventCircularStaticPool__uget_EVENT_POOL(this.contents), c_TrackingEventFactory__new_0()))
+    ignore(jm_initAllBinaryEventCircularPool_1__hO__xTrackingEventFactory(c_TrackingEventCircularStaticPool__uget_EVENT_POOL(this.contents), c_TrackingEventFactory__new_0()))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -92,7 +92,7 @@ and c_TrackingEventCircularStaticPool__m_init_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_TrackingEventCircularStaticPool__m_getNextInstance_1__pO = (jp_this, jp_p_layerInterface) => {
+and c_TrackingEventCircularStaticPool__m_getNextInstance_1__pO__xAllBinaryLayer = (jp_this, jp_p_layerInterface) => {
   let this = ref(jp_this)
   let p_layerInterface = ref(jp_p_layerInterface)
   let l_layerInterface = ref(0.0)
@@ -103,7 +103,7 @@ and c_TrackingEventCircularStaticPool__m_getNextInstance_1__pO = (jp_this, jp_p_
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setLayerInterfaceForCircularStaticPool_1__hO(l_trackingEvent.contents, l_layerInterface.contents))
+    ignore(jm_setLayerInterfaceForCircularStaticPool_1__hO__xAllBinaryLayer(l_trackingEvent.contents, l_layerInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

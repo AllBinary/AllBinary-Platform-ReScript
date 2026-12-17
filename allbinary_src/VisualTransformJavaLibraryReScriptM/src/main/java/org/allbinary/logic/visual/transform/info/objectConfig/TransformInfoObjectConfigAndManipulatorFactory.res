@@ -81,7 +81,7 @@ and c_TransformInfoObjectConfigAndManipulatorFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO = (jp_this, jp_p_abeClientInformation, jp_p_transformInfoInterface, jp_p_objectConfigFileAbPath) => {
+and c_TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_AbPath = (jp_this, jp_p_abeClientInformation, jp_p_transformInfoInterface, jp_p_objectConfigFileAbPath) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let p_transformInfoInterface = ref(jp_p_transformInfoInterface)
@@ -95,12 +95,12 @@ and c_TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO = (j
     l_abeClientInformation := p_abeClientInformation.contents
     l_transformInfoInterface := p_transformInfoInterface.contents
     l_objectConfigFileAbPath := p_objectConfigFileAbPath.contents
-    l_data := jm_get_1__hO(c_CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(c_TransformInfoObjectConfigData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(c_TransformInfoObjectConfigData__s_getInstance_0())), l_objectConfigFileAbPath.contents)
+    l_data := jm_get_1__hO__xAbPath(c_CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(c_TransformInfoObjectConfigData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(c_TransformInfoObjectConfigData__s_getInstance_0())), l_objectConfigFileAbPath.contents)
     try {
       while !((jexc.contents != 0.0)) {
           throw(JReturn(jm_getInstance_3__hOOU(this.contents, l_abeClientInformation.contents, l_transformInfoInterface.contents, c_DomDocumentHelper__s_create_1__hS(l_data.contents))))
           throw(JBreak)
-        l_data := jm_get_1__hO(c_CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(c_TransformInfoObjectConfigData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(c_TransformInfoObjectConfigData__s_getInstance_0())), l_objectConfigFileAbPath.contents)
+        l_data := jm_get_1__hO__xAbPath(c_CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(c_TransformInfoObjectConfigData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(c_TransformInfoObjectConfigData__s_getInstance_0())), l_objectConfigFileAbPath.contents)
       }
     } catch {
     | JBreak => ()
@@ -127,7 +127,7 @@ and c_TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO = (j
   | JReturn(jrv) => jrv
   }
 }
-and c_TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_2__pOO = (jp_this, jp_p_abeClientInformation, jp_p_transformInfoInterface) => {
+and c_TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_TransformInfoInterface = (jp_this, jp_p_abeClientInformation, jp_p_transformInfoInterface) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let p_transformInfoInterface = ref(jp_p_transformInfoInterface)
@@ -182,7 +182,7 @@ and c_TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_2__pOO = (jp
   | JReturn(jrv) => jrv
   }
 }
-and c_TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO = (jp_this, jp_p_abeClientInformation, jp_p_transformInfoInterface, jp_p_document) => {
+and c_TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_Document = (jp_this, jp_p_abeClientInformation, jp_p_transformInfoInterface, jp_p_document) => {
   let this = ref(jp_this)
   let p_abeClientInformation = ref(jp_p_abeClientInformation)
   let p_transformInfoInterface = ref(jp_p_transformInfoInterface)

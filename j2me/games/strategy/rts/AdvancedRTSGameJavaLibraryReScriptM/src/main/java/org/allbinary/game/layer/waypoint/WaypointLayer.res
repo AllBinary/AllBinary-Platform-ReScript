@@ -67,11 +67,11 @@ and c_WaypointLayer__init_10 = (jp_this, jp_p_remoteInfo, jp_p_parentLayer, jp_p
       throw(JReturn(0.0))
     }
     ignore(c_WaypointLayer__initFields(this.contents))
-    ignore(jm_setCollidableInferface_1__hO(this.contents, c_CollidableWaypointBehavior__new_1(1.0)))
+    ignore(jm_setCollidableInferface_1__hO__xCollidableWaypointBehavior(this.contents, c_CollidableWaypointBehavior__new_1(1.0)))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    ignore(jm_setWaypoint_1__hO(jm_getWaypointBehavior_0(this.contents), c_Waypoint__new_2(this.contents, c_AttackSound__s_getInstance_0())))
+    ignore(jm_setWaypoint_1__hO__xWaypoint(jm_getWaypointBehavior_0(this.contents), c_Waypoint__new_2(this.contents, c_AttackSound__s_getInstance_0())))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -108,14 +108,14 @@ and c_WaypointLayer__new_10 = (jp_p_remoteInfo, jp_p_parentLayer, jp_p_groupInte
   | JReturn(jrv) => jrv
   }
 }
-and c_WaypointLayer__m_construct_1__pO = (jp_this, jp_p_rtsPlayerLayerInterface) => {
+and c_WaypointLayer__m_construct_1__pO__xRTSPlayerLayerInterface = (jp_this, jp_p_rtsPlayerLayerInterface) => {
   let this = ref(jp_this)
   let p_rtsPlayerLayerInterface = ref(jp_p_rtsPlayerLayerInterface)
   let l_rtsPlayerLayerInterface = ref(0.0)
   try {
     l_rtsPlayerLayerInterface := p_rtsPlayerLayerInterface.contents
     ignore(c_WaypointLayer__uset_percentCompleteP(this.contents, 100.0))
-    ignore(jm_initVisibility_1__hO(this.contents, l_rtsPlayerLayerInterface.contents))
+    ignore(jm_initVisibility_1__hO__xRTSPlayerLayerInterface(this.contents, l_rtsPlayerLayerInterface.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -124,14 +124,14 @@ and c_WaypointLayer__m_construct_1__pO = (jp_this, jp_p_rtsPlayerLayerInterface)
   | JReturn(jrv) => jrv
   }
 }
-and c_WaypointLayer__m_paint_1__pO = (jp_this, jp_p_graphics) => {
+and c_WaypointLayer__m_paint_1__pO__xGraphics = (jp_this, jp_p_graphics) => {
   let this = ref(jp_this)
   let p_graphics = ref(jp_p_graphics)
   let l_graphics = ref(0.0)
   try {
     l_graphics := p_graphics.contents
     if (jm_isVisible_0(this.contents) != 0.0) {
-      ignore(c_AdvancedRTSGameLayer__m_paint_1__hO(this.contents, l_graphics.contents))
+      ignore(c_AdvancedRTSGameLayer__m_paint_1__hO__xGraphics(this.contents, l_graphics.contents))
       if (jexc.contents != 0.0) {
         throw(JReturn(0.0))
       }
@@ -141,7 +141,7 @@ and c_WaypointLayer__m_paint_1__pO = (jp_this, jp_p_graphics) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_WaypointLayer__m_processTick_1__pO = (jp_this, jp_p_allBinaryLayerManager) => {
+and c_WaypointLayer__m_processTick_1__pO__xAllBinaryLayerManager = (jp_this, jp_p_allBinaryLayerManager) => {
   let this = ref(jp_this)
   let p_allBinaryLayerManager = ref(jp_p_allBinaryLayerManager)
   let l_allBinaryLayerManager = ref(0.0)

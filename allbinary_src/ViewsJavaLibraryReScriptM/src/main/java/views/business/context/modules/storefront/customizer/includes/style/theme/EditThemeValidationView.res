@@ -85,7 +85,7 @@ and c_EditThemeValidationView__m_isValid_0 = (jp_this) => {
     l_categoryFactoryInterface := c_StoreThemeCategoryFactory__new_1(jm_getTransformInfoInterface_0(this.contents))
     try {
       while !((jexc.contents != 0.0)) {
-          l_categoryLoaderInterface := c_CategoryLoaderFactory__s_getInstance_1__hO(l_categoryFactoryInterface.contents)
+          l_categoryLoaderInterface := c_CategoryLoaderFactory__s_getInstance_1__hO__xCategoryFactoryInterface(l_categoryFactoryInterface.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -93,7 +93,7 @@ and c_EditThemeValidationView__m_isValid_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_storeThemeCategoryInterface := jm_getAll_1__hO(l_categoryLoaderInterface.contents, l_rootStoreThemeCategoryInterface.contents)
+          l_storeThemeCategoryInterface := jm_getAll_1__hO__xCategoryInterface(l_categoryLoaderInterface.contents, l_rootStoreThemeCategoryInterface.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -110,11 +110,11 @@ and c_EditThemeValidationView__m_isValid_0 = (jp_this) => {
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          ignore(jm_appendChild_1__hU(l_document.contents, jm_toXmlNode_1__hO(l_domNodeInterface.contents, l_document.contents)))
+          ignore(jm_appendChild_1__hU(l_document.contents, jm_toXmlNode_1__hO__xDocument(l_domNodeInterface.contents, l_document.contents)))
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
-          l_documentString := c_XmlDocumentHelper__s_toString_1__hO(l_document.contents)
+          l_documentString := c_XmlDocumentHelper__s_toString_1__hO__xDocument(l_document.contents)
           if (jexc.contents != 0.0) {
             throw(JBreak)
           }
@@ -199,7 +199,7 @@ and c_EditThemeValidationView__m_toValidationInfoDoc_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_EditThemeValidationView__m_toValidationInfoNode_1__pO = (jp_this, jp_p_document) => {
+and c_EditThemeValidationView__m_toValidationInfoNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)

@@ -71,7 +71,7 @@ and c_SWTJOGLProcessor__s_getInstance_0 = () => {
     ignore(c_SWTJOGLProcessor__clinit())
     c_SWTJOGLProcessor__sget_instance()
 }
-and c_SWTJOGLProcessor__m_init_2__pOO = (jp_this, jp_p_display, jp_p_comp) => {
+and c_SWTJOGLProcessor__m_init_2__pOO__xAny_Any = (jp_this, jp_p_display, jp_p_comp) => {
   let this = ref(jp_this)
   let p_display = ref(jp_p_display)
   let p_comp = ref(jp_p_comp)
@@ -85,7 +85,7 @@ and c_SWTJOGLProcessor__m_isHolderCreated_0 = (jp_this) => {
   let this = ref(jp_this)
     1.0
 }
-and c_SWTJOGLProcessor__m_setRenderer_1__pO = (jp_this, jp_p_renderer) => {
+and c_SWTJOGLProcessor__m_setRenderer_1__pO__xAny = (jp_this, jp_p_renderer) => {
   let this = ref(jp_this)
   let p_renderer = ref(jp_p_renderer)
   let l_renderer = ref(0.0)
@@ -104,7 +104,7 @@ and c_SWTJOGLProcessor__m_onSurfaceCreated_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_SWTJOGLProcessor__m_onSurfaceChangedForEvent_1__pO = (jp_this, jp_p_event) => {
+and c_SWTJOGLProcessor__m_onSurfaceChangedForEvent_1__pO__xAny = (jp_this, jp_p_event) => {
   let this = ref(jp_this)
   let p_event = ref(jp_p_event)
   let l_event = ref(0.0)
@@ -129,7 +129,7 @@ and c_SWTJOGLProcessor__m_addListener_0 = (jp_this) => {
   let this = ref(jp_this)
     0.0
 }
-and c_SWTJOGLProcessor__m_addListeners_1__pO = (jp_this, jp_p_midlet) => {
+and c_SWTJOGLProcessor__m_addListeners_1__pO__xMIDlet = (jp_this, jp_p_midlet) => {
   let this = ref(jp_this)
   let p_midlet = ref(jp_p_midlet)
   let l_midlet = ref(0.0)
@@ -157,7 +157,7 @@ and c_SWTJOGLProcessor__m_setCustom_3__pIID = (jp_this, jp_p_width, jp_p_height,
     l_ratio := p_ratio.contents
     0.0
 }
-and c_SWTJOGLProcessor__m_setRatioProcessor_1__pO = (jp_this, jp_p_ratioProcessor) => {
+and c_SWTJOGLProcessor__m_setRatioProcessor_1__pO__xRatioProcessor = (jp_this, jp_p_ratioProcessor) => {
   let this = ref(jp_this)
   let p_ratioProcessor = ref(jp_p_ratioProcessor)
   let l_ratioProcessor = ref(0.0)
@@ -168,7 +168,7 @@ and c_SWTJOGLProcessor__m_isPortraitRatioProcessor_0 = (jp_this) => {
   let this = ref(jp_this)
     1.0
 }
-and c_SWTJOGLProcessor__m_charWidth_2__pOC = (jp_this, jp_p_font, jp_p_ch) => {
+and c_SWTJOGLProcessor__m_charWidth_2__pOC__xFont_char = (jp_this, jp_p_font, jp_p_ch) => {
   let this = ref(jp_this)
   let p_font = ref(jp_p_font)
   let p_ch = ref(jp_p_ch)
@@ -186,7 +186,7 @@ and c_SWTJOGLProcessor__m_charWidth_2__pOC = (jp_this, jp_p_font, jp_p_ch) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_SWTJOGLProcessor__m_charsWidth_4__pOAII = (jp_this, jp_p_font, jp_p_ch, jp_p_offset, jp_p_length) => {
+and c_SWTJOGLProcessor__m_charsWidth_4__pOAII__xFont_charA_int_int = (jp_this, jp_p_font, jp_p_ch, jp_p_offset, jp_p_length) => {
   let this = ref(jp_this)
   let p_font = ref(jp_p_font)
   let p_ch = ref(jp_p_ch)
@@ -210,7 +210,7 @@ and c_SWTJOGLProcessor__m_charsWidth_4__pOAII = (jp_this, jp_p_font, jp_p_ch, jp
   | JReturn(jrv) => jrv
   }
 }
-and c_SWTJOGLProcessor__m_stringWidth_2__pOS = (jp_this, jp_p_font, jp_p_str) => {
+and c_SWTJOGLProcessor__m_stringWidth_2__pOS__xFont_String = (jp_this, jp_p_font, jp_p_str) => {
   let this = ref(jp_this)
   let p_font = ref(jp_p_font)
   let p_str = ref(jp_p_str)
@@ -228,7 +228,7 @@ and c_SWTJOGLProcessor__m_stringWidth_2__pOS = (jp_this, jp_p_font, jp_p_str) =>
   | JReturn(jrv) => jrv
   }
 }
-and c_SWTJOGLProcessor__m_substringWidth_4__pOSII = (jp_this, jp_p_font, jp_p_str, jp_p_offset, jp_p_len) => {
+and c_SWTJOGLProcessor__m_substringWidth_4__pOSII__xFont_String_int_int = (jp_this, jp_p_font, jp_p_str, jp_p_offset, jp_p_len) => {
   let this = ref(jp_this)
   let p_font = ref(jp_p_font)
   let p_str = ref(jp_p_str)

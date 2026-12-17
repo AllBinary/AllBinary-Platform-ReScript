@@ -56,7 +56,7 @@ and c_ColorCacheableFactory__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_ColorCacheableFactory__m_getInstance_1__pO = (jp_this, jp_p_key) => {
+and c_ColorCacheableFactory__m_getInstance_1__pO__xAny = (jp_this, jp_p_key) => {
   let this = ref(jp_this)
   let p_key = ref(jp_p_key)
   let l_key = ref(0.0)

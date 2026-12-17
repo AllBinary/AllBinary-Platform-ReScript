@@ -80,7 +80,7 @@ and c_OrderProcessorUtil__s_getInstance_0 = () => {
     ignore(c_OrderProcessorUtil__clinit())
     c_OrderProcessorUtil__sget_instance()
 }
-and c_OrderProcessorUtil__m_process_2__pSO = (jp_this, jp_p_userName, jp_p_order) => {
+and c_OrderProcessorUtil__m_process_2__pSO__xString_Order = (jp_this, jp_p_userName, jp_p_order) => {
   let this = ref(jp_this)
   let p_userName = ref(jp_p_userName)
   let p_order = ref(jp_p_order)

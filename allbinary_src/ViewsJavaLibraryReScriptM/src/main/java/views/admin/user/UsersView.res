@@ -69,14 +69,14 @@ and c_UsersView__new_1 = (jp_p_transformInfoInterface) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_UsersView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_UsersView__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
   let l_usersNode = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N73486 = ref(0.0)
+  let jfirst_N73431 = ref(0.0)
   let l_userInterface = ref(0.0)
   let l_node = ref(0.0)
   let l_e = ref(0.0)
@@ -90,11 +90,11 @@ and c_UsersView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
             throw(JBreak)
           }
           l_index := 0.0
-          jfirst_N73486 := 1.0
-          if !((jfirst_N73486.contents != 0.0)) {
+          jfirst_N73431 := 1.0
+          if !((jfirst_N73431.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N73486 := 0.0
+          jfirst_N73431 := 0.0
           try {
             while !(!((l_index.contents < l_size.contents))) {
                 l_userInterface := jm_get_1__hI(c_UsersView__uget_userVector(this.contents), l_index.contents)
@@ -102,11 +102,11 @@ and c_UsersView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
                   throw(JBreak)
                 }
                 if (l_userInterface.contents != 0.0) {
-                  l_node := jm_toXmlNode_1__hO(c_UserDomNode__new_1(l_userInterface.contents), l_document.contents)
+                  l_node := jm_toXmlNode_1__hO__xDocument(c_UserDomNode__new_1(l_userInterface.contents), l_document.contents)
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
-                  ignore(jm_appendChild_1__hO(l_usersNode.contents, l_node.contents))
+                  ignore(jm_appendChild_1__hO__xNode(l_usersNode.contents, l_node.contents))
                   if (jexc.contents != 0.0) {
                     throw(JBreak)
                   }
@@ -116,10 +116,10 @@ and c_UsersView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
                     throw(JBreak)
                   }
                 }
-              if !((jfirst_N73486.contents != 0.0)) {
+              if !((jfirst_N73431.contents != 0.0)) {
                 l_index := ji((l_index.contents +. 1.0))
               }
-              jfirst_N73486 := 0.0
+              jfirst_N73431 := 0.0
             }
           } catch {
           | JBreak => ()
@@ -157,7 +157,7 @@ and c_UsersView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
 and c_UsersView__m_addDomNodeInterfaces_0 = (jp_this) => {
   let this = ref(jp_this)
   try {
-    ignore(jm_addDomNodeInterface_1__hO(this.contents, this.contents))
+    ignore(jm_addDomNodeInterface_1__hO__xDomNodeInterface(this.contents, this.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

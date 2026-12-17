@@ -55,7 +55,7 @@ and c_OpenGLImageUtilBase__new_0 = () => {
   | JReturn(jrv) => jrv
   }
 }
-and c_OpenGLImageUtilBase__m_paint_3__pOOI = (jp_this, jp_p_alphaBitmap, jp_p_originalBitmap, jp_p_index) => {
+and c_OpenGLImageUtilBase__m_paint_3__pOOI__xOpenGLBitmap_OpenGLBitmap_int = (jp_this, jp_p_alphaBitmap, jp_p_originalBitmap, jp_p_index) => {
   let this = ref(jp_this)
   let p_alphaBitmap = ref(jp_p_alphaBitmap)
   let p_originalBitmap = ref(jp_p_originalBitmap)
@@ -76,7 +76,7 @@ and c_OpenGLImageUtilBase__m_paint_3__pOOI = (jp_this, jp_p_alphaBitmap, jp_p_or
   | JReturn(jrv) => jrv
   }
 }
-and c_OpenGLImageUtilBase__m_paint_4__pOOIO = (jp_this, jp_p_colorBitmap, jp_p_originalBitmap, jp_p_alpha, jp_p_basicColor) => {
+and c_OpenGLImageUtilBase__m_paint_4__pOOIO__xOpenGLBitmap_OpenGLBitmap_int_BasicColor = (jp_this, jp_p_colorBitmap, jp_p_originalBitmap, jp_p_alpha, jp_p_basicColor) => {
   let this = ref(jp_this)
   let p_colorBitmap = ref(jp_p_colorBitmap)
   let p_originalBitmap = ref(jp_p_originalBitmap)
@@ -115,7 +115,7 @@ and c_OpenGLImageUtilBase__m_createImage_1__pS = (jp_this, jp_p_name) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_OpenGLImageUtilBase__m_createImageFromInputStream_1__pO = (jp_this, jp_p_inputStream) => {
+and c_OpenGLImageUtilBase__m_createImageFromInputStream_1__pO__xInputStream = (jp_this, jp_p_inputStream) => {
   let this = ref(jp_this)
   let p_inputStream = ref(jp_p_inputStream)
   let l_inputStream = ref(0.0)

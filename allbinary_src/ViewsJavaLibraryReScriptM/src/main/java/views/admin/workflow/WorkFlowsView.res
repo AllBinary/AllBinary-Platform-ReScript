@@ -76,7 +76,7 @@ and c_WorkFlowsView__new_1 = (jp_p_transformInfoInterface) => {
 and c_WorkFlowsView__m_addDomNodeInterfaces_0 = (jp_this) => {
   let this = ref(jp_this)
   try {
-    ignore(jm_addDomNodeInterface_1__hO(this.contents, this.contents))
+    ignore(jm_addDomNodeInterface_1__hO__xDomNodeInterface(this.contents, this.contents))
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -121,14 +121,14 @@ and c_WorkFlowsView__m_view_0 = (jp_this) => {
   | JReturn(jrv) => jrv
   }
 }
-and c_WorkFlowsView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_WorkFlowsView__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
   let l_node = ref(0.0)
   let l_size = ref(0.0)
   let l_index = ref(0.0)
-  let jfirst_N71751 = ref(0.0)
+  let jfirst_N72879 = ref(0.0)
   let l_workFlowInterface = ref(0.0)
   let l_e = ref(0.0)
   try {
@@ -141,21 +141,21 @@ and c_WorkFlowsView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
             throw(JBreak)
           }
           l_index := 0.0
-          jfirst_N71751 := 1.0
-          if !((jfirst_N71751.contents != 0.0)) {
+          jfirst_N72879 := 1.0
+          if !((jfirst_N72879.contents != 0.0)) {
             l_index := ji((l_index.contents +. 1.0))
           }
-          jfirst_N71751 := 0.0
+          jfirst_N72879 := 0.0
           try {
             while !(!((l_index.contents < l_size.contents))) {
                 l_workFlowInterface := jm_get_1__hI(c_WorkFlowsView__uget_workFlowsVector(this.contents), l_index.contents)
                 if (jexc.contents != 0.0) {
                   throw(JBreak)
                 }
-              if !((jfirst_N71751.contents != 0.0)) {
+              if !((jfirst_N72879.contents != 0.0)) {
                 l_index := ji((l_index.contents +. 1.0))
               }
-              jfirst_N71751 := 0.0
+              jfirst_N72879 := 0.0
             }
           } catch {
           | JBreak => ()

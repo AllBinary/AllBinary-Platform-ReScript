@@ -49,15 +49,15 @@ and c_EmailServerConfigurationView__init_1 = (jp_this, jp_p_node) => {
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_server := c_DomNodeHelper__s_getTextNodeValue_2__hSO(c_EmailServerConfigurationData__sget_SERVER(), l_childNodeList.contents)
+    l_server := c_DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList(c_EmailServerConfigurationData__sget_SERVER(), l_childNodeList.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_accountName := c_DomNodeHelper__s_getTextNodeValue_2__hSO(c_EmailServerConfigurationData__sget_ACCOUNT(), l_childNodeList.contents)
+    l_accountName := c_DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList(c_EmailServerConfigurationData__sget_ACCOUNT(), l_childNodeList.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_password := c_DomNodeHelper__s_getTextNodeValue_2__hSO(c_EmailServerConfigurationData__sget_PASSWORD(), l_childNodeList.contents)
+    l_password := c_DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList(c_EmailServerConfigurationData__sget_PASSWORD(), l_childNodeList.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
@@ -121,7 +121,7 @@ and c_EmailServerConfigurationView__m_getEmailConfigurationInterface_0 = (jp_thi
   let this = ref(jp_this)
     c_EmailServerConfigurationView__uget_emailServerConfigurationInterface(this.contents)
 }
-and c_EmailServerConfigurationView__m_toXmlNode_1__pO = (jp_this, jp_p_document) => {
+and c_EmailServerConfigurationView__m_toXmlNode_1__pO__xDocument = (jp_this, jp_p_document) => {
   let this = ref(jp_this)
   let p_document = ref(jp_p_document)
   let l_document = ref(0.0)
@@ -138,7 +138,7 @@ and c_EmailServerConfigurationView__m_toXmlNode_1__pO = (jp_this, jp_p_document)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }
-    l_node := c_ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document.contents, c_EmailServerConfigurationData__sget_NAME(), l_hashMap.contents)
+    l_node := c_ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap(l_document.contents, c_EmailServerConfigurationData__sget_NAME(), l_hashMap.contents)
     if (jexc.contents != 0.0) {
       throw(JReturn(0.0))
     }

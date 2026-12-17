@@ -96,7 +96,7 @@ and c_JarUtil__m_show_0 = (jp_this) => {
                     l_offset := 0.0
                     l_i := 0.0
                     try {
-                      while ((jr_asg(l_i, jm_read_3__hAII(l_jis.contents, l_cache.contents, l_offset.contents, ji((jr_alen(l_cache.contents) -. l_offset.contents))))) != ((0.0 -. 1.0))) {
+                      while ((jr_asg(l_i, jm_read_3__hAII__xbyteA_int_int(l_jis.contents, l_cache.contents, l_offset.contents, ji((jr_alen(l_cache.contents) -. l_offset.contents))))) != ((0.0 -. 1.0))) {
                           l_offset := ji((l_offset.contents +. l_i.contents))
                           if (l_offset.contents >= jr_alen(l_cache.contents)) {
                             l_newcache := jr_newArray(ji((jr_alen(l_cache.contents) +. 1024.0)))
