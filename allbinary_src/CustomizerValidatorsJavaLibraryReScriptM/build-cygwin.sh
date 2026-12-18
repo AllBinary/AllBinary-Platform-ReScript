@@ -153,7 +153,9 @@ grep -h -o -E "^// j(class|interface) [A-Za-z0-9_\$]+" -r --include='*.res' . | 
 cp jprogram.res "$object_dir/"
 
 # The compile: bsc type checks the whole module (warnings off, every error fails)
-"$compiler" "$bsc" -w -a jprogram.res > jprogram.js 2> bsc.err < /dev/null
+# ReScript integration s3 (4 GB rule): no .cmt (-bs-no-bin-annot: only jprogram.js is used; the .cmt write was the peak)
+# and the OCaml GC space overhead 20 (OCAMLRUNPARAM o=20): SWT's 27 MB program 4.9 GB -> 2.1 GB, same jprogram.js
+OCAMLRUNPARAM="o=20" "$compiler" "$bsc" -bs-no-bin-annot -w -a jprogram.res > jprogram.js 2> bsc.err < /dev/null
 bsc_status=$?
 if [ "$bsc_status" != "0" ] || [ ! -s jprogram.js ]; then
     perl -pe 's/\e\[[0-9;]*m//g' bsc.err | head -60
